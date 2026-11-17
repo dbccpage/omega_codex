@@ -5611,6 +5611,26 @@
       ]
     },
     {
+      "module": "SnfRetirement.BqnfSlice",
+      "source": "lean4/SnfRetirement/BqnfSlice.lean",
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SnfRetirement.ExternalBqnf",
+      "source": "lean4/SnfRetirement/ExternalBqnf.lean",
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "CognitiveWarfare.AtlasSpineLinks",
       "source": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
       "receipt": "dag/derivations/cw_migration/atlas_spine_verification.json",
@@ -57129,10 +57149,10 @@
       "id": "OWE-3387",
       "code": "INTAKE-3387",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation …",
-      "statement": "Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -57154,10 +57174,10 @@
       "id": "OWE-3388",
       "code": "INTAKE-3388",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting …",
-      "statement": "Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -57179,10 +57199,10 @@
       "id": "OWE-3389",
       "code": "INTAKE-3389",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on …",
-      "statement": "Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -86104,10 +86124,10 @@
       "id": "OWE-4546",
       "code": "INTAKE-4546",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 …",
-      "statement": "Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -86129,10 +86149,10 @@
       "id": "OWE-4547",
       "code": "INTAKE-4547",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero …",
-      "statement": "Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -86154,10 +86174,10 @@
       "id": "OWE-4548",
       "code": "INTAKE-4548",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "An obstruction routes to the extension, and without extension the remainder is retained …",
-      "statement": "Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -112244,6 +112264,2512 @@
         "doc_refs": [
           "dag/derivations/cw_migration/der_10531_research_dossiers.md",
           "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7000",
+      "code": "SNF-M1-1NF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open 1NF obligation on set semantics and domain admissibility",
+      "statement": "The contract nf.classical.1nf declares obligation 1nf.set_semantics_and_domain_admissibility with declared status theorem_shaped. A 1NF relvar is a set of tuples over the declared scalar domains, with identity given by a candidate key. Domain scalarity is the schema's operator declaration. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7001",
+      "code": "SNF-M1-2NF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open 2NF obligation on partial dependency elimination",
+      "statement": "The contract nf.classical.2nf declares obligation 2nf.partial_dependency_elimination with declared status theorem_shaped. Membership is first normal form plus the absence of a non-prime attribute that depends on a proper subset of a candidate key. The Heath split on that dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7002",
+      "code": "SNF-M1-3NF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open 3NF obligation on Zaniolo membership",
+      "statement": "The contract nf.classical.3nf declares obligation 3nf.zaniolo_membership with declared status theorem_shaped. Under functional dependencies, Codd's transitive-dependence condition and Zaniolo's superkey-or-prime condition define the same schemas. The Lean checker is_3nf_compliant implements the second condition on a caller-supplied list of non-trivial dependencies. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7003",
+      "code": "SNF-M1-4NF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open 4NF obligation on multivalued dependency splits",
+      "statement": "The contract nf.classical.4nf declares obligation 4nf.fagin_multivalued_dependency_theorem with declared status theorem_shaped. Every non-trivial multivalued dependency has a superkey determinant. The Fagin split on a violating multivalued dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7004",
+      "code": "SNF-M1-5NF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open 5NF obligation on project-join membership",
+      "statement": "The contract nf.classical.5nf declares obligation 5nf.fagin_project_join_theorem with declared status theorem_shaped. Fifth normal form means every non-trivial join dependency implied by the constraints is logically implied by the candidate keys. The superkey component screen defines SKNF and is strictly weaker than 5NF. Constraints that are not join dependencies remain the subject of domain-key normal form. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7005",
+      "code": "SNF-M1-6NF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open 6NF obligation on trivial join dependencies",
+      "statement": "The contract nf.classical.6nf declares obligation 6nf.trivial_jd_characterization with declared status theorem_shaped. A relvar is in sixth normal form when every join dependency it satisfies is trivial. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7006",
+      "code": "SNF-M1-BCNF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open BCNF obligation on the superkey determinant condition",
+      "statement": "The contract nf.classical.bcnf declares obligation bcnf.functional_dependency_superkey_condition with declared status theorem_shaped. Every non-trivial functional dependency has a superkey determinant. The source Lean theorem bcnf_implies_3nf, recorded open as OWE-4378, shows that a list passing the Boyce-Codd checker also passes the third-normal-form checker. Dependency preservation across a decomposition is a separate obligation and can fail. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7007",
+      "code": "SNF-M1-DKNF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open DKNF obligation on domain and key constraints",
+      "statement": "The contract nf.classical.dknf declares obligation dknf.fagin_ultimate_normal_form with declared status theorem_shaped. Fagin's theorem: a schema in which every constraint follows from domains and keys has no insertion or deletion anomaly expressible by those constraints. Membership for an arbitrary constraint language is not a decision procedure. The source table's enclosure phrase names this consequence relation, not an algorithm that always produces the form. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7008",
+      "code": "SNF-M1-EKNF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open EKNF obligation on subsumption of 3NF",
+      "statement": "The contract nf.classical.eknf declares obligation eknf.subsumption_of_3nf with declared status theorem_shaped. Every relvar in EKNF is in 3NF, and every relvar in BCNF is in EKNF The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7009",
+      "code": "SNF-M1-ETNF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open ETNF obligation on placement between 4NF and 5NF",
+      "statement": "The contract nf.classical.etnf declares obligation etnf.between_4nf_and_5nf with declared status theorem_shaped. For functional and join dependencies, essential tuple normal form holds exactly when every implied non-trivial join dependency has at least one superkey component. Fifth normal form implies this form, and this form implies fourth normal form. Both inclusions are strict in the literature. This tree does not establish those inclusions. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7010",
+      "code": "SNF-M1-NF2",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open NF2 obligation on nest and unnest inverses",
+      "statement": "The contract nf.classical.nf2 declares obligation nf2.nest_unnest_algebraic_isomorphism with declared status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7050",
+      "code": "SNF-M2-NARNF",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open NAR-NF obligation on boxed law two",
+      "statement": "The contract nf.epistemic.nar_nf declares this proof obligation, whitespace collapsed: id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m2.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m2_epistemic_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7100",
+      "code": "SNF-M3-AONF-TWO-RULE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on the two-rule at an active obstruction",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7101",
+      "code": "SNF-M3-AONF-PROPOSAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on a proposal that is not execution",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7102",
+      "code": "SNF-M3-AONF-EXTENSION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on extension resolution",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7103",
+      "code": "SNF-M3-AONF-REFUSAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on an inert refusal",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7104",
+      "code": "SNF-M3-AONF-STATION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on a supplied station order",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.station_order_is_supplied_not_derived, status declared_upstream, ref 19L57G1, section paper/primitive_difference_passage.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7105",
+      "code": "SNF-M3-APNF-EQUIV",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open APNF obligation on indistinguishability equivalence",
+      "statement": "The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.indist_equivalence_theorem, status upstream_theorem, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean, section lean4/Derivation/Apartness.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7106",
+      "code": "SNF-M3-APNF-EXHAUST",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open APNF obligation on minimal countermodel exhaustion",
+      "statement": "The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.minimal_countermodel_exhaustion, status finite_computation, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/code/derivation/apartness.py, section finite relation-table exhaustion; inspect the source enumeration bound. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7107",
+      "code": "SNF-M3-OBNF-COLLIDE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open OBNF obligation on identification as a collision",
+      "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7108",
+      "code": "SNF-M3-OBNF-IRREFL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open OBNF obligation on a collision under irreflexivity",
+      "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7109",
+      "code": "SNF-M3-PDNF-DISTINCT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on irreflexivity and distinctness",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.irreflexivity_forces_distinctness, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. DER-01 states that pairwise soundness of a relation is equivalent to its irreflexivity; the contract statement stays open here until it is matched to that theorem.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7110",
+      "code": "SNF-M3-PDNF-SUBSINGLETON",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on a subsingleton with no witness",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7111",
+      "code": "SNF-M3-PDNF-TWO",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on two-element realization",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.two_element_realization_classification, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7112",
+      "code": "SNF-M3-PDNF-HORN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on a Horn axiom lattice",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.horn_axiom_lattice_classification, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7113",
+      "code": "SNF-M3-PDNF-INITIAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on morphism-class initiality",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.morphism_class_initiality, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7114",
+      "code": "SNF-M3-PDNF-WITNESS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on witness types",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.proof_relevant_witness_types, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7115",
+      "code": "SNF-M3-RPNF-REPLAY",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open RPNF obligation on deterministic replay",
+      "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7116",
+      "code": "SNF-M3-RPNF-PRESENT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open RPNF obligation on presentation distinct from admission",
+      "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.presentation_is_not_admission, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7117",
+      "code": "SNF-M3-RPNF-READING",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open RPNF obligation on an unresolved reading of admission",
+      "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.reading_of_admission_unresolved, status open_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7118",
+      "code": "SNF-M3-SCNF-SEPARATION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SCNF obligation on a first separation of two items",
+      "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.first_separation_costs_two_items, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7119",
+      "code": "SNF-M3-SCNF-TIED",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SCNF obligation on tied item-count minimizers",
+      "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.item_count_measure_admits_tied_minimizers, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7120",
+      "code": "SNF-M3-SCNF-LEX",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SCNF obligation on a lexicographic measure up to isomorphism",
+      "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.lexicographic_measure_is_unique_up_to_isomorphism, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7121",
+      "code": "SNF-M3-SCNF-DECLARED",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SCNF obligation on measures that are declared",
+      "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.measures_are_declared_not_derived, status declared_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7122",
+      "code": "SNF-M3-SERNF-RETRACT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SERNF obligation on split retraction identity",
+      "statement": "The contract nf.derivation.sernf declares this proof obligation, whitespace collapsed: id sernf.split_retraction_identity, status upstream_theorem, ref 002_s_n, section grammar/sn.ebnf. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7300",
+      "code": "SNF-M5-GBQNF-STOKES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open GBQNF obligation on the Stokes nilpotence identity",
+      "statement": "The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.stokes_nilpotence_identity, status upstream_theorem, ref 19L57G1, section lean4/Derivation/BoundaryCancellation.lean. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7301",
+      "code": "SNF-M5-GBQNF-REPAIR",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open GBQNF obligation on coboundary repair soundness",
+      "statement": "The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.coboundary_repair_soundness, status upstream_theorem, ref coda_all_universe/mssn_sn_tower/lean/normal_forms_core.lean, statement An exact defect (omega = d0 alpha) preserves target state invariants under incremental repair. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7302",
+      "code": "SNF-M5-MSSN-BQNF-NIL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open MSSN boundary-quotient obligation on nilpotence",
+      "statement": "The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. DER-10003 states the declared-face case (d1_d0_of_declared_face); the contract statement stays open here until it is matched to that theorem.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7303",
+      "code": "SNF-M5-MSSN-BQNF-EXACT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open MSSN boundary-quotient obligation on exactness solvability",
+      "statement": "The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.exactness_solvability, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13 (finite examples; general exact-solver obligations remain separate). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7304",
+      "code": "SNF-M5-MSSN-BQNF-FIREWALL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open MSSN boundary-quotient obligation on an unverified receipt firewall",
+      "statement": "The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.receipt_unverified_firewall, status theorem_shaped, ref ow/omega_engine_pfp_v0.2/grammar/README.md, section Source and wire boundaries. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7305",
+      "code": "SNF-M5-EQNF-HYGIENE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open EQNF obligation on the claim-hygiene invariant",
+      "statement": "The contract nf.coda.eqnf declares this proof obligation, whitespace collapsed: id eqnf.claim_hygiene_invariant, status declared_upstream, ref AGENTS.md, section Claim Hygiene Rule. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7306",
+      "code": "SNF-M5-EFNF-PERMISSION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open EFNF obligation on a permission-soundness precondition",
+      "statement": "The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.permission_soundness_precondition, status open_proof_obligation, note Independent verification that pi_U correctly implements declared authorization policy. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7307",
+      "code": "SNF-M5-EFNF-SQUARE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open EFNF obligation on a typed commutation square",
+      "statement": "The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.typed_commutation_square, status theorem_shaped, statement pi_{U, t+1} o Delta_t = Delta_{U, t} o pi_{U, t} holds on all valid transitions under verified sound projections. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7308",
+      "code": "SNF-M5-SQL-TOTALITY",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open schema-totality obligation on semantic fourth through sixth forms",
+      "statement": "The contract nf.operational.schema-totality declares this proof obligation, whitespace collapsed: id sql_totality.semantic_nf4_nf5_nf6, status open, statement Declare complete semantic domains, MVDs, and JDs before stronger normalization certification.. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7309",
+      "code": "SNF-M5-TSNF-NIL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open TSNF obligation on the boundary nilpotence identity",
+      "statement": "The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.boundary_nilpotence_identity, status machine_checked, ref coda_all_universe/1_the_tower/2_mathematics/lean4/k_simplex_homology.lean, statement Boundary of boundary vanishes identically on any oriented k-simplex. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7310",
+      "code": "SNF-M5-TSNF-EULER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open TSNF obligation on Euler-Poincare invariance",
+      "statement": "The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.euler_poincare_invariance, status open_proof_obligation, ref coda_all_universe/1_the_tower/2_mathematics/lean4/integral_homology_torsion.lean, note Formal proof pending integration into repo NormalFormsCore target. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7311",
+      "code": "SNF-M5-ASCNF-GLUING",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open ASCNF obligation on sheaf-gluing exactness",
+      "statement": "The contract nf.ai.ascnf declares this proof obligation, whitespace collapsed: id ascnf.sheaf_gluing_exactness, status theorem_shaped. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7312",
+      "code": "SNF-M5-BSSNF-HOLONOMY",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open BSSNF obligation on holonomy soundness",
+      "statement": "The contract nf.fsp.bssnf declares this proof obligation, whitespace collapsed: id bssnf.holonomy_soundness, status theorem_shaped, ref ../demos/demo_2/sign_switching.py, section 4. Binary graph switching. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7313",
+      "code": "SNF-M5-MICNF-INVOLUTION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open MICNF obligation on involution-cancellation soundness",
+      "statement": "The contract nf.fsp.micnf declares this proof obligation, whitespace collapsed: id micnf.involution_cancellation_soundness, status theorem_shaped, ref ../demos/demo_2/meron_witness.py, section Meron pairing gate. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7314",
+      "code": "SNF-M5-MSSN-RETRACT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open MSSN obligation on split-extension retraction",
+      "statement": "The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.split_extension_retraction, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.1 (chain-retraction obstruction). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7315",
+      "code": "SNF-M5-MSSN-RENT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open MSSN obligation on rent-rule diagonal avoidance",
+      "statement": "The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.rent_rule_diagonal_avoidance, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 15 (repair obligations; no general diagonal-avoidance theorem claimed). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7316",
+      "code": "SNF-M5-MSSN-FIREWALL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open MSSN obligation on syntactic firewall soundness",
+      "statement": "The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.syntactic_firewall_soundness, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 14 (grammar recognition and its semantic limits). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7317",
+      "code": "SNF-M5-MSSN-VOID",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open MSSN obligation on radical-void container refusal",
+      "statement": "The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.radical_void_container_refusal, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 1 (input distinctions; no object-level void-generation theorem). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7318",
+      "code": "SNF-M5-HENF-EXTERIOR",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open HENF obligation on exterior authority soundness",
+      "statement": "The contract nf.motion.horizon_emission declares this proof obligation, whitespace collapsed: id henf.exterior_authority_soundness, statement exterior authority is limited to emitted packets and declared finite lifts, status deferred. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7319",
+      "code": "SNF-M5-LRBNF-LOCALITY",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open LRBNF obligation on a finite locality bound",
+      "statement": "The contract nf.motion.locality_lrb declares this proof obligation, whitespace collapsed: id lrbnf.finite_locality_bound, statement finite propagation bound is sound for the declared graph metric and dependency radius, status deferred. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7320",
+      "code": "SNF-M5-ZFNF-OPTIMAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open ZFNF obligation on zero-float optimality",
+      "statement": "The contract nf.runtime.zfnf declares this proof obligation, whitespace collapsed: id zfnf.zero_float_optimality, status theorem_shaped, ref ../math/18_math_zero_float_law_and_exact_rational_lp_solvers.md, section 1. The Zero-Float Law and Exact Duality. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7321",
+      "code": "SNF-M5-7NF-CONJECTURE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open seventh-form obligation with no declared id",
+      "statement": "The contract nf.experimental.7nf declares this proof obligation, whitespace collapsed: status Experimental conjecture, item define executable observer-separation checks before any promotion from research status. The entry has no id. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7322",
+      "code": "SNF-M5-WDNF-FLOOR",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open WDNF obligation on a support-size floor",
+      "statement": "The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7323",
+      "code": "SNF-M5-PFNF-RETRACT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PFNF obligation on base-retraction invariance",
+      "statement": "The contract nf.pfp.pfnf declares this proof obligation, whitespace collapsed: id pfnf.base_retraction_invariance, status upstream_theorem, ref 030_the_symbol_game_proposal_fidelity_protocol_pfp, section 0_how_to_play_the_symbol_game. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7324",
+      "code": "SNF-M5-BRIDGE-ENCODING",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open bridge obligation on lossless relvar encoding",
+      "statement": "The contract nf.bridge.wir_relvar declares this proof obligation, whitespace collapsed: id bridge.lossless_relvar_encoding, status theorem_shaped, statement Bridging WIR into a relvar preserves all adjacency facts and introduces zero spurious tuples. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7325",
+      "code": "SNF-M5-BQNF-EXACT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open BQNF obligation on boundary exactness",
+      "statement": "The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_exactness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.1. The index record is bqnf.obligation.boundary_exactness. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7326",
+      "code": "SNF-M5-BQNF-REPAIR",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open BQNF obligation on boundary repair soundness",
+      "statement": "The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_repair_soundness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.2. The index record is bqnf.obligation.boundary_repair_soundness. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7600",
+      "code": "SNF-M6-TOWER-ROUNDTRIP",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open tower obligation on serialize after parse",
+      "statement": "The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7601",
+      "code": "SNF-M6-TOWER-ONE-PACKET",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open tower obligation on one outer packet",
+      "statement": "The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7602",
+      "code": "SNF-M6-TOWER-LAW5",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open tower obligation on self-delimiting siblings",
+      "statement": "The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7603",
+      "code": "SNF-M6-TOWER-LAW6",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open tower obligation on maximal prefix recognition",
+      "statement": "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7604",
+      "code": "SNF-M6-WIRE-ASSOC",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation on sequential associativity",
+      "statement": "The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7605",
+      "code": "SNF-M6-WIRE-JOIN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation on severity-join commutativity",
+      "statement": "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7606",
+      "code": "SNF-M6-WIRE-LOSS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation on loss-chain accumulation",
+      "statement": "The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7607",
+      "code": "SNF-M6-WIRE-SHORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation on fail-closed short-circuit",
+      "statement": "The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7608",
+      "code": "SNF-M6-WIRE-AUTH",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation separating certification from authorization",
+      "statement": "The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7999",
+      "code": "SNF-INTAKE-HUB",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Simplex normal forms retirement intake",
+      "statement": "Every file tracked at simplex-normal-forms 17a9adf was hashed and read for the retirement into this repo (dag/derivations/10_snf_retirement/source_file_receipts.md). Each proof obligation that a source contract declares and no node states is registered as one OWED node in OWE-7000 to OWE-7608, off the main line. Registering it establishes nothing: it is an obligation to state the claim in Lean or Rust and register it, or to record why the graph does not need it.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "defines_admissions": [
+        "snf_retirement_intake_2026_11_17"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/PLAN.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10000",
+      "code": "SNF-M9-RESIDUAL-ZERO",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Zero repair residual of an exact coboundary",
+      "statement": "On an oriented arrow, the repair residual of a coboundary against its own potential is zero. The residual of a cochain against a potential is the cochain value minus (the potential at the target minus the potential at the source), and that residual is zero when the cochain is the coboundary of the same potential. This is residual_zero_of_exact in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. exact_repair_vanishes in the external source is this same residual cancellation and is not given a second node. Repair composition, repair identity, and d1 preservation are DER-10007.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "residual_zero_of_exact"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10001",
+      "code": "SNF-M9-CIRCULATION-COBOUNDARY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Circulation of a 3-cycle coboundary is zero",
+      "statement": "On the oriented 3-cycle with vertices a, b, and c, the circulation of any integer coboundary is zero: (the potential at b minus the potential at a) plus (the potential at c minus the potential at b) plus (the potential at a minus the potential at c) is zero. This is circulation_of_coboundary in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. circulation_coboundary_zero in the external source is this same 3-cycle cancellation. Circulation invariance under repairs and the nonzero-circulation repair obstruction stay on OWE-3387.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "circulation_of_coboundary"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10002",
+      "code": "SNF-M9-NONZERO-CIRCULATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Nonzero circulation admits no potential",
+      "statement": "If the circulation of an integer arrow cochain on that 3-cycle is nonzero, no vertex potential makes the repair residual zero on every arrow. This is nonzero_circulation_rules_out_potential in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The repair-invariance form of the obstruction is DER-10008; together they discharge OWE-3387.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "nonzero_circulation_rules_out_potential"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10003",
+      "code": "SNF-M9-DECLARED-FACE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Declared-face boundary composition is zero",
+      "statement": "Where a face is three oriented arrows whose endpoints match head to tail, d1 composed with d0 is zero. This is d1_d0_of_declared_face in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The filled-triangle form and the repair composition, identity, and d1 preservation laws are DER-10007.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "d1_d0_of_declared_face"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10004",
+      "code": "SNF-M9-GROUP-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Grouped integer sum agrees after append",
+      "statement": "Appending rows adds their grouped integer sums, and appending one row whose label is the queried group adds that amount to the group sum. These are groupSum_append and insert_agrees_with_recomputed_group_sum in lean4/SnfRetirement/BqnfSlice.lean. The two statements do not use d1 or d0. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The (SUM, COUNT) fibre separation and the empty-delete refusal are DER-10010.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "groupSum_append",
+          "insert_agrees_with_recomputed_group_sum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10005",
+      "code": "SNF-M9-FACE-NOT-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Declared-face nilpotence beside two unequal one-row group sums",
+      "statement": "The conjunction of d1_d0_of_declared_face (d1 composed with d0 is zero on a declared face) with the closed fact that the one-row lists (North, 0) and (North, 1) have different group sums. The theorem does not relate the two conjuncts: d1 does not take rows as input, so it records only that face nilpotence carries no information about a grouped sum. This is d1_d0_does_not_determine_group_sum in lean4/SnfRetirement/BqnfSlice.lean, a faithful port of the source statement. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "d1_d0_does_not_determine_group_sum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10006",
+      "code": "SNF-M9-ZERO-DEFECT-ROUTE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "No-defect return route is Preserve",
+      "statement": "With the defect flag off, the return route is Preserve for every circulation and every extension flag: route_transition false circ hasExtension = Preserve. This is zero_defect_preserves in lean4/SnfRetirement/ExternalBqnf.lean, stated for all arguments (the source states only the closed instance route_transition false 0 false). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. The balanced defect is DER-10011 and the obstruction routes are DER-10012.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "lean_module": "SnfRetirement.ExternalBqnf",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+        "lean_theorems": [
+          "zero_defect_preserves"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10007",
+      "code": "SNF-M9-REPAIR-ACTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Potential repairs compose, have an identity and preserve d1",
+      "statement": "On a filled triangle (v0, v1, v2) with the alternating boundary d1 g = g(v1,v2) - g(v0,v2) + g(v0,v1), d1 composed with d0 is zero. The repair residual of a cochain against a potential (the source repair_op) composes additively: repairing by beta and then by alpha is repairing by alpha + beta. The zero potential is the identity repair, and every repair leaves d1 unchanged. These are d1t_d0_cancellation, repair_composition, repair_identity and repair_preserves_d1t in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4546.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "lean_module": "SnfRetirement.ExternalBqnf",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+        "lean_theorems": [
+          "d1t_d0_cancellation",
+          "repair_composition",
+          "repair_identity",
+          "repair_preserves_d1t"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10008",
+      "code": "SNF-M9-CIRCULATION-INVARIANT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Circulation is invariant under every potential repair",
+      "statement": "On the oriented 3-cycle, the circulation of the repair residual of any cochain against any potential equals the circulation of the cochain. With DER-10002 (no potential repairs a cochain of nonzero circulation) this is the source pair circulation_invariant_under_repairs and non_exact_circulation_unrepairable. This is circulation_invariant_under_repairs in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together with DER-10002 it discharges OWE-3387.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "lean_module": "SnfRetirement.ExternalBqnf",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+        "lean_theorems": [
+          "circulation_invariant_under_repairs"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10009",
+      "code": "SNF-M9-SCALAR-MEAN",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "The scalar mean is not a sufficient report under insertion",
+      "statement": "The histories {1, 5} and {2, 3, 4} both have mean 3. After inserting 9 their means are 15/3 and 18/4, which are not equal as ratios. So no update rule that reads only the old mean 3 and the inserted value 9 returns a ratio equal to both. These are histories_share_mean_three, updated_means_distinct and report_insufficiency_scalar_mean in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3389.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "lean_module": "SnfRetirement.ExternalBqnf",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+        "lean_theorems": [
+          "histories_share_mean_three",
+          "updated_means_distinct",
+          "report_insufficiency_scalar_mean"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10010",
+      "code": "SNF-M9-SUM-COUNT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "The (SUM, COUNT) report separates the histories and updates soundly",
+      "statement": "The (SUM, COUNT) report of a list of integers is its sum and its length. The reports of {1, 5} and {2, 3, 4} differ. For every history, inserting a value on the report equals the report of the extended history, replacing one value equals the report of the edited history, and deleting one value from a nonempty history equals the report of the remaining history. Deleting from the empty report is refused. These are listSum_append, extended_representation_separates_fibers, extended_insert_sound, extended_update_sound, extended_delete_sound and empty_sum_count_delete_is_refused in lean4/SnfRetirement/ExternalBqnf.lean, stated for all histories (the source states closed instances). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3388.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "lean_module": "SnfRetirement.ExternalBqnf",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+        "lean_theorems": [
+          "listSum_append",
+          "extended_representation_separates_fibers",
+          "extended_insert_sound",
+          "extended_update_sound",
+          "extended_delete_sound",
+          "empty_sum_count_delete_is_refused"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10011",
+      "code": "SNF-M9-BALANCED-DEFECT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Zero circulation does not mean the zero potential repairs",
+      "statement": "A defect with zero circulation is routed to the unresolved residual, whatever the extension flag. The balanced defect (1 on a to b, -1 on b to c, 0 elsewhere) has zero circulation, the zero potential leaves residual 1 on a to b, and the potential 0, 1, 0 on a, b, c makes the residual zero on the three cycle arrows. These are exact_zero_circulation_is_not_the_zero_potential, balanced_defect_has_zero_circulation, zero_potential_does_not_cancel_balanced_defect and balanced_defect_is_exact in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4547.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "lean_module": "SnfRetirement.ExternalBqnf",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+        "lean_theorems": [
+          "exact_zero_circulation_is_not_the_zero_potential",
+          "balanced_defect_has_zero_circulation",
+          "zero_potential_does_not_cancel_balanced_defect",
+          "balanced_defect_is_exact"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10012",
+      "code": "SNF-M9-OBSTRUCTION-ROUTES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "A nonzero obstruction routes to the extension or keeps its remainder",
+      "statement": "With the defect flag on and a nonzero circulation, the return route is the extended regime when an extension is available and otherwise the retained remainder carrying that circulation. These are obstruction_routes_to_extension and unextended_obstruction_retains_remainder in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4548.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "lean_module": "SnfRetirement.ExternalBqnf",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+        "lean_theorems": [
+          "obstruction_routes_to_extension",
+          "unextended_obstruction_retains_remainder"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_slice.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10050",
+      "code": "SNF-M10-RUST-EXACTNESS",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Finite cochain checker refuses nonzero circulation",
+      "statement": "On each shared fixture the finite checker in code/rust/checks/checks_g03/src/bqnf_exactness.rs returns either a potential that an independent arrow check accepts, or a closed sequence of oriented arrow indices whose independent signed sum equals the reported nonzero circulation. A nonzero circulation is not accepted as exact. The fixtures are a zero defect, a nonzero exact defect, an unfilled cycle with weights 1, 1, 1, a filled triangle with weights 1, 0, 0, and a disconnected exact graph. The disconnected fixture keeps an independent additive constant on the second component. Targeted rows also cover two parallel arrows, two antiparallel arrows, a one-arrow loop, and a witness whose arrow index or endpoint is outside the graph. Overflow is a refusal, not a wrapped value. The checker does not read faces. It cites nonzero_circulation_rules_out_potential in SnfRetirement.BqnfSlice, recorded as DER-10002, which this node derives from. The source file code/rust/src/lib.rs at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 eb040fbeb40ebbb1f8caaf7ae1965dadaacc1cd9f3a80acf1d612d3594fe0f16. The source file code/rust/tests/bqnf_checker.rs at that commit has sha256 852b8352ee5ce76680213da64d90d85a2fe3d878f2fbf4ac594dc548bad0fdf6. There is no Lean module for this node. Finite checks do not replace the Lean statements on DER-10000 through DER-10012.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m10.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m10_rust_python_checkers.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/bqnf_exactness.rs"
         ]
       }
     },
@@ -156462,6 +158988,648 @@
       "note": "Narratives and measured rates stay owed beside the query budget at DER-152."
     },
     {
+      "from": "OWE-7999",
+      "to": "OWE-7000",
+      "kind": "requires_admission",
+      "note": "OWE-7000 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7001",
+      "kind": "requires_admission",
+      "note": "OWE-7001 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7002",
+      "kind": "requires_admission",
+      "note": "OWE-7002 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7003",
+      "kind": "requires_admission",
+      "note": "OWE-7003 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7004",
+      "kind": "requires_admission",
+      "note": "OWE-7004 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7005",
+      "kind": "requires_admission",
+      "note": "OWE-7005 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7006",
+      "kind": "requires_admission",
+      "note": "OWE-7006 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7007",
+      "kind": "requires_admission",
+      "note": "OWE-7007 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7008",
+      "kind": "requires_admission",
+      "note": "OWE-7008 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7009",
+      "kind": "requires_admission",
+      "note": "OWE-7009 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7010",
+      "kind": "requires_admission",
+      "note": "OWE-7010 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7050",
+      "kind": "requires_admission",
+      "note": "OWE-7050 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7100",
+      "kind": "requires_admission",
+      "note": "OWE-7100 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7101",
+      "kind": "requires_admission",
+      "note": "OWE-7101 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7102",
+      "kind": "requires_admission",
+      "note": "OWE-7102 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7103",
+      "kind": "requires_admission",
+      "note": "OWE-7103 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7104",
+      "kind": "requires_admission",
+      "note": "OWE-7104 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7105",
+      "kind": "requires_admission",
+      "note": "OWE-7105 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7106",
+      "kind": "requires_admission",
+      "note": "OWE-7106 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7107",
+      "kind": "requires_admission",
+      "note": "OWE-7107 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7108",
+      "kind": "requires_admission",
+      "note": "OWE-7108 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7109",
+      "kind": "requires_admission",
+      "note": "OWE-7109 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7110",
+      "kind": "requires_admission",
+      "note": "OWE-7110 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7111",
+      "kind": "requires_admission",
+      "note": "OWE-7111 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7112",
+      "kind": "requires_admission",
+      "note": "OWE-7112 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7113",
+      "kind": "requires_admission",
+      "note": "OWE-7113 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7114",
+      "kind": "requires_admission",
+      "note": "OWE-7114 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7115",
+      "kind": "requires_admission",
+      "note": "OWE-7115 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7116",
+      "kind": "requires_admission",
+      "note": "OWE-7116 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7117",
+      "kind": "requires_admission",
+      "note": "OWE-7117 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7118",
+      "kind": "requires_admission",
+      "note": "OWE-7118 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7119",
+      "kind": "requires_admission",
+      "note": "OWE-7119 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7120",
+      "kind": "requires_admission",
+      "note": "OWE-7120 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7121",
+      "kind": "requires_admission",
+      "note": "OWE-7121 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7122",
+      "kind": "requires_admission",
+      "note": "OWE-7122 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7300",
+      "kind": "requires_admission",
+      "note": "OWE-7300 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7301",
+      "kind": "requires_admission",
+      "note": "OWE-7301 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7302",
+      "kind": "requires_admission",
+      "note": "OWE-7302 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7303",
+      "kind": "requires_admission",
+      "note": "OWE-7303 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7304",
+      "kind": "requires_admission",
+      "note": "OWE-7304 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7305",
+      "kind": "requires_admission",
+      "note": "OWE-7305 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7306",
+      "kind": "requires_admission",
+      "note": "OWE-7306 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7307",
+      "kind": "requires_admission",
+      "note": "OWE-7307 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7308",
+      "kind": "requires_admission",
+      "note": "OWE-7308 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7309",
+      "kind": "requires_admission",
+      "note": "OWE-7309 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7310",
+      "kind": "requires_admission",
+      "note": "OWE-7310 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7311",
+      "kind": "requires_admission",
+      "note": "OWE-7311 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7312",
+      "kind": "requires_admission",
+      "note": "OWE-7312 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7313",
+      "kind": "requires_admission",
+      "note": "OWE-7313 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7314",
+      "kind": "requires_admission",
+      "note": "OWE-7314 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7315",
+      "kind": "requires_admission",
+      "note": "OWE-7315 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7316",
+      "kind": "requires_admission",
+      "note": "OWE-7316 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7317",
+      "kind": "requires_admission",
+      "note": "OWE-7317 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7318",
+      "kind": "requires_admission",
+      "note": "OWE-7318 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7319",
+      "kind": "requires_admission",
+      "note": "OWE-7319 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7320",
+      "kind": "requires_admission",
+      "note": "OWE-7320 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7321",
+      "kind": "requires_admission",
+      "note": "OWE-7321 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7322",
+      "kind": "requires_admission",
+      "note": "OWE-7322 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7323",
+      "kind": "requires_admission",
+      "note": "OWE-7323 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7324",
+      "kind": "requires_admission",
+      "note": "OWE-7324 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7325",
+      "kind": "requires_admission",
+      "note": "OWE-7325 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7326",
+      "kind": "requires_admission",
+      "note": "OWE-7326 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7600",
+      "kind": "requires_admission",
+      "note": "OWE-7600 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7601",
+      "kind": "requires_admission",
+      "note": "OWE-7601 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7602",
+      "kind": "requires_admission",
+      "note": "OWE-7602 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7603",
+      "kind": "requires_admission",
+      "note": "OWE-7603 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7604",
+      "kind": "requires_admission",
+      "note": "OWE-7604 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7605",
+      "kind": "requires_admission",
+      "note": "OWE-7605 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7606",
+      "kind": "requires_admission",
+      "note": "OWE-7606 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7607",
+      "kind": "requires_admission",
+      "note": "OWE-7607 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-7999",
+      "to": "OWE-7608",
+      "kind": "requires_admission",
+      "note": "OWE-7608 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10000",
+      "kind": "requires_admission",
+      "note": "DER-10000 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10001",
+      "kind": "requires_admission",
+      "note": "DER-10001 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10002",
+      "kind": "requires_admission",
+      "note": "DER-10002 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10003",
+      "kind": "requires_admission",
+      "note": "DER-10003 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10004",
+      "kind": "requires_admission",
+      "note": "DER-10004 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10005",
+      "kind": "requires_admission",
+      "note": "DER-10005 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10006",
+      "kind": "requires_admission",
+      "note": "DER-10006 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10050",
+      "kind": "requires_admission",
+      "note": "DER-10050 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10007",
+      "kind": "requires_admission",
+      "note": "DER-10007 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "DER-10007",
+      "to": "OWE-4546",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10008",
+      "kind": "requires_admission",
+      "note": "DER-10008 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "DER-10008",
+      "to": "OWE-3387",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10009",
+      "kind": "requires_admission",
+      "note": "DER-10009 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "DER-10009",
+      "to": "OWE-3389",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10010",
+      "kind": "requires_admission",
+      "note": "DER-10010 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "DER-10010",
+      "to": "OWE-3388",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10011",
+      "kind": "requires_admission",
+      "note": "DER-10011 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "DER-10011",
+      "to": "OWE-4547",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10012",
+      "kind": "requires_admission",
+      "note": "DER-10012 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "DER-10012",
+      "to": "OWE-4548",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-10002",
+      "to": "OWE-3387",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation, together with DER-10008."
+    },
+    {
+      "from": "DER-10002",
+      "to": "DER-10050",
+      "kind": "derives",
+      "note": "The finite checker refuses the obstruction stated by DER-10002."
+    },
+    {
+      "from": "DER-10000",
+      "to": "DER-10007",
+      "kind": "derives",
+      "note": "The repair laws use the residual of DER-10000."
+    },
+    {
+      "from": "DER-10001",
+      "to": "DER-10008",
+      "kind": "derives",
+      "note": "Repair invariance is the coboundary cancellation of DER-10001 applied to the residual."
+    },
+    {
+      "from": "DER-10001",
+      "to": "DER-10011",
+      "kind": "derives",
+      "note": "The balanced defect has zero circulation without being a coboundary of the zero potential."
+    },
+    {
+      "from": "DER-10006",
+      "to": "DER-10012",
+      "kind": "derives",
+      "note": "Both read the same route_transition; DER-10012 covers the defect branches."
+    },
+    {
+      "from": "DER-10003",
+      "to": "OWE-7302",
+      "kind": "motivates_bridge",
+      "note": "DER-10003 states the declared-face case cited by mssn.bqnf.nilpotence."
+    },
+    {
+      "from": "DER-91",
+      "to": "OWE-7300",
+      "kind": "motivates_bridge",
+      "note": "DER-91 states list-cell boundary-of-boundary cancellation in core Lean."
+    },
+    {
+      "from": "DER-91",
+      "to": "OWE-7309",
+      "kind": "motivates_bridge",
+      "note": "DER-91 states list-cell boundary-of-boundary cancellation in core Lean."
+    },
+    {
+      "from": "DER-01",
+      "to": "OWE-7109",
+      "kind": "motivates_bridge",
+      "note": "DER-01 states that pairwise soundness is equivalent to irreflexivity."
+    },
+    {
+      "from": "OWE-4378",
+      "to": "OWE-7006",
+      "kind": "motivates_bridge",
+      "note": "OWE-4378 records the source Lean theorem bcnf_implies_3nf that this contract cites."
+    },
+    {
+      "from": "DER-250",
+      "to": "OWE-7100",
+      "kind": "motivates_bridge",
+      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+    },
+    {
+      "from": "DER-250",
+      "to": "OWE-7101",
+      "kind": "motivates_bridge",
+      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+    },
+    {
+      "from": "DER-250",
+      "to": "OWE-7102",
+      "kind": "motivates_bridge",
+      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+    },
+    {
+      "from": "DER-250",
+      "to": "OWE-7103",
+      "kind": "motivates_bridge",
+      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+    },
+    {
+      "from": "DER-250",
+      "to": "OWE-7115",
+      "kind": "motivates_bridge",
+      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+    },
+    {
       "from": "OWE-01",
       "to": "DER-10535",
       "kind": "requires_admission",
@@ -157037,15 +160205,16 @@
     "accountability_operational_binding_admission": "OWE-121",
     "f3_mean_value_witness_admission": "OWE-204",
     "f4_real_gibbs_weight_admission": "OWE-205",
-    "recovered_claim_intake_2026_11_16": "OWE-3000"
+    "recovered_claim_intake_2026_11_16": "OWE-3000",
+    "snf_retirement_intake_2026_11_17": "OWE-7999"
   },
   "buckets": {
     "DERIVED": {
-      "count": 711,
+      "count": 725,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2539,
+      "count": 2611,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -157054,9 +160223,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 711 derived results (checked by 13697 constructive Lean 4.33.0 theorems across 535 modules with 100% theorem coverage and Rust check programs), 2539 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2526 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3260-node derivation DAG is explicitly typed as DERIVED (711), OWED (2539), or IMAGINED (10), all 13697 theorems across 535 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 725 derived results (checked by 13725 constructive Lean 4.33.0 theorems across 537 modules with 100% theorem coverage and Rust check programs), 2611 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2592 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3346-node derivation DAG is explicitly typed as DERIVED (725), OWED (2611), or IMAGINED (10), all 13725 theorems across 537 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

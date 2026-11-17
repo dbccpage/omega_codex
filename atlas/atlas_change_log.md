@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Simplex normal forms retirement
+
+The intake receipts cover all 511 files tracked at simplex-normal-forms 17a9adf ([receipts](../dag/derivations/10_snf_retirement/source_file_receipts.md)). Added [DER-10000](atlas_claim_ledger.md#der-10000) through [DER-10012](atlas_claim_ledger.md#der-10012) in two core Lean modules, SnfRetirement.BqnfSlice and SnfRetirement.ExternalBqnf (28 theorems, axioms inside propext and Quot.sound), with the Rust twin code/rust/checks/checks_g03/src/bqnf_slice.rs; [DER-10050](atlas_claim_ledger.md#der-10050), the finite exactness checker code/rust/checks/checks_g03/src/bqnf_exactness.rs; the intake hub [OWE-7999](atlas_claim_ledger.md#owe-7999); and 71 open contract obligations OWE-7000 through OWE-7608. DER-10002 and DER-10007 through DER-10012 discharge the historical obligations OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547 and OWE-4548. After this merge the graph has 3346 nodes: 725 derived, 2611 owed and 10 imagined, with 7349 links and a Lean inventory of 537 modules and 13725 theorems.
+
 ## Report fibres, memory, and ranking
 
 [DER-10559](atlas_claim_ledger.md#der-10559) through [DER-10562](atlas_claim_ledger.md#der-10562), with [OWE-8030](atlas_claim_ledger.md#owe-8030). [Derivation](../dag/derivations/cw_migration/der_10559_report_fibers.md).

@@ -4580,6 +4580,60 @@
       "missing_integration": "Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
       "missing_e2e": "Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
       "missing_mutation": "Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs."
+    },
+    "OWE-4546": {
+      "soundness": "The historical obligation links to DER-10007 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10007 to OWE-4546.",
+      "boundaries_assumptions": "Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-3387": {
+      "soundness": "The historical obligation links to DER-10002 and DER-10008 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10002 and DER-10008 to OWE-3387.",
+      "boundaries_assumptions": "Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-3389": {
+      "soundness": "The historical obligation links to DER-10009 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10009 to OWE-3389.",
+      "boundaries_assumptions": "Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-3388": {
+      "soundness": "The historical obligation links to DER-10010 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10010 to OWE-3388.",
+      "boundaries_assumptions": "Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-4547": {
+      "soundness": "The historical obligation links to DER-10011 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10011 to OWE-4547.",
+      "boundaries_assumptions": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-4548": {
+      "soundness": "The historical obligation links to DER-10012 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10012 to OWE-4548.",
+      "boundaries_assumptions": "Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     }
   },
   "ADV2_WDP_NODES": {
@@ -22747,6 +22801,174 @@
         "Main-branch integration is pending user merge; no LGGR retirement."
       ],
       "missing_mutation_tests": []
+    },
+    "OWE-4546": {
+      "id": "OWE-4546",
+      "code": "INTAKE-4546",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-10007."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-3387": {
+      "id": "OWE-3387",
+      "code": "INTAKE-3387",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-10002 and DER-10008."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-3389": {
+      "id": "OWE-3389",
+      "code": "INTAKE-3389",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-10009."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-3388": {
+      "id": "OWE-3388",
+      "code": "INTAKE-3388",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-10010."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-4547": {
+      "id": "OWE-4547",
+      "code": "INTAKE-4547",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-10011."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-4548": {
+      "id": "OWE-4548",
+      "code": "INTAKE-4548",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "An obstruction routes to the extension, and without extension the remainder is retained …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-10012."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
     }
   }
 }
