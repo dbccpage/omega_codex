@@ -1,5 +1,10 @@
 # Atlas change log
 
+## Report fibres, memory, and ranking
+
+[DER-10559](atlas_claim_ledger.md#der-10559) through [DER-10562](atlas_claim_ledger.md#der-10562), with [OWE-8030](atlas_claim_ledger.md#owe-8030). [Derivation](../dag/derivations/cw_migration/der_10559_report_fibers.md).
+
+Added the checked-archive numerals, the shifted fibre midpoint, the joint-stop and memory numerals, and the ranking fixtures. The large searches and the named error lists stay owed. The unshifted width-31 midpoint remains at DER-219.
 ## Guarded query and latency planning
 
 [DER-10556](atlas_claim_ledger.md#der-10556) through [DER-10558](atlas_claim_ledger.md#der-10558), with [OWE-8029](atlas_claim_ledger.md#owe-8029). [Derivation](../dag/derivations/cw_migration/der_10556_guarded_query.md).

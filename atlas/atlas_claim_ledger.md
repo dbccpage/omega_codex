@@ -40365,3 +40365,56 @@ Plan actions 0 then 1 from state 0 spend 1 + 2 = 3 and stop at state 2 under bud
 The process CPU clock, named refusal enumerations, the 65536-row partition search, the 262440-row guarded replay beyond the product 262440, the optimal query search beyond the recorded ticks, and the intervention search that returns initial error 7 are not finite Bool or Int identities in CognitiveWarfare.GuardedQuery. They stay owed. Prefix numerals are DER-10556. Query numerals are DER-10557. Planner and latency numerals are DER-10558. The query budget stays at DER-152.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+<a id="der-10559"></a>
+
+## DER-10559 · Checked-archive append and recall numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Equal labels with equal values keep the ordered concatenation of length 5 on labels 0, 1, and 2. Conflicting values 1 and 2 on label 0 are rejected in either side and across the join. Recall of label 0 at value 1 succeeds, and recall of 0 at 2, of 1 at 1, of a missing label, and of the empty archive fails. Across lengths 0, 1, and 2 and each code below 4 to that length, the conflict scan agrees with pairwise compatibility and recall agrees with the specification. The band size is 1 + 4 + 16 = 21. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.ReportFibers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10560"></a>
+
+## DER-10560 · Shifted fibre midpoint and small fibre width
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+With base equal to the negation of 2^150, the values base plus 112 and base plus 143 differ by 31 and sum to 2 times base plus 255. On rows (0, 1), (0, 4), and (1, 8), the width is 3 and the twice-midpoints are 5 and 16. The empty row list has width 0 and no midpoint. A witness that pairs different labels fails the same-label test, and 4 minus 1 equals 3, which is not 4. Across counts 0 through 4 and each base-6 code, the fibre radius equals the same-label gap. The band size is 1 + 6 + 36 + 216 + 1296 = 1555. These are finite identities in CognitiveWarfare.ReportFibers. The unshifted width-31 midpoint stays at DER-219.
+
+- Lean: `CognitiveWarfare.ReportFibers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10561"></a>
+
+## DER-10561 · Joint stop, memory contract, and distinguishing words
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For each width and height from 1 through 6, the first width times height mixed-radix pairs do not stop, and the next pair repeats the first pair. The rectangle count is 6 * 6 = 36. The list with pairs (0, 0, false), (0, 0, false), (0, 0, true) stops as a repeat of the first pair, and a refusal reading of that list does not match the scan. A repeat whose first index is not strictly earlier fails. The empty list is clear. The pair that leaves the carrier 0, 1 is outside at the later tick. On the left carrier 0, the tied pair is a refusal, not a repeat. The reversed encode 0, 2, 1, 3 with reports false, false, true, true matches both the identity memory and the reversed memory. The first-bit encode 0, 0, 1, 1 with memory rows 0, 1 and 0, 1 mismatches at the second state. A short list fails the shape test, and the empty list passes. Across the 4^5 = 1024 two-state tables, the contract agrees with the four-step prefix. The later action separates states 0 and 1 on reports 0, 0, 0, 1, and the earlier action does not. The other update needs the word 1 then 0. Reports 0, 1 with no update separate on the empty word. Reports 0, 0 with the swap update stay unseparated. A row that leaves the state set is invalid, and a one-state row whose entry is 1 is invalid. Reports 0, 0, 1 with update 1, 2, 2 collide, and the empty domain does not. The search sizes 8 * 27 * 27 = 5832, 4^5 * 32 = 32768, 2^9 = 512, and 3^4 = 81 are recorded numerals. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.ReportFibers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10562"></a>
+
+## DER-10562 · Ranking, hold sync, and grounded order
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On the six states, the longest-path ranks are 0, 0, 1, 2, 3, 0. The pairs 0 to 1, 1 to 2, and 2 to 0 are present, and the opposite edges are absent. Trace 0, 1, 0 collides at the first and third positions, and position 100 is absent. For each count from 1 through 8 and each hold from 0 through 6, one fewer than count windows stay open and the next window refuses. The band size is 8 * 7 = 56. The window 2, 1, 2 with hold 2 refuses at the first attempt, with an increase and without stability. The windows 1 and then 2, 2 stay open. An empty window is invalid. Hold 0 on 1, 1 is invalid. Report 3 is unknown. Mixed steps with one budget and two free admissions stay open, the same steps with one free admission stop for a budget reason, a zero budget stops at the first step, and a large budget stays open. Across counts, budgets, and free counts below 6, the capped prefix stays open and the next step stops at the cap. The band size is 216. Across counts 1 through 8 and initial budgets 0 through 8, the charged prefix stays open and the next charged step is a joint refusal. The band size is 8 * 9 = 72. A charged step from budget 0 stops for a budget reason. Report 2 lies outside a local order of size 2. The grounded rows on reports 0, 1, 0 are irreflexive, the two rows for report 0 agree, and the relation is transitive on 0, 1, 2. Report 1 ranks above 0, and report 0 does not rank above 1. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.ReportFibers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8030"></a>
+
+## OWE-8030 · Large searches and named error lists stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Archive lengths 3 through 5, the five-tick scan of size 32768, the three-state word search of size 5832, the 512-mask shared graph, rank traces beyond the six-state fixture, overflow at the largest machine word, fibres other than the one shifted fixture, and named error enumerations are not finite Bool or Int identities in CognitiveWarfare.ReportFibers. They stay owed. Archive numerals are DER-10559. Fibre numerals are DER-10560. Stop, memory, and word numerals are DER-10561. Ranking numerals are DER-10562. The unshifted width-31 midpoint stays at DER-219. Report-only acceptance stays at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

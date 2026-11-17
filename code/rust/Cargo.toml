@@ -151,3 +151,8 @@ path = "tests/cw_cochain_boundary.rs"
 [[test]]
 name = "cw_guarded_query"
 path = "tests/cw_guarded_query.rs"
+
+[[test]]
+name = "cw_report_fibers"
+path = "tests/cw_report_fibers.rs"
+
