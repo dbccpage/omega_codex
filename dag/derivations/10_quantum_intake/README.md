@@ -34,3 +34,8 @@ family of Theorem 7.
   simulate (attack plan M1 to M5, known results recovered from the booked half steps): the
   Clifford group and its symplectic presentation, Gottesman–Knill weights, the eighth-turn
   boundary, and qutrit Wigner fixtures. Lean modules in `lean4/CheapPhases/`.
+- `schrodinger_from_terms.md`: how far the finite chain gets toward the Schrödinger
+  equation (2026-11-17): each step from presentation to dynamics with its node and status,
+  the four obstructions mapped to nodes and owed items, a finite example of a functional,
+  and a scratch census on Z/p (p = 3, 5, 7) where mass keeping forces a quadratic step
+  cost. Registers no node; names the next obligation.
