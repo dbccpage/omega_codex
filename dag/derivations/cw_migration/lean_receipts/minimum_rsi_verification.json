@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+  "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "program_result_and_cost": [
+      "propext"
+    ],
+    "all_programs_same_output": [
+      "propext"
+    ],
+    "successor_removes_one_tap": [
+      "propext"
+    ],
+    "strict_step_cost": [
+      "propext"
+    ],
+    "delete_card_fixed": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

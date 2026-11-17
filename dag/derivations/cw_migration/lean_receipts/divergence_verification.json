@@ -1,0 +1,62 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/Divergence.lean",
+  "source_sha256": "e2ecc72ebc945b9111c206d15749ccadbefaa30ad75aa9c08283a73e5086b8fc",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "zero_residual_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collision_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_mono": [
+      "propext"
+    ],
+    "theta_mono": [
+      "propext"
+    ],
+    "drift": [
+      "propext"
+    ],
+    "challenger_gap": [
+      "propext"
+    ],
+    "gap_by_prefix": [
+      "propext"
+    ],
+    "no_drift_no_gap": [
+      "propext"
+    ],
+    "gap_nonneg": [
+      "propext"
+    ],
+    "local_green": [
+      "propext"
+    ],
+    "global_red": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kstep_mono": [
+      "propext"
+    ],
+    "kstep_le": [
+      "propext"
+    ],
+    "room_stalls": [],
+    "room_tips": [],
+    "falsification_gap": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

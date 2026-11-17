@@ -1,0 +1,128 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
+  "source_sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 43,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "feasible_iff_plan": [],
+    "successor_in_child": [],
+    "forbidden_in_belief": [],
+    "max_child_cost_fits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_refusal_all_budgets": [],
+    "stable_winning_complement_closed": [],
+    "ranked_belief_feasible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_label_bounds_feasible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ranked_cost_label_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deterministic_support_membership": [
+      "propext"
+    ],
+    "feasible_under_support_restriction": [],
+    "closed_refusal_under_support_expansion": [],
+    "abstract_child_covers_successor": [],
+    "abstraction_transfers_feasibility": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abstraction_value_allowance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_quotient_child": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_quotient_permission": [],
+    "exact_quotient_feasibility": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_quotient_refines_split": [],
+    "stable_partition_realizes_quotient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intervention_refinement_round_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_quotient_refines_every_round": [],
+    "value_difference_excludes_exact_merge": [],
+    "outcome_difference_excludes_exact_merge": [],
+    "first_split_has_outcome": [],
+    "round_outcome_excludes_exact_merge": [],
+    "intervention_window_iff_deadline": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intervention_prefix_cost_le_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intervention_prefix_preserves_margin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "action_enclosure_safe_before_reset": [],
+    "updated_error_monotone": [],
+    "enclosed_plan_monotone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "enclosure_feasible_iff_plan": [],
+    "lt_trim_error_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lt_action_error_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lt_max_error_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lt_error_limit_iff_feasible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maximum_integral_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "enclosure_feasible_mono_time": [],
+    "first_deadline_iff_adjacent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deadline_ceiling_refuses": [],
+    "bisect_deadline_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "earliest_enclosed_plan": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

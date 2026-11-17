@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3355);
-    assert_eq!(summary["perfected_count"], 659);
+    assert_eq!(summary["total_nodes"], 3399);
+    assert_eq!(summary["perfected_count"], 665);
     assert_eq!(summary["conditionally_perfected_count"], 8);
-    assert_eq!(summary["non_perfected_count"], 2688);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 733, "OWED": 2612, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 13787);
-    assert_eq!(summary["lean_formalized_total_modules"], 540);
-    assert_eq!(summary["unique_rust_checks"], 465);
+    assert_eq!(summary["non_perfected_count"], 2726);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 760, "OWED": 2629, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 14229);
+    assert_eq!(summary["lean_formalized_total_modules"], 563);
+    assert_eq!(summary["unique_rust_checks"], 466);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 238);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 92);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 143);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
     assert_eq!(summary["rust_files_present"], 1143);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 279);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 304);
 }
 
 #[test]
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 659);
+    assert_eq!(perfected.len(), 665);
     assert_eq!(cond_perfected.len(), 8);
-    assert_eq!(non_perfected.len(), 2688);
+    assert_eq!(non_perfected.len(), 2726);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -127,6 +127,8 @@ fn non_perfected_derived_baseline() {
     // DER-10050 is a Rust-only exactness checker (bqnf_exactness.rs) with no Lean module of its own.
     // DER-10051 through DER-10055 are the modules of the normal_forms Rust port, checked against
     // pinned Python outputs, with no Lean module.
+    // DER-10575 through DER-10579 and DER-10587 through DER-10602 are cognitive-warfare source
+    // Lean modules with receipts and no Rust check under code/rust.
     assert_eq!(
         derived_non_perfected,
         ["DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24", "DER-219",
@@ -137,7 +139,10 @@ fn non_perfected_derived_baseline() {
             "DER-9334", "DER-9335", "DER-9336", "DER-9337", "DER-9338", "DER-9339", "DER-9340", "DER-9341",
             "DER-9342", "DER-9343", "DER-9344", "DER-9345", "DER-9347", "DER-9348", "DER-9350", "DER-9351",
             "DER-9352", "DER-9356", "DER-10050", "DER-10051", "DER-10052", "DER-10053",
-            "DER-10054", "DER-10055"]
+            "DER-10054", "DER-10055", "DER-10575", "DER-10576", "DER-10577", "DER-10578", "DER-10579",
+            "DER-10587", "DER-10588", "DER-10589", "DER-10590", "DER-10591", "DER-10592", "DER-10593",
+            "DER-10594", "DER-10595", "DER-10596", "DER-10597", "DER-10598", "DER-10599", "DER-10600",
+            "DER-10601", "DER-10602"]
     );
 }
 

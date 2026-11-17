@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Cognitive warfare M16 to M35
+
+[DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
+
+Added the synthetic trial nodes, one node for each of M17 to M35, and one node for each further registered Lean module of the source tree. Milestones with no Lean receipt and no Rust check under code/rust stay owed. The five core-Rat Lean files, the Rust port of the three replays, and the Institution module stay owed.
+
 ## Normal forms Rust port
 
 Added [DER-10051](atlas_claim_ledger.md#der-10051) through [DER-10055](atlas_claim_ledger.md#der-10055), one node for each module of the crate code/rust/checks/normal_forms: contracts, cochain, domain, composition and IR. The crate ports the simplex-normal-forms Python package at 17a9adf. Its 170 tests replay the Python test cases against outputs pinned from the Python, so each node is `RUST_VERIFIED` with no Lean module, and what is checked is agreement with those outputs, not the contract statements. The nodes take the Lean-core host admission from OWE-01 and sit on band B-GEO next to DER-10050, which derives the cochain node. Each node links by `motivates_bridge` to up to five source obligations whose contracts its module evaluates; none of them is discharged. The contracts are read from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose manifest hashes were checked. The module map, the parts left out and the behaviour differences are in [m13](../dag/derivations/10_snf_retirement/m13_rust_port.md).

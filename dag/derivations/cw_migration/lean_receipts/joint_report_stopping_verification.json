@@ -1,0 +1,49 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/JointReportStopping.lean",
+  "source_sha256": "7c2781a85d019315fc44531488d5973464ada4f596581057fb341927411ea284",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 8,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "carrier_forces_repeat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_carrier_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_reports_repeat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "earliest_trigger_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_stopping_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_continuation_past_joint_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_stopping_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_stopping_bound_attained": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

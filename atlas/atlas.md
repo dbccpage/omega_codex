@@ -78,6 +78,10 @@ The prefix-budget numerals, the query-gap and correction-window ticks, and the p
 
 The checked-archive numerals, the shifted fibre midpoint, the joint-stop and memory numerals, and the ranking fixtures are recorded on a side branch. Checked statements are DER-10559 through DER-10562 in `CognitiveWarfare.ReportFibers`, with host admission from OWE-01. The unshifted width-31 midpoint stays at DER-219. Report-only acceptance stays at DER-153. The query budget stays at DER-152. OWE-8030 keeps the large searches and the named error lists unformalized. The note is [der_10559_report_fibers.md](../dag/derivations/cw_migration/der_10559_report_fibers.md).
 
+## Cognitive warfare M16 to M35
+
+The synthetic trials are DER-10563 through DER-10567 in `CognitiveWarfare.SyntheticTrials`, with OWE-8031 for the parts not checked. M17 to M35 are DER-10568 through DER-10586, one node each. Source Lean modules that no milestone node carries are DER-10587 through DER-10602. Each node has host admission from OWE-01. Milestones with no Lean receipt and no Rust check under code/rust stay owed. OWE-8032 keeps the five core-Rat Lean files, OWE-8033 the Rust port of the three replays, and OWE-8034 the Institution module. The note is [der_10568_bulk_registration.md](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.
