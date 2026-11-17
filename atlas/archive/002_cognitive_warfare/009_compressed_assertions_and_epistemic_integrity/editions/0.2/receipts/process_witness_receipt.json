@@ -1,0 +1,51 @@
+{
+  "negative": [
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "self_report_called_lie"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "mismatched_hash_called_bug"
+    },
+    {
+      "authority": "rejected",
+      "class": "strategic_deception",
+      "id": "mandate_on_a_lie_record"
+    }
+  ],
+  "positive": [
+    {
+      "authority": "none",
+      "class": "strategic_deception",
+      "id": "strategic"
+    },
+    {
+      "authority": "none",
+      "class": "encoding_fault",
+      "id": "encoding_fault"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "self_report_only"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "hash_mismatch"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "intent_none_on_strategic_trace"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "divergence_without_trace"
+    }
+  ]
+}

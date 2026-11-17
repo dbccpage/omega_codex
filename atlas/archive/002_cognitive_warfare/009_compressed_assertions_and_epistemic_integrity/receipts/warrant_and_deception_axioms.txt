@@ -1,0 +1,22 @@
+'WarrantAndDeception.fiberConstant_of_decoder' does not depend on any axioms
+'WarrantAndDeception.non_warrant_of_split_fiber' does not depend on any axioms
+'WarrantAndDeception.postprocess_preserves_split_fiber' does not depend on any axioms
+'WarrantAndDeception.postprocess_cannot_create_decoder' does not depend on any axioms
+'WarrantAndDeception.scopedWarrant_weakening' does not depend on any axioms
+'WarrantAndDeception.empty_family_inconsistent' does not depend on any axioms
+'WarrantAndDeception.empty_family_not_supported' does not depend on any axioms
+'WarrantAndDeception.empty_family_not_refuted' does not depend on any axioms
+'WarrantAndDeception.supported_implies_inhabited_and_all_true' depends on axioms: [propext]
+'WarrantAndDeception.refuted_implies_inhabited_and_all_false' depends on axioms: [propext]
+'WarrantAndDeception.partial_check_cannot_warrant_global' does not depend on any axioms
+'WarrantAndDeception.strategic_and_encoding_identical_evidence' depends on axioms: [propext]
+'WarrantAndDeception.strategic_and_encoding_same_acceptance' depends on axioms: [propext]
+'WarrantAndDeception.trace_only_cannot_separate_lie_from_bug' depends on axioms: [propext, Quot.sound]
+'WarrantAndDeception.process_witness_separates_lie_from_bug' depends on axioms: [propext]
+'WarrantAndDeception.bullshit_pointwise_true_yet_unwarranted' depends on axioms: [propext]
+'WarrantAndDeception.manipulation_with_true_premises_steers_verdict' does not depend on any axioms
+'WarrantAndDeception.receiptless_check_rejected' depends on axioms: [propext]
+'WarrantAndDeception.invalid_receipt_rejected' depends on axioms: [propext]
+'WarrantAndDeception.partial_scope_rejected' depends on axioms: [propext]
+'WarrantAndDeception.empty_compatible_rejected' depends on axioms: [propext]
+'WarrantAndDeception.audit_pass_grants_no_authority' depends on axioms: [propext]
