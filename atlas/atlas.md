@@ -55,6 +55,10 @@ The atlas spine manuscript, the claim ledger, and the atlas change log are recor
 ## Code manipulation arena
 
 The code-arena solver, the audit rungs, and the call-share routing are recorded on a side branch. Checked statements are DER-10539 through DER-10541 in `CognitiveWarfare.CodeArena`, with host admission from OWE-01. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153. The query budget stays at DER-152. The fixed-bit side bound stays at DER-209. OWE-8024 keeps seat names, transcript prose, and rumor text unformalized. The note is [der_10539_code_arena.md](../dag/derivations/cw_migration/der_10539_code_arena.md).
+## Perception divergence cascades
+
+The perception-divergence thresholds, residuals, and cascade counts are recorded on a side branch. Checked statements are DER-10542 through DER-10544 in `CognitiveWarfare.PerceptionDivergence`, with host admission from OWE-01. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153. The query budget stays at DER-152. OWE-8025 keeps actor names, flight labels, and the assumption essay unformalized. The note is [der_10542_perception_divergence.md](../dag/derivations/cw_migration/der_10542_perception_divergence.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.

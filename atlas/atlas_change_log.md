@@ -1,5 +1,12 @@
 # Atlas change log
 
+## Perception divergence cascades
+
+[DER-10542](atlas_claim_ledger.md#der-10542) through [DER-10544](atlas_claim_ledger.md#der-10544), with [OWE-8025](atlas_claim_ledger.md#owe-8025). [Derivation](../dag/derivations/cw_migration/der_10542_perception_divergence.md).
+
+Added the threshold drift, the residual and collision numerals, and the threshold-count cascade. Actor names, flight labels, and the assumption essay stay owed. The fibre criterion remains at DER-117.
+
+
 ## Code manipulation arena
 
 [DER-10539](atlas_claim_ledger.md#der-10539) through [DER-10541](atlas_claim_ledger.md#der-10541), with [OWE-8024](atlas_claim_ledger.md#owe-8024). [Derivation](../dag/derivations/cw_migration/der_10539_code_arena.md).

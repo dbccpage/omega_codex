@@ -40129,3 +40129,46 @@ The mixed batch has 6 invertible systems and 4 singular systems, so 10 queries. 
 Seat names, transcript prose, rumor text, and the council JSON schema stories in the code arena are not finite Bool or Int identities in CognitiveWarfare.CodeArena. They stay owed. The routing numerals are DER-10541. The fixed-bit side bound stays at DER-209.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10542"></a>
+
+## DER-10542 · Threshold drift and identity channel
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2, and 3, the threshold is 2, 3, and 4. Each step is at least the previous threshold. A history does not lower the threshold. The top residual on signals 3, 3, 0 is 0, 0, 0, then 3 at those four records. The identity channel on levels 0 through 3 is order-preserving and does not raise a level. These are finite identities in CognitiveWarfare.PerceptionDivergence. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.PerceptionDivergence`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10543"></a>
+
+## DER-10543 · Residuals, collisions, and local mismatch
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A zero residual requires equal pooled exponents on equal reports. On signals 3, 3, 0 the threshold-1 residual is 0 and the threshold-4 residual is 3, with institutional exponent 5 and pooled exponent 2. With threshold 1 the residual is 0 on every triple of levels. For every threshold below 6 the residual is at least 0. The flight record ends at 4, and reclassifying twice at 4 agrees with once. No map from a level to an integer makes every reclassified residual zero. Every triple reports 0 after reclassification at 4. Belief exponents on the four levels differ by at most 3, the pair 0 and 3 differs by 3, and (3+1)/2 = 2. Signals (0,0,0) and (1,0,0) both report 0 with exponents 5 and 4. Declaring 3 against a record of 4 is the one mismatch among the six edge comparisons, while the empty record stays at 1. The coarsened channel sends 3 to 2 and leaves residual 1, and each of its two fibres has spread 1. Three actors at four levels are within 2^22 assignments, and twelve actors are not. The walk 4 to 5 to 6 returns when 6 points at 4. These are finite identities in CognitiveWarfare.PerceptionDivergence. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.PerceptionDivergence`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10544"></a>
+
+## DER-10544 · Threshold counts and hidden signals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Raising the public count does not lower the number of actors whose threshold is met, and that count is at most the list length. The thresholds 0, 0, 3, 3, 4 reach public count 2 and stay there. Prefixing 2 reaches 6. The list length 5 minus that stalled count 2 is 3. The stalled count differs from 5, and prefixing 0 reaches 6 on a list of length 6. Two early positive signals followed by four negative signals leave the public index at 2, keep every action at 1, and leave pooled sum minus that index equal to -4. These are finite identities in CognitiveWarfare.PerceptionDivergence. The query budget stays at DER-152.
+
+- Lean: `CognitiveWarfare.PerceptionDivergence`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8025"></a>
+
+## OWE-8025 · Actor names and flight labels stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Actor names, flight labels, and the assumption essay in the perception-divergence notes are not finite Bool or Int identities in CognitiveWarfare.PerceptionDivergence. They stay owed. The residual numerals are DER-10543. The fibre criterion stays at DER-117.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

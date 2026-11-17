@@ -1,0 +1,10 @@
+[package]
+name = "perception-divergence"
+version = "0.1.0"
+edition = "2021"
+description = "Finite residuals between pooled actor evidence and institutional belief over an actors/institutions DAG. AuthorityEffect: None."
+license = "Apache-2.0"
+publish = false
+
+# Deliberately std-only: no imported containers without a witness.
+[dependencies]

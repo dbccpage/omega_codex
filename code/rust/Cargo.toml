@@ -131,3 +131,7 @@ path = "tests/cw_atlas_spine.rs"
 [[test]]
 name = "cw_code_arena"
 path = "tests/cw_code_arena.rs"
+
+[[test]]
+name = "cw_divergence"
+path = "tests/cw_divergence.rs"

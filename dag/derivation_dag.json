@@ -5629,6 +5629,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CognitiveWarfare.PerceptionDivergence",
+      "source": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+      "receipt": "dag/derivations/cw_migration/perception_divergence_verification.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -112512,6 +112522,129 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-10542",
+      "code": "CW-M10-DRIFT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Threshold drift and identity channel",
+      "statement": "The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2, and 3, the threshold is 2, 3, and 4. Each step is at least the previous threshold. A history does not lower the threshold. The top residual on signals 3, 3, 0 is 0, 0, 0, then 3 at those four records. The identity channel on levels 0 through 3 is order-preserving and does not raise a level. These are finite identities in CognitiveWarfare.PerceptionDivergence. The fibre criterion stays at DER-117.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+        "lean_module": "CognitiveWarfare.PerceptionDivergence",
+        "receipt_json": "dag/derivations/cw_migration/perception_divergence_verification.json",
+        "lean_theorems": [
+          "step_mono",
+          "theta_mono",
+          "drift",
+          "gap_by_prefix",
+          "identity_channel"
+        ],
+        "rust_checks": ["code/rust/tests/cw_divergence.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10543",
+      "code": "CW-M10-GAP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Residuals, collisions, and local mismatch",
+      "statement": "A zero residual requires equal pooled exponents on equal reports. On signals 3, 3, 0 the threshold-1 residual is 0 and the threshold-4 residual is 3, with institutional exponent 5 and pooled exponent 2. With threshold 1 the residual is 0 on every triple of levels. For every threshold below 6 the residual is at least 0. The flight record ends at 4, and reclassifying twice at 4 agrees with once. No map from a level to an integer makes every reclassified residual zero. Every triple reports 0 after reclassification at 4. Belief exponents on the four levels differ by at most 3, the pair 0 and 3 differs by 3, and (3+1)/2 = 2. Signals (0,0,0) and (1,0,0) both report 0 with exponents 5 and 4. Declaring 3 against a record of 4 is the one mismatch among the six edge comparisons, while the empty record stays at 1. The coarsened channel sends 3 to 2 and leaves residual 1, and each of its two fibres has spread 1. Three actors at four levels are within 2^22 assignments, and twelve actors are not. The walk 4 to 5 to 6 returns when 6 points at 4. These are finite identities in CognitiveWarfare.PerceptionDivergence. Report-only acceptance stays at DER-153.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+        "lean_module": "CognitiveWarfare.PerceptionDivergence",
+        "receipt_json": "dag/derivations/cw_migration/perception_divergence_verification.json",
+        "lean_theorems": [
+          "zero_forces_constant",
+          "challenger_gap",
+          "chain_residuals",
+          "no_drift_no_gap",
+          "gap_nonneg",
+          "local_green",
+          "global_red",
+          "top_always_zero",
+          "exp_spread",
+          "exp_attained",
+          "irreducible_two",
+          "collision_pair",
+          "unjustified_one",
+          "biased_channel",
+          "enum_bounds",
+          "cycle_returns"
+        ],
+        "rust_checks": ["code/rust/tests/cw_divergence.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10544",
+      "code": "CW-M10-CASCADE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Threshold counts and hidden signals",
+      "statement": "Raising the public count does not lower the number of actors whose threshold is met, and that count is at most the list length. The thresholds 0, 0, 3, 3, 4 reach public count 2 and stay there. Prefixing 2 reaches 6. The list length 5 minus that stalled count 2 is 3. The stalled count differs from 5, and prefixing 0 reaches 6 on a list of length 6. Two early positive signals followed by four negative signals leave the public index at 2, keep every action at 1, and leave pooled sum minus that index equal to -4. These are finite identities in CognitiveWarfare.PerceptionDivergence. The query budget stays at DER-152.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+        "lean_module": "CognitiveWarfare.PerceptionDivergence",
+        "receipt_json": "dag/derivations/cw_migration/perception_divergence_verification.json",
+        "lean_theorems": [
+          "kstep_mono",
+          "kstep_le",
+          "room_stalls",
+          "room_tips",
+          "falsification_gap",
+          "tipping_one",
+          "bhw_hides"
+        ],
+        "rust_checks": ["code/rust/tests/cw_divergence.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8025",
+      "code": "CW-M10-PROSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Actor names and flight labels stay unformalized",
+      "statement": "Actor names, flight labels, and the assumption essay in the perception-divergence notes are not finite Bool or Int identities in CognitiveWarfare.PerceptionDivergence. They stay owed. The residual numerals are DER-10543. The fibre criterion stays at DER-117.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -155618,6 +155751,54 @@
       "to": "OWE-8024",
       "kind": "motivates_bridge",
       "note": "Seat names and rumor text stay owed beside the fixed-bit side bound at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10542",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the threshold drift identities."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10542",
+      "kind": "extends_to",
+      "note": "Records the threshold drift beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10543",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the residual and collision numerals."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10543",
+      "kind": "extends_to",
+      "note": "Records the residual and collision numerals beside report-only acceptance at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10544",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the threshold-count numerals."
+    },
+    {
+      "from": "DER-152",
+      "to": "DER-10544",
+      "kind": "extends_to",
+      "note": "Records the threshold-count numerals beside the query budget at DER-152."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8025",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unformalized perception-divergence prose."
+    },
+    {
+      "from": "DER-117",
+      "to": "OWE-8025",
+      "kind": "motivates_bridge",
+      "note": "Actor names and flight labels stay owed beside the fibre criterion at DER-117."
     }
   ],
   "admissions_catalog": {
@@ -155719,11 +155900,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 689,
+      "count": 692,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2532,
+      "count": 2533,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -155732,9 +155913,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 689 derived results (checked by 13446 constructive Lean 4.33.0 theorems across 528 modules with 100% theorem coverage and Rust check programs), 2532 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2519 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3231-node derivation DAG is explicitly typed as DERIVED (689), OWED (2532), or IMAGINED (10), all 13446 theorems across 528 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 692 derived results (checked by 13474 constructive Lean 4.33.0 theorems across 529 modules with 100% theorem coverage and Rust check programs), 2533 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2520 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3235-node derivation DAG is explicitly typed as DERIVED (692), OWED (2533), or IMAGINED (10), all 13474 theorems across 529 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
