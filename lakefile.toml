@@ -149,6 +149,7 @@ roots = [
   "WitnessedDifference.BellFragmentBoundary",
   "WitnessedDifference.BellFragmentGluing",
   "WitnessedDifference.TriangleNegativeMass",
+  "WitnessedDifference.TallyLadder",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
   "WitnessedDifference.ReconstructionCertificate",

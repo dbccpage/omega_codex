@@ -133,8 +133,8 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 3348,
-    "perfected_nodes": 657,
+    "total_nodes_audited": 3349,
+    "perfected_nodes": 658,
     "conditionally_perfected_nodes": 8,
     "non_perfected_nodes": 2683,
     "nodes_missing_standalone_rust_mechanization": 7,
@@ -145868,6 +145868,54 @@
       "missing_end_to_end_tests": [],
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-11100": {
+      "id": "DER-11100",
+      "code": "TALLY-LADDER",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report",
+      "current_coverage": {
+        "lean_theorems_count": 36,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_tally_ladder.rs",
+          "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
       "adversarial_review": "PENDING"
     }
   }

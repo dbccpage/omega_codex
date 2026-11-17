@@ -155,6 +155,12 @@ Added the boundary-preserving four-bit joint for each shared value, the two face
 
 Added the exact minimum negative mass for the binary triangle, its lower bound for every signed joint, attainment by the equal antipodal split, and the one-parameter description of all minimizers.
 
+## Tally ladder
+
+[DER-11100](atlas_claim_ledger.md#der-11100) · [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md).
+
+Registered `lean4/WitnessedDifference/TallyLadder.lean` (36 theorems, core only, axioms within propext and Quot.sound) and its Rust replay. Two-run tallies of the isotropic report glue exactly when p²+4pd ≤ 3d² (c ≤ √7−2), by an integer certificate on all 81 assignments and two explicit symmetric joints; three-run gluing forces c³+3c ≤ 2 (CHSH on majority votes). The three-run converse, the cap c_N < 1/√2 for every N and the limit of the ladder are not claimed. From the c-cap tournament and OpenAI referee rounds of 2026-11-17.
+
 ## Finite reconstruction certificate soundness
 
 [DER-9163](atlas_claim_ledger.md#der-9163) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).
