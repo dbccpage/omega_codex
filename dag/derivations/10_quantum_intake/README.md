@@ -39,3 +39,7 @@ family of Theorem 7.
   the four obstructions mapped to nodes and owed items, a finite example of a functional,
   and a scratch census on Z/p (p = 3, 5, 7) where mass keeping forces a quadratic step
   cost. Registers no node; names the next obligation.
+- `phase_kernels_swarm/`: the four checked swarm results of that write-up's §7 (ħ as a
+  turn fraction, mass keeping for every odd prime, the cycle period, the root order),
+  each a core-only Lean file and an integer-only Rust test file. Unregistered: they are
+  owed as DAG nodes in `lean4/` and `code/rust`, in their own change.

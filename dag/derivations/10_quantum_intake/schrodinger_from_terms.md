@@ -184,8 +184,9 @@ Four proposers, one adversary each, one refine round (12 agents). All four survi
 the attack in a narrowed form. Each has a core-only Lean file (imports only `Init`,
 axioms within propext and Quot.sound, no sorry, no native_decide) and a Rust test file
 (integers only); both were re-run by the adversary and again by the thread on
-2026-11-17. The files are **not yet in the repo**: they wait for registration as DAG
-nodes (see "Next"). Statements below are the checked ones, 500 characters or less.
+2026-11-17. The files sit in [`phase_kernels_swarm/`](phase_kernels_swarm/) next to
+this write-up, **unregistered**: no DAG node, no lake target, no cargo target yet (see
+"Next"). Statements below are the checked ones, 500 characters or less.
 
 **ħ (`HbarTurnQuantum.lean`, theorems `forced_denominator`, `least_units`, `attained`,
 `units_not_forced`, general in N, M, A; Rust 4 tests).** On Z/N take the phase
@@ -227,9 +228,12 @@ prime number of sites, i at two); the cycle is forced (period p); the fraction o
 turn per step of action is forced (1/D(N)); the size of ħ in cost units is not, it is
 a unit choice. The number of sites N is still not fixed by anything here.
 
-**Next.** Register these as DAG nodes with their Lean in `lean4/` and Rust in
-`code/rust`, after the terms rename (#288) lands, since registration touches the
-DAG schema that #288 renames.
+**Next.** Register these as DAG nodes, moving their Lean from `phase_kernels_swarm/`
+into `lean4/` and their Rust into `code/rust`, as its own change. That waited on the
+terms rename of the DAG schema (#288), which landed on main as a76e3013, so it is now
+unblocked. The next open question
+(can the step cost change from place to place, for every odd prime, not only p = 3) is
+set up as a swarm problem in `experiments/swarm3/problem_place_cost.md`.
 
 ## Appendix: the scratch check
 
