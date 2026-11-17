@@ -962,7 +962,7 @@ fn tier1_f09_transport_norm_contraction_bound() {
 fn tier1_f10_canonical_dag_is_acyclic() {
     let order = dag_order();
     assert_eq!(order.len(), 3353);
-    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3348);
+    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3353);
 }
 
 #[test]
@@ -1620,7 +1620,7 @@ fn tier4_scenario01_dag_and_tripartite_audit_census() {
     assert_eq!(admission_edges(), 3495);
     assert_eq!(dag().g("edges").items().len(), 7372);
     assert_eq!(summary("perfected_count"), Some(660));
-    assert_eq!(summary("conditionally_perfected_count"), Some(8));
+    assert_eq!(summary("conditionally_perfected_count"), Some(9));
     assert_eq!(summary("non_perfected_count"), Some(2684));
 }
 
