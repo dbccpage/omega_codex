@@ -5,8 +5,8 @@
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 48,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 49,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -20,6 +20,7 @@
       "propext",
       "Quot.sound"
     ],
+    "ext": [],
     "eqRat_refl": [],
     "eqRat_symm": [],
     "eqRat_trans": [

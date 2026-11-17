@@ -294,13 +294,129 @@ fn name_after<'a>(line: &'a str, word: &str) -> Option<&'a str> {
     (end > 0).then(|| &after[..end])
 }
 
-/// (declared name, full name) of every line-initial `theorem` in a source. Inside
-/// `namespace` blocks the full name is the namespace path joined to the name; outside any,
-/// it is `prefix` followed by the name.
-pub fn theorem_full_names(source: &str, prefix: &str) -> Vec<(String, String)> {
+/// The source with comments (`--` to end of line, nested `/- ... -/`) and string literals
+/// blanked to spaces, keeping every newline, so a line scan sees only code.
+pub fn blank_comments_and_strings(source: &str) -> String {
+    let chars: Vec<char> = source.chars().collect();
+    let mut out = String::with_capacity(source.len());
+    let mut i = 0;
+    let mut depth = 0usize;
+    let blank = |c: char| if c == '\n' || c == '\r' { c } else { ' ' };
+    while i < chars.len() {
+        let c = chars[i];
+        let next = chars.get(i + 1).copied();
+        if depth > 0 {
+            if c == '/' && next == Some('-') {
+                depth += 1;
+                out.push_str("  ");
+                i += 2;
+            } else if c == '-' && next == Some('/') {
+                depth -= 1;
+                out.push_str("  ");
+                i += 2;
+            } else {
+                out.push(blank(c));
+                i += 1;
+            }
+        } else if c == '/' && next == Some('-') {
+            depth = 1;
+            out.push_str("  ");
+            i += 2;
+        } else if c == '-' && next == Some('-') {
+            while i < chars.len() && chars[i] != '\n' && chars[i] != '\r' {
+                out.push(' ');
+                i += 1;
+            }
+        } else if c == '"' {
+            out.push(' ');
+            i += 1;
+            while i < chars.len() && chars[i] != '"' {
+                if chars[i] == '\\' && i + 1 < chars.len() {
+                    out.push(blank(chars[i]));
+                    i += 1;
+                }
+                out.push(blank(chars[i]));
+                i += 1;
+            }
+            if i < chars.len() {
+                out.push(' ');
+                i += 1;
+            }
+        } else if c == '\'' && next.is_some() && chars.get(i + 2) == Some(&'\'') && !(i > 0 && (is_word(chars[i - 1]) || chars[i - 1] == '\'')) {
+            // a character literal such as 'a'; an apostrophe after a word is part of a name
+            out.push_str("   ");
+            i += 3;
+        } else {
+            out.push(c);
+            i += 1;
+        }
+    }
+    out
+}
+
+fn is_name_char(c: char) -> bool {
+    is_word(c) || c == '.' || c == '\'' || c == '!' || c == '?'
+}
+
+/// The theorem name declared on a code line, if the line declares one: optional leading
+/// blanks, optional attributes `@[...]`, optional modifiers (`private`, `protected`,
+/// `noncomputable`, `nonrec`, `partial`), then `theorem` and the name. Names keep their
+/// apostrophes and dots.
+fn declared_theorem(line: &str) -> Option<&str> {
+    let mut rest = line.trim_start();
+    loop {
+        if let Some(r) = rest.strip_prefix("@[") {
+            let mut depth = 1usize;
+            let mut end = None;
+            for (i, c) in r.char_indices() {
+                match c {
+                    '[' => depth += 1,
+                    ']' => {
+                        depth -= 1;
+                        if depth == 0 {
+                            end = Some(i);
+                            break;
+                        }
+                    }
+                    _ => {}
+                }
+            }
+            rest = r[end? + 1..].trim_start();
+            continue;
+        }
+        let mut stripped = false;
+        for m in ["private", "protected", "noncomputable", "nonrec", "partial"] {
+            if let Some(r) = rest.strip_prefix(m) {
+                if r.starts_with(char::is_whitespace) {
+                    rest = r.trim_start();
+                    stripped = true;
+                    break;
+                }
+            }
+        }
+        if !stripped {
+            break;
+        }
+    }
+    let after = rest.strip_prefix("theorem")?;
+    if !after.starts_with(char::is_whitespace) {
+        return None;
+    }
+    let after = after.trim_start();
+    let end = after.find(|c: char| !is_name_char(c)).unwrap_or(after.len());
+    (end > 0).then(|| &after[..end])
+}
+
+/// (declared name, full name) of every theorem declaration in a source, in source order.
+/// Comments and strings are ignored. Inside `namespace` blocks (opened at the start of a
+/// line) the full name is the namespace path joined to the name; outside any, it is the
+/// name itself, as in Lean; a `_root_.` name drops the namespace. `_prefix` (the module
+/// table's namespace) is kept in the signature for callers and plays no part.
+pub fn theorem_full_names(source: &str, _prefix: &str) -> Vec<(String, String)> {
+    let code = blank_comments_and_strings(source);
     let mut ns_stack: Vec<&str> = Vec::new();
     let mut out = Vec::new();
-    for line in split_lines(source) {
+    for line in split_lines(&code) {
         if let Some(ns) = name_after(line, "namespace") {
             ns_stack.push(ns);
             continue;
@@ -311,9 +427,11 @@ pub fn theorem_full_names(source: &str, prefix: &str) -> Vec<(String, String)> {
                 continue;
             }
         }
-        if let Some(name) = name_after(line, "theorem") {
-            let full = if ns_stack.is_empty() {
-                format!("{prefix}{name}")
+        if let Some(name) = declared_theorem(line) {
+            let full = if let Some(root) = name.strip_prefix("_root_.") {
+                root.to_string()
+            } else if ns_stack.is_empty() {
+                name.to_string()
             } else {
                 format!("{}.{name}", ns_stack.join("."))
             };
@@ -394,25 +512,169 @@ fn run(root: &Path, program: &str, args: &[&str]) -> Result<(bool, String, Strin
     ))
 }
 
-/// The axiom list `#print axioms` reported for `full_name`, from the elaborator's output.
-fn axiom_report(stdout: &str, full_name: &str) -> Option<Vec<String>> {
-    let key = format!("'{full_name}' ");
-    let mut from = 0;
-    while let Some(i) = stdout[from..].find(&key) {
-        let rest = &stdout[from + i + key.len()..];
-        if rest.starts_with("does not depend on any axioms") {
-            return Some(Vec::new());
+/// A per-run marker for census output lines, from the clock, the process id and a counter.
+fn census_nonce() -> String {
+    use std::sync::atomic::{AtomicU64, Ordering};
+    static COUNTER: AtomicU64 = AtomicU64::new(0);
+    let nanos = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.as_nanos())
+        .unwrap_or(0);
+    let seed = format!("{nanos}:{}:{}", std::process::id(), COUNTER.fetch_add(1, Ordering::Relaxed));
+    format!("OMEGA-CENSUS-{}", &sha256_hex(seed.as_bytes())[..24])
+}
+
+/// The Lean program that lists every theorem constant of `module` with a declaration range,
+/// other than structure projections, with its axioms, one line each, then a count line.
+/// A theorem the source writes with `theorem` is a `T` line. A theorem constant the source
+/// does not write that way is an `A` line (auxiliary): an instance of a Prop-valued class, a
+/// structure field, a `where` lemma under a theorem, or the `ext`/`ext_iff` an `@[ext]`
+/// attribute writes. Auxiliary lines are not matched against the source, but their axioms are
+/// checked against the same policy. Private theorems are listed under their user-facing name.
+pub fn census_program(module: &str, nonce: &str) -> String {
+    format!(
+        r#"import Lean
+import {module}
+open Lean Elab Command
+
+#eval show CommandElabM Unit from do
+  let env ← getEnv
+  let some idx := env.getModuleIdx? `{module} | throwError "census: module {module} is not loaded"
+  let mut count := 0
+  for (n, ci) in env.constants.map₁.toList do
+    if env.getModuleIdxFor? n == some idx then
+      if let .thmInfo _ := ci then
+        let rn ← findDeclarationRanges? n
+        if !env.isProjectionFn n && rn.isSome then
+          let user := (privateToUserName? n).getD n
+          -- `@[ext]` writes `S.ext` (from a structure `S`) and `S.ext_iff` (from `S.ext`) at the
+          -- range of the `ext` attribute, which lies inside the declaration they come from.
+          let le := fun (a b : Position) => a.line < b.line || (a.line == b.line && a.column <= b.column)
+          let owner : Option Name := match n with
+            | .str p "ext_iff" => some (p.str "ext")
+            | .str p "ext" => if isStructure env p then some p else none
+            | _ => none
+          let generated ← match owner, rn with
+            | some o, some r => do
+                let ro ← findDeclarationRanges? o
+                pure (ro.map (fun x => le x.range.pos r.range.pos && le r.range.endPos x.range.endPos) |>.getD false)
+            | _, _ => pure false
+          let field := match n with
+            | .str p s => isStructure env p && (getStructureFieldsFlattened env p (includeSubobjectFields := false)).contains (Name.mkSimple s)
+            | _ => false
+          let underTheorem := match n with
+            | .str p _ => match env.find? p with
+              | some (.thmInfo _) => true
+              | _ => false
+            | _ => false
+          -- An instance of a Prop-valued class: a global one is registered; a local or scoped one
+          -- is not kept after the module, so an anonymous one is known by its generated `inst` name
+          -- and its class-valued type. A named local instance still fails the census (fail closed).
+          let classValued ← liftTermElabM <| Meta.forallTelescopeReducing ci.type fun _ b => do
+            return (← Meta.isClass? b).isSome
+          let anonInst := match n with
+            | .str _ s => s.startsWith "inst"
+            | _ => false
+          let inst := Meta.isInstanceCore env n || (classValued && anonInst)
+          let tag := if generated || field || underTheorem || inst then "A" else "T"
+          let axs ← liftCoreM (collectAxioms n)
+          let names := (axs.qsort Name.lt).toList.map toString
+          IO.println s!"{nonce}\t{{tag}}\t{{user}}\t{{",".intercalate names}}"
+          count := count + 1
+  IO.println s!"{nonce}\tEND\t{{count}}"
+"#
+    )
+}
+
+/// Census output: theorems the source writes with `theorem` (`T` lines) and auxiliary
+/// theorem constants (`A` lines), each full name -> axioms.
+#[derive(Debug, Default, PartialEq, Eq)]
+pub struct Census {
+    pub theorems: BTreeMap<String, Vec<String>>,
+    pub auxiliary: BTreeMap<String, Vec<String>>,
+}
+
+/// Parse census output. Lines without the nonce are ignored; a name listed twice (in
+/// either kind), a malformed line, a missing or second END line, or an END count that
+/// differs from the lines read is refused.
+pub fn parse_census(stdout: &str, nonce: &str) -> Result<Census, String> {
+    let mut out = Census::default();
+    let mut end: Option<usize> = None;
+    for line in stdout.lines() {
+        let Some(rest) = line.strip_prefix(nonce).and_then(|r| r.strip_prefix('\t')) else { continue };
+        if end.is_some() {
+            return Err("Census output continues after its END line".into());
         }
-        if let Some(list) = rest.strip_prefix("depends on axioms: [") {
-            if let Some(end) = list.find(']') {
-                return Some(
-                    list[..end].split(',').map(str::trim).filter(|x| !x.is_empty()).map(str::to_string).collect(),
-                );
+        let fields: Vec<&str> = rest.split('\t').collect();
+        match fields.as_slice() {
+            [kind @ ("T" | "A"), name, axioms] if !name.is_empty() => {
+                let list: Vec<String> = axioms.split(',').filter(|a| !a.is_empty()).map(str::to_string).collect();
+                if out.theorems.contains_key(*name) || out.auxiliary.contains_key(*name) {
+                    return Err(format!("Conflicting census reports for {name}"));
+                }
+                let map = if *kind == "T" { &mut out.theorems } else { &mut out.auxiliary };
+                map.insert(name.to_string(), list);
             }
+            ["END", count] => {
+                end = Some(count.parse().map_err(|_| format!("Malformed census count {count:?}"))?);
+            }
+            _ => return Err(format!("Malformed census line {line:?}")),
         }
-        from += i + 1;
     }
-    None
+    let total = out.theorems.len() + out.auxiliary.len();
+    match end {
+        Some(n) if n == total => Ok(out),
+        Some(n) => Err(format!("Census count {n} differs from the {total} theorems reported")),
+        None => Err("Census output has no END line".into()),
+    }
+}
+
+/// Run the census for one module. A Lake module is imported from the Lake build; a
+/// standalone module (toolchain imports only) is first compiled to an .olean in a
+/// temporary directory under `.lake/`.
+pub fn environment_census(root: &Path, config: &ModuleConfig) -> Result<Census, String> {
+    let module = config.module.as_str();
+    let scratch = root.join(".lake");
+    std::fs::create_dir_all(&scratch).map_err(|e| format!("{}: {e}", scratch.display()))?;
+    let tmp = TempDir::new_in(&scratch, "omega-lean-")?;
+    let nonce = census_nonce();
+    let path = tmp.path().join(format!("{}Census.lean", module.replace('.', "_")));
+    std::fs::write(&path, census_program(module, &nonce).as_bytes()).map_err(|e| format!("{}: {e}", path.display()))?;
+    let (ok, stdout, stderr) = if config.standalone {
+        let (ok, prefix, err) = run(root, "lean", &["--print-prefix"])?;
+        if !ok {
+            return Err(format!("lean --print-prefix failed: {err}"));
+        }
+        let olean_dir = tmp.path().join("olean");
+        let olean = olean_dir.join(format!("{}.olean", module.replace('.', "/")));
+        if let Some(parent) = olean.parent() {
+            std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;
+        }
+        let src = root.join(module_source_rel(module));
+        let (ok, out, err) = run(
+            root,
+            "lean",
+            &["--root=lean4", "-o", &olean.to_string_lossy(), &src.to_string_lossy()],
+        )?;
+        if !ok {
+            return Err(out + &err);
+        }
+        let sep = if cfg!(windows) { ";" } else { ":" };
+        let lean_path = format!("{}{sep}{}", olean_dir.display(), Path::new(prefix.trim()).join("lib").join("lean").display());
+        let out = Command::new("lean")
+            .arg(&path)
+            .env("LEAN_PATH", lean_path)
+            .current_dir(root)
+            .output()
+            .map_err(|e| format!("cannot run lean: {e}"))?;
+        (out.status.success(), String::from_utf8_lossy(&out.stdout).into_owned(), String::from_utf8_lossy(&out.stderr).into_owned())
+    } else {
+        run(root, "lake", &["env", "lean", &path.to_string_lossy()])?
+    };
+    if !ok {
+        return Err(stdout + &stderr);
+    }
+    parse_census(&stdout, &nonce)
 }
 
 /// The receipt of one module as an ordered JSON value, in the key order the reviewed
@@ -456,8 +718,8 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     let raw = read_source()?;
     let source = String::from_utf8(raw.clone()).map_err(|e| format!("{source_rel}: {e}"))?;
     let pairs = theorem_full_names(&source, &config.namespace);
-    let distinct: BTreeSet<&str> = pairs.iter().map(|(n, _)| n.as_str()).collect();
-    if pairs.is_empty() || distinct.len() != pairs.len() {
+    let distinct_full: BTreeSet<&str> = pairs.iter().map(|(_, f)| f.as_str()).collect();
+    if pairs.is_empty() || distinct_full.len() != pairs.len() {
         return Err("Missing or duplicate theorem declarations".into());
     }
     if has_unsupported_declaration(&source) {
@@ -467,28 +729,38 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     if imports != config.imports {
         return Err(format!("Unexpected direct imports: {imports:?}"));
     }
-    let mut census = source.clone();
-    census.push('\n');
-    let prints: Vec<String> = pairs.iter().map(|(_, full)| format!("#print axioms {full}")).collect();
-    census.push_str(&prints.join("\n"));
-    let (ok, stdout, stderr) = {
-        let scratch = root.join(".lake");
-        std::fs::create_dir_all(&scratch).map_err(|e| format!("{}: {e}", scratch.display()))?;
-        let tmp = TempDir::new_in(&scratch, "omega-lean-")?;
-        let path = tmp.path().join(format!("{}Census.lean", module.replace('.', "_")));
-        std::fs::write(&path, census.as_bytes()).map_err(|e| format!("{}: {e}", path.display()))?;
-        run(root, "lake", &["env", "lean", &path.to_string_lossy()])?
-    };
-    if !ok {
-        return Err(stdout + &stderr);
+    // The census runs in a separate file that imports the built module, so nothing the
+    // module itself prints while elaborating can reach the parsed output, and it lists
+    // every theorem the environment holds for the module, not only the ones a line scan saw.
+    let census = environment_census(root, config)?;
+    let declared: BTreeSet<&str> = pairs.iter().map(|(_, f)| f.as_str()).collect();
+    let found: BTreeSet<&str> = census.theorems.keys().map(String::as_str).collect();
+    if declared != found {
+        let only_env: Vec<&str> = found.difference(&declared).copied().collect();
+        let only_src: Vec<&str> = declared.difference(&found).copied().collect();
+        return Err(format!(
+            "Theorem census mismatch: in the Lean environment but not found in the source {only_env:?}; in the source but not in the environment {only_src:?}"
+        ));
+    }
+    for (name, axioms) in &census.auxiliary {
+        if axioms.iter().any(|a| !config.allowed_axioms.contains(a)) {
+            return Err(format!("Unexpected dependencies of auxiliary theorem {name}: {axioms:?}"));
+        }
+    }
+    // Receipt keys are the declared names, as before; a declared name used twice (in
+    // different namespaces) is keyed by its full name instead.
+    let mut uses: BTreeMap<&str, usize> = BTreeMap::new();
+    for (name, _) in &pairs {
+        *uses.entry(name.as_str()).or_default() += 1;
     }
     let mut dependencies = Vec::with_capacity(pairs.len());
     for (name, full) in &pairs {
-        let axioms = axiom_report(&stdout, full).ok_or_else(|| format!("Missing axiom report for {name}"))?;
+        let axioms = &census.theorems[full];
         if axioms.iter().any(|a| !config.allowed_axioms.contains(a)) {
             return Err(format!("Unexpected theorem dependencies: {name} {axioms:?}"));
         }
-        dependencies.push((name.clone(), J::Arr(axioms.iter().map(|a| J::str(a)).collect())));
+        let key = if uses[name.as_str()] > 1 { full.clone() } else { name.clone() };
+        dependencies.push((key, J::Arr(axioms.iter().map(|a| J::str(a)).collect())));
     }
     if sha256_hex(&read_source()?) != source_before
         || sha256_hex(&raw) != source_before
@@ -550,7 +822,17 @@ mod tests {
     fn theorem_names_follow_namespaces() {
         let src = "theorem top : True := trivial\nnamespace A.B\ntheorem x' (n : Nat) : True := trivial\n  theorem indented : True := trivial\nend A.B\ntheorem after : True := trivial\n";
         let got = theorem_full_names(src, "P.");
-        let want = vec![("top", "P.top"), ("x", "A.B.x"), ("after", "P.after")];
+        // Outside every `namespace` Lean puts the name at the root; the module prefix plays no part.
+        let want = vec![("top", "top"), ("x'", "A.B.x'"), ("indented", "A.B.indented"), ("after", "after")];
+        let want: Vec<(String, String)> = want.into_iter().map(|(a, b)| (a.to_string(), b.to_string())).collect();
+        assert_eq!(got, want);
+    }
+
+    #[test]
+    fn theorem_names_with_attributes_modifiers_and_comments() {
+        let src = "namespace N\n@[simp] theorem s_nil : True := trivial\n@[simp, grind =] private theorem p'' : True := trivial\nprotected theorem Foo.bar : True := trivial\n/- theorem in_block_comment : True := trivial\n   /- nested -/ theorem still_comment : True -/\n-- theorem in_line_comment : True\ndef s := \"\ntheorem in_string\"\ntheorem _root_.top_level : True := trivial\nend N\nnamespace M\ntheorem s_nil : True := trivial\nend M\n";
+        let got = theorem_full_names(src, "");
+        let want = vec![("s_nil", "N.s_nil"), ("p''", "N.p''"), ("Foo.bar", "N.Foo.bar"), ("_root_.top_level", "top_level"), ("s_nil", "M.s_nil")];
         let want: Vec<(String, String)> = want.into_iter().map(|(a, b)| (a.to_string(), b.to_string())).collect();
         assert_eq!(got, want);
     }
@@ -573,10 +855,24 @@ mod tests {
     }
 
     #[test]
-    fn axiom_report_reads_both_forms() {
-        let out = "'A.b' depends on axioms: [propext, Quot.sound]\n'A.c' does not depend on any axioms\n";
-        assert_eq!(axiom_report(out, "A.b"), Some(vec!["propext".to_string(), "Quot.sound".to_string()]));
-        assert_eq!(axiom_report(out, "A.c"), Some(vec![]));
-        assert_eq!(axiom_report(out, "A.d"), None);
+    fn census_output_is_parsed_strictly() {
+        let n = "OMEGA-CENSUS-abc";
+        let out = format!("{n}\tT\tA.b\tpropext,Quot.sound\n{n}\tT\tA.c\t\n{n}\tA\tA.inst\tpropext\n{n}\tEND\t3\n");
+        let got = parse_census(&out, n).unwrap();
+        assert_eq!(got.theorems["A.b"], vec!["propext".to_string(), "Quot.sound".to_string()]);
+        assert!(got.theorems["A.c"].is_empty());
+        assert_eq!(got.auxiliary["A.inst"], vec!["propext".to_string()]);
+        assert_eq!(got.theorems.len(), 2);
+        // the same name as a theorem and as an auxiliary is refused
+        assert!(parse_census(&format!("{n}\tT\tA.b\t\n{n}\tA\tA.b\t\n{n}\tEND\t2\n"), n).is_err());
+        // lines printed by anything else, including the old #print axioms form, are not read
+        let spoof = format!("'A.b' does not depend on any axioms\nOMEGA-CENSUS-other\tT\tA.b\t\n{out}");
+        assert_eq!(parse_census(&spoof, n).unwrap(), got);
+        // conflicting, missing, miscounted or trailing reports are refused
+        assert!(parse_census(&format!("{n}\tT\tA.b\t\n{n}\tT\tA.b\tpropext\n{n}\tEND\t2\n"), n).is_err());
+        assert!(parse_census(&format!("{n}\tT\tA.b\t\n"), n).is_err());
+        assert!(parse_census(&format!("{n}\tT\tA.b\t\n{n}\tEND\t2\n"), n).is_err());
+        assert!(parse_census(&format!("{n}\tEND\t0\n{n}\tT\tA.b\t\n"), n).is_err());
+        assert!(parse_census(&format!("{n}\tX\n{n}\tEND\t0\n"), n).is_err());
     }
 }

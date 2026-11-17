@@ -4592,7 +4592,7 @@ Higher-cell tangent isolation and support locality of degree-k cochain projector
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
 
-Equivalence between column-stochastic matrices and probability simplex preservation, contrasted with signed quasi-bistochastic kernels. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalCorner across 29 checked declaration(s).
+Equivalence between column-stochastic matrices and probability simplex preservation, contrasted with signed quasi-bistochastic kernels. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalCorner across 31 checked declaration(s).
 
 - Terms: `S0_lean_core_host`
 - Derivation: [dag/derivations/06_wdp/tfq_0686_classical_corner_stochastic_preservation_and_signed_witness.md](../dag/derivations/06_wdp/tfq_0686_classical_corner_stochastic_preservation_and_signed_witness.md)
@@ -4624,7 +4624,7 @@ Closure of classical Markov transition kernels under identity, composition, and 
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
 
-Equivalence of local recoverability and injectivity on finite presentations, alongside explicit countermodels for composition preservation. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Composition across 15 checked declaration(s).
+Equivalence of local recoverability and injectivity on finite presentations, alongside explicit countermodels for composition preservation. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Composition across 16 checked declaration(s).
 
 - Terms: `S0_lean_core_host`
 - Derivation: [dag/derivations/06_wdp/tfq_0688_composition_local_recoverability_and_witness_non_transitivity.md](../dag/derivations/06_wdp/tfq_0688_composition_local_recoverability_and_witness_non_transitivity.md)
@@ -4723,7 +4723,7 @@ Exact list prefix-suffix reconstruction and additive step-weight homomorphism ac
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
 
-Non-negative quadratic variation norms and subadditive error propagation across composed instrument adapters. Constructively formalized in Lean 4.33.0 module WitnessedDifference.InstrumentAdapter across 16 checked declaration(s).
+Non-negative quadratic variation norms and subadditive error propagation across composed instrument adapters. Constructively formalized in Lean 4.33.0 module WitnessedDifference.InstrumentAdapter across 19 checked declaration(s).
 
 - Terms: `S0_lean_core_host`
 - Derivation: [dag/derivations/06_wdp/tfq_0694_instrument_adapter_quadratic_variation_and_calibration_bounds.md](../dag/derivations/06_wdp/tfq_0694_instrument_adapter_quadratic_variation_and_calibration_bounds.md)
@@ -4789,7 +4789,7 @@ Retention of initial coordinates under product state extensions versus informati
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
 
-Separation between unprofiled routes and refuted routes under declared routing profile predicates. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Routing across 2 checked declaration(s).
+Separation between unprofiled routes and refuted routes under declared routing profile predicates. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Routing across 4 checked declaration(s).
 
 - Terms: `S0_lean_core_host`
 - Derivation: [dag/derivations/06_wdp/tfq_0698_routing_profile_compatibility_and_refuted_route_separation.md](../dag/derivations/06_wdp/tfq_0698_routing_profile_compatibility_and_refuted_route_separation.md)

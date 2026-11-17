@@ -11,14 +11,45 @@
     "lean4/WitnessedDifference/CountingFailure.lean": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 9,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 24,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "N_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "N_zero": [],
+    "N_neg": [],
+    "N_double": [
+      "propext"
+    ],
+    "sub_self": [],
+    "add_sub_add_sub": [],
+    "sub_add_sub": [],
+    "polar_symm": [],
+    "polar_diag": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polar_zero_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polar_neg_left": [
+      "propext",
+      "Quot.sound"
+    ],
     "upper_implies_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_sub_rearrange_pos": [],
+    "add_sub_rearrange_neg": [],
+    "polar_sum_diff": [
       "propext",
       "Quot.sound"
     ],
@@ -27,6 +58,10 @@
       "Quot.sound"
     ],
     "polar_additive_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polar_nat_homogeneous": [
       "propext",
       "Quot.sound"
     ],
