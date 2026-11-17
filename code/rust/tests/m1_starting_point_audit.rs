@@ -1896,8 +1896,8 @@ fn group_d_dag_and_atlas_alignment_for_target_nodes() {
         assert!(art.get("lean_file").is_none());
         assert!(art.get("rust_checks").unwrap().as_string_list().unwrap().is_empty());
     };
-    check_imagined("IMG-02", "causal_poset_window_admission");
-    check_imagined("IMG-08", "simplicial_metric_edge_admission");
+    check_imagined("IMG-02", "causal_poset_window_terms");
+    check_imagined("IMG-08", "simplicial_metric_edge_terms");
 
     // Verify expected incoming edges into DER-384 and DER-53 -> IMG-08 extension edge.
     let mut der384_sources = BTreeSet::new();

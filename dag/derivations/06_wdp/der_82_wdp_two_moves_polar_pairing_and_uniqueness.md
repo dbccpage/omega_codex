@@ -55,7 +55,7 @@ This derivation manuscript specifies the formal mathematical structure, construc
 Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 9 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 <= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).
 
 ### 1.3 Admitted Structural Imports
-- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `reciprocity_admission`, `capacity_conservation_admission`, `sqrt2_scalar_action_admission`
+- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `reciprocity_terms`, `capacity_conservation_terms`, `sqrt2_scalar_action_terms`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.TwoMoves`.
 
 ### 1.4 Governing Obligation

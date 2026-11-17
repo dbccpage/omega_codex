@@ -505,7 +505,7 @@ Over any finite history list H : List Hist with DecidableEq V, state factors thr
 
 In a simplified horizon model (WDPWorld / HWorld) that omits Represented.World guard conditions, guarded refinement steps commute with projection at c_adm = c_ret = 0 (rt12_guarded_refinement_commutes_at_zero_adm_ret_cost); DER-19 and DER-28 establish the 4 concrete guard-discrepancy regressions, adapted 5-gate FullWDPWorld single-step and multi-step replay commutation, and exact singleton-view HWorld-to-Represented guard equivalence (embedHWorld_addView_accepted_iff), while non-singleton multi-locus prose WDP-CH01-D03 alignment remains OWED (OWE-12).
 
-- Terms: `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, `wdp_ch01_d03_full_represented_world_bridge_admission`
+- Terms: `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, `wdp_ch01_d03_full_represented_world_bridge_terms`
 - Derivation: [dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md](../dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md)
 - Lean: [lean4/RetentionAndRefusal.lean](../lean4/RetentionAndRefusal.lean) · `RetentionAndRefusal`
 - Lean declarations: `transpose_self_left`, `transpose_involutive`, `closure_failure_iff_internal_symmetry_break`, `common_refinement_closes_current_obstruction`, `oq08_refinement_commutes_at_zero_adm_ret_cost`, `oq08_trace_commutes_at_zero_adm_ret_cost`, `oq08_five_gate_strictly_finer_when_adm_priced`, `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost`
@@ -690,7 +690,7 @@ On any carrier alpha and binary relation E : alpha -&gt; alpha -&gt; Prop, compl
 
 DERIVED_CONDITIONALLY: Under the supplied 10-slot carrier Stick10 = Fin 10 -&gt; Bool, spatial index reversal reflectIndex10(i) = 9 - i, configuration reversal reflect10, Hamming distance hamming10, and reflection-quotient residual reflResidual10(s, t) = min(hamming10 s t, hamming10 s (reflect10 t)), the 1-stick indicator configurations stickLeft (i = 0) and stickRight (i = 9) satisfy reflect10 stickLeft = stickRight, raw Hamming distance 2, and reflection residual 0 (stickLeft_stickRight_raw_vs_reflResidual), whereas stickLeft and stickMid (i = 1) have positive reflection residual 2 (stickLeft_stickMid_reflResidual_pos). Under the supplied 4-state carrier Fin 4 with cyclic step4 and parity readout proj2 : Fin 4 -&gt; Bool, proj2 intertwines step4 with counterpart (proj2_intertwines_counterpart), step4 has exact period 4 (step4_period_four), and two steps project to identity on Bool while flipping the hidden sheet (step4_two_projects_to_id_but_flips_sheet); however, trivial_two_step_lift_also_intertwines shows on Bool x Bool via step4Triv that a 2-step lift also intertwines counterpart. Together with the exact two-sheet holonomy characterization and minimal n = 3 1-stick threshold in DER-25, endogenous forcing of non-trivial sheet-flip holonomy over trivial holonomy and the unforced choice of carrier size 10 over minimal n = 3 remain open in OWE-08.
 
-- Terms: `S0_lean_core_host`, `M2_indexed_context_family`, `M3_step_history_dynamics`, `ten_stick_carrier_and_period_four_necessity_admission`
+- Terms: `S0_lean_core_host`, `M2_indexed_context_family`, `M3_step_history_dynamics`, `ten_stick_carrier_and_period_four_necessity_terms`
 - Derivation: [dag/derivations/01_pregenesis/der_22_slice_ix_ten_stick_residual_and_phase_lift_models.md](../dag/derivations/01_pregenesis/der_22_slice_ix_ten_stick_residual_and_phase_lift_models.md)
 - Lean: [lean4/ProfilePreorderAndGenerator.lean](../lean4/ProfilePreorderAndGenerator.lean) · `ProfilePreorderAndGenerator`
 - Lean declarations: `reflectIndex10_involutive`, `reflect10_involutive`, `stickLeft_reflect_eq_stickRight`, `stickLeft_stickRight_raw_vs_reflResidual`, `stickLeft_stickMid_reflResidual_pos`, `proj2_intertwines_counterpart`, `step4_two_projects_to_id_but_flips_sheet`, `step4_period_four`, `trivial_two_step_lift_also_intertwines`
@@ -706,7 +706,7 @@ DERIVED_CONDITIONALLY: Under the supplied 10-slot carrier Stick10 = Fin 10 -&gt;
 
 DERIVED_CONDITIONALLY: Under the externally supplied two-constructor item type MItem (tok vs. receipt in MState), supplied transition rules stepM and stepRefl on PState, and external Nat-indexed iteration reflState, shows in Lean: (1) a 2-step closure witness min_witnessed_route_closes paired with the lower-bound theorem stepM_lower_bound_two_steps over all stepM traces from empty state ⟨[], []⟩ measured by step count; and (2) linear growth of reflState n (n + 1 elements List.range (n + 1), n successor edges (k, k + 1), and n tags at round n in reflective_chain_growth, reflective_chain_is_initial_segment, reflective_chain_successor_relation), depth-1 and radius-d profile collisions for interior vertices when 1 + d &lt;= i &lt; j &lt;= n - 1 - d (depth1_obstructions_are_exactly_middle_pairs, depth_d_obstruction, profileD_deep), and outrunning of any finite valued mark set (finite_marks_outrun, depth_d_outrun). Together with the exact radius-d separation threshold (n &lt;= 2 * d + 2), endogenous tag-count adaptive horizon (adaptiveRadius), and 2^k binary memory capacity lower bound in DER-26, endogenous acquisition/invocation of the witnessing rule remains open in OWE-07 and endogenous non-supplied rule acquisition/repair without external PState structure remains open in OWE-13.
 
-- Terms: `S0_lean_core_host`, `M2_indexed_context_family`, `M3_step_history_dynamics`, `operational_witness_acquisition_invocation_admission`, `multi_round_law_and_repair_persistence_admission`
+- Terms: `S0_lean_core_host`, `M2_indexed_context_family`, `M3_step_history_dynamics`, `operational_witness_acquisition_invocation_terms`, `multi_round_law_and_repair_persistence_terms`
 - Derivation: [dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md](../dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md)
 - Lean: [lean4/ProfilePreorderAndGenerator.lean](../lean4/ProfilePreorderAndGenerator.lean) · `ProfilePreorderAndGenerator`
 - Lean declarations: `stepM_lower_bound_two_steps`, `min_witnessed_route_closes`, `bridge_facts_not_law`, `reflective_chain_growth`, `reflective_chain_is_initial_segment`, `reflective_chain_successor_relation`, `reflective_chain_irreflexive_facts`, `reflective_chain_tags`, `chain_tagged_iff`, `chain_hasIn_iff`, `chain_hasOut_iff`, `middle_profile`, `endpoint0_profile`, `endpointN_profile`, `depth1_obstructions_are_exactly_middle_pairs`, `generation_never_dries`, `automark_presence_vacuous`, `le_foldr_max`, `finite_marks_outrun`, `valued_marks_collapse_generation`, `middle_swap_not_relation_preserving`, `depth2_separates_near_ends_n4`, `depth2_obstruction_n5`, `filter_range_decide_eq`, `filter_range_succ_eq`, `filter_range_eq`, `ball_length`, `profileD_deep`, `depth_d_outrun`, `depth_d_obstruction`, `incoming_edges_interior`, `outgoing_edges_interior`, `profile2_interior`, `profileD_radius_one`, `radius_one_agrees_with_sealed_depth2`
@@ -1193,8 +1193,8 @@ In lean4/WitnessedDifference/Obstruction.lean, constructs the Classical.choice-f
 
 OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the supplied singleton comparison carrier Unit, no single binary relation rUU or indexed multi-channel family R : I -&gt; Unit -&gt; Unit -&gt; Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -&gt; Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection. The mark is received at the presentation boundary. Receipt supplies no exterior object or authority. DER-9143 checks conditional denotation when the occurrence is supplied. The semantic license to supply the occurrence remains open.
 
-- Terms: `pg_r_gap_diamond_to_root_admission`
-- Defines admissions: `pg_r_gap_diamond_to_root_admission`
+- Terms: `pg_r_gap_diamond_to_root_terms`
+- Defines admissions: `pg_r_gap_diamond_to_root_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1208,8 +1208,8 @@ OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), acr
 
 OWED: In lean4/TorsorAndOperations.lean (DER-29) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), the 4-element pair space Bool x Bool under the diagonal S2Bool action diagSwap and coordinate exchange transposePair admits two canonical surjective 3-class quotients pairToFin3 and pairToFin3Dual onto Fin 3 (pairToFin3_surjective, pairToFin3_kernel_iff, pairToFin3_intertwines_swap3_and_offer12, pairToFin3Dual_intertwines_swap3), collapsing the diagonal to 0 while separating both off-diagonal pairs from 0 and from each other leaves only (0, 1, 2, 0) and (0, 2, 1, 0) with vFT = 1 uniquely selecting pairToFin3 (pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction), and on the 3-vertex triangle window coboundary exactness d1(d0 v) = 0 holds iff s01 = s12 and s02 = -s01 (uniquely (1, 1, -1) under s01 = 1) (triangle_cochain_window_sign_characterization_vs_unsigned_obstruction). Conversely, no map Bool -&gt; Fin 3 from a single 2-element carrier Bool is surjective, also collapsing the off-diagonal pairs (vFT = vTF) blocks surjectivity onto Fin 3, and the unsigned face sum (1, 1, 1) evaluates to 2*(v2 - v0) failing exactness at (0, 0, 1), keeping pair-formation or external 3-element carrier indexing (M1) and oriented face-boundary sign assignment explicit owed admissions.
 
-- Terms: `pg_r_gap_genesis_to_window_admission`
-- Defines admissions: `pg_r_gap_genesis_to_window_admission`
+- Terms: `pg_r_gap_genesis_to_window_terms`
+- Defines admissions: `pg_r_gap_genesis_to_window_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1224,8 +1224,8 @@ OWED: In lean4/TorsorAndOperations.lean (DER-29) and lean4/WitnessedDifference/B
 
 OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), on any non-empty homogeneous carrier List Nat (1 &lt;= data.length) fresh-length slot allocation untaggedReflStep increments carrier cardinality and emits an irreflexive off-diagonal pair (data.length - 1, data.length) without any 2-constructor (tok vs. receipt) tag split (untagged_length_allocation_acquires_witness_vs_dedup_obstruction), prefix-escaping witness acquisition acquiresFreshAt is realized autonomously at both steps 1 and 2 on Fin 3 via cyclic stepFin3 before closing its orbit at step 3 (endogenous_fresh_witness_iff_escapes_prefix), and internal imbalance-guarded execution endogenousRun halts at equilibrium (guard s = false) and autonomously advances k steps to s + k under belowTargetGuard (s + k) without an external schedule (self_triggering_guard_invocation_vs_passive_idle_obstruction). Conversely, autonomous iteration at a fixed point produces constant observations (internal_fixed_point_cannot_acquire_witness), any 2-state carrier Bool or period-2 involution repeats by step 2 (two_state_autonomous_orbit_exhausted_by_step_two), reusing the refused token index collapses to (t, t) under tag erasure while idempotent deduplication stays stuck at cardinality 1, and passive external scheduling under an all-false command tape stays stuck at s0, keeping fresh-slot allocation or &gt;= 3-state carrier multiplicity and active internal imbalance-guard polling explicit owed admissions.
 
-- Terms: `operational_witness_acquisition_invocation_admission`
-- Defines admissions: `operational_witness_acquisition_invocation_admission`
+- Terms: `operational_witness_acquisition_invocation_terms`
+- Defines admissions: `operational_witness_acquisition_invocation_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1239,8 +1239,8 @@ OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23) and lean4/WitnessedDiff
 
 OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-21, DER-22, DER-25) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), period-4 two-sheet holonomy is characterized across all 16 base-intertwining lifts liftFromBits on Bool x Bool by 2-step irreflexivity fFT = !fFF and fTF = !fFF and fTT = fFF with anchor normalization fFF = false uniquely selecting step4Sheet (two_step_irreflexivity_uniquely_forces_sheet_flip, base_intertwining_lift_characterization_and_uniqueness), and n = 10 carrier size is uniquely selected at the minimal parameters (k, s, a) = (3, 3, 1) under k &gt;= 3 pairwise-disjoint reflection-asymmetric stick probes of minimal 1-stick residual size s &gt;= 3 plus a &gt;= 1 anchor slot (disjoint_three_slot_probes_plus_anchor_threshold, disjoint_probe_and_anchor_uniquely_forces_ten_vs_overlapping_sub10). Conversely, all 16 base-intertwining lifts produce identical visible base projections at every horizon n (base_projection_indistinguishable_across_all_16_lifts) and dropping probe disjointness or multi-probe anchoring admits n = 3 (single probe) or n = 6 (stride-1 overlapping probes), keeping hidden-fiber 2-step irreflexivity and disjoint 3-probe allocation OWED.
 
-- Terms: `ten_stick_carrier_and_period_four_necessity_admission`
-- Defines admissions: `ten_stick_carrier_and_period_four_necessity_admission`
+- Terms: `ten_stick_carrier_and_period_four_necessity_terms`
+- Defines admissions: `ten_stick_carrier_and_period_four_necessity_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs](../code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs)
@@ -1255,8 +1255,8 @@ OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-21, DER-22, DER-25) and lea
 
 OWED: In lean4/LocalGlobalObstruction.lean (DER-14 and DER-27) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), orbit constancy and transitive uniformity of L1 cochain weights are established, calibrating two fundamental cycles with incidences (1, 1) and (2, 1) uniquely fixes (w1, w2) = (c2 - c1, 2*c1 - c2) (two_orbit_cycle_calibration_uniquely_fixes_weights), strict positivity 0 &lt; w1, w2 holds iff c1 &lt; c2 &lt; 2*c1, and cycle-length-proportional calibration (c1 = 2*w0, c2 = 3*w0) forces uniform orbit weights w1 = w2 = w0 (two_orbit_positive_and_length_proportional_calibration_iff). Conversely, collinear cycle incidences (1, 2) and (2, 4) leave a 1-parameter shift (w1 + 2*t, w2 - t) underdetermined (collinear_cycle_incidences_underdetermine_orbit_weights) and non-transitive swapEdge23 invariance on the 3-edge triangle preserves arbitrary positive (w1, w2) while flipping the minimum-cost L1 repair orbit between w1 &lt; w2 and w2 &lt; w1 (non_transitive_orbit_ratio_flips_l1_repair_minimizer), keeping cross-orbit cycle-cost calibration OWED.
 
-- Terms: `canonical_admissibility_pricing_functional_admission`
-- Defines admissions: `canonical_admissibility_pricing_functional_admission`
+- Terms: `canonical_admissibility_pricing_functional_terms`
+- Defines admissions: `canonical_admissibility_pricing_functional_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: [lean4/LocalGlobalObstruction.lean](../lean4/LocalGlobalObstruction.lean) · `LocalGlobalObstruction`
 - Lean declarations: `oq07_weights_not_forced_without_symmetry`, `rt11_non_transitive_swap23_allows_unequal_weights`, `swap23_invariant_iff_orbit_constant`, `swap23_invariant_cost_decomposition`
@@ -1273,8 +1273,8 @@ OWED: In lean4/LocalGlobalObstruction.lean (DER-14 and DER-27) and lean4/Witness
 
 OWED: In lean4/LocalGlobalObstruction.lean (DER-13 and DER-30), lean4/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55), lean4/WitnessedDifference/DyadicPresentation.lean (DER-67), and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), triangle, tetrahedron, and 4-simplex pentachoron coboundaries satisfy d_{k+1} o d_k = 0, cocycles on Delta^2, Delta^3, and Delta^4 are coboundaries via explicit rooted primitives (triangle_f2_exact_iff, triangle_int_exact_iff, tet_int_exact_iff, pentachoron_3cocycle_exact_iff), primal-dual L1 minimum defect is certified on both Delta^2 and hollow dDelta^3 ~= S^2 (triangle_l1_strong_duality_attained, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_strong_duality), for any coarse modulus 0 &lt; N, base residue a &lt; N, and finer residue b &lt; 2*N the projective fiber b % N = a splits into b = a or b = a + N with half-carrier branch selection (b &lt; N vs. N &lt;= b) uniquely fixing the lift (dyadic_projective_step_fiber_dichotomy_and_selection), advancing from modulus N to 2*N separates a from a + N (projective_tower_truncation_cannot_separate_subgrid_shifts), and a finite carrier of size V supports non-degenerate k-simplices up to dimension d iff d + 1 &lt;= V (simplicial_dimension_carrier_threshold_vs_two_point_obstruction). Conversely, coarse projection modulo N collides a and a + N without the half-carrier branch bit, any observable factoring through finite truncation x % N assigns identical values to x and x + k*N for 0 &lt; k, V = 2 (Bool) admits no pairwise-distinct vertex triple, and V = 3 (Fin 3) admits no pairwise-distinct 4-tuple, keeping multi-vertex carrier multiplicity beyond V = 2/3 and infinite projective/continuum completion explicit owed admissions.
 
-- Terms: `infinite_completion_admission`
-- Defines admissions: `infinite_completion_admission`
+- Terms: `infinite_completion_terms`
+- Defines admissions: `infinite_completion_terms`
 - Derivation: [dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md](../dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1289,8 +1289,8 @@ OWED: In lean4/LocalGlobalObstruction.lean (DER-13 and DER-30), lean4/WitnessedD
 
 In lean4/InternalMetatheory.lean (DER-19 and DER-28), lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), and lean4/AdmissionReplay.lean (DER-33), adapted 5-gate FullWDPWorld commutes with Represented.replay at c_adm = c_ret = 0, singleton-view embedHWorld commutes iff v notin hw.views, increaseB = true, and licensed = true, multi-locus view carrier boundedness decomposes into singleton loci (multi_locus_view_bounded_iff_all_singleton_loci), positive auxiliary costs (cSup, cAdm, cRet) reduce to event-only admissibility under budget compensation (positive_cost_budget_compensation_iff), the 4-Pool Multi-Ledger world transition model (step_multi_ledger_wdp_world) commutes step-for-step with step_represented_world under positive event cost (cEv &gt; 0) and funded auxiliary pools, and the synchronized auxiliary pool replenishment protocol (step_replenished_multi_ledger_wdp_world, replay_replenished_multi_ledger_commutes) bridges arbitrary-length traces from zero initial auxiliary pools while multi-locus mark refinement bridges singleton-to-multi-locus views when internal pairs are unrequested (multi_locus_mark_refinement_protocol_and_obstruction). Conversely, unreplenished auxiliary pool monotonicity (unreplenished_aux_pools_monotone_and_exhaustion_boundary), constituent singleton dominance blocking post-singleton multi-locus augmentation (increaseB_false_of_constituent_singletons_present), internal co-membership collapse (multi_locus_co_membership_collapses_pair), and zero-event-cost (cEv = 0) degeneracy remain irreducible admissions keeping OWE-12 OWED.
 
-- Terms: `wdp_ch01_d03_full_represented_world_bridge_admission`
-- Defines admissions: `wdp_ch01_d03_full_represented_world_bridge_admission`
+- Terms: `wdp_ch01_d03_full_represented_world_bridge_terms`
+- Defines admissions: `wdp_ch01_d03_full_represented_world_bridge_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs](../code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs)
@@ -1305,8 +1305,8 @@ In lean4/InternalMetatheory.lean (DER-19 and DER-28), lean4/WitnessedDifference/
 
 OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23 and DER-26) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), the exact radius-d separation threshold is n &lt;= 2 * d + 2, adaptiveRadius reading internal tag-store length retains separation across all rounds, direct shortcut-edge rewiring restores distance 1 &lt;= 2 * d + 2 for all d &gt;= 0 (shortcut_edge_repair_restores_radius_one_visibility), indexed periodic landmark beacons at spacing 0 &lt; s &lt;= 2 * d + 2 bound nearest-landmark distance by d + 1 and separate all vertices via (i / s, i % s) (indexed_periodic_landmark_restores_fixed_radius_separation), and factoring k-round history retention through a task quotient of size qCard &lt;= mCard or a w-round sliding window (2^w &lt;= mCard) retains target separation within bounded memory mCard &lt; 2^k (quotient_target_retention_within_bounded_memory, sliding_window_memory_retention_and_full_history_shortfall). Conversely, without rewiring or indexed landmarks, fixed-distance endpoints at dist &gt;= 2 * d + 3 exceed the radius-d horizon (fixed_distance_exceeds_horizon_without_rewiring), uniform unindexed interior tagging leaves deep-interior profiles identical at d + 1 != d + 2 (uniform_unindexed_mutation_preserves_interior_collision), anonymous periodic beacons collide across period shifts i vs. i + s, and unquotiented full 2^k history separation under mCard &lt; 2^k has positive capacity shortfall 1 &lt;= 2^k - mCard, keeping endogenous non-supplied shortcut/landmark acquisition and unquotiented sub-2^k full-history retention OWED.
 
-- Terms: `multi_round_law_and_repair_persistence_admission`
-- Defines admissions: `multi_round_law_and_repair_persistence_admission`
+- Terms: `multi_round_law_and_repair_persistence_terms`
+- Defines admissions: `multi_round_law_and_repair_persistence_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs](../code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs)
@@ -1320,8 +1320,8 @@ OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23 and DER-26) and lean4/Wi
 
 Building on the verified Delta^2, Delta^3, dDelta^3 ~= S^2, and 4-simplex pentachoron Delta^4 cochain exactness and primal-dual L1 minimum defect theorems in DER-30 and DER-55 (triangle_f2_exact_iff, triangle_int_exact_iff, tet_int_exact_iff, triangle_l1_strong_duality_attained, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff), construct arbitrary k-simplex cochain complexes (k &gt;= 5) and non-abelian presheaf cohomology for WDP compatibility tables.
 
-- Terms: `higher_simplicial_carrier_admission`
-- Defines admissions: `higher_simplicial_carrier_admission`
+- Terms: `higher_simplicial_carrier_terms`
+- Defines admissions: `higher_simplicial_carrier_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1335,8 +1335,8 @@ Building on the verified Delta^2, Delta^3, dDelta^3 ~= S^2, and 4-simplex pentac
 
 Construct the functor from finite posets of local observer windows (causal diamonds) to residual quotients and transport holonomies, deriving relational proper-time ticks from irreducible state-update counts.
 
-- Terms: `causal_poset_window_admission`
-- Defines admissions: `causal_poset_window_admission`
+- Terms: `causal_poset_window_terms`
+- Defines admissions: `causal_poset_window_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1350,8 +1350,8 @@ Construct the functor from finite posets of local observer windows (causal diamo
 
 Bridge discrete L1 cochain transport defects and cyclic C2/C4 phase holonomies to L2 inner-product amplitudes via discrete Fourier/Parseval duality on finite groupoids. Remains IMAGINED: integer polarization uniqueness (DER-82) requires pricing reciprocity (OWE-14), capacity conservation (OWE-15), and a fixed real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois plurality boundary (DER-80). OmegaCodex carrier: the pairing exists under capacity conservation (DER-84, DER-85: pairing_from_law); capacity conservation is a priced admission (OWE-15) refuted by the counting capacity (DER-85: countCapacity_violates_law); this node stays IMAGINED.
 
-- Terms: `parseval_l2_pairing_admission`
-- Defines admissions: `parseval_l2_pairing_admission`
+- Terms: `parseval_l2_pairing_terms`
+- Defines admissions: `parseval_l2_pairing_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1363,10 +1363,10 @@ Bridge discrete L1 cochain transport defects and cyclic C2/C4 phase holonomies t
 
 **IMAGINED** · `PLANNED_STAGE` · Physics and quantum comparisons
 
-Connect the Omega Codex minimal chain to finite-dimensional quantum probability: frame-function additivity, Born rule weights, Stinespring dilation, and completely positive trace-preserving (CPTP) channel dynamics. Remains IMAGINED: while DER-79 bounds capacity-respecting two-setting readouts by s^2 &lt;= 8, full frame additivity across multi-outcome projectors still requires discharging frame_additivity_admission.
+Connect the Omega Codex minimal chain to finite-dimensional quantum probability: frame-function additivity, Born rule weights, Stinespring dilation, and completely positive trace-preserving (CPTP) channel dynamics. Remains IMAGINED: while DER-79 bounds capacity-respecting two-setting readouts by s^2 &lt;= 8, full frame additivity across multi-outcome projectors still requires discharging frame_additivity_terms.
 
-- Terms: `frame_additivity_admission`
-- Defines admissions: `frame_additivity_admission`
+- Terms: `frame_additivity_terms`
+- Defines admissions: `frame_additivity_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1380,8 +1380,8 @@ Connect the Omega Codex minimal chain to finite-dimensional quantum probability:
 
 Derive composite system tensor products, finite Weyl-Heisenberg clock-and-shift operators, mutually unbiased bases (including prime-power constructions; in dimension 6 the existence of 4 MUBs is open), and non-factorizable joint states.
 
-- Terms: `composite_tensor_pairing_admission`
-- Defines admissions: `composite_tensor_pairing_admission`
+- Terms: `composite_tensor_pairing_terms`
+- Defines admissions: `composite_tensor_pairing_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1395,8 +1395,8 @@ Derive composite system tensor products, finite Weyl-Heisenberg clock-and-shift 
 
 Formulate discrete variational path sums over finite cochain histories, deriving discrete Noether currents and conjugate position-momentum commutation relations.
 
-- Terms: `discrete_variational_stationarity_admission`
-- Defines admissions: `discrete_variational_stationarity_admission`
+- Terms: `discrete_variational_stationarity_terms`
+- Defines admissions: `discrete_variational_stationarity_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1410,8 +1410,8 @@ Formulate discrete variational path sums over finite cochain histories, deriving
 
 Extend C2 link holonomy on simplicial 2-complexes to non-abelian gauge groupoids, Wilson plaquette actions, discrete Gauss law constraints, and anomaly cancellation checks.
 
-- Terms: `gauge_group_fiber_admission`
-- Defines admissions: `gauge_group_fiber_admission`
+- Terms: `gauge_group_fiber_terms`
+- Defines admissions: `gauge_group_fiber_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1425,8 +1425,8 @@ Extend C2 link holonomy on simplicial 2-complexes to non-abelian gauge groupoids
 
 Building on the tetrahedral Bianchi identity, OBL-R03 cochain-curvature vs. Regge-deficit split, and combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) in DER-53 (lean4/WitnessedDifference/DiscreteGaussBonnet.lean), couple dynamical edge-length assignments on 3D/4D triangulations to form a discrete Regge-Barbero-Immirzi variational action.
 
-- Terms: `simplicial_metric_edge_admission`
-- Defines admissions: `simplicial_metric_edge_admission`
+- Terms: `simplicial_metric_edge_terms`
+- Defines admissions: `simplicial_metric_edge_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1440,8 +1440,8 @@ Building on the tetrahedral Bianchi identity, OBL-R03 cochain-curvature vs. Regg
 
 Connect the 16/1024 memory retention laws, merger erasure (merger_erases), and strict measure monotonicity (strict_measure_no_return) to finite constructor tasks, admissible vs obstructed transformations, and thermodynamic erasure bounds.
 
-- Terms: `bath_partition_admission`
-- Defines admissions: `bath_partition_admission`
+- Terms: `bath_partition_terms`
+- Defines admissions: `bath_partition_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1455,8 +1455,8 @@ Connect the 16/1024 memory retention laws, merger erasure (merger_erases), and s
 
 Extend the internal metatheory slice (InternalMetatheory.lean) into a self-hosting finite syntax, type checker, and reflective stage compiler capable of internalizing each stage of the derivation DAG along the diagonal tower.
 
-- Terms: `internal_syntax_encoding_admission`
-- Defines admissions: `internal_syntax_encoding_admission`
+- Terms: `internal_syntax_encoding_terms`
+- Defines admissions: `internal_syntax_encoding_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -1830,8 +1830,8 @@ In lean/OmegaCodex/Bridge.lean, with the pair type Rt2 for a + b sqrt 2 (product
 
 OWED: Sqrt2Homogeneous g := forall x, g (sqrt2 * x) = 2 * g x on pair scalars (lean/OmegaCodex/Bridge.lean) enters as an admission for an abstract readout or capacity that satisfies the law. Price: one identity for one scalar; it is needed only where the normalized comparison (division by sqrt 2) is used; it is refuted by any readout failing it. Where it is derived: the quadratic readout (DER-85: quadratic_readout_sqrt2_homogeneous); where it is witnessed: the conjugate readout on the 25-pair grid (DER-85: conjugate_sqrt2_homogeneous_on_grid). The ordering argument that would force it for every law-satisfying readout is not written natively.
 
-- Terms: `sqrt2_homogeneity_admission`
-- Defines admissions: `sqrt2_homogeneity_admission`
+- Terms: `sqrt2_homogeneity_terms`
+- Defines admissions: `sqrt2_homogeneity_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: [lean4/OmegaCodex/Bridge.lean](../lean4/OmegaCodex/Bridge.lean) · `OmegaCodex.Bridge`
 - Lean declarations: `quadratic_readout_sqrt2_homogeneous`, `quadratic_readout_is_sqrt2_homogeneous`, `conjugate_sqrt2_homogeneous_on_grid`
@@ -1847,8 +1847,8 @@ OWED: Sqrt2Homogeneous g := forall x, g (sqrt2 * x) = 2 * g x on pair scalars (l
 
 OWED: Under bare counting cost on two sectors (DER-76), probe independence is not symmetric (DER-78: independent_of_probe vs. independence_not_symmetric). Admitting presentation-observation reciprocity (Reciprocity in WitnessedDifference.TwoMoves) prices the symmetry of mutual probe independence across presentation and observation roles.
 
-- Terms: `reciprocity_admission`
-- Defines admissions: `reciprocity_admission`
+- Terms: `reciprocity_terms`
+- Defines admissions: `reciprocity_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs](../code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs)
@@ -1862,8 +1862,8 @@ OWED: Under bare counting cost on two sectors (DER-76), probe independence is no
 
 OWED: Bare counting cost exhibits a +4 two-sector quadratic capacity defect (DER-77: counting_defect_two_sector) and allows a four-probe table reaching score 4 that violates quadratic capacity 8 &gt; 4 (DER-79: ceiling_table_violates_capacity). Admitting witness capacity conservation under two-sector re-presentation (CapacityConservation and UpperCapacity in WitnessedDifference.TwoMoves) prices the quadratic conservation law.
 
-- Terms: `capacity_conservation_admission`
-- Defines admissions: `capacity_conservation_admission`
+- Terms: `capacity_conservation_terms`
+- Defines admissions: `capacity_conservation_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs](../code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs)
@@ -1877,8 +1877,8 @@ OWED: Bare counting cost exhibits a +4 two-sector quadratic capacity defect (DER
 
 OWED: Because 2 * a^2 != b^2 over nonzero integers (DER-62: int_two_mul_sq_ne_sq), normalized two-sector comparison requires quadratic-surd scalars in Z[sqrt(2)], where Galois conjugation produces a distinct normalized nonnegative readout (DER-80: qs2_both_readouts_normalise, qs2_readouts_diverge, qs2_order_reversal) and integer homogeneity (DER-82: polar_int_homogeneous) does not automatically select an embedding. Admitting a fixed real-embedded sqrt(2) scalar action prices the passage from integer polarization to IMG-03.
 
-- Terms: `sqrt2_scalar_action_admission`
-- Defines admissions: `sqrt2_scalar_action_admission`
+- Terms: `sqrt2_scalar_action_terms`
+- Defines admissions: `sqrt2_scalar_action_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs](../code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs)
@@ -1993,7 +1993,7 @@ Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruc
 
 Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 9 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 &lt;= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).
 
-- Terms: `S0_lean_core_host`, `S5_additive_cost_target`, `reciprocity_admission`, `capacity_conservation_admission`, `sqrt2_scalar_action_admission`
+- Terms: `S0_lean_core_host`, `S5_additive_cost_target`, `reciprocity_terms`, `capacity_conservation_terms`, `sqrt2_scalar_action_terms`
 - Derivation: [dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md](../dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md)
 - Lean: [lean4/WitnessedDifference/TwoMoves.lean](../lean4/WitnessedDifference/TwoMoves.lean) · `WitnessedDifference.TwoMoves`
 - Lean declarations: `upper_implies_law`, `polar_additive`, `polar_additive_right`, `polar_int_homogeneous`, `polar_int_homogeneous_right`, `four_N_linear_comb`, `law_implies_capacity_bound`, `law_implies_reciprocity`, `polar_is_the_readout`
@@ -6319,8 +6319,8 @@ FINITE_COMPUTATION. Enumerated all states with at most 4 terms and at most 3 ass
 
 OWED: A rule R : Tr -&gt; Eval on the ProbeAcquisition carrier, computed from the transcript alone (candidate: the verdict same-class of the equivalence closure of the pairs answered same), such that for every n and every transcript T with Fixes n T, the evaluator R T is Sharp on 0..n-1 for every actor Consistent with T. The owed item is the rule as a function of the transcript: an evaluator read off one chosen consistent actor is not computed from T and does not count. Carried in DER-122: the necessity half (acquires_implies_fixes: an evaluator sharp for every consistent actor forces Fixes, with empty_transcript_fixes_nothing as its fixture) and the complete-table case (complete_table_acquires for the evaluator sameT). The source checks the candidate in a finite model only, on transcripts over n &lt;= 5 points that ask each pair at most once. Source: 19L57G1@217130a research/actor_institution/CLAIMS.md rows AI-18c and AI-18o. Admission: sharpness of the closure evaluator on every partition-fixing transcript, with the equivalence closure of a finite list of pairs as a computed Bool relation on Nat; until discharged, Fixes may not be cited as sufficient for acquisition by a transcript-computed evaluator outside the complete-table case. Discharge: a Lean definition of R whose axiom report stays within propext and Quot.sound (so R is not obtained by choosing a consistent actor), with the statement above for all n and T, or a carried n and T with Fixes n T on which the candidate rule is not sharp for some consistent actor.
 
-- Terms: `transcript_evaluator_converse_admission`
-- Defines admissions: `transcript_evaluator_converse_admission`
+- Terms: `transcript_evaluator_converse_terms`
+- Defines admissions: `transcript_evaluator_converse_terms`
 - Derivation: [dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md](../dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6334,8 +6334,8 @@ OWED: A rule R : Tr -&gt; Eval on the ProbeAcquisition carrier, computed from th
 
 OWED: For all 1 &lt;= N &lt;= n, let A(n,N) be the actors p : Nat -&gt; Nat that have at most N classes on 0..n-1 (FamilyKnowledge.information on the range at most N). Task: produce an evaluator sharp on 0..n-1 for every actor in A(n,N); comparison class: adaptive equality-probe protocols with an external rule building the evaluator from the final transcript; cost measure: number of probes asked, worst case over A(n,N). The owed statement is that this worst-case cost equals N(N-1)/2 + (n-N)(N-1), the promisedCount of ProbeAcquisition (an upper bound from a protocol comparing each new point with one representative of each known class, and a lower bound from an adversary), and, in the same row, that the exactly-N class gives the same count for every N &lt; n. Carried in DER-122: the unpromised worst-case cost n(n-1)/2 (acquisition_cost_exact, lower_bound), and the refutation of the exactly-N reading at n = N = 2 (promised_count_refuted); the at-most-N value was checked only in a finite game model for n &lt;= 6. Source: 19L57G1@217130a research/actor_institution/CLAIMS.md rows AI-19c and AI-19o, model.py acquisition_values. Admission: protocol and rule are supplied external functions, the promise is a hypothesis predicate on actors, DecidableEq on Nat; until discharged the count may not be cited for any n or N outside the finite model. Discharge: a core-only Lean theorem for all n and N stating the equality above (both bounds), or a carried countermodel at some (n, N).
 
-- Terms: `at_most_n_probe_count_admission`
-- Defines admissions: `at_most_n_probe_count_admission`
+- Terms: `at_most_n_probe_count_terms`
+- Defines admissions: `at_most_n_probe_count_terms`
 - Derivation: [dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md](../dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6349,8 +6349,8 @@ OWED: For all 1 &lt;= N &lt;= n, let A(n,N) be the actors p : Nat -&gt; Nat that
 
 OWED: For every finite simple graph G on sites, let M(G) be the two-occupant exchange matrix on the sorted basis {p &lt; q} (minus the sum over edges of the hopping terms, with the ordered-occupancy sign), and call it diagonally sign-rephasable when some diagonal +-1 change of basis makes every nonzero off-diagonal entry -1. The owed statement is that M(G) is diagonally sign-rephasable if and only if every connected component of G is a path or an isolated vertex. Carried: the Z/2 gauge criterion on edge lists, a gauge exists iff every closed walk is even, under the supplied RootPaths admission (DER-155: gauge_iff_even_closed, gauge_of_even_closed, odd_closed_walk_no_gauge); the exchange matrix itself and its configuration graph are not defined in the Lean modules found, and the criterion was checked only on the 1,098 finite rows of the legacy census (n &lt;= 5), which is not a statement for any larger graph. Source: 19L57G1@217130a research/exchange_coefficients/EXCHANGE_SIGN_INDEX.md (linear_forest). Admission: supplied root walks per configuration component (RootPaths of SignedGraphBalance) if the gauge criterion is used, and the diagonal +-1 rephasing class only; no claim for other transformation classes. Discharge: a core-only Lean theorem of the iff above for all finite graphs, connecting closed configuration walks to exchange parity, or a carried countermodel graph.
 
-- Terms: `exchange_linear_forest_admission`
-- Defines admissions: `exchange_linear_forest_admission`
+- Terms: `exchange_linear_forest_terms`
+- Defines admissions: `exchange_linear_forest_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6364,8 +6364,8 @@ OWED: For every finite simple graph G on sites, let M(G) be the two-occupant exc
 
 OWED: For every RungRegime r and every declared Stake S, a Boolean function demandDecide S r is owed with demandDecide S r = true if and only if HasDemand S r, built from an explicit enumeration of the well-formed contexts of r (form index below the form count, slot list of the form's arity with at least one hole, every filled slot an admitted datum) and a completeness argument for that list. The enumeration is finite because the form is bounded by the form list, the slot count by the arity and each slot by the data count. Carried: HasDemand, Demand, separable and collapsed as propositions with transport under isomorphism (DER-106: hasDemand_iso_of_uniform, collapsed_iff_not_separable) and demand locality and inertia (DER-136: demand_depends_only_on_label, demand_iff_apart_of_no_insts); the computed first index of WdpBatch10 reads only unary contexts. For the four-field Regime4 the enumeration and its completeness are carried (MinimalSeparation: allWfCtxs4, mem_allWfCtxs4_iff, collapsed4_iff_collapsed4Bool); the owed item is the same enumeration for RungRegime, whose contexts are read through derivableRung with rules. Such a decision also decides collapse on RungRegime (take the stake that is apart at one pair and free elsewhere). Source: 19L57G1@217130a research/second_index/STATUS.md (X-1) and research/second_index/lean/SecondIndex/Index.lean (first_demand_exists_when_a_demand_is_decidable). Admission: decidability of HasDemand S r is admitted as an instance argument or by excluded middle on HasDemand, so a use that needs HasDemand decided carries it as a hypothesis. Discharge: a core-only Lean definition of demandDecide with a theorem of the iff above for every S and r.
 
-- Terms: `demand_decidability_admission`
-- Defines admissions: `demand_decidability_admission`
+- Terms: `demand_decidability_terms`
+- Defines admissions: `demand_decidability_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6379,8 +6379,8 @@ OWED: For every RungRegime r and every declared Stake S, a Boolean function dema
 
 OWED: For every well-formed RungRegime r in which every admitted form has arity one, and admitted data i &lt; j &lt; r.data, unarySeparatedBool r i j = true if and only if separable r i j, and the Boolean collapse reading (the negation of unarySeparatedBool) agrees with collapsed r i j. Carried: the soundness direction on well-formed regimes (DER-106: unarySeparated_separable), the equivalence collapsed iff not separable (collapsed_iff_not_separable), and a fixture that the converse fails when a form has arity two (unary_reading_differs: a well-formed binary-form regime separable at (0,1) with unarySeparatedBool false), so the arity-one hypothesis cannot be dropped. Source: 19L57G1@217130a research/second_iso/STATUS.md (Y-4) and research/second_iso/lean/SecondIso/Check.lean (collapsed_of_unary, a different statement: collapse from form-by-form agreement). Admission: none beyond the arity-one hypothesis and well-formedness; no statement is made for regimes with a form of arity two or more. Discharge: a core-only Lean theorem of the iff above for arity-one regimes (a context of such a regime has a single slot, which is the hole), after which the Boolean first-index computation agrees with the context reading there.
 
-- Terms: `unary_check_converse_admission`
-- Defines admissions: `unary_check_converse_admission`
+- Terms: `unary_check_converse_terms`
+- Defines admissions: `unary_check_converse_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6394,8 +6394,8 @@ OWED: For every well-formed RungRegime r in which every admitted form has arity 
 
 OWED: For each of the five rules E2, E5, E6, E7 and E9 of the stake menu (WdpBatch9 observables: profile emptiness for E2 and E7, profile size for E5, pair-orbit membership and profile size for E6 (the only rule with two observables), class count for E9), a reading (a pair of predicates on an admitted pair, as in GenesisIsoTransport) and a theorem that it is carried under every isomorphism Iso r s at admitted data, or a carried countermodel where it is not. Each reading is to be the one the source rule defines (the rule definitions of second_engine and second_stake at the pin), so a reading chosen for convenience does not discharge the item. Carried: the readings E1, E3, E4 and E8 with e1_carried, e3_carried, e4_carried and e8_carried and the cover statement readings_cover_orbit_cells (DER-135), which records that E6 has no reading there; the Python-side rectangle replay of the other rules is outside Lean. Source: 19L57G1@217130a research/second_engine/STATUS.md (G-3). Admission: the rule-to-reading table is a chosen pairing; profile size and class count would enter as supplied Nat-valued readouts, so no invariance of these five rules may be cited as derived before the discharge. Discharge: core-only Lean definitions of the five readings and the five carried-under-Iso theorems, with a finite cardinality in core Lean for profile size, or a carried countermodel for a rule.
 
-- Terms: `stake_rule_readings_admission`
-- Defines admissions: `stake_rule_readings_admission`
+- Terms: `stake_rule_readings_terms`
+- Defines admissions: `stake_rule_readings_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6409,8 +6409,8 @@ OWED: For each of the five rules E2, E5, E6, E7 and E9 of the stake menu (WdpBat
 
 OWED: For the class allEngines of 144 engine declarations (108 seed-literal), a definition of a behavioural simulation of one engine by another, required to be defined through the runs of the two engine declarations and not through inclusion of declared capabilities, and a decision whether some member is initial under it, meaning every member admits a simulation from it, uniquely or in the stated sense. Task: compare engines; comparison class: allEngines; the measure is the existence of an initial member under the chosen morphism, not a cost. Carried in DER-74: no declaration is included in its opposite-measure partner (engine_not_subset_opposite_measure, with the census c1_engine_class_144_and_no_initial), which the module reads as no initial member under inclusion in a class that holds both measures; the engine declaration has no run semantics in that module. The run semantics is part of what is owed, and its dependence on the responder of the legacy tree is to be stated with it. Source: 19L57G1@217130a research/second_engine/STATUS.md (G-5, and the morphism policy). Admission: a chosen simulation relation and a supplied run semantics for engines, which are not derived; until then no statement about initial members under simulation may be cited. Discharge: a core-only Lean definition of the simulation order on EngineDecl with run semantics, and a decided theorem that the class has or lacks an initial member under it.
 
-- Terms: `engine_simulation_morphism_admission`
-- Defines admissions: `engine_simulation_morphism_admission`
+- Terms: `engine_simulation_morphism_terms`
+- Defines admissions: `engine_simulation_morphism_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6424,8 +6424,8 @@ OWED: For the class allEngines of 144 engine declarations (108 seed-literal), a 
 
 OWED: On the stake-menu rules of WdpBatch9 (StakeMenuRule), a capability list per rule that adds one capability for the label map (which of the two verdicts a rule attaches to its observable), so that two rules reading the same observable with opposite label maps, E3 and E4, receive different lists, while the observable-only count gives them equal lists. Already carried: GenesisIsoTransport (DER-135) states that E3 and E4 give different demand verdicts at a collapsed pair of one orbit (e3_e4_differ_on_collapsed_orbit), and e3_quiet_at_genL with e4_demands_at_genL state it at the genesis regime of two data (minima_differ_at_genL states E4 against E1); WdpBatch9 states that E2 and E7 also share one observable; WdpBatch12 (DER-74) counts observables only. Source: 19L57G1@217130a research/second_engine/STATUS.md item G-6 and Census.lean same_caps_e3_e4. Admission: a chosen declaration of the capability list per rule (a definition, not a derivation); any count or minimum over engines built from it must state its task, comparison class and cost measure. Discharge: a core-only Lean definition of the refined list whose label-map entry is computed from the rule's reading and not assigned rule by rule, with a theorem that E3 and E4 receive different lists (and E2 and E7 once readings for them exist), and a Lean statement of the least refined count over allEngines (task: declare an engine; comparison class: the 144 members; cost measure: the refined capability count).
 
-- Terms: `rule_label_map_capability_admission`
-- Defines admissions: `rule_label_map_capability_admission`
+- Terms: `rule_label_map_capability_terms`
+- Defines admissions: `rule_label_map_capability_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6439,8 +6439,8 @@ OWED: On the stake-menu rules of WdpBatch9 (StakeMenuRule), a capability list pe
 
 OWED: For states g and h of FeedbackRecordCost.RSt, both well formed, if g has no terms or some map f from the terms of g to the terms of h sends, onto every pair of h, at most that pair's mass (assertions plus recorded pairs, counted after f), then there is k with Reach16 g h k. Already carried: that the total mass never falls along a run (reach16_mass_le, DER-144), which follows from necessity of the criterion and is not that necessity (reach implies a carrying map, and the diagonal-mass inequality of the source, are not carried), the case of g empty (reach16_by_additions, result16_iff, DER-144) and the one-way and cycle fixtures of DER-145; reach16_admit_all is listed there as not carried. Source: H3V7N5QF@e38945d paper/sixteenth/claim_ledger.md row O3 and paper/sixteenth/paper.md section 13; the criterion agrees with a 7-round bounded search on 27,889 ordered pairs of the 167 results within 3 terms and 5 rounds, which is a finite check and not a statement for all states. Admission: the record is a list of pairs counted by occurrence and admission is typed as an assertion addition with a recorded pair; if the criterion is used before discharge it enters as a hypothesis on the pair (g, h). Discharge: a core-only Lean theorem of the shape above whose proof routes through identifications along f, added terms, removal of every assertion, direct addition of the missing mass and admission of the wanted multiplicities, or a carried countermodel of the criterion.
 
-- Terms: `carrying_criterion_sufficiency_admission`
-- Defines admissions: `carrying_criterion_sufficiency_admission`
+- Terms: `carrying_criterion_sufficiency_terms`
+- Defines admissions: `carrying_criterion_sufficiency_terms`
 - Derivation: [dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md](../dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6454,8 +6454,8 @@ OWED: For states g and h of FeedbackRecordCost.RSt, both well formed, if g has n
 
 OWED: For every RungRegime r and any two lists l and l' with Reps r l and Reps r l', l.length = l'.length, so that the class count of r is a number. The decision of collapse on RungRegime is the item of the demand-decision node (RUNG-REGIME-DEMAND-DECISION-PROCEDURE) and is not restated here; this item may be reached through that decision or through a counting argument that does not decide collapse (symmetry and transitivity of collapse with a pigeonhole count; transitivity of collapse is not carried on RungRegime). Already carried: Reps and reps_iso (DER-137), which carries a representative list along Iso with its length, and separable_iso and collapsed_iso (DER-106); TwoNessFloor states that no equal-length statement is made for two representative lists of one regime. Source: 19L57G1@217130a research/second_profile/CLAIM_LEDGER.md row PRF-9 and STATUS.md item T-1, which names both routes; the rectangle count is a finite computation and is not a statement for all regimes. Admission: excluded middle on collapsed (which quantifies over every context) to compare two representative lists, or a supplied decision of collapse as a hypothesis. Discharge: a core-only Lean theorem that Reps r l and Reps r l' give l.length = l'.length for all r, l, l', or a carried regime with two representative lists of different lengths.
 
-- Terms: `class_count_representative_length_admission`
-- Defines admissions: `class_count_representative_length_admission`
+- Terms: `class_count_representative_length_terms`
+- Defines admissions: `class_count_representative_length_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6469,8 +6469,8 @@ OWED: For every RungRegime r and any two lists l and l' with Reps r l and Reps r
 
 OPEN: Does every HFamily with loop-fixed values at all objects have a natural section without supplied component representatives and routes? DER-361 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. This is a necessary logical condition. Sufficiency of weak excluded middle and a host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.
 
-- Terms: `holonomy_root_choice_admission`
-- Defines admissions: `holonomy_root_choice_admission`
+- Terms: `holonomy_root_choice_terms`
+- Defines admissions: `holonomy_root_choice_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6484,8 +6484,8 @@ OPEN: Does every HFamily with loop-fixed values at all objects have a natural se
 
 Discharged by DER-360. The heterogeneous_crossing_decided fixture supplies an inhabited arrow from the Boolean observer to an observer with carrier and readout Fin 2. The plain crossing gives a natural section and adding a flipped parallel crossing obstructs it. The isomorphisms on the crossing arrows are supplied. Source obligation: 19L57G1 at 217130a, research/family_embedding/STATUS.md and the legacy Wave 4 ledger.
 
-- Terms: `heterogeneous_crossing_carrier_admission`
-- Defines admissions: `heterogeneous_crossing_carrier_admission`
+- Terms: `heterogeneous_crossing_carrier_terms`
+- Defines admissions: `heterogeneous_crossing_carrier_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6499,8 +6499,8 @@ Discharged by DER-360. The heterogeneous_crossing_decided fixture supplies an in
 
 Discharged by DER-700. Presentation isomorphism records are determined by their two forward maps, and the record-level associativity, unit and inverse laws are checked. The same derived node also shows that the pair map can forget part of the readout map. DER-360 uses the record laws for the interpretation of parallel words. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.
 
-- Terms: `presentation_record_equality_admission`
-- Defines admissions: `presentation_record_equality_admission`
+- Terms: `presentation_record_equality_terms`
+- Defines admissions: `presentation_record_equality_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6514,8 +6514,8 @@ Discharged by DER-700. Presentation isomorphism records are determined by their 
 
 Discharged by DER-360 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.
 
-- Terms: `family_arrow_relations_admission`
-- Defines admissions: `family_arrow_relations_admission`
+- Terms: `family_arrow_relations_terms`
+- Defines admissions: `family_arrow_relations_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6529,8 +6529,8 @@ Discharged by DER-360 for a declared family and sound equations between parallel
 
 Discharged by DER-360. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.
 
-- Terms: `heterogeneous_family_closure_admission`
-- Defines admissions: `heterogeneous_family_closure_admission`
+- Terms: `heterogeneous_family_closure_terms`
+- Defines admissions: `heterogeneous_family_closure_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6544,8 +6544,8 @@ Discharged by DER-360. Heterogeneous closure uses walks over the declared family
 
 Discharged by DER-360. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.
 
-- Terms: `obstruction_witness_under_closure_admission`
-- Defines admissions: `obstruction_witness_under_closure_admission`
+- Terms: `obstruction_witness_under_closure_terms`
+- Defines admissions: `obstruction_witness_under_closure_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6559,8 +6559,8 @@ Discharged by DER-360. Every closed-walk action on the admissible pairs of an ob
 
 OWED: For a source step system and a target step system, a rule that produces from the source the target event list of each source event (the field tr of a commuting translation with encoding enc, so that the square commutes), or a statement that no such rule exists, and a statement of whether the resulting translation is determined up to a stated relation. DER-127 carries the translation as supplied data (Sim: enc, tr, comm) and derives that it lifts runs and reachability (run_trHist, lift_reach), sends a source cycle to equal cores (lift_cycle_core) and gives acyclicity from an injective core (acyclic_of_core_injective); nothing in the carried statements chooses tr. The legacy claims table lists the selection and canonicity question as open with no result. Source: 19L57G1@217130a:research/native_bridge/CLAIMS.md (event selection); WAVE3_REPORT.md section 8 (SimulationCycleCollapse). Admission: the target event lists of the translation are supplied by the author of the translation. Discharge: a core-only Lean construction of tr from a described class of source systems with the commuting square, or a carried countermodel where two translations with the same encoding differ on a target observation that factors through the core, stated with its comparison class.
 
-- Terms: `translation_event_list_selection_admission`
-- Defines admissions: `translation_event_list_selection_admission`
+- Terms: `translation_event_list_selection_terms`
+- Defines admissions: `translation_event_list_selection_terms`
 - Derivation: [dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md](../dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6574,8 +6574,8 @@ OWED: For a source step system and a target step system, a rule that produces fr
 
 OWED: A map totals from the record state RSt (a state with a list of recorded leftover pairs) to the Totals of AdmissionCount (term count, count of r assertions, count of s assertions, record length), with the statement that each change Step16 from s to t is sent to a change of the aggregate Step from totals s to totals t, so that the aggregate potential of totals s equals the record potential of s. DER-144 carries the pair-level minimum (fewest_changes16), the potential bound (reach16_potential_le), the projection to the ninth state (step16_proj) and the mass bound (step16_mass_le, reach16_mass_le), and DER-145 uses the mass bound for one-way reachability on RSt (one_way16, no_run_ara16_to_oneTerm16); DER-70 carries the aggregate minimum potential_is_exact_aggregate_minimum and every_run_mass_monotone on Totals; neither side imports the other. Source: H3V7N5QF@e38945d:lean4/Sixteenth/Step.lean and Cost.lean (the source projects to the ninth step, not to the aggregate step); WAVE3_REPORT.md section 8 (FeedbackRecordCost, FeedbackRecordReach). Admission: the pair-level change class and the aggregate change class are two separately declared change systems and the identification of aggregates with record states is a chosen reading. Discharge: a core-only Lean definition of totals with a theorem that every Step16 maps to an aggregate Step and that the potentials agree, or a decided mismatch (a Step16 with no aggregate counterpart) with its comparison class.
 
-- Terms: `record_totals_map_admission`
-- Defines admissions: `record_totals_map_admission`
+- Terms: `record_totals_map_terms`
+- Defines admissions: `record_totals_map_terms`
 - Derivation: [dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md](../dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6589,8 +6589,8 @@ OWED: A map totals from the record state RSt (a state with a list of recorded le
 
 OWED: For every change from a state G to a state H of the four-change system, at least one of the three outcomes nothing left, clearable, uncleared holds, where clearable and uncleared split on whether some one later change K from H is G up to renaming (Undone G H). DER-146 carries each outcome as the relation Leftover.holds, the three cases for addition, removal and identification (removal_clearable, identify_clearable_iff, identify_uncleared_iff) and exclusivity for two of the three pairs (outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un; nothing left against uncleared only by addition_nothing_left and removal_only_clearable, the general argument unformalised), but not totality, which needs Undone or its negation. The legacy classifier leftoverOf is a noncomputable function defined by case split under open Classical; no Lean theorem of the repository states totality of the relation Leftover.holds. The carried theorems cover addition (addition_nothing_left), removal from a well-formed state and identification; the residue to be settled includes a removal from a state that is not well formed (compare removal_needs_wf). Source: H3V7N5QF@e38945d:lean4/Tenth/Step.lean (leftoverOf); WAVE3_REPORT.md section 8 (IdentificationUndo). Admission: excluded middle on Undone (a decidability of Undone for each pair of states). Discharge: a core-only Lean theorem of totality, for example through a decision procedure for Undone by enumerating the finitely many one-change successors of H and searching renamings.
 
-- Terms: `undone_excluded_middle_admission`
-- Defines admissions: `undone_excluded_middle_admission`
+- Terms: `undone_excluded_middle_terms`
+- Defines admissions: `undone_excluded_middle_terms`
 - Derivation: [dag/derivations/08_succession/owe_36_leftover_classification_totality.md](../dag/derivations/08_succession/owe_36_leftover_classification_totality.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6604,8 +6604,8 @@ OWED: For every change from a state G to a state H of the four-change system, at
 
 Discharged for antisymmetric tables by DER-11300 (shiftSum_doubled, shiftSum_antisymmetric, cost3_antisymmetric_iff, shiftSum_ge_twoWay, swapState_least_gap, tri_cost). For every table, at each shift g the shift sum is the loop sum plus the unit-weight objective on the complete graph K_n at g for the cochain e(x,y) plus the same objective at g for -e(y,x); this is an identity at each g, not of least values: the table e(0,1) = e(1,0) = 1 has least shift sum 2 while the loop sum and both least objectives are 0. For antisymmetric tables, the class named below for the factor two, the shift sum at g is exactly twice the K_n objective at g, so the least shift sum is 2 * Phi_1 on K_n, with the same minimisers. The loop part is an exact constant no shift moves; the two-way part is a lower bound, not a closed form, for other tables. The relation between least values for tables that are not antisymmetric is open as OWE-9301. The translation differs from Phi_1 on the path 0 - 1 - 2 already on three terms. Original request: OWED: A translation of the n^2 ordered pairs of a state (loops included, integer table e not required to be antisymmetric, unit weight, shift g in Int^Nat) into rows of a linear system K = e with (M gamma)(x, y) = gamma y - gamma x, together with a statement of the relation between the least shift sum min over g of shiftSum G g and Phi_1 = min over T of the weighted L1 norm of H - d_0 T on a declared finite complex; the factor two on unordered pairs is to be stated when the table is antisymmetric and loop-free. Task: least L1 distance of the table from the image of the coboundary; comparison class: all integer shifts g; cost measure: the unit-weight sum of absolute values. DER-97 carries n plus the least shift sum as the exact change minimum (cost3_iff_min) and DER-148 builds on it for filled marks; DER-114 carries the unit-weight Phi1 for a k-cycle (cycle_unit_minimum) without the ordered-pair carrier, and TFQ-0003 carries Phi_1 on triangle and unfilled 4-cycle data. Source: WAVE2_REPORT.md section 8 and WAVE3_REPORT.md section 8 (GaugeCostDistance, FilledMarkCost); the caveat in the GaugeCostDistance module. Admission: a chosen presentation of ordered pairs as edges with orientation and weights, since loops and two-way sums are not moved by any shift. Discharge: a core-only Lean theorem equating the least shift sum with Phi_1 for the stated class of tables, or a carried statement of the matching of weights and orientations together with the exact residual that no shift moves (the loop and two-way invariants Same3.loop and Same3.twoWay of DER-97 already carry part of this residual).
 
-- Terms: `ordered_pair_edge_cochain_translation_admission`
-- Defines admissions: `ordered_pair_edge_cochain_translation_admission`
+- Terms: `ordered_pair_edge_cochain_translation_terms`
+- Defines admissions: `ordered_pair_edge_cochain_translation_terms`
 - Discharged by: [DER-11300](#der-11300)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6619,8 +6619,8 @@ Discharged for antisymmetric tables by DER-11300 (shiftSum_doubled, shiftSum_ant
 
 OWED: For a state s and a list of m distinct terms such that every two of them are joined by an asserted pair of s (in either order), every k with Split s k satisfies m &lt;= k, hence LeastSplit s k gives m &lt;= k. Task: colour the terms of s so that no asserted pair lies inside one class; comparison class: colourings c from Nat to Fin k; cost measure: the number of classes k. DER-147 carries the monotonicity of the least split number along changes without removal (split_mono, least_split_mono), that no colouring into zero classes exists (split_zero_false), the fixtures where the number rises or falls (fixture_split_rises, fixture_removal_lowers_split) and the least split numbers of the path and of the triangle (least_split_path, least_split_tri); it states no lower bound in terms of cliques and no matching upper bound. Source: the OPEN line of the CarryingMapObstruction module; H3V7N5QF@e38945d paper/second/paper.md D13 states monotonicity only and no clique statement was found there, so this is not a legacy open cell; WAVE3_REPORT.md section 8 (CarryingMapObstruction). Admission: the colouring is of all of Nat and only endpoints of asserted pairs are tested, as in the module. Discharge: a core-only Lean theorem of the stated bound (for example by pigeonhole on a colouring restricted to the clique), with a fixture where the bound is strict; the triangle case, where it is attained, is already least_split_tri.
 
-- Terms: `split_colouring_domain_admission`
-- Defines admissions: `split_colouring_domain_admission`
+- Terms: `split_colouring_domain_terms`
+- Defines admissions: `split_colouring_domain_terms`
 - Derivation: [dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md](../dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6634,8 +6634,8 @@ OWED: For a state s and a list of m distinct terms such that every two of them a
 
 OWED: Decide, for stakes S : Stake, whether 'for every pair of regimes r, s of RungRegime and every Iso r s, HasDemand S r iff HasDemand S s' implies Uniform S: either a core-only theorem of that shape (Uniform is necessary for two-way demand transport), or a stake S with not Uniform S for which that transport holds, which would also state a condition strictly weaker than Uniform. Carried today in WitnessedDifference.RungIso (DER-106): hasDemand_iso_of_uniform (two-way under Uniform), uniform_preserved (LabelPreserved S sigma for every Iso under Uniform), hasDemand_fwd (forward only, under LabelPreserved S sigma, a condition that depends on the given Iso) and the fixture uniform_needed (one non-uniform stake with related regimes of differing demand); uniform_needed does not state that Uniform is necessary. Source: 19L57G1@217130a research/second_iso/lean/SecondIso/Transport.lean (question left undecided) and STATUS.md item Y-2; the RungIso docstring, section 'Left out, OPEN, OWED'. Admission: none is used by the carried results; a use of a stake condition weaker than Uniform before this is discharged would be an unpriced hypothesis on S, declared per use. Discharge: a core-only Lean theorem that the two-way transport for all regimes and Iso implies Uniform S, or a carried stake that is not uniform and has the transport.
 
-- Terms: `stake_weaker_than_uniform_admission`
-- Defines admissions: `stake_weaker_than_uniform_admission`
+- Terms: `stake_weaker_than_uniform_terms`
+- Defines admissions: `stake_weaker_than_uniform_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6649,8 +6649,8 @@ OWED: Decide, for stakes S : Stake, whether 'for every pair of regimes r, s of R
 
 OWED: For RungRegime r, an event e with stepRung r e = some r', and a form f below the form count of r, show that if e is neither admitDatum nor admitInst then Exhausted r f implies Exhausted r' f, and that if e is neither admitInst nor admitRuleAll then Distinguishes r f implies Distinguishes r' f; also that a fresh form of a well-formed regime is exhausted, that genesisRegime has no admitted exhausted form (no f below its form count with Exhausted genesisRegime f), that one form admission of arity one from genesisRegime reaches a regime with an admitted exhausted form, and the four exhibits of the source in which a single event begins or ends exhaustion (exhaustion_begun_by_inst, exhaustion_begun_by_rule, exhaustion_ended_by_datum, exhaustion_ended_by_inst). These are legacy theorems on the legacy carrier; the owed item is their statement on RungRegime, one port. Carried today in WitnessedDifference.RungIso (DER-106): exhausted_iff_not_distinguishes, exhausted_of_rule, exhausted_of_no_inst, exhaustion_instances, exhausted_iso and exhausted_of_le_one (every form of a regime with at most one datum is exhausted); WitnessedDifference.TwoNessFloor (DER-137) carries holdsTwo_step_keep, which is a statement on pairs of data and not on a form; it is a contextual neighbour with the event hypotheses of the second item, alongside the parent DER-106, and not a partial result or a proof dependency (no edge). Source: 19L57G1@217130a research/second_response/lean/SecondResponse/ExhaustStep.lean (exhausted_step_keep, distinguishes_step_keep, fresh_form_exhausted) and Exhaust.lean; WAVE2_REPORT section 8 item 2. Admission: none is used by the carried results; a use of these step-keep statements before they are derived would assume an event-by-event analysis of Exhausted on RungRegime, which differs from the legacy carrier in its well-formedness clauses. Discharge: core-only Lean theorems of the stated shapes on RungRegime, each hypothesis stated as the clause it reads, or a carried fixture showing the legacy form fails on RungRegime together with the corrected statement.
 
-- Terms: `exhaustion_step_keep_admission`
-- Defines admissions: `exhaustion_step_keep_admission`
+- Terms: `exhaustion_step_keep_terms`
+- Defines admissions: `exhaustion_step_keep_terms`
 - Derivation: [dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md](../dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6664,8 +6664,8 @@ OWED: For RungRegime r, an event e with stepRung r e = some r', and a form f bel
 
 OWED: On the carrier St of WitnessedDifference.ObstructionReadings, for every state g with LoopFree g, WF g, g.a = 0 and g.b = 0 or g.b = 1, show that there is n with Reach17 givenA g n and n + 3 = costA g (and the same for givenB with 4 and costB). Task: reach g from givenA. Comparison class: finite sequences of changes none of which is obstructed (Reach17). Cost measure: the number n of changes; the cost costA is size plus two for each destroyed given. Carried today in WitnessedDifference.ObstructionReadings (DER-95): the lower bound cost_lower_bound_A and cost_lower_bound_B for every reached state, and attainment at the two listed targets cleared and oneTerm (cost_bound_attained); the bound fails over all sequences with obstructed changes (cost_bound_fails_A). Source: H3V7N5QF@e38945d lean4/Seventeenth/Embed.lean (fewest_changes17_A, fewest_changes17_B); WAVE2_REPORT section 8 item 2. Admission: a base step relation with an embedding into Reach17, which Omega does not have on this carrier (the legacy proof uses it); where attainment is used before this is discharged it is an unpriced hypothesis per target. Discharge: a core-only Lean theorem of the stated shape, by a direct construction of the sequence on St lists (not through a base step), or a carried counterexample target. Review 2026-11-13 (PR #77, item 77-C): the givenA half of this obligation, as worded above on St listings, is refuted in Lean by DER-503 (owe41_as_worded_false at the fixture clearedRev: costA clearedRev = 4 and no one-change run exists, fewest_depends_on_listing). The wording above is kept as the historical formulation and is not discharged by the counterexample. Owed now: an explicitly stated replacement, for example with a listing hypothesis or with the conclusion taken up to permutation of listings, pending agreement; the givenB half is not addressed.
 
-- Terms: `cost_bound_attainment_admission`
-- Defines admissions: `cost_bound_attainment_admission`
+- Terms: `cost_bound_attainment_terms`
+- Defines admissions: `cost_bound_attainment_terms`
 - Derivation: [dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md](../dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6679,8 +6679,8 @@ OWED: On the carrier St of WitnessedDifference.ObstructionReadings, for every st
 
 OWED: On a two-relation state carrier with terms, two named terms a and b, and assertions of two relations r and s, with the legacy given-pair loss count, show (1) that costA g, defined as size plus two for each destroyed given, equals the cost of the r-part of g plus the number of s atoms of g, and (2) that a well-formed g is reachable from a well-formed s by finite sequences of changes iff the r-part of g is reachable from the r-part of s. Task: reach g from the given state; comparison class: finite sequences of the four changes on the two-relation carrier; cost measure: the number of changes. Carried today in WitnessedDifference.TwoRelationChangeCost (DER-99): additivity of the least change count on the nothing-given carrier (cost_adds_up), and in WitnessedDifference.ObstructionReadings (DER-95) the destroyed-given cost on one relation with two names (costA, costB, with the lower bounds cost_lower_bound_A, cost_lower_bound_B); DER-95 is a contextual source alongside the parent DER-99, with no edge, and the bridge joining the two halves is owed, not completed. Source: H3V7N5QF@e38945d lean4/Eighth/Cost.lean (costA8_eq) and lean4/Eighth/Reach.lean (reach8_iff_r); WAVE2_REPORT section 8 item 2. Admission: none is used by the carried results; the statements with names are an extension of the carrier by two names and a second relation, chosen where used. Discharge: core-only Lean theorems of the stated shapes on a carrier combining the two-relation state of TwoRelationChangeCost with the named terms of ObstructionReadings.
 
-- Terms: `eighth_seed_named_forms_admission`
-- Defines admissions: `eighth_seed_named_forms_admission`
+- Terms: `eighth_seed_named_forms_terms`
+- Defines admissions: `eighth_seed_named_forms_terms`
 - Derivation: [dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md](../dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6694,8 +6694,8 @@ OWED: On a two-relation state carrier with terms, two named terms a and b, and a
 
 OWED: For every k &gt;= 1 and d &gt;= 0, a colouring with values below k on the carrier {0, ..., n} at n = k^(2d+1) + 2d + 1, one below the collision threshold, whose radius-d colour windows at the deep indices d &lt; i, i + d &lt; n are pairwise distinct; with it the threshold k^(2d+1) + 2d + 2 would be the exact chain length from which the task fails (task: separate every pair of distinct deep indices; comparison class: views that factor through the radius-d colour window of a colouring with values below k; cost measure: the alphabet size k at fixed radius d). Carried in DER-100: the collision at and above the threshold for every k and d (colour_window_collision, capacity_bound), and a matching construction only at radius 0 for every k &gt;= 1 (radius_zero_minimum_alphabet) and for two colours at radii 1 and 2 (radius_one_separates_below_threshold, radiusTwo_classification). Source: 19L57G1@217130a research/two_theorems/CLAIMS.md rows TT-07, TT-07c and TT-07o; the general cell is marked open there and a finite check covers k &lt;= 4, d &lt;= 2. Admission: for every alphabet size k and window length 2d+1, a linear sequence of length k^(2d+1) + 2d over k symbols in which the k^(2d+1) windows of that length are pairwise distinct (the de Bruijn sequence theorem, an external classical result that is not carried in core Lean); until discharged, exactness of the threshold may be cited at the carried cases only. Discharge: a core-only Lean construction of such a colouring for every k and d with the distinct-window statement.
 
-- Terms: `de_bruijn_window_sequence_admission`
-- Defines admissions: `de_bruijn_window_sequence_admission`
+- Terms: `de_bruijn_window_sequence_terms`
+- Defines admissions: `de_bruijn_window_sequence_terms`
 - Derivation: [dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md](../dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6709,8 +6709,8 @@ OWED: For every k &gt;= 1 and d &gt;= 0, a colouring with values below k on the 
 
 OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -&gt; Bl S, Bs S -&gt; Bl S, Bc S -&gt; Bl S and F S -&gt; Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; dag/derivations/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell. Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.
 
-- Terms: `located_relation_admission`
-- Defines admissions: `located_relation_admission`
+- Terms: `located_relation_terms`
+- Defines admissions: `located_relation_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6724,8 +6724,8 @@ OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean w
 
 OWED: For every ClauseSet phi of HornSoundnessTransfer with TransfersAbovePoint phi, every carrier alpha : Type (no DecidableEq argument), and every relation r on alpha with Holds r phi, show ClauseHolds r forcesSingleton (the clause r x x -&gt; x = y). Carried today in HornSoundnessTransfer (DER-112): transfers_above_point_of_entails_forces_singleton (the forward direction, on every type), transfers_above_point_iff, forcesSingleton_holds_iff_of_decidableEq and transfers_above_point_imp_entails_forces_singleton (the converse, with an explicit DecidableEq alpha), and the Bool instance bool_converse_fixture. Without the instance the module states the converse is neither carried nor refuted. Source: 19L57G1@217130a research/s9_obligations/lean/S9Obligations/AxiomLattice.lean (the converse with DecidableEq; carriers without decidable identity are named there as an unclosed residual); the HornSoundnessTransfer docstring. Admission: decidable equality on the carrier (a case split on x = y without a classical principle), as an explicit instance argument. Discharge: a core-only Lean theorem of the stated shape with no instance, or a carried reduction of the statement to a named principle about equality (for example stability of equality, not not (x = y) implies x = y, on every type) with that principle's status carried. Discharge recorded 2026-11-12 (DER-403, WitnessedDifference.HornAbovePointConverse): transfers_above_point_imp_entails_forces_singleton holds for every carrier alpha : Type with no DecidableEq argument, with axioms propext and Quot.sound. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a discharged obligation.
 
-- Terms: `decidable_carrier_equality_admission`
-- Defines admissions: `decidable_carrier_equality_admission`
+- Terms: `decidable_carrier_equality_terms`
+- Defines admissions: `decidable_carrier_equality_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6739,8 +6739,8 @@ OWED: For every ClauseSet phi of HornSoundnessTransfer with TransfersAbovePoint 
 
 OWED: Over a carrier of real configurations with a differentiable weight (action) and a one-parameter group of transformations, state and derive the smooth analogue of the carried integer identity: if the weight is invariant under the group and a path is stationary, the associated charge is constant along the path. Carried today in WitnessedDifference.DiscreteNoetherLadder (DER-107): the integer statements stationary_iff_variation, invariant_iff_dual and charge_const over dual numbers on Int, with the premises shown needed by aniso_not_invariant and charge_const_needs_stationarity. The carried module states no reading of the integers as physical quantities, and this item is a mathematical statement over a different carrier, not a physics claim; physics readings stay NONCLAIM. Source: 19L57G1@217130a research/conservation_ladder/CLAIMS.md (CL-14); WitnessedDifference.DiscreteNoetherLadder docstring; WAVE2_REPORT section 8 item 2. Admission: an analysis host (real numbers, derivatives, differentiable weights) that Omega's core-only Lean does not supply, entering as a declared host admission. Discharge: a Lean theorem of the stated shape over a declared real-analysis host with the premises (invariance, stationarity) each shown needed by a countermodel.
 
-- Terms: `real_analysis_host_admission`
-- Defines admissions: `real_analysis_host_admission`
+- Terms: `real_analysis_host_terms`
+- Defines admissions: `real_analysis_host_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6884,10 +6884,10 @@ Finite computation with exact rationals in code/rust/checks/checks_g08/src/bin/c
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
 
-OWED: Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a proper subgroup Z of Z_2; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reaching U(1) from here takes two separate admissions. (a1) Selection (dyadic_integer_thread_selection_admission): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes no dual. (a2) Retopologization (integer_thread_discrete_topology_admission): give the selected Z the discrete topology. Every character is then continuous, and the dual is U(1). This step, not the selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: for (a1), a Lean statement naming the integer selection as a hypothesis, with the inverse-of-three thread as the countermodel; for (a2), a statement that the characters of Z continuous for the 2-adic topology are those trivial on some 2^n Z (finite at each n), with the discrete topology as a separately named hypothesis under which the dual is U(1); for (b), the topology, the continuous dual and the completion as named hypotheses or constructions. Admissions: dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.
+OWED: Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a proper subgroup Z of Z_2; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reaching U(1) from here takes two separate admissions. (a1) Selection (dyadic_integer_thread_selection_terms): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes no dual. (a2) Retopologization (integer_thread_discrete_topology_terms): give the selected Z the discrete topology. Every character is then continuous, and the dual is U(1). This step, not the selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: for (a1), a Lean statement naming the integer selection as a hypothesis, with the inverse-of-three thread as the countermodel; for (a2), a statement that the characters of Z continuous for the 2-adic topology are those trivial on some 2^n Z (finite at each n), with the discrete topology as a separately named hypothesis under which the dual is U(1); for (b), the topology, the continuous dual and the completion as named hypotheses or constructions. Admissions: dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms.
 
-- Terms: `dyadic_integer_thread_selection_admission`, `integer_thread_discrete_topology_admission`
-- Defines admissions: `dyadic_integer_thread_selection_admission`, `integer_thread_discrete_topology_admission`
+- Terms: `dyadic_integer_thread_selection_terms`, `integer_thread_discrete_topology_terms`
+- Defines admissions: `dyadic_integer_thread_selection_terms`, `integer_thread_discrete_topology_terms`
 - Derivation: [dag/derivations/08_finite_to_continuum/owe_47_ftc_integer_selection_on_dyadic_dual.md](../dag/derivations/08_finite_to_continuum/owe_47_ftc_integer_selection_on_dyadic_dual.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6899,10 +6899,10 @@ OWED: Three constructions must be kept apart. (a) Discrete route. For the discre
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
 
-OWED: The circle group U(1), its characters e_k, the normalized Haar measure, and the integral of e_k equal to 1 for k = 0 and 0 otherwise, as the value that the normalized dyadic sums of DER-176 and the normalized finite sums of DER-175 take. Carried today only in the Mathlib-dependent legacy file atlas/finite_to_continuum/lean4/circle_haar.lean (finiteCircleAverage_eq_haar, dyadic_character_haar_limit), which this repository's core-only Lean cannot import. Discharge: a statement over a declared analysis host with the circle and its measure supplied, plus the identification with the finite sums of DER-176. Admission: circle_haar_integral_admission.
+OWED: The circle group U(1), its characters e_k, the normalized Haar measure, and the integral of e_k equal to 1 for k = 0 and 0 otherwise, as the value that the normalized dyadic sums of DER-176 and the normalized finite sums of DER-175 take. Carried today only in the Mathlib-dependent legacy file atlas/finite_to_continuum/lean4/circle_haar.lean (finiteCircleAverage_eq_haar, dyadic_character_haar_limit), which this repository's core-only Lean cannot import. Discharge: a statement over a declared analysis host with the circle and its measure supplied, plus the identification with the finite sums of DER-176. Admission: circle_haar_integral_terms.
 
-- Terms: `circle_haar_integral_admission`
-- Defines admissions: `circle_haar_integral_admission`
+- Terms: `circle_haar_integral_terms`
+- Defines admissions: `circle_haar_integral_terms`
 - Derivation: [dag/derivations/08_finite_to_continuum/owe_48_ftc_circle_dual_and_haar_integral.md](../dag/derivations/08_finite_to_continuum/owe_48_ftc_circle_dual_and_haar_integral.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6914,10 +6914,10 @@ OWED: The circle group U(1), its characters e_k, the normalized Haar measure, an
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
 
-OWED: DER-176 takes a primitive 2^n-th root at each level as a hypothesis, and over the integers no level n &gt;= 2 has one (no_integer_dyadic_root). Owed: one exact scalar ring without zero divisors carrying a compatible family zeta_n with zeta_(n+1)^2 = zeta_n, primitive at every level. A constructive route: the cyclotomic quotients Z[x]/(x^(2^(n-1)) + 1) with x as zeta_n, and their direct limit, with the absence of zero divisors shown for each quotient. Discharge: a core-only Lean construction meeting the PrimitiveRoot structure of DER-176 at every n. Admission: primitive_dyadic_root_tower_admission.
+OWED: DER-176 takes a primitive 2^n-th root at each level as a hypothesis, and over the integers no level n &gt;= 2 has one (no_integer_dyadic_root). Owed: one exact scalar ring without zero divisors carrying a compatible family zeta_n with zeta_(n+1)^2 = zeta_n, primitive at every level. A constructive route: the cyclotomic quotients Z[x]/(x^(2^(n-1)) + 1) with x as zeta_n, and their direct limit, with the absence of zero divisors shown for each quotient. Discharge: a core-only Lean construction meeting the PrimitiveRoot structure of DER-176 at every n. Admission: primitive_dyadic_root_tower_terms.
 
-- Terms: `primitive_dyadic_root_tower_admission`
-- Defines admissions: `primitive_dyadic_root_tower_admission`
+- Terms: `primitive_dyadic_root_tower_terms`
+- Defines admissions: `primitive_dyadic_root_tower_terms`
 - Derivation: [dag/derivations/08_finite_to_continuum/owe_49_ftc_primitive_dyadic_root_tower.md](../dag/derivations/08_finite_to_continuum/owe_49_ftc_primitive_dyadic_root_tower.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -6929,10 +6929,10 @@ OWED: DER-176 takes a primitive 2^n-th root at each level as a hypothesis, and o
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Outside models and analysis
 
-OWED: The defect carriers of DER-180 enclose the exact value only when the declared constant C bounds the defect (for the trapezoid rule, M2 bounds |f''|), and the Neville output of DER-181 is a limit only when the data have a polynomial finite-size expansion with a bounded remainder. Neither is derived for any observable of the programme; the source modules supply them as constructor arguments. Discharge: for a named observable, a statement of its regularity bound, or a finite certificate of the constant, with the understated-constant countermodel of DER-180 showing it is needed. Admission: declared_regularity_constant_admission.
+OWED: The defect carriers of DER-180 enclose the exact value only when the declared constant C bounds the defect (for the trapezoid rule, M2 bounds |f''|), and the Neville output of DER-181 is a limit only when the data have a polynomial finite-size expansion with a bounded remainder. Neither is derived for any observable of the programme; the source modules supply them as constructor arguments. Discharge: for a named observable, a statement of its regularity bound, or a finite certificate of the constant, with the understated-constant countermodel of DER-180 showing it is needed. Admission: declared_regularity_constant_terms.
 
-- Terms: `declared_regularity_constant_admission`
-- Defines admissions: `declared_regularity_constant_admission`
+- Terms: `declared_regularity_constant_terms`
+- Defines admissions: `declared_regularity_constant_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -7277,7 +7277,7 @@ OWED (conjecture plus imports): for finite cochain windows (graph and 2-complex 
 
 OWED: Shannon entropy H(p) = -sum p_i log2 p_i, the source coding theorem (expected code length at least H, achievable within one bit) and the noisy channel coding theorem. Carried today in core Lean: the counting (Hartley) form, an injective fixed-width binary code of N letters exists exactly at width w with N &lt;= 2^w (Computation.BinaryCoding), Shannon expansion and NAND completeness (Computation.BooleFromDifference), and the circuit-counting obstruction (Computation.CircuitCounting). The probabilistic and asymptotic statements need real logarithms and limits, which core Lean does not supply; they belong with the finite-to-continuum bridge. Source: route of integration_computation/PLAN.md (Boole to Shannon); not in the legacy Lean. Discharge: a declared real-analysis host admission and Kraft's inequality first (Kraft is rational and could be carried in core). Update 2026-11-12: the single-shot source coding theorem for sources given by integer counts is now carried in core Lean without a real host, with logarithms cleared: Kraft's inequality and its converse (DER-501) and n^n &lt;= 2^(sum n_i l_i) * prod n_i^n_i with attainment within one bit per symbol (DER-502). Still owed here: real-valued entropy, irrational probabilities, block coding and limit theorems, uniquely decodable non-prefix codes (McMillan), and the noisy channel coding theorem.
 
-- Terms: `real_analysis_host_admission`
+- Terms: `real_analysis_host_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -7306,8 +7306,8 @@ OWED: qubit systems, an efficiently specified finite gate set, ancillas, computa
 
 OWED: for d x d complex matrices, depolarizing at rate p multiplies the trace distance of equal-trace states by exactly (1 - p), unitaries preserve it, and along a history with rates p_i the distance is multiplied by prod (1 - p_i) &lt;= (1 - p)^t &lt;= 1/(1 + p t); on rational Bloch vectors with rational rotations the squared distance is multiplied by prod (1 - p_i)^2 and (v.sigma)^2 = (v.v) I. TFQM@fdf9bbd6 lean4/QcEntropySink.lean carries these with Mathlib (tn_conj, depol_dist, run_dist, run_dist_le, decay_le_inv, sqDist_runB, blochMat_sq); the supremum over the unitary group is not core Lean. The scalar parts ((1-p)^t &lt;= 1/(1+pt) by Bernoulli) are rational and could be carried in core. The models are recurrences, not a physical device. Source: atlas computation_proofs.md sections 2.6, 2.7. Discharge: a declared complex-matrix host, or a core restatement on rational Bloch vectors only.
 
-- Terms: `complex_matrix_host_admission`
-- Defines admissions: `complex_matrix_host_admission`
+- Terms: `complex_matrix_host_terms`
+- Defines admissions: `complex_matrix_host_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -8066,7 +8066,7 @@ In lean4/WitnessedDifference/TsirelsonOperatorSOS.lean (core-only reconstruction
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
 
-In lean4/WitnessedDifference/NoCloningStorage.lean (core-only reconstruction of PFP@8050c66:code/rust/core_quantum_physics/src/no_cloning.rs and classical_storage.rs with their tests code/rust/tests/core_quantum_physics/classical_storage.rs and states_channels_exact_tests.rs, and of TFQM@127b151:dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md (CONDITIONAL sketch), code/python/src/majorana/test_no_cloning.py, dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md and the classical-storage obstruction of dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md; layer structural obstruction, no physical reading): over Z[i] (GaussianInt of GaussianIntQuantumReadout), z z = z m forces z = 0 or z = m (gram_cases; normalised form idempotent_cases, z = z^2 forces z in {0, 1}), using that Z[i] has no zero divisors (gmul_eq_zero via gnorm_gmul). For vectors as lists over Z[i] with the Hermitian inner product ip and the Kronecker product tensor, inner products of Kronecker products factor (ip_tensor). If a map U preserves the inner product of the inputs psi (x) e, phi (x) e and sends them to psi (x) psi, phi (x) phi, then z z = z &lt;e, e&gt; for z = &lt;psi, phi&gt; (no_cloning_gram); if U preserves the Gram matrix of the two inputs and clones both, psi and phi are orthogonal or equal (no_cloning_pair; no linearity or unitarity of U and no normalisation assumed, equal norms are forced); if U preserves the whole Gram matrix of the two inputs, the blank is nonzero and the outputs are alpha (psi (x) psi), beta (phi (x) phi) for any scalars (in particular phases), the squared overlap t is 0 or &lt;psi, psi&gt; &lt;phi, phi&gt;, the cleared form of t (1 - t) = 0 for the transition probability (no_cloning_up_to_scalar). Cleared instance psi = (5, 0), phi = (3, 4): overlap 15, norms 25, 15 * 25 != 15^2, no cloner, and none up to output scalars since t = 225 != 625 (pair_50_34_values, pair_50_34_not_clonable, pair_50_34_not_clonable_up_to_scalar); the CNOT permutation clones the orthogonal pair |0&gt;, |1&gt; (cnot_clones_basis). Linearity: every additive map on Z^4 copying |0&gt;, |1&gt; into the blank |0&gt; sends |+&gt;|0&gt; to |00&gt; + |11&gt;, never a multiple of |+&gt;|+&gt; (additive_copy_forced), with CNOT as instance (cnot_instance) and the legacy toy map shown non-injective (basisCloner_not_injective); the linear classical copy broadcasts (both marginals w) but is not the product clone w (x) w on a mixed weight, and the product clone is quadratic (copy_broadcasts_not_clones). Six Pauli eigenstates: |0&gt;&lt;0| + |1&gt;&lt;1| = |+&gt;&lt;+| + |-&gt;&lt;-| and the clone sums differ by -1/2 at (00, 11) and (11, 00) (xz_completeness_and_clone_defect), so no additive map clones |0&gt;, |1&gt;, |+&gt;, |-&gt; (no_additive_xz_cloner, stated for an Int-valued additive Psi = 2 Phi on integer real 2 x 2 matrices with Psi(2 rho) = (2 rho) (x) (2 rho)), while an additive map clones |0&gt;, |1&gt;, |+&gt; (three_states_clonable); Z measure-and-prepare clones the Z basis and preserves trace (cloneZ_facts); squared overlaps are 1, 0, 1/2 (six_state_overlaps); exactly 10 of the 64 subsets are pairwise equal-or-orthogonal, the maximal ones the three antipodal pairs (six_state_census); x &lt;= x^2 on [0, 1] forces x in {0, 1} (le_square_endpoint). Classical storage: for a finite list of letters (effect F_l, preparation s_l, rational entries cleared by common denominators D and E; the cleared effect trace sum T fixes D = T / 2, so the effects are scaled to total trace 2) with positive semidefinite effects and positive semidefinite preparations of common cleared trace E, the average survival S of Phi(rho) = sum_l tr(F_l rho) s_l over Z+, Z-, X+, X- (total = 8 E T S) satisfies 6 E T - total = 2 sum_l D E d_l, that is 3/4 - S = (1/8) sum_l d_l with d_l = w_l - f_X s_X - f_Z s_Z (storage_gap_identity), d_l &gt;= 0 by a square-root-free Cauchy-Schwarz step (slack_nonneg), hence S &lt;= 3/4 (storage_bound), and S = 1 (the identity channel) is out of reach (identity_storage_not_classical). Bound: task, transfer of an unknown qubit through a finite classical alphabet scored on four equiprobable probes; comparison class, all such letter lists (every measure-and-prepare qubit channel with rational data); cost measure, the average survival S (a score); value, max S = 3/4, attained by Z storage (z_storage_attains, survivals 1, 1, 1/2, 1/2) and by rotated projective storage along (3/5) X + (4/5) Z (rotated_storage_attains) and refined letters (refined_storage_attains); Y storage has S = 1/2 (y_storage_margin). Negative fixtures: a nonpositive effect reaches S = 1, a nonpositive preparation exceeds 3/4, and preparations of traces 2 and 1 have no common E and exceed the bound at E = 1 (storage_refusals, mixedTrace_no_common_E); the effect scale is not a refusal, since T fixes D. Differences from the source: the PFP doc states non-clonability by any linear unitary, here only Gram preservation of the two inputs is assumed and vector and ray cloning are separated; source normalisation is dropped; the legacy linearity harness checks one non-injective map, here every additive map; broadcasting is separated from product cloning; the six-state record's note says 13 subsets, the census gives 10; the storage bound needs only the trace of sum_l F_l = I; the six-state no-cloner covers Int-valued Psi on integer real matrices, not Q(i)-valued maps. Rust: code/rust/checks/checks_g05/src/bin/check_no_cloning_storage.rs replays t(1 - t) = 1/4, 0, 0, the cleared pair, the Gram witness, a noncommuting broadcasting pair (theorem cited), the cited fidelity formula value 5/6, the census and defect, and the storage certificates on explicit channels with refusals. Admissions: Lean core host, the Kronecker list as composite (composite_tensor_pairing_admission), additivity of cloning maps as a hypothesis (frame_additivity_admission), chosen carriers, 2 x 2 positivity as nonnegative diagonal and determinant, the measure-and-prepare form of classical storage taken from the source. OPEN/OWED: the converse for orthogonal families beyond CNOT, the broadcasting theorem, the 5/6 cloning fidelity, complete positivity of the X and Y measure-and-prepare maps, fidelity monotonicity, the operational derivation of the measure-and-prepare form, real or continuum versions.
+In lean4/WitnessedDifference/NoCloningStorage.lean (core-only reconstruction of PFP@8050c66:code/rust/core_quantum_physics/src/no_cloning.rs and classical_storage.rs with their tests code/rust/tests/core_quantum_physics/classical_storage.rs and states_channels_exact_tests.rs, and of TFQM@127b151:dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md (CONDITIONAL sketch), code/python/src/majorana/test_no_cloning.py, dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md and the classical-storage obstruction of dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md; layer structural obstruction, no physical reading): over Z[i] (GaussianInt of GaussianIntQuantumReadout), z z = z m forces z = 0 or z = m (gram_cases; normalised form idempotent_cases, z = z^2 forces z in {0, 1}), using that Z[i] has no zero divisors (gmul_eq_zero via gnorm_gmul). For vectors as lists over Z[i] with the Hermitian inner product ip and the Kronecker product tensor, inner products of Kronecker products factor (ip_tensor). If a map U preserves the inner product of the inputs psi (x) e, phi (x) e and sends them to psi (x) psi, phi (x) phi, then z z = z &lt;e, e&gt; for z = &lt;psi, phi&gt; (no_cloning_gram); if U preserves the Gram matrix of the two inputs and clones both, psi and phi are orthogonal or equal (no_cloning_pair; no linearity or unitarity of U and no normalisation assumed, equal norms are forced); if U preserves the whole Gram matrix of the two inputs, the blank is nonzero and the outputs are alpha (psi (x) psi), beta (phi (x) phi) for any scalars (in particular phases), the squared overlap t is 0 or &lt;psi, psi&gt; &lt;phi, phi&gt;, the cleared form of t (1 - t) = 0 for the transition probability (no_cloning_up_to_scalar). Cleared instance psi = (5, 0), phi = (3, 4): overlap 15, norms 25, 15 * 25 != 15^2, no cloner, and none up to output scalars since t = 225 != 625 (pair_50_34_values, pair_50_34_not_clonable, pair_50_34_not_clonable_up_to_scalar); the CNOT permutation clones the orthogonal pair |0&gt;, |1&gt; (cnot_clones_basis). Linearity: every additive map on Z^4 copying |0&gt;, |1&gt; into the blank |0&gt; sends |+&gt;|0&gt; to |00&gt; + |11&gt;, never a multiple of |+&gt;|+&gt; (additive_copy_forced), with CNOT as instance (cnot_instance) and the legacy toy map shown non-injective (basisCloner_not_injective); the linear classical copy broadcasts (both marginals w) but is not the product clone w (x) w on a mixed weight, and the product clone is quadratic (copy_broadcasts_not_clones). Six Pauli eigenstates: |0&gt;&lt;0| + |1&gt;&lt;1| = |+&gt;&lt;+| + |-&gt;&lt;-| and the clone sums differ by -1/2 at (00, 11) and (11, 00) (xz_completeness_and_clone_defect), so no additive map clones |0&gt;, |1&gt;, |+&gt;, |-&gt; (no_additive_xz_cloner, stated for an Int-valued additive Psi = 2 Phi on integer real 2 x 2 matrices with Psi(2 rho) = (2 rho) (x) (2 rho)), while an additive map clones |0&gt;, |1&gt;, |+&gt; (three_states_clonable); Z measure-and-prepare clones the Z basis and preserves trace (cloneZ_facts); squared overlaps are 1, 0, 1/2 (six_state_overlaps); exactly 10 of the 64 subsets are pairwise equal-or-orthogonal, the maximal ones the three antipodal pairs (six_state_census); x &lt;= x^2 on [0, 1] forces x in {0, 1} (le_square_endpoint). Classical storage: for a finite list of letters (effect F_l, preparation s_l, rational entries cleared by common denominators D and E; the cleared effect trace sum T fixes D = T / 2, so the effects are scaled to total trace 2) with positive semidefinite effects and positive semidefinite preparations of common cleared trace E, the average survival S of Phi(rho) = sum_l tr(F_l rho) s_l over Z+, Z-, X+, X- (total = 8 E T S) satisfies 6 E T - total = 2 sum_l D E d_l, that is 3/4 - S = (1/8) sum_l d_l with d_l = w_l - f_X s_X - f_Z s_Z (storage_gap_identity), d_l &gt;= 0 by a square-root-free Cauchy-Schwarz step (slack_nonneg), hence S &lt;= 3/4 (storage_bound), and S = 1 (the identity channel) is out of reach (identity_storage_not_classical). Bound: task, transfer of an unknown qubit through a finite classical alphabet scored on four equiprobable probes; comparison class, all such letter lists (every measure-and-prepare qubit channel with rational data); cost measure, the average survival S (a score); value, max S = 3/4, attained by Z storage (z_storage_attains, survivals 1, 1, 1/2, 1/2) and by rotated projective storage along (3/5) X + (4/5) Z (rotated_storage_attains) and refined letters (refined_storage_attains); Y storage has S = 1/2 (y_storage_margin). Negative fixtures: a nonpositive effect reaches S = 1, a nonpositive preparation exceeds 3/4, and preparations of traces 2 and 1 have no common E and exceed the bound at E = 1 (storage_refusals, mixedTrace_no_common_E); the effect scale is not a refusal, since T fixes D. Differences from the source: the PFP doc states non-clonability by any linear unitary, here only Gram preservation of the two inputs is assumed and vector and ray cloning are separated; source normalisation is dropped; the legacy linearity harness checks one non-injective map, here every additive map; broadcasting is separated from product cloning; the six-state record's note says 13 subsets, the census gives 10; the storage bound needs only the trace of sum_l F_l = I; the six-state no-cloner covers Int-valued Psi on integer real matrices, not Q(i)-valued maps. Rust: code/rust/checks/checks_g05/src/bin/check_no_cloning_storage.rs replays t(1 - t) = 1/4, 0, 0, the cleared pair, the Gram witness, a noncommuting broadcasting pair (theorem cited), the cited fidelity formula value 5/6, the census and defect, and the storage certificates on explicit channels with refusals. Admissions: Lean core host, the Kronecker list as composite (composite_tensor_pairing_terms), additivity of cloning maps as a hypothesis (frame_additivity_terms), chosen carriers, 2 x 2 positivity as nonnegative diagonal and determinant, the measure-and-prepare form of classical storage taken from the source. OPEN/OWED: the converse for orthogonal families beyond CNOT, the broadcasting theorem, the 5/6 cloning fidelity, complete positivity of the X and Y measure-and-prepare maps, fidelity monotonicity, the operational derivation of the measure-and-prepare form, real or continuum versions.
 
 - Terms: `S0_lean_core_host`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
@@ -8082,7 +8082,7 @@ In lean4/WitnessedDifference/NoCloningStorage.lean (core-only reconstruction of 
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
 
-In lean4/WitnessedDifference/LocalTomographyTensor.lean (core-only reconstruction of TFQM@127b151:code/rust/src/finite_probability/complex_selection.rs, code/python/src/qm/complex_selection.py, code/lean4/ComplexFieldSelection.lean, code/lean4/BilinearProduct.lean, lean4/TensorProductImport.lean, lean4/FrontierEntanglingPhase.lean, code/rust/src/qm/report_fiber.rs, dag/derivations/27_tensor_composition (TFQ-0410 to TFQ-0416, qm_071) and finite_quantum_foundations_proofs.md, and of PFP@8050c66:code/rust/core_quantum_physics/src/operational_axiom_selection.rs, composition_tomography.rs and the tests descent_census.rs and product_non_factorization.rs; layers formal distinction, structural obstruction and operational specification; no minimum or bound is claimed): with K d n = n + d C(n, 2), equal to DER-72's carrierDimK (K_eq_carrierDimK), 4 (K_d(nm) - K_d(n) K_d(m)) = d (2 - d) n m (n - 1)(m - 1) for all n, m (dimension_identity); for n, m &gt;= 2 multiplicativity holds iff d = 0 or d = 2 (K_mul_iff; the source states the selection for multiplicativity over all n, m &gt;= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity), so among positive d only d = 2 (positive_parameter_selects_two), and der72_case re-derives DER-72's statement; the real deficit is C(n,2) C(m,2) and the quaternionic excess 8 C(n,2) C(m,2) (real_deficit, quaternion_excess), with the table 16/16, 9/10, 36/28, 64/64, 27/36, 216/120 (count_table); for two real qutrits K_1(9) = 45 = 36 + 9 (real_qutrit_deficit). For d in {1, 2} the Kronecker map of local Hermitian spaces is injective, so the count equality is equivalent to the local products filling the composite (cited, not stated; the real 2 x 2 case is hidden_direction_unique); for d = 4 local products are not Hermitian and the count is not the relevant test. Real witness: Delta = Y (x) Y is trace-orthogonal to every A (x) B with A real symmetric (real_product_orthogonality); the scaled states I +- Delta are positive semidefinite by an explicit Gram identity (rho_psd), agree on all such products (rho_same_product_statistics) and give +-4 on Delta (rho_separated); on symmetric 4 x 4 matrices the product pairings determine everything except the Delta coordinate (hidden_direction_unique). An integer 2 x 2 matrix anticommuting with X and Z is skew, so no integer matrix, symmetric or not, squares to k^2 I with k != 0 and anticommutes with X and Z (anticommute_XZ_forces_skew, no_real_pauli_y; the cleared form of: no rational R with R^2 = I anticommutes with X and Z), and sigma_y (x) sigma_y = -Delta over Z[i] (sigmaY_complex_witness). Over Z[i] (cleared Q(i) data): the scaled witness is the Lagrange square |conj a0 b1 - conj a1 b0|^2 on product vectors (witness_on_product), nonnegative on product mixtures (witness_nonneg_on_mixtures) and -2 on the scaled Bell state, which is no positive multiple of a Z[i] product mixture with nonnegative integer weights (bell_not_separable); separability is thus over Q(i) (cleared Q(i)-rational separable decompositions), which is weaker than separability over C; product vectors are taken up to nonzero integer multiples, and a Gaussian multiple lambda reduces to the integer |lambda|^2 by replacing a with conj(lambda) a (cited, not stated); the Bell state and the dephased mixture share their computational table and the witness reads 0 on the mixture (bell_mixture_collision); the uniform-table state (1,1,1,-1)/2 is entangled (uniform_table_entangled); the 2 x 2 product defect is +-det at each cell (table_defect). Premise countermodels: Gamma(2 rho_B) = SWAP, negative on the singlet, block positive on products; the controlled shift maps the separable seed to 2 rho_B and its inverse takes SWAP negative on |-,1&gt; (cone_countermodels, swap_block_positive); the twisted gate Gamma Ad_C Gamma and the dephased gate agree with Ad_C on basis inputs but read 4 versus 0 and 2 versus 4 on coherent product tests, and dephasing identifies 2 rho_B with 2 rho_C (calibration_countermodels). No signalling: for V over Z[i] with V^dagger V = s I and for Kraus families with sum V^dagger V = s I, the reduced state on A is s times the original (no_signalling, no_signalling_channel). Entangling phase: for u = p / q, psi_u is a product iff u = 1 (psiU_product_iff), the squared concurrence formula holds in scaled form (concurrence_formula), diag(1,1,1,u) maps psi_1 to psi_u (phase_gate_entangles), and local maps keep a zero coefficient determinant (local_ops_keep_product_det). On Bool x Bool, an additive map sending Kronecker deltas to Kronecker deltas is the Kronecker product (additive_kronecker_unique, embed_eq_tensor), with homogeneity over Int implied by additivity (additive_int_linear); rivals that drop the delta law, left additivity or covariance exist (dumpRight_rival, gateLeft_rival, sumRival_not_covariant) while the Kronecker product is covariant (tensor_covariant). Rust (code/rust/checks/checks_g04/src/bin/check_local_tomography.rs, exact rationals and Q(i)): the span tuples (3,10,9,9,0), (4,16,16,16,0), (6,28,31,28,6), product fiducials, the two-qubit tomographic basis, the doubled hidden-coordinate countermodel, and the Tiles state, which is PPT with range(rho) equal to the orthogonal complement of an unextendible product basis; its entanglement follows from the cited range criterion (product vectors of a separable decomposition lie in the range), which is not checked. Declared: the Kronecker trace pairing of composites (composite_tensor_pairing_admission); rational data only, through cleared denominators.
+In lean4/WitnessedDifference/LocalTomographyTensor.lean (core-only reconstruction of TFQM@127b151:code/rust/src/finite_probability/complex_selection.rs, code/python/src/qm/complex_selection.py, code/lean4/ComplexFieldSelection.lean, code/lean4/BilinearProduct.lean, lean4/TensorProductImport.lean, lean4/FrontierEntanglingPhase.lean, code/rust/src/qm/report_fiber.rs, dag/derivations/27_tensor_composition (TFQ-0410 to TFQ-0416, qm_071) and finite_quantum_foundations_proofs.md, and of PFP@8050c66:code/rust/core_quantum_physics/src/operational_axiom_selection.rs, composition_tomography.rs and the tests descent_census.rs and product_non_factorization.rs; layers formal distinction, structural obstruction and operational specification; no minimum or bound is claimed): with K d n = n + d C(n, 2), equal to DER-72's carrierDimK (K_eq_carrierDimK), 4 (K_d(nm) - K_d(n) K_d(m)) = d (2 - d) n m (n - 1)(m - 1) for all n, m (dimension_identity); for n, m &gt;= 2 multiplicativity holds iff d = 0 or d = 2 (K_mul_iff; the source states the selection for multiplicativity over all n, m &gt;= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity), so among positive d only d = 2 (positive_parameter_selects_two), and der72_case re-derives DER-72's statement; the real deficit is C(n,2) C(m,2) and the quaternionic excess 8 C(n,2) C(m,2) (real_deficit, quaternion_excess), with the table 16/16, 9/10, 36/28, 64/64, 27/36, 216/120 (count_table); for two real qutrits K_1(9) = 45 = 36 + 9 (real_qutrit_deficit). For d in {1, 2} the Kronecker map of local Hermitian spaces is injective, so the count equality is equivalent to the local products filling the composite (cited, not stated; the real 2 x 2 case is hidden_direction_unique); for d = 4 local products are not Hermitian and the count is not the relevant test. Real witness: Delta = Y (x) Y is trace-orthogonal to every A (x) B with A real symmetric (real_product_orthogonality); the scaled states I +- Delta are positive semidefinite by an explicit Gram identity (rho_psd), agree on all such products (rho_same_product_statistics) and give +-4 on Delta (rho_separated); on symmetric 4 x 4 matrices the product pairings determine everything except the Delta coordinate (hidden_direction_unique). An integer 2 x 2 matrix anticommuting with X and Z is skew, so no integer matrix, symmetric or not, squares to k^2 I with k != 0 and anticommutes with X and Z (anticommute_XZ_forces_skew, no_real_pauli_y; the cleared form of: no rational R with R^2 = I anticommutes with X and Z), and sigma_y (x) sigma_y = -Delta over Z[i] (sigmaY_complex_witness). Over Z[i] (cleared Q(i) data): the scaled witness is the Lagrange square |conj a0 b1 - conj a1 b0|^2 on product vectors (witness_on_product), nonnegative on product mixtures (witness_nonneg_on_mixtures) and -2 on the scaled Bell state, which is no positive multiple of a Z[i] product mixture with nonnegative integer weights (bell_not_separable); separability is thus over Q(i) (cleared Q(i)-rational separable decompositions), which is weaker than separability over C; product vectors are taken up to nonzero integer multiples, and a Gaussian multiple lambda reduces to the integer |lambda|^2 by replacing a with conj(lambda) a (cited, not stated); the Bell state and the dephased mixture share their computational table and the witness reads 0 on the mixture (bell_mixture_collision); the uniform-table state (1,1,1,-1)/2 is entangled (uniform_table_entangled); the 2 x 2 product defect is +-det at each cell (table_defect). Premise countermodels: Gamma(2 rho_B) = SWAP, negative on the singlet, block positive on products; the controlled shift maps the separable seed to 2 rho_B and its inverse takes SWAP negative on |-,1&gt; (cone_countermodels, swap_block_positive); the twisted gate Gamma Ad_C Gamma and the dephased gate agree with Ad_C on basis inputs but read 4 versus 0 and 2 versus 4 on coherent product tests, and dephasing identifies 2 rho_B with 2 rho_C (calibration_countermodels). No signalling: for V over Z[i] with V^dagger V = s I and for Kraus families with sum V^dagger V = s I, the reduced state on A is s times the original (no_signalling, no_signalling_channel). Entangling phase: for u = p / q, psi_u is a product iff u = 1 (psiU_product_iff), the squared concurrence formula holds in scaled form (concurrence_formula), diag(1,1,1,u) maps psi_1 to psi_u (phase_gate_entangles), and local maps keep a zero coefficient determinant (local_ops_keep_product_det). On Bool x Bool, an additive map sending Kronecker deltas to Kronecker deltas is the Kronecker product (additive_kronecker_unique, embed_eq_tensor), with homogeneity over Int implied by additivity (additive_int_linear); rivals that drop the delta law, left additivity or covariance exist (dumpRight_rival, gateLeft_rival, sumRival_not_covariant) while the Kronecker product is covariant (tensor_covariant). Rust (code/rust/checks/checks_g04/src/bin/check_local_tomography.rs, exact rationals and Q(i)): the span tuples (3,10,9,9,0), (4,16,16,16,0), (6,28,31,28,6), product fiducials, the two-qubit tomographic basis, the doubled hidden-coordinate countermodel, and the Tiles state, which is PPT with range(rho) equal to the orthogonal complement of an unextendible product basis; its entanglement follows from the cited range criterion (product vectors of a separable decomposition lie in the range), which is not checked. Declared: the Kronecker trace pairing of composites (composite_tensor_pairing_terms); rational data only, through cleared denominators.
 
 - Terms: `S0_lean_core_host`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
@@ -8487,8 +8487,8 @@ In lean4/WitnessedDifference/PresentationIdentity.lean (spine rung 6 exit test: 
 
 OWED: for finite presentations (DiffObs with PresIso, DER-700), the map from identifications of two presentations to their isomorphisms is an equivalence, every isomorphism kept, not only their existence. DER-701 states the truncated form in Lean and shows that with Lean's equality the untruncated form holds only at presentations whose sole automorphism is refl (xorObs_aut_not_from_host_eq): a limit of the host, since a Lean equality has at most one proof. Planned track (dag/derivations/08_finite_to_continuum/cubical_agda_track.md): restate DiffObs, Bij and PresIso in Cubical Agda, where univalence is a theorem of the host, and state the structure identity principle for presentations there; separately, ask whether the Codex's own notion of identification (rung 7) yields it without a univalent host. Nothing is installed or built for this track yet. Admission: the univalent host, named here and not used by any derived node. Discharge: a checked Cubical Agda statement of the equivalence for finite presentations, with xorObs as the worked case, or a Codex-native derivation.
 
-- Terms: `univalent_identity_host_admission`
-- Defines admissions: `univalent_identity_host_admission`
+- Terms: `univalent_identity_host_terms`
+- Defines admissions: `univalent_identity_host_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -9005,10 +9005,10 @@ No phase, no derivative and no limit is used or stated here.
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Succession
 
-OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_admission.
+OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_terms.
 
-- Terms: `action_continuum_bridge_admission`
-- Defines admissions: `action_continuum_bridge_admission`
+- Terms: `action_continuum_bridge_terms`
+- Defines admissions: `action_continuum_bridge_terms`
 - Derivation: No path mapped.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
@@ -9137,10 +9137,10 @@ the world outside the admitted model.
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Authority and receipts
 
-OWED: DER-349 states the fibre criterion for the justified no-change, for the kinds of local green and global red, and for obligations, over supplied abstract models. It establishes nothing about a running system or an institution. Owed, each as a separate item: (1) a proposal type in an engine with an explicit no-change variant and a check that a deployed responder meets Correct on a declared set of presentations; in the repositories audited on 2026-11-14 no proposal type has such a variant. (2) Authority: a statement that separates who proposes, who evaluates and who authorizes by something other than supplied labels; DER-189 and TFQ-0684 give the split-class statement for authorization, and the fixtures of DER-349 compare role and identity strings only. (3) Time: a validity window for evidence and a statement of what stale evidence supports; the Rust check of DER-349 withholds evaluation on stale evidence by rule, with no Lean statement. (4) Dependent sensors: a count of independent observations under a declared dependence model, with rates; DER-349 has two stipulated fixtures only. (5) Model membership: whether the admitted presentations contain the actual situation. No replay or recomputation inside the model can discharge this item; it needs an attestation from outside the model, and what such an attestation is stays open. (6) One statement covering the three kinds of local green and global red together, including the empty report class of DER-15 and DER-117 and a common-action failure that no pair of presentations shows (the three-model fixture of DER-117). (7) A check that a system obeys CertRule, including a handoff summary that carries every obligation that is not discharged. Discharge of an item needs its own statement, model and check; citing DER-349 or a passing fixture run does not discharge any of them. Admission reserved for the layer: accountability_operational_binding_admission.
+OWED: DER-349 states the fibre criterion for the justified no-change, for the kinds of local green and global red, and for obligations, over supplied abstract models. It establishes nothing about a running system or an institution. Owed, each as a separate item: (1) a proposal type in an engine with an explicit no-change variant and a check that a deployed responder meets Correct on a declared set of presentations; in the repositories audited on 2026-11-14 no proposal type has such a variant. (2) Authority: a statement that separates who proposes, who evaluates and who authorizes by something other than supplied labels; DER-189 and TFQ-0684 give the split-class statement for authorization, and the fixtures of DER-349 compare role and identity strings only. (3) Time: a validity window for evidence and a statement of what stale evidence supports; the Rust check of DER-349 withholds evaluation on stale evidence by rule, with no Lean statement. (4) Dependent sensors: a count of independent observations under a declared dependence model, with rates; DER-349 has two stipulated fixtures only. (5) Model membership: whether the admitted presentations contain the actual situation. No replay or recomputation inside the model can discharge this item; it needs an attestation from outside the model, and what such an attestation is stays open. (6) One statement covering the three kinds of local green and global red together, including the empty report class of DER-15 and DER-117 and a common-action failure that no pair of presentations shows (the three-model fixture of DER-117). (7) A check that a system obeys CertRule, including a handoff summary that carries every obligation that is not discharged. Discharge of an item needs its own statement, model and check; citing DER-349 or a passing fixture run does not discharge any of them. Admission reserved for the layer: accountability_operational_binding_terms.
 
-- Terms: `accountability_operational_binding_admission`
-- Defines admissions: `accountability_operational_binding_admission`
+- Terms: `accountability_operational_binding_terms`
+- Defines admissions: `accountability_operational_binding_terms`
 - Derivation: No path mapped.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
