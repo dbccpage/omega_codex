@@ -178,6 +178,59 @@ site. A place-dependent coefficient needs an extra term beyond mass keeping. Ope
 same statement for every odd prime (p = 5 has 5^25 tables, so it needs a proof or a
 structured search). Not claimed: anything about gravity or a physical metric.
 
+## 7. Swarm: forcing ħ, the phases and the cycle (2026-11-17)
+
+Four proposers, one adversary each, one refine round (12 agents). All four survived
+the attack in a narrowed form. Each has a core-only Lean file (imports only `Init`,
+axioms within propext and Quot.sound, no sorry, no native_decide) and a Rust test file
+(integers only); both were re-run by the adversary and again by the thread on
+2026-11-17. The files are **not yet in the repo**: they wait for registration as DAG
+nodes (see "Next"). Statements below are the checked ones, 500 characters or less.
+
+**ħ (`HbarTurnQuantum.lean`, theorems `forced_denominator`, `least_units`, `attained`,
+`units_not_forced`, general in N, M, A; Rust 4 tests).** On Z/N take the phase
+z^(A d²), z of order M. Being a function of d mod N (M | 2AN, M | AN²) and the
+mass-keeping test (M ∤ 2Au for 0 < u < N) force M / gcd(A, M) = D(N), with D(N) = N for
+odd N and 2N for even N. So the smallest step of action is 1/D(N) of a turn, reached at
+A = 1. The relabelling (M, A) → (kM, kA) keeps both tests and every readout, so the
+number of cost units per turn, the size of ħ, is a unit choice. **ħ itself is not
+forced; its fraction of a turn per site count is.** This also explains the N = 4
+failure of DER-345: four sites need eight units per turn. Terms: shift-invariant
+quadratic cost; the step from the arithmetic test to K K† = N·I is the root-sum term of
+DER-176, checked exactly in Z[ζ_M] by Rust for N ≤ 8, M ≤ 24, not in Lean.
+
+**Mass keeping (`QuadraticMassKeeping.lean`, theorems `row_orth`, `row_diag`,
+`plane_wave`, general for every odd prime; Rust census 6 tests).** For every odd prime
+p (Euclid property, p ∤ 2), z of exact order p in a ring without zero divisors, and
+c(d) = αd² + βd + γ with p ∤ α: Σ_x z^(c(x−y) − c(x−y')) is 0 for y ≢ y' and p ones for
+y = y'. If 4aw ≡ 1: Σ_x z^(a(x−y)² + kx) = G(a)·z^(ky − wk²), G(a) = Σ_x z^(ax²). The
+converse (mass keeping ⇒ quadratic) is the census of §3 at p = 3, 5, 7 only. A fixture
+(Z/7, z = 2, p = 3) shows the terms can be met. The K K† reading still needs IMG-03.
+
+**Cycle (`QuadraticCycle.lean`, theorems `mode_period`, `all_modes_period`,
+`least_period`, `eigen_is_wave`, `eigen_root`; Rust 3 tests).** Given the plane-wave
+law, mode k ≢ 0 comes back in step with mode 0 exactly when p | t, so the kernel's
+period is p and the coefficient a sets the phases, never the period. K^t is checked
+scalar at t = p and at no 0 < t < p directly on the kernel for p = 3, 5 (all a) and
+p = 7 (a = 1, 3, 6) in Lean, and for p ≤ 13 in Rust. Shift eigenvectors are exactly the
+waves λ^x with λ^p = 1 ("a wave is z^x").
+
+**Root order (`RootOrderForced.lean`, finite census by `decide`; Rust 6 tests).**
+Shift-invariant kernels on Z/N with c(0) = 0 and K K† = N·I: at N = 2 they exist exactly
+when 4 | M (phase ±i); at N = p ∈ {3, 5, 7} exactly when p | M, always p(p − 1) of them,
+every phase of order p, all self-composing, and a larger M adds nothing. Rival: N = 4,
+6, 8 keep mass but none composes, and their phases are not confined (N = 8, M = 8: 32
+of 64 use order 8). Lean covers N = 2, 3, 5, 4; N = 7 is Rust only.
+
+**Answer to "force ħ, the phases, the cycle":** the phase order is forced (p at an odd
+prime number of sites, i at two); the cycle is forced (period p); the fraction of a
+turn per step of action is forced (1/D(N)); the size of ħ in cost units is not, it is
+a unit choice. The number of sites N is still not fixed by anything here.
+
+**Next.** Register these as DAG nodes with their Lean in `lean4/` and Rust in
+`code/rust`, after the terms rename (#288) lands, since registration touches the
+DAG schema that #288 renames.
+
 ## Appendix: the scratch check
 
 Rust, integers only, about 0.5 s. A sum Σ_j n_j z^j with z of exact order p (p prime)
