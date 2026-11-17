@@ -1,0 +1,53 @@
+{
+  "schema": "simplex.bqnf.cochain_cases.v1",
+  "authority_effect": "None",
+  "scope": "Finite directed graphs with one i64 weight on each edge. A face lists edge indexes oriented with its boundary. The checker decides exactness and does not read faces.",
+  "cases": [
+    {
+      "id": "zero_defect",
+      "vertices": ["a", "b"],
+      "edges": [{"src": "a", "tgt": "b", "weight": 0}],
+      "faces": [],
+      "expect": "potential"
+    },
+    {
+      "id": "nonzero_exact_defect",
+      "vertices": ["a", "b"],
+      "edges": [{"src": "a", "tgt": "b", "weight": 4}],
+      "faces": [],
+      "expect": "potential"
+    },
+    {
+      "id": "unfilled_cycle_nonzero_circulation",
+      "vertices": ["a", "b", "c"],
+      "edges": [
+        {"src": "a", "tgt": "b", "weight": 1},
+        {"src": "b", "tgt": "c", "weight": 1},
+        {"src": "c", "tgt": "a", "weight": 1}
+      ],
+      "faces": [],
+      "expect": "cycle"
+    },
+    {
+      "id": "filled_triangle_closure_violation",
+      "vertices": ["a", "b", "c"],
+      "edges": [
+        {"src": "a", "tgt": "b", "weight": 1},
+        {"src": "b", "tgt": "c", "weight": 0},
+        {"src": "c", "tgt": "a", "weight": 0}
+      ],
+      "faces": [[0, 1, 2]],
+      "expect": "cycle"
+    },
+    {
+      "id": "disconnected_exact_components",
+      "vertices": ["a", "b", "c", "d"],
+      "edges": [
+        {"src": "a", "tgt": "b", "weight": 2},
+        {"src": "c", "tgt": "d", "weight": 5}
+      ],
+      "faces": [],
+      "expect": "potential"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+name = "simplex-normal-forms"
+version = "0.1.0"
+defaultTargets = ["SimplexNf"]
+
+[[lean_lib]]
+name = "SimplexNf"
