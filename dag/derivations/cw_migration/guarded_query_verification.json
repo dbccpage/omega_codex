@@ -1,0 +1,84 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/GuardedQuery.lean",
+  "source_sha256": "4e60167b20b08206ebd3dba547f9531e3171a8bd2283fadf2cc173f79fb6fb9c",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 38,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "reject_band": [],
+    "empty_trace": [],
+    "lift_trace": [],
+    "violating_step": [],
+    "guarded_blocked": [],
+    "guarded_admitted": [],
+    "guarded_invalid": [],
+    "case_product": [],
+    "obstruction_gap": [
+      "propext"
+    ],
+    "permission_split": [],
+    "window_ticks": [],
+    "duration_sums": [],
+    "plan_accepted": [],
+    "plan_refusals": [],
+    "forged_spent": [],
+    "clip_skip": [],
+    "profile_cost": [],
+    "partition_identity": [
+      "propext"
+    ],
+    "partition_swap": [
+      "propext"
+    ],
+    "partition_split": [
+      "propext"
+    ],
+    "partition_reports": [
+      "propext"
+    ],
+    "memory_bits": [],
+    "invalid_rows": [
+      "propext"
+    ],
+    "intervention_bounds": [
+      "propext"
+    ],
+    "old_first": [
+      "propext"
+    ],
+    "expanded_second": [
+      "propext"
+    ],
+    "sample_ignore": [
+      "propext"
+    ],
+    "comparison_gaps": [],
+    "wide_gap": [],
+    "bridge_tables": [],
+    "retained_weight": [
+      "propext"
+    ],
+    "transport_zero": [],
+    "mark_collision": [],
+    "high_bit_count": [
+      "propext"
+    ],
+    "one_root": [],
+    "terminal_masks": [
+      "propext"
+    ],
+    "negative_tolerance": [
+      "propext"
+    ],
+    "decoder_census": [
+      "propext"
+    ]
+  }
+}

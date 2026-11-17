@@ -1,6 +1,6 @@
 # Cognitive warfare migration progress
 
-M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M07 is done. M08 is done. M09 is done. M10 is done. M11 through M35 are not done.
+M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M07 is done. M08 is done. M09 is done. M10 is done. M11 is done. M12 is done. M13 through M35 are not done.
 
 | id | theme | status |
 |---|---|---|
@@ -14,8 +14,8 @@ M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M0
 | M08 | atlas spine manuscript and claim ledger | done |
 | M09 | code manipulation arena | done |
 | M10 | perception divergence cascades | done |
-| M11 | deficiency LP and bounded loss | not done |
-| M12 | probabilistic gluing and cycle repair | not done |
+| M11 | deficiency LP and bounded loss | done |
+| M12 | probabilistic gluing and cycle repair | done |
 | M13 | cochain and context boundaries | not done |
 | M14 | guarded query and latency planning | not done |
 | M15 | report fibers, memory, and ranking | not done |

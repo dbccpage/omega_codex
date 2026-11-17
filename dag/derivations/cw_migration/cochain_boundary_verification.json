@@ -1,0 +1,60 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/CochainBoundary.lean",
+  "source_sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 24,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "gradient_cancel": [
+      "propext"
+    ],
+    "edge_double": [
+      "propext"
+    ],
+    "potential_triangles": [],
+    "rewiring_cells": [],
+    "retained_change": [],
+    "delivery_numerators": [],
+    "closed_cycle": [],
+    "potential_sixths": [],
+    "empty_carrier": [],
+    "graph_cases": [],
+    "walk_shape": [
+      "propext"
+    ],
+    "archive_residuals": [
+      "propext"
+    ],
+    "star_boundary": [
+      "propext"
+    ],
+    "star_clicks": [
+      "propext"
+    ],
+    "loop_cancel": [
+      "propext"
+    ],
+    "parallel_roots": [
+      "propext"
+    ],
+    "feasible_count": [
+      "propext"
+    ],
+    "cycle_minimum": [],
+    "pair_agreements": [],
+    "local_admission": [
+      "propext"
+    ],
+    "shared_mismatch": [],
+    "consistent_global": [],
+    "join_certificate": [],
+    "chain_global": []
+  }
+}

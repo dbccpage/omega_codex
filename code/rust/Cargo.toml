@@ -135,3 +135,27 @@ path = "tests/cw_code_arena.rs"
 [[test]]
 name = "cw_divergence"
 path = "tests/cw_divergence.rs"
+
+[[test]]
+name = "cw_deficiency_lp"
+path = "tests/cw_deficiency_lp.rs"
+
+[[test]]
+name = "cw_probabilistic_gluing"
+path = "tests/cw_probabilistic_gluing.rs"
+
+[[test]]
+name = "cw_cochain_boundary"
+path = "tests/cw_cochain_boundary.rs"
+
+[[test]]
+name = "cw_guarded_query"
+path = "tests/cw_guarded_query.rs"
+
+[[test]]
+name = "cw_report_fibers"
+path = "tests/cw_report_fibers.rs"
+
+[[test]]
+name = "cw_synthetic_trials"
+path = "tests/cw_synthetic_trials.rs"
