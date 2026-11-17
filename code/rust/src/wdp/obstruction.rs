@@ -92,7 +92,7 @@ fn pivot(tab: &mut [Vec<Rat>], leave: usize, enter: usize) {
 }
 
 /// Runs simplex pivots on `tab` (constraint rows `0..m`, cost row `m`, rhs last column)
-/// over candidate entering columns `0..n_cols`. Returns `Ok(true)` at optimality.
+/// over candidate entering columns `0..n_cols`. Returns `Ok(())` at optimality.
 fn run_phase(
     tab: &mut [Vec<Rat>],
     basis: &mut [usize],
@@ -139,9 +139,20 @@ fn run_phase(
 
 /// Solves min c^T x subject to A x = b, x >= 0 by exact two-phase simplex over Q.
 ///
-/// Refuses `NO_RULE` when infeasible, `UNBOUNDED` when unbounded, `BUDGET_EXHAUSTED`
-/// when `max_pivots` runs out, and `INVALID_INPUT` when the dimensions disagree.
-/// With no rows or no columns it returns an empty solution, as the Python did.
+/// Refuses `INVALID_INPUT` when the dimensions disagree, `NO_RULE` when infeasible,
+/// `UNBOUNDED` when unbounded, `BUDGET_EXHAUSTED` when `max_pivots` runs out, and
+/// `CERTIFICATE_MISMATCH` if the point it reached fails `verify_standard_lp` (a guard;
+/// no input is known to reach it). Dimensions are checked before anything else. With
+/// no variables the program is feasible iff every rhs entry is zero; with no rows it is
+/// unbounded iff some cost is negative, and otherwise x = 0 is optimal.
+///
+/// After Phase 1 every artificial still basic (at value zero) is pivoted out on a
+/// nonzero original coefficient of its row; a row with no such coefficient has all
+/// original coefficients and rhs zero in the current tableau, so it is redundant and is
+/// dropped. Phase 2 then runs on original columns only. Before this cleanup a basic
+/// artificial could survive into Phase 2 with its column removed, and later pivots
+/// could leave its row violated (review of 2026-11-17, cases in
+/// tests/port/wdp/cochains_obstruction.rs).
 pub fn solve_standard_lp(
     costs: &[Rat],
     matrix: &[Vec<Rat>],
@@ -150,14 +161,6 @@ pub fn solve_standard_lp(
 ) -> Outcome<LinearProgramSolution> {
     let m = rhs.len();
     let n = costs.len();
-    if m == 0 || n == 0 {
-        return Ok(LinearProgramSolution {
-            primal: Vec::new(),
-            dual: Vec::new(),
-            value: Rat::zero(),
-            pivots: 0,
-        });
-    }
     if matrix.len() != m {
         return Err(invalid(format!(
             "LP matrix has {} rows, rhs has {m}",
@@ -171,6 +174,34 @@ pub fn solve_standard_lp(
                 row.len()
             )));
         }
+    }
+    if n == 0 {
+        if let Some(i) = rhs.iter().position(|b| !b.is_zero()) {
+            return Err(Refused::new(
+                RefusalCode::NoRule,
+                format!("LP is infeasible (no variables, rhs[{i}] = {})", rhs[i]),
+            ));
+        }
+        return Ok(LinearProgramSolution {
+            primal: Vec::new(),
+            dual: Vec::new(),
+            value: Rat::zero(),
+            pivots: 0,
+        });
+    }
+    if m == 0 {
+        if let Some(j) = costs.iter().position(|c| c.is_negative()) {
+            return Err(Refused::new(
+                RefusalCode::Unbounded,
+                format!("LP is unbounded (no constraints, cost[{j}] = {})", costs[j]),
+            ));
+        }
+        return Ok(LinearProgramSolution {
+            primal: vec![Rat::zero(); n],
+            dual: Vec::new(),
+            value: Rat::zero(),
+            pivots: 0,
+        });
     }
     let mut a: Matrix = matrix.to_vec();
     let mut b: Vec<Rat> = rhs.to_vec();
@@ -209,46 +240,72 @@ pub fn solve_standard_lp(
         ));
     }
 
+    // Drive basic artificials (all at value zero now) out of the basis. Pivoting on any
+    // nonzero entry of a row whose rhs is zero keeps every rhs unchanged, so the basis
+    // stays feasible. A row with no nonzero original coefficient is redundant.
+    let mut keep = vec![true; m];
+    for i in 0..m {
+        if basis[i] < n {
+            continue;
+        }
+        match (0..n).find(|&j| !tab[i][j].is_zero()) {
+            Some(j) => {
+                pivot(&mut tab, i, j);
+                basis[i] = j;
+            }
+            None => keep[i] = false,
+        }
+    }
+    let rows: Vec<usize> = (0..m).filter(|&i| keep[i]).collect();
+    let m2 = rows.len();
+    let mut basis2: Vec<usize> = rows.iter().map(|&i| basis[i]).collect();
+
     // Phase 2: reduced-cost row z - c^T x with basic variables eliminated.
     let mut cost2 = vec![Rat::zero(); n + 1];
     for j in 0..n {
         cost2[j] = -costs[j].clone();
     }
-    for i in 0..m {
-        let bv = basis[i];
-        if bv < n {
-            let factor = cost2[bv].clone();
-            for j in 0..n {
-                cost2[j] = &cost2[j] - &factor * &tab[i][j];
-            }
-            cost2[n] = &cost2[n] - &factor * &tab[i][n + m];
+    for (r, &i) in rows.iter().enumerate() {
+        let bv = basis2[r];
+        let factor = cost2[bv].clone();
+        if factor.is_zero() {
+            continue;
         }
+        for j in 0..n {
+            cost2[j] = &cost2[j] - &factor * &tab[i][j];
+        }
+        cost2[n] = &cost2[n] - &factor * &tab[i][n + m];
     }
-    let mut tab2: Matrix = Vec::with_capacity(m + 1);
-    for row in tab.iter().take(m) {
-        let mut r: Vec<Rat> = row[..n].to_vec();
-        r.push(row[n + m].clone());
+    let mut tab2: Matrix = Vec::with_capacity(m2 + 1);
+    for &i in &rows {
+        let mut r: Vec<Rat> = tab[i][..n].to_vec();
+        r.push(tab[i][n + m].clone());
         tab2.push(r);
     }
     tab2.push(cost2);
-    run_phase(&mut tab2, &mut basis, m, n, &mut pivots, max_pivots, "Phase 2")?;
+    run_phase(&mut tab2, &mut basis2, m2, n, &mut pivots, max_pivots, "Phase 2")?;
 
     let mut primal = vec![Rat::zero(); n];
-    for i in 0..m {
-        if basis[i] < n {
-            primal[basis[i]] = tab2[i][n].clone();
-        }
+    for r in 0..m2 {
+        primal[basis2[r]] = tab2[r][n].clone();
     }
     let value = costs
         .iter()
         .zip(&primal)
         .fold(Rat::zero(), |acc, (c, x)| acc + c * x);
-    Ok(LinearProgramSolution {
+    let sol = LinearProgramSolution {
         primal,
         dual: Vec::new(),
         value,
         pivots,
-    })
+    };
+    if !verify_standard_lp(costs, matrix, rhs, &sol) {
+        return Err(mismatch(format!(
+            "LP solver reached a point that fails A x = b, x >= 0: {:?}",
+            sol.primal
+        )));
+    }
+    Ok(sol)
 }
 
 /// Checks x >= 0, A x = b, and c^T x = value for a claimed solution.
