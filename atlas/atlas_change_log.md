@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Normal forms Rust port
+
+Added [DER-10051](atlas_claim_ledger.md#der-10051) through [DER-10055](atlas_claim_ledger.md#der-10055), one node for each module of the crate code/rust/checks/normal_forms: contracts, cochain, domain, composition and IR. The crate ports the simplex-normal-forms Python package at 17a9adf. Its 170 tests replay the Python test cases against outputs pinned from the Python, so each node is `RUST_VERIFIED` with no Lean module, and what is checked is agreement with those outputs, not the contract statements. The nodes take the Lean-core host admission from OWE-01 and sit on band B-GEO next to DER-10050, which derives the cochain node. Each node links by `motivates_bridge` to up to five source obligations whose contracts its module evaluates; none of them is discharged. The contracts are read from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose manifest hashes were checked. The module map, the parts left out and the behaviour differences are in [m13](../dag/derivations/10_snf_retirement/m13_rust_port.md).
+
 ## Peel one form: correction to one line of the check table
 
 The check table in the [DER-11000 note](../dag/derivations/07_computation/der_11000_peel_one_form.md) said the elementary symmetric cubic on 4 variables has 7 one-form maps, none of them a factor. One of the seven, the sum of the four variables, divides the cubic (over F2 the cubic is that sum times the elementary symmetric quadratic); the other six do not. The line and the name of the test in `checks_g07/tests/test_peel_one_form.rs` now say so. The test body already asserted this. No statement in the DAG, the ledger or Lean changes. Found while porting the search to the Omega Engine solver crate.
