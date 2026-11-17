@@ -147,6 +147,19 @@ Assert ((Get-RunExitCode "BUDGET_EXHAUSTED") -eq 2) "incomplete budget has nonze
 Assert ((Get-RunExitCode "INFRASTRUCTURE_ERROR") -eq 1) "infrastructure failure has nonzero exit"
 Assert ((Get-RunExitCode $null) -eq 1) "unclassified stop cannot report successful completion"
 
+# run.json is swapped in whole: the old or the new text, never a torn file.
+$atomicDirectory = Join-Path ([IO.Path]::GetTempPath()) ("swarm3-atomic-test-" + [guid]::NewGuid().ToString("N"))
+$null = New-Item -ItemType Directory -Path $atomicDirectory
+try {
+  $atomicPath = Join-Path $atomicDirectory "run.json"
+  Write-TextAtomic $atomicPath '{"n":1}'
+  Assert ([IO.File]::ReadAllText($atomicPath, $utf8) -eq '{"n":1}') "atomic write creates the file"
+  Write-TextAtomic $atomicPath '{"n":2}'
+  Assert ([IO.File]::ReadAllText($atomicPath, $utf8) -eq '{"n":2}') "atomic write replaces the file"
+  Assert (@(Get-ChildItem -LiteralPath $atomicDirectory -Filter "*.tmp").Count -eq 0) "atomic write leaves no temporary file"
+  Assert (@(Get-ChildItem -LiteralPath $atomicDirectory).Count -eq 1) "atomic write leaves no backup file"
+} finally { Remove-Item $atomicDirectory -Recurse -Force }
+
 # One general contract plus one family file per problem family.
 Assert ((Get-ProblemFamily "FAMILY: phase_kernels`nCLAIM ...") -eq "phase_kernels") "family line parsed"
 Assert ((Get-ProblemFamily "FAMILY: none`r`nCLAIM ...") -eq "none") "family line parsed with CRLF"

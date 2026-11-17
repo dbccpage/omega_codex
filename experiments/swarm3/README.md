@@ -66,6 +66,8 @@ Native replay on PowerShell 7.4.22/Linux passed 97 assertions in the default sui
 and 126 with `-IncludeProcessTests`. On that host use `pwsh` in place of
 `powershell`. Windows PowerShell 5.1 still needs its own replay. The source hashes,
 baseline failure, commands, and results are in [review_293_replay.json](review_293_replay.json).
+That replay is of 47439434; the atomic `run.json` write and its four assertions came
+after it and have not been executed yet.
 
 ## A normal run
 
@@ -142,7 +144,9 @@ SHA-256 digests for the frozen claim, prompt, candidates,
 source files, requests, responses and evidence, plus process exit/status records,
 reported token use, unknown usage, pending candidates and the stop reason.
 A failed job startup has terminal status `dispatch_failed`; its launch remains
-charged and its usage remains unknown.
+charged and its usage remains unknown. `run.json` is written to a temporary file
+beside it and swapped in (`File.Replace`), so a crash leaves the previous or the new
+receipt whole, never a torn one. Runs do not resume; a crashed run is restarted.
 Partial evidence is saved if the deadline interrupts a check.
 
 Only completed, nonempty Responses API replies enter the local cache. Envelopes

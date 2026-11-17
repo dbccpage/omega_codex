@@ -26,7 +26,20 @@ function Get-TextSha256($s) {
   finally { $sha.Dispose() }
 }
 function W($p, $s) { [IO.File]::WriteAllText($p, [string]$s, $utf8) }
-function Save-Run { W (Join-Path $run "run.json") ($R | ConvertTo-Json -Depth 20) }
+function Write-TextAtomic($path, $text) {
+  # Write beside the target, then swap it in, so a crash leaves the old or the new
+  # file whole, never a torn one. [NullString] keeps PowerShell from passing "".
+  $temporary = "$path." + [guid]::NewGuid().ToString("N") + ".tmp"
+  W $temporary $text
+  try {
+    if ([IO.File]::Exists($path)) { [IO.File]::Replace($temporary, $path, [NullString]::Value) }
+    else { [IO.File]::Move($temporary, $path) }
+  } catch {
+    Remove-Item -LiteralPath $temporary -Force -ErrorAction SilentlyContinue
+    throw
+  }
+}
+function Save-Run { Write-TextAtomic (Join-Path $run "run.json") ($R | ConvertTo-Json -Depth 20) }
 function Get-SecondsLeft($until) {
   $left = [int][Math]::Floor(($until - [DateTime]::UtcNow).TotalSeconds)
   if ($left -le 0) { throw "BUDGET_EXHAUSTED (deadline)" }
