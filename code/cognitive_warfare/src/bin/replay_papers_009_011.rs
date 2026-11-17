@@ -1,0 +1,153 @@
+//! Replay the Lean modules, finite suites and blind experiment of Papers 009-011.
+//!
+//! Read-only. Exits non-zero on any failure and prints one JSON object.
+//!
+//! 1. `WarrantAndDeception.lean` (009), `SituatedInquiry.lean` (010) and
+//!    `InstitutionalCorrection.lean` (011) compile to scratch `.olean` files.
+//! 2. No `sorryAx` is reported and no `sorry`, `admit` or `native_decide`
+//!    survives comment stripping; `Classical.choice` appears only in the two
+//!    non-constructive step-trap theorems of `SituatedInquiry`.
+//! 3. Fresh `#print axioms` output reproduces the committed `*_axioms.txt`
+//!    receipts verbatim and reports 22, 14 and 9 theorems.
+//! 4. The four finite suites regenerate their committed JSON receipts.
+
+use inquiry_boundary::archived_lean::{
+    axioms_single_line, has_forbidden_keyword, lean_command, repository_root, run_checked,
+    strip_lean_comments, Scratch,
+};
+use inquiry_boundary::papers_009_011::{
+    blind_source, epistemic_witnesses, institution::ProofChecker, institutional_correction,
+    py::py_eq, situated_inquiry,
+};
+use serde_json::{json, Map, Value};
+use std::{fs, path::Path, process::ExitCode};
+
+const ARCHIVE: &str = "atlas/archive/002_cognitive_warfare";
+const P9: &str = "009_compressed_assertions_and_epistemic_integrity";
+const P10: &str = "010_situated_inquiry_coupling_feedback_and_retained_distinctions";
+const P11: &str = "011_institutions_shared_warrant_and_suppression_of_correction";
+const CLASSICAL_OK: [&str; 2] = [
+    "SituatedInquiry.proxy_positive_while_objective_declines",
+    "SituatedInquiry.persistent_proxy_loop_after_steps",
+];
+const LEAN_JOBS: [(&str, &str, &str, &str, usize); 3] = [
+    ("WarrantAndDeception", P9, "lean/WarrantAndDeception.lean", "receipts/warrant_and_deception_axioms.txt", 22),
+    ("SituatedInquiry", P10, "lean/SituatedInquiry.lean", "receipts/situated_inquiry_axioms.txt", 14),
+    ("InstitutionalCorrection", P11, "lean/InstitutionalCorrection.lean", "receipts/institutional_correction_axioms.txt", 9),
+];
+
+type Result<T> = std::result::Result<T, String>;
+
+fn read(path: &Path) -> Result<String> {
+    fs::read_to_string(path).map_err(|error| format!("{}: {error}", path.display()))
+}
+
+fn replay_module(lean: &[String], build: &Path, archive: &Path, job: (&str, &str, &str, &str, usize)) -> Result<Value> {
+    let (module, paper, source, receipt, expected) = job;
+    let package = archive.join(paper);
+    let mut argv = lean.to_vec();
+    argv.extend([
+        "-o".to_owned(),
+        build.join(format!("{module}.olean")).display().to_string(),
+        source.to_owned(),
+    ]);
+    let text = run_checked(&argv, &package, build)?;
+    let axioms = axioms_single_line(&text);
+    let code = strip_lean_comments(&read(&package.join(source))?);
+    if text.contains("sorryAx") || has_forbidden_keyword(&code) {
+        return Err(format!("{module}: forbidden keyword or sorryAx present"));
+    }
+    let unexpected: Vec<_> = axioms
+        .iter()
+        .filter(|(name, dependencies)| {
+            dependencies.iter().any(|axiom| axiom == "Classical.choice") && !CLASSICAL_OK.contains(&name.as_str())
+        })
+        .map(|(name, _)| name.clone())
+        .collect();
+    if !unexpected.is_empty() {
+        return Err(format!("{module}: unexpected Classical.choice in {unexpected:?}"));
+    }
+    if axioms.len() != expected {
+        return Err(format!(
+            "{module}: expected {expected} axiom-checked theorems, got {}",
+            axioms.len()
+        ));
+    }
+    if text.trim() != read(&package.join(receipt))?.trim() {
+        return Err(format!("{module}: fresh Lean axiom output differs from {receipt}"));
+    }
+    Ok(json!({"theorems_reported": axioms.len(), "axioms": axioms}))
+}
+
+/// The four suites and the committed receipts they must reproduce.
+fn suites(root: &Path) -> Result<Vec<(&'static str, Value, String)>> {
+    let archive = root.join(ARCHIVE);
+    let mut checker = ProofChecker::new(root);
+    Ok(vec![
+        (
+            "epistemic_witnesses.py",
+            epistemic_witnesses::run_all_witnesses()?,
+            format!("{P9}/receipts/epistemic_witnesses.json"),
+        ),
+        (
+            "blind_source_experiment.py",
+            blind_source::run_experiment()?,
+            format!("{P9}/receipts/blind_source_experiment.json"),
+        ),
+        (
+            "situated_inquiry_check.py",
+            situated_inquiry::run_situated_inquiry_suite()?,
+            format!("{P10}/receipts/situated_inquiry_receipt.json"),
+        ),
+        (
+            "institutional_correction_check.py",
+            institutional_correction::run_institutional_correction_suite(&mut checker)?,
+            format!("{P11}/receipts/institutional_correction_receipt.json"),
+        ),
+    ]
+    .into_iter()
+    .map(|(name, fresh, receipt)| (name, fresh, archive.join(receipt).display().to_string()))
+    .collect())
+}
+
+/// Compare each fresh suite with its committed receipt.
+fn replay_suites(root: &Path) -> Result<Map<String, Value>> {
+    let mut reproduced = Map::new();
+    for (script, fresh, receipt) in suites(root)? {
+        let committed: Value = serde_json::from_str(&read(Path::new(&receipt))?)
+            .map_err(|error| format!("{receipt}: {error}"))?;
+        if !py_eq(&fresh, &committed) {
+            let name = Path::new(&receipt).file_name().map_or_else(String::new, |n| n.to_string_lossy().into_owned());
+            return Err(format!("{name} does not match a fresh run of {script}"));
+        }
+        reproduced.insert(script.to_owned(), json!("receipt reproduced"));
+    }
+    Ok(reproduced)
+}
+
+fn run() -> Result<Value> {
+    let root = repository_root()?;
+    let lean = lean_command()?;
+    let archive = root.join(ARCHIVE);
+    let build = Scratch::create("papers_009_011_lean_")?;
+    let mut modules = Map::new();
+    for job in LEAN_JOBS {
+        modules.insert(job.0.to_owned(), replay_module(&lean, &build.path, &archive, job)?);
+    }
+    // The `python` key keeps the receipt schema of the archived replay; it names
+    // the archived suites whose committed receipts the native suites reproduce.
+    Ok(json!({"lean": lean, "modules": modules, "python": replay_suites(&root)?}))
+}
+
+fn main() -> ExitCode {
+    match run() {
+        Ok(report) => {
+            println!("{}", serde_json::to_string_pretty(&report).expect("JSON report"));
+            ExitCode::SUCCESS
+        }
+        Err(error) => {
+            eprintln!("{error}");
+            ExitCode::FAILURE
+        }
+    }
+}

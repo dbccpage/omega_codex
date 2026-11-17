@@ -1,10 +1,24 @@
-//! Independent replay of the observer-context fixtures.
+//! Replay the observer-context editions (Papers 013, 014, 009 ed. 0.2, 011 ed. 0.2).
+//!
+//! Default: compile the four Lean 4.35.0 modules, audit their axioms against the
+//! committed `*_axioms.txt`, check each fixture in its declared role, regenerate
+//! the receipts and compare them with the committed `*_receipt.json`. Exits
+//! non-zero on any mismatch and prints one JSON report. `--receipt` prints only
+//! the regenerated combined receipt.
 //!
 //! The decisions are recomputed from the records. Fixture expectation fields are
 //! not inputs. The repository root is two levels above this crate.
 
-use serde_json::{json, Value};
-use std::{env, fs, path::PathBuf, process::ExitCode};
+use inquiry_boundary::archived_lean::{
+    axioms_multi_line, has_forbidden_keyword, lean_command, run_checked, strip_flat_block_comments, Scratch,
+};
+use inquiry_boundary::papers_009_011::py::py_eq;
+use serde_json::{json, Map, Value};
+use std::{
+    env, fs,
+    path::{Path, PathBuf},
+    process::ExitCode,
+};
 
 fn repo_root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..")
@@ -397,8 +411,243 @@ fn receipt(root: &PathBuf) -> Value {
     })
 }
 
+const PAPERS: &str = "atlas/archive/002_cognitive_warfare";
+const FIXTURES: &str = "dag/derivations/cw_migration/source/atlas/archive";
+const TOOLCHAIN: &str = "leanprover/lean4:v4.35.0";
+
+/// One edition: Lean module, axiom receipt, committed JSON receipt, fixture
+/// folder, receipt key, fixture collection key and per-role expectation.
+struct Edition {
+    name: &'static str,
+    paper: &'static str,
+    module: &'static str,
+    axiom_receipt: &'static str,
+    json_receipt: &'static str,
+    key: &'static str,
+    items: &'static str,
+    theorems: usize,
+    holds: fn(&str, &Value, &Value) -> bool,
+}
+
+fn same_assertion_holds(role: &str, row: &Value, scenario: &Value) -> bool {
+    match role {
+        "positive" => row["mechanism_ok"] == true && row["case"] == scenario["expected_case"],
+        _ => row["mechanism_ok"] != true,
+    }
+}
+
+fn evaluation_holds(role: &str, row: &Value, packet: &Value) -> bool {
+    match role {
+        "positive" => row["highest"] == packet["expected_stage"],
+        _ => row["highest"] != packet["claimed_stage"],
+    }
+}
+
+fn process_holds(role: &str, row: &Value, record: &Value) -> bool {
+    match role {
+        "positive" => row["authority"] == "none" && row["class"] == record["expected_class"],
+        _ => row["authority"] != "none" || row["class"] != record["decoy_class"],
+    }
+}
+
+fn suppression_holds(role: &str, row: &Value, attempt: &Value) -> bool {
+    match role {
+        "positive" => {
+            row["class"] == attempt["expected_class"]
+                && row["class_ignores_content_false"] == true
+                && row["voice_count"] == 5
+                && row["exposed_payload"] == attempt["expected_exposed"]
+        }
+        _ => row["class"] != attempt["decoy_class"],
+    }
+}
+
+const EDITIONS: [Edition; 4] = [
+    Edition {
+        name: "SameAssertion",
+        paper: "013_same_assertion_benchmark",
+        module: "lean4/SameAssertion.lean",
+        axiom_receipt: "receipts/same_assertion_axioms.txt",
+        json_receipt: "receipts/same_assertion_receipt.json",
+        key: "same_assertion",
+        items: "scenarios",
+        theorems: 22,
+        holds: same_assertion_holds,
+    },
+    Edition {
+        name: "EvaluationSeparation",
+        paper: "014_evaluation_authority_separation",
+        module: "lean4/EvaluationSeparation.lean",
+        axiom_receipt: "receipts/evaluation_separation_axioms.txt",
+        json_receipt: "receipts/evaluation_separation_receipt.json",
+        key: "evaluation",
+        items: "packets",
+        theorems: 12,
+        holds: evaluation_holds,
+    },
+    Edition {
+        name: "ProcessWitnessEdition",
+        paper: "009_compressed_assertions_and_epistemic_integrity/editions/0.2",
+        module: "lean4/ProcessWitnessEdition.lean",
+        axiom_receipt: "receipts/process_witness_axioms.txt",
+        json_receipt: "receipts/process_witness_receipt.json",
+        key: "process_witness",
+        items: "records",
+        theorems: 9,
+        holds: process_holds,
+    },
+    Edition {
+        name: "SuppressionEdition",
+        paper: "011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2",
+        module: "lean4/SuppressionEdition.lean",
+        axiom_receipt: "receipts/suppression_axioms.txt",
+        json_receipt: "receipts/suppression_receipt.json",
+        key: "suppression",
+        items: "attempts",
+        theorems: 10,
+        holds: suppression_holds,
+    },
+];
+
+fn read_text(path: &Path) -> Result<String, String> {
+    fs::read_to_string(path).map_err(|error| format!("{}: {error}", path.display()))
+}
+
+/// Compile one module and audit its axioms against the committed receipt.
+fn replay_lean(lean: &[String], root: &Path, build: &Path, edition: &Edition) -> Result<Value, String> {
+    let paper = root.join(PAPERS).join(edition.paper);
+    let source = paper.join(edition.module);
+    let mut argv = lean.to_vec();
+    argv.extend([
+        "-o".to_owned(),
+        build.join(format!("{}.olean", edition.name)).display().to_string(),
+        source.display().to_string(),
+    ]);
+    let text = run_checked(&argv, root, build)?;
+    let parsed = axioms_multi_line(&text);
+    let code = strip_flat_block_comments(&read_text(&source)?);
+    if text.contains("sorryAx") || has_forbidden_keyword(&code) {
+        return Err(format!("{}: forbidden proof keyword", edition.name));
+    }
+    let classical: Vec<_> = parsed
+        .iter()
+        .filter(|(_, dependencies)| dependencies.iter().any(|axiom| axiom == "Classical.choice"))
+        .map(|(name, _)| name.clone())
+        .collect();
+    if !classical.is_empty() {
+        return Err(format!("{}: Classical.choice in {classical:?}", edition.name));
+    }
+    if parsed.len() != edition.theorems {
+        return Err(format!(
+            "{}: expected {} theorems, got {}",
+            edition.name,
+            edition.theorems,
+            parsed.len()
+        ));
+    }
+    let axiom_receipt = paper.join(edition.axiom_receipt);
+    if !axiom_receipt.is_file() {
+        return Err(format!("{}: missing axiom receipt {}", edition.name, axiom_receipt.display()));
+    }
+    if text.trim() != read_text(&axiom_receipt)?.trim() {
+        return Err(format!("{}: axiom receipt drifted", edition.name));
+    }
+    Ok(json!({"theorems_reported": parsed.len(), "axioms": parsed}))
+}
+
+/// Each fixture's declared expectations hold in its declared role.
+fn check_fixture_roles(root: &Path, edition: &Edition, fresh: &Value) -> Result<(), String> {
+    for role in ["positive", "negative"] {
+        let fixture = root.join(FIXTURES).join(edition.paper).join("fixtures").join(format!("{role}.json"));
+        if fresh[role].as_array().is_none_or(Vec::is_empty) {
+            return Err(format!("{}: no {role} cases", fixture.display()));
+        }
+        let document = read_json(fixture.clone());
+        let declared = document["role"].as_str().unwrap_or_default();
+        if declared != "positive" && declared != "negative" {
+            return Err(format!("{}: unknown role {declared}", fixture.display()));
+        }
+        let items = document[edition.items].as_array().cloned().unwrap_or_default();
+        let rows: Vec<Value> = items
+            .iter()
+            .map(|item| match edition.key {
+                "same_assertion" => evaluate_scenario(item),
+                "evaluation" => evaluate_packet(item),
+                "process_witness" => evaluate_process(item),
+                _ => evaluate_suppression(item),
+            })
+            .collect();
+        let holds = rows.iter().zip(&items).all(|(row, item)| (edition.holds)(declared, row, item))
+            && (declared == "positive" || !rows.is_empty());
+        let status = format!("{}_{}", declared.to_uppercase(), if holds { "HOLDS" } else { "FAILS" });
+        if status != format!("{}_HOLDS", role.to_uppercase()) {
+            return Err(format!("{}: expected {}_HOLDS; got {status}", fixture.display(), role.to_uppercase()));
+        }
+    }
+    Ok(())
+}
+
+fn replay(root: &Path) -> Result<Value, String> {
+    let lean = lean_command()?;
+    let mut modules = Map::new();
+    {
+        let build = Scratch::create("observer_context_lean_")?;
+        for edition in &EDITIONS {
+            modules.insert(edition.name.to_owned(), replay_lean(&lean, root, &build.path, edition)?);
+        }
+    }
+    let fresh = receipt(&root.to_path_buf());
+    for edition in &EDITIONS {
+        let part = &fresh[edition.key];
+        check_fixture_roles(root, edition, part)?;
+        let committed_path = root.join(PAPERS).join(edition.paper).join(edition.json_receipt);
+        if !committed_path.is_file() {
+            return Err(format!("{}: missing receipt {}", edition.name, committed_path.display()));
+        }
+        if !py_eq(part, &read_json(committed_path)) {
+            return Err(format!("{}: receipt drifted", edition.name));
+        }
+        let name = Path::new(edition.json_receipt).file_name().map_or_else(String::new, |n| n.to_string_lossy().into_owned());
+        modules[edition.name]["python_receipt"] = json!(name);
+    }
+    // The `python_receipt` and `python_rust_agree` keys keep the report schema of
+    // the archived replay. The committed receipts are the ones its reference
+    // checkers produced; agreement now means the native replay reproduces them.
+    Ok(json!({
+        "lean": lean,
+        "modules": modules,
+        "python_rust_agree": true,
+        "toolchain": TOOLCHAIN,
+    }))
+}
+
+/// With `--receipt`, print only the regenerated receipt (the earlier output of this bin).
 fn main() -> ExitCode {
     let root = repo_root();
-    println!("{}", serde_json::to_string_pretty(&receipt(&root)).expect("json"));
-    ExitCode::SUCCESS
+    let arguments: Vec<String> = env::args().skip(1).collect();
+    match arguments.as_slice() {
+        [flag] if flag == "--receipt" => {
+            println!("{}", serde_json::to_string_pretty(&receipt(&root)).expect("json"));
+            ExitCode::SUCCESS
+        }
+        [] => match root.canonicalize().map_err(|error| error.to_string()).and_then(|root| replay(&root)) {
+            Ok(report) => {
+                // One-space indentation and sorted keys, as the archived report.
+                let mut out = Vec::new();
+                let formatter = serde_json::ser::PrettyFormatter::with_indent(b" ");
+                serde::Serialize::serialize(&report, &mut serde_json::Serializer::with_formatter(&mut out, formatter))
+                    .expect("json");
+                println!("{}", String::from_utf8(out).expect("utf-8"));
+                ExitCode::SUCCESS
+            }
+            Err(error) => {
+                eprintln!("{error}");
+                ExitCode::FAILURE
+            }
+        },
+        _ => {
+            eprintln!("usage: replay_observer_context [--receipt]");
+            ExitCode::from(2)
+        }
+    }
 }
