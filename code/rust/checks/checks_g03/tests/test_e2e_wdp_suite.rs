@@ -1051,7 +1051,7 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
     // OWE-01..OWE-63 without OWE-11, OWE-110..OWE-121, the spine rung blocks
     // OWE-200..OWE-205, OWE-250..OWE-251 and OWE-350, the intake band OWE-3000
     // through OWE-4999 and OWE-6000..OWE-6400, the H3 remainders OWE-5000..OWE-5022,
-    // the cognitive-warfare obligations OWE-8000..OWE-8030, the peel candidate count OWE-9000, the retention count OWE-9010, and the
+    // the cognitive-warfare obligations OWE-8000..OWE-8030, the peel candidate count OWE-9000, the retention count OWE-9010, the repair-piece statements OWE-9030, and the
     // retirement obligations OWE-7000..OWE-7010, OWE-7050, OWE-7100..OWE-7122, OWE-7300..OWE-7326,
     // OWE-7600..OWE-7608 with their intake hub OWE-7999.
     let expected: BTreeSet<String> = (1..=63)
@@ -1064,7 +1064,7 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
         .chain(5000..=5022)
         .chain(6000..=6400)
         .chain(8000..=8030)
-        .chain([9000, 9010])
+        .chain([9000, 9010, 9030])
         .chain(7000..=7010)
         .chain([7050])
         .chain(7100..=7122)

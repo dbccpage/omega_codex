@@ -5850,6 +5850,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.RepairPieces",
+      "source": "lean4/WitnessedDifference/RepairPieces.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -117333,6 +117343,86 @@
           "code/rust/src/presentation/observers/kernels.rs"
         ]
       }
+    },
+    {
+      "id": "DER-11030",
+      "code": "REPAIR-COST-LINEAR-PIECES",
+      "title": "Linear pieces of the least L1 repair cost: 2^k sign pieces for a sum of k absolute values, each needed, and piece counts on five graphs",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N26",
+        "N27"
+      ],
+      "statement": "In lean4/WitnessedDifference/RepairPieces.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 4.2, and nothing is copied from a legacy repository; layer formal distinction on integer lists and on five declared graphs, a finite-sum statement only, no reading of any physical system). Part 1, for every length k: there are 2^k sign lists (signs_length), and they are exactly the lists of that length with entries 1 or -1 (mem_signs, signs_sound); for every integer list h each sign piece s.h is at most the sum of absolute values of h (dot_le_sumAbs) and the piece that follows the signs of h reaches it (dot_signOf), so the sum of absolute values is the maximum of the listed sign pieces (sumAbs_is_max_of_sign_pieces); on the load s the piece s takes the value k and every other sign piece of that length is strictly below (dot_self, dot_le_length, piece_strict), so no listed piece can be left out (sign_piece_needed). Part 2, by decide: the number of edge labellings with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain none of the listed cycles is 2 on the 3-cycle, namely (1,1,1) and (-1,-1,-1) (tri_pieces), 6 on three parallel edges (theta_pieces), 6 on two triangles sharing an edge (diamond_pieces), 4 on two triangles sharing a vertex (eight_pieces) and 14 on the complete graph on four vertices (k4_pieces); 6 and 4 occur at the same number of independent cycles (count_not_a_function_of_cycle_rank). Minimum: task, write the sum of absolute values of h as a maximum of linear forms; comparison class, families of sign lists of length k; cost measure, the number of forms; value 2^k, and only that each sign list is needed within that family is carried. Read with DER-114 (least cost |h| on one cycle) Part 1 is the piece count 2^k for k cycles that meet only at vertices; the additivity of the least cost over such cycles is checked in Rust on one graph and is not a Lean statement. That the labellings of Part 2 are exactly the linear pieces of the least cost on every graph is OWE-9030.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RepairPieces.lean",
+        "lean_module": "WitnessedDifference.RepairPieces",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json",
+        "lean_theorems": [
+          "signs_length",
+          "mem_signs",
+          "signs_sound",
+          "dot_le_sumAbs",
+          "signOf_length",
+          "signOf_isSign",
+          "dot_signOf",
+          "dot_self",
+          "dot_le_length",
+          "piece_strict",
+          "sumAbs_is_max_of_sign_pieces",
+          "sign_piece_needed",
+          "tri_pieces",
+          "theta_pieces",
+          "diamond_pieces",
+          "eight_pieces",
+          "k4_pieces",
+          "count_not_a_function_of_cycle_rank"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_repair_pieces.rs",
+          "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11030_repair_pieces.md"
+        ],
+        "rust_correspondence": "The Rust module enumerates the conserved labellings with acyclic zero set for any edge list, deciding the cycle condition by merging endpoints where Lean uses a listed set of cycles. The test compares its counts with the five Lean counts, compares the least cost found by search over potentials with the largest piece value on small loads, checks that each piece is alone at the top on its own load, and compares the sum of absolute values with the largest sign piece for lengths up to 6.",
+        "rust_modules": [
+          "code/rust/src/spine/information/repair_pieces.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9030",
+      "code": "REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced residual, and the spanning-forest lemma",
+      "statement": "Three statements of the Omega Engine synthesis of 2026-11-16 (document 02, sections 3 and 4) are written by hand there and are carried here only on fixtures. Setting: a finite directed multigraph, an integer edge load, repair by a vertex potential, cost the sum of absolute residuals with unit weights. (a) Counting rule: the least cost is the largest value y.w over the edge labellings y with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain no cycle, and no such labelling can be left out. DER-11030 carries the counts on five graphs and the case of sign lists; Rust agrees on ten graphs and on small loads. (b) Cycle-disjointness criterion: the balanced residual has least cost for every load exactly when every edge lies on at most one cycle. DER-11020 carries one graph on each side. (c) Spanning-forest lemma: some least-cost potential has zero residual on a spanning forest, so an integer load has an integer least-cost potential. Owed: state each in Lean or Rust for every finite graph and register it, or record why it is not needed. Finite checks on 771 simple graphs and 236 multigraphs exist outside this repository.",
+      "research_map_refs": [
+        "N26"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11030_repair_pieces.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -161549,6 +161639,36 @@
       "to": "OWE-3634",
       "kind": "extends_to",
       "note": "The receipt on the derived result discharges this historical obligation; the statement for every carrier is DER-158."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11030",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-11030",
+      "kind": "extends_to",
+      "note": "cycle_unit_minimum gives least cost |h| on one cycle; this node counts the linear pieces of a sum of such costs and of the least cost on four further graphs; cited, not imported."
+    },
+    {
+      "from": "DER-11020",
+      "to": "DER-11030",
+      "kind": "extends_to",
+      "note": "The two graphs of DER-11020 are the 3-cycle and the two triangles on a shared edge; here their piece counts are 2 and 6; cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9030",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the three statements on every finite graph."
+    },
+    {
+      "from": "DER-11030",
+      "to": "OWE-9030",
+      "kind": "motivates_bridge",
+      "note": "The counting rule on every graph, the cycle-disjointness criterion and the spanning-forest lemma stay owed beside the checked fixtures."
     }
   ],
   "admissions_catalog": {
@@ -161651,11 +161771,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 730,
+      "count": 731,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2612,
+      "count": 2613,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -161664,9 +161784,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 730 derived results (checked by 13811 constructive Lean 4.33.0 theorems across 542 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2588 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3352-node derivation DAG is explicitly typed as DERIVED (730), OWED (2612), or IMAGINED (10), all 13811 theorems across 542 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 731 derived results (checked by 13829 constructive Lean 4.33.0 theorems across 543 modules with 100% theorem coverage and Rust check programs), 2613 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2589 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3354-node derivation DAG is explicitly typed as DERIVED (731), OWED (2613), or IMAGINED (10), all 13829 theorems across 543 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

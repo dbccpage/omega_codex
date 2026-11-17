@@ -331,3 +331,8 @@ required-features = ["grp_c"]
 name = "test_observer_census"
 path = "tests/test_observer_census.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_repair_pieces"
+path = "tests/test_repair_pieces.rs"
+required-features = ["grp_c"]

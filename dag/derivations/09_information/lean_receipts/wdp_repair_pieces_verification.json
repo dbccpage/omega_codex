@@ -1,0 +1,77 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RepairPieces.lean",
+  "source_sha256": "265524c6e65c4bbf017ebab072aaa7461f24ffdede3f04301ea7c3f8f69c4a9f",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "signs_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_signs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signs_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_le_sumAbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signOf_length": [],
+    "signOf_isSign": [],
+    "dot_signOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_le_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "piece_strict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumAbs_is_max_of_sign_pieces": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_piece_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_pieces": [
+      "propext"
+    ],
+    "theta_pieces": [
+      "propext"
+    ],
+    "diamond_pieces": [
+      "propext"
+    ],
+    "eight_pieces": [
+      "propext"
+    ],
+    "k4_pieces": [
+      "propext"
+    ],
+    "count_not_a_function_of_cycle_rank": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

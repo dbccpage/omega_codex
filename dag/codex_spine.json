@@ -802,6 +802,8 @@
     "OWE-9010": "R4",
     "DER-11020": "B-GEO",
     "DER-11021": "R5",
+    "DER-11030": "B-GEO",
+    "OWE-9030": "B-GEO",
     "OWE-3000": "B-INTAKE",
     "OWE-3001": "B-INTAKE",
     "OWE-3002": "B-INTAKE",

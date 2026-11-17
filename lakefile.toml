@@ -527,6 +527,8 @@ roots = [
   "WitnessedDifference.HarmonicResidualL1",
   # Observer census on carriers of size 2 to 4 (DER-11021, discharges OWE-3634); core only.
   "WitnessedDifference.ObserverCensus",
+  # Linear pieces of the least L1 repair cost (DER-11030); core only.
+  "WitnessedDifference.RepairPieces",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",

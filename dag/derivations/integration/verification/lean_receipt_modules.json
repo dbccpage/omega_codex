@@ -5815,6 +5815,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.RepairPieces",
+      "namespace": "WitnessedDifference.RepairPieces.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json"
     }
   ]
 }
