@@ -1,12 +1,12 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/TallyLadder.lean",
-  "source_sha256": "d79500329e606f60a9839dbfd9452aaaa7d1bd80cf1bb619aa6bb68c059d36bf",
+  "source_sha256": "44130eed62dba500be1f654a085a48bc5d823d8332bc7246b42f32cf179ef0e2",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 36,
+  "theorems_checked": 85,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -117,7 +117,194 @@
       "Quot.sound"
     ],
     "fixture_three_fifths_refused_at_three": [],
-    "fixture_59_passes_at_three": []
+    "fixture_59_passes_at_three": [],
+    "cell_lin4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ev4_sc8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famLow_tables": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famHigh_tables": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famLow_values": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famHigh_values": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lin3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fact3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famLow_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_of_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famHigh_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_run_joint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_run_cap_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_run_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_flatMap": [
+      "propext"
+    ],
+    "sum_congr": [],
+    "mom_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mom_congr": [],
+    "mom_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mom_mul": [
+      "propext"
+    ],
+    "mom_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mm_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ra_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rb_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pp_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mom_zero": [
+      "propext"
+    ],
+    "mm_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ra_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ra_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ra_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pp_ra": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_ints": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ints_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_vsN": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsN_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seqs_range": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_ite_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_ite": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_ite2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "table_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grid_coord": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_sq_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cellForm_KN": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mom_KN": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_two_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_runs_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tabN_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tabN_three": [
+      "propext",
+      "Quot.sound"
+    ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

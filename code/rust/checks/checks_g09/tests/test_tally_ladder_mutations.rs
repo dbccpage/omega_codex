@@ -52,6 +52,46 @@ const TABLE: &[Mutation] = &[
         "theorem fixture_three_fifths_refused_at_three : ¬ ((3:Int)*3*3 + 3*(5*5*3) ≤ 2*(5*5*5)) := by",
         "theorem fixture_three_fifths_refused_at_three : ((3:Int)*3*3 + 3*(5*5*3) ≤ 2*(5*5*5)) := by",
     ),
+    (
+        "M09_three_run_iff_loosened",
+        "      ↔ p*p*p + 3*(d*d*p) ≤ 2*(d*d*d) := by",
+        "      ↔ p*p*p + 2*(d*d*p) ≤ 2*(d*d*d) := by",
+    ),
+    (
+        "M10_low_family_wrong_weight",
+        "(famLowO9, (11, -16, 10, -20))",
+        "(famLowO9, (11, -16, 10, -21))",
+    ),
+    (
+        "M11_high_family_wrong_weight",
+        "(famHighO8, (16, 60, -72, 40))",
+        "(famHighO8, (16, 60, -72, 41))",
+    ),
+    (
+        "M12_all_runs_cap_at_one_over_root_three",
+        "    2 * (p * p) < d * d := by",
+        "    3 * (p * p) < d * d := by",
+    ),
+    (
+        "M13_square_root_of_one_is_irrational",
+        "d.natAbs ≤ m → d * d = p * p + p * p → d = 0",
+        "d.natAbs ≤ m → d * d = p * p → d = 0",
+    ),
+    (
+        "M14_square_form_reads_a1_in_the_wrong_context",
+        "def kx (d : Int) (k : Nat × Nat × Int) : Int := if k.2.1 = 2 then d * d else 0",
+        "def kx (d : Int) (k : Nat × Nat × Int) : Int := if k.2.1 = 3 then d * d else 0",
+    ),
+    (
+        "M15_cross_moment_ignores_the_sign",
+        "theorem pp_ra (n : Nat) (d p s : Int) : d * PP n d p s = s * (p * RA n d p s) := by",
+        "theorem pp_ra (n : Nat) (d p s : Int) : d * PP n d p s = p * RA n d p s := by",
+    ),
+    (
+        "M16_n_run_table_off_by_scale",
+        "    tabN 3 d p k A B = tab3 (d*d*d) (d*d*p) (d*p*p) (p*p*p) k A B := by",
+        "    tabN 3 d p k A B = 8 * tab3 (d*d*d) (d*d*p) (d*p*p) (p*p*p) k A B := by",
+    ),
 ];
 
 fn harness() -> Harness {
@@ -60,7 +100,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 8);
+    assert_eq!(TABLE.len(), 16);
     harness().assert_table_well_formed(TABLE);
 }
 

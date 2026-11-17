@@ -5,31 +5,40 @@ Isotropic binary Bell report: correlators `c, c, c, -c` for the contexts
 `(A0,B0), (A0,B1), (A1,B0), (A1,B1)`, uniform marginals, `c = p/d`. The single-run rung
 (DER-9161, DER-9165) says one positive joint of the four tests exists iff `2p ≤ d`.
 
-This module climbs two rungs of the tally ladder. A reader who records only tallies
-`T_X` (the sum of `N` independent single-run outcomes `±1` of test `X`) asks whether one
-positive joint of the four tallies reproduces the four observed pair tables exactly, where
-each pair table is the `N`-fold convolution of the single-run table `(1 + a b E)/4`.
+This module climbs the tally ladder. A reader who records only tallies `T_X` (the sum of
+`N` independent single-run outcomes `±1` of test `X`) asks whether one positive joint of the
+four tallies reproduces the four observed pair tables exactly, where each pair table is the
+`N`-fold convolution of the single-run table `(1 + a b E)/4`.
 
 * `N = 2` (tallies in `{-2,0,2}`): the tallies glue iff `p² + 4pd ≤ 3d²`, i.e.
   `c ≤ √7 - 2 ≈ 0.6458` (`two_run_iff`). Necessity is the integer two-run inequality
   `2·#{contexts with (a,b) ≠ (0,0)} - S_T ≥ 0` on every assignment (`two_run_pointwise`);
   sufficiency is an explicit symmetric joint in two families (`famA`, `famB`).
-* `N = 3` (tallies in `{-3,-1,1,3}`): gluing forces `p³ + 3pd² ≤ 2d³`, i.e. `c³ + 3c ≤ 2`,
-  `c ≤ 0.5961` (`three_run_cap`): CHSH on majority votes is at most `2`.
+* `N = 3` (tallies in `{-3,-1,1,3}`): the tallies glue iff `p³ + 3pd² ≤ 2d³`, i.e.
+  `c³ + 3c ≤ 2`, `c ≤ 0.5961` (`three_run_iff`). Necessity is CHSH on majority votes
+  (`three_run_cap`); sufficiency is two explicit symmetric joints (`famLowTab`, `famHighTab`).
+* Every `N ≥ 1` (tallies in `{-N, …, N}`, tables `tabN` built from all `4^N` run lists):
+  gluing forces `2p² < d²`, i.e. `|c| < 1/√2` (`all_runs_cap`). The proof pairs the sum of
+  two squares `(d A0 - p(B0+B1))² + (d A1 - p(B0-B1))²` with the tables, which gives
+  `2R(d² - 2p²)` with `R > 0` the second moment of a tally, and uses that `d² = 2p²` has
+  no integer solution with `d ≠ 0` (`sq_two_zero`). `tabN_two` and `tabN_three` identify
+  `tabN` with the two- and three-run tables above.
 
 Receipts. Independent repetition inside each context (the convolution tables), one positive
 joint of the four tallies, integer scaling. No Gaussian, no limit, no reals, no inner
-product. `√7 - 2` and the cubic root appear only through the integer inequalities.
+product. `√7 - 2`, the cubic root and `1/√2` appear only through integer inequalities.
 
 Scale. A table entry at scale `s` is the probability times `s`. Two-run tables use atoms
 `X = d², Y = p², Z = pd` and scale `256 X`; three-run tables use atoms
-`U = d³, V = d²p, W = dp², Q = p³` and scale `64 U`. The tables are stated by their
-coefficient vectors (`tab2C`, `tab3C`); `tab2_conv` and `tab3_conv` prove they are the
-`N`-fold convolutions of the single-run table `d + s a b p` (scale `4d`).
+`U = d³, V = d²p, W = dp², Q = p³` and scale `64 U` (the three-run joints are stated at
+eight times that scale); `tabN` has scale `(4d)^N`. The two- and three-run tables are stated
+by their coefficient vectors (`tab2C`, `tab3C`); `tab2_conv` and `tab3_conv` prove they are
+the `N`-fold convolutions of the single-run table `d + s a b p` (scale `4d`).
 
-Not claimed here: the three-run converse (a primal certificate is reported elsewhere),
-the general-`N` cap `c_N < 1/√2`, or the limit of the ladder. Sources: the c-cap
-tournament and referee reports of 2026-11-17 (project Library `c_cap_tournament/`).
+Not claimed here: the exact value of the ladder for `N ≥ 4`, that the maximum over real `c`
+is attained (`all_runs_cap` is about rational `c = p/d`), or the limit of the ladder as
+`N` grows, which is open. Sources: the c-cap tournament and referee reports of 2026-11-17
+(project Library `c_cap_tournament/`).
 -/
 
 namespace WitnessedDifference.TallyLadder
@@ -430,5 +439,693 @@ theorem fixture_three_fifths_refused_at_three : ¬ ((3:Int)*3*3 + 3*(5*5*3) ≤ 
   decide
 theorem fixture_59_passes_at_three : (59:Int)*59*59 + 3*(100*100*59) ≤ 2*(100*100*100) := by
   decide
+
+/-! ## Three runs: the converse
+
+Two joints, each constant on the orbits of the sixteen relabelings that keep the CHSH sum,
+with weights that are integer coefficient vectors on `U, V, W, Q`. They reproduce eight
+times the three-run tables. `famLow` is nonnegative for `2p ≤ d`; `famHigh` for
+`d ≤ 2p` under the three-run cap. Their weights were found by a linear program in exact
+rationals and are checked here, not trusted. -/
+
+/-- The weight a table of `(orbit, coefficients)` gives to an assignment. -/
+def pick (F : List (List Z4 × (Int × Int × Int × Int))) (z : Z4) : Int × Int × Int × Int :=
+  match F.find? (fun e => decide (z ∈ e.1)) with
+  | some e => e.2
+  | none => (0, 0, 0, 0)
+
+def cellC4 (L : List Z4) (wc : Z4 → Int × Int × Int × Int) (k : Nat × Nat × Int) (a b : Int) :
+    Int × Int × Int × Int :=
+  ((L.map fun z => (wc z).1 * ind k a b z).sum, (L.map fun z => (wc z).2.1 * ind k a b z).sum,
+    (L.map fun z => (wc z).2.2.1 * ind k a b z).sum, (L.map fun z => (wc z).2.2.2 * ind k a b z).sum)
+
+def sc8 (c : Int × Int × Int × Int) : Int × Int × Int × Int :=
+  (8 * c.1, 8 * c.2.1, 8 * c.2.2.1, 8 * c.2.2.2)
+
+theorem cell_lin4 (U V W Q : Int) (L : List Z4) (wc : Z4 → Int × Int × Int × Int)
+    (k : Nat × Nat × Int) (a b : Int) :
+    cell L (fun z => ev4 U V W Q (wc z)) k a b = ev4 U V W Q (cellC4 L wc k a b) := by
+  induction L with
+  | nil => simp [cell, cellC4, ev4]
+  | cons z L ih =>
+    simp only [cell, cellC4, ev4, List.map_cons, List.sum_cons] at ih ⊢
+    rw [ih]
+    unfold ind
+    split <;> simp only [Int.mul_one, Int.mul_zero, Int.add_mul] <;> omega
+
+theorem ev4_sc8 (U V W Q : Int) (c : Int × Int × Int × Int) :
+    ev4 U V W Q (sc8 c) = 8 * ev4 U V W Q c := by
+  simp only [ev4, sc8, Int.mul_assoc]; omega
+
+def famLowO0 : List Z4 := [(-3, -3, -3, -3), (-3, -3, -3, 3), (-3, 3, -3, -3), (-3, 3, 3, -3), (3, -3, -3, 3), (3, -3, 3, 3), (3, 3, 3, -3), (3, 3, 3, 3)]
+def famLowO1 : List Z4 := [(-3, -3, -3, -1), (-3, -3, -3, 1), (-3, -1, -3, -3), (-3, 1, -3, -3), (-3, 3, -1, -3), (-3, 3, 1, -3), (-1, -3, -3, 3), (-1, 3, 3, -3), (1, -3, -3, 3), (1, 3, 3, -3), (3, -3, -1, 3), (3, -3, 1, 3), (3, -1, 3, 3), (3, 1, 3, 3), (3, 3, 3, -1), (3, 3, 3, 1)]
+def famLowO2 : List Z4 := [(-3, -3, -1, -1), (-3, -3, -1, 1), (-3, 3, -1, -1), (-3, 3, 1, -1), (-1, -1, -3, -3), (-1, -1, -3, 3), (-1, 1, -3, -3), (-1, 1, 3, -3), (1, -1, -3, 3), (1, -1, 3, 3), (1, 1, 3, -3), (1, 1, 3, 3), (3, -3, -1, 1), (3, -3, 1, 1), (3, 3, 1, -1), (3, 3, 1, 1)]
+def famLowO3 : List Z4 := [(-3, -3, 1, -3), (-3, -3, 1, 3), (-3, -1, 3, -3), (-3, 1, -3, 3), (-3, 3, -3, 1), (-3, 3, 3, 1), (-1, -3, 3, 3), (-1, 3, 3, 3), (1, -3, -3, -3), (1, 3, -3, -3), (3, -3, -3, -1), (3, -3, 3, -1), (3, -1, 3, -3), (3, 1, -3, 3), (3, 3, -1, -3), (3, 3, -1, 3)]
+def famLowO4 : List Z4 := [(-3, -1, -3, -1), (-3, 1, -1, -3), (-1, -3, -3, 1), (-1, 3, 1, -3), (1, -3, -1, 3), (1, 3, 3, -1), (3, -1, 1, 3), (3, 1, 3, 1)]
+def famLowO5 : List Z4 := [(-3, -1, -1, -1), (-3, 1, -1, -1), (-1, -3, -1, 1), (-1, -1, -3, -1), (-1, -1, -3, 1), (-1, 1, -1, -3), (-1, 1, 1, -3), (-1, 3, 1, -1), (1, -3, -1, 1), (1, -1, -1, 3), (1, -1, 1, 3), (1, 1, 3, -1), (1, 1, 3, 1), (1, 3, 1, -1), (3, -1, 1, 1), (3, 1, 1, 1)]
+def famLowO6 : List Z4 := [(-3, -1, -1, 1), (-3, 1, 1, -1), (-1, -3, -1, -1), (-1, -1, -1, -3), (-1, -1, -1, 3), (-1, 1, -3, -1), (-1, 1, 3, -1), (-1, 3, -1, -1), (1, -3, 1, 1), (1, -1, -3, 1), (1, -1, 3, 1), (1, 1, 1, -3), (1, 1, 1, 3), (1, 3, 1, 1), (3, -1, -1, 1), (3, 1, 1, -1)]
+def famLowO7 : List Z4 := [(-3, -1, -1, 3), (-3, 1, 3, -1), (-1, -3, -1, -3), (-1, 3, -3, -1), (1, -3, 3, 1), (1, 3, 1, 3), (3, -1, -3, 1), (3, 1, 1, -3)]
+def famLowO8 : List Z4 := [(-3, -1, 1, -3), (-3, 1, -3, 1), (-1, -3, 1, 3), (-1, 3, 3, 1), (1, -3, -3, -1), (1, 3, -1, -3), (3, -1, 3, -1), (3, 1, -1, 3)]
+def famLowO9 : List Z4 := [(-3, -1, 1, -1), (-3, 1, -1, 1), (-1, -3, 1, 1), (-1, -1, 1, -3), (-1, -1, 1, 3), (-1, 1, -3, 1), (-1, 1, 3, 1), (-1, 3, 1, 1), (1, -3, -1, -1), (1, -1, -3, -1), (1, -1, 3, -1), (1, 1, -1, -3), (1, 1, -1, 3), (1, 3, -1, -1), (3, -1, 1, -1), (3, 1, -1, 1)]
+def famLowO10 : List Z4 := [(-3, -1, 1, 3), (-3, -1, 3, -1), (-3, 1, -1, 3), (-3, 1, 3, 1), (-1, -3, 1, -3), (-1, -3, 3, 1), (-1, 3, -3, 1), (-1, 3, 1, 3), (1, -3, -1, -3), (1, -3, 3, -1), (1, 3, -3, -1), (1, 3, -1, 3), (3, -1, -3, -1), (3, -1, 1, -3), (3, 1, -3, 1), (3, 1, -1, -3)]
+def famLowO11 : List Z4 := [(-3, -1, 3, 1), (-3, 1, 1, 3), (-1, -3, 3, -1), (-1, 3, -1, 3), (1, -3, 1, -3), (1, 3, -3, 1), (3, -1, -1, -3), (3, 1, -3, -1)]
+def famLowO12 : List Z4 := [(-1, -1, -1, -1), (-1, -1, -1, 1), (-1, 1, -1, -1), (-1, 1, 1, -1), (1, -1, -1, 1), (1, -1, 1, 1), (1, 1, 1, -1), (1, 1, 1, 1)]
+def famLowTab : List (List Z4 × (Int × Int × Int × Int)) :=
+  [(famLowO0, (0, 0, 4, 0)),
+   (famLowO1, (0, 6, 0, 0)),
+   (famLowO2, (3, 0, 0, 0)),
+   (famLowO3, (1, -2, 0, 0)),
+   (famLowO4, (2, 6, 36, -16)),
+   (famLowO5, (0, 15, -30, 0)),
+   (famLowO6, (0, 5, -20, 20)),
+   (famLowO7, (2, -10, 16, -8)),
+   (famLowO8, (4, -2, -24, 24)),
+   (famLowO9, (11, -16, 10, -20)),
+   (famLowO10, (0, 3, -6, 0)),
+   (famLowO11, (4, -16, 16, 0)),
+   (famLowO12, (22, 0, 44, 0))]
+def famLowVals : List (Int × Int × Int × Int) :=
+  [(0, 0, 4, 0), (0, 6, 0, 0), (3, 0, 0, 0), (1, -2, 0, 0), (2, 6, 36, -16), (0, 15, -30, 0), (0, 5, -20, 20), (2, -10, 16, -8), (4, -2, -24, 24), (11, -16, 10, -20), (0, 3, -6, 0), (4, -16, 16, 0), (22, 0, 44, 0), (0, 0, 0, 0)]
+
+def famHighO0 : List Z4 := [(-3, -3, -3, -1), (-3, -3, -3, 1), (-3, -1, -3, -3), (-3, 1, -3, -3), (-3, 3, -1, -3), (-3, 3, 1, -3), (-1, -3, -3, 3), (-1, 3, 3, -3), (1, -3, -3, 3), (1, 3, 3, -3), (3, -3, -1, 3), (3, -3, 1, 3), (3, -1, 3, 3), (3, 1, 3, 3), (3, 3, 3, -1), (3, 3, 3, 1)]
+def famHighO1 : List Z4 := [(-3, -3, -1, -3), (-3, -3, -1, 3), (-3, -1, -3, 3), (-3, 1, 3, -3), (-3, 3, -3, -1), (-3, 3, 3, -1), (-1, -3, -3, -3), (-1, 3, -3, -3), (1, -3, 3, 3), (1, 3, 3, 3), (3, -3, -3, 1), (3, -3, 3, 1), (3, -1, -3, 3), (3, 1, 3, -3), (3, 3, 1, -3), (3, 3, 1, 3)]
+def famHighO2 : List Z4 := [(-3, -3, -1, -1), (-3, -3, -1, 1), (-3, 3, -1, -1), (-3, 3, 1, -1), (-1, -1, -3, -3), (-1, -1, -3, 3), (-1, 1, -3, -3), (-1, 1, 3, -3), (1, -1, -3, 3), (1, -1, 3, 3), (1, 1, 3, -3), (1, 1, 3, 3), (3, -3, -1, 1), (3, -3, 1, 1), (3, 3, 1, -1), (3, 3, 1, 1)]
+def famHighO3 : List Z4 := [(-3, -1, -3, -1), (-3, 1, -1, -3), (-1, -3, -3, 1), (-1, 3, 1, -3), (1, -3, -1, 3), (1, 3, 3, -1), (3, -1, 1, 3), (3, 1, 3, 1)]
+def famHighO4 : List Z4 := [(-3, -1, -3, 1), (-3, -1, -1, -3), (-3, 1, -3, -1), (-3, 1, 1, -3), (-1, -3, -3, -1), (-1, -3, -1, 3), (-1, 3, -1, -3), (-1, 3, 3, -1), (1, -3, -3, 1), (1, -3, 1, 3), (1, 3, 1, -3), (1, 3, 3, 1), (3, -1, -1, 3), (3, -1, 3, 1), (3, 1, 1, 3), (3, 1, 3, -1)]
+def famHighO5 : List Z4 := [(-3, -1, -1, -1), (-3, 1, -1, -1), (-1, -3, -1, 1), (-1, -1, -3, -1), (-1, -1, -3, 1), (-1, 1, -1, -3), (-1, 1, 1, -3), (-1, 3, 1, -1), (1, -3, -1, 1), (1, -1, -1, 3), (1, -1, 1, 3), (1, 1, 3, -1), (1, 1, 3, 1), (1, 3, 1, -1), (3, -1, 1, 1), (3, 1, 1, 1)]
+def famHighO6 : List Z4 := [(-3, -1, -1, 1), (-3, 1, 1, -1), (-1, -3, -1, -1), (-1, -1, -1, -3), (-1, -1, -1, 3), (-1, 1, -3, -1), (-1, 1, 3, -1), (-1, 3, -1, -1), (1, -3, 1, 1), (1, -1, -3, 1), (1, -1, 3, 1), (1, 1, 1, -3), (1, 1, 1, 3), (1, 3, 1, 1), (3, -1, -1, 1), (3, 1, 1, -1)]
+def famHighO7 : List Z4 := [(-3, -1, 1, -1), (-3, 1, -1, 1), (-1, -3, 1, 1), (-1, -1, 1, -3), (-1, -1, 1, 3), (-1, 1, -3, 1), (-1, 1, 3, 1), (-1, 3, 1, 1), (1, -3, -1, -1), (1, -1, -3, -1), (1, -1, 3, -1), (1, 1, -1, -3), (1, 1, -1, 3), (1, 3, -1, -1), (3, -1, 1, -1), (3, 1, -1, 1)]
+def famHighO8 : List Z4 := [(-1, -1, -1, -1), (-1, -1, -1, 1), (-1, 1, -1, -1), (-1, 1, 1, -1), (1, -1, -1, 1), (1, -1, 1, 1), (1, 1, 1, -1), (1, 1, 1, 1)]
+def famHighTab : List (List Z4 × (Int × Int × Int × Int)) :=
+  [(famHighO0, (4, -2, -4, 12)),
+   (famHighO1, (4, -12, 12, -4)),
+   (famHighO2, (0, 30, -60, 20)),
+   (famHighO3, (-20, 72, 0, -32)),
+   (famHighO4, (2, -8, 8, 0)),
+   (famHighO5, (6, -30, 48, -24)),
+   (famHighO6, (2, -20, 32, 0)),
+   (famHighO7, (16, -24, 0, -8)),
+   (famHighO8, (16, 60, -72, 40))]
+def famHighVals : List (Int × Int × Int × Int) :=
+  [(4, -2, -4, 12), (4, -12, 12, -4), (0, 30, -60, 20), (-20, 72, 0, -32), (2, -8, 8, 0), (6, -30, 48, -24), (2, -20, 32, 0), (16, -24, 0, -8), (16, 60, -72, 40), (0, 0, 0, 0)]
+
+theorem famLow_tables : ∀ k ∈ ctxs, ∀ a ∈ vals3, ∀ b ∈ vals3,
+    cellC4 grid3 (pick famLowTab) k a b = sc8 (tab3C k a b) := by decide +kernel
+
+theorem famHigh_tables : ∀ k ∈ ctxs, ∀ a ∈ vals3, ∀ b ∈ vals3,
+    cellC4 grid3 (pick famHighTab) k a b = sc8 (tab3C k a b) := by decide +kernel
+
+theorem famLow_values : ∀ z ∈ grid3, pick famLowTab z ∈ famLowVals := by decide +kernel
+
+theorem famHigh_values : ∀ z ∈ grid3, pick famHighTab z ∈ famHighVals := by decide +kernel
+
+/-- A product of three linear forms in `d, p`, written on the atoms. -/
+theorem lin3 (a1 b1 a2 b2 a3 b3 d p : Int) :
+    (a1*d + b1*p) * (a2*d + b2*p) * (a3*d + b3*p) =
+      ev4 (d*d*d) (d*d*p) (d*p*p) (p*p*p)
+        (a1*a2*a3, a1*a2*b3 + a1*b2*a3 + b1*a2*a3, a1*b2*b3 + b1*a2*b3 + b1*b2*a3, b1*b2*b3) := by
+  simp only [ev4, Int.add_mul, Int.mul_add]
+  simp only [Int.mul_comm, Int.mul_left_comm]
+  omega
+
+theorem fact3 (a1 b1 a2 b2 a3 b3 d p : Int) (h1 : 0 ≤ a1*d + b1*p) (h2 : 0 ≤ a2*d + b2*p)
+    (h3 : 0 ≤ a3*d + b3*p) :
+    0 ≤ ev4 (d*d*d) (d*d*p) (d*p*p) (p*p*p)
+        (a1*a2*a3, a1*a2*b3 + a1*b2*a3 + b1*a2*a3, a1*b2*b3 + b1*a2*b3 + b1*b2*a3, b1*b2*b3) :=
+  lin3 a1 b1 a2 b2 a3 b3 d p ▸ Int.mul_nonneg (Int.mul_nonneg h1 h2) h3
+
+/-- Every weight of `famLow` is nonnegative when `0 ≤ p` and `2p ≤ d`: each is a
+    nonnegative combination of the ten products of `d, p, d - 2p`. -/
+theorem famLow_nonneg (d p : Int) (hp : 0 ≤ p) (h : 2 * p ≤ d) :
+    ∀ z ∈ grid3, 0 ≤ ev4 (d*d*d) (d*d*p) (d*p*p) (p*p*p) (pick famLowTab z) := by
+  intro z hz
+  have hv := famLow_values z hz
+  have hy : 0 ≤ 1*d + (-2)*p := by omega
+  have hP : 0 ≤ 0*d + 1*p := by omega
+  have hD : 0 ≤ 1*d + 0*p := by omega
+  have f1 := fact3 _ _ _ _ _ _ d p hD hD hD
+  have f2 := fact3 _ _ _ _ _ _ d p hD hD hy
+  have f3 := fact3 _ _ _ _ _ _ d p hD hy hy
+  have f4 := fact3 _ _ _ _ _ _ d p hy hy hy
+  have f5 := fact3 _ _ _ _ _ _ d p hD hD hP
+  have f6 := fact3 _ _ _ _ _ _ d p hD hP hP
+  have f7 := fact3 _ _ _ _ _ _ d p hP hP hP
+  have f8 := fact3 _ _ _ _ _ _ d p hD hy hP
+  have f9 := fact3 _ _ _ _ _ _ d p hy hy hP
+  have f10 := fact3 _ _ _ _ _ _ d p hy hP hP
+  generalize pick famLowTab z = c at hv
+  simp only [famLowVals, List.mem_cons, List.not_mem_nil, or_false] at hv
+  generalize d*d*d = U at *
+  generalize d*d*p = V at *
+  generalize d*p*p = W at *
+  generalize p*p*p = Q at *
+  rcases hv with h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> subst h <;>
+    simp only [ev4] at * <;> omega
+
+/-- Under the three-run cap, `p ≤ d`. -/
+theorem le_of_cap (d p : Int) (hd : 0 < d) (hp : 0 ≤ p)
+    (hcap : p*p*p + 3*(d*d*p) ≤ 2*(d*d*d)) : p ≤ d := by
+  refine Int.not_lt.mp ?_
+  intro hlt
+  have hdd : 0 < d*d := Int.mul_pos hd hd
+  have h1 : d*d*d < d*d*p := Int.mul_lt_mul_of_pos_left hlt hdd
+  have e0 : d*d < d*p := Int.mul_lt_mul_of_pos_left hlt hd
+  have e1 : d*p ≤ p*p := Int.mul_le_mul_of_nonneg_right (Int.le_of_lt hlt) hp
+  have h2 : d*d*p ≤ p*p*p := Int.mul_le_mul_of_nonneg_right (by omega) hp
+  have hU : 0 < d*d*d := Int.mul_pos hdd hd
+  omega
+
+/-- Every weight of `famHigh` is nonnegative when `d ≤ 2p` and the three-run cap holds:
+    each is a nonnegative combination of the cap and the ten products of
+    `d, d - p, 2p - d`. -/
+theorem famHigh_nonneg (d p : Int) (hd : 0 < d) (hp : 0 ≤ p) (h : d ≤ 2 * p)
+    (hcap : p*p*p + 3*(d*d*p) ≤ 2*(d*d*d)) :
+    ∀ z ∈ grid3, 0 ≤ ev4 (d*d*d) (d*d*p) (d*p*p) (p*p*p) (pick famHighTab z) := by
+  intro z hz
+  have hv := famHigh_values z hz
+  have hle := le_of_cap d p hd hp hcap
+  have hx : 0 ≤ (-1)*d + 2*p := by omega
+  have hq : 0 ≤ 1*d + (-1)*p := by omega
+  have hD : 0 ≤ 1*d + 0*p := by omega
+  have f1 := fact3 _ _ _ _ _ _ d p hD hD hD
+  have f2 := fact3 _ _ _ _ _ _ d p hD hD hx
+  have f3 := fact3 _ _ _ _ _ _ d p hD hx hx
+  have f4 := fact3 _ _ _ _ _ _ d p hx hx hx
+  have f5 := fact3 _ _ _ _ _ _ d p hD hD hq
+  have f6 := fact3 _ _ _ _ _ _ d p hD hq hq
+  have f7 := fact3 _ _ _ _ _ _ d p hq hq hq
+  have f8 := fact3 _ _ _ _ _ _ d p hD hx hq
+  have f9 := fact3 _ _ _ _ _ _ d p hx hx hq
+  have f10 := fact3 _ _ _ _ _ _ d p hx hq hq
+  generalize pick famHighTab z = c at hv
+  simp only [famHighVals, List.mem_cons, List.not_mem_nil, or_false] at hv
+  generalize d*d*d = U at *
+  generalize d*d*p = V at *
+  generalize d*p*p = W at *
+  generalize p*p*p = Q at *
+  rcases hv with h | h | h | h | h | h | h | h | h | h <;> subst h <;>
+    simp only [ev4] at * <;> omega
+
+/-- Sufficiency at three runs: under the cap, an explicit nonnegative joint of the four
+    three-run tallies reproduces eight times every pair table. -/
+theorem three_run_joint (d p : Int) (hd : 0 < d) (hp : 0 ≤ p)
+    (hcap : p*p*p + 3*(d*d*p) ≤ 2*(d*d*d)) :
+    ∃ w : Z4 → Int, (∀ z ∈ grid3, 0 ≤ w z) ∧
+      ∀ k ∈ ctxs, ∀ a ∈ vals3, ∀ b ∈ vals3,
+        cell grid3 w k a b = 8 * tab3 (d*d*d) (d*d*p) (d*p*p) (p*p*p) k a b := by
+  by_cases h : 2 * p ≤ d
+  · refine ⟨fun z => ev4 (d*d*d) (d*d*p) (d*p*p) (p*p*p) (pick famLowTab z),
+      famLow_nonneg d p hp h, ?_⟩
+    intro k hk a ha b hb
+    rw [cell_lin4, famLow_tables k hk a ha b hb, ev4_sc8]; rfl
+  · refine ⟨fun z => ev4 (d*d*d) (d*d*p) (d*p*p) (p*p*p) (pick famHighTab z),
+      famHigh_nonneg d p hd hp (by omega) hcap, ?_⟩
+    intro k hk a ha b hb
+    rw [cell_lin4, famHigh_tables k hk a ha b hb, ev4_sc8]; rfl
+
+/-- Necessity at scale eight (gluing does not depend on the scale). -/
+theorem three_run_cap_scaled (U V W Q : Int) (w : Z4 → Int) (hw : ∀ z ∈ grid3, 0 ≤ w z)
+    (hc : ∀ k ∈ ctxs, ∀ a ∈ vals3, ∀ b ∈ vals3, cell grid3 w k a b = 8 * tab3 U V W Q k a b) :
+    3 * V + Q ≤ 2 * U := by
+  have h0 := pairing_nonneg vals3 K3 grid3 w hw
+    (fun z hz => (three_run_form z hz) ▸ three_run_pointwise z hz)
+  rw [pairing_tables vals3 K3 grid3 w (fun k a b => 8 * tab3 U V W Q k a b) hc] at h0
+  simp [ctxs, vals3, K3, sgn, tab3, tab3C, ev4] at h0
+  omega
+
+/-- The three-run rung: for `0 ≤ p`, `0 < d`, the three-run tallies of the isotropic report
+    at `c = p/d` glue iff `p³ + 3pd² ≤ 2d³`, that is `c³ + 3c ≤ 2`. -/
+theorem three_run_iff (d p : Int) (hd : 0 < d) (hp : 0 ≤ p) :
+    (∃ w : Z4 → Int, (∀ z ∈ grid3, 0 ≤ w z) ∧
+      ∀ k ∈ ctxs, ∀ a ∈ vals3, ∀ b ∈ vals3,
+        cell grid3 w k a b = 8 * tab3 (d*d*d) (d*d*p) (d*p*p) (p*p*p) k a b)
+      ↔ p*p*p + 3*(d*d*p) ≤ 2*(d*d*d) := by
+  constructor
+  · rintro ⟨w, hw, hc⟩
+    have := three_run_cap_scaled _ _ _ _ w hw hc
+    omega
+  · exact three_run_joint d p hd hp
+
+/-! ## Every number of runs: the cap `2p² < d²`
+
+For `n` runs the single-run outcomes are a list of pairs `(a, b) ∈ {±1}²`; its weight is the
+product of the single-run table `d + s a b p`; its tallies are the two sums. The `n`-run pair
+table `tabN` is the image of these weights. Three second moments carry the argument:
+`R = Σ w·T_A²` (also `Σ w·T_B²`) and `P_s = Σ w·T_A T_B` satisfy `d P_s = s p R`, and `R > 0`.
+A positive joint of the four tallies with these tables pays the sum of two squares
+`(d A0 - p(B0 + B1))² + (d A1 - p(B0 - B1))²`, whose pairing with the tables is
+`2 R (d² - 2p²)`. Since `d² = 2p²` has no integer solution with `d ≠ 0`, `2p² < d²`. -/
+
+def pairs : List (Int × Int) := [(-1, -1), (-1, 1), (1, -1), (1, 1)]
+
+def seqs : Nat → List (List (Int × Int))
+  | 0 => [[]]
+  | n + 1 => pairs.flatMap fun ab => (seqs n).map (ab :: ·)
+
+def wt (d p s : Int) : List (Int × Int) → Int
+  | [] => 1
+  | ab :: q => run1 d p s ab.1 ab.2 * wt d p s q
+
+def ta : List (Int × Int) → Int
+  | [] => 0
+  | ab :: q => ab.1 + ta q
+
+def tb : List (Int × Int) → Int
+  | [] => 0
+  | ab :: q => ab.2 + tb q
+
+/-- `k` consecutive integers from `lo`. -/
+def ints (lo : Int) : Nat → List Int
+  | 0 => []
+  | k + 1 => lo :: ints (lo + 1) k
+
+def vsN (n : Nat) : List Int := ints (-(n : Int)) (2 * n + 1)
+
+def tabN (n : Nat) (d p : Int) (k : Nat × Nat × Int) (A B : Int) : Int :=
+  ((seqs n).map fun q => wt d p k.2.2 q * if ta q = A ∧ tb q = B then 1 else 0).sum
+
+def mom (n : Nat) (d p s : Int) (f : List (Int × Int) → Int) : Int :=
+  ((seqs n).map fun q => wt d p s q * f q).sum
+
+theorem sum_flatMap {α β : Type} (l : List α) (g : α → List β) (f : β → Int) :
+    ((l.flatMap g).map f).sum = (l.map fun x => ((g x).map f).sum).sum := by
+  induction l with
+  | nil => simp
+  | cons x l ih => simp [List.flatMap_cons, List.sum_append, ih]
+
+theorem sum_congr {α : Type} (l : List α) (f g : α → Int) (h : ∀ x ∈ l, f x = g x) :
+    (l.map f).sum = (l.map g).sum := by
+  induction l with
+  | nil => rfl
+  | cons x l ih =>
+    simp only [List.map_cons, List.sum_cons]
+    rw [h x List.mem_cons_self, ih (fun y hy => h y (List.mem_cons_of_mem _ hy))]
+
+theorem mom_succ (n : Nat) (d p s : Int) (f : List (Int × Int) → Int) :
+    mom (n + 1) d p s f =
+      (pairs.map fun ab => run1 d p s ab.1 ab.2 * mom n d p s (fun q => f (ab :: q))).sum := by
+  simp only [mom, seqs, sum_flatMap, List.map_map]
+  apply sum_congr
+  intro ab _
+  rw [← sum_map_mul_left]
+  apply sum_congr
+  intro q _
+  simp only [Function.comp, wt, Int.mul_assoc]
+
+theorem mom_congr (n : Nat) (d p s : Int) (f g : List (Int × Int) → Int)
+    (h : ∀ q, f q = g q) : mom n d p s f = mom n d p s g := by
+  simp only [mom]; apply sum_congr; intro q _; rw [h q]
+
+theorem mom_add (n : Nat) (d p s : Int) (f g : List (Int × Int) → Int) :
+    mom n d p s (fun q => f q + g q) = mom n d p s f + mom n d p s g := by
+  simp only [mom, Int.mul_add, sum_map_add]
+
+theorem mom_mul (n : Nat) (d p s c : Int) (f : List (Int × Int) → Int) :
+    mom n d p s (fun q => c * f q) = c * mom n d p s f := by
+  simp only [mom, ← sum_map_mul_left]
+  apply sum_congr
+  intro q _
+  simp only [Int.mul_left_comm]
+
+/-- Second moments of a shifted pair: `x y M + x·Σ w G + y·Σ w F + Σ w F G`. -/
+theorem mom_shift (n : Nat) (d p s x y : Int) (F G : List (Int × Int) → Int) :
+    mom n d p s (fun q => (x + F q) * (y + G q)) =
+      x * y * mom n d p s (fun _ => 1) + x * mom n d p s G + y * mom n d p s F +
+        mom n d p s (fun q => F q * G q) := by
+  rw [mom_congr n d p s _ (fun q => (x * y) * 1 + (x * G q + (y * F q + F q * G q)))
+    (fun q => by simp only [Int.add_mul, Int.mul_add, Int.mul_one, Int.mul_comm (F q) y]; omega)]
+  rw [mom_add, mom_add, mom_add, mom_mul, mom_mul, mom_mul]
+  omega
+
+abbrev MM (n : Nat) (d p s : Int) : Int := mom n d p s (fun _ => 1)
+abbrev RA (n : Nat) (d p s : Int) : Int := mom n d p s (fun q => ta q * ta q)
+abbrev RB (n : Nat) (d p s : Int) : Int := mom n d p s (fun q => tb q * tb q)
+abbrev PP (n : Nat) (d p s : Int) : Int := mom n d p s (fun q => ta q * tb q)
+
+theorem mm_succ (n : Nat) (d p s : Int) :
+    MM (n + 1) d p s = d * MM n d p s + d * MM n d p s + d * MM n d p s + d * MM n d p s := by
+  simp only [MM]
+  rw [mom_succ]
+  simp only [pairs, run1, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
+  generalize mom n d p s (fun _ => 1) = M
+  simp only [Int.add_mul, Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.one_mul, Int.mul_one,
+    Int.neg_neg]
+  omega
+
+theorem ra_succ (n : Nat) (d p s : Int) :
+    RA (n + 1) d p s = d * MM n d p s + d * MM n d p s + d * MM n d p s + d * MM n d p s +
+      (d * RA n d p s + d * RA n d p s + d * RA n d p s + d * RA n d p s) := by
+  simp only [RA, MM]
+  rw [mom_succ]
+  simp only [pairs, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, ta, mom_shift]
+  generalize mom n d p s (fun _ => 1) = M
+  generalize mom n d p s ta = S
+  generalize mom n d p s (fun q => ta q * ta q) = R
+  simp only [run1, Int.add_mul, Int.mul_add, Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.one_mul,
+    Int.mul_one, Int.neg_neg]
+  omega
+
+theorem rb_succ (n : Nat) (d p s : Int) :
+    RB (n + 1) d p s = d * MM n d p s + d * MM n d p s + d * MM n d p s + d * MM n d p s +
+      (d * RB n d p s + d * RB n d p s + d * RB n d p s + d * RB n d p s) := by
+  simp only [RB, MM]
+  rw [mom_succ]
+  simp only [pairs, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, tb, mom_shift]
+  generalize mom n d p s (fun _ => 1) = M
+  generalize mom n d p s tb = S
+  generalize mom n d p s (fun q => tb q * tb q) = R
+  simp only [run1, Int.add_mul, Int.mul_add, Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.one_mul,
+    Int.mul_one, Int.neg_neg]
+  omega
+
+theorem pp_succ (n : Nat) (d p s : Int) :
+    PP (n + 1) d p s = s * (p * MM n d p s) + s * (p * MM n d p s) + s * (p * MM n d p s) +
+      s * (p * MM n d p s) + (d * PP n d p s + d * PP n d p s + d * PP n d p s + d * PP n d p s) := by
+  simp only [PP, MM]
+  rw [mom_succ]
+  simp only [pairs, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, ta, tb, mom_shift]
+  generalize mom n d p s (fun _ => 1) = M
+  generalize mom n d p s ta = SA
+  generalize mom n d p s tb = SB
+  generalize mom n d p s (fun q => ta q * tb q) = P
+  simp only [run1, Int.add_mul, Int.mul_add, Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.one_mul,
+    Int.mul_one, Int.neg_neg]
+  omega
+
+theorem mom_zero (d p s : Int) (f : List (Int × Int) → Int) : mom 0 d p s f = f [] := by
+  simp [mom, seqs, wt]
+
+/-- The total weight is positive. -/
+theorem mm_pos (n : Nat) (d p s : Int) (hd : 0 < d) : 0 < MM n d p s := by
+  induction n with
+  | zero => simp [MM, mom_zero]
+  | succ n ih =>
+    rw [mm_succ]; have := Int.mul_pos hd ih; omega
+
+/-- `T_A²` and `T_B²` have the same moment, which does not depend on the sign. -/
+theorem ra_eq (n : Nat) (d p s : Int) : RA n d p s = RA n d p 1 ∧ RB n d p s = RA n d p 1 ∧
+    MM n d p s = MM n d p 1 := by
+  induction n with
+  | zero => simp [RA, RB, MM, mom_zero, ta, tb]
+  | succ n ih =>
+    obtain ⟨h1, h2, h3⟩ := ih
+    refine ⟨?_, ?_, ?_⟩
+    · rw [ra_succ, ra_succ, h1, h3]
+    · rw [rb_succ, ra_succ, h2, h3]
+    · rw [mm_succ, mm_succ, h3]
+
+theorem ra_nonneg (n : Nat) (d p s : Int) (hd : 0 < d) : 0 ≤ RA n d p s := by
+  induction n with
+  | zero => simp [RA, mom_zero, ta]
+  | succ n ih =>
+    rw [ra_succ]
+    have h1 := Int.mul_pos hd (mm_pos n d p s hd)
+    have h2 := Int.mul_nonneg (Int.le_of_lt hd) ih
+    omega
+
+theorem ra_pos (n : Nat) (d p s : Int) (hd : 0 < d) (hn : 0 < n) : 0 < RA n d p s := by
+  cases n with
+  | zero => omega
+  | succ n =>
+    rw [ra_succ]
+    have h1 := Int.mul_pos hd (mm_pos n d p s hd)
+    have h2 := Int.mul_nonneg (Int.le_of_lt hd) (ra_nonneg n d p s hd)
+    omega
+
+/-- The cross moment follows the square moment: `d·P_s = s·p·R`. -/
+theorem pp_ra (n : Nat) (d p s : Int) : d * PP n d p s = s * (p * RA n d p s) := by
+  induction n with
+  | zero => simp [PP, RA, mom_zero, ta]
+  | succ n ih =>
+    rw [pp_succ, ra_succ]
+    generalize MM n d p s = M at *
+    generalize PP n d p s = P at *
+    generalize RA n d p s = R at *
+    have key : d * (d * P) = d * (s * (p * R)) := by rw [ih]
+    simp only [Int.mul_add, Int.mul_comm, Int.mul_left_comm] at key ⊢
+    omega
+
+/-! ### Tally values -/
+
+theorem mem_ints (k : Nat) : ∀ (lo x : Int), x ∈ ints lo k ↔ lo ≤ x ∧ x < lo + k := by
+  induction k with
+  | zero => intro lo x; simp only [ints, List.not_mem_nil, false_iff]; intro h; omega
+  | succ k ih =>
+    intro lo x
+    simp only [ints, List.mem_cons, ih]
+    constructor
+    · intro h
+      rcases h with h | h
+      · exact ⟨by omega, by omega⟩
+      · exact ⟨by omega, by omega⟩
+    · intro h
+      by_cases hx : x = lo
+      · exact Or.inl hx
+      · exact Or.inr ⟨by omega, by omega⟩
+
+theorem ints_nodup (k : Nat) : ∀ lo : Int, (ints lo k).Nodup := by
+  induction k with
+  | zero => intro lo; exact List.nodup_nil
+  | succ k ih =>
+    intro lo
+    rw [ints, List.nodup_cons]
+    refine ⟨?_, ih (lo + 1)⟩
+    intro h
+    have := ((mem_ints k (lo + 1) lo).1 h).1
+    omega
+
+theorem mem_vsN (n : Nat) (x : Int) : x ∈ vsN n ↔ -(n : Int) ≤ x ∧ x ≤ n := by
+  unfold vsN
+  rw [mem_ints]
+  constructor
+  · intro h; exact ⟨by omega, by omega⟩
+  · intro h; exact ⟨by omega, by omega⟩
+
+theorem vsN_nodup (n : Nat) : (vsN n).Nodup := ints_nodup _ _
+
+theorem seqs_range (n : Nat) : ∀ q ∈ seqs n,
+    (-(n : Int) ≤ ta q ∧ ta q ≤ n) ∧ (-(n : Int) ≤ tb q ∧ tb q ≤ n) := by
+  induction n with
+  | zero => intro q hq; simp [seqs] at hq; subst hq; simp [ta, tb]
+  | succ n ih =>
+    intro q hq
+    simp only [seqs, List.mem_flatMap, List.mem_map] at hq
+    obtain ⟨ab, hab, q', hq', rfl⟩ := hq
+    have := ih q' hq'
+    simp only [pairs, List.mem_cons, List.not_mem_nil, or_false] at hab
+    rcases hab with rfl | rfl | rfl | rfl <;> simp only [ta, tb] <;>
+      exact ⟨⟨by omega, by omega⟩, ⟨by omega, by omega⟩⟩
+
+/-! ### Collapsing a sum over values -/
+
+theorem sum_ite_zero (l : List Int) (x : Int) (hx : x ∉ l) (g : Int → Int) :
+    (l.map fun a => if x = a then g a else 0).sum = 0 := by
+  induction l with
+  | nil => rfl
+  | cons y l ih =>
+    simp only [List.mem_cons, not_or] at hx
+    simp only [List.map_cons, List.sum_cons, if_neg hx.1, ih hx.2]; omega
+
+theorem sum_ite (l : List Int) (hl : l.Nodup) (x : Int) (hx : x ∈ l) (g : Int → Int) :
+    (l.map fun a => if x = a then g a else 0).sum = g x := by
+  induction l with
+  | nil => simp at hx
+  | cons y l ih =>
+    rw [List.nodup_cons] at hl
+    simp only [List.map_cons, List.sum_cons]
+    by_cases hxy : x = y
+    · subst hxy; rw [if_pos rfl, sum_ite_zero l x hl.1 g]; omega
+    · rw [if_neg hxy, ih hl.2 (by simpa [hxy] using hx)]; omega
+
+theorem sum_ite2 (l : List Int) (hl : l.Nodup) (x y : Int) (hx : x ∈ l) (hy : y ∈ l)
+    (g : Int → Int → Int) :
+    (l.map fun a => (l.map fun b => g a b * if x = a ∧ y = b then 1 else 0).sum).sum = g x y := by
+  have : ∀ a b, (g a b * if x = a ∧ y = b then 1 else 0) =
+      if x = a then (if y = b then g a b else 0) else 0 := by
+    intro a b; by_cases h1 : x = a <;> by_cases h2 : y = b <;> simp [h1, h2]
+  simp only [this]
+  have e : ∀ a, (l.map fun b => if x = a then (if y = b then g a b else 0) else 0).sum =
+      if x = a then (l.map fun b => if y = b then g a b else 0).sum else 0 := by
+    intro a; by_cases h1 : x = a
+    · simp [h1]
+    · simp only [if_neg h1]; exact sum_map_zero l
+  simp only [e]
+  rw [sum_ite l hl x hx, sum_ite l hl y hy]
+
+theorem sum_swap {α β : Type} (l1 : List α) (l2 : List β) (f : α → β → Int) :
+    (l1.map fun a => (l2.map fun q => f a q).sum).sum =
+      (l2.map fun q => (l1.map fun a => f a q).sum).sum := by
+  induction l1 with
+  | nil => simp only [List.map_nil, List.sum_nil]; exact (sum_map_zero l2).symm
+  | cons a l1 ih =>
+    simp only [List.map_cons, List.sum_cons, ih, ← sum_map_add]
+
+/-- A functional on a pair table, paired with the `n`-run table, is a moment. -/
+theorem table_pairing (n : Nat) (d p : Int) (k : Nat × Nat × Int) (g : Int → Int → Int) :
+    ((vsN n).map fun a => ((vsN n).map fun b => g a b * tabN n d p k a b).sum).sum =
+      mom n d p k.2.2 (fun q => g (ta q) (tb q)) := by
+  have e1 : ∀ a b, g a b * tabN n d p k a b =
+      ((seqs n).map fun q => wt d p k.2.2 q * (g a b * if ta q = a ∧ tb q = b then 1 else 0)).sum := by
+    intro a b
+    unfold tabN
+    rw [← sum_map_mul_left]
+    apply sum_congr; intro q _; simp only [Int.mul_left_comm]
+  simp only [e1]
+  have e2 : ∀ a, ((vsN n).map fun b => ((seqs n).map fun q =>
+      wt d p k.2.2 q * (g a b * if ta q = a ∧ tb q = b then 1 else 0)).sum).sum =
+      ((seqs n).map fun q => ((vsN n).map fun b =>
+      wt d p k.2.2 q * (g a b * if ta q = a ∧ tb q = b then 1 else 0)).sum).sum :=
+    fun a => sum_swap _ _ _
+  simp only [e2]
+  rw [sum_swap]
+  unfold mom
+  apply sum_congr
+  intro q hq
+  have hr := seqs_range n q hq
+  simp only [sum_map_mul_left]
+  rw [sum_ite2 (vsN n) (vsN_nodup n) (ta q) (tb q) ((mem_vsN n _).2 hr.1) ((mem_vsN n _).2 hr.2)]
+
+/-! ### The sum of two squares -/
+
+def kx (d : Int) (k : Nat × Nat × Int) : Int := if k.2.1 = 2 then d * d else 0
+def ky (p : Int) (k : Nat × Nat × Int) : Int := if k.1 = 0 then p * p + p * p else 0
+def kz (d p : Int) (k : Nat × Nat × Int) : Int := -((d * p + d * p) * k.2.2)
+
+/-- `(d A0 - p(B0 + B1))² + (d A1 - p(B0 - B1))²`, written on the four pair tables:
+    `A0², A1²` are read in the contexts with `B0`, `B0², B1²` in the contexts with `A0`. -/
+def KN (d p : Int) (k : Nat × Nat × Int) (a b : Int) : Int :=
+  kx d k * (a * a) + ky p k * (b * b) + kz d p k * (a * b)
+
+theorem grid_coord (vs : List Int) (z : Z4) (hz : z ∈ grid vs) (i : Nat) : coord i z ∈ vs := by
+  simp only [grid, List.mem_flatMap, List.mem_map] at hz
+  obtain ⟨a0, h0, a1, h1, b0, h2, b1, h3, rfl⟩ := hz
+  rcases i with _ | _ | _ | i <;> simp [coord] <;> assumption
+
+theorem sum_sq_form (d p a0 a1 b0 b1 : Int) :
+    (ctxs.map fun k => KN d p k (coord k.1 (a0, a1, b0, b1)) (coord k.2.1 (a0, a1, b0, b1))).sum =
+      (d * a0 - p * (b0 + b1)) * (d * a0 - p * (b0 + b1)) +
+        (d * a1 - p * (b0 - b1)) * (d * a1 - p * (b0 - b1)) := by
+  simp only [ctxs, KN, kx, ky, kz, coord, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
+  simp only [if_pos, if_neg, Int.mul_one, Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.zero_mul,
+    Int.mul_zero, Int.add_zero, Int.zero_add]
+  simp only [show (2:Nat) = 2 from rfl, show (3:Nat) ≠ 2 by decide, show (1:Nat) ≠ 0 by decide,
+    if_true, if_false]
+  simp only [Int.sub_mul, Int.mul_sub, Int.add_mul, Int.mul_add, Int.mul_comm, Int.mul_left_comm,
+    Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.mul_one, Int.zero_mul, Int.add_zero, Int.zero_add]
+  omega
+
+theorem cellForm_KN (n : Nat) (d p : Int) (z : Z4) (hz : z ∈ grid (vsN n)) :
+    0 ≤ cellForm (vsN n) (KN d p) z := by
+  have e : cellForm (vsN n) (KN d p) z =
+      (ctxs.map fun k => KN d p k (coord k.1 z) (coord k.2.1 z)).sum := by
+    unfold cellForm
+    apply sum_congr; intro k _
+    unfold ind
+    exact sum_ite2 (vsN n) (vsN_nodup n) _ _ (grid_coord _ z hz _) (grid_coord _ z hz _) _
+  rw [e]
+  obtain ⟨a0, a1, b0, b1⟩ := z
+  rw [sum_sq_form]
+  have := sq_self_nonneg (d * a0 - p * (b0 + b1))
+  have := sq_self_nonneg (d * a1 - p * (b0 - b1))
+  omega
+
+theorem mom_KN (n : Nat) (d p : Int) (k : Nat × Nat × Int) :
+    mom n d p k.2.2 (fun q => KN d p k (ta q) (tb q)) =
+      kx d k * RA n d p k.2.2 + ky p k * RB n d p k.2.2 + kz d p k * PP n d p k.2.2 := by
+  simp only [KN]
+  rw [mom_add, mom_add, mom_mul, mom_mul, mom_mul]
+
+/-! ### No rational square root of two -/
+
+theorem sq_two_zero : ∀ m : Nat, ∀ d p : Int, d.natAbs ≤ m → d * d = p * p + p * p → d = 0 := by
+  intro m
+  induction m with
+  | zero => intro d p hm _; omega
+  | succ m ih =>
+    intro d p hm h
+    have hdk : d = d % 2 + (d / 2 + d / 2) := by omega
+    have hpk : p = p % 2 + (p / 2 + p / 2) := by omega
+    generalize d / 2 = k at hdk
+    generalize p / 2 = j at hpk
+    have hr : d % 2 = 0 ∨ d % 2 = 1 := by omega
+    have hs : p % 2 = 0 ∨ p % 2 = 1 := by omega
+    rcases hr with hr | hr <;> rw [hr] at hdk
+    · rcases hs with hs | hs <;> rw [hs] at hpk
+      · subst hdk; subst hpk
+        have h' : k * k = j * j + j * j := by
+          simp only [Int.add_mul, Int.mul_add, Int.zero_add] at h; omega
+        by_cases hk : k = 0
+        · omega
+        · have := ih k j (by omega) h'; omega
+      · subst hdk; subst hpk
+        simp only [Int.add_mul, Int.mul_add, Int.zero_add, Int.one_mul, Int.mul_one] at h; omega
+    · subst hdk
+      simp only [Int.add_mul, Int.mul_add, Int.one_mul, Int.mul_one] at h; omega
+
+/-! ### The cap at every number of runs -/
+
+/-- For every number of runs `n ≥ 1`: if the `n`-run tallies of the isotropic report at
+    `c = p/d` glue (one nonnegative joint on `{-n, …, n}⁴` with the `n`-run pair tables),
+    then `2p² < d²`, that is `|c| < 1/√2`. -/
+theorem all_runs_cap (n : Nat) (hn : 0 < n) (d p : Int) (hd : 0 < d) (w : Z4 → Int)
+    (hw : ∀ z ∈ grid (vsN n), 0 ≤ w z)
+    (hc : ∀ k ∈ ctxs, ∀ a ∈ vsN n, ∀ b ∈ vsN n, cell (grid (vsN n)) w k a b = tabN n d p k a b) :
+    2 * (p * p) < d * d := by
+  have h0 := pairing_nonneg (vsN n) (KN d p) (grid (vsN n)) w hw (cellForm_KN n d p)
+  rw [pairing_tables (vsN n) (KN d p) (grid (vsN n)) w (tabN n d p) hc] at h0
+  simp only [table_pairing, mom_KN] at h0
+  obtain ⟨ra1, rb1, _⟩ := ra_eq n d p (-1)
+  obtain ⟨_, rb2, _⟩ := ra_eq n d p 1
+  simp only [ctxs, kx, ky, kz, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil] at h0
+  simp only [show (3:Nat) ≠ 2 by decide, show (1:Nat) ≠ 0 by decide,
+    if_true, if_false, ra1, rb1, rb2] at h0
+  have hP1 := pp_ra n d p 1
+  have hP2 := pp_ra n d p (-1)
+  rw [ra1] at hP2
+  have hR := ra_pos n d p 1 hd hn
+  generalize RA n d p 1 = R at *
+  generalize PP n d p 1 = P1 at *
+  generalize PP n d p (-1) = P2 at *
+  -- d · (pairing) = 2 d R (d² - 2p²)
+  have hm := Int.mul_nonneg (Int.le_of_lt hd) h0
+  have k1 := congrArg (fun x => d * (p * x)) hP1
+  have k2 := congrArg (fun x => d * (p * x)) hP2
+  have hdR : 0 < d * R := Int.mul_pos hd hR
+  have key : 0 ≤ (d * R + d * R) * (d * d - (p * p + p * p)) := by
+    simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.neg_mul, Int.mul_neg,
+      Int.mul_one, Int.one_mul, Int.neg_neg, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+      Int.zero_mul, Int.add_zero, Int.zero_add] at k1 k2 hm ⊢
+    omega
+  have hle : p * p + p * p ≤ d * d := by
+    have h2 : 0 < d * R + d * R := by omega
+    rcases Int.lt_or_le (d * d) (p * p + p * p) with hlt | hge
+    · have hneg : (d * R + d * R) * (d * d - (p * p + p * p)) < 0 :=
+        Int.mul_neg_of_pos_of_neg h2 (by omega)
+      omega
+    · exact hge
+  have hne : d * d ≠ p * p + p * p := by
+    intro heq
+    have := sq_two_zero d.natAbs d p (Nat.le_refl _) heq
+    omega
+  omega
+
+theorem tabN_two (d p : Int) : ∀ k ∈ ctxs, ∀ A ∈ vals2, ∀ B ∈ vals2,
+    16 * tabN 2 d p k A B = tab2 (d*d) (p*p) (p*d) k A B := by
+  intro k hk A hA B hB
+  rw [tab2_conv d p k hk A hA B hB]
+  simp only [ctxs, vals2, List.mem_cons, List.not_mem_nil, or_false] at hk hA hB
+  rcases hk with rfl | rfl | rfl | rfl <;> rcases hA with rfl | rfl | rfl <;>
+    rcases hB with rfl | rfl | rfl <;>
+    simp [tabN, seqs, pairs, wt, ta, tb, conv2, run1] <;> omega
+
+theorem tabN_three (d p : Int) : ∀ k ∈ ctxs, ∀ A ∈ vals3, ∀ B ∈ vals3,
+    tabN 3 d p k A B = tab3 (d*d*d) (d*d*p) (d*p*p) (p*p*p) k A B := by
+  intro k hk A hA B hB
+  rw [tab3_conv d p k hk A hA B hB]
+  simp only [ctxs, vals3, List.mem_cons, List.not_mem_nil, or_false] at hk hA hB
+  rcases hk with rfl | rfl | rfl | rfl <;> rcases hA with rfl | rfl | rfl | rfl <;>
+    rcases hB with rfl | rfl | rfl | rfl <;>
+    simp [tabN, seqs, pairs, wt, ta, tb, conv3, run1] <;>
+    simp only [Int.add_mul, Int.mul_add, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm] <;> omega
 
 end WitnessedDifference.TallyLadder

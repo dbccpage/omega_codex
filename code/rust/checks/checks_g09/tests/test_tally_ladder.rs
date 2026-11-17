@@ -287,3 +287,219 @@ fn fixtures_mark_the_two_rungs() {
         }
     }
 }
+
+// ---------------------------------------------------------------------------------------
+// Three runs: the converse. Two joints constant on the orbits of the sixteen relabelings
+// that keep the CHSH sum; per-point weights are coefficient vectors on (d^3, d^2 p, d p^2, p^3)
+// and reproduce eight times the three-run tables.
+
+/// orbit representative, per-point coefficients (same numbers as `famLowTab` in Lean)
+const FAM_LOW: [(Z4, [i64; 4]); 13] = [
+    ([-3, -3, -3, -3], [0, 0, 4, 0]),
+    ([-3, -3, -3, -1], [0, 6, 0, 0]),
+    ([-3, -3, -1, -1], [3, 0, 0, 0]),
+    ([-3, -3, 1, -3], [1, -2, 0, 0]),
+    ([-3, -1, -3, -1], [2, 6, 36, -16]),
+    ([-3, -1, -1, -1], [0, 15, -30, 0]),
+    ([-3, -1, -1, 1], [0, 5, -20, 20]),
+    ([-3, -1, -1, 3], [2, -10, 16, -8]),
+    ([-3, -1, 1, -3], [4, -2, -24, 24]),
+    ([-3, -1, 1, -1], [11, -16, 10, -20]),
+    ([-3, -1, 1, 3], [0, 3, -6, 0]),
+    ([-3, -1, 3, 1], [4, -16, 16, 0]),
+    ([-1, -1, -1, -1], [22, 0, 44, 0]),
+];
+/// same for `famHighTab`
+const FAM_HIGH: [(Z4, [i64; 4]); 9] = [
+    ([-3, -3, -3, -1], [4, -2, -4, 12]),
+    ([-3, -3, -1, -3], [4, -12, 12, -4]),
+    ([-3, -3, -1, -1], [0, 30, -60, 20]),
+    ([-3, -1, -3, -1], [-20, 72, 0, -32]),
+    ([-3, -1, -3, 1], [2, -8, 8, 0]),
+    ([-3, -1, -1, -1], [6, -30, 48, -24]),
+    ([-3, -1, -1, 1], [2, -20, 32, 0]),
+    ([-3, -1, 1, -1], [16, -24, 0, -8]),
+    ([-1, -1, -1, -1], [16, 60, -72, 40]),
+];
+
+/// The signed coordinate permutations that keep the CHSH sum, found by search.
+fn chsh_group() -> Vec<([usize; 4], [i64; 4])> {
+    let mut out = Vec::new();
+    let probe = grid(&[-1, 0, 1, 2]);
+    let perms: Vec<[usize; 4]> = (0..4)
+        .flat_map(|a| (0..4).flat_map(move |b| (0..4).flat_map(move |c| (0..4).map(move |d| [a, b, c, d]))))
+        .filter(|p| {
+            let mut s = *p;
+            s.sort();
+            s == [0, 1, 2, 3]
+        })
+        .collect();
+    for perm in perms {
+        for m in 0..16 {
+            let sg: [i64; 4] = std::array::from_fn(|i| if m >> i & 1 == 1 { -1 } else { 1 });
+            let act = |z: &Z4| -> Z4 { std::array::from_fn(|i| sg[i] * z[perm[i]]) };
+            if probe.iter().all(|z| chsh(&act(z), |x| x) == chsh(z, |x| x)) {
+                out.push((perm, sg));
+            }
+        }
+    }
+    out
+}
+
+/// Per-point weights of a family on the three-run grid.
+fn spread(fam: &[(Z4, [i64; 4])]) -> std::collections::BTreeMap<Z4, [i64; 4]> {
+    let group = chsh_group();
+    assert_eq!(group.len(), 16);
+    let mut w = std::collections::BTreeMap::new();
+    for (rep, c) in fam {
+        for (perm, sg) in &group {
+            let z: Z4 = std::array::from_fn(|i| sg[i] * rep[perm[i]]);
+            if let Some(old) = w.insert(z, *c) {
+                assert_eq!(old, *c, "orbits overlap at {z:?}");
+            }
+        }
+    }
+    w
+}
+
+#[test]
+fn three_run_families_reproduce_eight_times_the_tables() {
+    let g = grid(&VALS3);
+    for (name, fam) in [("low", &FAM_LOW[..]), ("high", &FAM_HIGH[..])] {
+        let w = spread(fam);
+        for k in CTXS {
+            for &a in &VALS3 {
+                for &b in &VALS3 {
+                    for i in 0..4 {
+                        let c: i64 = g.iter().filter(|z| z[k.0] == a && z[k.1] == b).map(|z| w.get(z).map_or(0, |c| c[i])).sum();
+                        assert_eq!(c, 8 * tab3c(k.2, a, b)[i], "family {name}");
+                    }
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn three_run_joint_is_nonnegative_exactly_below_the_cubic_cap() {
+    let g = grid(&VALS3);
+    let (low, high) = (spread(&FAM_LOW), spread(&FAM_HIGH));
+    let (mut glued, mut refused) = (0, 0);
+    for d in 1..=60i64 {
+        for p in 0..=d {
+            let atoms = [d * d * d, d * d * p, d * p * p, p * p * p];
+            let fam = if 2 * p <= d { &low } else { &high };
+            let nonneg = g.iter().all(|z| ev(&fam.get(z).copied().unwrap_or([0; 4]), &atoms) >= 0);
+            if 2 * p <= d {
+                assert!(nonneg, "low family negative at d={d} p={p}");
+            }
+            assert_eq!(nonneg, three_run_cap(d, p), "d={d} p={p}");
+            if nonneg {
+                glued += 1;
+                for k in CTXS {
+                    for &a in &VALS3 {
+                        for &b in &VALS3 {
+                            let wsum = cell(&g, &|z| ev(&fam.get(z).copied().unwrap_or([0; 4]), &atoms), k, a, b);
+                            assert_eq!(wsum, 8 * conv(3, d, p, k.2, a, b));
+                        }
+                    }
+                }
+            } else {
+                refused += 1;
+            }
+        }
+    }
+    assert!(glued > 0 && refused > 0);
+}
+
+// ---------------------------------------------------------------------------------------
+// Every number of runs: moments of the n-run tallies and the sum-of-two-squares pairing.
+
+/// (M, R_A, R_B, P) = sum of w, w T_A^2, w T_B^2, w T_A T_B over all 4^n run lists.
+fn moments(n: u32, d: i64, p: i64, s: i64) -> (i128, i128, i128, i128) {
+    let (mut m, mut ra, mut rb, mut pp) = (0i128, 0i128, 0i128, 0i128);
+    for mask in 0..(1u64 << (2 * n)) {
+        let (mut ta, mut tb, mut w) = (0i128, 0i128, 1i128);
+        for r in 0..n {
+            let a = if mask >> (2 * r) & 1 == 1 { 1 } else { -1 };
+            let b = if mask >> (2 * r + 1) & 1 == 1 { 1 } else { -1 };
+            ta += a as i128;
+            tb += b as i128;
+            w *= (d + s * a * b * p) as i128;
+        }
+        m += w;
+        ra += w * ta * ta;
+        rb += w * tb * tb;
+        pp += w * ta * tb;
+    }
+    (m, ra, rb, pp)
+}
+
+#[test]
+fn n_run_moments_follow_the_square_moment() {
+    for n in 1..=6u32 {
+        for d in 1..=6i64 {
+            for p in -d..=d {
+                let (m1, r1, rb1, p1) = moments(n, d, p, 1);
+                let (m2, r2, rb2, p2) = moments(n, d, p, -1);
+                let (d, p) = (d as i128, p as i128);
+                assert_eq!(m1, (4 * d).pow(n));
+                assert_eq!((m1, r1, rb1), (m2, r2, rb2));
+                assert_eq!(r1, rb1);
+                assert_eq!(r1, n as i128 * m1);
+                assert!(r1 > 0);
+                assert_eq!(d * p1, p * r1);
+                assert_eq!(d * p2, -p * r1);
+                // the pairing of (dA0 - p(B0+B1))^2 + (dA1 - p(B0-B1))^2 with the four tables
+                let v = d * d * r1 + 2 * p * p * rb1 - 2 * d * p * p1 // (A0,B0)
+                    + 2 * p * p * rb1 - 2 * d * p * p1 // (A0,B1)
+                    + d * d * r1 - 2 * d * p * p1 // (A1,B0)
+                    + 2 * d * p * p2; // (A1,B1), sign -1
+                assert_eq!(d * v, 2 * d * r1 * (d * d - 2 * p * p));
+                assert_eq!(v >= 0, 2 * p * p <= d * d);
+            }
+        }
+    }
+}
+
+/// n-run pair table at scale (4d)^n by enumeration of run lists.
+fn tab_n(n: u32, d: i64, p: i64, s: i64, a_tot: i64, b_tot: i64) -> i64 {
+    conv(n, d, p, s, a_tot, b_tot)
+}
+
+#[test]
+fn n_run_tables_extend_the_two_and_three_run_tables() {
+    for d in 1..=7i64 {
+        for p in -d..=d {
+            for k in CTXS {
+                for &a in &VALS2 {
+                    for &b in &VALS2 {
+                        assert_eq!(16 * tab_n(2, d, p, k.2, a, b), ev(&tab2c(k.2, a, b), &[d * d, p * p, p * d]));
+                    }
+                }
+                // odd tallies cannot occur at two runs
+                assert_eq!(tab_n(2, d, p, k.2, 1, 0), 0);
+                for &a in &VALS3 {
+                    for &b in &VALS3 {
+                        let atoms = [d * d * d, d * d * p, d * p * p, p * p * p];
+                        assert_eq!(tab_n(3, d, p, k.2, a, b), ev(&tab3c(k.2, a, b), &atoms));
+                    }
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn two_p_squared_is_never_d_squared() {
+    for d in 1..=20_000i64 {
+        let target = d * d;
+        if target % 2 == 0 {
+            let half = target / 2;
+            let r = (half as f64).sqrt() as i64;
+            for q in (r - 2).max(0)..=r + 2 {
+                assert_ne!(q * q, half, "d={d}");
+            }
+        }
+    }
+}

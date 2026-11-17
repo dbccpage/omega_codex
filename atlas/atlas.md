@@ -1377,7 +1377,7 @@ The same isotropic Bell fragments also glue at every common boundary value. Divi
 
 When the triangle report has no positive joint, the cost of a signed one is exact: the larger of zero, the perimeter excess and the three triangle-inequality excesses, divided by twice the denominator. The full-support report p=q=r=3, d=4 costs one eighth [DER-9166]. [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md).
 
-Repeating each test and keeping only tallies raises the gluing threshold but keeps it finite. With two runs per context the four tallies have one positive joint with the convolved pair tables exactly when p²+4pd ≤ 3d², that is c ≤ √7−2; with three runs gluing forces c³+3c ≤ 2, because CHSH on majority votes is at most 2. Both certificates are integer inequalities checked on every assignment of tallies, and the two-run joint is explicit [DER-11100]. Whether the ladder reaches 1/√2 is open. [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md).
+Repeating each test and keeping only tallies raises the gluing threshold but keeps it finite. With two runs per context the four tallies have one positive joint with the convolved pair tables exactly when p²+4pd ≤ 3d², that is c ≤ √7−2; with three runs exactly when c³+3c ≤ 2, because CHSH on majority votes is at most 2 and two explicit joints at eight times the table scale reach that cap. At every number of runs gluing forces 2p² < d², so no rung reaches 1/√2: a square of the tallies pairs with the tables to 2R(d²−2p²), and d²=2p² has no integer solution. The certificates are integer inequalities checked on every assignment of tallies, and the joints are explicit [DER-11100]. Whether the ladder tends to 1/√2 is open. [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md).
 
 The accompanying [Alpha source assessment](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md) distinguishes this checked extraction from the broader reconstruction. It records Sol's chunk reviews, recovered equations and Astra's final assessment. Existing conditional capacity constructions remain credited; the proposed independent-noise and pointed-cone adapters remain research candidates.
 
@@ -2457,7 +2457,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9164 · Rational form transport and the coordinate square criterion](atlas_claim_ledger.md#der-9164) | DERIVED | Obstruction geometry | Yes |
 | [DER-9165 · Boundary-preserving gluing of the Bell fragments](atlas_claim_ledger.md#der-9165) | DERIVED | Obstruction geometry | Yes |
 | [DER-9166 · Exact negative mass of a triangle](atlas_claim_ledger.md#der-9166) | DERIVED | Obstruction geometry | Yes |
-| [DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report](atlas_claim_ledger.md#der-11100) | DERIVED | Obstruction geometry | Yes |
+| [DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs](atlas_claim_ledger.md#der-11100) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

@@ -60,7 +60,7 @@ fn canonical_dag_validates() {
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
     assert_eq!(counts, vec![("DERIVED", 727), ("IMAGINED", 10), ("OWED", 2612)]);
     assert_eq!(summary.lean_modules_verified, 539);
-    assert_eq!(summary.total_lean_theorems, 13780);
+    assert_eq!(summary.total_lean_theorems, 13829);
 }
 
 #[test]
