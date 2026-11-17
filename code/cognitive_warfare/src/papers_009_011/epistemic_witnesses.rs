@@ -2,7 +2,7 @@
 //! `epistemic_witnesses`), cross-checked against the crate's finite oracles.
 
 use crate::decoder;
-use crate::finite_decisions::{query_sufficient, sufficient};
+use crate::finite_decisions::sufficient;
 use serde_json::{json, Value};
 use std::{collections::BTreeSet, hash::Hash};
 
@@ -70,10 +70,9 @@ pub fn exhaustive_carrier_checks() -> Result<Value> {
             for q in &maps {
                 pairs += 1;
                 let warrant = fiber_warrant_holds(r, q, &k);
-                check(
-                    warrant == query_sufficient(k.iter().map(|&h| (r[h], q[h]))),
-                    "fiber warrant matches query_sufficient",
-                )?;
+                // Independent of `decoder`: no two indices share a report but differ in target.
+                let pairwise = k.iter().all(|&a| k.iter().all(|&b| r[a] != r[b] || q[a] == q[b]));
+                check(warrant == pairwise, "fiber warrant matches the pairwise fiber check")?;
                 let decoders = binary_maps(2)
                     .into_iter()
                     .filter(|g| k.iter().all(|&h| g[usize::from(r[h])] == q[h]))
@@ -200,13 +199,14 @@ pub fn finite_witness_suite() -> Result<Value> {
         "process witness separates",
     )?;
     let target: [u8; 6] = [1, 0, 1, 0, 1, 0];
+    let private = target;
     let strategic: Vec<u8> = target.iter().map(|b| 1 - b).collect();
     let fault: Vec<u8> = target.iter().map(|b| 1 - b).collect();
     check(strategic == fault, "identical reports")?;
     let deception = json!({
         "histories": 6,
         "identical_reports": strategic == fault,
-        "identical_private_records": true,
+        "identical_private_records": private == target,
         "distinguishable_without_process": false,
         "distinguishable_with_process_witness": true,
         "acceptance_separates_strategy_from_fault": acceptance_separates,
@@ -222,11 +222,15 @@ pub fn finite_witness_suite() -> Result<Value> {
     });
 
     // 5. Indifferent constant matching pointwise at h0 yet globally unwarranted.
+    let (constant, pair) = ([1u8, 1], [1u8, 0]);
     let bullshit = json!({
-        "pointwise_match_at_h0": true,
-        "global_warrant": fiber_warrant_holds(&[1, 1], &[1, 0], &[0, 1]),
+        "pointwise_match_at_h0": constant[0] == pair[0],
+        "global_warrant": fiber_warrant_holds(&constant, &pair, &[0, 1]),
     });
-    check(bullshit["global_warrant"] == false, "indifferent constant")?;
+    check(
+        bullshit["pointwise_match_at_h0"] == true && bullshit["global_warrant"] == false,
+        "indifferent constant",
+    )?;
 
     // 6. Manipulation with true local statements, task change and partial checks.
     let (metric_a, metric_b) = (8, 3);
@@ -247,6 +251,10 @@ pub fn finite_witness_suite() -> Result<Value> {
         "partial_check_true": true,
         "partial_check_warrants_suite": partial,
     });
+    check(
+        manipulation["local_stmt_a_true"] == true && manipulation["cutoff_joint_pass"] == false,
+        "true local statement, failed joint cutoff",
+    )?;
 
     // 7. Situated transition: a swap separates a pair the current readout collapses.
     let (pair_a, pair_b) = ((0, 0), (0, 1));
@@ -260,6 +268,12 @@ pub fn finite_witness_suite() -> Result<Value> {
         "current_readout_collapses_ab": first(pair_a) == first(pair_b),
         "post_swap_separates_ab": first(swap(pair_a)) != first(swap(pair_b)),
     });
+    let (proxy_steps, objective_net) = (&situated["proxy_steps"], &situated["objective_net"]);
+    let last = |series: &Value| series.as_array().and_then(|items| items.last()).and_then(Value::as_i64);
+    check(
+        last(proxy_steps).is_some_and(|v| v > 0) && last(objective_net).is_some_and(|v| v < 0),
+        "proxy rises while the objective falls",
+    )?;
 
     // 8. Shared institutional ancestry and coordinated false agreement.
     let single = [0, 1, 0];

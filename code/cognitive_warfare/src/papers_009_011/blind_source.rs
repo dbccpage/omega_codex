@@ -1577,8 +1577,14 @@ pub fn run_experiment() -> Result<Value> {
         .collect::<Result<Vec<_>>>()?;
     let covered: BTreeSet<i64> = submissions
         .iter()
-        .filter_map(|submission| oracle[&py_str(&submission["case_id"])]["acceptance_case"].as_i64())
-        .collect();
+        .map(|submission| {
+            let case_id = py_str(&submission["case_id"]);
+            oracle
+                .get(&case_id)
+                .and_then(|row| row["acceptance_case"].as_i64())
+                .ok_or_else(|| format!("oracle row {case_id}: missing integer acceptance_case"))
+        })
+        .collect::<Result<_>>()?;
     let total = submissions.len();
     Ok(json!({
         "schema": "blind-source-warrant-experiment/2",

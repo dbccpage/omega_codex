@@ -320,13 +320,15 @@ impl ProofChecker {
                 Ok(output) => output,
                 Err(error) => return json!({"status": "not_evaluated", "reason": format!("{:?}", error.kind())}),
             };
-            let stdout = String::from_utf8_lossy(&output.stdout);
+            let (Ok(stdout), Ok(stderr)) = (std::str::from_utf8(&output.stdout), std::str::from_utf8(&output.stderr)) else {
+                return json!({"status": "rejected", "reason": "Lean output is not UTF-8"});
+            };
             let pattern = Regex::new(
                 r"'Institution\.(\w+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",
             )
             .expect("axiom pattern");
             let mut audits = BTreeMap::new();
-            for found in pattern.captures_iter(&stdout) {
+            for found in pattern.captures_iter(stdout) {
                 let mut axioms: Vec<String> = found
                     .get(2)
                     .map_or("", |list| list.as_str())
@@ -349,7 +351,7 @@ impl ProofChecker {
                 return json!({
                     "status": "rejected",
                     "reason": "Lean build or axiom policy",
-                    "output": format!("{stdout}{}", String::from_utf8_lossy(&output.stderr)),
+                    "output": format!("{stdout}{stderr}"),
                 });
             }
             self.cache.insert(sha.clone(), audits);

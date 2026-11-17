@@ -120,7 +120,7 @@ fn replay_suites(root: &Path) -> Result<Map<String, Value>> {
             let name = Path::new(&receipt).file_name().map_or_else(String::new, |n| n.to_string_lossy().into_owned());
             return Err(format!("{name} does not match a fresh run of {script}"));
         }
-        reproduced.insert(script.to_owned(), json!("receipt reproduced"));
+        reproduced.insert(script.to_owned(), json!(Path::new(&receipt).file_name().map_or_else(String::new, |n| n.to_string_lossy().into_owned())));
     }
     Ok(reproduced)
 }
@@ -134,9 +134,9 @@ fn run() -> Result<Value> {
     for job in LEAN_JOBS {
         modules.insert(job.0.to_owned(), replay_module(&lean, &build.path, &archive, job)?);
     }
-    // The `python` key keeps the receipt schema of the archived replay; it names
-    // the archived suites whose committed receipts the native suites reproduce.
-    Ok(json!({"lean": lean, "modules": modules, "python": replay_suites(&root)?}))
+    // `receipts_reproduced` maps each archived suite to the committed receipt its
+    // native port regenerated exactly; any mismatch has already returned an error.
+    Ok(json!({"lean": lean, "modules": modules, "receipts_reproduced": replay_suites(&root)?}))
 }
 
 fn main() -> ExitCode {

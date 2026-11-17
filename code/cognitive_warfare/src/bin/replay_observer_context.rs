@@ -259,7 +259,7 @@ fn two_point_always_coboundary() -> bool {
 }
 
 fn same_assertion_receipt(root: &PathBuf) -> Value {
-    let base = root.join("dag/derivations/cw_migration/source/atlas/archive/013_same_assertion_benchmark/fixtures");
+    let base = root.join(PAPERS).join("013_same_assertion_benchmark").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -309,7 +309,7 @@ fn evaluate_packet(packet: &Value) -> Value {
 }
 
 fn evaluation_receipt(root: &PathBuf) -> Value {
-    let base = root.join("dag/derivations/cw_migration/source/atlas/archive/014_evaluation_authority_separation/fixtures");
+    let base = root.join(PAPERS).join("014_evaluation_authority_separation").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -346,7 +346,7 @@ fn evaluate_process(record: &Value) -> Value {
 }
 
 fn process_receipt(root: &PathBuf) -> Value {
-    let base = root.join("dag/derivations/cw_migration/source/atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/fixtures");
+    let base = root.join(PAPERS).join("009_compressed_assertions_and_epistemic_integrity/editions/0.2").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -393,7 +393,7 @@ fn evaluate_suppression(attempt: &Value) -> Value {
 }
 
 fn suppression_receipt(root: &PathBuf) -> Value {
-    let base = root.join("dag/derivations/cw_migration/source/atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/fixtures");
+    let base = root.join(PAPERS).join("011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -412,7 +412,8 @@ fn receipt(root: &PathBuf) -> Value {
 }
 
 const PAPERS: &str = "atlas/archive/002_cognitive_warfare";
-const FIXTURES: &str = "dag/derivations/cw_migration/source/atlas/archive";
+/// Migration copies of the fixtures; they must stay byte-identical to the papers' own.
+const MIGRATED_FIXTURES: &str = "dag/derivations/cw_migration/source/atlas/archive";
 const TOOLCHAIN: &str = "leanprover/lean4:v4.35.0";
 
 /// One edition: Lean module, axiom receipt, committed JSON receipt, fixture
@@ -555,19 +556,29 @@ fn replay_lean(lean: &[String], root: &Path, build: &Path, edition: &Edition) ->
     Ok(json!({"theorems_reported": parsed.len(), "axioms": parsed}))
 }
 
-/// Each fixture's declared expectations hold in its declared role.
+/// Each fixture's declared expectations hold in its declared role. Fixtures are
+/// the paper's own (`<paper>/fixtures`), as the archived checkers read them; the
+/// migration copy must be byte-identical.
 fn check_fixture_roles(root: &Path, edition: &Edition, fresh: &Value) -> Result<(), String> {
     for role in ["positive", "negative"] {
-        let fixture = root.join(FIXTURES).join(edition.paper).join("fixtures").join(format!("{role}.json"));
+        let fixture = root.join(PAPERS).join(edition.paper).join("fixtures").join(format!("{role}.json"));
+        let migrated = root.join(MIGRATED_FIXTURES).join(edition.paper).join("fixtures").join(format!("{role}.json"));
+        let read_bytes = |path: &Path| fs::read(path).map_err(|error| format!("{}: {error}", path.display()));
+        if read_bytes(&fixture)? != read_bytes(&migrated)? {
+            return Err(format!("{}: differs from {}", fixture.display(), migrated.display()));
+        }
         if fresh[role].as_array().is_none_or(Vec::is_empty) {
             return Err(format!("{}: no {role} cases", fixture.display()));
         }
         let document = read_json(fixture.clone());
         let declared = document["role"].as_str().unwrap_or_default();
         if declared != "positive" && declared != "negative" {
-            return Err(format!("{}: unknown role {declared}", fixture.display()));
+            return Err(format!("{}: unknown role {:?}", fixture.display(), document["role"]));
         }
-        let items = document[edition.items].as_array().cloned().unwrap_or_default();
+        let items = document[edition.items]
+            .as_array()
+            .cloned()
+            .ok_or_else(|| format!("{}: missing array {:?}", fixture.display(), edition.items))?;
         let rows: Vec<Value> = items
             .iter()
             .map(|item| match edition.key {
@@ -597,6 +608,7 @@ fn replay(root: &Path) -> Result<Value, String> {
         }
     }
     let fresh = receipt(&root.to_path_buf());
+    let mut reproduced = Vec::new();
     for edition in &EDITIONS {
         let part = &fresh[edition.key];
         check_fixture_roles(root, edition, part)?;
@@ -608,46 +620,65 @@ fn replay(root: &Path) -> Result<Value, String> {
             return Err(format!("{}: receipt drifted", edition.name));
         }
         let name = Path::new(edition.json_receipt).file_name().map_or_else(String::new, |n| n.to_string_lossy().into_owned());
-        modules[edition.name]["python_receipt"] = json!(name);
+        modules[edition.name]["receipt"] = json!(name);
+        reproduced.push(json!(edition.key));
     }
-    // The `python_receipt` and `python_rust_agree` keys keep the report schema of
-    // the archived replay. The committed receipts are the ones its reference
-    // checkers produced; agreement now means the native replay reproduces them.
+    // `receipts_reproduced` lists the receipts whose fresh regeneration equalled
+    // the committed file above; any mismatch has already returned an error.
     Ok(json!({
         "lean": lean,
         "modules": modules,
-        "python_rust_agree": true,
+        "receipts_reproduced": reproduced,
         "toolchain": TOOLCHAIN,
     }))
+}
+
+fn print_json(value: &Value, indent: &[u8]) -> Result<(), String> {
+    let mut out = Vec::new();
+    let formatter = serde_json::ser::PrettyFormatter::with_indent(indent);
+    serde::Serialize::serialize(value, &mut serde_json::Serializer::with_formatter(&mut out, formatter))
+        .map_err(|error| error.to_string())?;
+    println!("{}", String::from_utf8(out).map_err(|error| error.to_string())?);
+    Ok(())
+}
+
+/// Run `body`; a malformed fixture (a missing or mistyped field reaches an
+/// `unwrap` in the evaluators) becomes an error message instead of a panic trace.
+fn contained<T>(body: impl FnOnce() -> Result<T, String>) -> Result<T, String> {
+    std::panic::set_hook(Box::new(|_| {}));
+    let outcome = std::panic::catch_unwind(std::panic::AssertUnwindSafe(body));
+    let _ = std::panic::take_hook();
+    outcome.unwrap_or_else(|payload| {
+        let message = payload
+            .downcast_ref::<String>()
+            .cloned()
+            .or_else(|| payload.downcast_ref::<&str>().map(|text| (*text).to_owned()))
+            .unwrap_or_else(|| "unknown error".to_owned());
+        Err(format!("invalid input: {message}"))
+    })
 }
 
 /// With `--receipt`, print only the regenerated receipt (the earlier output of this bin).
 fn main() -> ExitCode {
     let root = repo_root();
     let arguments: Vec<String> = env::args().skip(1).collect();
-    match arguments.as_slice() {
-        [flag] if flag == "--receipt" => {
-            println!("{}", serde_json::to_string_pretty(&receipt(&root)).expect("json"));
-            ExitCode::SUCCESS
-        }
-        [] => match root.canonicalize().map_err(|error| error.to_string()).and_then(|root| replay(&root)) {
-            Ok(report) => {
-                // One-space indentation and sorted keys, as the archived report.
-                let mut out = Vec::new();
-                let formatter = serde_json::ser::PrettyFormatter::with_indent(b" ");
-                serde::Serialize::serialize(&report, &mut serde_json::Serializer::with_formatter(&mut out, formatter))
-                    .expect("json");
-                println!("{}", String::from_utf8(out).expect("utf-8"));
-                ExitCode::SUCCESS
-            }
-            Err(error) => {
-                eprintln!("{error}");
-                ExitCode::FAILURE
-            }
-        },
+    let outcome = match arguments.as_slice() {
+        [flag] if flag == "--receipt" => contained(|| print_json(&receipt(&root), b"  ")),
+        // One-space indentation and sorted keys, as the archived report.
+        [] => contained(|| {
+            let root = root.canonicalize().map_err(|error| error.to_string())?;
+            print_json(&replay(&root)?, b" ")
+        }),
         _ => {
             eprintln!("usage: replay_observer_context [--receipt]");
-            ExitCode::from(2)
+            return ExitCode::from(2);
+        }
+    };
+    match outcome {
+        Ok(()) => ExitCode::SUCCESS,
+        Err(error) => {
+            eprintln!("{error}");
+            ExitCode::FAILURE
         }
     }
 }

@@ -91,7 +91,10 @@ pub fn execute(argv: &[String], cwd: &Path, scratch: &Path, timeout: Duration) -
         }
         thread::sleep(Duration::from_millis(10));
     };
-    let read = |path: &Path| fs::read(path).map(|bytes| String::from_utf8_lossy(&bytes).into_owned());
+    let read = |path: &Path| {
+        let bytes = fs::read(path)?;
+        String::from_utf8(bytes).map_err(|error| std::io::Error::new(std::io::ErrorKind::InvalidData, format!("non-UTF-8 output: {error}")))
+    };
     let completed = Completed {
         status,
         stdout: read(&stdout_path).map_err(io)?,

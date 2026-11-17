@@ -136,6 +136,10 @@ pub fn run_asymmetric_burden_and_dissent_retention(checker: &mut ProofChecker) -
     let result = &receipt["result"];
     ensure(result["verdict"] == "underdetermined", "baseline verdict")?;
     ensure(result["counts"] == json!({"true": 101, "false": 20}), "baseline counts")?;
+    // Stricter than the archived suite: the Institution.lean proof must have been
+    // elaborated and audited (the checker pins its sha256 and runs Lean); a
+    // "rejected" or "not_evaluated" proof would otherwise leave the verdict unchanged.
+    ensure(result["proof"]["status"] == "checked", "Institution.lean proof checked")?;
     Ok(json!({
         "regimes": results,
         "institution_reserve_baseline": {
