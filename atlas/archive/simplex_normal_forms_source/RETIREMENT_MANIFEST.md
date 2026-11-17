@@ -66,3 +66,7 @@ Two dot files are renamed so that git does not apply them to this folder: `.gita
 | `.gitignore` | `source.gitignore` | `838c4785d62a3522a5e6fada7050e58d575685eb` |
 | `tests/test_normal_forms.py` | `tests/test_normal_forms.py` | `6810ee3e993964f153b8c83a964ad6aeb602a322` |
 | `tests/test_research_forum.py` | `tests/test_research_forum.py` | `8a8d034794adb1f3f2e176613bb3785fe81d1ed0` |
+
+## Last source commit
+
+After the move, the source repository received one more commit, `4137f939f789382b4dbe799ba58efafacc770c59` (#39). It deleted the moved files and changed 16 of the files above, retargeting their links and `repository` fields from simplex-normal-forms to omega_codex. That change is kept unchanged as [`retarget_17a9adf_to_4137f93.patch`](retarget_17a9adf_to_4137f93.patch). Applying it to the files here gives the 16 files as they stand at 4137f93.
