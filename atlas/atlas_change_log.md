@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Deficiency LP and bounded loss
+
+[DER-10545](atlas_claim_ledger.md#der-10545) through [DER-10548](atlas_claim_ledger.md#der-10548), with [OWE-8026](atlas_claim_ledger.md#owe-8026). [Derivation](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
+
+Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
+
 ## Perception divergence cascades
 
 [DER-10542](atlas_claim_ledger.md#der-10542) through [DER-10544](atlas_claim_ledger.md#der-10544), with [OWE-8025](atlas_claim_ledger.md#owe-8025). [Derivation](../dag/derivations/cw_migration/der_10542_perception_divergence.md).

@@ -40172,3 +40172,57 @@ Raising the public count does not lower the number of actors whose threshold is 
 Actor names, flight labels, and the assumption essay in the perception-divergence notes are not finite Bool or Int identities in CognitiveWarfare.PerceptionDivergence. They stay owed. The residual numerals are DER-10543. The fibre criterion stays at DER-117.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10545"></a>
+
+## DER-10545 · Half-L1 loss gap and attaining event
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The positive part of an integer is the integer when it is positive and zero otherwise. For any integers a and b, the sum of the absolute values of a, b, and -(a+b) equals twice the sum of those positive parts. For a scale s and losses x, y, z each from 0 through s, the gap a*x + b*y + (-(a+b))*z lies between -(v*s) and v*s, where v is that positive-part sum, and the full-scale choice on each positive coordinate attains v*s. The box of differences from -3 through 3 and losses from 0 through 3 has 7*7*4*4*4 = 3136 cells. The absolute values of 2^180, -(2^180), and 0 sum to 2*(2^180), and (2^180)*0 + (-(2^180))*(2^180) = -(2^360), while (2^180)*(2^180) = 2^360. The near gap 8 - 3*2 equals 2 and 2*(5-0) equals 10; the far gap 8 - 3*0 equals 8 and 8*5 equals 40. These are finite identities in CognitiveWarfare.DeficiencyLp. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.DeficiencyLp`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10546"></a>
+
+## DER-10546 · Erasure kernels, garbling rows, and the reverse channel
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For a denominator d and a left mass at most d, d is at most twice the larger output mass, with agreement when the two masses agree and a strict gap when they differ. The pairs with d from 1 through 32 number (32*33)/2 + 32 = 560. The identity rows on masses (4,0) and (0,4) and the noisy rows (3,1) and (1,3) reproduce those images. On output masses at most 4 the signed pair identities close, and for every source mass below 9 the larger absolute deviation is at least four times the output gap. Three nonnegative integers are at most three times their maximum. Every split of 3 into three parts at most 3 has maximum residual 2, and 2*3 = 3*2. For a at most D and b at least 0, D is at most the larger of 4*D - 3*a - b and a + 3*b, and both sides equal D when a = D and b = 0. The erasure rows include 5*1 + (-1)*5 + 1*10 = 5*2 and (-2)*5 + 5 + 5 + 0 = 0. The dual columns include (-2)*(-1) + (-2)*(-1) = 4. The certificate ratio is 5*4 = 10*2, and the fifth-row move (-2)*4 + 5 + 5 + 0 equals 2, which differs from 0. These are finite identities in CognitiveWarfare.DeficiencyLp. Bell checks stay at DER-200.
+
+- Lean: `CognitiveWarfare.DeficiencyLp`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10547"></a>
+
+## DER-10547 · Prior-weight bound and uniform half
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For natural numbers a, b, k, and D with k at most D, the mixture a*(D-k) + b*k is at least (min a b)*D. The bound is met by k = 0 when a is at most b, and by k = D when b is at most a. Twice the minimum of a and b is at most a+b, and the two sides agree when a = b and differ when a and b differ. The prior grid 6*6 - 1 equals 35. Seven equal unit weights sum to 7, and twice that sum is 14. Adding zero leaves a mass unchanged. The garbling scores 4-4 and 0-0 are both 0, and 4+0 = 4. These are finite identities in CognitiveWarfare.DeficiencyLp. The query budget stays at DER-152.
+
+- Lean: `CognitiveWarfare.DeficiencyLp`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10548"></a>
+
+## DER-10548 · Composition budget, slacks, and support numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For integers c, d, q, r, and delta, the outer gap c*(2*q+delta) + d*((3+3)-(2*q+delta)) - (3+3)*r equals 2*(c*q + d*(3-q) - 3*r) + (c-d)*delta, and its absolute value is at most the sum of the absolute values of those two summands. A coefficient whose absolute value is at most 3 multiplies a delta by at most 3 times the absolute value of delta. Every pair of levels below 4 differs by at most 3. The checked leg budget is 5*2 = 10 and 10*3 = 30, with half-gaps 4 and 9, and 4*3 + 9*2 = 30, while 3 < 4 and 8 < 9. The rectangular image of mass 2 is 2, 8, and 2. Slacks of 2 and of 8 stay within scale 8, and 8+9 = 17 exceeds 16. (2^180)*(2^180) equals 2^360 and (2^180)*0 equals 0. The garble row sums are 1, 3, 2, 2, 3, and 1. The four positive parts sum to 72, the compared sum is 60, the gap is 12, and 12*20 = 80*3. The class identity (3-1)*3 = 3*2 and the pair identity (2-1)*2 = 2*1. Support 2 against 3 meets 2*3 = 6. Every split of 3 into three parts at most 3 satisfies that 2*3 is at most 3 times the maximum of 2x, 2y, and 2z. The point fibre repeats (2-1)*2 = 2*1. The tableau width 11+17+1 equals 29 and 12*29 equals 348. These are finite identities in CognitiveWarfare.DeficiencyLp. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.DeficiencyLp`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8026"></a>
+
+## OWE-8026 · Pivot search and named error enumerations stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Pivot search order, named error enumerations, and malformed-row branches in the deficiency comparison are not finite Bool or Int identities in CognitiveWarfare.DeficiencyLp. They stay owed. The loss-gap numerals are DER-10545. Bell checks stay at DER-200.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

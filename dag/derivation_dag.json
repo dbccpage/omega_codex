@@ -5639,6 +5639,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CognitiveWarfare.DeficiencyLp",
+      "source": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+      "receipt": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+      "theorems_checked": 71,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -112645,6 +112655,196 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-10545",
+      "code": "CW-M11-LOSS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Half-L1 loss gap and attaining event",
+      "statement": "The positive part of an integer is the integer when it is positive and zero otherwise. For any integers a and b, the sum of the absolute values of a, b, and -(a+b) equals twice the sum of those positive parts. For a scale s and losses x, y, z each from 0 through s, the gap a*x + b*y + (-(a+b))*z lies between -(v*s) and v*s, where v is that positive-part sum, and the full-scale choice on each positive coordinate attains v*s. The box of differences from -3 through 3 and losses from 0 through 3 has 7*7*4*4*4 = 3136 cells. The absolute values of 2^180, -(2^180), and 0 sum to 2*(2^180), and (2^180)*0 + (-(2^180))*(2^180) = -(2^360), while (2^180)*(2^180) = 2^360. The near gap 8 - 3*2 equals 2 and 2*(5-0) equals 10; the far gap 8 - 3*0 equals 8 and 8*5 equals 40. These are finite identities in CognitiveWarfare.DeficiencyLp. The fibre criterion stays at DER-117.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+        "lean_module": "CognitiveWarfare.DeficiencyLp",
+        "receipt_json": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+        "lean_theorems": [
+          "ppart_pos",
+          "ppart_not_pos",
+          "part_diff",
+          "abs_as_parts",
+          "parts_reassoc",
+          "parts_balance",
+          "half_l1_three",
+          "coord_upper",
+          "coord_lower",
+          "gap_upper",
+          "gap_lower",
+          "variation_bounds",
+          "coord_attain",
+          "attaining_full",
+          "box_count",
+          "large_transport",
+          "near_far_gaps"
+        ],
+        "rust_checks": ["code/rust/tests/cw_deficiency_lp.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10546",
+      "code": "CW-M11-ERASURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Erasure kernels, garbling rows, and the reverse channel",
+      "statement": "For a denominator d and a left mass at most d, d is at most twice the larger output mass, with agreement when the two masses agree and a strict gap when they differ. The pairs with d from 1 through 32 number (32*33)/2 + 32 = 560. The identity rows on masses (4,0) and (0,4) and the noisy rows (3,1) and (1,3) reproduce those images. On output masses at most 4 the signed pair identities close, and for every source mass below 9 the larger absolute deviation is at least four times the output gap. Three nonnegative integers are at most three times their maximum. Every split of 3 into three parts at most 3 has maximum residual 2, and 2*3 = 3*2. For a at most D and b at least 0, D is at most the larger of 4*D - 3*a - b and a + 3*b, and both sides equal D when a = D and b = 0. The erasure rows include 5*1 + (-1)*5 + 1*10 = 5*2 and (-2)*5 + 5 + 5 + 0 = 0. The dual columns include (-2)*(-1) + (-2)*(-1) = 4. The certificate ratio is 5*4 = 10*2, and the fifth-row move (-2)*4 + 5 + 5 + 0 equals 2, which differs from 0. These are finite identities in CognitiveWarfare.DeficiencyLp. Bell checks stay at DER-200.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+        "lean_module": "CognitiveWarfare.DeficiencyLp",
+        "receipt_json": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+        "lean_theorems": [
+          "two_max_covers",
+          "balanced_half",
+          "unbalanced_strict",
+          "checked_kernel_count",
+          "identity_garble_zero",
+          "noisy_garble_zero",
+          "binary_pair_closed",
+          "binary_pair_lower",
+          "three_max_bound",
+          "three_point_ratio",
+          "three_point_lower",
+          "three_mul",
+          "move_neg",
+          "neg_three_add",
+          "neg_add_three",
+          "lhs_form",
+          "rhs_form",
+          "reverse_split",
+          "reverse_span",
+          "reverse_quarter",
+          "reverse_identity",
+          "erasure_rows",
+          "dual_columns",
+          "certificate_ratio",
+          "row_five_moves"
+        ],
+        "rust_checks": ["code/rust/tests/cw_deficiency_lp.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10547",
+      "code": "CW-M11-PRIOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Prior-weight bound and uniform half",
+      "statement": "For natural numbers a, b, k, and D with k at most D, the mixture a*(D-k) + b*k is at least (min a b)*D. The bound is met by k = 0 when a is at most b, and by k = D when b is at most a. Twice the minimum of a and b is at most a+b, and the two sides agree when a = b and differ when a and b differ. The prior grid 6*6 - 1 equals 35. Seven equal unit weights sum to 7, and twice that sum is 14. Adding zero leaves a mass unchanged. The garbling scores 4-4 and 0-0 are both 0, and 4+0 = 4. These are finite identities in CognitiveWarfare.DeficiencyLp. The query budget stays at DER-152.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+        "lean_module": "CognitiveWarfare.DeficiencyLp",
+        "receipt_json": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+        "lean_theorems": [
+          "weighted_expand_left",
+          "weighted_expand_right",
+          "weighted_lower",
+          "weighted_attain_left",
+          "weighted_attain_right",
+          "twice_min_le",
+          "twice_min_eq",
+          "twice_min_lt",
+          "prior_grid",
+          "uniform_half_for_seven",
+          "identity_pad",
+          "garbling_scores_zero"
+        ],
+        "rust_checks": ["code/rust/tests/cw_deficiency_lp.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10548",
+      "code": "CW-M11-COMPOSE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Composition budget, slacks, and support numerals",
+      "statement": "For integers c, d, q, r, and delta, the outer gap c*(2*q+delta) + d*((3+3)-(2*q+delta)) - (3+3)*r equals 2*(c*q + d*(3-q) - 3*r) + (c-d)*delta, and its absolute value is at most the sum of the absolute values of those two summands. A coefficient whose absolute value is at most 3 multiplies a delta by at most 3 times the absolute value of delta. Every pair of levels below 4 differs by at most 3. The checked leg budget is 5*2 = 10 and 10*3 = 30, with half-gaps 4 and 9, and 4*3 + 9*2 = 30, while 3 < 4 and 8 < 9. The rectangular image of mass 2 is 2, 8, and 2. Slacks of 2 and of 8 stay within scale 8, and 8+9 = 17 exceeds 16. (2^180)*(2^180) equals 2^360 and (2^180)*0 equals 0. The garble row sums are 1, 3, 2, 2, 3, and 1. The four positive parts sum to 72, the compared sum is 60, the gap is 12, and 12*20 = 80*3. The class identity (3-1)*3 = 3*2 and the pair identity (2-1)*2 = 2*1. Support 2 against 3 meets 2*3 = 6. Every split of 3 into three parts at most 3 satisfies that 2*3 is at most 3 times the maximum of 2x, 2y, and 2z. The point fibre repeats (2-1)*2 = 2*1. The tableau width 11+17+1 equals 29 and 12*29 equals 348. These are finite identities in CognitiveWarfare.DeficiencyLp. Report-only acceptance stays at DER-153.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+        "lean_module": "CognitiveWarfare.DeficiencyLp",
+        "receipt_json": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+        "lean_theorems": [
+          "compose_gap",
+          "compose_abs",
+          "natabs_mul_le",
+          "leg_spread",
+          "leg_budget",
+          "rectangular_image",
+          "slack_accepts",
+          "slack_rejects",
+          "large_slack",
+          "garble_rows",
+          "binary_gap_three_twentieths",
+          "class_two_thirds",
+          "pair_half",
+          "support_one_third",
+          "support_lower",
+          "point_fiber_half",
+          "tableau_cells"
+        ],
+        "rust_checks": ["code/rust/tests/cw_deficiency_lp.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8026",
+      "code": "CW-M11-PROSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Pivot search and named error enumerations stay unformalized",
+      "statement": "Pivot search order, named error enumerations, and malformed-row branches in the deficiency comparison are not finite Bool or Int identities in CognitiveWarfare.DeficiencyLp. They stay owed. The loss-gap numerals are DER-10545. Bell checks stay at DER-200.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -155799,6 +155999,66 @@
       "to": "OWE-8025",
       "kind": "motivates_bridge",
       "note": "Actor names and flight labels stay owed beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10545",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the half-L1 loss gap."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10545",
+      "kind": "extends_to",
+      "note": "Records the half-L1 loss gap beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10546",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the erasure and garbling numerals."
+    },
+    {
+      "from": "DER-200",
+      "to": "DER-10546",
+      "kind": "extends_to",
+      "note": "Records the erasure and garbling numerals beside the Bell checks at DER-200."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10547",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the prior-weight bound."
+    },
+    {
+      "from": "DER-152",
+      "to": "DER-10547",
+      "kind": "extends_to",
+      "note": "Records the prior-weight bound beside the query budget at DER-152."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10548",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the composition and support numerals."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10548",
+      "kind": "extends_to",
+      "note": "Records the composition and support numerals beside report-only acceptance at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8026",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unformalized pivot search."
+    },
+    {
+      "from": "DER-200",
+      "to": "OWE-8026",
+      "kind": "motivates_bridge",
+      "note": "Pivot search and named error enumerations stay owed beside the Bell checks at DER-200."
     }
   ],
   "admissions_catalog": {
@@ -155900,11 +156160,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 692,
+      "count": 696,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2533,
+      "count": 2534,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -155913,9 +156173,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 692 derived results (checked by 13474 constructive Lean 4.33.0 theorems across 529 modules with 100% theorem coverage and Rust check programs), 2533 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2520 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3235-node derivation DAG is explicitly typed as DERIVED (692), OWED (2533), or IMAGINED (10), all 13474 theorems across 529 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 696 derived results (checked by 13545 constructive Lean 4.33.0 theorems across 530 modules with 100% theorem coverage and Rust check programs), 2534 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2521 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3240-node derivation DAG is explicitly typed as DERIVED (696), OWED (2534), or IMAGINED (10), all 13545 theorems across 530 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
