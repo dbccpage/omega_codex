@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3355 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3358 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3355 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3358 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3355 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3358 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3355 | 100.0% |
-| Unconditionally Perfected Nodes | 659 | 19.6% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2688 | 80.1% |
+| Total Derivation DAG Nodes Audited | 3358 | 100.0% |
+| Unconditionally Perfected Nodes | 660 | 19.7% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 9 | 0.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2689 | 80.1% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2406 | N/A |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1951 | N/A |
 | Total Missing Mutation Test Prescriptions | 2014 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8350** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 195 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 197 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 157 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (172 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (173 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -4623,6 +4623,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11301` — CORNER-FRAME-HOLONOMY: Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/corner_holonomy.rs', 'code/rust/checks/checks_g02/tests/test_corner_holonomy.rs', 'code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'fold_transport_receipt'].
 
 **Independent adversarial review pending.**
 
@@ -9350,7 +9361,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 6_OWED_BRIDGES (2572 Nodes)
+### Layer: 6_OWED_BRIDGES (2573 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -10740,8 +10751,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission ordered_pair_edge_coc...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-97, DER-148, ...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['ordered_pair_edge_cochain_translation_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission ordered_pair_edge_cochain_translation_admission stays a named hypothesis until the discharge condition is met.
@@ -10749,9 +10758,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: A chosen presentation of the ordered pairs of a state, loops included, as oriented weighted edges of a declared complex for the cochain problem. Discharge: A core-only Lean theorem relating the least shift sum to Phi_1 for a stated class of tables, or a carried statement of the matching of weights and orientations with the exact residual no shift moves.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['ordered_pair_edge_cochain_translation_admission'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -40320,6 +40329,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `OWE-9300` — FOLD-TRANSPORT-RULE: Fold transport rule: crossing a fold turns a frame by the quarter turn about the fold line
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -40812,7 +40832,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (86 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (87 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -44436,6 +44456,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11300` — SHIFT-SUM-PHI1-TRANSLATION: Least shift sum and Phi_1: twice Phi_1 on the complete graph for antisymmetric tables, with the loop and two-way residue no shift moves
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/shift_sum_phi_one.rs', 'code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs', 'code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Independent adversarial review pending.**
 
@@ -60536,6 +60567,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-11010` | `SEQUENTIAL-RETENTION-CONFLICT-GRAPH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9010` | `SEQUENTIAL-RETENTION-EVERY-LATER-REPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-704` | `UNORDERED-POINTING-INITIALITY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11300` | `SHIFT-SUM-PHI1-TRANSLATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11301` | `CORNER-FRAME-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-9300` | `FOLD-TRANSPORT-RULE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

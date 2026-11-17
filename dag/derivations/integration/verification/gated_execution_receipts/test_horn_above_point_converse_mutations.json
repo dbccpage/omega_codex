@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
+  "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "rustc_version": "1.99.0",
-  "platform": "windows-x86_64",
-  "recorded_at": "2026-11-13T04:05:52+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-17T07:43:03+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -32,7 +32,7 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs": "ce8267db522b8b4ea8d366da8debca81674fddcf0f2d57ace0c0cba9df48f7a3",
-    "docs/wdp_horn_above_point_converse_verification.json": "b92b126b042428c11026954cf0d92ccf64723c1c2e3955fcf6849b67758657b9",
+    "dag/derivations/06_wdp/lean_receipts/wdp_horn_above_point_converse_verification.json": "b92b126b042428c11026954cf0d92ccf64723c1c2e3955fcf6849b67758657b9",
     "lean4/HornSoundnessTransfer.lean": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5",
     "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean4/WitnessedDifference/HornAbovePointConverse.lean": "d00042bdb982f89ce76a894aecce027b638b397dbd4a4828cde24404260f0e45"
