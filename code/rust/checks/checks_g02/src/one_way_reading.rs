@@ -59,11 +59,6 @@ fn irreducible(s: Fix) -> bool {
     !s.merger && endpoints_differ(s)
 }
 
-fn located(s: Fix) -> bool {
-    let _ = s;
-    true
-}
-
 /// `(implications that hold on every Fin-2 relation, countermodels found on the named fixtures)`.
 ///
 /// Implication bits, in order: `O → W`, `O → D`, `O → ¬Bs`.
@@ -92,7 +87,8 @@ pub fn one_way_cell_census() -> ([bool; 3], [bool; 16]) {
     let empty = Fix { n: 2, rel: 0, a: 0, b: 1, ret: false, prot: false, merger: false };
     let bs = |s: Fix| pointed_irrefl(s) && symm(s);
     let bc = |s: Fix| pointed_irrefl(s) && cotrans(s);
-    let bl = |s: Fix| pointed_irrefl(s) && located(s);
+    // An explicit finite table is its own locatedness witness, so Bl is pointed irreflexivity.
+    let bl = pointed_irrefl;
     let c = |s: Fix| witnessed(s) && s.prot;
     let f = |s: Fix| pointed_irrefl(s) && s.ret && s.prot;
     let cms = [

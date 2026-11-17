@@ -56,19 +56,18 @@ theorem identified_rel {I : Type u}
     {links links' : Pole I → Pole I → Prop}
     (hrel : ∀ p q, links p q ↔ links' p q) {p q : Pole I} :
     Identified links p q ↔ Identified links' p q := by
-  constructor
-  · intro h
+  -- One induction: the generated relation preserves any implication of the declared links.
+  have transport {L L' : Pole I → Pole I → Prop}
+      (himp : ∀ p q, L p q → L' p q) {p q : Pole I}
+      (h : Identified L p q) : Identified L' p q := by
     induction h with
-    | link h => exact Identified.link ((hrel _ _).mp h)
+    | link h => exact Identified.link (himp _ _ h)
     | refl r => exact Identified.refl r
     | symm _ ih => exact Identified.symm ih
     | trans _ _ ih₁ ih₂ => exact Identified.trans ih₁ ih₂
-  · intro h
-    induction h with
-    | link h => exact Identified.link ((hrel _ _).mpr h)
-    | refl r => exact Identified.refl r
-    | symm _ ih => exact Identified.symm ih
-    | trans _ _ ih₁ ih₂ => exact Identified.trans ih₁ ih₂
+  exact ⟨
+    @transport links links' (fun u v huv => (hrel u v).mp huv) p q,
+    @transport links' links (fun u v huv => (hrel u v).mpr huv) p q⟩
 
 theorem identified_push {I : Type u} (σ : EndExchange I)
     (links : Pole I → Pole I → Prop) {p q : Pole I}
@@ -102,23 +101,18 @@ theorem no_collapse_of_renamed {I : Type u} (σ : EndExchange I)
     {links : Pole I → Pole I → Prop} (h : NoLocalCollapse links) :
     NoLocalCollapse (renamedLinks σ links) := by
   intro i hi
-  have hpre : Identified links (push σ (i, false)) (push σ (i, true)) := by
-    have hiff := identified_iff_push σ links (push σ (i, false)) (push σ (i, true))
-    have : Identified (renamedLinks σ links) (i, false) (i, true) := by
-      simpa [push_involutive] using hi
-    exact hiff.mpr (by simpa [push_involutive] using this)
-  have hneq := push_separates σ i
-  cases hff : σ.onEnd i false
-  · have htrue : σ.onEnd i true = true := by
-      cases htf : σ.onEnd i true
-      · exact (hneq (by simp [push, hff, htf])).elim
-      · rfl
-    exact h i (by simpa [push, hff, htrue] using hpre)
-  · have htrue : σ.onEnd i true = false := by
-      cases htf : σ.onEnd i true
-      · rfl
-      · exact (hneq (by simp [push, hff, htf])).elim
-    exact h i (Identified.symm (by simpa [push, hff, htrue] using hpre))
+  have hpre : Identified links (push σ (i, false)) (push σ (i, true)) :=
+    (identified_iff_push σ links _ _).mpr (by simpa [push_involutive] using hi)
+  -- An involution that separates the two ends sends them to opposite bits.
+  have hflip : σ.onEnd i true = Bool.not (σ.onEnd i false) := by
+    cases hf : σ.onEnd i false <;> cases ht : σ.onEnd i true
+    · exact (push_separates σ i (by simp [push, hf, ht])).elim
+    · rfl
+    · rfl
+    · exact (push_separates σ i (by simp [push, hf, ht])).elim
+  cases hb : σ.onEnd i false
+  · exact h i (by simpa [push, hb, hflip] using hpre)
+  · exact h i (Identified.symm (by simpa [push, hb, hflip] using hpre))
 
 /-- The generated identification keeps each local pair apart exactly when it does so
 after any exchange of the end labels. -/
