@@ -2,8 +2,6 @@
 
 Milestone m2 records the open obligation of the nf.epistemic family. The node is OWED with status OPEN_PROOF_OBLIGATION. No Lean module is built on this branch. The node sits on band B-INTAKE and takes the recovered-claim admission from OWE-3000. It stays off rungs R1 through R7.
 
-A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
-
 | Node | Contract | Obligation |
 | --- | --- | --- |
 | OWE-7050 | nf.epistemic.nar_nf | narnf.boxed_law_two |

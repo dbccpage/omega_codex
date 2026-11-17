@@ -4,7 +4,7 @@ hit_count: 54
 
 Searched `dag/derivation_dag.json` and `atlas/atlas_claim_ledger.md` for simplex, normal form, BQNF, boundary quotient, and `nf.` identifiers. Each block is an existing node whose text matched. The same 54 ids matched in the claim ledger, and each ledger statement agreed with the node statement. No nodes were added.
 
-`boundary quotient` did not occur. Six edge notes in the DAG and the architecture-review checkpoint prose in the ledger matched and are not nodes, so they are not listed.
+`boundary quotient` did not occur. Six link notes in the DAG and the architecture-review checkpoint prose in the ledger matched and are not nodes, so they are not listed.
 
 ## DER-55
 

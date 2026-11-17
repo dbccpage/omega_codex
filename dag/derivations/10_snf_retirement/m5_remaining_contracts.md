@@ -2,8 +2,6 @@
 
 Milestone m5 records the open obligations of the remaining contract families. Each node is OWED with status OPEN_PROOF_OBLIGATION. No Lean module is built on this branch. The nodes sit on band B-INTAKE and take the recovered-claim admission from OWE-3000. They stay off rungs R1 through R7.
 
-A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
-
 Rational-quotient files link to OWE-3540. Sign-switching files link to OWE-3541. This milestone leaves those nodes as they stand.
 
 The cochain family, nf.cochain.dhnf, has no proof_obligations key. It contributes no coboundary obligation, so band B-GEO receives no assignment from this milestone. Every new node is on B-INTAKE.

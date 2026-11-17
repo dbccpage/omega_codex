@@ -2,8 +2,6 @@
 
 Milestone m6 receipts the package around the contract triples: catalog code, domain checkers, golden schemas, fixtures, SQL, diagrams that are not a contract triple, the tower parser, and the small result helpers. Ninety-six inventory paths are recorded. No file in that list has a top-level proof_obligations declaration. This milestone adds nine nodes for concrete obligations that m1 through m5 do not state. No Lean module is built on this branch. The id block OWE-7600 through OWE-7649 was empty before this milestone. This milestone uses OWE-7600 through OWE-7608. Spine band B-INTAKE receives those nine nodes. Bands B-GEO and B-PHYS receive no assignment from this milestone. The nodes stay off rungs R1 through R7.
 
-A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
-
 Python sources are receipted and were not copied into this repo.
 
 The fermion-sign file normal_forms/bqnf/bqnf_fsign_contract.yaml is a schema copy of nf.physics.bqnf_fsign. That contract was read in m4 and has no proof_obligations key, so this copy does not allocate an id. src.physics.bqnf_fsign_wiki_formal_statement stays a wording note on the m4 rows and is not a node.

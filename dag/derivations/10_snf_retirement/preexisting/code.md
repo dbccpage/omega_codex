@@ -1,6 +1,6 @@
 # Preexisting Lean and Rust
 
-Searched `lean4/` and `code/rust/` in `C:\Users\a343o\source\repos\omega_codex_wt_snf_retire` with rg for names that correspond to `C:\Users\a343o\source\repos\simplex-normal-forms`: Lean modules `SimplexNf`, `SimplexNf.Axioms`, `SimplexNf.BqnfSlice`, and `SimplexNf.ExternalBqnf`; namespaces `Atlas.Bqnf` and `ResearchPrograms.NormalForms.BQNF`; the Rust crate `simplex_nf`; `BQNF` and `Boundary-Quotient`; and the `nf.<domain>.<form>` contract ids.
+Searched `lean4/` and `code/rust/` in this repo with rg for names that correspond to the simplex-normal-forms source repo: Lean modules `SimplexNf`, `SimplexNf.Axioms`, `SimplexNf.BqnfSlice`, and `SimplexNf.ExternalBqnf`; namespaces `Atlas.Bqnf` and `ResearchPrograms.NormalForms.BQNF`; the Rust crate `simplex_nf`; `BQNF` and `Boundary-Quotient`; and the `nf.<domain>.<form>` contract ids.
 
 No file under those two roots implements a simplex-normal-forms source claim. `hit_count` is 0.
 

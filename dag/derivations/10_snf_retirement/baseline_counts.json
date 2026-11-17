@@ -1,7 +1,7 @@
 {
-  "base_sha": "b5b912bc70c2239dc96226c8404f0730475d2ff4",
-  "nodes_before": 3060,
-  "lean_modules_before": 438,
-  "theorems_before": 11443,
-  "cross_check": "matches locked DAG tests: checks_g05/tests/test_derivation_dag.rs canonical_dag_validates (3060 nodes, 438 lean modules, 11443 theorems) and checks_g03/tests/test_e2e_wdp_suite.rs tier4_scenario05 (inventory length 438, theorems_checked sum 11443)"
+  "base_sha": "2d0b4ca302e5de4a207d7a393d41955a83eb9a82",
+  "nodes_before": 3220,
+  "lean_modules_before": 526,
+  "theorems_before": 13370,
+  "cross_check": "counted from dag/derivation_dag.json at the base commit: length of nodes, length of lean_inventory, and the sum of theorems_checked over lean_inventory"
 }

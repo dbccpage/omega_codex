@@ -1,11 +1,11 @@
 {
   "verified": true,
   "source": "lean4/SnfRetirement/BqnfSlice.lean",
-  "source_sha256": "22276ba777d253efb3eb68b61120f3395456acf4940d55b7e52227f363c5d573",
+  "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 7,
   "allowed_axioms": [
     "Quot.sound",

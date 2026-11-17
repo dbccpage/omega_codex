@@ -1,8 +1,8 @@
 # Plan: retire simplex-normal-forms into Omega Codex
 
-Read on 2026-11-16. Worktree `C:\Users\a343o\source\repos\omega_codex_wt_snf_retire`, branch `migrate/snf-retirement`, base `b5b912bc70c2239dc96226c8404f0730475d2ff4`. Source repo `C:\Users\a343o\source\repos\simplex-normal-forms` is read-only. This file assigns inventory rows. It adds no DAG node, Lean module, Rust check, or ledger claim row.
+Read on 2026-11-16. Branch `claude/project-thread-fbz47s`, base `2d0b4ca302e5de4a207d7a393d41955a83eb9a82`. The source repo is read-only. This file assigns inventory rows. It adds no DAG node, Lean module, Rust check, or ledger claim row.
 
-Inventory rows: 510. Recount of the eight TSV files: atlas 16, code 10, dag 22, lean4 8, normal_forms 432, root 6, scripts 3, tests 13. The earlier approximate count of about 510 matches this recount. `baseline_counts.json` records 3060 nodes, 438 Lean modules, and 11443 theorems. Those figures stay as the baseline.
+Inventory rows: 511. Recount of the eight TSV files: atlas 16, code 10, dag 22, lean4 8, normal_forms 432, root 7, scripts 3, tests 13. Scope is the files tracked at source HEAD 17a9adf; paths deleted earlier in source history are not inventoried. `baseline_counts.json` records 3220 nodes, 526 Lean modules, and 13370 theorems at base 2d0b4ca3. Those figures stay as the baseline.
 
 Preexisting notes, all read before this plan:
 
@@ -17,17 +17,17 @@ The source graph composes 121 records: 60 `obl.*`, 43 `src.*`, 10 `bqnf.*`, 7 `e
 
 Follow `AGENTS.md` and `CONTRIBUTING.md`. Do not delete Omega files. Do not edit `review_checkpoints`, hashed archives, or any path listed by a `SHA256SUMS` file (`git ls-files` to find the lists). After the milestone those sums still verify. Do not bulk-copy the source tree. Add no Python file and run no Python. Receipt each `.py` path. Do not copy the source `lean-toolchain` over the worktree pin. The worktree pin stays `leanprover/lean4:v4.33.0`. Lean core only. No Mathlib. Allowed axioms are `propext` and `Quot.sound` only. No `Classical.choice`, no `sorry`, no `sorryAx`, and no new axiom, including indirect use through core `Rat` lemmas, `grind`, `decide` on classical props, or `Finset` choice. Rewrite by hand if a lemma pulls a banned axiom. Run `#print axioms` on every theorem in every new module.
 
-Buckets are DERIVED, OWED, and IMAGINED. Use DERIVED with `status_detail` `LEAN4_AND_RUST_VERIFIED` only when this worktree has built the module, the axiom report is clean, a Rust check exists, and the receipt binds the source hash. Otherwise the bucket is OWED. Use IMAGINED only when the source does not pin a concrete obligation. A result that exists only on this branch was not on `origin/main` at `b5b912bc70c2239dc96226c8404f0730475d2ff4`. The ledger row must say that, in those words, and must stay off the claim-hygiene word list in `code/rust/checks/checks_g03/src/textscan.rs`. Do not put a banned word in a title, statement, or edge note. A source path that contains a banned word stays in the receipt table.
+Buckets are DERIVED, OWED, and IMAGINED. Use DERIVED with `status_detail` `LEAN4_AND_RUST_VERIFIED` only when this worktree has built the module, the axiom report is clean, a Rust check exists, and the receipt binds the source hash. Otherwise the bucket is OWED. Use IMAGINED only when the source does not pin a concrete obligation. A ledger row must stay off the claim-hygiene word list in `code/rust/checks/checks_g03/src/textscan.rs`. Do not put a banned word in a title, statement, or link note. A source path that contains a banned word stays in the receipt table.
 
-Scan `dag/derivation_dag.json` before allocating an id. On this date the ranges DER-10000 through DER-10499 and OWE-7000 through OWE-7999 are empty, so the next id in each range is the start of that range. Take the next free id inside the milestone block below. Never reuse an id that appears anywhere in the file. Do not create or edit nodes in DER-9161 through DER-9166, DER-9300 through DER-9699, DER-9700 through DER-9799, or OWE-3000 through OWE-6999. An existing node may be named as an anchor. Do not change that node statement, bucket, proofs, or body. Leave existing edges alone. New edge direction is from the earlier node to the later node, with a non-empty note. Do not insert a new node into a spine path.
+Scan `dag/derivation_dag.json` before allocating an id. On this date the ranges DER-10000 through DER-10499 and OWE-7000 through OWE-7999 are empty, so the next id in each range is the start of that range. Take the next free id inside the milestone block below. Never reuse an id that appears anywhere in the file. Do not create or edit nodes in DER-9161 through DER-9166, DER-9300 through DER-9699, DER-9700 through DER-9799, or OWE-3000 through OWE-6999. An existing node may be named as an anchor. Do not change that node statement, bucket, proofs, or body. Leave existing links alone. New link direction is from the earlier node to the later node, with a non-empty note. Do not insert a new node into a spine path.
 
 Keep new nodes off codex spine rungs R1 through R7. Place contract obligations and other intake nodes on band `B-INTAKE`, cochain slice nodes on `B-GEO`, and physics-contract nodes on `B-PHYS`. Do not edit rung text. If `dag/codex_spine.json` gains assignments, regenerate `dag/derivations/08_spine/codex_spine.md` with `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin generate_codex_spine`. Do not hand-edit that generated page.
 
-Copy the live node shape from `dag/derivation_dag.json`: `id`, `code`, `bucket`, `status_detail`, `layer`, `title`, `statement`, `artifacts`, non-empty `research_map_refs`, and non-empty unique `unpriced_inputs_or_admissions`. OWED intake nodes may reuse admission `recovered_claim_intake_2026_11_16` with a `requires_admission` edge from OWE-3000. A DERIVED node also lists `S0_lean_core_host` and a `requires_admission` edge from OWE-01. That admission edge is not a spine placement. A node that names a Lean file also has `lean_module`, `receipt_json`, non-empty `lean_theorems`, and a matching `lean_inventory` entry. Every theorem in the new module is named by some node. Every new module has a DAG node, a Lean receipt JSON, and a row in `atlas/atlas_claim_ledger.md`. Zero unregistered modules.
+Copy the live node shape from `dag/derivation_dag.json`: `id`, `code`, `bucket`, `status_detail`, `layer`, `title`, `statement`, `artifacts`, non-empty `research_map_refs`, and non-empty unique `unpriced_inputs_or_admissions`. OWED intake nodes may reuse admission `recovered_claim_intake_2026_11_16` with a `requires_admission` link from OWE-3000. A DERIVED node also lists `S0_lean_core_host` and a `requires_admission` link from OWE-01. That admission link is not a spine placement. A node that names a Lean file also has `lean_module`, `receipt_json`, non-empty `lean_theorems`, and a matching `lean_inventory` entry. Every theorem in the new module is named by some node. Every new module has a DAG node, a Lean receipt JSON, and a row in `atlas/atlas_claim_ledger.md`. Zero unregistered modules.
 
 Each new node gets one Rust check that fails when that node claim is wrong. One test function per node id, under `code/rust/checks/checks_g03/tests/test_snf_retirement_<milestone>.rs`. `rust_checks` entries are paths under `code/rust` ending in `.rs`. Do not point a node at an unrelated existing check.
 
-Layers for a claim: a short passage in `atlas/atlas.md`, a ledger row, a DAG node plus an edge to its anchor, a note under `dag/derivations/10_snf_retirement`, Lean when the milestone builds it, and the Rust check. Milestone work does not rewrite aggregate counters, `claim_hygiene_scope`, bucket counts, or generated audits. The audit step makes those match the JSON. `validate_derivation_dag` is an audit command, not the milestone done test, because the count fields stay stale until that step.
+Layers for a claim: a short passage in `atlas/atlas.md`, a ledger row, a DAG node plus a link to its anchor, a note under `dag/derivations/10_snf_retirement`, Lean when the milestone builds it, and the Rust check. Milestone work does not rewrite aggregate counters, `claim_hygiene_scope`, bucket counts, or generated audits. The audit step makes those match the JSON. `validate_derivation_dag` is an audit command, not the milestone done test, because the count fields stay stale until that step.
 
 Receipt file, written by the milestones and not by this plan: `dag/derivations/10_snf_retirement/source_file_receipts.md`. Columns: path, sha256, commit, date read, what it claims, and the node id, or `none` with a reason. Date read is 2026-11-16. Hash and commit come from the inventory TSV and are checked against the source blob at that commit. One inventory path has one receipt row. A contract triple may share one node id. Several ids may be listed when one file supports several nodes.
 
@@ -648,7 +648,7 @@ Files: 22.
 
 Theme: the pinned source Lean package for the boundary-quotient slice. Reconstruct the smallest checked fragment. Do not copy the package in bulk. Do not register the source `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, or `lean4/.gitkeep` as modules. Receipt those four. The source pin is not the worktree pin.
 
-Expected new node ids: inside DER-10000 through DER-10049 when, and only when, each theorem builds on `leanprover/lean4:v4.33.0`, `#print axioms` stays inside `propext` and `Quot.sound`, a Rust check exists, and the receipt binds the source hash. Otherwise use OWE-7800 through OWE-7849, bucket OWED, and add no Lean file. Candidates, skipping any statement already linked above: `residual_zero_of_exact`, `circulation_of_coboundary`, `nonzero_circulation_rules_out_potential`, `d1_d0_of_declared_face`, `insert_agrees_with_recomputed_group_sum`, `d1_d0_does_not_determine_group_sum`, and `distinct_of_witnessed_difference` if it is not DER-102. Spine band `B-GEO`. Anchor the admission edge as in the rules. Do not edit OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547, or OWE-4548.
+Expected new node ids: inside DER-10000 through DER-10049 when, and only when, each theorem builds on `leanprover/lean4:v4.33.0`, `#print axioms` stays inside `propext` and `Quot.sound`, a Rust check exists, and the receipt binds the source hash. Otherwise use OWE-7800 through OWE-7849, bucket OWED, and add no Lean file. Candidates, skipping any statement already linked above: `residual_zero_of_exact`, `circulation_of_coboundary`, `nonzero_circulation_rules_out_potential`, `d1_d0_of_declared_face`, `insert_agrees_with_recomputed_group_sum`, `d1_d0_does_not_determine_group_sum`, and `distinct_of_witnessed_difference` if it is not DER-102. Spine band `B-GEO`. Anchor the admission link as in the rules. Do not edit OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547, or OWE-4548.
 
 Expected Lean modules: `lean4/SnfRetirement/BqnfSlice.lean` for the six `Atlas.Bqnf` theorems, and `lean4/SnfRetirement/ExternalBqnf.lean` only for a theorem that is not already an OWE statement above. If the axiom bar fails, modules are none.
 
@@ -718,15 +718,16 @@ Files: 13.
 
 Theme: receipts only. Repository entry files and smoke scripts. No claim coding.
 
-Expected new node ids: none. Every receipt is `none` with a reason: entry document, license, ignore rule, package metadata, or smoke script. Do not copy `scripts/http_smoke.py` or `scripts/installed_smoke.py` into the worktree.
+Expected new node ids: none. Every receipt is `none` with a reason: entry document, license, ignore rule, CI wiring, package metadata, or smoke script. Do not copy `scripts/http_smoke.py` or `scripts/installed_smoke.py` into the worktree.
 
 Expected Lean modules: none.
 
 Done test: `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g03 --test test_snf_retirement_m12 -- --test-threads=1`. The test fails if any path below lacks a `none` receipt, or if this milestone adds a DAG node, a Lean file, or a ledger claim row.
 
-Files: 9.
+Files: 10.
 
 - `.gitattributes`
+- `.github/workflows/ci.yml`
 - `.gitignore`
 - `IMPORT_GUIDE.md`
 - `LICENSE`
@@ -738,4 +739,4 @@ Files: 9.
 
 ## Assignment check
 
-Each of the 510 inventory paths appears in exactly one milestone. Counts: m1 42, m2 42, m3 30, m4 63, m5 159, m6 96, m7 16, m8 22, m9 8, m10 10, m11 13, m12 9.
+Each of the 511 inventory paths appears in exactly one milestone. Counts: m1 42, m2 42, m3 30, m4 63, m5 159, m6 96, m7 16, m8 22, m9 8, m10 10, m11 13, m12 10.

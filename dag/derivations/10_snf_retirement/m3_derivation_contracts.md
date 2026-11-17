@@ -2,8 +2,6 @@
 
 Milestone m3 records the open obligations of the nf.derivation family, including the measure obligations whose contract file is in this family. Each node is OWED with status OPEN_PROOF_OBLIGATION. No Lean module is built on this branch. The nodes sit on band B-INTAKE and take the recovered-claim admission from OWE-3000. They stay off rungs R1 through R7.
 
-A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
-
 | Node | Contract | Obligation |
 | --- | --- | --- |
 | OWE-7100 | nf.derivation.aonf | aonf.two_rule_at_an_active_obstruction |

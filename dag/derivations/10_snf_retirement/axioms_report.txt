@@ -12,5 +12,45 @@
 'SnfRetirement.BqnfSlice.insert_agrees_with_recomputed_group_sum' depends on axioms: [propext]
 #print axioms SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum
 'SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.d1t_d0_cancellation
+'SnfRetirement.ExternalBqnf.d1t_d0_cancellation' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.repair_composition
+'SnfRetirement.ExternalBqnf.repair_composition' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.repair_identity
+'SnfRetirement.ExternalBqnf.repair_identity' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.repair_preserves_d1t
+'SnfRetirement.ExternalBqnf.repair_preserves_d1t' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.circulation_invariant_under_repairs
+'SnfRetirement.ExternalBqnf.circulation_invariant_under_repairs' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.histories_share_mean_three
+'SnfRetirement.ExternalBqnf.histories_share_mean_three' does not depend on any axioms
+#print axioms SnfRetirement.ExternalBqnf.updated_means_distinct
+'SnfRetirement.ExternalBqnf.updated_means_distinct' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.report_insufficiency_scalar_mean
+'SnfRetirement.ExternalBqnf.report_insufficiency_scalar_mean' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.listSum_append
+'SnfRetirement.ExternalBqnf.listSum_append' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.extended_representation_separates_fibers
+'SnfRetirement.ExternalBqnf.extended_representation_separates_fibers' depends on axioms: [propext]
+#print axioms SnfRetirement.ExternalBqnf.extended_insert_sound
+'SnfRetirement.ExternalBqnf.extended_insert_sound' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.extended_update_sound
+'SnfRetirement.ExternalBqnf.extended_update_sound' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.extended_delete_sound
+'SnfRetirement.ExternalBqnf.extended_delete_sound' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.empty_sum_count_delete_is_refused
+'SnfRetirement.ExternalBqnf.empty_sum_count_delete_is_refused' does not depend on any axioms
 #print axioms SnfRetirement.ExternalBqnf.zero_defect_preserves
 'SnfRetirement.ExternalBqnf.zero_defect_preserves' does not depend on any axioms
+#print axioms SnfRetirement.ExternalBqnf.exact_zero_circulation_is_not_the_zero_potential
+'SnfRetirement.ExternalBqnf.exact_zero_circulation_is_not_the_zero_potential' does not depend on any axioms
+#print axioms SnfRetirement.ExternalBqnf.obstruction_routes_to_extension
+'SnfRetirement.ExternalBqnf.obstruction_routes_to_extension' depends on axioms: [propext]
+#print axioms SnfRetirement.ExternalBqnf.unextended_obstruction_retains_remainder
+'SnfRetirement.ExternalBqnf.unextended_obstruction_retains_remainder' depends on axioms: [propext]
+#print axioms SnfRetirement.ExternalBqnf.balanced_defect_has_zero_circulation
+'SnfRetirement.ExternalBqnf.balanced_defect_has_zero_circulation' depends on axioms: [propext]
+#print axioms SnfRetirement.ExternalBqnf.zero_potential_does_not_cancel_balanced_defect
+'SnfRetirement.ExternalBqnf.zero_potential_does_not_cancel_balanced_defect' depends on axioms: [propext]
+#print axioms SnfRetirement.ExternalBqnf.balanced_defect_is_exact
+'SnfRetirement.ExternalBqnf.balanced_defect_is_exact' depends on axioms: [propext]

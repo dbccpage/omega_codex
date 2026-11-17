@@ -1,6 +1,6 @@
 # Source tests
 
-Milestone m11 receipts the thirteen pinned test paths. They are witnesses of claims owned by earlier milestones, not a second set of claims. This milestone adds no node and no ledger row. No Lean module is built on this branch. The comparison base is b5b912bc70c2239dc96226c8404f0730475d2ff4. No result on this branch states a new test obligation, so no ledger row carries the earlier branch sentence.
+Milestone m11 receipts the thirteen pinned test paths. They are witnesses of claims owned by earlier milestones, not a second set of claims. This milestone adds no node and no ledger row. No Lean module is built on this branch. The comparison base is 2d0b4ca302e5de4a207d7a393d41955a83eb9a82.
 
 Python tests are receipted and were not copied into this repo. This repo does not run Python.
 

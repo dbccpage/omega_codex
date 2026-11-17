@@ -1,6 +1,6 @@
 # Atlas reading record
 
-Milestone m7 receipts the source atlas entry, the claim ledger, the change log, and the ten archive papers. Sixteen inventory paths are recorded. Those papers restate obligations already recorded in m1 through m6, or they are a reading index, a register, a census, deploy notes, or an empty file. This milestone adds no node and no ledger row. No Lean module is built on this branch. The id block OWE-7650 through OWE-7699 was empty before this milestone and stays empty. Bands B-INTAKE, B-GEO, and B-PHYS receive no assignment from this milestone. The nodes stay off rungs R1 through R7. No result on this branch states a new atlas obligation, so no ledger row carries the earlier branch sentence. The comparison base is b5b912bc70c2239dc96226c8404f0730475d2ff4.
+Milestone m7 receipts the source atlas entry, the claim ledger, the change log, and the ten archive papers. Sixteen inventory paths are recorded. Those papers restate obligations already recorded in m1 through m6, or they are a reading index, a register, a census, deploy notes, or an empty file. This milestone adds no node and no ledger row. No Lean module is built on this branch. The id block OWE-7650 through OWE-7699 was empty before this milestone and stays empty. Bands B-INTAKE, B-GEO, and B-PHYS receive no assignment from this milestone. The nodes stay off rungs R1 through R7. The comparison base is 2d0b4ca302e5de4a207d7a393d41955a83eb9a82.
 
 Python sources are receipted and were not copied into this repo.
 

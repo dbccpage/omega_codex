@@ -1,6 +1,6 @@
 # Root files and scripts
 
-Milestone m12 receipts the nine pinned root and script paths. Each row is none. The reason is an entry document, a license, an ignore rule, package metadata, or a smoke script. This milestone adds no node and no ledger claim row. No Lean module is built on this branch. The comparison base is b5b912bc70c2239dc96226c8404f0730475d2ff4. No result on this branch states a root-file obligation, so no ledger row carries the earlier branch sentence.
+Milestone m12 receipts the ten pinned root and script paths. Each row is none. The reason is an entry document, a license, an ignore rule, CI wiring, package metadata, or a smoke script. This milestone adds no node and no ledger claim row. No Lean module is built on this branch. The comparison base is 2d0b4ca302e5de4a207d7a393d41955a83eb9a82.
 
 Python smoke scripts are receipted and were not copied into this repo. This repo does not run Python. The browser smoke script was not copied.
 
@@ -15,6 +15,7 @@ README.md and pyproject.toml name MIT. The LICENSE heading is Apache License, Ve
 | Path | Node |
 | --- | --- |
 | .gitattributes | none |
+| .github/workflows/ci.yml | none |
 | .gitignore | none |
 | IMPORT_GUIDE.md | none |
 | LICENSE | none |

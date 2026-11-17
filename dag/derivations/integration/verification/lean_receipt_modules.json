@@ -5194,7 +5194,7 @@
       "module": "SnfRetirement.ExternalBqnf",
       "namespace": "SnfRetirement.ExternalBqnf.",
       "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": [],
+      "imports": ["SnfRetirement.BqnfSlice"],
       "receipt": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json"
     }
   ]

@@ -1,18 +1,87 @@
 {
   "verified": true,
   "source": "lean4/SnfRetirement/ExternalBqnf.lean",
-  "source_sha256": "d3fc4f279649e9bb5fa5fc2f4bcaa3653dd67423433dab3e389427132b28b36c",
-  "direct_imports": {},
-  "import_closure": {},
+  "source_sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca",
+  "direct_imports": {
+    "lean4/SnfRetirement/BqnfSlice.lean": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f"
+  },
+  "import_closure": {
+    "lean4/SnfRetirement/BqnfSlice.lean": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f"
+  },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 1,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
-    "zero_defect_preserves": []
+    "d1t_d0_cancellation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repair_composition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repair_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repair_preserves_d1t": [
+      "propext",
+      "Quot.sound"
+    ],
+    "circulation_invariant_under_repairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "histories_share_mean_three": [],
+    "updated_means_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_insufficiency_scalar_mean": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listSum_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extended_representation_separates_fibers": [
+      "propext"
+    ],
+    "extended_insert_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extended_update_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extended_delete_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty_sum_count_delete_is_refused": [],
+    "zero_defect_preserves": [],
+    "exact_zero_circulation_is_not_the_zero_potential": [],
+    "obstruction_routes_to_extension": [
+      "propext"
+    ],
+    "unextended_obstruction_retains_remainder": [
+      "propext"
+    ],
+    "balanced_defect_has_zero_circulation": [
+      "propext"
+    ],
+    "zero_potential_does_not_cancel_balanced_defect": [
+      "propext"
+    ],
+    "balanced_defect_is_exact": [
+      "propext"
+    ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

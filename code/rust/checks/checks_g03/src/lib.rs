@@ -10,6 +10,8 @@ pub mod textscan;
 pub mod validate;
 pub mod build_dag;
 pub mod cf_negative_mass;
+pub mod bqnf_slice;
+pub mod bqnf_exactness;
 pub mod ftc_defect;
 pub mod owe12;
 pub mod migrate_rust_checks;
