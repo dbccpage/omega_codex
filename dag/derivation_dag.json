@@ -4294,6 +4294,16 @@
       ]
     },
     {
+      "module": "IncidenceLabelExchange",
+      "source": "lean4/IncidenceLabelExchange.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.EnergySlopeExperiment",
       "source": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
       "receipt": "dag/derivations/09_information/lean_receipts/energy_slope_recovery_verification.json",
@@ -72123,10 +72133,10 @@
       "id": "OWE-3978",
       "code": "INTAKE-3978",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Satisfiability is invariant under exchange of labels.",
-      "statement": "Recovered claim (low value): Satisfiability is invariant under exchange of labels. Read in dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md (sha256 dac9ca81e20c), body. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-707. An end exchange assigns to each incidence an involution of the two end labels. Local non-collapse, and the existence of a completion, are unchanged by the renaming (no_local_collapse_iff_renamed, completion_invariant). Source: dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md (sha256 dac9ca81e20c), section 6.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117332,6 +117342,48 @@
           "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md"
         ]
       }
+    },
+    {
+      "id": "DER-707",
+      "code": "LABEL-EXCHANGE-SAT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Satisfiability is invariant under exchange of end labels",
+      "statement": "In lean4/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md; formal distinctions only, none an operational specification or a performed witnessing). An end exchange assigns to each incidence an involution of the two end labels. The generated identification keeps each local pair apart exactly when the renamed links do (no_local_collapse_iff_renamed). A completion exists for the links exactly when one exists for the renamed links (completion_invariant). Admissions: S0_lean_core_host, and the two-pole model of DER-9140. Not claimed: a selected end, an intrinsic orientation, or any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3978.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/IncidenceLabelExchange.lean",
+        "lean_module": "IncidenceLabelExchange",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json",
+        "lean_theorems": [
+          "push_involutive",
+          "push_separates",
+          "renamed_involutive",
+          "identified_rel",
+          "identified_push",
+          "identified_iff_push",
+          "no_collapse_of_renamed",
+          "no_local_collapse_iff_renamed",
+          "completion_invariant"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/label_exchange.rs",
+          "code/rust/checks/checks_g02/tests/test_label_exchange.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_707_label_exchange.md",
+          "dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -117532,6 +117584,24 @@
       "to": "OWE-3977",
       "kind": "extends_to",
       "note": "DER-704 states uhom_ext."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-707",
+      "kind": "requires_admission",
+      "note": "Node DER-707 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-9140",
+      "to": "DER-707",
+      "kind": "derives",
+      "note": "DER-707 uses the two-pole identification of DER-9140."
+    },
+    {
+      "from": "DER-707",
+      "to": "OWE-3978",
+      "kind": "extends_to",
+      "note": "DER-707 discharges satisfiability under exchange of end labels."
     },
     {
       "from": "OWE-01",
@@ -161776,7 +161846,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 730,
+      "count": 731,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -161789,9 +161859,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 730 derived results (checked by 13814 constructive Lean 4.33.0 theorems across 542 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2568 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3352-node derivation DAG is explicitly typed as DERIVED (730), OWED (2612), or IMAGINED (10), all 13814 theorems across 542 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 731 derived results (checked by 13823 constructive Lean 4.33.0 theorems across 543 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2567 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3353-node derivation DAG is explicitly typed as DERIVED (731), OWED (2612), or IMAGINED (10), all 13823 theorems across 543 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

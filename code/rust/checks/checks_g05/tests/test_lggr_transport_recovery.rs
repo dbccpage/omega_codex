@@ -29,7 +29,7 @@ mod linear;
 mod source;
 use linear::Matrix;
 const DIR: &str = "dag/derivations/06_wdp/lggr_transport_recovery";
-const INPUTS_SHA: &str = "8bc265706f435096d205b875f72f60f19b1d974d98684e40f318f576d254143f";
+const INPUTS_SHA: &str = "e0ccc61448f9c1bd80ad67df858acc24d1e8898136cfafd08d89c951157ae5f5";
 
 fn verify_inputs() {
     let root = repo_root();

@@ -1990,6 +1990,18 @@
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json"
     },
     {
+      "module": "IncidenceLabelExchange",
+      "namespace": "OmegaCodex.IncidenceLabelExchange.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "IncidenceIdentity"
+      ],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json"
+    },
+    {
       "module": "WitnessedDifference.NineReadings",
       "namespace": "WitnessedDifference.NineReadings.",
       "allowed_axioms": [

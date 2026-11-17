@@ -1,5 +1,9 @@
 # Atlas change log
 
+## End labels are a coordinate choice
+
+[DER-707](atlas_claim_ledger.md#der-707) records that an involution of the two end labels at each incidence leaves local non-collapse and the existence of a completion unchanged (`no_local_collapse_iff_renamed`, `completion_invariant`). The two-pole identification is the one in [DER-9140](atlas_claim_ledger.md#der-9140). Axioms in the receipt are `propext` and `Quot.sound`. The finite sample on three incidences is not a minimum: no comparison class and no cost measure are fixed. The node discharges OWE-3978. OWE-44 stays open. Nothing was deleted: the codex extension note remains a cited record.
+
 ## Fixture names already stated
 
 OWE-3977 named `oLoop_o`, `d2Bare_o`, `d2Merged_o`, `s2_back` and `uhom_ext` and said no node stated them. The four fixture lemmas are theorems of [DER-705](atlas_claim_ledger.md#der-705). `uhom_ext` is a theorem of [DER-704](atlas_claim_ledger.md#der-704). The obligation is discharged by that citation. No new Lean module and no new Rust check are added. OWE-44 stays open. Nothing was deleted: the handoff axiom list remains a cited record.

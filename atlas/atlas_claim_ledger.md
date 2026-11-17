@@ -11714,6 +11714,18 @@ In lean4/WitnessedDifference/UnorderedPointing.lean (section E of lean4/Handoffs
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01)); objects `d2` and `s2` of [DER-102](#der-102)
 - Derivation: [dag/derivations/01_pregenesis/der_704_unordered_pointing.md](../dag/derivations/01_pregenesis/der_704_unordered_pointing.md)
 
+<a id="der-707"></a>
+
+## DER-707 · Satisfiability is invariant under exchange of end labels
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In lean4/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md; formal distinctions only, none an operational specification or a performed witnessing). An end exchange assigns to each incidence an involution of the two end labels. The generated identification keeps each local pair apart exactly when the renamed links do (no_local_collapse_iff_renamed). A completion exists for the links exactly when one exists for the renamed links (completion_invariant). Admissions: S0_lean_core_host, and the two-pole model of DER-9140. Not claimed: a selected end, an intrinsic orientation, or any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3978.
+
+- Discharges: [OWE-3978](#owe-3978)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01)); the two-pole model of [DER-9140](#der-9140)
+- Derivation: [dag/derivations/01_pregenesis/der_707_label_exchange.md](../dag/derivations/01_pregenesis/der_707_label_exchange.md)
+
 <a id="der-706"></a>
 
 ## DER-706 · The one-way rebuild is the pointing-floor rebuild
@@ -22913,9 +22925,9 @@ Discharged by citation. The fixture lemmas oLoop_o, d2Bare_o, d2Merged_o and s2_
 
 ## OWE-3978 · Satisfiability is invariant under exchange of labels.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Satisfiability is invariant under exchange of labels. Read in dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md (sha256 dac9ca81e20c), body. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-707. An end exchange assigns to each incidence an involution of the two end labels. Local non-collapse, and the existence of a completion, are unchanged by the renaming (no_local_collapse_iff_renamed, completion_invariant). Source: dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md (sha256 dac9ca81e20c), section 6.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9140](#der-9140)

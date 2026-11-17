@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3352 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 623 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2721 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3353 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 624 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2721 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 623 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 274 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2568 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 624 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 274 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2567 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,33 +21,33 @@
     ]
   },
   "summary": {
-    "total_nodes": 3352,
-    "perfected_count": 623,
+    "total_nodes": 3353,
+    "perfected_count": 624,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 2721,
     "bucket_counts": {
-      "DERIVED": 730,
+      "DERIVED": 731,
       "OWED": 2612,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 725,
+      "lean_verified": 726,
       "lean_partial": 3,
       "lean_missing": 2624,
-      "checks_present": 758,
+      "checks_present": 759,
       "checks_missing": 2594,
       "gated_nodes": 238,
       "gated_execution_verified": 54,
       "gated_recorded_under_python": 143,
       "rust_mechanized": 274,
-      "prose_documented": 3352,
+      "prose_documented": 3353,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 743
+      "nodes_with_ungated_checks": 744
     },
-    "lean_formalized_total_theorems": 13814,
-    "lean_formalized_total_modules": 542,
+    "lean_formalized_total_theorems": 13823,
+    "lean_formalized_total_modules": 543,
     "unique_rust_checks": 441,
-    "nodes_with_rust_checks_count": 758,
+    "nodes_with_rust_checks_count": 759,
     "rust_verified": true,
     "rust_files_present": 1052,
     "rust_mechanized_nodes_count": 274
@@ -675,7 +675,8 @@
     "DER-11010",
     "DER-704",
     "DER-705",
-    "DER-706"
+    "DER-706",
+    "DER-707"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -138130,14 +138131,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Satisfiability is invariant under exchange of labels.",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3978). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-707."
       ],
       "facets": {
         "lean_4": {
@@ -254304,6 +254303,90 @@
           "research_map_refs": [
             "N03",
             "N04"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-707",
+      "code": "LABEL-EXCHANGE-SAT",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Satisfiability is invariant under exchange of end labels",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "IncidenceLabelExchange",
+          "source_file": "lean4/IncidenceLabelExchange.lean",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "push_involutive",
+            "push_separates",
+            "renamed_involutive",
+            "identified_rel",
+            "identified_push",
+            "identified_iff_push",
+            "no_collapse_of_renamed",
+            "no_local_collapse_iff_renamed",
+            "completion_invariant"
+          ],
+          "allowed_axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/label_exchange.rs",
+            "code/rust/checks/checks_g02/tests/test_label_exchange.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/label_exchange.rs",
+            "code/rust/checks/checks_g02/tests/test_label_exchange.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/01_pregenesis/der_707_label_exchange.md",
+            "dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N29"
           ],
           "all_docs_exist": true
         }

@@ -4,6 +4,7 @@ defaultTargets = [
   "PrimitiveDifference",
   "MirrorNonIdentification",
   "IncidenceIdentity",
+  "IncidenceLabelExchange",
   "IncidenceBudgets",
   "IncidenceGraphBudgets",
   "ZeroEquivalence",
@@ -84,6 +85,10 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "IncidenceIdentity"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "IncidenceLabelExchange"
 srcDir = "lean4"
 
 [[lean_lib]]
