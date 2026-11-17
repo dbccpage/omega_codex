@@ -28,7 +28,7 @@ const TABLE: &[Mutation] = &[
         "    mul qz qx = mul qx qz ∧",
     ),
     (
-        "M04_inverse_corner_claimed_equal",
+        "M04_clockwise_loop_claimed_equal",
         "      mul cornerHol cornerHol' = one ∧ cornerHol' ≠ cornerHol := by decide",
         "      mul cornerHol cornerHol' = one ∧ cornerHol' = cornerHol := by decide",
     ),
@@ -48,9 +48,9 @@ const TABLE: &[Mutation] = &[
         "def qy : M3 := ⟨0, 0, -1, 0, 1, 0, 1, 0, 0⟩",
     ),
     (
-        "M08_inverse_corner_claimed_same_map",
-        "      act qxInv (neg ey) = ez ∧ cornerHol' = transpose cornerHol ∧",
-        "      act qxInv (neg ey) = ez ∧ cornerHol' = cornerHol ∧",
+        "M08_clockwise_loop_claimed_counterclockwise_turn",
+        "      cornerHol' = transpose (loop3 ex ez (neg ey)) ∧ cornerHol' = transpose cornerHol ∧",
+        "      cornerHol' = loop3 ex ez (neg ey) ∧ cornerHol' = transpose cornerHol ∧",
     ),
     (
         "M09_face_stabiliser_without_the_half_turn",
@@ -67,6 +67,26 @@ const TABLE: &[Mutation] = &[
         "      act (mul qx qz) ex ≠ neg ex ∧ act (mul qx qz) ey ≠ neg ey ∧",
         "      act (mul qx qz) ex = neg ex ∧ act (mul qx qz) ey ≠ neg ey ∧",
     ),
+    (
+        "M12_counterclockwise_corner_loop_claimed_inverse_turn",
+        "      loop3 ex ez (neg ey) = qx ∧ loop3 ex (neg ez) ey = qx := by decide",
+        "      loop3 ex ez (neg ey) = mul qx (mul qx qx) ∧ loop3 ex (neg ez) ey = qx := by decide",
+    ),
+    (
+        "M13_cube_turns_with_a_repeated_entry",
+        "⟨0, 0, -1, 0, -1, 0, -1, 0, 0⟩]",
+        "⟨1, 0, 0, 0, 1, 0, 0, 0, 1⟩]",
+    ),
+    (
+        "M14_clockwise_loop_claimed_positive_turn",
+        "(orient a b c = -1 → loop3 a b c = transpose (quarter a))",
+        "(orient a b c = -1 → loop3 a b c = quarter a)",
+    ),
+    (
+        "M15_fold_crossed_back_claimed_the_same_turn",
+        "foldTurn m n = transpose (foldTurn n m)",
+        "foldTurn m n = foldTurn n m",
+    ),
 ];
 
 fn harness() -> Harness {
@@ -75,7 +95,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 11);
+    assert_eq!(TABLE.len(), 15);
     harness().assert_table_well_formed(TABLE);
 }
 
