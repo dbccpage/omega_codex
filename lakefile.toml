@@ -380,6 +380,7 @@ roots = [
   "WitnessedDifference.H3SeedTwentythird",
   "WitnessedDifference.FamilyKnowledge",
   "WitnessedDifference.PointedInitiality",
+  "WitnessedDifference.UnorderedPointing",
   "WitnessedDifference.NineReadings",
   "WitnessedDifference.RungIso",
   "WitnessedDifference.DiscreteNoetherLadder",

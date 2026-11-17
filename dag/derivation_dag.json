@@ -2198,6 +2198,25 @@
       ]
     },
     {
+      "module": "WitnessedDifference.UnorderedPointing",
+      "source": "lean4/WitnessedDifference/UnorderedPointing.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.OneWayReading",
+      "source": "lean4/WitnessedDifference/OneWayReading.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.NineReadings",
       "source": "lean4/WitnessedDifference/NineReadings.lean",
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json",
@@ -47893,10 +47912,10 @@
       "id": "OWE-3010",
       "code": "INTAKE-3010",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "no_initial_unordered: with unordered pointings, no class containing s2 has an initial object.",
-      "statement": "Recovered claim (high value): no_initial_unordered: with unordered pointings, no class containing s2 has an initial object. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N15. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:no_initial_unordered) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-704. With unordered pointings, no class containing s2 has an initial object (no_initial_unordered). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N15.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -47918,10 +47937,10 @@
       "id": "OWE-3011",
       "code": "INTAKE-3011",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "d2_initial_unordered_oneway: d2 is initial among unordered one-way structures.",
-      "statement": "Recovered claim (high value): d2_initial_unordered_oneway: d2 is initial among unordered one-way structures. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N17. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:d2_initial_unordered_oneway) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-704. Among unordered one-way structures, d2 is initial (d2_initial_unordered_oneway). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N17.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -52643,10 +52662,10 @@
       "id": "OWE-3200",
       "code": "INTAKE-3200",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "uhom_ordered_of_oneway: unordered homs between one-way structures are ordered.",
-      "statement": "Recovered claim (medium value): uhom_ordered_of_oneway: unordered homs between one-way structures are ordered. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N16. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:uhom_ordered_of_oneway) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-704. When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N16.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117168,9 +117187,79 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-704",
+      "code": "UNORDERED-POINTING-INITIALITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Unordered pointings: no initial object in a class that contains s2, and d2 initial among one-way targets",
+      "statement": "In lean4/WitnessedDifference/UnorderedPointing.lean (section E of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). A morphism that keeps the pointing only as an unordered pair (UHom) may swap the two designated points. (1) In any class of pointed witnessed relations that contains the symmetric two-point object s2 of DER-102, no object is initial for these morphisms: the Bool swap of an unordered map into s2 is a second unordered map (no_initial_unordered). (2) When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). (3) Among targets whose designated edge has no reverse, d2 of DER-102 is initial for unordered morphisms (d2_initial_unordered_oneway). On the carrier Bool the identity and the swap are two distinct unordered endomorphisms of s2 (s2_id_ne_swap), and no unordered endomorphism of d2 is the swap (d2_swap_not_uhom). Equality of unordered morphisms is equality of their functions (uhom_ext). The Bool negation differs from its input (not_ne_self). Admissions: S0_lean_core_host, and the objects d2 and s2 of DER-102. Not claimed: a tenth reading of the one-way property in the matrix of DER-103; a derivation of two-ness; the price of producing the two ends of a symmetric single-edge relation as data (OWE-202); any minimum (no comparison class and no cost measure is fixed under which an unordered pointing is least). This node discharges OWE-3010, OWE-3011 and OWE-3200.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/UnorderedPointing.lean",
+        "lean_module": "WitnessedDifference.UnorderedPointing",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json",
+        "lean_theorems": [
+          "uhom_ext",
+          "not_ne_self",
+          "no_initial_unordered",
+          "uhom_ordered_of_oneway",
+          "d2_initial_unordered_oneway",
+          "s2_id_ne_swap",
+          "d2_swap_not_uhom"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/unordered_pointing.rs",
+          "code/rust/checks/checks_g02/tests/test_unordered_pointing.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
+          "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md"
+        ]
+      }
     }
   ],
   "edges": [
+    {
+      "from": "OWE-01",
+      "to": "DER-704",
+      "kind": "requires_admission",
+      "note": "Node DER-704 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-102",
+      "to": "DER-704",
+      "kind": "derives",
+      "note": "DER-704 uses the objects d2 and s2 and the initiality of d2 from DER-102."
+    },
+    {
+      "from": "DER-704",
+      "to": "OWE-3010",
+      "kind": "extends_to",
+      "note": "DER-704 discharges no_initial_unordered."
+    },
+    {
+      "from": "DER-704",
+      "to": "OWE-3011",
+      "kind": "extends_to",
+      "note": "DER-704 discharges d2_initial_unordered_oneway."
+    },
+    {
+      "from": "DER-704",
+      "to": "OWE-3200",
+      "kind": "extends_to",
+      "note": "DER-704 discharges uhom_ordered_of_oneway."
+    },
     {
       "from": "OWE-01",
       "to": "DER-01",
@@ -161414,7 +161503,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 727,
+      "count": 729,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -161427,9 +161516,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 727 derived results (checked by 13780 constructive Lean 4.33.0 theorems across 539 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2593 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3349-node derivation DAG is explicitly typed as DERIVED (727), OWED (2612), or IMAGINED (10), all 13780 theorems across 539 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 729 derived results (checked by 13812 constructive Lean 4.33.0 theorems across 541 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2570 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3351-node derivation DAG is explicitly typed as DERIVED (729), OWED (2612), or IMAGINED (10), all 13812 theorems across 541 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
