@@ -1,0 +1,46 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs",
+  "nodes": [
+    "DER-11300"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_shift_sum_phi_one_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "097e90c314b6ebfb0a3d3b1868fedb6450396036",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-17T07:29:40+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs": "349aa941f0630a0249a3679fa1d4a1c691e637a300724d56a37e18ee7e1f2f92",
+    "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json": "47eb16a3e99c014bc19e72c47dcd87bdd4cbf221ebd69837291c4f843bdecead",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/GaugeCostDistance.lean": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21",
+    "lean4/WitnessedDifference/MarkedGaugeTransport.lean": "8c592eb72e295d8397ad424a34aad4d5da73dfff8c85f36dfd815be8087a5aba",
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+    "lean4/WitnessedDifference/RootGaugeNormalization.lean": "25c407572245c872c0d04b12158f7a72d286878cb2452ac2f1e209b99abaaf3b",
+    "lean4/WitnessedDifference/ShiftSumPhiOne.lean": "0c0b1adfd498a4256529ae06770fcdc37589d98208b00c855309c96bdfa15002",
+    "lean4/WitnessedDifference/Source25PairTransport.lean": "eb030bf1a1b4a1ae87e8ac52b1022a6aa725250fdedaf4fcf70e556b40117c90",
+    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

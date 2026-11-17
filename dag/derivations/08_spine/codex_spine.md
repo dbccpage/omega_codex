@@ -6,29 +6,21 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-<<<<<<< HEAD
-The DAG has 3261 nodes: 385 on the seven rungs, 2697 in bands off the ladder, 179 unsorted.
-=======
-The DAG has 3346 nodes: 385 on the seven rungs, 2782 in bands off the ladder, 179 unsorted.
->>>>>>> origin/main
+The DAG has 3353 nodes: 388 on the seven rungs, 2785 in bands off the ladder, 180 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 23 | 6 |
 | 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 29 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 62 | 16 |
-| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 78 | 9 |
+| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 80 | 10 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 45 | 4 |
 | 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 55 | 15 |
 | 7 | Own language | The Omega engine builds from the Codex alone. | not met | 21 | 15 |
 
 | Band off the ladder | What it holds | Derived | Owed | Imagined |
 | --- | --- | --- | --- | --- |
-<<<<<<< HEAD
-| Obstruction geometry | Cochains, coboundaries, l1 repair minima and duality certificates. | 89 | 3 | 1 |
-=======
-| Obstruction geometry | Cochains, coboundaries, l1 repair minima and duality certificates. | 102 | 3 | 1 |
->>>>>>> origin/main
+| Obstruction geometry | Cochains, coboundaries, l1 repair minima and duality certificates. | 104 | 4 | 1 |
 | Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 90 | 4 | 8 |
 | Authority and receipts | Authorization boundaries, evaluators, policies. | 32 | 1 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
@@ -81,8 +73,8 @@ What it costs to tell things apart: probes, capacity, coding, readouts.
 - Forced, given the admissions: Exact probe cost n(n-1)/2 (DER-122), fixed-width coding N <= 2^w (DER-184), circuit counting (DER-185), side-record minimum (DER-209), counting forces an l1 cost on a declared window (DER-76); Kraft's inequality and its converse for prefix codes (DER-501); the single-shot source coding bound for integer-count sources, n^n <= 2^(sum n_i l_i) * prod n_i^n_i, met within one bit per symbol by Shannon lengths, with no real host (DER-502).
 - Admitted: The cost target (OWE-03), reciprocity and capacity conservation (OWE-14, OWE-15), a real-number host for entropy (OWE-59).
 - Missing: Rates and limits: real-valued entropy, irrational probabilities, block coding and the asymptotic theorem, McMillan's extension to uniquely decodable codes, and the noisy channel theorem (OWE-59). The exact minimum (Huffman) is not carried.
-- Derived nodes (78): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502, DER-364, DER-365, DER-9101, DER-9102, DER-9103, DER-9104, DER-9105, DER-9106, DER-9107, DER-9108, DER-9109, DER-9110, DER-9111, DER-9112, DER-9113, DER-9114, DER-9115, DER-9116, DER-9117, DER-9118, DER-9119, DER-9120, DER-9122, DER-9135, DER-9142
-- Owed nodes (9): OWE-17, OWE-14, OWE-15, OWE-16, OWE-18, OWE-19, OWE-43, OWE-59, OWE-116
+- Derived nodes (80): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502, DER-364, DER-365, DER-9101, DER-9102, DER-9103, DER-9104, DER-9105, DER-9106, DER-9107, DER-9108, DER-9109, DER-9110, DER-9111, DER-9112, DER-9113, DER-9114, DER-9115, DER-9116, DER-9117, DER-9118, DER-9119, DER-9120, DER-9122, DER-9135, DER-9142, DER-11010, DER-11300
+- Owed nodes (10): OWE-17, OWE-14, OWE-15, OWE-16, OWE-18, OWE-19, OWE-43, OWE-59, OWE-116, OWE-9010
 
 ## Rung 5. Presentation
 
@@ -123,19 +115,11 @@ Syntax, rewriting, computation, self-description, a checker and a compiler.
 
 ## Bands off the ladder
 
-<<<<<<< HEAD
-### Obstruction geometry (93)
+### Obstruction geometry (109)
 
 Cochains, coboundaries, l1 repair minima and duality certificates. The largest group without a rung. The ladder does not yet say where cost geometry enters; it could be a rung between Information and Presentation.
 
-DER-53, DER-54, DER-55, DER-13, DER-14, DER-27, DER-30, DER-38, DER-47, DER-48, DER-49, DER-50, DER-51, OWE-09, IMG-01, DER-71, TFQ-0542, TFQ-0545, TFQ-0546, TFQ-0548, TFQ-0547, TFQ-0549, TFQ-0544, TFQ-0543, TFQ-0558, TFQ-0357, TFQ-0581, TFQ-0516, TFQ-0520, TFQ-0353, TFQ-0003, TFQ-0326, TFQ-0600, TFQ-0602, TFQ-0603, TFQ-0604, TFQ-0607, TFQ-0614, TFQ-0632, TFQ-0659, TFQ-0665, TFQ-0667, TFQ-0671, TFQ-0672, TFQ-0673, TFQ-0685, TFQ-0692, DER-91, DER-114, DER-115, DER-120, DER-150, DER-155, DER-159, DER-161, OWE-37, DER-178, OWE-58, DER-199, DER-202, DER-203, DER-204, DER-212, DER-214, DER-215, DER-216, DER-217, DER-218, DER-253, DER-254, DER-255, DER-9137, DER-9138, DER-9139, DER-9152, DER-9155, DER-9156, DER-9157, DER-9158, DER-9159, DER-9160, DER-9161, DER-9162, DER-9163, DER-9164, DER-9165, DER-9166, DER-11100, DER-9707, DER-9711, DER-9712, DER-9714, DER-9716
-=======
-### Obstruction geometry (106)
-
-Cochains, coboundaries, l1 repair minima and duality certificates. The largest group without a rung. The ladder does not yet say where cost geometry enters; it could be a rung between Information and Presentation.
-
-DER-53, DER-54, DER-55, DER-13, DER-14, DER-27, DER-30, DER-38, DER-47, DER-48, DER-49, DER-50, DER-51, OWE-09, IMG-01, DER-71, TFQ-0542, TFQ-0545, TFQ-0546, TFQ-0548, TFQ-0547, TFQ-0549, TFQ-0544, TFQ-0543, TFQ-0558, TFQ-0357, TFQ-0581, TFQ-0516, TFQ-0520, TFQ-0353, TFQ-0003, TFQ-0326, TFQ-0600, TFQ-0602, TFQ-0603, TFQ-0604, TFQ-0607, TFQ-0614, TFQ-0632, TFQ-0659, TFQ-0665, TFQ-0667, TFQ-0671, TFQ-0672, TFQ-0673, TFQ-0685, TFQ-0692, DER-91, DER-114, DER-115, DER-120, DER-150, DER-155, DER-159, DER-161, OWE-37, DER-178, OWE-58, DER-199, DER-202, DER-203, DER-204, DER-212, DER-214, DER-215, DER-216, DER-217, DER-218, DER-253, DER-254, DER-255, DER-9137, DER-9138, DER-9139, DER-9152, DER-9155, DER-9156, DER-9157, DER-9158, DER-9159, DER-9160, DER-9161, DER-9162, DER-9163, DER-9164, DER-9165, DER-9166, DER-9707, DER-9711, DER-9712, DER-9714, DER-9716, DER-10000, DER-10001, DER-10002, DER-10003, DER-10004, DER-10005, DER-10006, DER-10007, DER-10008, DER-10009, DER-10010, DER-10011, DER-10012, DER-10050
->>>>>>> origin/main
+DER-53, DER-54, DER-55, DER-13, DER-14, DER-27, DER-30, DER-38, DER-47, DER-48, DER-49, DER-50, DER-51, OWE-09, IMG-01, DER-71, TFQ-0542, TFQ-0545, TFQ-0546, TFQ-0548, TFQ-0547, TFQ-0549, TFQ-0544, TFQ-0543, TFQ-0558, TFQ-0357, TFQ-0581, TFQ-0516, TFQ-0520, TFQ-0353, TFQ-0003, TFQ-0326, TFQ-0600, TFQ-0602, TFQ-0603, TFQ-0604, TFQ-0607, TFQ-0614, TFQ-0632, TFQ-0659, TFQ-0665, TFQ-0667, TFQ-0671, TFQ-0672, TFQ-0673, TFQ-0685, TFQ-0692, DER-91, DER-114, DER-115, DER-120, DER-150, DER-155, DER-159, DER-161, OWE-37, DER-178, OWE-58, DER-199, DER-202, DER-203, DER-204, DER-212, DER-214, DER-215, DER-216, DER-217, DER-218, DER-253, DER-254, DER-255, DER-9137, DER-9138, DER-9139, DER-9152, DER-9155, DER-9156, DER-9157, DER-9158, DER-9159, DER-9160, DER-9161, DER-9162, DER-9163, DER-9164, DER-9165, DER-9166, DER-11100, DER-9707, DER-9711, DER-9712, DER-9714, DER-9716, DER-10000, DER-10001, DER-10002, DER-10003, DER-10004, DER-10005, DER-10006, DER-10007, DER-10008, DER-10009, DER-10010, DER-10011, DER-10012, DER-10050, DER-11301, OWE-9300
 
 ### Physics and quantum comparisons (102)
 
@@ -175,4 +159,4 @@ OWE-3000, OWE-3001, OWE-3002, OWE-3003, OWE-3004, OWE-3005, OWE-3006, OWE-3007, 
 
 ## Unsorted
 
-DER-338, DER-339, DER-340, DER-341, DER-342, DER-9300, DER-9301, DER-9302, DER-9303, DER-9304, DER-9305, DER-9306, DER-9307, DER-9308, DER-9309, DER-9310, DER-9311, DER-9312, DER-9313, DER-9314, DER-9315, DER-9316, DER-9317, DER-9318, DER-9319, DER-9320, DER-9321, DER-9322, DER-9323, DER-9324, DER-9325, DER-9326, DER-9327, DER-9328, DER-9329, DER-9330, DER-9331, DER-9332, DER-9333, DER-9334, DER-9335, DER-9336, DER-9337, DER-9338, DER-9339, DER-9340, DER-9341, DER-9342, DER-9343, DER-9344, DER-9345, DER-9346, DER-9347, DER-9348, DER-9349, DER-9350, DER-9351, DER-9352, DER-9353, DER-9354, DER-9355, DER-9356, OWE-5000, OWE-5001, OWE-5002, OWE-5003, OWE-5004, OWE-5005, OWE-5006, OWE-5007, OWE-5008, OWE-5009, OWE-5010, OWE-5011, OWE-5012, OWE-5013, OWE-5014, OWE-5015, OWE-5016, OWE-5017, OWE-5018, OWE-5019, OWE-5020, OWE-5021, OWE-5022, DER-10500, DER-10501, DER-10502, DER-10503, DER-10504, DER-10505, DER-10506, DER-10507, DER-10508, OWE-8000, OWE-8001, OWE-8002, DER-10509, DER-10510, DER-10511, DER-10512, OWE-8003, OWE-8004, OWE-8005, DER-10513, DER-10514, DER-10515, DER-10516, OWE-8006, OWE-8007, OWE-8008, DER-10517, DER-10518, DER-10519, DER-10520, OWE-8009, OWE-8010, OWE-8011, DER-10521, DER-10522, DER-10523, DER-10524, OWE-8012, OWE-8013, OWE-8014, DER-10525, DER-10526, DER-10527, DER-10528, DER-10529, DER-10530, OWE-8015, OWE-8016, OWE-8017, DER-10531, DER-10532, DER-10533, DER-10534, OWE-8018, OWE-8019, OWE-8020, DER-10535, DER-10536, DER-10537, DER-10538, OWE-8021, OWE-8022, OWE-8023, DER-10539, DER-10540, DER-10541, OWE-8024, DER-10542, DER-10543, DER-10544, OWE-8025, DER-10545, DER-10546, DER-10547, DER-10548, OWE-8026, DER-10549, DER-10550, DER-10551, DER-10552, OWE-8027, DER-10553, DER-10554, DER-10555, OWE-8028, DER-10556, DER-10557, DER-10558, OWE-8029, DER-10559, DER-10560, DER-10561, DER-10562, OWE-8030
+DER-338, DER-339, DER-340, DER-341, DER-342, DER-9300, DER-9301, DER-9302, DER-9303, DER-9304, DER-9305, DER-9306, DER-9307, DER-9308, DER-9309, DER-9310, DER-9311, DER-9312, DER-9313, DER-9314, DER-9315, DER-9316, DER-9317, DER-9318, DER-9319, DER-9320, DER-9321, DER-9322, DER-9323, DER-9324, DER-9325, DER-9326, DER-9327, DER-9328, DER-9329, DER-9330, DER-9331, DER-9332, DER-9333, DER-9334, DER-9335, DER-9336, DER-9337, DER-9338, DER-9339, DER-9340, DER-9341, DER-9342, DER-9343, DER-9344, DER-9345, DER-9346, DER-9347, DER-9348, DER-9349, DER-9350, DER-9351, DER-9352, DER-9353, DER-9354, DER-9355, DER-9356, OWE-5000, OWE-5001, OWE-5002, OWE-5003, OWE-5004, OWE-5005, OWE-5006, OWE-5007, OWE-5008, OWE-5009, OWE-5010, OWE-5011, OWE-5012, OWE-5013, OWE-5014, OWE-5015, OWE-5016, OWE-5017, OWE-5018, OWE-5019, OWE-5020, OWE-5021, OWE-5022, DER-10500, DER-10501, DER-10502, DER-10503, DER-10504, DER-10505, DER-10506, DER-10507, DER-10508, OWE-8000, OWE-8001, OWE-8002, DER-10509, DER-10510, DER-10511, DER-10512, OWE-8003, OWE-8004, OWE-8005, DER-10513, DER-10514, DER-10515, DER-10516, OWE-8006, OWE-8007, OWE-8008, DER-10517, DER-10518, DER-10519, DER-10520, OWE-8009, OWE-8010, OWE-8011, DER-10521, DER-10522, DER-10523, DER-10524, OWE-8012, OWE-8013, OWE-8014, DER-10525, DER-10526, DER-10527, DER-10528, DER-10529, DER-10530, OWE-8015, OWE-8016, OWE-8017, DER-10531, DER-10532, DER-10533, DER-10534, OWE-8018, OWE-8019, OWE-8020, DER-10535, DER-10536, DER-10537, DER-10538, OWE-8021, OWE-8022, OWE-8023, DER-10539, DER-10540, DER-10541, OWE-8024, DER-10542, DER-10543, DER-10544, OWE-8025, DER-10545, DER-10546, DER-10547, DER-10548, OWE-8026, DER-10549, DER-10550, DER-10551, DER-10552, OWE-8027, DER-10553, DER-10554, DER-10555, OWE-8028, DER-10556, DER-10557, DER-10558, OWE-8029, DER-10559, DER-10560, DER-10561, DER-10562, OWE-8030, DER-704

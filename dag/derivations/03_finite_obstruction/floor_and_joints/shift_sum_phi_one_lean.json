@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
-  "source_sha256": "0c0b1adfd498a4256529ae06770fcdc37589d98208b00c855309c96bdfa15002",
+  "source_sha256": "c422b77221113e2d509707c157b2b269cb77880e9028658bb47a9788c8b0aae5",
   "direct_imports": {
     "lean4/WitnessedDifference/GaugeCostDistance.lean": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
   },
@@ -16,7 +16,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 16,
+  "theorems_checked": 20,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -70,7 +70,7 @@
       "propext",
       "Quot.sound"
     ],
-    "twoWay_shift_free": [
+    "pair_floor_attained": [
       "propext",
       "Quot.sound"
     ],
@@ -83,6 +83,13 @@
       "Quot.sound"
     ],
     "path_vs_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triState_table_fin": [],
+    "triState_table": [],
+    "triState_antisymmetric_fin": [],
+    "tri_cost": [
       "propext",
       "Quot.sound"
     ]

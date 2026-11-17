@@ -42,6 +42,11 @@ const TABLE: &[Mutation] = &[
         "    phiPath (fun x => if x = 0 then 0 else 1) = 0 ∧",
         "    phiPath (fun x => if x = 0 then 0 else 1) = 1 ∧",
     ),
+    (
+        "M07_three_term_state_costs_only_its_terms",
+        "theorem tri_cost : Cost3 triState (3 + 2 * 1) := by",
+        "theorem tri_cost : Cost3 triState (3 + 2 * 0) := by",
+    ),
 ];
 
 fn harness() -> Harness {
@@ -50,7 +55,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 6);
+    assert_eq!(TABLE.len(), 7);
     harness().assert_table_well_formed(TABLE);
 }
 

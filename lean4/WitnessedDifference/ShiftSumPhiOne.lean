@@ -22,15 +22,18 @@ ordered pairs of present terms, loops included, for the integer table `e = exces
   the shift sum at `g` is exactly `2 * phi1 n e g`. The factor two is the two orders of each
   unordered pair.
 * `cost3_antisymmetric_iff`: for such a well-formed state the change cost is
-  `n + 2 · min_T phi1 n e T`, the least being attained; `Phi_1` on `K_n` and the least shift sum
-  have the same minimisers.
+  `n + 2 · min_T phi1 n e T` (a cost exists by `GaugeCostDistance.cost3_exists`); `Phi_1` on `K_n`
+  and the shift sum have the same minimisers (`minimisers_agree`).
 * `shiftSum_ge_twoWay` (every table): whatever `g`, the shift sum is at least the loop sum plus
-  `Σ_{x<y} |e(x, y) + e(y, x)|`. This is the exact part of the table that no shift moves
-  (`Same3.loop`, `Same3.twoWay` of `GaugeCostDistance`), and it has no 1-cochain counterpart.
-* `path_vs_complete`: the translation is to `K_n` and to no sparser complex. On three terms the
-  antisymmetric table with `e(0,1) = 1` is repaired at zero cost on the path `0 − 1 − 2`
-  (`Phi_1 = 0`) but has least shift sum `2` (`Phi_1` on `K_3` is `1`): the shift sum counts the
-  pairs off the declared complex as links with cochain zero.
+  `Σ_{x<y} |e(x, y) + e(y, x)|`. The loop sum is an exact additive constant of `shiftSum_doubled`
+  that no shift moves; the two-way sum is a lower bound only, attained pair by pair
+  (`pair_floor_attained`) but in general not by one potential for all pairs at once. Neither has
+  a 1-cochain counterpart (`Same3.loop`, `Same3.twoWay` of `GaugeCostDistance`).
+* `path_vs_complete`, `tri_cost`: the translation is to `K_n`; it differs from `Phi_1` on the
+  path `0 − 1 − 2` already on three terms. The antisymmetric table with `e(0,1) = 1` is repaired
+  at zero cost on the path but `Phi_1` on `K_3` is `1`; the state `triState` with one `r(0,1)` and
+  one `s(1,0)` has this table and change cost `3 + 2 · 1` (`tri_cost`). The shift sum counts the
+  pairs off a declared complex as links with cochain zero.
 
 ## The minima: task, comparison class, cost
 
@@ -47,8 +50,9 @@ no physical reading.
 
 * `S0_lean_core_host`: Lean 4.33 core; axioms `propext` and `Quot.sound` only.
 * The receipts of `GaugeCostDistance` for every statement that goes through `Cost3`.
-* Chosen presentation of ordered pairs as oriented links `x → y` with `x < y` on the complete
-  graph, unit weight, the reverse pair read with the cochain negated (the receipt OWE-37 names).
+* The presentation of ordered pairs as oriented links `x → y` with `x < y` on the complete
+  graph, unit weight, the reverse pair read with the cochain negated, is a definition here
+  (`phi1`, `shiftSum_doubled`): it is the presentation OWE-37 asked to have stated.
 -/
 
 namespace WitnessedDifference.ShiftSumPhiOne
@@ -171,7 +175,7 @@ theorem shiftSum_antisymmetric {G : St}
   omega
 
 /-- The change cost of a well-formed antisymmetric state is `n` plus twice the least `Phi_1`
-on `K_n`; the least is attained. -/
+on `K_n`. -/
 theorem cost3_antisymmetric_iff {G : St} (hG : G.WF)
     (hA : ∀ x y, x < G.n → y < G.n → excess G y x = -excess G x y) {c : Nat} :
     Cost3 G c ↔ (∃ T, c = G.n + 2 * phi1 G.n (excess G) T) ∧
@@ -210,10 +214,15 @@ theorem shiftSum_ge_twoWay (G : St) (g : Nat → Int) :
   rw [upper_add] at this
   omega
 
-/-- The residual reads no shift: two shifts give the same lower bound. -/
-theorem twoWay_shift_free (G : St) (g g' : Nat → Int) :
-    loopSum G + twoWaySum G ≤ shiftSum G g ∧ loopSum G + twoWaySum G ≤ shiftSum G g' :=
-  ⟨shiftSum_ge_twoWay G g, shiftSum_ge_twoWay G g'⟩
+/-- One pair: its two rows cost at least `|a + b|` whatever the shift `d`, and `d = a` attains it. -/
+theorem pair_floor_attained (a b : Int) :
+    (∀ d : Int, (a + b).natAbs ≤ (a - d).natAbs + (b + d).natAbs) ∧
+      (a - a).natAbs + (b + a).natAbs = (a + b).natAbs := by
+  refine ⟨fun d => ?_, ?_⟩
+  · have h := Int.natAbs_add_le (a - d) (b + d)
+    have e : a - d + (b + d) = a + b := by omega
+    rw [e] at h; exact h
+  · rw [Int.sub_self, Int.add_comm b a, Int.natAbs_zero, Nat.zero_add]
 
 /-! ## Fixture: `K_n` and no sparser complex -/
 
@@ -250,5 +259,33 @@ theorem phi1_K3_least : (∀ T, 1 ≤ phi1 3 tri T) ∧ phi1 3 tri (fun _ => 0) 
 theorem path_vs_complete :
     phiPath (fun x => if x = 0 then 0 else 1) = 0 ∧ ∀ T, 1 ≤ phi1 3 tri T := by
   exact ⟨by decide, phi1_K3_least.1⟩
+
+/-- The state with one `r(0,1)` and one `s(1,0)` on three terms. -/
+def triState : St := ⟨3, [⟨.r, 0, 1⟩, ⟨.s, 1, 0⟩]⟩
+
+theorem triState_table_fin : ∀ x y : Fin 3, excess triState x y = tri x y := by decide
+
+theorem triState_table (x y : Nat) (hx : x < 3) (hy : y < 3) : excess triState x y = tri x y :=
+  triState_table_fin ⟨x, hx⟩ ⟨y, hy⟩
+
+theorem triState_antisymmetric_fin :
+    ∀ x y : Fin 3, excess triState y x = -excess triState x y := by decide
+
+/-- `triState` has the table `tri`, and its change cost is `3 + 2 · 1`. -/
+theorem tri_cost : Cost3 triState (3 + 2 * 1) := by
+  have hn : triState.n = 3 := rfl
+  have hwf : triState.WF := by
+    intro a ha; simp [triState] at ha; rcases ha with rfl | rfl <;> decide
+  have hA : ∀ x y, x < triState.n → y < triState.n → excess triState y x = -excess triState x y :=
+    fun x y hx hy => triState_antisymmetric_fin ⟨x, hn ▸ hx⟩ ⟨y, hn ▸ hy⟩
+  have hphi : ∀ T, phi1 3 (excess triState) T = phi1 3 tri T := fun T => by
+    exact upper_congr fun x y hxy hy => by
+      show ((excess triState x y) - _).natAbs = (tri x y - _).natAbs
+      rw [triState_table x y (by omega) hy]
+  rw [cost3_antisymmetric_iff hwf hA, hn]
+  simp only [hphi]
+  refine ⟨⟨fun _ => 0, ?_⟩, fun T => ?_⟩
+  · rw [phi1_K3_least.2]
+  · have := phi1_K3_least.1 T; omega
 
 end WitnessedDifference.ShiftSumPhiOne
