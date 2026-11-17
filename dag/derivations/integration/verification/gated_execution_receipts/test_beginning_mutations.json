@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d8032a4625c66c4ad8ef0de63928cf547ae01579",
+  "commit": "a0fd646b2fa228f9d3ff3318f96b12215a8642df",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.99.0",
   "platform": "windows-x86_64",
-  "recorded_at": "2026-11-17T23:13:34+00:00",
+  "recorded_at": "2026-11-17T23:33:56+00:00",
   "exit_code": 0,
   "tests_run": 9,
   "failures": 0,
@@ -32,7 +32,7 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g07/tests/test_beginning_mutations.rs": "b940f65d7597661328b839825dfacb951b6f7ac529a2499dd62f051c60be0e0b",
-    "dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json": "9985092abf0660621c6929788521386e5808d7983831b59c40efea559e76adbb",
+    "dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json": "6ea4199e95bf6d8a8c998ff407c1da75cf7ab72cf0ce0cf408507306e0729c66",
     "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
     "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
     "lean4/WitnessedDifference/NineReadings.lean": "cb855e22bb795d6b3f544f094bfeb6e98f25a4fddcef8f5504df6bd6688e9bc0",
