@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3164 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3220 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3164 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3220 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3164 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3220 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3164 | 100.0% |
-| Unconditionally Perfected Nodes | 581 | 18.4% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2575 | 81.4% |
+| Total Derivation DAG Nodes Audited | 3220 | 100.0% |
+| Unconditionally Perfected Nodes | 616 | 19.1% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.2% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2596 | 80.6% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2394 | N/A |
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (94 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (124 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -3826,6 +3826,336 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-10517` — CW-M04-GHZ: Predetermined GHZ products cancel in pairs
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper003.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10518` — CW-M04-CYCLE: Disagreement parity on cycles of length 4 through 7
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper003.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10519` — CW-M04-SMOOTH-ARITH: Cleared arithmetic of the smoothed ratio on six sizes
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper003.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10520` — CW-M04-SECTION: A constant report has a right inverse on its image and no section
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper003.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8009` — CW-M04-NONFINITE: Operator bounds and continuum shadows stay unformalized
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8010` — CW-M04-HOST-LOGS: Paper 003 host logs are observations
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8011` — CW-M04-UNPORTED: Choice-bearing source proofs stay unported
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10521` — CW-M05-RESERVE: A shared integer sum does not fix a sign split
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers004.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10522` — CW-M05-COARSE: Two block-OR keys split elementary rule futures
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers004.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10523` — CW-M05-ARCH: Eight edge-bit graphs and a one-block joint readout
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers004.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10524` — CW-M05-CARRIER: Carrier readings, acceptance transport, and a raw inscription
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers004.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8012` — CW-M05-PROSE: Campaign, dating, and institutional prose stay unformalized
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8013` — CW-M05-CENSUS: Host logs and the remaining search tables stay observations
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8014` — CW-M05-UNPORTED: The choice-bearing transport direction stays unported
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10525` — CW-M06-WARRANT: A split fibre blocks a report decoder
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 22 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers009.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10526` — CW-M06-PROCESS: Process class follows the trace record
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers009.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10527` — CW-M06-INQUIRY: Enacted steps and short budgets on finite fixtures
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers009.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10528` — CW-M06-CORRECT: Shared copies, joint recovery, and suppression class
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers009.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10529` — CW-M06-ASSERT: Masks, salience, and a three-edge control
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers009.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10530` — CW-M06-EVAL: Reported, finding, and authorization stay separate gates
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_papers009.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8015` — CW-M06-PROSE: Repair prose and pedagogy stay unformalized
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8016` — CW-M06-LOG: Host logs for papers 009 through 014 stay observations
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8017` — CW-M06-UNPORTED: The all-step bound and exhaustive searches stay unported
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10531` — CW-M07-RESERVE: A reserve total does not decide nonnegativity
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_research_dossiers.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10532` — CW-M07-DIAG: Diagnostic codes, bytes, and outcome channels stay separate
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_research_dossiers.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10533` — CW-M07-CARD: A tap card reaches a stop fixed point
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_research_dossiers.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10534` — CW-M07-INDEX: Archive index numerals satisfy the stated arithmetic
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_research_dossiers.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8018` — CW-M07-PROSE: Curriculum prose stays unformalized
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8019` — CW-M07-LOG: Dossier host logs stay observations
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8020` — CW-M07-ESSAY: Narratives and measured rates stay unformalized
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 5_INTERNAL_METATHEORY (16 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
@@ -4617,7 +4947,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 672.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 677.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -6056,7 +6386,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (44 Nodes)
+### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (70 Nodes)
 
 #### `DER-06` — WDP-CH01-MINIMAL-SEPARATION-REGIME4: Pruned 4-Tuple Regime4, Mention Irrelevance, Permutation Invariance, and Kernel Bridge
 
@@ -8154,6 +8484,292 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 156 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs', 'code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs', 'code/rust/checks/checks_g08/tests/test_five_input_circuit_counting.rs', 'code/rust/checks/checks_g07/tests/test_bench_behavioral_quotient.rs']`
 
 **Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10500` — CW-M01-PREFIX-SPENDING: Finite prefix spending for a supplied Nat budget
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10501` — CW-M01-TOTAL-DESCENT: Total Nat descent at every index is a contradictory premise
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10502` — CW-M01-CHECKED-ARCHIVE: Checked append and recall for Bool-pair rows
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10503` — CW-M01-RUN-COMMUTE: A memory map that commutes with one step commutes with a word
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10504` — CW-M01-PAIR-SWAP: Reversed-pair encoder against first-bit memory
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10505` — CW-M01-GATED-RUN: A Bool gate keeps a supplied safe bit
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10506` — CW-M01-ACTION-EXTENSION: Two actions on a four-state readout
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10507` — CW-M01-FINITE-ALPHABET: A two-letter alphabet does not by itself bound history length
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10508` — CW-M01-ORBIT-CENSUS: Seventeen steps decide one action on a four-element carrier
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper000.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8000` — CW-M01-CONTEXT-FRACTION-GAP: Contextual fraction against half an L1 distance stays unreconstructed
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8001` — CW-M01-HOST-TRIAL-LOGS: Live-memory trials and native logs are host observations
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8002` — CW-M01-ASYNC-OWED: Async and rewiring notes are not a transport law
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10509` — CW-M02-CHAIN-PREFIX: A pinned digest tip separates a ledger from its prefix
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper001.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10510` — CW-M02-NAT-ENVELOPE: Nat error envelope, waiting window, and capacity gap
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper001.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10511` — CW-M02-FIBER-STEP: Report fibres stay stable along a word, and swap does not descend
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper001.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10512` — CW-M02-ROLE-GATE: A Nat three-role gate refuses a self-role, prose, or a missing root
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper001.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8003` — CW-M02-REAL-ENVELOPE: Real Lipschitz envelopes and real simplex certificates stay unreconstructed
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8004` — CW-M02-HOST-LOGS: Paper 001 host trial logs are observations
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8005` — CW-M02-CARRIED-FIBRE: Statistical readings of the fibre and query files stay owed
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10513` — CW-M03-INVARIANT: Relative separation and a failed scan is not a certificate
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper002.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10514` — CW-M03-LIST-DECODER: Nat-pair consistency, sum-versus-order collision, and profile split
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper002.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10515` — CW-M03-JOINT: An empty joint chain, list intersection, and axis coverage
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper002.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10516` — CW-M03-MANDATE: A Nat mandate gate and a finite access cut
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_paper002.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8006` — CW-M03-NONFINITE: Variance and institutional hypotheses stay unformalized
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8007` — CW-M03-HOST-LOGS: Paper 002 host logs are observations
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8008` — CW-M03-CHOICE-DECODER: The choice-bearing image decoder stays unported
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -55036,7 +55652,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -55047,7 +55662,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -55058,7 +55672,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -55069,7 +55682,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 29 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -55080,7 +55692,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -58253,6 +58864,62 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9822` | `CHEAP-PHASES-WEIGHTS-FROM-TABLE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9823` | `CHEAP-PHASES-EIGHTH-TURN-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 29 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9824` | `CHEAP-PHASES-QUTRIT-WIGNER` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10500` | `CW-M01-PREFIX-SPENDING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10501` | `CW-M01-TOTAL-DESCENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10502` | `CW-M01-CHECKED-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10503` | `CW-M01-RUN-COMMUTE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10504` | `CW-M01-PAIR-SWAP` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10505` | `CW-M01-GATED-RUN` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10506` | `CW-M01-ACTION-EXTENSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10507` | `CW-M01-FINITE-ALPHABET` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10508` | `CW-M01-ORBIT-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8000` | `CW-M01-CONTEXT-FRACTION-GAP` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8001` | `CW-M01-HOST-TRIAL-LOGS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8002` | `CW-M01-ASYNC-OWED` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10509` | `CW-M02-CHAIN-PREFIX` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10510` | `CW-M02-NAT-ENVELOPE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10511` | `CW-M02-FIBER-STEP` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10512` | `CW-M02-ROLE-GATE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8003` | `CW-M02-REAL-ENVELOPE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8004` | `CW-M02-HOST-LOGS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8005` | `CW-M02-CARRIED-FIBRE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10513` | `CW-M03-INVARIANT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10514` | `CW-M03-LIST-DECODER` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10515` | `CW-M03-JOINT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10516` | `CW-M03-MANDATE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8006` | `CW-M03-NONFINITE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8007` | `CW-M03-HOST-LOGS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8008` | `CW-M03-CHOICE-DECODER` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10517` | `CW-M04-GHZ` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10518` | `CW-M04-CYCLE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10519` | `CW-M04-SMOOTH-ARITH` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10520` | `CW-M04-SECTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8009` | `CW-M04-NONFINITE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8010` | `CW-M04-HOST-LOGS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8011` | `CW-M04-UNPORTED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10521` | `CW-M05-RESERVE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10522` | `CW-M05-COARSE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10523` | `CW-M05-ARCH` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10524` | `CW-M05-CARRIER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8012` | `CW-M05-PROSE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8013` | `CW-M05-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8014` | `CW-M05-UNPORTED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10525` | `CW-M06-WARRANT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10526` | `CW-M06-PROCESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10527` | `CW-M06-INQUIRY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10528` | `CW-M06-CORRECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10529` | `CW-M06-ASSERT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10530` | `CW-M06-EVAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8015` | `CW-M06-PROSE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8016` | `CW-M06-LOG` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8017` | `CW-M06-UNPORTED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10531` | `CW-M07-RESERVE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10532` | `CW-M07-DIAG` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10533` | `CW-M07-CARD` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10534` | `CW-M07-INDEX` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8018` | `CW-M07-PROSE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8019` | `CW-M07-LOG` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8020` | `CW-M07-ESSAY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

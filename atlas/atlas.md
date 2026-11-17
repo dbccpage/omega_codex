@@ -20,6 +20,34 @@ Three habits run through every chapter, and they are the point of the exercise.
 2. A minimum or a lower bound is stated with its task, its comparison class and its cost measure, as the node states it.
 3. Where the story needs a gloss that no node states, the text marks it as a reading.
 
+## Paper 000 finite memory bounds
+
+The relational-memory archive is recorded on a side branch. Checked statements are DER-10500 through DER-10508 in `CognitiveWarfare.Paper000Relational`, with host admission from OWE-01. OWE-8000 keeps an unreconstructed contextual-fraction comparison. OWE-8001 keeps trial and native logs as host observations. OWE-8002 keeps async and rewiring notes. The note is [der_10500_paper000_relational.md](../dag/derivations/cw_migration/der_10500_paper000_relational.md).
+
+## Paper 001 contextual prediction and self-certification
+
+The contextual-prediction archive is recorded on a side branch. Checked statements are DER-10509 through DER-10512 in `CognitiveWarfare.Paper001Contextual`, with host admission from OWE-01. OWE-8003 keeps real Lipschitz envelopes and real simplex certificates unreconstructed. OWE-8004 keeps trial logs, deposit tooling, and campaign prose as host observations. OWE-8005 keeps statistical readings of the fibre and query files, which remain at DER-117, TFQ-0626, DER-152, and DER-153. The note is [der_10509_paper001_contextual.md](../dag/derivations/cw_migration/der_10509_paper001_contextual.md).
+
+
+## Paper 002 institutions that can know
+
+The institutions archive is recorded on a side branch. Checked statements are DER-10513 through DER-10516 in `CognitiveWarfare.Paper002Institutions`, with host admission from OWE-01. The fixed-bit side bound stays at DER-209. OWE-8006 keeps variance and institutional hypotheses unformalized. OWE-8007 keeps deposit logs and package prose as host observations. OWE-8008 keeps the choice-bearing image decoder unported. The note is [der_10513_paper002_institutions.md](../dag/derivations/cw_migration/der_10513_paper002_institutions.md).
+
+## Paper 003 Bell extensions and research history
+
+The Bell archive is recorded on a side branch. Checked statements are DER-10517 through DER-10520 in `CognitiveWarfare.Paper003Bell`, with host admission from OWE-01. CHSH repair stays at DER-200. Contextual fraction, the five-setting table, and the three-setting chain stay at DER-201. The Mermin table optima stay at DER-164. The fibre minimum stays at DER-153. The 3-window obstruction stays at DER-52. OWE-8009 keeps operator bounds and continuum shadows unformalized. OWE-8010 keeps extraction logs and package scripts as host observations. OWE-8011 keeps choice-bearing source proofs unported. The note is [der_10517_paper003_bell.md](../dag/derivations/cw_migration/der_10517_paper003_bell.md).
+
+## Papers 004-008 institutional, warfare, observer, and first-contact drafts
+
+The papers 004 through 008 archives are recorded on a side branch. Checked statements are DER-10521 through DER-10524 in `CognitiveWarfare.Papers004to008`, with host admission from OWE-01. The fixed-bit side bound stays at DER-209. The fibre criterion stays at DER-117. The kernel join stays at DER-158. OWE-8012 keeps campaign, dating, and institutional prose unformalized. OWE-8013 keeps host logs and the remaining search tables as observations. OWE-8014 keeps the choice-bearing transport direction unported. The note is [der_10521_papers004to008.md](../dag/derivations/cw_migration/der_10521_papers004to008.md).
+
+## Papers 009-014 warrant, inquiry, correction, and evaluation drafts
+
+The papers 009 through 014 archives are recorded on a side branch. Checked statements are DER-10525 through DER-10530 in `CognitiveWarfare.Papers009to014`, with host admission from OWE-01. The fibre criterion stays at DER-117. The query budget stays at DER-152. The report-only acceptor floor stays at DER-153. The fixed-bit side bound stays at DER-209. The 3-window obstruction stays at DER-52. Accountability instances stay at DER-349 and OWE-121. OWE-8015 keeps repair prose and the pedagogy note unformalized. OWE-8016 keeps host logs as observations. OWE-8017 keeps the all-step linear bound and the exhaustive searches unported. The note is [der_10525_papers009to014.md](../dag/derivations/cw_migration/der_10525_papers009to014.md).
+
+## Research dossiers, curriculum, and archive indexes
+
+The curriculum, archive indexes, and research dossiers are recorded on a side branch. Checked statements are DER-10531 through DER-10534 in `CognitiveWarfare.ResearchDossiers`, with host admission from OWE-01. The fibre criterion stays at DER-117. The query budget stays at DER-152. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121. Relational checks stay at DER-154. Bell checks stay at DER-200. The coboundary obstruction stays at DER-52. OWE-8018 keeps curriculum prose unformalized. OWE-8019 keeps host logs as observations. OWE-8020 keeps narratives and measured rates unformalized. The note is [der_10531_research_dossiers.md](../dag/derivations/cw_migration/der_10531_research_dossiers.md).
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.

@@ -1,0 +1,63 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+  "source_sha256": "2365fc4bbca2bcd02dc24058966cddf12bf386b1c9798b7b00f9aa36856dd5b0",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 33,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "verify_append_left": [
+      "propext"
+    ],
+    "prefix_verifies": [
+      "propext"
+    ],
+    "ledger_verifies": [],
+    "truncation_invisible": [],
+    "pinned_tip_separates": [
+      "propext"
+    ],
+    "tamper_detected": [],
+    "internal_check_is_not_completeness": [
+      "propext"
+    ],
+    "invariant_verdict_blind": [],
+    "invariant_export_blind": [],
+    "noninvariant_first_token_separates": [],
+    "constant_hash_collides": [
+      "propext"
+    ],
+    "constant_hash_histories_differ": [],
+    "envelope_step_bound": [],
+    "envelope_one_closed": [],
+    "envelope_waiting_window": [],
+    "window_four_inside": [],
+    "window_five_outside": [],
+    "capacity_gap": [
+      "propext"
+    ],
+    "capacity_example": [
+      "propext"
+    ],
+    "report_stable_along_word": [],
+    "fibers_iff_words": [],
+    "intertwining_preserves": [],
+    "hidden_bit_is_next_report": [],
+    "swap_not_descends": [],
+    "same_report_differs_after_swap": [],
+    "self_proposer_refused": [],
+    "self_evaluator_refused": [],
+    "prose_refused": [],
+    "missing_root_refused": [],
+    "delegated_nats_pass": [],
+    "root_equals_proposer_refused": [],
+    "pass_leaves_action_unmarked": [],
+    "chain_refuses_false": []
+  }
+}

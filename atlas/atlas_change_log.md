@@ -1,5 +1,45 @@
 # Atlas change log
 
+## Research dossiers, curriculum, and archive indexes
+
+[DER-10531](atlas_claim_ledger.md#der-10531) through [DER-10534](atlas_claim_ledger.md#der-10534), with [OWE-8018](atlas_claim_ledger.md#owe-8018), [OWE-8019](atlas_claim_ledger.md#owe-8019), and [OWE-8020](atlas_claim_ledger.md#owe-8020). [Derivation](../dag/derivations/cw_migration/der_10531_research_dossiers.md).
+
+Added the reserve split, the diagnostic codes, the tap-card fixed point, and the archive-index numerals. Curriculum prose, host logs, and measured rates stay owed. The fibre criterion remains at DER-117.
+## Papers 009-014 warrant, inquiry, correction, and evaluation drafts
+
+[DER-10525](atlas_claim_ledger.md#der-10525) through [DER-10530](atlas_claim_ledger.md#der-10530), with [OWE-8015](atlas_claim_ledger.md#owe-8015), [OWE-8016](atlas_claim_ledger.md#owe-8016), and [OWE-8017](atlas_claim_ledger.md#owe-8017). [Derivation](../dag/derivations/cw_migration/der_10525_papers009to014.md).
+
+Added the split-fibre checks, the process classes, the inquiry fixtures, the correction classes, the mask control, and the evaluation gates. Repair prose, host logs, and the all-step linear bound stay owed. The fibre criterion remains at DER-117.
+
+## Papers 004-008 institutional, warfare, observer, and first-contact drafts
+
+[DER-10521](atlas_claim_ledger.md#der-10521) through [DER-10524](atlas_claim_ledger.md#der-10524), with [OWE-8012](atlas_claim_ledger.md#owe-8012), [OWE-8013](atlas_claim_ledger.md#owe-8013), and [OWE-8014](atlas_claim_ledger.md#owe-8014). [Derivation](../dag/derivations/cw_migration/der_10521_papers004to008.md).
+
+Added the integer sum split, two coarse-rule collisions, the eight-graph counts, and the carrier fixtures. Campaign prose, host logs, and the choice-bearing transport direction stay owed. The kernel join remains at DER-158.
+
+## Paper 003 Bell extensions and research history
+
+[DER-10517](atlas_claim_ledger.md#der-10517) through [DER-10520](atlas_claim_ledger.md#der-10520), with [OWE-8009](atlas_claim_ledger.md#owe-8009), [OWE-8010](atlas_claim_ledger.md#owe-8010), and [OWE-8011](atlas_claim_ledger.md#owe-8011). [Derivation](../dag/derivations/cw_migration/der_10517_paper003_bell.md).
+
+Added the Bool product cancellation, the cycle disagreement counts, the cleared ratio arithmetic, and the constant-report section obstruction. Operator bounds, host logs, and choice-bearing source proofs stay owed. CHSH repair remains at DER-200.
+
+## Paper 002 institutions that can know
+
+[DER-10513](atlas_claim_ledger.md#der-10513) through [DER-10516](atlas_claim_ledger.md#der-10516), with [OWE-8006](atlas_claim_ledger.md#owe-8006), [OWE-8007](atlas_claim_ledger.md#owe-8007), and [OWE-8008](atlas_claim_ledger.md#owe-8008). [Derivation](../dag/derivations/cw_migration/der_10513_paper002_institutions.md).
+
+Added the relative separation check, the Nat-pair decoder, the joint chain, and the mandate and access-cut fixtures. Variance, host logs, and the choice-bearing image decoder stay owed. The fixed-bit side bound remains at DER-209.
+
+## Paper 001 contextual prediction and self-certification
+
+[DER-10509](atlas_claim_ledger.md#der-10509) through [DER-10512](atlas_claim_ledger.md#der-10512), with [OWE-8003](atlas_claim_ledger.md#owe-8003), [OWE-8004](atlas_claim_ledger.md#owe-8004), and [OWE-8005](atlas_claim_ledger.md#owe-8005). [Derivation](../dag/derivations/cw_migration/der_10509_paper001_contextual.md).
+
+Added the digest-chain prefix, the Nat envelope and capacity gap, the word-stable report and swap step, and the Nat role gate. Real analysis, host logs, and non-finite readings stay owed.
+## Paper 000 finite memory bounds
+
+[DER-10500](atlas_claim_ledger.md#der-10500) through [DER-10508](atlas_claim_ledger.md#der-10508), with [OWE-8000](atlas_claim_ledger.md#owe-8000), [OWE-8001](atlas_claim_ledger.md#owe-8001), and [OWE-8002](atlas_claim_ledger.md#owe-8002). [Derivation](../dag/derivations/cw_migration/der_10500_paper000_relational.md).
+
+Added the finite prefix bound, the total-descent negation, checked Bool-pair archive, run-word commutation, pair swap, gated run, four-state action classes, the 127-word count, and the 17-step orbit census. Three archive comparisons stay owed.
+
 ## Cheap phases: which booked phases simulate cheaply
 
 [DER-9820 to DER-9824](atlas_claim_ledger.md#der-9820) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md).

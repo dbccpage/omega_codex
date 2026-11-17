@@ -5126,6 +5126,62 @@
         "WitnessedDifference.QuadraticPathSum"
       ],
       "receipt": "dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json"
+    },
+    {
+      "module": "CognitiveWarfare.Paper000Relational",
+      "standalone": true,
+      "namespace": "Paper000Relational.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/paper000_relational_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Paper001Contextual",
+      "standalone": true,
+      "namespace": "Paper001Contextual.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/paper001_contextual_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Paper002Institutions",
+      "standalone": true,
+      "namespace": "Paper002Institutions.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/paper002_institutions_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Paper003Bell",
+      "standalone": true,
+      "namespace": "Paper003Bell.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/paper003_bell_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Papers004to008",
+      "standalone": true,
+      "namespace": "Papers004to008.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/papers004to008_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Papers009to014",
+      "standalone": true,
+      "namespace": "Papers009to014.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/papers009to014_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.ResearchDossiers",
+      "standalone": true,
+      "namespace": "ResearchDossiers.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/research_dossiers_verification.json"
     }
   ]
 }

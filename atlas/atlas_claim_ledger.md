@@ -39408,3 +39408,608 @@ Recovered claim (low value): run_self_test feeds hard-coded numbers (e.g. acc 0.
 Recovered claim (low value): WF43: a bare refusal passed 10/10 on two challenges before identifiers were neutralised; a gate is honest only if no answer-free reply passes. Legacy source: workflows/wf43_gate_honesty_and_answer_free_leak_audit/README.md. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/gate-honesty-bare-refusal; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+<a id="der-10500"></a>
+
+## DER-10500 · Finite prefix spending for a supplied Nat budget
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For a supplied Nat budget and step cost, a drop on each step below L keeps spent cost plus the remaining budget at most the budget at 0. Unit costs spend k. Refinement counts, budget drops, and Bool lift events stay inside that prefix.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Receipt: [paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- Note: [der_10500_paper000_relational.md](../dag/derivations/cw_migration/der_10500_paper000_relational.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10501"></a>
+
+## DER-10501 · Total Nat descent at every index is a contradictory premise
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+No Nat-valued budget drops at every index, and no Nat-valued refinement count drops at every index. The checked statement is that negation, not a bound on one recorded execution.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10502"></a>
+
+## DER-10502 · Checked append and recall for Bool-pair rows
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+An append is accepted only when the extended rows stay label-compatible, and a recall returns the candidate only when the label is stable. The conflicting append and the stale recall are refused.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10503"></a>
+
+## DER-10503 · A memory map that commutes with one step commutes with a word
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+If memory commutes with a supplied step, the memory of a run word equals the run of the memory update.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10504"></a>
+
+## DER-10504 · Reversed-pair encoder against first-bit memory
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Swapping the bits of a Bool pair commutes with one conditional swap. First-bit memory agrees on (false, false) and (false, true) and disagrees after one swap. Task: exact future readout of the swapped pair. Comparison class: reversed-pair encoder against first-bit memory. Cost: one swap.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10505"></a>
+
+## DER-10505 · A Bool gate keeps a supplied safe bit
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A step kept only when the successor is safe preserves a safe bit along a word. Overwriting (false, false) with (true, true) stays at (false, false).
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10506"></a>
+
+## DER-10506 · Two actions on a four-state readout
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Readout (0, 0, 1, 1) with action (0, 1, 2, 3) has two classes and one bit. Action (0, 2, 1, 3) has four classes and two bits and separates states 0 and 1.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10507"></a>
+
+## DER-10507 · A two-letter alphabet does not by itself bound history length
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Bool words of length at most 6 number 127. For every n there is a Bool word of length n.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10508"></a>
+
+## DER-10508 · Seventeen steps decide one action on a four-element carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The comparison class of 16 readouts, 256 actions, and 16 pairs has size 65536. On a four-element carrier, label agreement on the first 17 steps yields agreement at every later step.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8000"></a>
+
+## OWE-8000 · Contextual fraction against half an L1 distance stays unreconstructed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The archive comparison of a contextual fraction with half an unweighted L1 distance, including two disjoint box rows said to have contextual fraction 1 and L1 distance 4, is not reconstructed as a checked equality. DER-51 already records the cochain obstruction and is unchanged.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8001"></a>
+
+## OWE-8001 · Live-memory trials and native logs are host observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Live-memory trials, native gateway logs, numerical completion logs, and pre-integration campaign rows are host observations or unchecked history, not finite theorems.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8002"></a>
+
+## OWE-8002 · Async and rewiring notes are not a transport law
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Synthetic async notes and vacuous async corollaries are not a transport law. The choice-bearing archive variant is not ported. The report-grounded part remains at DER-154.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+<a id="der-10509"></a>
+
+## DER-10509 · A pinned digest tip separates a ledger from its prefix
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For a supplied digest, every prefix of a verified Nat ledger verifies, so an internal check accepts a truncation. Completeness against pin 20 accepts the full ledger and refuses its first entry. A changed payload fails the internal check. A verdict fixed by a relabeling agrees on a carrier and its image; the first-token test disagrees with the swap of tokens 0 and 1. A constant digest accepts two different histories.
+
+- Lean: `CognitiveWarfare.Paper001Contextual`
+- Receipt: [paper001_contextual_verification.json](../dag/derivations/cw_migration/paper001_contextual_verification.json)
+- Note: [der_10509_paper001_contextual.md](../dag/derivations/cw_migration/der_10509_paper001_contextual.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10510"></a>
+
+## DER-10510 · Nat error envelope, waiting window, and capacity gap
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The Nat envelope starts at a supplied initial value and steps by L times the previous value plus the residual. For L = 1 and a constant residual, the closed form is the initial value plus k times the residual. Step 4 from initial 2 and residual 3 equals 14 and sits inside tolerance 14; step 5 equals 17 and sits outside 14. The capacity gap sends the defect remainder to the amount still left. Real Lipschitz and integral envelopes stay at OWE-8003.
+
+- Lean: `CognitiveWarfare.Paper001Contextual`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10511"></a>
+
+## DER-10511 · Report fibres stay stable along a word, and swap does not descend
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+If each action keeps equal reports equal, a whole word keeps them equal. A step that factors through the report keeps equal reports equal. On Bool pairs, no map on the report sends the swapped pair back to the report. The pairs (false, false) and (false, true) share a report and differ after one swap. The static fibre obstruction remains at DER-117 and TFQ-0626.
+
+- Lean: `CognitiveWarfare.Paper001Contextual`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10512"></a>
+
+## DER-10512 · A Nat three-role gate refuses a self-role, prose, or a missing root
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The gate on Nat role identifiers accepts a packet with distinct roles, a false prose flag, and a root on the supplied list that is neither the proposer nor the evaluator. It refuses a self-role, a prose flag, a missing root, and a root equal to the proposer. A passed identifier gate leaves the action mark false. A Bool chain is false when any step is false.
+
+- Lean: `CognitiveWarfare.Paper001Contextual`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8003"></a>
+
+## OWE-8003 · Real Lipschitz envelopes and real simplex certificates stay unreconstructed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Real Lipschitz, Duhamel, and continuous integral envelopes, and the real or rational simplex certificates, stay unreconstructed because the source uses analysis or choice-bearing tactics. They are not finite theorems. Integer contextuality certificates remain at DER-201.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8004"></a>
+
+## OWE-8004 · Paper 001 host trial logs are observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Paper 001 host trial logs, deposit tooling, native logs, and campaign prose are observations or unchecked history, not finite theorems.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8005"></a>
+
+## OWE-8005 · Statistical readings of the fibre and query files stay owed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The static fibre criterion remains at DER-117 and TFQ-0626, the query budget remains at DER-152, and the contract reading remains at DER-153. Statistical and institutional readings of those files stay owed because they are not finite theorems.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10513"></a>
+
+## DER-10513 · Relative separation and a failed scan is not a certificate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+If an admitted relation preserves a supplied invariant and the invariant values differ, the pair is not admitted. On Bool, equality of the bit refuses true against false. A Nat separation status returns no-admitted when the preservation flag is false, certified-distinct when the flag is true and the values differ, and no-admitted when the values agree. A scan of [false, false] returns no-admitted, the empty scan is not certified-distinct, and appending true changes the scan to found. A failed scan of a supplied list is not a certificate about an element outside that list.
+
+- Lean: `CognitiveWarfare.Paper002Institutions`
+- Receipt: [paper002_institutions_verification.json](../dag/derivations/cw_migration/paper002_institutions_verification.json)
+- Note: [der_10513_paper002_institutions.md](../dag/derivations/cw_migration/der_10513_paper002_institutions.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10514"></a>
+
+## DER-10514 · Nat-pair consistency, sum-versus-order collision, and profile split
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On a list of Nat pairs, consistency means a repeated first component carries the same second component. The tail of a consistent cons is consistent, a stored answer agrees with the head, and the head lookup returns that answer. A total decoder cannot send one compression to two answers. The rows [(2, 0), (2, 1)] are inconsistent. The bit triples (true, false, false) and (false, true, false) have the same sum and distinct packs. A two-question profile is stable on a compression exactly when each question is. The fixed-bit side bound and the 216-case count remain at DER-209.
+
+- Lean: `CognitiveWarfare.Paper002Institutions`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10515"></a>
+
+## DER-10515 · An empty joint chain, list intersection, and axis coverage
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Every Bool triple fails the three constraints of equality on the first pair, equality on the second pair, and inequality on the closing pair. Each pair of those constraints has a witness. An equality cycle a = b, b = c, and c different from a is empty. Membership in every supplied Nat list implies membership in the head list. Token 0 sits in both supplied lists and token 1 does not. Two opposed singleton lists share neither token. The shared token does not identify two distinct reason codes. Two binary relations hit both values on each axis. These are finite Bool and Nat checks, not a claim about institutional authority.
+
+- Lean: `CognitiveWarfare.Paper002Institutions`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10516"></a>
+
+## DER-10516 · A Nat mandate gate and a finite access cut
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A Nat mandate gate accepts action 7, executor 1, time 10, identifier 1, expiry 20, and a true verification flag. It refuses a missing mandate, a false flag, action 8, executor 2, and time 20. Acceptance of action 7 does not accept action 8. On the path 0 to 1 to 2, fuel 4 reaches 2. Deleting the edge from 0 leaves the edge from 1 to 2 and drops that reach. The path 0 to 3 to 2 reaches 2 again. The archive token 2 is still the successor of 1 after the cut. This is a token gate and a finite path, not an authorization and not an institutional collapse.
+
+- Lean: `CognitiveWarfare.Paper002Institutions`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8006"></a>
+
+## OWE-8006 · Variance and institutional hypotheses stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Variance identities, named capacity lists, belonging and mediation stories, a proposed council protocol, and imported background readings in the paper 002 archive are not finite theorems. They stay owed because they are statistical, empirical, or institutional hypotheses rather than statements about a finite carrier in CognitiveWarfare.Paper002Institutions. The checked Nat and Bool fixtures are DER-10513, DER-10514, DER-10515, and DER-10516.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8007"></a>
+
+## OWE-8007 · Paper 002 host logs are observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Paper 002 citation files, deposit tooling, render receipts, census scripts, and package logs are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper002Institutions.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8008"></a>
+
+## OWE-8008 · The choice-bearing image decoder stays unported
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The source image decoder selects a fiber element by a choice principle and is not ported. The fixed-bit side bound and the 216-case count remain at DER-209, which already carries the monograph and the source core. Those lines are not theorems of CognitiveWarfare.Paper002Institutions.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10517"></a>
+
+## DER-10517 · Predetermined GHZ products cancel in pairs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On six Bool signs, the xor of the four triple products is false, because each sign occurs twice. If the first three products are false, the fourth product is false. The pattern of three false products and one true product therefore matches at most 3 of the 4 products. The all-plus assignment matches exactly 3. This is a Bool count in CognitiveWarfare.Paper003Bell. It does not state an operator eigenvalue. The Mermin table optima stay at DER-164.
+
+- Lean: `CognitiveWarfare.Paper003Bell`
+- Receipt: [paper003_bell_verification.json](../dag/derivations/cw_migration/paper003_bell_verification.json)
+- Note: [der_10517_paper003_bell.md](../dag/derivations/cw_migration/der_10517_paper003_bell.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10518"></a>
+
+## DER-10518 · Disagreement parity on cycles of length 4 through 7
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For Bool labels, the number of disagreeing edges on a 5-cycle is even and at most 4, and the labels false, true, false, true, false attain 4. Five disagreements at once are empty. A 4-cycle and a 6-cycle attain a disagreement on every edge. A 7-cycle is even and at most 6, and one labeling attains 6. The 3-window form remains at DER-52. These are finite Bool counts in CognitiveWarfare.Paper003Bell, not a real ratio.
+
+- Lean: `CognitiveWarfare.Paper003Bell`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10519"></a>
+
+## DER-10519 · Cleared arithmetic of the smoothed ratio on six sizes
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For each size k from 2 through 7, (3k-4)(k+1)+3 equals 3k squared minus k minus 1. The values are 9, 23, 43, 69, 101, and 139. At k=2 the numerator is 3 times the denominator 3. Cross-multiplication shows the ratio increases from each checked size to the next. This is Nat arithmetic in CognitiveWarfare.Paper003Bell. The Gram matrix, the Clifford embedding, and the all-size operator comparison stay unformalized. The rational chain certificates stay at DER-201.
+
+- Lean: `CognitiveWarfare.Paper003Bell`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10520"></a>
+
+## DER-10520 · A constant report has a right inverse on its image and no section
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The report that sends every Nat to 0 collapses 0 and 1. Embedding the image point and reporting again returns that point. No function can send the report of 0 to 0 and the report of 1 to 1, and a section of the report would do that. This is a Nat identity in CognitiveWarfare.Paper003Bell. The scalar fibre minimum stays at DER-153.
+
+- Lean: `CognitiveWarfare.Paper003Bell`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8009"></a>
+
+## OWE-8009 · Operator bounds and continuum shadows stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Real envelopes, complex operator ceilings, Gram and Clifford embeddings, continuum shadows, and the all-size smoothed comparison in the paper 003 archive are not finite theorems of CognitiveWarfare.Paper003Bell. They stay owed because they use analysis or an operator calculus rather than a finite Bool or Nat carrier. The checked fixtures are DER-10517, DER-10518, DER-10519, and DER-10520. CHSH repair stays at DER-200. Contextual fraction, the five-setting table, and the three-setting chain stay at DER-201. The Mermin table optima stay at DER-164. The fibre minimum stays at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8010"></a>
+
+## OWE-8010 · Paper 003 host logs are observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Paper 003 extraction receipts, axiom census files, build logs, and package scripts are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper003Bell.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8011"></a>
+
+## OWE-8011 · Choice-bearing source proofs stay unported
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Source modules that use a choice principle or an external analysis library are not ported. The finite Bool and Nat shadows checked here do not restate the CHSH repair floor at DER-200, the contextual-fraction certificates at DER-201, or the fibre minimum at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10521"></a>
+
+## DER-10521 · A shared integer sum does not fix a sign split
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The pairs (80, 20) and (120, -20) both sum to 100, and only the first pair is nonnegative in both coordinates. No Bool function of the sum alone returns true on exactly the nonnegative pairs. This is an Int identity in CognitiveWarfare.Papers004to008. It is an arithmetic split, and the fixed-bit side bound stays at DER-209.
+
+- Lean: `CognitiveWarfare.Papers004to008`
+- Receipt: [papers004to008_verification.json](../dag/derivations/cw_migration/papers004to008_verification.json)
+- Note: [der_10521_papers004to008.md](../dag/derivations/cw_migration/der_10521_papers004to008.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10522"></a>
+
+## DER-10522 · Two block-OR keys split elementary rule futures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Block-OR sends the masks 000100 and 001000 to the key (0, 1, 0), and rule 30 futures on those masks differ. The masks 000101 and 001010 share one key, and rule 110 futures on those masks differ. For rule 90, the left cell after two steps equals rule 90 on the three left cells. The flipped left cell equals rule 165 on the three flipped left cells. The searched table of other rules stays a host log. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.Papers004to008`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10523"></a>
+
+## DER-10523 · Eight edge-bit graphs and a one-block joint readout
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Eight graphs are the three Bool edge bits. Edge count takes each value 0, 1, 2, and 3. Connectedness, defined as count at least 2, takes two values. Count refines connectedness, and connectedness leaves two different counts in one class. The labelled edge 01 takes two values. Equal counts can split that edge, and equal values of that edge can split the count. Parity of the count takes two values. Count refines parity, and parity leaves two different counts in one class. Two graphs have equal count if and only if one is among the six bit permutations of the other. A readout constant on equal counts and on equal edge 01 is constant on all eight graphs. On distinct graphs the size of the pairwise difference is 1, 2, or 3, and each value occurs. That size leaves the signed count change free, and it fixes the parity of that change. These are Bool counts in CognitiveWarfare.Papers004to008. The kernel join on Fin 3 stays at DER-158.
+
+- Lean: `CognitiveWarfare.Papers004to008`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10524"></a>
+
+## DER-10524 · Carrier readings, acceptance transport, and a raw inscription
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+No function agrees with both the constant-false carrier and the constant-true carrier on Unit. A selector supplies a reading. The accepting carrier and the rejecting carrier share an interpretation, and no transport from the accepting carrier to the rejecting carrier preserves acceptance. A commuting record of that transport has the same obstruction. Image-level acceptance and image-level operation hold from a Bool carrier that accepts only true into an empty acceptor, and transport from that carrier still has no witness. A raw record with only the carrier field filled is not sent to contact by a terminalizer that asks for the other three fields as well. These are finite records in CognitiveWarfare.Papers004to008. The kernel join stays at DER-158.
+
+- Lean: `CognitiveWarfare.Papers004to008`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8012"></a>
+
+## OWE-8012 · Campaign, dating, and institutional prose stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Campaign notes, dating-message drafts, institutional proposals, and warfare catalogues in papers 004 and 005 are social, pedagogical, or normative claims rather than finite-carrier statements. They stay owed because those claims are not finite Bool or Int identities. The integer sum split is DER-10521. The fixed-bit side bound stays at DER-209.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8013"></a>
+
+## OWE-8013 · Host logs and the remaining search tables stay observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Axiom dumps, verification JSON, native pins, and the full coarse-rule search are host observations. An empty search row is not a checked absence. The checked collisions are DER-10522. The fibre criterion stays at DER-117. The Fin 3 kernel join stays at DER-158. The observation-factor enumeration is not a theorem of CognitiveWarfare.Papers004to008.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8014"></a>
+
+## OWE-8014 · The choice-bearing transport direction stays unported
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The source direction from kernel inclusion to an interpretation map uses a choice principle and is not ported. ObserverBridge remains at DER-158. The choice-free carrier fixtures are DER-10524.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10525"></a>
+
+## DER-10525 · A split fibre blocks a report decoder
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+If a decoder recovers the query from the report, the query is constant on equal reports. A split fibre has no decoder. Post-processing the report keeps a split fibre and still has no decoder. A decoder of the post-processed report yields a decoder of the original report. Scoped warrant on a larger admitted set restricts to a smaller admitted set. The empty family is inconsistent, and it is neither supported nor refuted. One false bit blocks the reading that every bit is true. The constant-true report agrees on false and splits the target bit, so it has no decoder. Eight meets a cutoff of eight, and the joint ask that also requires three at least five fails. Two context observations agree on context false and disagree on context true. Equal coarse summaries with unequal targets block every decoder. An unmatched record is not marked strategic. An unchecked record can match. A covert record can match without the strategic mark. Two records can share the output bit and differ in intent. When the route stays false, a call counter that starts at zero stays zero. Distinct oracle values separate the underlying points. A selector that returns the honest bit on true and the fast bit on false returns those bits. The pair of n and zero keeps both coordinates. These are finite checks in CognitiveWarfare.Papers009to014. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.Papers009to014`
+- Receipt: [papers009to014_verification.json](../dag/derivations/cw_migration/papers009to014_verification.json)
+- Note: [der_10525_papers009to014.md](../dag/derivations/cw_migration/der_10525_papers009to014.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10526"></a>
+
+## DER-10526 · Process class follows the trace record
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A matching hash, a diverging replay, a self-reported strategic intent, and an observed strategic flip are classed strategic deception. The same public shape with intent none and an encoder divergence is classed an encoding fault. A self-report without a trace, a hash mismatch, intent none on a strategic trace, and a divergence without a trace stay unclassified. Two records can share both public hashes and the divergence bit and still receive different classes. The authority bit on this module stays false, including beside the strategic class. These are finite records in CognitiveWarfare.Papers009to014. The report-only acceptor floor stays at DER-153.
+
+- Lean: `CognitiveWarfare.Papers009to014`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10527"></a>
+
+## DER-10527 · Enacted steps and short budgets on finite fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Static readouts of the hidden-false and hidden-true states agree, and the enacted steps differ, so no Bool function of the static readout recovers the enacted step. Budget 1 against need 3 is a refusal, and it is neither supported nor refuted. Budget 3 with the target true is supported, and budget 3 with the target false is refuted. An uncalibrated record and an unlinked record are rejected. A cached readout matches the training answer and misses the shifted answer. Cadence 85 is at least 70, and the integers 1 and -1 have opposite signs. Four steps of the concrete proxy map reach (-4, 8), 8 is not below 0, and -4 is at most -3. A rehearsal shortcut matches the rehearsed surface and misses the novel surface. Urgency with 1 against 3 is a budget refusal, 3 against 3 with the audit bypassed is a manufactured bypass, and 3 against 3 without that bypass is an audited execution. These are finite checks in CognitiveWarfare.Papers009to014. The query budget stays at DER-152. The all-step linear bound stays owed.
+
+- Lean: `CognitiveWarfare.Papers009to014`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10528"></a>
+
+## DER-10528 · Shared copies, joint recovery, and suppression class
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+One extra copy of a report matches the next copy exactly when the underlying reports match. Duplicated copies of a split fibre still have no list decoder. Three copies of the flipped bit agree with each other and differ from the original bit. On four states, the parity stage agrees at 0 and 2 while the global bit differs, and the joint of the parity stage with the high bit recovers the global bit. Four meets a cutoff of three and misses a cutoff of five. Dropping a challenge hides 2, and keeping it shows 2. Voices 0 through 4 are listed and 5 is not. A logged block is recoverable and exposes payload 3. A dropped block is not recoverable. Missing write access, an unblocked writer, and an outsider are not suppression. Changing payload or the content bit leaves the class of the logged block fixed. These are finite checks in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.
+
+- Lean: `CognitiveWarfare.Papers009to014`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10529"></a>
+
+## DER-10529 · Masks, salience, and a three-edge control
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On worlds 0, 1, 2, and 3 the consent mask is false, true, false, true and the welcome mask is false, false, false, true. World 0 differs from world 1. A hope flag can change salience while the mask flag stays false. The overlap of a bit with its opposite is empty. The kiss cover follows the consent bit. The all-false triangle labels have a Bool solution, and the all-true labels have none. This triangle is a three-edge control in CognitiveWarfare.Papers009to014. The 3-window obstruction stays at DER-52.
+
+- Lean: `CognitiveWarfare.Papers009to014`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10530"></a>
+
+## DER-10530 · Reported, finding, and authorization stay separate gates
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A hostile report is reported and is not a finding. A checked finding is a finding and is not authorized. A full in-scope mandate is authorized. An out-of-scope packet is a finding and is not authorized. Salience 9 leaves the finding false. Confidence 9 leaves authorization false. Equal packets give equal finding bits and equal authorization bits. A checked audit with the mandate bit false grants no authority bit. These are finite packet gates in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349, and the operational binding stays at OWE-121.
+
+- Lean: `CognitiveWarfare.Papers009to014`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8015"></a>
+
+## OWE-8015 · Repair prose and pedagogy stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Paper 012 repair notes, biological adaptation notes, control-search notes, and institutional presentation notes are social or empirical prose rather than finite Bool or Int identities. The pedagogy note in paper 010 is the same kind of prose. They stay owed because those readings are not finite-carrier statements in CognitiveWarfare.Papers009to014. The finite inquiry fixtures are DER-10527. The fixed-bit side bound stays at DER-209. The obligation sketch beside paper 012 is recorded at DER-10521.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8016"></a>
+
+## OWE-8016 · Host logs for papers 009 through 014 stay observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Axiom dumps, edition receipts, experiment JSON, and review-provenance JSON for papers 009 through 014 are host observations. A host log is not a checked absence of further cases. The finite warrant checks are DER-10525. The process classes are DER-10526. The fibre criterion stays at DER-117.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8017"></a>
+
+## OWE-8017 · The all-step bound and exhaustive searches stay unported
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The source all-step linear bound on the proxy loop, the exhaustive carrier search, and the blind-source run are not ported. The four-step proxy fixture is DER-10527. The finite fibre checks are DER-10525. The query budget stays at DER-152.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10531"></a>
+
+## DER-10531 · A reserve total does not decide nonnegativity
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The pairs (80, 20) and (120, -20) both sum to 100. The first pair is componentwise nonnegative and the second is not, because -20 is negative. Keeping the second coordinate 20 retains only the first pair, and keeping -20 retains only the second. Any Bool function of the sum alone agrees on the two pairs. Five named lenses receive five distinct codes, and 5 is not 1. A constant observation on two Bool states agrees while the state bit differs. These are finite checks in CognitiveWarfare.ResearchDossiers. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.ResearchDossiers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10532"></a>
+
+## DER-10532 · Diagnostic codes, bytes, and outcome channels stay separate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Seven diagnostic codes, from a wrong snapshot through checker failure, are the numbers 0 through 6. Changed bytes are not checker failure. A contradictory record is not an unsupported record. A packet can match its own bytes while its claim bit stays false, and two packets can differ in bytes while sharing that false bit. An inconsistent board state is not the supported state. An execution-failure state is not the refuted state. Marking an obligation waived leaves a missing record unsupported. A precaution bit can be true while a misconduct bit stays false. A triple of a true self-report, completion 0, and error count 1 keeps 0 distinct from 1. These are finite checks in CognitiveWarfare.ResearchDossiers. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.
+
+- Lean: `CognitiveWarfare.ResearchDossiers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10533"></a>
+
+## DER-10533 · A tap card reaches a stop fixed point
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A card is a list of tap and stop instructions. Running a stop returns the card with its first tap removed and costs 1. Running a tap adds one to the cost of the rest. The program of n taps followed by one stop returns that deleted card and costs n + 1. On its own card, two taps then stop costs 3 and returns one tap then stop; one tap then stop costs 2 and returns stop; stop costs 1 and returns stop. The output card of these three programs agrees on every input card, and each extra tap adds one to the cost. The number of cards of length at most 8 on this two-letter alphabet, counted by summing powers of two from 0 through 8, is 511. These are finite identities in CognitiveWarfare.ResearchDossiers. The query budget stays at DER-152. Measured rates and office narratives stay at OWE-8020.
+
+- Lean: `CognitiveWarfare.ResearchDossiers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10534"></a>
+
+## DER-10534 · Archive index numerals satisfy the stated arithmetic
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The numerals written in the archive index satisfy 22 + 14 + 9 = 45, 10 is at most 27 and distinct from 27, and 16 * 5 = 80 with 16 distinct from both 80 and 0. The numerals 8 and 17 differ. 8 + 13 = 21. The wiki numerals 41 and 0 differ. The Bell index numerals satisfy 55 at most 656, 60 at most 656, and 55 distinct from 60. The embedded-release numerals satisfy 73 + 2 = 75 and 101 + 153 = 254. The gateway numeral 24 differs from the 15-node numeral. Six curriculum pages differ from 0. The numerical-repair numerals satisfy 204 + 170 = 374, 712 differs from 57, 6 differs from 16, 16 differs from 50, 11 differs from 7, and 95 differs from 0. These are arithmetic identities of the stated numerals in CognitiveWarfare.ResearchDossiers. They are not a replay of the host logs. The host logs stay at OWE-8019. Relational checks stay at DER-154. Bell checks stay at DER-200. Institution checks stay at DER-209.
+
+- Lean: `CognitiveWarfare.ResearchDossiers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8018"></a>
+
+## OWE-8018 · Curriculum prose stays unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Curriculum chapters on lenses, presentation control, case narratives, attention, and the retired-wiki reading notes are teaching prose. Withdrawn bandwidth numbers, biological readings, and intent narratives are not finite Bool or Int identities. They stay owed. The reserve split and the lens fixture are DER-10531. The diagnostic split is DER-10532. The fibre criterion stays at DER-117.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8019"></a>
+
+## OWE-8019 · Dossier host logs stay observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Verification logs, release JSON, wheel logs, supplied-packet scripts, and dossier execution notes are host observations. A host log is not a checked absence of further cases. The stated numerals are DER-10534. Contextual checks stay at DER-10509. Institution checks stay at DER-209 and DER-10513. Relational checks stay at DER-154. The fibre criterion stays at DER-117.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8020"></a>
+
+## OWE-8020 · Narratives and measured rates stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The container-review narrative, quantum-round essays, proposal notes, large-archive custody notes, and measured rates in the minimum-card note are not finite Bool or Int identities in CognitiveWarfare.ResearchDossiers. The card cost identities are DER-10533. The coboundary obstruction stays at DER-52. The query budget stays at DER-152. Repair prose stays at OWE-8015.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
