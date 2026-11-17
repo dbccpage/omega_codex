@@ -1954,6 +1954,18 @@
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_pointed_initiality_verification.json"
     },
     {
+      "module": "WitnessedDifference.UnorderedPointing",
+      "namespace": "WitnessedDifference.UnorderedPointing.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.PointedInitiality"
+      ],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json"
+    },
+    {
       "module": "WitnessedDifference.NineReadings",
       "namespace": "WitnessedDifference.NineReadings.",
       "allowed_axioms": [

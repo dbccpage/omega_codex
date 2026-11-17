@@ -11702,13 +11702,24 @@ Recovered claim (high value): Discrete path interpolation: any multi-hole separa
 - Belongs next to: [DER-06](#der-06)
 - Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md)
 
+<a id="der-704"></a>
+
+## DER-704 · Unordered pointings: no initial object in a class that contains s2, and d2 initial among one-way targets
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In lean4/WitnessedDifference/UnorderedPointing.lean (section E of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). A morphism that keeps the pointing only as an unordered pair (UHom) may swap the two designated points. (1) In any class of pointed witnessed relations that contains the symmetric two-point object s2 of DER-102, no object is initial for these morphisms: the Bool swap of an unordered map into s2 is a second unordered map (no_initial_unordered). (2) When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). (3) Among targets whose designated edge has no reverse, d2 of DER-102 is initial for unordered morphisms (d2_initial_unordered_oneway). On the carrier Bool the identity and the swap are two distinct unordered endomorphisms of s2 (s2_id_ne_swap), and no unordered endomorphism of d2 is the swap (d2_swap_not_uhom). Equality of unordered morphisms is equality of their functions (uhom_ext). The Bool negation differs from its input (not_ne_self). Admissions: S0_lean_core_host, and the objects d2 and s2 of DER-102. Not claimed: a tenth reading of the one-way property in the matrix of DER-103; a derivation of two-ness; the price of producing the two ends of a symmetric single-edge relation as data (OWE-202); any minimum (no comparison class and no cost measure is fixed under which an unordered pointing is least). This node discharges OWE-3010, OWE-3011 and OWE-3200.
+
+- Discharges: [OWE-3010](#owe-3010), [OWE-3011](#owe-3011), [OWE-3200](#owe-3200)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01)); objects `d2` and `s2` of [DER-102](#der-102)
+- Derivation: [dag/derivations/01_pregenesis/der_704_unordered_pointing.md](../dag/derivations/01_pregenesis/der_704_unordered_pointing.md)
 <a id="owe-3010"></a>
 
 ## OWE-3010 · no_initial_unordered: with unordered pointings, no class containing s2 has an initial object.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (high value): no_initial_unordered: with unordered pointings, no class containing s2 has an initial object. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N15. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:no_initial_unordered) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-704. With unordered pointings, no class containing s2 has an initial object (no_initial_unordered). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N15.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-335](#der-335)
@@ -11718,9 +11729,9 @@ Recovered claim (high value): no_initial_unordered: with unordered pointings, no
 
 ## OWE-3011 · d2_initial_unordered_oneway: d2 is initial among unordered one-way structures.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (high value): d2_initial_unordered_oneway: d2 is initial among unordered one-way structures. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N17. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:d2_initial_unordered_oneway) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-704. Among unordered one-way structures, d2 is initial (d2_initial_unordered_oneway). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N17.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-335](#der-335)
@@ -13876,9 +13887,9 @@ Recovered claim (medium value): o_excludes_bs: O excludes Bs. Read in dag/deriva
 
 ## OWE-3200 · uhom_ordered_of_oneway: unordered homs between one-way structures are ordered.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): uhom_ordered_of_oneway: unordered homs between one-way structures are ordered. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N16. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:uhom_ordered_of_oneway) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-704. When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N16.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-335](#der-335)
