@@ -44,6 +44,25 @@ pub fn clean_statement(title_slug: &str, lean_thms: &[&str]) -> String {
     )
 }
 
+/// The title of a paper row: its reviewed `title` when the row has one, else the
+/// title made from the slug. Reviewed text replaces the generated text once a reader has
+/// checked the node against its theorem types (certification sweep 2026-11-17).
+pub fn row_title(row: &J, title_slug: &str) -> String {
+    match row.get("title").and_then(|v| v.as_str()) {
+        Some(reviewed) => reviewed.to_string(),
+        None => clean_title(title_slug),
+    }
+}
+
+/// The statement of a paper row: its reviewed `statement` when the row has one, else the
+/// generated template, which names no claim and marks the node as not yet read.
+pub fn row_statement(row: &J, title_slug: &str, lean_thms: &[&str]) -> String {
+    match row.get("statement").and_then(|v| v.as_str()) {
+        Some(reviewed) => reviewed.to_string(),
+        None => clean_statement(title_slug, lean_thms),
+    }
+}
+
 /// The first `uuid: "..."` value in a paper, or the empty string.
 pub fn paper_uuid(content: &str) -> String {
     let mut from = 0;
@@ -117,8 +136,8 @@ pub fn register(
             ("bucket", J::str("DERIVED")),
             ("layer", J::str("6_WDP_CANONICAL_CHAPTER")),
             ("status_detail", J::str("LEAN4_AND_RUST_VERIFIED")),
-            ("title", J::Str(clean_title(slug))),
-            ("statement", J::Str(clean_statement(slug, &thms))),
+            ("title", J::Str(row_title(p, slug))),
+            ("statement", J::Str(row_statement(p, slug, &thms))),
             ("research_map_refs", strs(&["N14", "RT-07"])),
             ("unpriced_inputs_or_admissions", strs(&["S0_lean_core_host"])),
             ("defines_admissions", J::Arr(vec![])),

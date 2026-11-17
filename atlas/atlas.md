@@ -1917,7 +1917,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-62 · Gaussian Integer Parseval Identity, 2-Adic Unnormalized Hadamard Obstruction, 3-Basis Qubit MUBs, Bell Schmidt Determinant, Discrete Noether Conservation, and Landauer Erasure](atlas_claim_ledger.md#der-62) | DERIVED | Physics and quantum comparisons | Yes |
 | [DER-63 · Bilinear Tensor Balancing Quotient and Fourth-Root Phase Action Equivalence](atlas_claim_ledger.md#der-63) | DERIVED | Physics and quantum comparisons | Yes |
 | [DER-64 · Marked Gauge Transport over Rooted Spanning Trees and Fundamental Cycle Holonomy Invariance](atlas_claim_ledger.md#der-64) | DERIVED | Identity of presentations | Yes |
-| [DER-65 · Cleared-Denominator Meron Action Constants, Plaquette Frustration Thresholds, and Thermodynamic Scaling Bounds](atlas_claim_ledger.md#der-65) | DERIVED | Physics and quantum comparisons | Yes |
+| [DER-65 · Cleared-Denominator Meron Action and Thermodynamic Scaling Constants (Arithmetic Only)](atlas_claim_ledger.md#der-65) | DERIVED | Physics and quantum comparisons | Yes |
 | [DER-66 · Constructive Sum-Indexed Constraint Representation and Canonical Evaluation Embedding](atlas_claim_ledger.md#der-66) | DERIVED | Presentation | Yes |
 | [DER-67 · Constructive Dyadic Refinement Towers, Binary Restriction Fibers, and Compatible Projective Cochains](atlas_claim_ledger.md#der-67) | DERIVED | Presentation | Yes |
 | [DER-68 · Constructive Self-Reference Bridges, Partial Section Factorization, and Deferred Linked-Report Horizon](atlas_claim_ledger.md#der-68) | DERIVED | Own language | Yes |
@@ -2088,7 +2088,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [TFQ-0673 · Wdp Sc26 Cochain Transport Repair Retraction Square](atlas_claim_ledger.md#tfq-0673) | DERIVED | Obstruction geometry | Yes |
 | [TFQ-0674 · Wdp Sc27 Finite Routing Stationary Fixed Points](atlas_claim_ledger.md#tfq-0674) | DERIVED | Outside models and analysis | Yes |
 | [TFQ-0675 · Wdp Sc28 Instrument Repeatability Matrix Numerator](atlas_claim_ledger.md#tfq-0675) | DERIVED | Physics and quantum comparisons | Yes |
-| [TFQ-0676 · Wdp Sc29 Meron Thermo Limit Kotecky Preiss Convergence](atlas_claim_ledger.md#tfq-0676) | DERIVED | Physics and quantum comparisons | Yes |
+| [TFQ-0676 · Wdp Sc29 Meron Thermo Limit Rational Constants (Arithmetic Only)](atlas_claim_ledger.md#tfq-0676) | DERIVED | Physics and quantum comparisons | Yes |
 | [TFQ-0677 · Wdp Sc30 Context Reflection Coarsening Completion](atlas_claim_ledger.md#tfq-0677) | DERIVED | Presentation | Yes |
 | [TFQ-0678 · Wdp Sc31 Observer Descent Sheaf Separated Gluing](atlas_claim_ledger.md#tfq-0678) | DERIVED | Identity of presentations | Yes |
 | [TFQ-0679 · Caqd Certified Tolerance And Refinement Monotonicity](atlas_claim_ledger.md#tfq-0679) | DERIVED | Physics and quantum comparisons | Yes |

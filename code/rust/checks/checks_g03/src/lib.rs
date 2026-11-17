@@ -16,6 +16,7 @@ pub mod snf_retirement;
 pub mod ftc_defect;
 pub mod owe12;
 pub mod migrate_rust_checks;
+pub mod next_owed;
 
 /// Lower-case hex SHA-256 of raw bytes. Integration tests use this so they do not
 /// take a direct dependency on the hash crate.
