@@ -35,4 +35,6 @@ cheaper booking exists inside Lean core.
 * [DER-11300](der_11300_shift_sum_phi_one.md): least shift sum and `Phi_1`, discharging OWE-37 for antisymmetric tables; the least-value relation for other tables stays open as OWE-9301.
 * [DER-11301](der_11301_corner_holonomy.md): curvature as a frame that comes back turned.
 
+[Review after merge and what is kept](review_2026-11-17.md): three attack and fix rounds, and the receipt behind each kept claim.
+
 Block reserved for this work: DER-11300..11399, OWE-9300..9399.

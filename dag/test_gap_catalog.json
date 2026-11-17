@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 3358 Derivation DAG Nodes",
-  "generated_at": "2026-11-17T18:16:34.631442+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 3359 Derivation DAG Nodes",
+  "generated_at": "2026-11-17T18:56:42.614612+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3358 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3359 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,10 +133,10 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 3358,
+    "total_nodes_audited": 3359,
     "perfected_nodes": 660,
     "conditionally_perfected_nodes": 9,
-    "non_perfected_nodes": 2689,
+    "non_perfected_nodes": 2690,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2406,
@@ -245,7 +245,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 15.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 16.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 799
+        "outgoing_edge_count": 800
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 796.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 799.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -630,7 +630,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The node records a supplied admission. Executable checks apply to the results that consume it.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 94.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 95.",
         "admission_traceability": "Declared unpriced admissions: ['S2_symmetric_closure', 'S3_endomorphism_composition', 'S4_retention_state_bit', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
@@ -694,7 +694,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 91.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 92.",
         "admission_traceability": "Declared unpriced admissions: ['M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -5028,7 +5028,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['simplicial_metric_edge_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -146187,7 +146187,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Least shift sum and Phi_1: twice Phi_1 on the complete graph for antisymmetric tables, with the loop and two-way residue no shift moves",
       "current_coverage": {
-        "lean_theorems_count": 20,
+        "lean_theorems_count": 21,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/shift_sum_phi_one.rs",
           "code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs",
@@ -146197,7 +146197,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -146208,11 +146208,10 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       ],
       "missing_unit_tests": [],
@@ -146238,7 +146237,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges",
       "current_coverage": {
-        "lean_theorems_count": 8,
+        "lean_theorems_count": 19,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/corner_holonomy.rs",
           "code/rust/checks/checks_g02/tests/test_corner_holonomy.rs",
@@ -146263,7 +146262,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'fold_transport_receipt']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'fold_transport_receipt']."
       ],
       "missing_unit_tests": [],
@@ -146306,6 +146304,45 @@
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
         "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-9301": {
+      "id": "OWE-9301",
+      "code": "SHIFT-SUM-PHI1-NON-ANTISYMMETRIC",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Least shift sum against Phi_1 for tables that are not antisymmetric",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [

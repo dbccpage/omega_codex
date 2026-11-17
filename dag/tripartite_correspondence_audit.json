@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3358 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 660 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2689 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3359 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 660 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2690 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 660 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 279 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2590 remaining open bridge obligations."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2591 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,30 +21,30 @@
     ]
   },
   "summary": {
-    "total_nodes": 3358,
+    "total_nodes": 3359,
     "perfected_count": 660,
     "conditionally_perfected_count": 9,
-    "non_perfected_count": 2689,
+    "non_perfected_count": 2690,
     "bucket_counts": {
       "DERIVED": 735,
-      "OWED": 2613,
+      "OWED": 2614,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 725,
       "lean_partial": 3,
-      "lean_missing": 2630,
+      "lean_missing": 2631,
       "checks_present": 763,
-      "checks_missing": 2595,
+      "checks_missing": 2596,
       "gated_nodes": 240,
       "gated_execution_verified": 94,
       "gated_recorded_under_python": 143,
       "rust_mechanized": 279,
-      "prose_documented": 3358,
+      "prose_documented": 3359,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 748
     },
-    "lean_formalized_total_theorems": 13815,
+    "lean_formalized_total_theorems": 13827,
     "lean_formalized_total_modules": 542,
     "unique_rust_checks": 471,
     "nodes_with_rust_checks_count": 763,
@@ -3414,7 +3414,8 @@
     "OWE-8030",
     "OWE-9000",
     "OWE-9010",
-    "OWE-9300"
+    "OWE-9300",
+    "OWE-9301"
   ],
   "nodes": [
     {
@@ -254861,7 +254862,7 @@
           "source_file": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
           "receipt_file": "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json",
           "receipt_verified": true,
-          "theorems_count": 20,
+          "theorems_count": 21,
           "theorems": [
             "rowSum_mono",
             "upper_congr",
@@ -254882,7 +254883,8 @@
             "triState_table_fin",
             "triState_table",
             "triState_antisymmetric_fin",
-            "tri_cost"
+            "tri_cost",
+            "swapState_least_gap"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -254912,7 +254914,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs",
-              "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
+              "commit": "ac63cfbad6eb7370e3087a76e6cfde154f0566e0",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -254979,16 +254981,27 @@
           "source_file": "lean4/WitnessedDifference/CornerHolonomy.lean",
           "receipt_file": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json",
           "receipt_verified": true,
-          "theorems_count": 8,
+          "theorems_count": 19,
           "theorems": [
             "fold_transports",
             "corner_holonomy_turns",
             "fold_holonomy_trivial",
-            "corners_agree_on_face",
+            "among_mem",
+            "fold_rule",
+            "ccw_corner_loops_on_face",
+            "every_corner_loop",
+            "clockwise_loop_inverse",
+            "cubeTurns_closed",
+            "face_stabiliser",
+            "xTurns_commute",
+            "word_mem_cubeTurns",
+            "fixing_ex_is_x_turn",
+            "face_holonomies_commute",
+            "corner_words",
             "hinges_do_not_commute",
-            "two_hinge_loop_axis",
+            "two_hinge_product_axis",
             "cube_turn_count",
-            "deficit_matches_holonomy"
+            "deficit_as_turn"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -255018,7 +255031,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs",
-              "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
+              "commit": "ac63cfbad6eb7370e3087a76e6cfde154f0566e0",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -255128,6 +255141,72 @@
         "defines_admissions": [
           "fold_transport_receipt"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-9301",
+      "code": "SHIFT-SUM-PHI1-NON-ANTISYMMETRIC",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Least shift sum against Phi_1 for tables that are not antisymmetric",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-9301). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     }
