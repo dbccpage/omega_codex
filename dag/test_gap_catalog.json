@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 3363 Derivation DAG Nodes",
-  "generated_at": "2026-11-17T18:58:01.652508+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 3368 Derivation DAG Nodes",
+  "generated_at": "2026-11-17T19:11:56.773866+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3363 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3368 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 3363,
-    "perfected_nodes": 620,
+    "total_nodes_audited": 3368,
+    "perfected_nodes": 624,
     "conditionally_perfected_nodes": 8,
-    "non_perfected_nodes": 2735,
+    "non_perfected_nodes": 2736,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2406,
-    "total_missing_integration_tests": 1979,
-    "total_missing_end_to_end_tests": 1951,
-    "total_missing_mutation_tests": 2014,
-    "total_missing_test_items": 8350,
-    "existing_tests_with_sufficient_execution_evidence": 150,
+    "total_missing_unit_tests": 2410,
+    "total_missing_integration_tests": 1983,
+    "total_missing_end_to_end_tests": 1955,
+    "total_missing_mutation_tests": 2018,
+    "total_missing_test_items": 8366,
+    "existing_tests_with_sufficient_execution_evidence": 154,
     "existing_tests_with_insufficient_execution_evidence": 204
   },
   "nodes": {
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 804
+        "outgoing_edge_count": 809
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -9889,7 +9889,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -19573,7 +19573,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 8,
-        "outgoing_edge_count": 64
+        "outgoing_edge_count": 66
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -22706,7 +22706,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 5
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -28296,7 +28296,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 13
+        "outgoing_edge_count": 14
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -59589,38 +59589,49 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "The historical obligation links to DER-11020 and the corresponding Lean receipt.",
+        "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-11020 to OWE-3464.",
+        "boundaries_and_assumptions": "Discharged by DER-11020. Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "mechanization_assessment": "The checked discharge carries the relevant mechanization.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Formal limitation: The historical obligation links to DER-11020 and the corresponding Lean receipt....",
+        "Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-11020 to OWE-3464...."
       ],
-      "missing_unit_tests": [],
-      "missing_integration_tests": [],
-      "missing_end_to_end_tests": [],
-      "missing_mutation_tests": [],
-      "existing_tests_execution_evidence": [],
-      "adversarial_review": "PENDING"
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.",
+        "[Adversary 2 - Mechanization] Finite checks are attached to DER-11020."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.",
+        "[Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.",
+        "[Adversary 2 - Mechanization] The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.",
+        "[Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator."
+      ],
+      "existing_tests_execution_evidence": []
     },
     "OWE-3465": {
       "id": "OWE-3465",
@@ -66219,38 +66230,49 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "The historical obligation links to DER-11021 and the corresponding Lean receipt.",
+        "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634.",
+        "boundaries_and_assumptions": "Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "mechanization_assessment": "The checked discharge carries the relevant mechanization.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Formal limitation: The historical obligation links to DER-11021 and the corresponding Lean receipt....",
+        "Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634...."
       ],
-      "missing_unit_tests": [],
-      "missing_integration_tests": [],
-      "missing_end_to_end_tests": [],
-      "missing_mutation_tests": [],
-      "existing_tests_execution_evidence": [],
-      "adversarial_review": "PENDING"
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.",
+        "[Adversary 2 - Mechanization] Finite checks are attached to DER-11021."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.",
+        "[Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.",
+        "[Adversary 2 - Mechanization] The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.",
+        "[Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator."
+      ],
+      "existing_tests_execution_evidence": []
     },
     "OWE-3635": {
       "id": "OWE-3635",
@@ -146290,6 +146312,237 @@
       "missing_end_to_end_tests": [],
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-11020": {
+      "id": "DER-11020",
+      "code": "HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Balanced residual against the least L1 residual: equal on the 3-cycle, 6|c| against 4|c| on two triangles sharing an edge",
+      "current_coverage": {
+        "lean_theorems_count": 15,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_harmonic_residual_l1.rs",
+          "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 2
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "DER-11021": {
+      "id": "DER-11021",
+      "code": "OBSERVER-CENSUS-SMALL-CARRIERS",
+      "layer": "5_INTERNAL_METATHEORY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Observer census on carriers of size 2 to 4 and six supplied observers on three-node graphs, recomputed against the recorded outputs",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_observer_census.rs",
+          "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "DER-11030": {
+      "id": "DER-11030",
+      "code": "REPAIR-COST-LINEAR-PIECES",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Linear pieces of the least L1 repair cost: 2^k sign pieces for a sum of k absolute values, each needed, and piece counts on five graphs",
+      "current_coverage": {
+        "lean_theorems_count": 18,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_repair_pieces.rs",
+          "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-9030": {
+      "id": "OWE-9030",
+      "code": "REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced residual, and the spanning-forest lemma",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-11040": {
+      "id": "DER-11040",
+      "code": "DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "A gauge additive on disjoint supports and homogeneous on each axis is a weighted L1; the unweighted L1 needs equal unit gauges of value 1",
+      "current_coverage": {
+        "lean_theorems_count": 17,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs",
+          "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
       "adversarial_review": "PENDING"
     },
     "DER-705": {

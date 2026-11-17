@@ -103,8 +103,15 @@ const DISCHARGED: [(&str, &str, &str); 6] = [
 ];
 
 /// Frozen obligations discharged after UPSTREAM by a node that later merged from main,
-/// with that node: DER-704 (unordered pointings, #276) discharges these three.
-const LATER_DISCHARGED: [(&str, &str); 3] = [("OWE-3010", "DER-704"), ("OWE-3011", "DER-704"), ("OWE-3200", "DER-704")];
+/// with that node: DER-704 (unordered pointings, #276) discharges the first three; DER-11020
+/// (balanced residual against least L1) and DER-11021 (observer census) discharge one each.
+const LATER_DISCHARGED: [(&str, &str); 5] = [
+    ("OWE-3010", "DER-704"),
+    ("OWE-3011", "DER-704"),
+    ("OWE-3200", "DER-704"),
+    ("OWE-3464", "DER-11020"),
+    ("OWE-3634", "DER-11021"),
+];
 
 /// Every link with an end in DER-10000 through DER-10012, besides the OWE-01 admissions.
 const LINKS: [(&str, &str, &str); 13] = [

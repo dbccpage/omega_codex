@@ -542,6 +542,14 @@ roots = [
   "WitnessedDifference.DiscreteHodgeSplit",
   # Sequential retention (DER-11010): a summary read with a later report; core only.
   "WitnessedDifference.SequentialRetention",
+  # Harmonic residual against the least L1 residual (DER-11020, discharges OWE-3464); core only.
+  "WitnessedDifference.HarmonicResidualL1",
+  # Observer census on carriers of size 2 to 4 (DER-11021, discharges OWE-3634); core only.
+  "WitnessedDifference.ObserverCensus",
+  # Linear pieces of the least L1 repair cost (DER-11030); core only.
+  "WitnessedDifference.RepairPieces",
+  # Gauges additive on disjoint supports are weighted L1 (DER-11040); core only.
+  "WitnessedDifference.DisjointAdditiveGauge",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",

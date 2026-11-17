@@ -5895,6 +5895,46 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.HarmonicResidualL1",
+      "source": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ObserverCensus",
+      "source": "lean4/WitnessedDifference/ObserverCensus.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RepairPieces",
+      "source": "lean4/WitnessedDifference/RepairPieces.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DisjointAdditiveGauge",
+      "source": "lean4/WitnessedDifference/DisjointAdditiveGauge.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -15385,7 +15425,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Record Replica Extensivity As A Reason L1 Appears",
-      "statement": "Extensivity across disjoint replicas isolates L1 as the unique norm satisfying both disjoint additivity and degree-1 positive homogeneity. L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
+      "statement": "Extensivity across disjoint replicas gives the weighted L1 gauges: a gauge with disjoint additivity and degree-1 homogeneity on each axis is a weighted L1, and it is the unweighted L1 when every unit vector has gauge 1 (DER-11040). The text of this node before 2026-11-17 said the two properties isolate L1 as the one such norm; its Lean file does not state that. L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -59318,10 +59358,10 @@
       "id": "OWE-3464",
       "code": "INTAKE-3464",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) …",
-      "statement": "Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11020. Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -63568,10 +63608,10 @@
       "id": "OWE-3634",
       "code": "INTAKE-3634",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists …",
-      "statement": "Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117651,6 +117691,233 @@
           "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md"
         ]
       }
+    },
+    {
+      "id": "DER-11020",
+      "code": "HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM",
+      "title": "Balanced residual against the least L1 residual: equal on the 3-cycle, 6|c| against 4|c| on two triangles sharing an edge",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N26",
+        "N27"
+      ],
+      "statement": "In lean4/WitnessedDifference/HarmonicResidualL1.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the claim is the row phi1_d_sel.rs of dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md, registered as OWE-3464, and no legacy code is copied; layer structural obstruction on two declared graphs, a finite-sum inequality only, no reading of any physical system). An integer claim on the edges of a directed graph is repaired by a vertex potential; the residual on an edge a to b is the claim minus (u b - u a); a residual is balanced when at every vertex the residual in equals the residual out; the cost is the sum of absolute residuals with unit weights. For every integer c: on the 3-cycle with claim (3c, 0, 0) the potential (0, 2c, c) leaves the balanced residual (c, c, c) (tri_harmonic_residual, tri_harmonic_balanced), every balanced residual of that claim equals it (tri_balanced_unique), every potential costs at least 3|c| (tri_lower_bound) and the balanced residual costs exactly 3|c| (tri_harmonic_cost, tri_harmonic_is_l1_minimal). On two triangles that share the edge 0 to 1, with claim 4c on that edge, the potential (0, 2c, c, c) leaves the balanced residual (2c, c, c, c, c) (two_harmonic_residual, two_harmonic_balanced), every balanced residual of that claim equals it (two_balanced_unique) and it costs 6|c| (two_harmonic_cost), while every potential costs at least 4|c| (two_lower_bound) and the zero potential costs exactly 4|c| (two_attained); so for c nonzero the balanced residual costs strictly more than the least cost (two_harmonic_not_l1_minimal) and no balanced residual reaches the least cost (two_no_balanced_minimiser). The legacy numbers are 3 on the 3-cycle and 6 against 4 on the two triangles (legacy_fixture_values). Minimum: task, repair the claim by a vertex potential; comparison class, every Int potential; cost measure, the sum of absolute residuals with unit weights; the values are 3|c| and 4|c| on these two fixtures and nothing is stated for other graphs, claims or weights. That the balanced residual is the least-squares one is the energy identity of DER-199 and is not restated. The legacy network-simplex solver and the legacy load formulas are not carried.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+        "lean_module": "WitnessedDifference.HarmonicResidualL1",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json",
+        "lean_theorems": [
+          "tri_harmonic_residual",
+          "tri_harmonic_balanced",
+          "tri_balanced_unique",
+          "tri_harmonic_cost",
+          "tri_lower_bound",
+          "tri_harmonic_is_l1_minimal",
+          "two_harmonic_residual",
+          "two_harmonic_balanced",
+          "two_balanced_unique",
+          "two_harmonic_cost",
+          "two_lower_bound",
+          "two_attained",
+          "two_harmonic_not_l1_minimal",
+          "two_no_balanced_minimiser",
+          "legacy_fixture_values"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_harmonic_residual_l1.rs",
+          "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11020_harmonic_residual_l1.md"
+        ],
+        "rust_correspondence": "The Rust module stores a graph as an edge list and mirrors the residual, the balance condition and the cost. The test compares, for every scale from -3 to 3, the least cost found by search over a box of potentials with the Lean values, the cost of the balanced residual with the Lean values, and the set of balanced residuals in the box with the single residual named in Lean.",
+        "rust_modules": [
+          "code/rust/src/spine/information/harmonic_residual_l1.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11021",
+      "code": "OBSERVER-CENSUS-SMALL-CARRIERS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Observer census on carriers of size 2 to 4 and six supplied observers on three-node graphs, recomputed against the recorded outputs",
+      "research_map_refs": [
+        "N14"
+      ],
+      "statement": "In lean4/WitnessedDifference/ObserverCensus.lean (new core-only finite census; axioms within propext and Quot.sound; no imports; every theorem is closed by decide; layer formal distinction on listed finite tables, no reading of any other system) and in code/rust/checks/checks_g07/tests/test_observer_census.rs. The statement for every carrier is DER-158 (nonconstant_common_iff_join_not_total); this node is a census on carriers of size 2, 3 and 4 and a comparison with two recorded legacy outputs, obs_factor_output.json and architectures_output.json under dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/ (legacy scripts obs_factor.py and architectures.py of CW at eb1089653539, Python, not carried). Lean, over the set partitions of the carrier listed as restricted growth strings: the fifteen listed partitions of four points have fifteen different kernels (parts4_distinct_kernels); for sizes 2, 3, 4 the numbers (partitions; ordered pairs with both members non-constant; of those with a total join; with neither member determining the other; of the last with the pair read together injective) are (2, 1, 0, 0, 0), (5, 16, 6, 6, 6) and (15, 196, 90, 120, 84) (census2, census3, census4); on every listed pair a non-constant common invariant is listed exactly when the join is not total (iff2, iff3, iff4); the recorded example on three points, classes {0,1}|{2} and {0,2}|{1}, has a total join, no non-constant common invariant, and is injective when read together (example_no_common, example_joint_injective). Rust recomputes every field of both recorded outputs with the kernel-join functions of code/rust/src/presentation/observers/kernels.rs and every field agrees; beyond the Lean numbers this covers kernel inclusion against the existence of a map between images, and the least number of extra two-valued readouts that, read with the first member, determine the second: on size 3, zero for 7 pairs and one for 9; on size 4, zero for 45, one for 135 and two for 16 (task, determine the second observer; comparison class, every family of two-valued readouts on the carrier; cost measure, the number of readouts; values found by search in Rust only, no lower bound beyond these sizes). Rust only, supplied observers on the 8 graphs on three labelled nodes: edge count (4 blocks) and the unlabelled graph (4 blocks) have the same kernel and each determines the coarse class (2 blocks) and the edge parity (2 blocks); the labelled-edge readout (2 blocks) is determined by none of the other four, determines none of them and shares only constant invariants with each; the coarse class and the parity share only constant invariants; all 20 ordered pairs match the recorded kernel order and join class counts. The supplied change observer, the number of edges on which two different graphs differ, takes 3 values on the 56 changes, determines the parity of the change in edge count and does not determine its sign. The observers are supplied tables; the legacy word for them is not carried as a claim.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ObserverCensus.lean",
+        "lean_module": "WitnessedDifference.ObserverCensus",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json",
+        "lean_theorems": [
+          "parts4_distinct_kernels",
+          "census2",
+          "census3",
+          "census4",
+          "iff2",
+          "iff3",
+          "iff4",
+          "example_no_common",
+          "example_joint_injective"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_observer_census.rs",
+          "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11021_observer_census.md",
+          "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/obs_factor_output.json",
+          "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/architectures_output.json"
+        ],
+        "rust_correspondence": "The Rust test enumerates the same restricted growth strings and recomputes the five census numbers of the Lean module for sizes 2, 3 and 4 with the kernel-join functions that mirror DER-158, then compares them, and every other field, with the two recorded outputs.",
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11030",
+      "code": "REPAIR-COST-LINEAR-PIECES",
+      "title": "Linear pieces of the least L1 repair cost: 2^k sign pieces for a sum of k absolute values, each needed, and piece counts on five graphs",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N26",
+        "N27"
+      ],
+      "statement": "In lean4/WitnessedDifference/RepairPieces.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 4.2, and nothing is copied from a legacy repository; layer formal distinction on integer lists and on five declared graphs, a finite-sum statement only, no reading of any physical system). Part 1, for every length k: there are 2^k sign lists (signs_length), and they are exactly the lists of that length with entries 1 or -1 (mem_signs, signs_sound); for every integer list h each sign piece s.h is at most the sum of absolute values of h (dot_le_sumAbs) and the piece that follows the signs of h reaches it (dot_signOf), so the sum of absolute values is the maximum of the listed sign pieces (sumAbs_is_max_of_sign_pieces); on the load s the piece s takes the value k and every other sign piece of that length is strictly below (dot_self, dot_le_length, piece_strict), so no listed piece can be left out (sign_piece_needed). Part 2, by decide: the number of edge labellings with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain none of the listed cycles is 2 on the 3-cycle, namely (1,1,1) and (-1,-1,-1) (tri_pieces), 6 on three parallel edges (theta_pieces), 6 on two triangles sharing an edge (diamond_pieces), 4 on two triangles sharing a vertex (eight_pieces) and 14 on the complete graph on four vertices (k4_pieces); 6 and 4 occur at the same number of independent cycles (count_not_a_function_of_cycle_rank). Minimum: task, write the sum of absolute values of h as a maximum of linear forms; comparison class, families of sign lists of length k; cost measure, the number of forms; value 2^k, and only that each sign list is needed within that family is carried. Read with DER-114 (least cost |h| on one cycle) Part 1 is the piece count 2^k for k cycles that meet only at vertices; the additivity of the least cost over such cycles is checked in Rust on one graph and is not a Lean statement. That the labellings of Part 2 are exactly the linear pieces of the least cost on every graph is OWE-9030.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RepairPieces.lean",
+        "lean_module": "WitnessedDifference.RepairPieces",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json",
+        "lean_theorems": [
+          "signs_length",
+          "mem_signs",
+          "signs_sound",
+          "dot_le_sumAbs",
+          "signOf_length",
+          "signOf_isSign",
+          "dot_signOf",
+          "dot_self",
+          "dot_le_length",
+          "piece_strict",
+          "sumAbs_is_max_of_sign_pieces",
+          "sign_piece_needed",
+          "tri_pieces",
+          "theta_pieces",
+          "diamond_pieces",
+          "eight_pieces",
+          "k4_pieces",
+          "count_not_a_function_of_cycle_rank"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_repair_pieces.rs",
+          "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11030_repair_pieces.md"
+        ],
+        "rust_correspondence": "The Rust module enumerates the conserved labellings with acyclic zero set for any edge list, deciding the cycle condition by merging endpoints where Lean uses a listed set of cycles. The test compares its counts with the five Lean counts, compares the least cost found by search over potentials with the largest piece value on small loads, checks that each piece is alone at the top on its own load, and compares the sum of absolute values with the largest sign piece for lengths up to 6.",
+        "rust_modules": [
+          "code/rust/src/spine/information/repair_pieces.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9030",
+      "code": "REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced residual, and the spanning-forest lemma",
+      "statement": "Three statements of the Omega Engine synthesis of 2026-11-16 (document 02, sections 3 and 4) are written by hand there and are carried here only on fixtures. Setting: a finite directed multigraph, an integer edge load, repair by a vertex potential, cost the sum of absolute residuals with unit weights. (a) Counting rule: the least cost is the largest value y.w over the edge labellings y with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain no cycle, and no such labelling can be left out. DER-11030 carries the counts on five graphs and the case of sign lists; Rust agrees on ten graphs and on small loads. (b) Cycle-disjointness criterion: the balanced residual has least cost for every load exactly when every edge lies on at most one cycle. DER-11020 carries one graph on each side. (c) Spanning-forest lemma: some least-cost potential has zero residual on a spanning forest, so an integer load has an integer least-cost potential. Owed: state each in Lean or Rust for every finite graph and register it, or record why it is not needed. Finite checks on 771 simple graphs and 236 multigraphs exist outside this repository.",
+      "research_map_refs": [
+        "N26"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11030_repair_pieces.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11040",
+      "code": "DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1",
+      "title": "A gauge additive on disjoint supports and homogeneous on each axis is a weighted L1; the unweighted L1 needs equal unit gauges of value 1",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 3, written against TFQ-0357, and nothing is copied from a legacy repository; layer formal distinction on integer sequences of finite support, no reading of any physical system). A gauge f sends such a sequence to an integer. DisjointAdditive: f (x + y) = f x + f y whenever at every index one of x, y is zero. AxisHomogeneous: f (c e_k) = |c| f (e_k) for every axis k and integer c. A disjoint-additive gauge is zero at zero (add_zero_zero, gauge_zero); the cut of x at index k + 1 is the cut at k plus the single entry x k on axis k, with disjoint supports (trunc_zero, trunc_succ, trunc_disjoint_single); so a gauge with both properties is a weighted L1 whose weight on axis i is f (e_i) (disjoint_additive_is_weighted_l1). If every unit vector below n has the same gauge w, then f x = w times the unweighted L1 of x (symmetric_is_multiple_of_l1, with sumTo_scale and sumTo_congr), and f is the unweighted L1 when w = 1 (normalised_symmetric_is_l1). The gauge |x 0| + 2 |x 1| has both properties (single_at_ne, single_at_self, weighted_disjoint_additive, weighted_axis_homogeneous, weighted_has_both_properties) and gives 2 on the unit vector of axis 1 where the unweighted L1 gives 1 (weighted_is_not_l1), so the two properties do not single out the unweighted L1 (two_properties_do_not_force_l1). Positivity and the triangle inequality are not used. No minimum is claimed. TFQ-0357 states that the two properties isolate L1 as the one such norm; its Lean file holds no uniqueness statement, and this node gives the form that holds: the weighted L1 gauges, and the unweighted one only with equal unit gauges of value 1. TFQ-0357 is not edited.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DisjointAdditiveGauge.lean",
+        "lean_module": "WitnessedDifference.DisjointAdditiveGauge",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+        "lean_theorems": [
+          "add_zero_zero",
+          "gauge_zero",
+          "trunc_zero",
+          "trunc_succ",
+          "trunc_disjoint_single",
+          "disjoint_additive_is_weighted_l1",
+          "sumTo_scale",
+          "sumTo_congr",
+          "symmetric_is_multiple_of_l1",
+          "normalised_symmetric_is_l1",
+          "weighted_disjoint_additive",
+          "single_at_ne",
+          "single_at_self",
+          "weighted_axis_homogeneous",
+          "weighted_has_both_properties",
+          "weighted_is_not_l1",
+          "two_properties_do_not_force_l1"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs",
+          "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11040_disjoint_additive_gauge.md"
+        ],
+        "rust_correspondence": "The Rust module decides the two properties on every vector of a box and reads the weights off the unit vectors. The test runs five gauges on vectors of length 2 and 3 with entries from -3 to 3 and compares, for each, the two properties with equality to its own weighted L1.",
+        "rust_modules": [
+          "code/rust/src/spine/information/disjoint_additive_gauge.rs"
+        ]
+      }
     }
 ,
     {
@@ -162501,6 +162768,90 @@
       "to": "IMG-08",
       "kind": "extends_to",
       "note": "Scale-free deficits as frame holonomy are the first step toward the simplicial gravity stage; dynamical lengths stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11020",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-11020",
+      "kind": "extends_to",
+      "note": "cycle_unit_minimum gives the least cost on one cycle; this node compares it with the balanced residual and adds a graph with two cycles through one edge; cited, not imported."
+    },
+    {
+      "from": "DER-199",
+      "to": "DER-11020",
+      "kind": "extends_to",
+      "note": "The split of DER-199 names the balanced part and its energy identity; here its L1 cost is compared with the least L1 cost; cited, not imported."
+    },
+    {
+      "from": "DER-11020",
+      "to": "OWE-3464",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11021",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-158",
+      "to": "DER-11021",
+      "kind": "extends_to",
+      "note": "The census runs the Rust mirror of DER-158 over every pair of partitions of carriers of size 2 to 4 and over the supplied observers on three-node graphs."
+    },
+    {
+      "from": "DER-11021",
+      "to": "OWE-3634",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation; the statement for every carrier is DER-158."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11030",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-11030",
+      "kind": "extends_to",
+      "note": "cycle_unit_minimum gives least cost |h| on one cycle; this node counts the linear pieces of a sum of such costs and of the least cost on four further graphs; cited, not imported."
+    },
+    {
+      "from": "DER-11020",
+      "to": "DER-11030",
+      "kind": "extends_to",
+      "note": "The two graphs of DER-11020 are the 3-cycle and the two triangles on a shared edge; here their piece counts are 2 and 6; cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9030",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the three statements on every finite graph."
+    },
+    {
+      "from": "DER-11030",
+      "to": "OWE-9030",
+      "kind": "motivates_bridge",
+      "note": "The counting rule on every graph, the cycle-disjointness criterion and the spanning-forest lemma stay owed beside the checked fixtures."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11040",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "TFQ-0357",
+      "to": "DER-11040",
+      "kind": "extends_to",
+      "note": "TFQ-0357 checks that L1 has disjoint additivity and degree-1 homogeneity and that two other gauges lack one each; this node states what the two properties give, the weighted L1 gauges; cited, not imported, and TFQ-0357 is not edited."
     }
   ],
   "admissions_catalog": {
@@ -162604,11 +162955,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 740,
+      "count": 744,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2613,
+      "count": 2614,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -162617,9 +162968,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 740 derived results (checked by 13863 constructive Lean 4.33.0 theorems across 547 modules with 100% theorem coverage and Rust check programs), 2613 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2565 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3363-node derivation DAG is explicitly typed as DERIVED (740), OWED (2613), or IMAGINED (10), all 13863 theorems across 547 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 744 derived results (checked by 13922 constructive Lean 4.33.0 theorems across 551 modules with 100% theorem coverage and Rust check programs), 2614 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2564 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3368-node derivation DAG is explicitly typed as DERIVED (744), OWED (2614), or IMAGINED (10), all 13922 theorems across 551 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

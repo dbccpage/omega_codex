@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs",
+  "nodes": [
+    "DER-11021"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_observer_census_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "7c771307cd97ff5df5543d62b71f4dbc981083fb",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-17T07:12:31+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs": "ce8a98c6aa0cd1648d080419d6e8e12cc123017c5510e6a09f9c5c11b484c095",
+    "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json": "df7c7db06cc653e9154e75b82b47bf3b7328f634e12a0b35d5d6c3519a388b90",
+    "lean4/WitnessedDifference/ObserverCensus.lean": "2ee0e45a498ac042fda0a252fa6293e1be17d4b6e2ec3f706864c4675f648552"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

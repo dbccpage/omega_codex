@@ -5876,6 +5876,34 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.HarmonicResidualL1",
+      "namespace": "WitnessedDifference.HarmonicResidualL1.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ObserverCensus",
+      "namespace": "WitnessedDifference.ObserverCensus.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.RepairPieces",
+      "namespace": "WitnessedDifference.RepairPieces.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.DisjointAdditiveGauge",
+      "namespace": "WitnessedDifference.DisjointAdditiveGauge.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json"
     }
   ]
 }
