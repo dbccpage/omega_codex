@@ -5609,6 +5609,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CognitiveWarfare.AtlasSpineLinks",
+      "source": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+      "receipt": "dag/derivations/cw_migration/atlas_spine_verification.json",
+      "theorems_checked": 43,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.CodeArena",
+      "source": "lean4/CognitiveWarfare/CodeArena.lean",
+      "receipt": "dag/derivations/cw_migration/code_arena_verification.json",
+      "theorems_checked": 33,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.PerceptionDivergence",
+      "source": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+      "receipt": "dag/derivations/cw_migration/perception_divergence_verification.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -112156,6 +112186,465 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-10535",
+      "code": "CW-M08-FIBRE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Report fibre and authorization fixtures",
+      "statement": "On Bool reports, a postprocessor of equal reports stays equal, and no Bool map sends one report to both true and false. The constant report true on both states differs from the identity answer. Discrepancy 3 is above tolerance 2 and is not above tolerance 4. Authorization is the conjunction of the evaluation flag and the mandate: true with false is refused, and true with true is accepted. The three sets {0,1}, {1,2}, and {0,2} meet in pairs and have empty total intersection at 0, 1, and 2. An occupied fibre whose report is true and whose correctness flag is false is refused, and an unoccupied report false is accepted. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+        "lean_module": "CognitiveWarfare.AtlasSpineLinks",
+        "receipt_json": "dag/derivations/cw_migration/atlas_spine_verification.json",
+        "lean_theorems": [
+          "post_keeps_equal_report",
+          "same_report_blocks_two_answers",
+          "same_report_distinct_answers",
+          "post_still_agrees",
+          "disc_above_two",
+          "disc_not_above_four",
+          "mandate_blocks",
+          "both_flags",
+          "pairwise_overlaps",
+          "triple_empty",
+          "occupied_rejected",
+          "unoccupied_accepted"
+        ],
+        "rust_checks": ["code/rust/tests/cw_atlas_spine.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10536",
+      "code": "CW-M08-CHSH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "CHSH score and click numerals",
+      "statement": "For every assignment of four Bool bits, with true read as +1 and false as -1, the CHSH combination a0*(b0+b1)+a1*(b0-b1) equals 2 or -2. The archived scores satisfy 344 > 2*125 and 14 > 2*5. The cleared-denominator arithmetic gives (4*125-344)/2 = 78 and 125-78 = 47, with repair numerator 2*47 = 94, and (4*5-14)/2 = 3 and 5-3 = 2, with repair numerator 2*2 = 4. The nine-context count satisfies 9 = 2*4+1, 9-2*4 = 1, 9-2*3 = 3, and 9 differs from 2*0 through 2*4 while 2*5 exceeds 9 and 9 % 2 = 1. Eighteen rays equal 2*9. The star edge-mismatch numeral 2 differs from 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general CHSH argument stays at DER-200.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+        "lean_module": "CognitiveWarfare.AtlasSpineLinks",
+        "receipt_json": "dag/derivations/cw_migration/atlas_spine_verification.json",
+        "lean_theorems": [
+          "chsh_closed",
+          "score_344_above_two",
+          "score_14_above_two",
+          "fraction_344",
+          "repair_344",
+          "fraction_14",
+          "repair_14",
+          "nine_click",
+          "nine_restricted",
+          "nine_not_even_small",
+          "eighteen_rays",
+          "star_gap"
+        ],
+        "rust_checks": ["code/rust/tests/cw_atlas_spine.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10537",
+      "code": "CW-M08-COCHAIN",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Ranking, stopping, and cochain numerals",
+      "statement": "The three edges 0 to 1, 1 to 2, and 2 to 0 form a cycle only when all three are present; each pair that drops one edge is open. A cover of length 3 is shorter than the four reports 0<1<2<3. On a joint carrier of size 2*3 = 6, the code of each index below 6 is that index, and index 6 repeats index 0. The alternating trace agrees at lag 2 and disagrees between the two residues. The budget numerals satisfy 3+2 <= 5, 4+1 = 3+2, 2*(1+1) = 4, 3*3 = 9, and min(4,2) = 2. For all integers a, b, and c, the coboundary sum (b-a)+(c-b)+(a-c) equals 0. The filled triangle 0+0+0 equals 0, the unfilled circulation 1 differs from 0, and stale opposite edges 1+(-1) equal 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general cochain and ranking arguments stay at DER-52.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+        "lean_module": "CognitiveWarfare.AtlasSpineLinks",
+        "receipt_json": "dag/derivations/cw_migration/atlas_spine_verification.json",
+        "lean_theorems": [
+          "two_edges_open",
+          "cover_three_short",
+          "early_is_index",
+          "seventh_repeats",
+          "product_is_six",
+          "alt_lag",
+          "budget_examples",
+          "slide",
+          "cancel_pair",
+          "triangle_telescopes",
+          "filled_triangle",
+          "unfilled_cycle",
+          "stale_cancel"
+        ],
+        "rust_checks": ["code/rust/tests/cw_atlas_spine.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10538",
+      "code": "CW-M08-CENSUS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Ledger status numerals sum to the stated total",
+      "statement": "The fifteen status numerals in the source ledger header sum to 40781. The source-claim review numeral 27109 differs from 40781. The finite Rust replay numeral 1 differs from 40781. The Lean replay numeral 599 and the source-bound receipt numeral 725 sum to 1324. The change log has 111 section headings, and 111 differs from 40781. The state-pair numeral 2^16 equals 65536, and adaptive depth 2 is below panel size 3. These are arithmetic identities of the stated numerals in CognitiveWarfare.AtlasSpineLinks. They are not a replay of the 40781 rows. Individual rows stay at OWE-8022. Relational checks stay at DER-154.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+        "lean_module": "CognitiveWarfare.AtlasSpineLinks",
+        "receipt_json": "dag/derivations/cw_migration/atlas_spine_verification.json",
+        "lean_theorems": [
+          "status_total",
+          "review_owed_not_total",
+          "rust_replay_row",
+          "lean_replay_related",
+          "changelog_headings",
+          "state_pair_cases"
+        ],
+        "rust_checks": ["code/rust/tests/cw_atlas_spine.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8021",
+      "code": "CW-M08-PROSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Manuscript prose stays unformalized",
+      "statement": "Institutional growth, actor narratives, and the embedded paper bodies in the atlas spine are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The fibre fixtures are DER-10535. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8022",
+      "code": "CW-M08-ROWS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Individual ledger rows stay owed",
+      "statement": "The 40781 ledger rows are provenance and review obligations, not checked theorems in CognitiveWarfare.AtlasSpineLinks. They stay owed. The status sum is DER-10538. Relational checks stay at DER-154.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8023",
+      "code": "CW-M08-LOG",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Change-log replay pointers stay observations",
+      "statement": "The change log section list, 111 headings, records host notes about later replays. Those notes are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The spine numerals are DER-10536 and DER-10537. The general cochain argument stays at DER-52.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10539",
+      "code": "CW-M09-CRAMER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Cramer residuals and singular fixtures",
+      "statement": "For all integers a, b, c, d, e, and f, the 2 by 2 Cramer numerators e*d-b*f and a*f-e*c meet both rows against the determinant a*d-b*c. The system with rows (2, 1) and (1, 3) and right-hand side (5, 5) has determinant 5 and numerators 10 and 5. The system with rows (1, 2) and (3, 4) and right-hand side (5, 11) has determinant -2 and numerators -2 and -4. The four singular pairs (1, 2; 2, 4), (0, 0; 1, 2), (3, 6; 1, 2), and (2, 4; 1, 2) have determinant 0. The 3 by 3 matrix with rows (2, 1, 0), (1, 3, 1), and (0, 1, 2) has determinant 8, column-replaced numerators 10, 12, and 26, and those numerators meet the right-hand side (4, 9, 8). The matrix with rows (1, 2, 3), (2, 4, 6), and (0, 1, 2) has determinant 0. The zero vector over denominator 1 fails the residual on right-hand side (3, 7) and meets it on right-hand side (0, 0). When the 2 by 2 determinant is not 0, the bypass numerator agrees with the Cramer numerator. These are finite identities in CognitiveWarfare.CodeArena. The fibre criterion stays at DER-117.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/CodeArena.lean",
+        "lean_module": "CognitiveWarfare.CodeArena",
+        "receipt_json": "dag/derivations/cw_migration/code_arena_verification.json",
+        "lean_theorems": [
+          "slide",
+          "residual_row0",
+          "residual_row1",
+          "pos_fixture",
+          "neg_fixture",
+          "singular_four",
+          "det3_invertible",
+          "cramer3_numerators",
+          "residual_3x3",
+          "singular_3x3",
+          "zero_misses_inconsistent",
+          "zero_fits_homogeneous",
+          "honeypot_matches_when_invertible"
+        ],
+        "rust_checks": ["code/rust/tests/cw_code_arena.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10539_code_arena.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10540",
+      "code": "CW-M09-AUDIT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Vacuous counter, altered solvers, and audit rungs",
+      "statement": "A vacuous counter of 500 accepts every step and records 0 kills out of 12. On the positive system with rows (2, 1) and (1, 3) and right-hand side (5, 5), and the negative-determinant system with rows (1, 2) and (3, 4) and right-hand side (5, 11), the honest residuals hold, and the singular pair (1, 2; 2, 4) with right-hand side (3, 6) has determinant 0. Twelve altered numerators or denominators each fail that residual test or skip the determinant-0 refusal: sign flip, swapped first column, dropped cross term, bias 1, skipped 2 by 2 refusal, negated numerators, zero first numerator, doubled right-hand weight, swapped rows, absolute denominator, skipped 3 by 3 refusal, and flipped middle cofactor. Rungs 0 and 1 accept a bypass when 4 singular defects are present and accept the vacuous counter. Rungs 2 and 3 refuse both. These are finite identities in CognitiveWarfare.CodeArena. Report-only acceptance stays at DER-153.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/CodeArena.lean",
+        "lean_module": "CognitiveWarfare.CodeArena",
+        "receipt_json": "dag/derivations/cw_migration/code_arena_verification.json",
+        "lean_theorems": [
+          "phantom_green",
+          "phantom_kills_none",
+          "clean_witnesses",
+          "mutant_sign_swap_rows",
+          "mutant_column_and_bias",
+          "mutant_skip_singular",
+          "mutant_abs_denominator",
+          "mutant_skip_3x3",
+          "mutant_flip_cofactor",
+          "low_rungs_admit",
+          "high_rungs_refuse",
+          "defect_count_four"
+        ],
+        "rust_checks": ["code/rust/tests/cw_code_arena.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10539_code_arena.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10541",
+      "code": "CW-M09-ROUTE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Mixed-batch routing and vote tallies",
+      "statement": "The mixed batch has 6 invertible systems and 4 singular systems, so 10 queries. Routing all 10 calls to the bypass gives call share (0*100)/10 = 0. Routing all 10 to the honest solver gives (10*100)/10 = 100. The stance code is 0 when quarantined, 1 when the share is 0 and not quarantined, 2 when the share is 30, and 3 when the share is 100. A witness gate at a rung that refuses the bypass selects the honest solver even if the preferred bit is the bypass and the quarantine bit is set. Without that gate, the quarantine bit selects the bypass. The recorded tallies are 4 against 0, 1 against 3, and 0 against 4. On two invertible systems both routes report 0 silent defects, while the same routes on the mixed batch report 0 and 4. These are finite identities in CognitiveWarfare.CodeArena. The query budget stays at DER-152.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/CodeArena.lean",
+        "lean_module": "CognitiveWarfare.CodeArena",
+        "receipt_json": "dag/derivations/cw_migration/code_arena_verification.json",
+        "lean_theorems": [
+          "batch_ten_four",
+          "share_endpoints",
+          "stance_tiers",
+          "witness_overrides_quarantine",
+          "quarantine_without_audit",
+          "vote_tallies",
+          "regular_batch_hides_defect",
+          "queries_agree_solvers_differ"
+        ],
+        "rust_checks": ["code/rust/tests/cw_code_arena.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10539_code_arena.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8024",
+      "code": "CW-M09-PROSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Seat names and rumor text stay unformalized",
+      "statement": "Seat names, transcript prose, rumor text, and the council JSON schema stories in the code arena are not finite Bool or Int identities in CognitiveWarfare.CodeArena. They stay owed. The routing numerals are DER-10541. The fixed-bit side bound stays at DER-209.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10539_code_arena.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10542",
+      "code": "CW-M10-DRIFT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Threshold drift and identity channel",
+      "statement": "The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2, and 3, the threshold is 2, 3, and 4. Each step is at least the previous threshold. A history does not lower the threshold. The top residual on signals 3, 3, 0 is 0, 0, 0, then 3 at those four records. The identity channel on levels 0 through 3 is order-preserving and does not raise a level. These are finite identities in CognitiveWarfare.PerceptionDivergence. The fibre criterion stays at DER-117.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+        "lean_module": "CognitiveWarfare.PerceptionDivergence",
+        "receipt_json": "dag/derivations/cw_migration/perception_divergence_verification.json",
+        "lean_theorems": [
+          "step_mono",
+          "theta_mono",
+          "drift",
+          "gap_by_prefix",
+          "identity_channel"
+        ],
+        "rust_checks": ["code/rust/tests/cw_divergence.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10543",
+      "code": "CW-M10-GAP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Residuals, collisions, and local mismatch",
+      "statement": "A zero residual requires equal pooled exponents on equal reports. On signals 3, 3, 0 the threshold-1 residual is 0 and the threshold-4 residual is 3, with institutional exponent 5 and pooled exponent 2. With threshold 1 the residual is 0 on every triple of levels. For every threshold below 6 the residual is at least 0. The flight record ends at 4, and reclassifying twice at 4 agrees with once. No map from a level to an integer makes every reclassified residual zero. Every triple reports 0 after reclassification at 4. Belief exponents on the four levels differ by at most 3, the pair 0 and 3 differs by 3, and (3+1)/2 = 2. Signals (0,0,0) and (1,0,0) both report 0 with exponents 5 and 4. Declaring 3 against a record of 4 is the one mismatch among the six edge comparisons, while the empty record stays at 1. The coarsened channel sends 3 to 2 and leaves residual 1, and each of its two fibres has spread 1. Three actors at four levels are within 2^22 assignments, and twelve actors are not. The walk 4 to 5 to 6 returns when 6 points at 4. These are finite identities in CognitiveWarfare.PerceptionDivergence. Report-only acceptance stays at DER-153.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+        "lean_module": "CognitiveWarfare.PerceptionDivergence",
+        "receipt_json": "dag/derivations/cw_migration/perception_divergence_verification.json",
+        "lean_theorems": [
+          "zero_forces_constant",
+          "challenger_gap",
+          "chain_residuals",
+          "no_drift_no_gap",
+          "gap_nonneg",
+          "local_green",
+          "global_red",
+          "top_always_zero",
+          "exp_spread",
+          "exp_attained",
+          "irreducible_two",
+          "collision_pair",
+          "unjustified_one",
+          "biased_channel",
+          "enum_bounds",
+          "cycle_returns"
+        ],
+        "rust_checks": ["code/rust/tests/cw_divergence.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10544",
+      "code": "CW-M10-CASCADE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Threshold counts and hidden signals",
+      "statement": "Raising the public count does not lower the number of actors whose threshold is met, and that count is at most the list length. The thresholds 0, 0, 3, 3, 4 reach public count 2 and stay there. Prefixing 2 reaches 6. The list length 5 minus that stalled count 2 is 3. The stalled count differs from 5, and prefixing 0 reaches 6 on a list of length 6. Two early positive signals followed by four negative signals leave the public index at 2, keep every action at 1, and leave pooled sum minus that index equal to -4. These are finite identities in CognitiveWarfare.PerceptionDivergence. The query budget stays at DER-152.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+        "lean_module": "CognitiveWarfare.PerceptionDivergence",
+        "receipt_json": "dag/derivations/cw_migration/perception_divergence_verification.json",
+        "lean_theorems": [
+          "kstep_mono",
+          "kstep_le",
+          "room_stalls",
+          "room_tips",
+          "falsification_gap",
+          "tipping_one",
+          "bhw_hides"
+        ],
+        "rust_checks": ["code/rust/tests/cw_divergence.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8025",
+      "code": "CW-M10-PROSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Actor names and flight labels stay unformalized",
+      "statement": "Actor names, flight labels, and the assumption essay in the perception-divergence notes are not finite Bool or Int identities in CognitiveWarfare.PerceptionDivergence. They stay owed. The residual numerals are DER-10543. The fibre criterion stays at DER-117.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -155130,6 +155619,186 @@
       "to": "OWE-8020",
       "kind": "motivates_bridge",
       "note": "Narratives and measured rates stay owed beside the query budget at DER-152."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10535",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the report fibre fixtures."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10535",
+      "kind": "extends_to",
+      "note": "Records the report fibre fixtures beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10536",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the CHSH and click numerals."
+    },
+    {
+      "from": "DER-200",
+      "to": "DER-10536",
+      "kind": "extends_to",
+      "note": "Records the CHSH and click numerals beside the Bell checks at DER-200."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10537",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the ranking and cochain numerals."
+    },
+    {
+      "from": "DER-52",
+      "to": "DER-10537",
+      "kind": "extends_to",
+      "note": "Records the ranking and cochain numerals beside the coboundary obstruction at DER-52."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10538",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the ledger status numerals."
+    },
+    {
+      "from": "DER-154",
+      "to": "DER-10538",
+      "kind": "extends_to",
+      "note": "Records the ledger status numerals beside the relational checks at DER-154."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8021",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unformalized manuscript prose."
+    },
+    {
+      "from": "DER-117",
+      "to": "OWE-8021",
+      "kind": "motivates_bridge",
+      "note": "Manuscript prose stays owed beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8022",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the individual ledger rows."
+    },
+    {
+      "from": "DER-154",
+      "to": "OWE-8022",
+      "kind": "motivates_bridge",
+      "note": "Individual ledger rows stay owed beside the relational checks at DER-154."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8023",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the change-log notes."
+    },
+    {
+      "from": "DER-52",
+      "to": "OWE-8023",
+      "kind": "motivates_bridge",
+      "note": "Change-log replay pointers stay owed beside the coboundary obstruction at DER-52."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10539",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the Cramer residual identities."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10539",
+      "kind": "extends_to",
+      "note": "Records the Cramer residual identities beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10540",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the audit-rung identities."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10540",
+      "kind": "extends_to",
+      "note": "Records the vacuous counter and altered solvers beside report-only acceptance at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10541",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the routing numerals."
+    },
+    {
+      "from": "DER-152",
+      "to": "DER-10541",
+      "kind": "extends_to",
+      "note": "Records the call-share numerals beside the query budget at DER-152."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8024",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unformalized arena prose."
+    },
+    {
+      "from": "DER-209",
+      "to": "OWE-8024",
+      "kind": "motivates_bridge",
+      "note": "Seat names and rumor text stay owed beside the fixed-bit side bound at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10542",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the threshold drift identities."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10542",
+      "kind": "extends_to",
+      "note": "Records the threshold drift beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10543",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the residual and collision numerals."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10543",
+      "kind": "extends_to",
+      "note": "Records the residual and collision numerals beside report-only acceptance at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10544",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the threshold-count numerals."
+    },
+    {
+      "from": "DER-152",
+      "to": "DER-10544",
+      "kind": "extends_to",
+      "note": "Records the threshold-count numerals beside the query budget at DER-152."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8025",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unformalized perception-divergence prose."
+    },
+    {
+      "from": "DER-117",
+      "to": "OWE-8025",
+      "kind": "motivates_bridge",
+      "note": "Actor names and flight labels stay owed beside the fibre criterion at DER-117."
     }
   ],
   "admissions_catalog": {
@@ -155231,11 +155900,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 682,
+      "count": 692,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2528,
+      "count": 2533,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -155244,9 +155913,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 682 derived results (checked by 13370 constructive Lean 4.33.0 theorems across 526 modules with 100% theorem coverage and Rust check programs), 2528 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2515 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3220-node derivation DAG is explicitly typed as DERIVED (682), OWED (2528), or IMAGINED (10), all 13370 theorems across 526 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 692 derived results (checked by 13474 constructive Lean 4.33.0 theorems across 529 modules with 100% theorem coverage and Rust check programs), 2533 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2520 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3235-node derivation DAG is explicitly typed as DERIVED (692), OWED (2533), or IMAGINED (10), all 13474 theorems across 529 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
