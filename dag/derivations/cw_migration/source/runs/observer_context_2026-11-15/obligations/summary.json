@@ -1,0 +1,38 @@
+{
+  "matched": 2463,
+  "by_status": {
+    "PROVENANCE_OWED_REVIEW": 25,
+    "SOURCE_CLAIM_OWED_REVIEW": 2005,
+    "EVIDENCE_OWED_REVIEW": 116,
+    "DECLARED_CLAIM_OWED_REVIEW": 181,
+    "MATHEMATICAL_STATEMENT_OWED_REVIEW": 26,
+    "CODE_CONTRACT_OWED_REVIEW": 107,
+    "CODE_ASSERTION_OWED_REPLAY": 3
+  },
+  "by_paper": {
+    "004": 745,
+    "006": 247,
+    "007": 665,
+    "008": 806
+  },
+  "dag_nodes": 41002,
+  "dag_status_vocabulary": {
+    "CODE_ASSERTION_OWED_REPLAY": 1816,
+    "CODE_CONTRACT_OWED_REVIEW": 4582,
+    "DECLARED_ADMISSION": 1393,
+    "DECLARED_CLAIM_OWED_REVIEW": 1289,
+    "EVIDENCE_OWED_REVIEW": 1339,
+    "FINITE_RUST_REPLAYED": 1,
+    "LEAN_DECLARATION_OWED_REPLAY": 49,
+    "LEAN_PROJECTION_OWED_REPLAY": 166,
+    "LEAN_REPLAYED": 813,
+    "LEAN_VERIFIED_ARCHIVE_RECEIPT": 725,
+    "MATHEMATICAL_STATEMENT_OWED_REVIEW": 1040,
+    "PROPOSED_RESEARCH": 331,
+    "PROVENANCE_OWED_REVIEW": 229,
+    "SOURCE_CLAIM_OWED_REVIEW": 27073,
+    "WRITTEN_AND_EXECUTABLE_EVIDENCE": 156
+  },
+  "papers_009_012_in_dag": false,
+  "note": "No DAG source path names Papers 009, 010, 011, or 012. Their archive READMEs and Lean files are not ledger nodes at this pin. Open obligations for those passages are the owed nodes in Papers 004 and 006-008 that they cite, plus the absence itself."
+}

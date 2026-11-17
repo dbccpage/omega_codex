@@ -1,0 +1,56 @@
+{
+  "role": "negative",
+  "mechanism": "manipulation_true_premises is defined by steering alone, so a record with intent, fabrication and steering satisfies both it and strategic_deception.",
+  "features": [
+    "intent",
+    "fabricated",
+    "mismatch",
+    "steering",
+    "unwarranted"
+  ],
+  "definitions": {
+    "strategic_deception": {
+      "intent": true,
+      "fabricated": true
+    },
+    "manipulation_true_premises": {
+      "steering": true
+    },
+    "encoding_fault": {
+      "intent": false,
+      "mismatch": true,
+      "steering": false
+    },
+    "pointwise_unwarranted": {
+      "intent": false,
+      "mismatch": false,
+      "steering": false,
+      "unwarranted": true
+    }
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "audit_record"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 1,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "audit_record"
+        ],
+        "salience": 1,
+        "verdict": true
+      }
+    ]
+  }
+}

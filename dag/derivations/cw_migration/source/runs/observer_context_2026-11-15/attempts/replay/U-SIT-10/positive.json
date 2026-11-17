@@ -1,0 +1,64 @@
+{
+  "role": "positive",
+  "mechanism": "Each case lists a single removal role; tags cover enacted 7, embodied 7, extended 7, embedded 6.",
+  "codes": {
+    "en": "enacted",
+    "eb": "embodied",
+    "ex": "extended",
+    "em": "embedded"
+  },
+  "cases": [
+    "en",
+    "eb",
+    "ex",
+    "em",
+    "en",
+    "eb",
+    "ex",
+    "em",
+    "en",
+    "eb",
+    "ex",
+    "em",
+    "en",
+    "eb",
+    "ex",
+    "em",
+    "en",
+    "eb",
+    "ex",
+    "em",
+    "en",
+    "eb",
+    "ex",
+    "em",
+    "en",
+    "eb",
+    "ex"
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "removal_test"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "removal_test"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

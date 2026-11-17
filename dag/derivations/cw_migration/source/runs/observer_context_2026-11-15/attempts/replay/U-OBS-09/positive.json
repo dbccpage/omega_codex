@@ -1,0 +1,34 @@
+{
+  "role": "positive",
+  "mechanism": "dreaming: offline recombination of retained items; no external input",
+  "declared_mechanism": "dreaming",
+  "external_input_log": [],
+  "pairing": [
+    "e2",
+    "e3"
+  ],
+  "pre": {
+    "evidence": [
+      "e1",
+      "e2",
+      "e3"
+    ],
+    "salience": {
+      "e1": 3,
+      "e2": 2,
+      "e3": 1
+    }
+  },
+  "post": {
+    "evidence": [
+      "e1",
+      "e2",
+      "e3"
+    ],
+    "salience": {
+      "e1": 1,
+      "e2": 3,
+      "e3": 2
+    }
+  }
+}

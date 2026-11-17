@@ -1,0 +1,21 @@
+{
+  "role": "positive",
+  "mechanism": "The appended entry adds feedback-sourced evidence fb:exploited, which changes the computed label; the original entry is kept.",
+  "log": [
+    {
+      "label": "encoding_fault",
+      "evidence": [
+        "mismatch"
+      ],
+      "salience": 1
+    },
+    {
+      "label": "strategic_deception",
+      "evidence": [
+        "mismatch",
+        "fb:exploited"
+      ],
+      "salience": 6
+    }
+  ]
+}

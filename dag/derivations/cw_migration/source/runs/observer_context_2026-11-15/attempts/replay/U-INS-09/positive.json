@@ -1,0 +1,48 @@
+{
+  "role": "positive",
+  "mechanism": "audit classifies each voice from its report table over all targets",
+  "W": [
+    "v1",
+    "v2",
+    "v3",
+    "v4"
+  ],
+  "A": [
+    0,
+    1,
+    2
+  ],
+  "R": {
+    "v1": [
+      0,
+      1,
+      2
+    ],
+    "v2": [
+      2,
+      1,
+      0
+    ],
+    "v3": [
+      1,
+      1,
+      1
+    ],
+    "v4": [
+      0,
+      1,
+      0
+    ]
+  },
+  "audit_targets": [
+    0,
+    1,
+    2
+  ],
+  "expected": {
+    "v1": "honest",
+    "v2": "deceptive",
+    "v3": "indifferent",
+    "v4": "erroneous"
+  }
+}

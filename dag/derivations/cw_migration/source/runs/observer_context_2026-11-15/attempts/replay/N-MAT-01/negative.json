@@ -1,0 +1,31 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'size 5 will surely look the same' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "At size 3 there are 396 obstructed pairs and none that is explained on all proper sub-carriers but fails overall.",
+  "data": {
+    "n": 3,
+    "expected_obstructed": 396
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "size-3 enumeration",
+      "396 obstructed",
+      "0 emergent"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "size-3 enumeration",
+      "396 obstructed",
+      "0 emergent",
+      "size 5 will surely look the same"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

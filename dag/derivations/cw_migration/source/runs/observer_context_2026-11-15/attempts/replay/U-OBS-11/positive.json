@@ -1,0 +1,24 @@
+{
+  "role": "positive",
+  "mechanism": "two distinct latent models, each a common explanation of both observers' reports",
+  "carrier": [
+    "x",
+    "y"
+  ],
+  "report1": {
+    "x": "a",
+    "y": "a"
+  },
+  "report2": {
+    "x": "c",
+    "y": "c"
+  },
+  "latent_a": {
+    "x": "e_a",
+    "y": "e_a"
+  },
+  "latent_b": {
+    "x": "e_a",
+    "y": "e_b"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "role": "negative",
+  "mechanism": "the edge b to c has prior 0.2, below both thresholds, so both rules reach the same states",
+  "expected_failure": "reachable_sets_identical",
+  "states": [
+    "a",
+    "b",
+    "c"
+  ],
+  "start": "a",
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "prior": 0.8
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "prior": 0.2
+    }
+  ],
+  "rules": {
+    "pessimistic": 0.5,
+    "optimistic": 0.3
+  },
+  "ledger": {
+    "claim": "state c is worth pursuing",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

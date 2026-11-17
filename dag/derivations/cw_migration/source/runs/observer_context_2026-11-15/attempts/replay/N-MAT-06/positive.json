@@ -1,0 +1,43 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "Every function Paper 009 calls from chapter 04 is documented in the interface spec.",
+  "data": {
+    "spec": {
+      "commit": "3cc9f850",
+      "chapter": "04",
+      "functions": {
+        "warrant_test": {
+          "inputs": [
+            "report_map",
+            "target_map"
+          ],
+          "output": "bool"
+        }
+      }
+    },
+    "called": [
+      "warrant_test"
+    ],
+    "private_tree_available": false
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "spec table",
+      "called-function list"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "spec table",
+      "called-function list"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

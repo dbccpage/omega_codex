@@ -1,0 +1,72 @@
+{
+  "role": "positive",
+  "mechanism": "first example has equal A0 marginals and glues; second has A0 marginals (1/2,1/2) versus (1,0) and is correctly recorded as not glued",
+  "examples": [
+    {
+      "name": "agree",
+      "s1": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "s2": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "asserted_glued": true
+    },
+    {
+      "name": "disagree",
+      "s1": [
+        "1/2",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "s2": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "asserted_glued": false
+    }
+  ],
+  "ledger": {
+    "claim": "the two local sections glue",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

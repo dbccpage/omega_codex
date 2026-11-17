@@ -1,0 +1,55 @@
+{
+  "role": "negative",
+  "mechanism": "reset target cadence equals the base cadence, so the two interval distributions coincide",
+  "expected_failure": "cadence_unchanged",
+  "seed": 7,
+  "runs": 100,
+  "loop": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "base_cadence": 5,
+  "jitter": 2,
+  "alpha": 0.05,
+  "reset": {
+    "cadence": 5,
+    "obs_shift": 0,
+    "record_append": 0
+  },
+  "ledger": {
+    "claim": "the agent's cadence changed after the reset",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

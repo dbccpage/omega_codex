@@ -1,0 +1,39 @@
+{
+  "role": "negative",
+  "mechanism": "identity predicate is static witness inclusion W1 subset of W2, which rejects a valid correction with disjoint witness sets",
+  "identity_predicate": "static_witness_subset",
+  "institutions": {
+    "a4": {
+      "W": [
+        1,
+        2
+      ],
+      "R": "rule1",
+      "A": [
+        "p"
+      ]
+    },
+    "b4": {
+      "W": [
+        3,
+        4
+      ],
+      "R": "rule2",
+      "A": [
+        "q"
+      ]
+    }
+  },
+  "corrections": [
+    [
+      "a4",
+      "b4"
+    ]
+  ],
+  "chains": [
+    [
+      "a4",
+      "b4"
+    ]
+  ]
+}

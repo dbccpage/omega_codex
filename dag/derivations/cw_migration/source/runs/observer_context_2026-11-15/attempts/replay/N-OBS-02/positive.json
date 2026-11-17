@@ -1,0 +1,74 @@
+{
+  "role": "positive",
+  "mechanism": "each mechanism declares whether it adds an admitted observation; Case A/B follows from that declaration",
+  "carrier_sizes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "mechanisms": [
+    {
+      "label": "reasoning",
+      "op": "none",
+      "rule_admits_new": false,
+      "declared_case": "A",
+      "consequence": "warrant status changes",
+      "limit": "cannot enlarge evidence"
+    },
+    {
+      "label": "learning",
+      "op": "add_observation",
+      "rule_admits_new": true,
+      "declared_case": "B",
+      "consequence": "evidence grows, fibers refine",
+      "limit": "needs an external source"
+    },
+    {
+      "label": "inference",
+      "op": "none",
+      "rule_admits_new": false,
+      "declared_case": "A",
+      "consequence": "supported set reweighted",
+      "limit": "model-dependent"
+    },
+    {
+      "label": "hope",
+      "op": "none",
+      "rule_admits_new": false,
+      "declared_case": "A",
+      "consequence": "provisional set enlarged",
+      "limit": "not evidence"
+    },
+    {
+      "label": "dreaming",
+      "op": "none",
+      "rule_admits_new": false,
+      "declared_case": "A",
+      "consequence": "salience reordered",
+      "limit": "no external evidence"
+    },
+    {
+      "label": "prayer",
+      "op": "none",
+      "rule_admits_new": false,
+      "declared_case": "A",
+      "consequence": "attention changes",
+      "limit": "no claim of efficacy"
+    },
+    {
+      "label": "religion",
+      "op": "add_observation",
+      "rule_admits_new": true,
+      "declared_case": "B",
+      "consequence": "institution admits more kinds",
+      "limit": "truth of claims not evaluated"
+    }
+  ]
+}

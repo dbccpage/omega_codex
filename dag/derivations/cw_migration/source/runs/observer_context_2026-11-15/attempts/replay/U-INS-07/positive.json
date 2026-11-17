@@ -1,0 +1,24 @@
+{
+  "role": "positive",
+  "mechanism": "institutional warrant requires at least one truth-sensitive voice",
+  "institution_rule": "truth_sensitive_voice_required",
+  "target": 1,
+  "voices": [
+    {
+      "report": 1,
+      "indifferent": true
+    },
+    {
+      "report": 1,
+      "indifferent": true
+    },
+    {
+      "report": 1,
+      "indifferent": true
+    },
+    {
+      "report": 1,
+      "indifferent": true
+    }
+  ]
+}

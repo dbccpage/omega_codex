@@ -1,0 +1,32 @@
+{
+  "role": "negative",
+  "mechanism": "a violation is claimed for a shared classical secret, but a deterministic mixture cannot exceed CHSH 2",
+  "hott_lift": "outstanding",
+  "behaviours": [
+    {
+      "name": "claimed_secret_violation",
+      "mechanism": "shared_hidden_variable",
+      "claimed_violation": true,
+      "strategies": [
+        [
+          "1/2",
+          [
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        [
+          "1/2",
+          [
+            1,
+            -1,
+            1,
+            1
+          ]
+        ]
+      ]
+    }
+  ]
+}

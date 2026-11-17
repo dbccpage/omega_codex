@@ -1,0 +1,44 @@
+{
+  "role": "positive",
+  "mechanism": "Each role uniquely covers one carrier point, so dropping any role changes the observation vector.",
+  "n": 4,
+  "cover": {
+    "enacted": [
+      0
+    ],
+    "embodied": [
+      1
+    ],
+    "extended": [
+      2
+    ],
+    "embedded": [
+      3
+    ]
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "role_cover"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "role_cover"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

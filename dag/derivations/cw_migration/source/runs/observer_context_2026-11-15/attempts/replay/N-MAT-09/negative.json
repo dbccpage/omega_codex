@@ -1,0 +1,62 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'the PR box violation is obviously certified' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "The exact verifier accepts the stand-in certificate and rejects its 1/1000 perturbation.",
+  "data": {
+    "cert": {
+      "A": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        "1",
+        "1",
+        "3/2"
+      ],
+      "c": [
+        "1",
+        "1"
+      ],
+      "x": [
+        "1",
+        "1/2"
+      ],
+      "y": [
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    "perturb": 2
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "primal-dual pair",
+      "objective 3/2 both sides"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "primal-dual pair",
+      "objective 3/2 both sides",
+      "the PR box violation is obviously certified"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

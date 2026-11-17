@@ -5191,6 +5191,84 @@
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json"
     },
     {
+      "module": "SnfRetirement.BqnfSlice",
+      "namespace": "SnfRetirement.BqnfSlice.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json"
+    },
+    {
+      "module": "SnfRetirement.ExternalBqnf",
+      "namespace": "SnfRetirement.ExternalBqnf.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["SnfRetirement.BqnfSlice"],
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.AtlasSpineLinks",
+      "standalone": true,
+      "namespace": "AtlasSpineLinks.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/atlas_spine_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.CodeArena",
+      "standalone": true,
+      "namespace": "CodeArena.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/code_arena_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.PerceptionDivergence",
+      "standalone": true,
+      "namespace": "PerceptionDivergence.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/perception_divergence_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.DeficiencyLp",
+      "standalone": true,
+      "namespace": "DeficiencyLp.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/deficiency_lp_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.ProbabilisticGluing",
+      "standalone": true,
+      "namespace": "ProbabilisticGluing.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/probabilistic_gluing_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.CochainBoundary",
+      "standalone": true,
+      "namespace": "CochainBoundary.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/cochain_boundary_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.GuardedQuery",
+      "standalone": true,
+      "namespace": "GuardedQuery.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/guarded_query_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.ReportFibers",
+      "standalone": true,
+      "namespace": "ReportFibers.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/report_fibers_verification.json"
+    },
+    {
       "module": "WitnessedDifference.SequentialRetention",
       "namespace": "WitnessedDifference.SequentialRetention.",
       "allowed_axioms": ["propext", "Quot.sound"],

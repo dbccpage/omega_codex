@@ -1,0 +1,8 @@
+{
+  "role": "negative",
+  "mechanism": "recovery is declared although injected indifferent voices outnumber the threshold",
+  "base_truth_sensitive": 5,
+  "injected_indifferent": 6,
+  "injected_fixed_report": 1,
+  "declared_recovery": true
+}

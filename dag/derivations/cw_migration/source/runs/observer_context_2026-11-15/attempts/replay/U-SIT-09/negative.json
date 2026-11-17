@@ -1,0 +1,58 @@
+{
+  "role": "negative",
+  "mechanism": "Conjunctive reading on the same carrier: KerLE holds through joint separation, but the enacted and extended per-role inclusions each fail, so conjunction is not equivalent.",
+  "reading": "conjunctive",
+  "n": 3,
+  "E": [
+    0,
+    1,
+    2
+  ],
+  "L": {
+    "enacted": [
+      0,
+      0,
+      1
+    ],
+    "embodied": [
+      0,
+      1,
+      1
+    ],
+    "extended": [
+      0,
+      0,
+      0
+    ],
+    "embedded": [
+      0,
+      0,
+      0
+    ]
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "role_observations"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "role_observations"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

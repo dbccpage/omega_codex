@@ -1,0 +1,9 @@
+{
+  "role": "positive",
+  "mechanism": "accountability needs an obligation declared at or before the error time",
+  "accountability_rule": "obligation_at_error_time",
+  "indifference_at": 0,
+  "obligation_declared_at": 1,
+  "review_time": 2,
+  "governing_override": false
+}

@@ -1,0 +1,42 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'all four modes surely match' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "The replayed enacted flow score equals the receipt value 0.86875.",
+  "data": {
+    "required_modes": [
+      "enacted",
+      "embedded",
+      "extended",
+      "enactive"
+    ],
+    "receipt": {
+      "enacted": "0.86875"
+    },
+    "replay": {
+      "enacted": {
+        "retained": 139,
+        "total": 160
+      }
+    }
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "enacted 139/160",
+      "receipt 0.86875"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "enacted 139/160",
+      "receipt 0.86875",
+      "all four modes surely match"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

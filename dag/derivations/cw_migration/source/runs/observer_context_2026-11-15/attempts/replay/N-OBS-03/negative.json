@@ -1,0 +1,33 @@
+{
+  "role": "negative",
+  "mechanism": "a decoder change is claimed from observer context although the observation splits only a fiber where the target is constant",
+  "worlds": [
+    "w1",
+    "w2",
+    "w3",
+    "w4"
+  ],
+  "report": {
+    "w1": "a",
+    "w2": "a",
+    "w3": "b",
+    "w4": "b"
+  },
+  "runs": [
+    {
+      "target": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 1,
+        "w4": 1
+      },
+      "observation": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 0,
+        "w4": 1
+      },
+      "claimed_change": true
+    }
+  ]
+}

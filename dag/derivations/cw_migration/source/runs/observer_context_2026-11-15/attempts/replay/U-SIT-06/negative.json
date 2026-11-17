@@ -1,0 +1,44 @@
+{
+  "role": "negative",
+  "mechanism": "The embedded role covers only point 2, which the extended role also covers, so dropping either leaves the observation unchanged.",
+  "n": 4,
+  "cover": {
+    "enacted": [
+      0
+    ],
+    "embodied": [
+      1
+    ],
+    "extended": [
+      2
+    ],
+    "embedded": [
+      2
+    ]
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "role_cover"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "role_cover"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

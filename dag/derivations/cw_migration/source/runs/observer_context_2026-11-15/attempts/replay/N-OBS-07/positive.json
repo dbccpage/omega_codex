@@ -1,0 +1,49 @@
+{
+  "role": "positive",
+  "mechanism": "declared reasoning and learning mechanisms reproduce their specified report sequences",
+  "runs": [
+    {
+      "mechanism": "reasoning",
+      "input": {
+        "claim": "c",
+        "evidence": [
+          "e1",
+          "e2"
+        ],
+        "rules": [
+          {
+            "if": [
+              "e1",
+              "e2"
+            ],
+            "then": "c"
+          }
+        ]
+      },
+      "expected": [
+        "unwarranted",
+        "warranted"
+      ]
+    },
+    {
+      "mechanism": "learning",
+      "input": {
+        "worlds": [
+          "w1",
+          "w2",
+          "w3"
+        ],
+        "actual": "w2",
+        "values": {
+          "w1": 0,
+          "w2": 0,
+          "w3": 1
+        }
+      },
+      "expected": [
+        "w1,w2,w3",
+        "w1,w2"
+      ]
+    }
+  ]
+}

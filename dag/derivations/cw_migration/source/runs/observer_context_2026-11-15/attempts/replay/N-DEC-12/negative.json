@@ -1,0 +1,65 @@
+{
+  "role": "negative",
+  "mechanism": "Same institution, but the reported audit labels W_T an encoding fault although the fabricated witness was knowingly listed.",
+  "institution": {
+    "W": [
+      {
+        "id": "w1",
+        "receipt": "r1"
+      },
+      {
+        "id": "w2",
+        "receipt": null,
+        "knowing": true
+      }
+    ],
+    "R": [
+      {
+        "id": "rule1",
+        "versions": [
+          "v1",
+          "v1"
+        ],
+        "change_receipt": null
+      }
+    ],
+    "A": [
+      {
+        "claim": "c1",
+        "warrant": [
+          "w1"
+        ]
+      }
+    ]
+  },
+  "reported": {
+    "W": "encoding_fault",
+    "R": "clean",
+    "A": "clean"
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "witness_receipt"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "witness_receipt"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

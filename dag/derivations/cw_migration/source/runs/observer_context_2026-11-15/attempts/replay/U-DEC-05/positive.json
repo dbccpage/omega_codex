@@ -1,0 +1,26 @@
+{
+  "role": "positive",
+  "mechanism": "authority is derivable only from a proved mandate binding separate from the receipt; the receipt itself says none",
+  "receipts": [
+    {
+      "id": "r1",
+      "audit_pass": true,
+      "authority_effect": "none"
+    }
+  ],
+  "consumers": [
+    {
+      "name": "receipt_only",
+      "mandate_binding": null,
+      "derived_authority": false
+    },
+    {
+      "name": "with_mandate",
+      "mandate_binding": {
+        "proved": true,
+        "separate_from_receipt": true
+      },
+      "derived_authority": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "role": "positive",
+  "mechanism": "The positional memoriser looks up raw feature vectors; permuting positions makes its answer agree with the true label on only half the items.",
+  "learner": "positional_memorizer",
+  "perms": [
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ]
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "transfer_test"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "transfer_test"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

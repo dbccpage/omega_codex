@@ -1,0 +1,63 @@
+{
+  "role": "positive",
+  "mechanism": "three contexts, each requiring different values on its pair; overlaps agree but no global section exists",
+  "variables": [
+    "A",
+    "B",
+    "C"
+  ],
+  "domain": [
+    0,
+    1
+  ],
+  "contexts": {
+    "c1": {
+      "vars": [
+        "A",
+        "B"
+      ],
+      "allowed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "c2": {
+      "vars": [
+        "B",
+        "C"
+      ],
+      "allowed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "c3": {
+      "vars": [
+        "A",
+        "C"
+      ],
+      "allowed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  }
+}

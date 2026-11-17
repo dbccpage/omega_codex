@@ -1,0 +1,50 @@
+{
+  "role": "positive",
+  "mechanism": "validity is reported per rule; the old receipt stays accepted under R1 while the new check under R2 rejects its format",
+  "old_rule": "R1",
+  "new_rule": "R2",
+  "log": [
+    {
+      "op": "rule",
+      "name": "R1",
+      "accepts": [
+        "wet",
+        "typed"
+      ],
+      "t": 1
+    },
+    {
+      "op": "receipt",
+      "id": "r1",
+      "format": "wet",
+      "rule": "R1",
+      "status": "accepted",
+      "t": 2
+    },
+    {
+      "op": "rule_change",
+      "old": "R1",
+      "new": "R2",
+      "t": 3
+    },
+    {
+      "op": "rule",
+      "name": "R2",
+      "accepts": [
+        "typed"
+      ],
+      "t": 3
+    },
+    {
+      "op": "check",
+      "id": "c2",
+      "rule": "R2",
+      "status": "rejected",
+      "t": 4
+    }
+  ],
+  "validity_report": {
+    "R1": "valid",
+    "R2": "rejected"
+  }
+}

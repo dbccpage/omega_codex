@@ -1,0 +1,47 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'v0.4.0 is surely rigorous' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "The audit flags exactly the versions whose cover, overlap or global-section statement is implicit.",
+  "data": {
+    "pin": "arXiv:1102.0264v7",
+    "versions": [
+      {
+        "name": "v0.4.0",
+        "cover": true,
+        "overlap": true,
+        "global_section": false
+      },
+      {
+        "name": "v0.7.1",
+        "cover": true,
+        "overlap": true,
+        "global_section": true
+      }
+    ],
+    "declared_gaps": {
+      "v0.4.0": [
+        "global_section"
+      ]
+    }
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "illustrative audit table",
+      "pin arXiv:1102.0264v7"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "illustrative audit table",
+      "pin arXiv:1102.0264v7",
+      "v0.4.0 is surely rigorous"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

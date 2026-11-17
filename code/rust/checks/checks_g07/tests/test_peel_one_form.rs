@@ -343,12 +343,13 @@ fn search_agrees_with_exhaustive_search_three_forms() {
 // ---------- named instances ----------
 
 #[test]
-fn elementary_symmetric_cubic_has_seven_one_form_maps_and_no_linear_factor() {
+fn elementary_symmetric_cubic_has_seven_one_form_maps_and_one_is_a_factor() {
     // e3(a, b, c, d): on a + b = 0 it restricts to a (c + d), quadratic and not zero.
     let monos = all_triples(4);
     let valid: Vec<u64> = (1u64..16).filter(|&l| null_on(&monos, &annihilator(&[l], 4))).collect();
     assert_eq!(valid, vec![0b0011, 0b0101, 0b0110, 0b1001, 0b1010, 0b1100, 0b1111]);
-    // the cubic vanishes as a function on the kernel of exactly one of them (a + b + c + d)
+    // the cubic vanishes as a function on the kernel of exactly one of them: a + b + c + d
+    // divides it, and the other six maps are not factors
     let cubic: Vec<u64> = monos.iter().map(|&(i, j, k)| (1 << i) | (1 << j) | (1 << k)).collect();
     let vanishing: Vec<u64> = (1u64..16)
         .filter(|&l| (0u64..16).filter(|&x| !par(l & x)).all(|x| !eval_poly(&cubic, x)))

@@ -1,0 +1,32 @@
+{
+  "role": "negative",
+  "mechanism": "Verdict depends only on the count of ones, so permutations never change it and no framing-only case exists.",
+  "rule": "count",
+  "thr": 3,
+  "n": 5,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "premise_set"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 1,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 7,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "premise_set"
+        ],
+        "salience": 1,
+        "verdict": true
+      }
+    ]
+  }
+}

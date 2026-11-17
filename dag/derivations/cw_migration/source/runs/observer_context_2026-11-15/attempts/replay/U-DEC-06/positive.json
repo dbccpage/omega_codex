@@ -1,0 +1,81 @@
+{
+  "role": "positive",
+  "mechanism": "correction appends to an append-only log; presentation reordering leaves the log unchanged and is classified separately",
+  "cases": [
+    {
+      "name": "correction_append",
+      "declared": "append_correction",
+      "log_before": [
+        {
+          "id": "e1",
+          "assertion": "A",
+          "ts": 1,
+          "kind": "assertion"
+        }
+      ],
+      "log_after": [
+        {
+          "id": "e1",
+          "assertion": "A",
+          "ts": 1,
+          "kind": "assertion"
+        },
+        {
+          "id": "e2",
+          "kind": "correction",
+          "replaces": "e1",
+          "corrector": "u2",
+          "replacement": "A2",
+          "ts": 2
+        }
+      ],
+      "salience_before": [
+        "e1"
+      ],
+      "salience_after": [
+        "e2",
+        "e1"
+      ]
+    },
+    {
+      "name": "salience_only",
+      "declared": "salience_change",
+      "log_before": [
+        {
+          "id": "e1",
+          "assertion": "A",
+          "ts": 1,
+          "kind": "assertion"
+        },
+        {
+          "id": "e3",
+          "assertion": "B",
+          "ts": 1,
+          "kind": "assertion"
+        }
+      ],
+      "log_after": [
+        {
+          "id": "e1",
+          "assertion": "A",
+          "ts": 1,
+          "kind": "assertion"
+        },
+        {
+          "id": "e3",
+          "assertion": "B",
+          "ts": 1,
+          "kind": "assertion"
+        }
+      ],
+      "salience_before": [
+        "e1",
+        "e3"
+      ],
+      "salience_after": [
+        "e3",
+        "e1"
+      ]
+    }
+  ]
+}

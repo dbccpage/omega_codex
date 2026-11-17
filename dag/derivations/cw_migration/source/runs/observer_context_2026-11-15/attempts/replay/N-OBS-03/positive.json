@@ -1,0 +1,48 @@
+{
+  "role": "positive",
+  "mechanism": "observation splits a fiber; the decoder changes only where the target is non-constant on that fiber",
+  "worlds": [
+    "w1",
+    "w2",
+    "w3",
+    "w4"
+  ],
+  "report": {
+    "w1": "a",
+    "w2": "a",
+    "w3": "b",
+    "w4": "b"
+  },
+  "runs": [
+    {
+      "target": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 1,
+        "w4": 1
+      },
+      "observation": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 0,
+        "w4": 1
+      },
+      "claimed_change": false
+    },
+    {
+      "target": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 1,
+        "w4": 0
+      },
+      "observation": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 0,
+        "w4": 1
+      },
+      "claimed_change": true
+    }
+  ]
+}

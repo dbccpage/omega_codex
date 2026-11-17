@@ -1,0 +1,37 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "There are 8 simple graphs on 3 labelled nodes, and the five-versus-six observer discrepancy is open.",
+  "data": {
+    "receipt_graph_count": 8,
+    "observers": [
+      "o1",
+      "o2",
+      "o3",
+      "o4",
+      "o5"
+    ],
+    "later_text_count": 6,
+    "discrepancy_status": "open",
+    "iso_classes": 4
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "8 edge subsets",
+      "observer discrepancy open"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "8 edge subsets",
+      "observer discrepancy open"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

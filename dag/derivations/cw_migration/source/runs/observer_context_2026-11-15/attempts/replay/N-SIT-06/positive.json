@@ -1,0 +1,71 @@
+{
+  "role": "positive",
+  "mechanism": "update rule adds only exposed bits not yet monitored; rehearsal re-exposes already monitored bits, transfer exposes new ones",
+  "domains": {
+    "A": [
+      0,
+      1
+    ],
+    "B": [
+      2,
+      3
+    ]
+  },
+  "question": [
+    0,
+    1
+  ],
+  "sat": 10,
+  "rehearsal_epochs": 100,
+  "rule": "novel_bits_only",
+  "rehearsal": {
+    "domain": "A",
+    "bits": [
+      0,
+      1
+    ],
+    "context": []
+  },
+  "transfer": {
+    "domain": "B",
+    "bits": [
+      2,
+      3
+    ],
+    "context": []
+  },
+  "ledger": {
+    "claim": "the agent now handles domain B",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

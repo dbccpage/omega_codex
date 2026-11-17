@@ -1,0 +1,43 @@
+{
+  "role": "negative",
+  "mechanism": "The promotion of s1 is accepted although the receipt sets at claim time and now are identical.",
+  "attempts": [
+    {
+      "claim": "s1",
+      "to": "proved",
+      "receipts_at_claim": [
+        "r1"
+      ],
+      "receipts_now": [
+        "r1"
+      ],
+      "decision": "accept",
+      "label": "manipulation_true_premises"
+    }
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "new_receipt"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "new_receipt"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

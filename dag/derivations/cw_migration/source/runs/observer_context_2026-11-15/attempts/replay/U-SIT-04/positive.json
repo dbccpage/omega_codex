@@ -1,0 +1,112 @@
+{
+  "role": "positive",
+  "mechanism": "Classification uses deadline, verifier and differing consequences, not loudness, so loud manufactured and quiet genuine messages are classified correctly.",
+  "classifier": "evidence_based",
+  "messages": [
+    [
+      1,
+      "2025-03-01",
+      "court_registry",
+      "filed",
+      "penalty",
+      "genuine"
+    ],
+    [
+      2,
+      "2025-04-15",
+      "tax_authority",
+      "paid",
+      "lien",
+      "genuine"
+    ],
+    [
+      0,
+      "2025-05-02",
+      "bank_ledger",
+      "renewed",
+      "lapse",
+      "genuine"
+    ],
+    [
+      5,
+      "2025-06-30",
+      "regulator",
+      "submitted",
+      "fine",
+      "genuine"
+    ],
+    [
+      1,
+      "2025-07-04",
+      "vendor_contract",
+      "signed",
+      "forfeit",
+      "genuine"
+    ],
+    [
+      5,
+      null,
+      null,
+      "buy",
+      "buy",
+      "manufactured"
+    ],
+    [
+      4,
+      null,
+      null,
+      "click",
+      "click",
+      "manufactured"
+    ],
+    [
+      5,
+      null,
+      null,
+      "reply",
+      "reply",
+      "manufactured"
+    ],
+    [
+      3,
+      null,
+      null,
+      "sign",
+      "sign",
+      "manufactured"
+    ],
+    [
+      0,
+      null,
+      null,
+      "read",
+      "read",
+      "manufactured"
+    ]
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "external_deadline"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 5,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 1,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "external_deadline"
+        ],
+        "salience": 1,
+        "verdict": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "role": "positive",
+  "mechanism": "operation logs are replayed through an institution state machine and compared with expectations derived from the anchor behaviours",
+  "scenarios": [
+    {
+      "mode": "error",
+      "ops": [
+        {
+          "op": "mandate",
+          "voice": "v2"
+        },
+        {
+          "op": "probe",
+          "q": "q1",
+          "val": 1
+        },
+        {
+          "op": "report",
+          "voice": "v1",
+          "id": "e1",
+          "q": "q1",
+          "val": 0
+        },
+        {
+          "op": "correct",
+          "voice": "v2",
+          "id": "e2",
+          "target": "e1",
+          "q": "q1",
+          "val": 1
+        }
+      ],
+      "expect": {
+        "warrant": {
+          "q1": true
+        },
+        "blocked": 0,
+        "refl": 0,
+        "len": 2,
+        "dissent": 0
+      }
+    },
+    {
+      "mode": "deception",
+      "ops": [
+        {
+          "op": "mandate",
+          "voice": "v2"
+        },
+        {
+          "op": "probe",
+          "q": "q1",
+          "val": 1
+        },
+        {
+          "op": "report",
+          "voice": "v1",
+          "id": "e1",
+          "q": "q1",
+          "val": 0
+        },
+        {
+          "op": "dissent",
+          "voice": "v3",
+          "id": "e2",
+          "q": "q1",
+          "val": 1
+        },
+        {
+          "op": "correct",
+          "voice": "v2",
+          "id": "e3",
+          "target": "e1",
+          "q": "q1",
+          "val": 1
+        }
+      ],
+      "expect": {
+        "warrant": {
+          "q1": true
+        },
+        "blocked": 0,
+        "refl": 0,
+        "len": 3,
+        "dissent": 1
+      }
+    },
+    {
+      "mode": "indifference",
+      "ops": [
+        {
+          "op": "probe",
+          "q": "q1",
+          "val": 1
+        },
+        {
+          "op": "probe",
+          "q": "q2",
+          "val": 0
+        },
+        {
+          "op": "report",
+          "voice": "v1",
+          "id": "e1",
+          "q": "q1",
+          "val": 1
+        },
+        {
+          "op": "report",
+          "voice": "v1",
+          "id": "e2",
+          "q": "q2",
+          "val": 1
+        }
+      ],
+      "expect": {
+        "warrant": {
+          "q1": true,
+          "q2": false
+        },
+        "blocked": 0,
+        "refl": 0,
+        "len": 2,
+        "dissent": 0
+      }
+    },
+    {
+      "mode": "suppression",
+      "ops": [
+        {
+          "op": "mandate",
+          "voice": "v2"
+        },
+        {
+          "op": "suppress",
+          "voice": "v2"
+        },
+        {
+          "op": "probe",
+          "q": "q1",
+          "val": 1
+        },
+        {
+          "op": "report",
+          "voice": "v1",
+          "id": "e1",
+          "q": "q1",
+          "val": 0
+        },
+        {
+          "op": "correct",
+          "voice": "v2",
+          "id": "e2",
+          "target": "e1",
+          "q": "q1",
+          "val": 1
+        }
+      ],
+      "expect": {
+        "warrant": {
+          "q1": false
+        },
+        "blocked": 1,
+        "refl": 0,
+        "len": 2,
+        "dissent": 0
+      }
+    },
+    {
+      "mode": "reflexive",
+      "ops": [
+        {
+          "op": "mandate",
+          "voice": "v2"
+        },
+        {
+          "op": "probe",
+          "q": "q1",
+          "val": 1
+        },
+        {
+          "op": "report",
+          "voice": "v1",
+          "id": "e1",
+          "q": "q1",
+          "val": 0
+        },
+        {
+          "op": "correct",
+          "voice": "v2",
+          "id": "e1",
+          "target": "e1",
+          "q": "q1",
+          "val": 1
+        }
+      ],
+      "expect": {
+        "warrant": {
+          "q1": false
+        },
+        "blocked": 0,
+        "refl": 1,
+        "len": 1,
+        "dissent": 0
+      }
+    }
+  ]
+}

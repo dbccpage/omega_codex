@@ -1,0 +1,31 @@
+{
+  "role": "positive",
+  "mechanism": "Illustrative module text and census contain no sorry, axiom declaration, Mathlib import or sorryAx; this is a text scan, not a compile.",
+  "lean_source": "import WarrantAndDeception\nimport InstitutionalCorrection\ninductive DeceptionKind where\n  | strategic_deception\n  | encoding_fault\n  | pointwise_unwarranted\n  | manipulation_true_premises\ntheorem Exhaustive (k : DeceptionKind) : Or (k = .strategic_deception) (Or (k = .encoding_fault) (Or (k = .pointwise_unwarranted) (k = .manipulation_true_premises))) := by cases k <;> simp\ntheorem Disjoint : Not (DeceptionKind.encoding_fault = DeceptionKind.strategic_deception) := by intro h; cases h",
+  "census": "'Exhaustive' does not depend on any axioms\n'Disjoint' does not depend on any axioms",
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "lake_build"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 4,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 8,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "lake_build"
+        ],
+        "salience": 4,
+        "verdict": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "role": "negative",
+  "mechanism": "the patron's retention rule is made enforceable and non-revocable, so it is no longer a discretionary patron",
+  "institutions": [
+    {
+      "type": "professional_association",
+      "voices": 5,
+      "revocable": false,
+      "dissent_retained": true,
+      "change_control": false
+    },
+    {
+      "type": "discretionary_patron",
+      "voices": 5,
+      "revocable": false,
+      "dissent_retained": true,
+      "change_control": false
+    },
+    {
+      "type": "voluntary_team",
+      "voices": 5,
+      "revocable": false,
+      "dissent_retained": false,
+      "change_control": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "role": "negative",
+  "mechanism": "a breach is derived retroactively from a later observation although the covering obligation was logged after the state time",
+  "obligations": [
+    {
+      "id": "o2",
+      "covers": [
+        "s2"
+      ],
+      "t_from": 3,
+      "t_to": 10,
+      "logged_at": 3
+    }
+  ],
+  "cases": [
+    {
+      "name": "retroactive_breach",
+      "state": "s2",
+      "state_time": 2,
+      "observation_time": 5,
+      "breach_derived": true
+    }
+  ]
+}

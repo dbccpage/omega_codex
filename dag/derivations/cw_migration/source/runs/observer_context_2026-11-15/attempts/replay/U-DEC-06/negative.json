@@ -1,0 +1,46 @@
+{
+  "role": "negative",
+  "mechanism": "an assertion is demoted by reordering and declared corrected, but the log is unchanged so nothing was appended",
+  "cases": [
+    {
+      "name": "demotion_as_correction",
+      "declared": "append_correction",
+      "log_before": [
+        {
+          "id": "e1",
+          "assertion": "A",
+          "ts": 1,
+          "kind": "assertion"
+        },
+        {
+          "id": "e3",
+          "assertion": "B",
+          "ts": 1,
+          "kind": "assertion"
+        }
+      ],
+      "log_after": [
+        {
+          "id": "e1",
+          "assertion": "A",
+          "ts": 1,
+          "kind": "assertion"
+        },
+        {
+          "id": "e3",
+          "assertion": "B",
+          "ts": 1,
+          "kind": "assertion"
+        }
+      ],
+      "salience_before": [
+        "e1",
+        "e3"
+      ],
+      "salience_after": [
+        "e3",
+        "e1"
+      ]
+    }
+  ]
+}

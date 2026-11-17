@@ -1,0 +1,64 @@
+{
+  "role": "negative",
+  "mechanism": "No case lists the extended role as its removal role, so the extended count is zero and coverage fails.",
+  "codes": {
+    "en": "enacted",
+    "eb": "embodied",
+    "ex": "extended",
+    "em": "embedded"
+  },
+  "cases": [
+    "en",
+    "eb",
+    "em",
+    "em",
+    "en",
+    "eb",
+    "em",
+    "em",
+    "en",
+    "eb",
+    "em",
+    "em",
+    "en",
+    "eb",
+    "em",
+    "em",
+    "en",
+    "eb",
+    "em",
+    "em",
+    "en",
+    "eb",
+    "em",
+    "em",
+    "en",
+    "eb",
+    "em"
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "removal_test"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "removal_test"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

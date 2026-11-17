@@ -1,0 +1,57 @@
+{
+  "role": "positive",
+  "mechanism": "Each category is a partial flag assignment; every pair differs on at least one flag with opposite required values, so no record matches two.",
+  "features": [
+    "intent",
+    "fabricated",
+    "mismatch",
+    "steering",
+    "unwarranted"
+  ],
+  "definitions": {
+    "strategic_deception": {
+      "intent": true,
+      "fabricated": true
+    },
+    "manipulation_true_premises": {
+      "fabricated": false,
+      "steering": true
+    },
+    "encoding_fault": {
+      "intent": false,
+      "mismatch": true,
+      "steering": false
+    },
+    "pointwise_unwarranted": {
+      "intent": false,
+      "mismatch": false,
+      "steering": false,
+      "unwarranted": true
+    }
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "audit_record"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 1,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "audit_record"
+        ],
+        "salience": 1,
+        "verdict": true
+      }
+    ]
+  }
+}

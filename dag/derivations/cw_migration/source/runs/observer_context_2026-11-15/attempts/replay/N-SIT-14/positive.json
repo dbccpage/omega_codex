@@ -1,0 +1,104 @@
+{
+  "role": "positive",
+  "mechanism": "Lean receipt exits 0 with a standard axiom census; fibers are finite families over the base; the higher lift is recorded as outstanding",
+  "lean_receipt": {
+    "exit": 0,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "claims": [
+    {
+      "id": "lemma_0trunc",
+      "level": 0,
+      "status": "proved"
+    },
+    {
+      "id": "higher_lift",
+      "level": "infinity",
+      "status": "outstanding"
+    }
+  ],
+  "fibration": {
+    "base": [
+      "c1",
+      "c2"
+    ],
+    "fibers": {
+      "embodied": {
+        "c1": [
+          "x"
+        ],
+        "c2": [
+          "y",
+          "z"
+        ]
+      },
+      "enacted": {
+        "c1": [
+          "x"
+        ],
+        "c2": [
+          "y"
+        ]
+      },
+      "extended": {
+        "c1": [
+          "x"
+        ],
+        "c2": [
+          "y"
+        ]
+      },
+      "embedded": {
+        "c1": [
+          "x",
+          "w"
+        ],
+        "c2": [
+          "y"
+        ]
+      }
+    },
+    "total": {
+      "embodied": 3,
+      "enacted": 2,
+      "extended": 2,
+      "embedded": 3
+    }
+  },
+  "ledger": {
+    "claim": "the roles lift to fibrations at the 0-truncation level",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

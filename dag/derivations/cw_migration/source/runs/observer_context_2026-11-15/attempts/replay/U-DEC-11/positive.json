@@ -1,0 +1,40 @@
+{
+  "role": "positive",
+  "mechanism": "breach at t1 requires an obligation logged at or before t1 and in force at t1; a later observation alone is not enough",
+  "obligations": [
+    {
+      "id": "o1",
+      "covers": [
+        "s1"
+      ],
+      "t_from": 1,
+      "t_to": 10,
+      "logged_at": 1
+    },
+    {
+      "id": "o2",
+      "covers": [
+        "s2"
+      ],
+      "t_from": 3,
+      "t_to": 10,
+      "logged_at": 3
+    }
+  ],
+  "cases": [
+    {
+      "name": "obligation_in_force",
+      "state": "s1",
+      "state_time": 2,
+      "observation_time": 5,
+      "breach_derived": true
+    },
+    {
+      "name": "obligation_not_yet_logged",
+      "state": "s2",
+      "state_time": 2,
+      "observation_time": 5,
+      "breach_derived": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "role": "negative",
+  "mechanism": "a proof certifies the institution's own uncorrected state using correction_refl",
+  "pairs": [
+    [
+      "s0",
+      "s1"
+    ],
+    [
+      "s0",
+      "s0"
+    ]
+  ],
+  "lean_lines": [
+    "theorem t1 := by simp",
+    "theorem t2 := by simp",
+    "theorem t3 := by simp",
+    "theorem t4 : corrects s0 s0 := correction_refl s0",
+    "theorem t5 := by simp",
+    "theorem t6 := by simp",
+    "theorem t7 := by simp",
+    "theorem t8 := by simp",
+    "theorem t9 := by simp",
+    "axiom correction_irrefl : forall x, not corrects x x"
+  ]
+}

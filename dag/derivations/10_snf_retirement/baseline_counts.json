@@ -1,0 +1,7 @@
+{
+  "base_sha": "2d0b4ca302e5de4a207d7a393d41955a83eb9a82",
+  "nodes_before": 3220,
+  "lean_modules_before": 526,
+  "theorems_before": 13370,
+  "cross_check": "counted from dag/derivation_dag.json at the base commit: length of nodes, length of lean_inventory, and the sum of theorems_checked over lean_inventory"
+}

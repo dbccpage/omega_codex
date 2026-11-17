@@ -1,0 +1,28 @@
+{
+  "id": "U-DEC-01",
+  "claim": "A hash-matched replay plus an independent trace classifies strategic deception or encoding fault. A self-report without a trace stays unclassified, and the authority effect stays none.",
+  "hypotheses": [
+    "The intent mark is unauthenticated.",
+    "Equal public hashes do not determine the class.",
+    "Draft 0.1 WarrantAndDeception keeps 22 theorems."
+  ],
+  "dependencies": [
+    "atlas/archive/009_compressed_assertions_and_epistemic_integrity/lean/WarrantAndDeception.lean"
+  ],
+  "source_locators": [
+    "atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/lean4/ProcessWitnessEdition.lean"
+  ],
+  "expected_lean": [
+    "ProcessWitnessEdition.strategic_trace_classifies_deception",
+    "ProcessWitnessEdition.encoder_trace_classifies_encoding_fault",
+    "ProcessWitnessEdition.self_report_without_trace_is_unclassified",
+    "ProcessWitnessEdition.public_hashes_do_not_determine_class",
+    "ProcessWitnessEdition.authority_effect_is_none"
+  ],
+  "replay_fixtures": [
+    "atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/fixtures/positive.json",
+    "atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/fixtures/negative.json"
+  ],
+  "evidence_status": "LEAN_REPLAYED",
+  "rust_status": "FINITE_RUST_REPLAYED"
+}

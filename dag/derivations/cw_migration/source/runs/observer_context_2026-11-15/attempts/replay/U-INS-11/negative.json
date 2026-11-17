@@ -1,0 +1,9 @@
+{
+  "role": "negative",
+  "mechanism": "accountability is tested against obligations that exist at review time",
+  "accountability_rule": "obligation_at_review_time",
+  "indifference_at": 0,
+  "obligation_declared_at": 1,
+  "review_time": 2,
+  "governing_override": false
+}

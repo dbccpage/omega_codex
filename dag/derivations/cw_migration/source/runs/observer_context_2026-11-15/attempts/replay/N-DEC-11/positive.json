@@ -1,0 +1,49 @@
+{
+  "role": "positive",
+  "mechanism": "The rename step has a working inverse; the rounding step has no inverse that restores 12.7, so it is the unrepairable gap and the claim says so.",
+  "original": {
+    "amount": 12.7,
+    "unit": "kg"
+  },
+  "chain": [
+    {
+      "op": "rename",
+      "from": "amount",
+      "to": "qty"
+    },
+    {
+      "op": "round",
+      "field": "qty"
+    }
+  ],
+  "claimed_repairable": [
+    true,
+    false
+  ],
+  "gap_step": 1,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "compression_chain"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 8,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "compression_chain"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

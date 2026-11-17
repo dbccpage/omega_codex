@@ -1,0 +1,71 @@
+{
+  "role": "positive",
+  "mechanism": "Hardy-type box: P(A0=1,B0=1)>0 forces B1=1 and A1=1, but P(A1=1,B1=1)=0, and the CHSH value is 3",
+  "pin": {
+    "source": "arXiv:1102.0264v7",
+    "definition": "8.1",
+    "theorem": "8.3",
+    "locator_verified": false,
+    "claims_qm_theorem": false
+  },
+  "table": {
+    "A0B0": [
+      "1/4",
+      "0",
+      "0",
+      "3/4"
+    ],
+    "A0B1": [
+      "1/4",
+      "0",
+      "1/4",
+      "1/2"
+    ],
+    "A1B0": [
+      "1/4",
+      "1/4",
+      "0",
+      "1/2"
+    ],
+    "A1B1": [
+      "0",
+      "1/2",
+      "1/2",
+      "0"
+    ]
+  },
+  "ledger": {
+    "claim": "the Hardy box has a global section",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

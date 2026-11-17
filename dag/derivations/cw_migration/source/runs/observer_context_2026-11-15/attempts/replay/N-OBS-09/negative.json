@@ -1,0 +1,30 @@
+{
+  "role": "negative",
+  "mechanism": "provenance co-varies with context, so dropping either field creates no collision",
+  "testimonies": [
+    [
+      "Alice",
+      "felt warm",
+      "pre-kiss",
+      "reasoning"
+    ],
+    [
+      "Alice",
+      "felt warm",
+      "post-kiss",
+      "learning"
+    ],
+    [
+      "Alice",
+      "felt cold",
+      "pre-kiss",
+      "reasoning"
+    ],
+    [
+      "Bob",
+      "felt warm",
+      "pre-kiss",
+      "reasoning"
+    ]
+  ]
+}

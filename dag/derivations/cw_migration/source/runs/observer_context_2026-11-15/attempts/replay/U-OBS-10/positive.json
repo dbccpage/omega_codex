@@ -1,0 +1,68 @@
+{
+  "role": "positive",
+  "mechanism": "prayer/situated_practice: attention shift in both runs; evidence changes only where the declared rule admits introspective reports",
+  "runs": [
+    {
+      "rule": [
+        "external"
+      ],
+      "declared_case": "A",
+      "produced": [
+        {
+          "id": "p0",
+          "kind": "practice"
+        },
+        {
+          "id": "i1",
+          "kind": "introspective"
+        }
+      ],
+      "pre_evidence": [
+        "x0"
+      ],
+      "post_evidence": [
+        "x0"
+      ],
+      "attention_pre": [
+        0.5,
+        0.5
+      ],
+      "attention_post": [
+        0.8,
+        0.2
+      ]
+    },
+    {
+      "rule": [
+        "external",
+        "introspective"
+      ],
+      "declared_case": "B",
+      "produced": [
+        {
+          "id": "p0",
+          "kind": "practice"
+        },
+        {
+          "id": "i1",
+          "kind": "introspective"
+        }
+      ],
+      "pre_evidence": [
+        "x0"
+      ],
+      "post_evidence": [
+        "x0",
+        "i1"
+      ],
+      "attention_pre": [
+        0.5,
+        0.5
+      ],
+      "attention_post": [
+        0.8,
+        0.2
+      ]
+    }
+  ]
+}

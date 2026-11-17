@@ -1,0 +1,61 @@
+{
+  "role": "positive",
+  "mechanism": "a shared classical hidden variable is a mixture of deterministic strategies and stays within CHSH 2; only a correlator table with no joint distribution exceeds 2",
+  "hott_lift": "outstanding",
+  "behaviours": [
+    {
+      "name": "shared_classical_secret",
+      "mechanism": "shared_hidden_variable",
+      "claimed_violation": false,
+      "strategies": [
+        [
+          "1/4",
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          "1/4",
+          [
+            1,
+            -1,
+            -1,
+            1
+          ]
+        ],
+        [
+          "1/4",
+          [
+            -1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        [
+          "1/4",
+          [
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "nonlocal_table",
+      "mechanism": "nonsignaling_table",
+      "claimed_violation": true,
+      "E": [
+        "7/10",
+        "7/10",
+        "7/10",
+        "-7/10"
+      ]
+    }
+  ]
+}

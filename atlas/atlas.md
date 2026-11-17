@@ -2667,3 +2667,53 @@ The C19/C20 [recovery package](../dag/derivations/06_wdp/lggr_transport_recovery
 Current Rust reproduction instructions: [corrected source digest and library-path resolution](archive/001_projection_obstruction/REPRODUCTION.md). The archived release bytes and historical verification receipts are unchanged.
 
 The archived paper package [projection_obstruction_paper](archive/001_projection_obstruction/000_projection_obstruction/README.md) (`release_version: 6.9.26`, `code_version: 6.9.7`) is reconstructed from `theory_of_finite_quantum_mechanics/main@8a8c0e14e` together with the unique unexecuted 117-circuit IBM Open Plan QPU pilot from the former `projection_obstruction_taylor_review` folder ([protocol](archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/qpu_protocol.md), [runner](archive/001_projection_obstruction/000_projection_obstruction/code/republication/qpu_experiment.py)), with Rust numerical sweeps organized under [code/rust/](archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md) (`entropy_taylor.rs`, `graph_state_timing.rs`) and republication/PRA Python scripts consolidated under `code/republication/`. The standalone archive passes `verify_deposit.py` (`1,157` passed, `11` native tests deselected, `20` Mathlib theorems compiled under Lean `4.35.0`), `SignedCutCycle.lean` compiles under Lean `4.35.0` with `[propext]`, exact rational evidence scripts pass in standard and `-O` modes, both TeX manuscripts (`Pandoc 3.7.0.2`) and PDFs (`projection_obstruction.pdf` 84 pages and `docs/physical_review_a/manuscript.pdf` 6 pages via local `Tectonic 0.17.0`, `--only-cached`) build with clean log audits (`cycle_comparison.pdf` retains the upstream `8a8c0e14e` ReportLab plot while `cycle_comparison.csv` is tested), exact NumPy and Qiskit `2.6.2` `prepare` replay check all `117` QPU plan circuits, and the Rust sweeps match the archived CSVs after offline compilation against `anomalon`. Within the Atlas taxonomy, these archive artifacts sit beside the core `Lean 4.33.0` DAG nodes [TFQ-0325, TFQ-0600, TFQ-0609, TFQ-0611, TFQ-0613] without altering the core node buckets or module bindings. See [PO000-V6.9.26-ARCHIVE-SYNC](atlas_claim_ledger.md#po000-v6926-archive-sync) and [the reconstruction change log](atlas_change_log.md#2026-11-15--projection-obstruction-paper-reconstruction-v6926).
+
+## Simplex normal forms retirement
+
+### Classical relational contracts
+
+The classical contract family records eleven open obligations on the intake band [OWE-7000, OWE-7001, OWE-7002, OWE-7003, OWE-7004, OWE-7005, OWE-7006, OWE-7007, OWE-7008, OWE-7009, OWE-7010]. Each obligation is a contract declaration and stays open. The reading note is [the classical contract note](../dag/derivations/10_snf_retirement/m1_classical_contracts.md).
+
+### Epistemic observation contracts
+
+The epistemic contract family records one open obligation on the intake band [OWE-7050]. The other epistemic contracts do not pin an open obligation. Each recorded obligation is a contract declaration and stays open. The reading note is [the epistemic contract note](../dag/derivations/10_snf_retirement/m2_epistemic_contracts.md).
+
+### Derivation contracts
+
+The derivation contract family records twenty-three open obligations on the intake band [OWE-7100, OWE-7101, OWE-7102, OWE-7103, OWE-7104, OWE-7105, OWE-7106, OWE-7107, OWE-7108, OWE-7109, OWE-7110, OWE-7111, OWE-7112, OWE-7113, OWE-7114, OWE-7115, OWE-7116, OWE-7117, OWE-7118, OWE-7119, OWE-7120, OWE-7121, OWE-7122]. Isomorphism gauge, integer ray, and lawful skeletal filtration do not pin an open obligation. Each recorded obligation is a contract declaration and stays open. The reading note is [the derivation contract note](../dag/derivations/10_snf_retirement/m3_derivation_contracts.md).
+
+### Physics substrate contracts
+
+The physics contract family does not pin an open obligation. Each of the twenty-one yaml files has no proof_obligations key. Wording notes on the fermion-sign, Regge boundary-quotient, and Lorentzian causal triangulation files are not nodes. The reading note is [the physics contract note](../dag/derivations/10_snf_retirement/m4_physics_contracts.md).
+
+### Remaining contract families
+
+The remaining contract families record twenty-seven open obligations on the intake band [OWE-7300, OWE-7301, OWE-7302, OWE-7303, OWE-7304, OWE-7305, OWE-7306, OWE-7307, OWE-7308, OWE-7309, OWE-7310, OWE-7311, OWE-7312, OWE-7313, OWE-7314, OWE-7315, OWE-7316, OWE-7317, OWE-7318, OWE-7319, OWE-7320, OWE-7321, OWE-7322, OWE-7323, OWE-7324, OWE-7325, OWE-7326]. Rational-quotient files link to OWE-3540. Sign-switching files link to OWE-3541. This milestone leaves those two nodes as they stand. A contract with an empty proof_obligations list, and a contract whose yaml has no proof_obligations key, stays off the new id list. The AINF family token stays in the receipt path column. Each recorded obligation is a contract declaration and stays open. The cochain family contributes no obligation, and band B-GEO receives no assignment from this milestone. The reading note is [the remaining contract note](../dag/derivations/10_snf_retirement/m5_remaining_contracts.md).
+
+### Normal-form package tooling
+
+The package around the contract triples records nine open obligations on the intake band [OWE-7600, OWE-7601, OWE-7602, OWE-7603, OWE-7604, OWE-7605, OWE-7606, OWE-7607, OWE-7608]. The tower grammar states Obligation #2 and parsing laws 1, 5, and 6. The tower parser states Parsing Law 1. The wiring module states sequential associativity, severity-join commutativity, Merkle loss-chain accumulation, fail-closed short-circuit, and that certification is not authorization. A file outside those three modules does not pin an open obligation that m1 through m5 left unrecorded. It stays a schema, a diagram, a fixture, or an adapter. Python sources were not copied. The id block is OWE-7600 through OWE-7649. This milestone builds no Lean module. The reading note is [the package tooling note](../dag/derivations/10_snf_retirement/m6_package_tooling.md).
+
+### Atlas reading record
+
+The source atlas entry, the claim ledger, the change log, and the ten archive papers restate obligations already recorded in m1 through m6, or they are a reading index, a register, a census, or an empty file. This milestone adds no node. The id block is OWE-7650 through OWE-7699. Receipts that restate an owned obligation name that node. A file that does not pin an open obligation left unrecorded stays at none. The six headings in preexisting/atlas.md stay without a node. This milestone builds no Lean module. The reading note is [the atlas reading note](../dag/derivations/10_snf_retirement/m7_atlas_reading.md).
+
+### Source derivation corpus and BQNF records
+
+The source derivation index, the twelve corpus slices, and the BQNF fixtures, signatures, obligation map, and receipts restate obligations already recorded in m1 through m7, or they are wording notes, counts, deploy notes, fixtures, archived comparisons, or records owned by a later milestone. This milestone adds no node. The id block is OWE-7700 through OWE-7749. Receipts that restate an owned obligation name that node. A file that does not pin an open obligation left unrecorded stays at none. The two boundary-quotient index records stay at OWE-7325 and OWE-7326. Checked-slice Lean records stay with m9. The checker row stays with m10. The simulator replay and the frozen comparison are none because this repo does not rerun them and does not import Python. The bigquery wording note is not a node. Bands B-INTAKE, B-GEO, and B-PHYS receive no assignment from this milestone. This milestone builds no Lean module. The reading note is [the source corpus note](../dag/derivations/10_snf_retirement/m8_source_corpus.md).
+
+### Lean BQNF slice
+
+The boundary-quotient slice records thirteen checked statements on band B-GEO [DER-10000, DER-10001, DER-10002, DER-10003, DER-10004, DER-10005, DER-10006, DER-10007, DER-10008, DER-10009, DER-10010, DER-10011, DER-10012] in two core Lean modules, SnfRetirement.BqnfSlice and SnfRetirement.ExternalBqnf, with the executable twin code/rust/checks/checks_g03/src/bqnf_slice.rs. They sit off rungs R1 through R7. Each takes the Lean-core host admission from OWE-01. They discharge six historical obligations: repair composition, identity and d1 preservation [OWE-4546] by DER-10007; circulation invariance and the repair obstruction [OWE-3387] by DER-10002 and DER-10008; the scalar-mean histories [OWE-3389] by DER-10009; the (SUM, COUNT) separation and sound updates [OWE-3388] by DER-10010; the balanced defect [OWE-4547] by DER-10011; and the obstruction routes [OWE-4548] by DER-10012. The witnessed-difference separation stays on DER-01. DER-102 states pointed initiality. The reading note is [the boundary-quotient slice note](../dag/derivations/10_snf_retirement/m9_bqnf_slice.md).
+
+### Rust and Python checkers
+
+The finite exactness checker is DER-10050 on band B-GEO, ported to code/rust/checks/checks_g03/src/bqnf_exactness.rs. It sits off rungs R1 through R7 and takes the Lean-core host admission from OWE-01. It derives from DER-10002 (nonzero_circulation_rules_out_potential in SnfRetirement.BqnfSlice). The checker refuses a nonzero circulation as exact on the shared fixtures: a zero defect, a nonzero exact defect, an unfilled cycle with weights 1, 1, 1, a filled triangle with weights 1, 0, 0, and a disconnected exact graph. It has no Lean module of its own. The Python replay adapter is not copied. This repo does not import Python. The reading note is [the checker note](../dag/derivations/10_snf_retirement/m10_rust_python_checkers.md).
+
+### Source tests
+
+Thirteen pinned tests witness claims already recorded, or they are smoke, import wiring, or a forum check. This milestone adds no node. This milestone builds no Lean module. Python tests were not copied. The reading note is [the test suite note](../dag/derivations/10_snf_retirement/m11_test_suite.md).
+
+### Root files and scripts
+
+Ten pinned paths are an entry document, a license, an ignore rule, CI wiring, package metadata, or a smoke script. This milestone adds no node and no ledger claim row. This milestone builds no Lean module. Python smoke scripts were not copied. The reading note is [the root files note](../dag/derivations/10_snf_retirement/m12_root_files.md).

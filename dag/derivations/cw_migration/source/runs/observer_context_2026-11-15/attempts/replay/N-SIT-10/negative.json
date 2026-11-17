@@ -1,0 +1,66 @@
+{
+  "role": "negative",
+  "mechanism": "internal state also holds the low bit of y, whose parity differs between the two worlds, so a function of internal state matches every sign",
+  "expected_failure": "function_detects_sign",
+  "steps": 32,
+  "proxy_var": "x",
+  "objective_var": "y",
+  "x": {
+    "x0": 0,
+    "step": 1
+  },
+  "worlds": [
+    {
+      "y0": 0,
+      "dy": 1
+    },
+    {
+      "y0": 63,
+      "dy": -1
+    }
+  ],
+  "internal": [
+    [
+      "x",
+      4
+    ],
+    [
+      "y",
+      1
+    ]
+  ],
+  "ledger": {
+    "claim": "the objective is declining",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

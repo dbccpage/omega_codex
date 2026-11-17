@@ -1,0 +1,137 @@
+{
+  "role": "positive",
+  "mechanism": "declared coarse-graining into parity groups; warrant holds exactly when the target answer is a function of the coarse value",
+  "cases": [
+    {
+      "name": "pair_parity_total_xor",
+      "declared": true,
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "target": {
+        "kind": "xor",
+        "idx": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "claimed_warrant": true
+    },
+    {
+      "name": "pair_parity_majority",
+      "declared": true,
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "target": {
+        "kind": "threshold",
+        "k": 2
+      },
+      "claimed_warrant": false
+    },
+    {
+      "name": "single_bit_total_xor",
+      "declared": true,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "target": {
+        "kind": "xor",
+        "idx": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "claimed_warrant": true
+    },
+    {
+      "name": "identity_majority",
+      "declared": true,
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "target": {
+        "kind": "threshold",
+        "k": 2
+      },
+      "claimed_warrant": true
+    },
+    {
+      "name": "pair_parity_first_pair",
+      "declared": true,
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "target": {
+        "kind": "xor",
+        "idx": [
+          0,
+          1
+        ]
+      },
+      "claimed_warrant": true
+    },
+    {
+      "name": "pair_parity_first_bit",
+      "declared": true,
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "target": {
+        "kind": "xor",
+        "idx": [
+          0
+        ]
+      },
+      "claimed_warrant": false
+    }
+  ]
+}
