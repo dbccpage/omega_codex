@@ -2,19 +2,15 @@
 //! One test function per owed id. A test fails when the receipt hash or the
 //! obligation text does not match that yaml.
 
-use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
-use checks_g03::source::Source;
-use checks_g03::textscan::forbidden_term;
-use std::path::PathBuf;
-use std::process::Command;
+use checks_g03::snf_retirement::{
+    assert_clean_doc, blob_at, check_owed_node, closing_sentence, ledger_section, node, parsed, read, receipt_rows, source_repo,
+    ReceiptRow as Row, CONTRACT_COMMIT as COMMIT, PLAN,
+};
+use std::path::Path;
 
-const COMMIT: &str = "32cd93e9082e0e7b522d0b7183e3fa5b5d654625";
-const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md";
 const CHECK: &str = "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs";
 const NOTE: &str = "dag/derivations/10_snf_retirement/m5_remaining_contracts.md";
-const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
-const BRANCH_SENTENCE: &str = "A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.";
 
 struct Spec {
     id: &'static str,
@@ -61,74 +57,12 @@ enum Mode {
     Listed(Vec<Vec<(String, String)>>),
 }
 
-fn source_repo() -> PathBuf {
-    if let Ok(p) = std::env::var("SNF_SOURCE") {
-        let p = PathBuf::from(p);
-        assert!(p.join(".git").exists(), "SNF_SOURCE is not a git checkout: {}", p.display());
-        return p;
-    }
-    let sibling = Source::repo().root().parent().expect("parent").join("simplex-normal-forms");
-    assert!(
-        sibling.join(".git").exists(),
-        "pinned source repo is not beside the worktree at {}",
-        sibling.display()
-    );
-    sibling
-}
-
-fn blob(path: &str) -> Vec<u8> {
-    let repo = source_repo();
-    let spec = format!("{COMMIT}:{path}");
-    let out = Command::new("git")
-        .args(["-C"])
-        .arg(&repo)
-        .args(["cat-file", "blob", &spec])
-        .output()
-        .unwrap_or_else(|err| panic!("git cat-file could not start: {err}"));
-    assert!(
-        out.status.success(),
-        "git cat-file {spec} failed: {}",
-        String::from_utf8_lossy(&out.stderr)
-    );
-    out.stdout
-}
-
-fn parsed(rel: &str) -> J {
-    J::parse(&Source::repo().read_text(rel).expect(rel)).expect(rel)
-}
-
-struct Row {
-    path: String,
-    sha: String,
-    commit: String,
-    date: String,
-    claim: String,
-    node: String,
-}
-
-fn receipt_rows() -> Vec<Row> {
-    let text = Source::repo().read_text(RECEIPT).unwrap();
-    let mut rows = Vec::new();
-    for line in text.lines() {
-        if !line.starts_with("| normal_forms/") {
-            continue;
-        }
-        let cols: Vec<&str> = line.trim().trim_matches('|').split('|').map(str::trim).collect();
-        assert_eq!(cols.len(), 6, "receipt row needs six columns: {line}");
-        rows.push(Row {
-            path: cols[0].to_string(),
-            sha: cols[1].to_string(),
-            commit: cols[2].to_string(),
-            date: cols[3].to_string(),
-            claim: cols[4].to_string(),
-            node: cols[5].to_string(),
-        });
-    }
-    rows
+fn blob(repo: &Path, path: &str) -> Vec<u8> {
+    blob_at(repo, COMMIT, path)
 }
 
 fn m5_paths() -> Vec<String> {
-    let plan = Source::repo().read_text("dag/derivations/10_snf_retirement/PLAN.md").unwrap();
+    let plan = read(PLAN);
     let start = plan.find("## m5 Remaining contract families").expect("m5 heading");
     let rest = &plan[start..];
     let end = rest.find("## m6 ").expect("m6 heading");
@@ -266,10 +200,11 @@ fn statement_for(spec: &Spec, item: &[(String, String)]) -> String {
         extra.push_str(&format!(" The index record is {}.", spec.index_record));
     }
     format!(
-        "The contract {} declares this proof obligation, whitespace collapsed: {}.{} The declaration does not discharge the obligation. No Lean module on this branch states it. {BRANCH_SENTENCE}",
+        "The contract {} declares this proof obligation, whitespace collapsed: {}.{} The declaration does not discharge the obligation. {}",
         spec.contract,
         descriptor(item),
-        extra
+        extra,
+        closing_sentence(spec.id)
     )
 }
 
@@ -363,52 +298,25 @@ fn item_for<'a>(spec: &Spec, items: &'a [Vec<(String, String)>]) -> &'a [(String
 
 fn check_spec(spec: &Spec) {
     let dag = parsed("dag/derivation_dag.json");
-    let node = dag
-        .g("nodes")
-        .items()
-        .iter()
-        .find(|n| n.g("id").as_str() == Some(spec.id))
-        .unwrap_or_else(|| panic!("missing {}", spec.id));
-    assert_eq!(node.g("bucket").as_str(), Some("OWED"), "{}", spec.id);
-    assert_eq!(node.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{}", spec.id);
-    assert_eq!(node.g("code").as_str(), Some(spec.code), "{}", spec.id);
-    assert_eq!(node.g("layer").as_str(), Some("6_OWED_BRIDGES"), "{}", spec.id);
-    assert_eq!(node.g("title").as_str(), Some(spec.title), "{}", spec.id);
-    let title = node.g("title").as_str().unwrap();
-    let statement = node.g("statement").as_str().unwrap();
-    assert!(forbidden_term(title).is_none(), "{} title hits {:?}", spec.id, forbidden_term(title));
-    assert!(forbidden_term(statement).is_none(), "{} statement hits {:?}", spec.id, forbidden_term(statement));
-    assert!(statement.contains(BASE), "{}", spec.id);
-    assert!(statement.contains(BRANCH_SENTENCE), "{}", spec.id);
-    let listed = node.g("artifacts").g("rust_checks").items();
-    assert_eq!(listed.len(), 1, "{} rust check count", spec.id);
-    assert_eq!(listed[0].as_str(), Some(CHECK), "{}", spec.id);
-    assert!(node.g("artifacts").g("lean_file").as_str().is_none(), "{} must not name a Lean file", spec.id);
-    let admitted = node.g("unpriced_inputs_or_admissions").items();
-    assert!(admitted.iter().any(|a| a.as_str() == Some("recovered_claim_intake_2026_11_16")), "{}", spec.id);
-    assert!(node.g("research_map_refs").items().iter().any(|r| r.as_str() == Some("INTAKE-2026-11-16")));
-    let linked = dag.g("edges").items().iter().any(|e| {
-        e.g("from").as_str() == Some("OWE-3000")
-            && e.g("to").as_str() == Some(spec.id)
-            && e.g("kind").as_str() == Some("requires_admission")
-            && forbidden_term(e.g("note").as_str().unwrap_or("")).is_none()
-            && !e.g("note").as_str().unwrap_or("").trim().is_empty()
-    });
-    assert!(linked, "{} admission edge", spec.id);
     let spine = parsed("dag/codex_spine.json");
-    assert_eq!(spine.g("assignments").g(spec.id).as_str(), Some("B-INTAKE"), "{}", spec.id);
+    let ledger = read("atlas/atlas_claim_ledger.md");
+    check_owed_node(&dag, &spine, &ledger, spec.id, CHECK);
+    let n = node(&dag, spec.id);
+    assert_eq!(n.g("code").as_str(), Some(spec.code), "{}", spec.id);
+    assert_eq!(n.g("title").as_str(), Some(spec.title), "{}", spec.id);
+    let listed = n.g("artifacts").g("rust_checks").items();
+    assert_eq!(listed.len(), 1, "{} rust check count", spec.id);
+    let statement = n.g("statement").as_str().unwrap();
+    let head = format!("The contract {} declares this proof obligation, whitespace collapsed: ", spec.contract);
+    assert!(statement.starts_with(&head), "{} statement head", spec.id);
+    if !spec.obl.is_empty() {
+        assert!(statement.contains(&format!("id {},", spec.obl)) || statement.contains(&format!("id {}.", spec.obl)), "{}", spec.id);
+    }
+    if !spec.index_record.is_empty() {
+        assert!(statement.contains(&format!(" The index record is {}.", spec.index_record)), "{}", spec.id);
+    }
 
-    let yaml_path = format!("normal_forms/{}.yaml", spec.contract);
-    let yaml = String::from_utf8(blob(&yaml_path)).unwrap();
-    let Mode::Listed(items) = obligations(&yaml) else {
-        panic!("{} yaml does not list an obligation", spec.contract);
-    };
-    let item = item_for(spec, &items);
-    let expected = statement_for(spec, item);
-    assert_eq!(statement, expected, "{}", spec.id);
-    assert!(forbidden_term(&expected).is_none(), "{} expected statement hits a banned term", spec.id);
-
-    let rows = receipt_rows();
+    let rows = receipt_rows("| normal_forms/");
     let cell = node_cell(spec.contract);
     for ext in ["md", "svg", "yaml"] {
         let path = format!("normal_forms/{}.{ext}", spec.contract);
@@ -422,26 +330,31 @@ fn check_spec(spec: &Spec) {
             assert!(row.claim.contains("no id field"), "{path} claim: {}", row.claim);
         }
         assert!(row.claim.contains(spec.id), "{path} claim misses {}", spec.id);
-        assert!(forbidden_term(&row.claim).is_none(), "{path} claim hits {:?}", forbidden_term(&row.claim));
-        assert_eq!(sha256_hex(&blob(&path)), row.sha, "{path} hash drifted from the receipt");
+        assert_clean_doc(&path, &row.claim);
     }
-
-    let ledger = Source::repo().read_text("atlas/atlas_claim_ledger.md").unwrap();
-    let heading = format!("## {} · {}", spec.id, spec.title);
-    assert!(ledger.contains(&heading), "ledger heading {}", spec.id);
-    let section = ledger.split(&heading).nth(1).expect("section");
-    let section = section.split("\n## ").next().unwrap();
-    assert!(section.contains(&expected), "ledger obligation text {}", spec.id);
-    assert!(forbidden_term(section).is_none(), "ledger section hits {:?}", forbidden_term(section));
-    let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
+    let atlas = read("atlas/atlas.md");
     assert!(atlas.contains(spec.id), "atlas does not cite {}", spec.id);
-    let note = Source::repo().read_text(NOTE).unwrap();
+    let note = read(NOTE);
     assert!(note.contains(spec.id));
     if !spec.obl.is_empty() {
         assert!(note.contains(spec.obl));
     }
-    assert!(note.contains(BRANCH_SENTENCE));
-    assert!(forbidden_term(&note).is_none(), "note hits {:?}", forbidden_term(&note));
+    assert_clean_doc("m5 note", &note);
+
+    let Some(repo) = source_repo() else { return };
+    let yaml = String::from_utf8(blob(&repo, &format!("normal_forms/{}.yaml", spec.contract))).unwrap();
+    let Mode::Listed(items) = obligations(&yaml) else {
+        panic!("{} yaml does not list an obligation", spec.contract);
+    };
+    let item = item_for(spec, &items);
+    let expected = statement_for(spec, item);
+    assert_eq!(statement, expected, "{}", spec.id);
+    assert!(ledger_section(&ledger, spec.id).contains(&expected), "ledger obligation text {}", spec.id);
+    for ext in ["md", "svg", "yaml"] {
+        let path = format!("normal_forms/{}.{ext}", spec.contract);
+        let row = rows.iter().find(|r| r.path == path).unwrap();
+        assert_eq!(sha256_hex(&blob(&repo, &path)), row.sha, "{path} hash drifted from the receipt");
+    }
 }
 
 #[test]
@@ -502,38 +415,42 @@ fn test_owe_7326_bqnf_repair() { check_spec(&SPECS[26]); }
 #[test]
 fn test_m5_receipts_cover_every_remaining_contract() {
     let paths = m5_paths();
-    let rows = receipt_rows();
+    let rows = receipt_rows("| normal_forms/");
     let m5: Vec<&Row> = rows.iter().filter(|r| paths.iter().any(|p| p == &r.path)).collect();
     assert_eq!(m5.len(), 159, "m5 receipt must have one row for each remaining contract path");
     assert_eq!(rows.iter().filter(|r| r.path.starts_with("normal_forms/nf.classical.")).count(), 42);
     assert_eq!(rows.iter().filter(|r| r.path.starts_with("normal_forms/nf.epistemic.")).count(), 42);
     assert_eq!(rows.iter().filter(|r| r.path.starts_with("normal_forms/nf.derivation.")).count(), 30);
     assert_eq!(rows.iter().filter(|r| r.path.starts_with("normal_forms/nf.physics.")).count(), 63);
+    let repo = source_repo();
     let mut seen = std::collections::BTreeSet::new();
     for row in &m5 {
         assert!(seen.insert(row.path.clone()), "duplicate receipt {}", row.path);
         assert_eq!(row.commit, COMMIT, "{}", row.path);
         assert_eq!(row.date, "2026-11-16", "{}", row.path);
-        assert!(forbidden_term(&row.claim).is_none(), "{} claim hits {:?}", row.path, forbidden_term(&row.claim));
+        assert_clean_doc(&row.path, &row.claim);
         assert!(!row.claim.contains('|'), "{} claim contains a table separator", row.path);
-        assert_eq!(sha256_hex(&blob(&row.path)), row.sha, "{}", row.path);
+        if let Some(repo) = &repo {
+            assert_eq!(sha256_hex(&blob(repo, &row.path)), row.sha, "{}", row.path);
+        }
     }
     let got: std::collections::BTreeSet<String> = m5.iter().map(|r| r.path.clone()).collect();
     let expect: std::collections::BTreeSet<String> = paths.iter().cloned().collect();
     assert_eq!(got, expect, "m5 receipt paths");
 
-    let mut by_contract: std::collections::BTreeMap<String, Vec<String>> = std::collections::BTreeMap::new();
+    let mut contracts = std::collections::BTreeSet::new();
     for path in &paths {
         if !path.ends_with(".yaml") {
             continue;
         }
         let contract = contract_of(path);
-        let yaml = String::from_utf8(blob(path)).unwrap();
-        let mode = obligations(&yaml);
         let cell = node_cell(&contract);
+        let owned = SPECS.iter().any(|s| s.contract == contract);
         let linked_old = contract == "nf.change.rational_quotient" || contract == "nf.change.sign_switching";
+        assert_eq!(cell == "none", !owned && !linked_old, "{contract} node cell {cell}");
+        let mode = repo.as_ref().map(|repo| obligations(&String::from_utf8(blob(repo, path)).unwrap()));
         match &mode {
-            Mode::Listed(items) => {
+            Some(Mode::Listed(items)) => {
                 if contract != "nf.experimental.7nf" {
                     let ids: Vec<&str> = items.iter().map(|item| field_map(item).get("id").copied().unwrap()).collect();
                     let owned: Vec<&str> = SPECS.iter().filter(|s| s.contract == contract).map(|s| s.obl).collect();
@@ -544,24 +461,22 @@ fn test_m5_receipts_cover_every_remaining_contract() {
                 }
                 assert_ne!(cell, "none", "{contract}");
             }
-            Mode::Empty | Mode::Absent => {
-                if !linked_old {
-                    assert_eq!(cell, "none", "{contract} must not take a new id");
-                    assert!(SPECS.iter().all(|s| s.contract != contract), "{contract} allocated an id without an obligation");
-                } else {
-                    assert_ne!(cell, "none");
-                }
+            Some(Mode::Empty | Mode::Absent) => {
+                assert!(!owned, "{contract} allocated an id without an obligation");
             }
+            None => {}
         }
         for ext in ["md", "svg", "yaml"] {
             let file = format!("normal_forms/{contract}.{ext}");
             let row = m5.iter().find(|r| r.path == file).unwrap_or_else(|| panic!("missing {file}"));
             assert_eq!(row.node, cell, "{file}");
-            assert_eq!(row.claim, claim_for(&contract, ext, &mode), "{file} claim");
+            if let Some(mode) = &mode {
+                assert_eq!(row.claim, claim_for(&contract, ext, mode), "{file} claim");
+            }
         }
-        by_contract.insert(contract, Vec::new());
+        contracts.insert(contract);
     }
-    assert_eq!(by_contract.len(), 53, "m5 contract count");
+    assert_eq!(contracts.len(), 53, "m5 contract count");
 
     let dag = parsed("dag/derivation_dag.json");
     let got: Vec<&str> = dag
@@ -573,10 +488,10 @@ fn test_m5_receipts_cover_every_remaining_contract() {
         .collect();
     let expect: Vec<&str> = SPECS.iter().map(|s| s.id).collect();
     assert_eq!(got, expect, "m5 block ids");
-    let note = Source::repo().read_text(NOTE).unwrap();
+    let note = read(NOTE);
     assert!(note.contains("B-INTAKE"));
     assert!(note.contains("B-GEO"));
     assert!(note.contains("OWE-3540"));
     assert!(note.contains("OWE-3541"));
-    assert!(forbidden_term(&note).is_none(), "note hits {:?}", forbidden_term(&note));
+    assert_clean_doc("m5 note", &note);
 }

@@ -28,4 +28,4 @@ distinct_of_witnessed_difference matches irrefl_witness_ne on DER-01 and is not 
 
 Receipt paths: lean4/.gitkeep, lean4/lake-manifest.json, lean4/lakefile.toml, lean4/lean-toolchain, lean4/SimplexNf.lean, lean4/SimplexNf/Axioms.lean, lean4/SimplexNf/BqnfSlice.lean, lean4/SimplexNf/ExternalBqnf.lean.
 
-The axiom report (axioms_report.txt, 28 theorems) stays inside propext and Quot.sound. Five theorems depend on no axioms.
+The axiom report (axioms_report.txt, 28 theorems) stays inside propext and Quot.sound. Four theorems depend on no axioms.

@@ -1,6 +1,6 @@
 # Root files and scripts
 
-Milestone m12 receipts the ten pinned root and script paths. Each row is none. The reason is an entry document, a license, an ignore rule, CI wiring, package metadata, or a smoke script. This milestone adds no node and no ledger claim row. No Lean module is built on this branch. The comparison base is 2d0b4ca302e5de4a207d7a393d41955a83eb9a82.
+Milestone m12 receipts the ten pinned root and script paths. Each row is none. The reason is an entry document, a license, an ignore rule, CI wiring, package metadata, or a smoke script. This milestone adds no node and no ledger claim row. This milestone builds no Lean module. The comparison base is 2d0b4ca302e5de4a207d7a393d41955a83eb9a82.
 
 Python smoke scripts are receipted and were not copied into this repo. This repo does not run Python. The browser smoke script was not copied.
 

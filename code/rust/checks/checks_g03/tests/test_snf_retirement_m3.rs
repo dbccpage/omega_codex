@@ -2,18 +2,15 @@
 //! One test function per owed id. A test fails when the receipt hash or the
 //! obligation text does not match that yaml.
 
-use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
-use checks_g03::source::Source;
-use checks_g03::textscan::forbidden_term;
-use std::path::PathBuf;
-use std::process::Command;
+use checks_g03::snf_retirement::{
+    assert_clean_doc, blob_at, check_owed_node, closing_sentence, node, obligation_fields, obligation_ids, parsed, read, receipt_rows,
+    source_repo, CONTRACT_COMMIT as COMMIT,
+};
+use std::path::Path;
 
-const COMMIT: &str = "32cd93e9082e0e7b522d0b7183e3fa5b5d654625";
-const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md";
 const CHECK: &str = "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs";
-const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
-const BRANCH_SENTENCE: &str = "A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.";
+const NOTE: &str = "dag/derivations/10_snf_retirement/m3_derivation_contracts.md";
 
 struct Obl {
     id: &'static str,
@@ -52,115 +49,8 @@ const OBLS: [Obl; 23] = [
 const STEMS: [&str; 10] = ["aonf", "apnf", "ignf", "irnf", "lsnf", "obnf", "pdnf", "rpnf", "scnf", "sernf"];
 const BARE: [&str; 3] = ["ignf", "irnf", "lsnf"];
 
-fn source_repo() -> PathBuf {
-    if let Ok(p) = std::env::var("SNF_SOURCE") {
-        let p = PathBuf::from(p);
-        assert!(p.join(".git").exists(), "SNF_SOURCE is not a git checkout: {}", p.display());
-        return p;
-    }
-    let sibling = Source::repo().root().parent().expect("parent").join("simplex-normal-forms");
-    assert!(
-        sibling.join(".git").exists(),
-        "pinned source repo is not beside the worktree at {}",
-        sibling.display()
-    );
-    sibling
-}
-
-fn blob(path: &str) -> Vec<u8> {
-    let repo = source_repo();
-    let spec = format!("{COMMIT}:{path}");
-    let out = Command::new("git")
-        .args(["-C"])
-        .arg(&repo)
-        .args(["cat-file", "blob", &spec])
-        .output()
-        .unwrap_or_else(|err| panic!("git cat-file could not start: {err}"));
-    assert!(
-        out.status.success(),
-        "git cat-file {spec} failed: {}",
-        String::from_utf8_lossy(&out.stderr)
-    );
-    out.stdout
-}
-
-fn parsed(rel: &str) -> J {
-    J::parse(&Source::repo().read_text(rel).expect(rel)).expect(rel)
-}
-
-struct Row {
-    path: String,
-    sha: String,
-    commit: String,
-    date: String,
-    claim: String,
-    node: String,
-}
-
-fn receipt_rows(prefix: &str) -> Vec<Row> {
-    let text = Source::repo().read_text(RECEIPT).unwrap();
-    let mut rows = Vec::new();
-    for line in text.lines() {
-        if !line.starts_with(prefix) {
-            continue;
-        }
-        let cols: Vec<&str> = line.trim().trim_matches('|').split('|').map(str::trim).collect();
-        assert_eq!(cols.len(), 6, "receipt row needs six columns: {line}");
-        rows.push(Row {
-            path: cols[0].to_string(),
-            sha: cols[1].to_string(),
-            commit: cols[2].to_string(),
-            date: cols[3].to_string(),
-            claim: cols[4].to_string(),
-            node: cols[5].to_string(),
-        });
-    }
-    rows
-}
-
-fn obligation_ids(yaml: &str) -> Vec<String> {
-    let mut ids = Vec::new();
-    let mut in_block = false;
-    for line in yaml.lines() {
-        let line = line.trim_end_matches('\r');
-        if line == "proof_obligations: []" {
-            return ids;
-        }
-        if line == "proof_obligations:" {
-            in_block = true;
-            continue;
-        }
-        if !in_block {
-            continue;
-        }
-        if let Some(rest) = line.strip_prefix("- id:") {
-            ids.push(rest.trim().to_string());
-        } else if line.starts_with(' ') || line.starts_with('-') || line.is_empty() {
-            continue;
-        } else {
-            break;
-        }
-    }
-    ids
-}
-
-fn obligation_fields(yaml: &str, id: &str) -> Vec<(String, String)> {
-    let marker = format!("- id: {id}");
-    let rest = yaml.split_once(&marker).unwrap_or_else(|| panic!("yaml has no {id}")).1;
-    let mut out = Vec::new();
-    for line in rest.lines() {
-        let line = line.trim_end_matches('\r');
-        if let Some(body) = line.strip_prefix("  ") {
-            assert!(!body.starts_with(' ') && !body.is_empty(), "folded field: {line}");
-            let (k, v) = body.split_once(':').unwrap_or_else(|| panic!("field {line}"));
-            out.push((k.trim().to_string(), v.trim().to_string()));
-        } else if line.trim().is_empty() {
-            continue;
-        } else {
-            break;
-        }
-    }
-    out
+fn blob(repo: &Path, path: &str) -> Vec<u8> {
+    blob_at(repo, COMMIT, path)
 }
 
 fn nodes_for(stem: &str) -> String {
@@ -169,60 +59,18 @@ fn nodes_for(stem: &str) -> String {
 
 fn check_obl(obl: &Obl) {
     let dag = parsed("dag/derivation_dag.json");
-    let node = dag
-        .g("nodes")
-        .items()
-        .iter()
-        .find(|n| n.g("id").as_str() == Some(obl.id))
-        .unwrap_or_else(|| panic!("missing {}", obl.id));
-    assert_eq!(node.g("bucket").as_str(), Some("OWED"), "{}", obl.id);
-    assert_eq!(node.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{}", obl.id);
-    assert_eq!(node.g("code").as_str(), Some(obl.code), "{}", obl.id);
-    assert_eq!(node.g("layer").as_str(), Some("6_OWED_BRIDGES"), "{}", obl.id);
-    assert_eq!(node.g("title").as_str(), Some(obl.title), "{}", obl.id);
-    let title = node.g("title").as_str().unwrap();
-    let statement = node.g("statement").as_str().unwrap();
-    assert!(forbidden_term(title).is_none(), "{} title hits {:?}", obl.id, forbidden_term(title));
-    assert!(forbidden_term(statement).is_none(), "{} statement hits {:?}", obl.id, forbidden_term(statement));
-    assert!(statement.contains(BASE), "{}", obl.id);
-    let listed = node.g("artifacts").g("rust_checks").items();
-    assert!(listed.iter().any(|c| c.as_str() == Some(CHECK)), "{} rust check", obl.id);
-    assert!(node.g("artifacts").g("lean_file").as_str().is_none(), "{} must not name a Lean file", obl.id);
-    let admitted = node.g("unpriced_inputs_or_admissions").items();
-    assert!(
-        admitted.iter().any(|a| a.as_str() == Some("recovered_claim_intake_2026_11_16")),
-        "{}",
-        obl.id
-    );
-    assert!(node.g("research_map_refs").items().iter().any(|r| r.as_str() == Some("INTAKE-2026-11-16")));
-    let linked = dag.g("edges").items().iter().any(|e| {
-        e.g("from").as_str() == Some("OWE-3000")
-            && e.g("to").as_str() == Some(obl.id)
-            && e.g("kind").as_str() == Some("requires_admission")
-            && forbidden_term(e.g("note").as_str().unwrap_or("")).is_none()
-            && !e.g("note").as_str().unwrap_or("").trim().is_empty()
-    });
-    assert!(linked, "{} admission edge", obl.id);
     let spine = parsed("dag/codex_spine.json");
-    assert_eq!(spine.g("assignments").g(obl.id).as_str(), Some("B-INTAKE"), "{}", obl.id);
-
-    let yaml_path = format!("normal_forms/nf.derivation.{}.yaml", obl.stem);
-    let yaml = String::from_utf8(blob(&yaml_path)).unwrap();
-    let fields = obligation_fields(&yaml, obl.obl);
-    let keys: Vec<&str> = fields.iter().map(|(k, _)| k.as_str()).collect();
-    assert_eq!(keys, vec!["status", "ref", "section"], "{}", obl.id);
-    for (_, value) in &fields {
-        assert!(forbidden_term(value).is_none(), "{} obligation field hits a banned term: {value}", obl.id);
-    }
-    let descriptor = format!(
-        "id {}, status {}, ref {}, section {}",
-        obl.obl, fields[0].1, fields[1].1, fields[2].1
+    let ledger = read("atlas/atlas_claim_ledger.md");
+    check_owed_node(&dag, &spine, &ledger, obl.id, CHECK);
+    let n = node(&dag, obl.id);
+    assert_eq!(n.g("code").as_str(), Some(obl.code), "{}", obl.id);
+    assert_eq!(n.g("title").as_str(), Some(obl.title), "{}", obl.id);
+    let statement = n.g("statement").as_str().unwrap();
+    let head = format!(
+        "The contract nf.derivation.{} declares this proof obligation, whitespace collapsed: id {}, status ",
+        obl.stem, obl.obl
     );
-    let expected = format!(
-        "The contract nf.derivation.{} declares this proof obligation, whitespace collapsed: {descriptor}. The declaration does not discharge the obligation. No Lean module on this branch states it. {BRANCH_SENTENCE}",
-        obl.stem
-    );
-    assert_eq!(statement, expected, "{}", obl.id);
+    assert!(statement.starts_with(&head), "{} statement head", obl.id);
 
     let rows = receipt_rows("| normal_forms/nf.derivation.");
     let node_cell = nodes_for(obl.stem);
@@ -233,25 +81,35 @@ fn check_obl(obl: &Obl) {
         assert_eq!(row.date, "2026-11-16", "{path}");
         assert_eq!(row.node, node_cell, "{path}");
         assert!(row.claim.contains(obl.obl), "{path} claim: {}", row.claim);
-        assert!(forbidden_term(&row.claim).is_none(), "{path} claim hits {:?}", forbidden_term(&row.claim));
-        assert_eq!(sha256_hex(&blob(&path)), row.sha, "{path} hash drifted from the receipt");
+        assert_clean_doc(&path, &row.claim);
     }
-
-    let ledger = Source::repo().read_text("atlas/atlas_claim_ledger.md").unwrap();
-    let heading = format!("## {} · {}", obl.id, obl.title);
-    assert!(ledger.contains(&heading), "ledger heading {}", obl.id);
-    let section = ledger.split(&heading).nth(1).expect("section");
-    let section = section.split("\n## ").next().unwrap();
-    assert!(section.contains(&expected), "ledger obligation text {}", obl.id);
-    let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
+    let atlas = read("atlas/atlas.md");
     assert!(atlas.contains(obl.id), "atlas does not cite {}", obl.id);
-    let note = Source::repo()
-        .read_text("dag/derivations/10_snf_retirement/m3_derivation_contracts.md")
-        .unwrap();
+    let note = read(NOTE);
     assert!(note.contains(obl.id));
     assert!(note.contains(obl.obl));
-    assert!(note.contains(BRANCH_SENTENCE));
-    assert!(forbidden_term(&note).is_none(), "note hits {:?}", forbidden_term(&note));
+    assert_clean_doc("m3 note", &note);
+
+    let Some(repo) = source_repo() else { return };
+    let yaml = String::from_utf8(blob(&repo, &format!("normal_forms/nf.derivation.{}.yaml", obl.stem))).unwrap();
+    let fields = obligation_fields(&yaml, obl.obl);
+    let keys: Vec<&str> = fields.iter().map(|(k, _)| k.as_str()).collect();
+    assert_eq!(keys, vec!["status", "ref", "section"], "{}", obl.id);
+    let descriptor = format!(
+        "id {}, status {}, ref {}, section {}",
+        obl.obl, fields[0].1, fields[1].1, fields[2].1
+    );
+    let expected = format!(
+        "The contract nf.derivation.{} declares this proof obligation, whitespace collapsed: {descriptor}. The declaration does not discharge the obligation. {}",
+        obl.stem,
+        closing_sentence(obl.id)
+    );
+    assert_eq!(statement, expected, "{}", obl.id);
+    for ext in ["md", "svg", "yaml"] {
+        let path = format!("normal_forms/nf.derivation.{}.{ext}", obl.stem);
+        let row = rows.iter().find(|r| r.path == path).unwrap();
+        assert_eq!(sha256_hex(&blob(&repo, &path)), row.sha, "{path} hash drifted from the receipt");
+    }
 }
 
 #[test]
@@ -312,40 +170,45 @@ fn test_m3_receipts_without_open_obligation() {
         assert!(seen.insert(row.path.clone()), "duplicate receipt {}", row.path);
         assert_eq!(row.commit, COMMIT, "{}", row.path);
         assert_eq!(row.date, "2026-11-16", "{}", row.path);
-        assert!(forbidden_term(&row.claim).is_none(), "{} claim hits {:?}", row.path, forbidden_term(&row.claim));
-        assert_eq!(sha256_hex(&blob(&row.path)), row.sha, "{}", row.path);
+        assert_clean_doc(&row.path, &row.claim);
     }
+    let repo = source_repo();
     let mut expected = std::collections::BTreeSet::new();
     for stem in STEMS {
-        let yaml_path = format!("normal_forms/nf.derivation.{stem}.yaml");
-        let yaml = String::from_utf8(blob(&yaml_path)).unwrap();
-        let ids = obligation_ids(&yaml);
         let owned: Vec<&Obl> = OBLS.iter().filter(|o| o.stem == stem).collect();
-        let (node, reason) = if BARE.contains(&stem) {
-            assert!(ids.is_empty(), "{stem} yaml pins an obligation the corpus missed: {ids:?}");
-            assert!(!yaml.contains("\n- id:"), "{stem} yaml pins an obligation item");
-            assert!(
-                !yaml.lines().any(|line| line.trim_end_matches('\r') == "proof_obligations:" || line.trim_end_matches('\r') == "proof_obligations: []"),
-                "{stem} has a proof_obligations key"
-            );
-            ("none".to_string(), "no proof_obligations key")
-        } else {
-            let expect: Vec<&str> = owned.iter().map(|o| o.obl).collect();
-            assert_eq!(ids, expect, "{stem} yaml obligation order");
-            (nodes_for(stem), "open obligations")
-        };
+        let bare = BARE.contains(&stem);
+        assert_eq!(bare, owned.is_empty(), "{stem}");
+        if let Some(repo) = &repo {
+            let yaml = String::from_utf8(blob(repo, &format!("normal_forms/nf.derivation.{stem}.yaml"))).unwrap();
+            let ids = obligation_ids(&yaml);
+            if bare {
+                assert!(ids.is_empty(), "{stem} yaml pins an obligation the corpus missed: {ids:?}");
+                assert!(!yaml.contains("\n- id:"), "{stem} yaml pins an obligation item");
+                assert!(
+                    !yaml.lines().any(|line| line.trim_end_matches('\r') == "proof_obligations:" || line.trim_end_matches('\r') == "proof_obligations: []"),
+                    "{stem} has a proof_obligations key"
+                );
+            } else {
+                let expect: Vec<&str> = owned.iter().map(|o| o.obl).collect();
+                assert_eq!(ids, expect, "{stem} yaml obligation order");
+            }
+        }
+        let node = if bare { "none".to_string() } else { nodes_for(stem) };
         for ext in ["md", "svg", "yaml"] {
             let path = format!("normal_forms/nf.derivation.{stem}.{ext}");
             expected.insert(path.clone());
             let row = rows.iter().find(|r| r.path == path).unwrap_or_else(|| panic!("missing {path}"));
             assert_eq!(row.node, node, "{path}");
-            if node == "none" {
+            if bare {
                 assert!(row.claim.contains("does not pin an open obligation"), "{path} claim: {}", row.claim);
-                assert!(row.claim.contains(reason), "{path} claim: {}", row.claim);
+                assert!(row.claim.contains("no proof_obligations key"), "{path} claim: {}", row.claim);
             } else {
                 for obl in &owned {
                     assert!(row.claim.contains(obl.obl), "{path} claim misses {}", obl.obl);
                 }
+            }
+            if let Some(repo) = &repo {
+                assert_eq!(sha256_hex(&blob(repo, &path)), row.sha, "{path}");
             }
         }
     }

@@ -1,6 +1,6 @@
 # Normal-form package tooling
 
-Milestone m6 receipts the package around the contract triples: catalog code, domain checkers, golden schemas, fixtures, SQL, diagrams that are not a contract triple, the tower parser, and the small result helpers. Ninety-six inventory paths are recorded. No file in that list has a top-level proof_obligations declaration. This milestone adds nine nodes for concrete obligations that m1 through m5 do not state. No Lean module is built on this branch. The id block OWE-7600 through OWE-7649 was empty before this milestone. This milestone uses OWE-7600 through OWE-7608. Spine band B-INTAKE receives those nine nodes. Bands B-GEO and B-PHYS receive no assignment from this milestone. The nodes stay off rungs R1 through R7.
+Milestone m6 receipts the package around the contract triples: catalog code, domain checkers, golden schemas, fixtures, SQL, diagrams that are not a contract triple, the tower parser, and the small result helpers. Ninety-six inventory paths are recorded. No file in that list has a top-level proof_obligations declaration. This milestone adds nine nodes for concrete obligations that m1 through m5 do not state. This milestone builds no Lean module. The id block OWE-7600 through OWE-7649 was empty before this milestone. This milestone uses OWE-7600 through OWE-7608. Spine band B-INTAKE receives those nine nodes. Bands B-GEO and B-PHYS receive no assignment from this milestone. The nodes stay off rungs R1 through R7.
 
 Python sources are receipted and were not copied into this repo.
 
@@ -24,7 +24,7 @@ The tower grammar states Obligation #2 and parsing laws 1, 5, and 6. The tower p
 | OWE-7607 | wiring | fail-closed short-circuit |
 | OWE-7608 | wiring | certification is not authorization |
 
-The declaration does not discharge the obligation. No Lean module on this branch states it.
+The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 DER-47, DER-55, DER-155, DER-192, and TFQ-0546 are neighbours. None of these receipt rows names them.
 

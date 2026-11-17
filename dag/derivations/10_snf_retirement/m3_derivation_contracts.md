@@ -1,6 +1,6 @@
 # Derivation contracts
 
-Milestone m3 records the open obligations of the nf.derivation family, including the measure obligations whose contract file is in this family. Each node is OWED with status OPEN_PROOF_OBLIGATION. No Lean module is built on this branch. The nodes sit on band B-INTAKE and take the recovered-claim admission from OWE-3000. They stay off rungs R1 through R7.
+Milestone m3 records the open obligations of the nf.derivation family, including the measure obligations whose contract file is in this family. Each node is OWED with status OPEN_PROOF_OBLIGATION. This milestone builds no Lean module. The nodes sit on band B-INTAKE and take the simplex normal forms intake admission snf_retirement_intake_2026_11_17 from OWE-7999. They stay off rungs R1 through R7.
 
 | Node | Contract | Obligation |
 | --- | --- | --- |

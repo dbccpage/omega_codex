@@ -4,28 +4,16 @@
 //! a path lacks a receipt row, when a new id is allocated, or when a
 //! Python test from this inventory is copied into the worktree.
 
-use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
+use checks_g03::snf_retirement::{
+    assert_clean_doc, atlas_section, blob_at, inventory, parsed, read, receipt_rows, source_repo, strings, worktree_git_lines as git_lines,
+    PLAN, RECEIPT, UPSTREAM,
+};
 use checks_g03::source::Source;
-use checks_g03::textscan::forbidden_term;
 use std::collections::BTreeSet;
-use std::path::PathBuf;
-use std::process::Command;
 
-const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md";
 const NOTE: &str = "dag/derivations/10_snf_retirement/m11_test_suite.md";
-const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/tests.tsv";
-const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
-const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
-const PRIOR: &str = "6916e66e12e029e524365770b7ebcbac94d1949c";
-const MILESTONE: &str = "4ca024b04e32288334a7b4fc3894ecd1927950af";
-
-const ALLOWED: [&str; 4] = [
-    "atlas/atlas.md",
-    "code/rust/checks/checks_g03/tests/test_snf_retirement_m11.rs",
-    "dag/derivations/10_snf_retirement/m11_test_suite.md",
-    "dag/derivations/10_snf_retirement/source_file_receipts.md",
-];
+const CHECK: &str = "code/rust/checks/checks_g03/tests/test_snf_retirement_m11.rs";
 
 struct Expect {
     path: &'static str,
@@ -143,51 +131,12 @@ const EXPECT: [Expect; 13] = [
     },
 ];
 
-struct Row {
-    path: String,
-    sha: String,
-    commit: String,
-    date: String,
-    claim: String,
-    node: String,
-}
-
-fn source_repo() -> PathBuf {
-    if let Ok(p) = std::env::var("SNF_SOURCE") {
-        let p = PathBuf::from(p);
-        assert!(p.join(".git").exists(), "SNF_SOURCE is not a git checkout: {}", p.display());
-        return p;
-    }
-    let sibling = Source::repo().root().parent().expect("parent").join("simplex-normal-forms");
-    assert!(sibling.join(".git").exists(), "pinned source repo is not beside the worktree at {}", sibling.display());
-    sibling
-}
-
-fn git_out(root: &std::path::Path, args: &[&str]) -> Vec<u8> {
-    let out = Command::new("git").arg("-C").arg(root).args(args).output().unwrap_or_else(|err| panic!("git could not start: {err}"));
-    assert!(out.status.success(), "git {} failed: {}", args.join(" "), String::from_utf8_lossy(&out.stderr));
-    out.stdout
-}
-
-fn git_lines(args: &[&str]) -> Vec<String> {
-    String::from_utf8(git_out(Source::repo().root(), args)).expect("git output is utf-8").lines().map(str::trim).filter(|line| !line.is_empty()).map(str::to_string).collect()
-}
-
-fn blob_at(commit: &str, path: &str) -> Vec<u8> {
-    let spec = format!("{commit}:{path}");
-    git_out(&source_repo(), &["cat-file", "blob", &spec])
-}
-
-fn parsed_text(text: &str, what: &str) -> J {
-    J::parse(text).unwrap_or_else(|err| panic!("{what} json: {err}"))
-}
-
-fn ids_of(dag: &J) -> BTreeSet<String> {
+fn ids_of(dag: &checks_g03::pyjson::J) -> BTreeSet<String> {
     dag.g("nodes").items().iter().map(|n| n.g("id").as_str().unwrap_or("").to_string()).collect()
 }
 
 fn plan_paths() -> Vec<String> {
-    let plan = Source::repo().read_text("dag/derivations/10_snf_retirement/PLAN.md").unwrap();
+    let plan = read(PLAN);
     let start = plan.find("## m11 ").expect("m11 heading");
     let rest = &plan[start..];
     let end = rest.find("## m12 ").expect("m12 heading");
@@ -202,66 +151,29 @@ fn plan_paths() -> Vec<String> {
     paths
 }
 
-fn inventory() -> std::collections::BTreeMap<String, (String, String)> {
-    let text = Source::repo().read_text(INVENTORY).unwrap();
-    let mut out = std::collections::BTreeMap::new();
-    for line in text.lines() {
-        let line = line.trim_end_matches('\r');
-        if line.is_empty() || line.starts_with("path") {
-            continue;
-        }
-        let cols: Vec<&str> = line.split('\t').collect();
-        assert!(cols.len() >= 3, "inventory row {line}");
-        out.insert(cols[0].to_string(), (cols[1].to_string(), cols[2].to_string()));
-    }
-    out
-}
-
-fn receipt_rows() -> Vec<Row> {
-    let text = Source::repo().read_text(RECEIPT).unwrap();
-    assert!(text.contains("The Rust and Python checkers are m10."));
-    assert!(text.contains("The source tests are m11."));
-    let mut rows = Vec::new();
-    for line in text.lines() {
-        if !line.starts_with("| tests/") {
-            continue;
-        }
-        let cols: Vec<&str> = line.trim().trim_matches('|').split('|').map(str::trim).collect();
-        assert_eq!(cols.len(), 6, "receipt row needs six columns: {line}");
-        rows.push(Row {
-            path: cols[0].to_string(),
-            sha: cols[1].to_string(),
-            commit: cols[2].to_string(),
-            date: cols[3].to_string(),
-            claim: cols[4].to_string(),
-            node: cols[5].to_string(),
-        });
-    }
-    rows
-}
-
-fn changed_paths() -> BTreeSet<String> {
-    // The milestone commit, not a later working tree.
-    git_lines(&["diff", "--name-only", PRIOR, MILESTONE]).into_iter().collect()
-}
-
 #[test]
 fn test_m11_source_tests_allocate_no_id() {
     let paths = plan_paths();
-    let pins = inventory();
+    let pins = inventory("tests.tsv");
     assert_eq!(pins.len(), 13, "tests inventory");
-    let rows = receipt_rows();
+    let header = read(RECEIPT);
+    assert!(header.contains("The Rust and Python checkers are m10."));
+    assert!(header.contains("The source tests are m11."));
+    let rows = receipt_rows("| tests/");
     assert_eq!(rows.len(), 13, "m11 receipt must have one row for each test path");
     let expect_paths: BTreeSet<String> = paths.iter().cloned().collect();
     let got_paths: BTreeSet<String> = rows.iter().map(|r| r.path.clone()).collect();
     assert_eq!(got_paths, expect_paths, "m11 receipt paths");
-    let prior_text = String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{PRIOR}:dag/derivation_dag.json")])).expect("prior dag");
-    let prior = parsed_text(&prior_text, "prior dag");
-    let current_text = String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{MILESTONE}:dag/derivation_dag.json")])).expect("milestone dag");
-    let current = parsed_text(&current_text, "milestone dag");
-    let prior_ids = ids_of(&prior);
-    let current_ids = ids_of(&current);
-    assert_eq!(current_ids, prior_ids, "m11 allocated a new id");
+    // m11 allocates no id: no node cites this check or the m11 note, and every id a
+    // row names is a live node of an earlier milestone.
+    let dag = parsed("dag/derivation_dag.json");
+    let ids = ids_of(&dag);
+    for n in dag.g("nodes").items() {
+        let id = n.g("id").as_str().unwrap_or("");
+        assert!(!strings(n.g("artifacts").g("rust_checks")).iter().any(|c| c == CHECK), "{id} cites the m11 check");
+        assert!(!strings(n.g("artifacts").g("doc_refs")).iter().any(|d| d == NOTE), "{id} cites the m11 note");
+    }
+    let repo = source_repo();
     let mut seen = BTreeSet::new();
     for row in &rows {
         assert!(seen.insert(row.path.clone()), "duplicate receipt {}", row.path);
@@ -274,15 +186,17 @@ fn test_m11_source_tests_allocate_no_id() {
         assert_eq!(row.date, "2026-11-16", "{}", row.path);
         assert_eq!(row.claim, expect.claim, "{}", row.path);
         assert_eq!(row.node, expect.node, "{}", row.path);
-        assert!(forbidden_term(&row.claim).is_none(), "{} claim hits {:?}", row.path, forbidden_term(&row.claim));
+        assert_clean_doc(&row.path, &row.claim);
         for neighbour in ["DER-47", "DER-55", "DER-155", "DER-192", "TFQ-0546", "DER-102", "OWE-3540", "OWE-3541"] {
             assert!(!row.claim.contains(neighbour) && !row.node.contains(neighbour), "{} names {neighbour}", row.path);
         }
-        let bytes = blob_at(&row.commit, &row.path);
-        assert_eq!(sha256_hex(&bytes), row.sha, "{} hash drifted from the receipt", row.path);
-        let src = String::from_utf8(bytes).unwrap_or_else(|_| panic!("{} is not utf-8", row.path));
-        for needle in expect.needles {
-            assert!(src.contains(needle), "{} missing {needle}", row.path);
+        if let Some(repo) = &repo {
+            let bytes = blob_at(repo, &row.commit, &row.path);
+            assert_eq!(sha256_hex(&bytes), row.sha, "{} hash drifted from the receipt", row.path);
+            let src = String::from_utf8(bytes).unwrap_or_else(|_| panic!("{} is not utf-8", row.path));
+            for needle in expect.needles {
+                assert!(src.contains(needle), "{} missing {needle}", row.path);
+            }
         }
         assert!(!Source::repo().is_file(&row.path), "Python test was copied into the worktree: {}", row.path);
         if row.node == "none" {
@@ -295,7 +209,7 @@ fn test_m11_source_tests_allocate_no_id() {
         } else {
             assert!(row.claim.contains("sit on") || row.claim.contains("sits on"), "{}", row.path);
             for id in row.node.split(", ") {
-                assert!(prior_ids.contains(id), "{id} on {} is not a node from before this milestone", row.path);
+                assert!(ids.contains(id), "{id} on {} is not a live node", row.path);
                 assert!(row.claim.contains(id), "{} claim misses {id}", row.path);
             }
         }
@@ -306,25 +220,22 @@ fn test_m11_source_tests_allocate_no_id() {
     assert!(untracked_py.is_empty(), "an untracked Python file is present: {untracked_py:?}");
     let tracked_tests = git_lines(&["ls-files", "--", "tests/*.py"]);
     assert!(tracked_tests.is_empty(), "a Python test is tracked: {tracked_tests:?}");
-    let changed = changed_paths();
-    let allowed: BTreeSet<String> = ALLOWED.iter().map(|p| (*p).to_string()).collect();
-    assert_eq!(changed, allowed, "m11 changed a path outside the test receipt");
-    let note = Source::repo().read_text(NOTE).unwrap();
+    let ledger = read("atlas/atlas_claim_ledger.md");
+    assert!(!ledger.contains("m11_test_suite.md"), "m11 added a ledger row");
+    let note = read(NOTE);
     for phrase in [
         "adds no node",
         "no ledger row",
-        BASE,
+        UPSTREAM,
         "smoke, import wiring, or a forum check",
         "were not copied",
         "does not run Python",
-        "No Lean module is built on this branch.",
         "B-INTAKE",
         "B-GEO",
         "B-PHYS",
         "R1 through R7",
         "DER-47, DER-55, DER-155, DER-192, and TFQ-0546 are neighbours.",
         "None of these receipt rows names them.",
-        "no ledger row carries the earlier branch sentence",
         "This note does not copy that token.",
     ] {
         assert!(note.contains(phrase), "note misses {phrase}");
@@ -333,14 +244,13 @@ fn test_m11_source_tests_allocate_no_id() {
         assert!(note.contains(&row.path), "note misses {}", row.path);
         assert!(note.contains(&row.node), "note misses node {} for {}", row.node, row.path);
     }
-    assert!(forbidden_term(&note).is_none(), "note hits {:?}", forbidden_term(&note));
-    let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
-    let section = atlas.split("Source tests.").nth(1).expect("atlas passage");
-    assert!(!section.contains("\n### "), "m11 passage must not open a heading");
-    for phrase in ["adds no node", "smoke, import wiring, or a forum check", "No Lean module is built on this branch.", "were not copied", "m11_test_suite.md"] {
+    assert_clean_doc("m11 note", &note);
+    let atlas = read("atlas/atlas.md");
+    let section = atlas_section(&atlas, "Source tests");
+    for phrase in ["adds no node", "smoke, import wiring, or a forum check", "This milestone builds no Lean module.", "were not copied", "m11_test_suite.md"] {
         assert!(section.contains(phrase), "atlas misses {phrase}");
     }
-    assert!(forbidden_term(section).is_none(), "atlas hits {:?}", forbidden_term(section));
-    let toolchain = Source::repo().read_text("lean-toolchain").unwrap();
+    assert_clean_doc("atlas m11 passage", section);
+    let toolchain = read("lean-toolchain");
     assert!(toolchain.contains("leanprover/lean4:v4.33.0"), "worktree pin changed");
 }

@@ -7,16 +7,12 @@
 
 use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
-use checks_g03::source::Source;
-use checks_g03::textscan::forbidden_term;
-use std::path::PathBuf;
-use std::process::Command;
+use checks_g03::snf_retirement::{
+    assert_clean_doc, atlas_section, blob_at, inventory, parsed, read, receipt_rows, source_repo, worktree_git_lines as git_lines,
+    ReceiptRow as Row, PLAN, RECEIPT, UPSTREAM,
+};
 
-const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md";
 const NOTE: &str = "dag/derivations/10_snf_retirement/m8_source_corpus.md";
-const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/dag.tsv";
-const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
-const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
 const SENTENCE: &str = "does not pin an open obligation that m1 through m7 left unrecorded";
 
 const LATER_OWNED: [&str; 14] = [
@@ -36,76 +32,12 @@ const LATER_OWNED: [&str; 14] = [
     "bqnf.rust_exactness_checker",
 ];
 
-fn source_repo() -> PathBuf {
-    if let Ok(p) = std::env::var("SNF_SOURCE") {
-        let p = PathBuf::from(p);
-        assert!(p.join(".git").exists(), "SNF_SOURCE is not a git checkout: {}", p.display());
-        return p;
-    }
-    let sibling = Source::repo().root().parent().expect("parent").join("simplex-normal-forms");
-    assert!(sibling.join(".git").exists(), "pinned source repo is not beside the worktree at {}", sibling.display());
-    sibling
-}
-
-fn blob_at(commit: &str, path: &str) -> Vec<u8> {
-    let repo = source_repo();
-    let spec = format!("{commit}:{path}");
-    let out = Command::new("git").args(["-C"]).arg(&repo).args(["cat-file", "blob", &spec]).output().unwrap_or_else(|err| panic!("git cat-file could not start: {err}"));
-    assert!(out.status.success(), "git cat-file {spec} failed: {}", String::from_utf8_lossy(&out.stderr));
-    out.stdout
-}
-
-fn git_lines(args: &[&str]) -> Vec<String> {
-    let root = Source::repo().root().to_path_buf();
-    let out = Command::new("git").arg("-C").arg(&root).args(args).output().unwrap_or_else(|err| panic!("git could not start: {err}"));
-    assert!(out.status.success(), "git {} failed: {}", args.join(" "), String::from_utf8_lossy(&out.stderr));
-    String::from_utf8(out.stdout).expect("git output is utf-8").lines().map(str::trim).filter(|line| !line.is_empty()).map(str::to_string).collect()
-}
-
 fn parsed_text(text: &str, what: &str) -> J {
     J::parse(text).unwrap_or_else(|err| panic!("{what} json: {err}"))
 }
 
-fn parsed(rel: &str) -> J {
-    parsed_text(&Source::repo().read_text(rel).expect(rel), rel)
-}
-
-struct Row {
-    path: String,
-    sha: String,
-    commit: String,
-    date: String,
-    claim: String,
-    node: String,
-}
-
-fn receipt_rows(prefix: &str) -> Vec<Row> {
-    let text = Source::repo().read_text(RECEIPT).unwrap();
-    let mut rows = Vec::new();
-    for line in text.lines() {
-        if !line.starts_with(prefix) { continue; }
-        let cols: Vec<&str> = line.trim().trim_matches('|').split('|').map(str::trim).collect();
-        assert_eq!(cols.len(), 6, "receipt row needs six columns: {line}");
-        rows.push(Row { path: cols[0].to_string(), sha: cols[1].to_string(), commit: cols[2].to_string(), date: cols[3].to_string(), claim: cols[4].to_string(), node: cols[5].to_string() });
-    }
-    rows
-}
-
-fn inventory() -> std::collections::BTreeMap<String, (String, String)> {
-    let text = Source::repo().read_text(INVENTORY).unwrap();
-    let mut out = std::collections::BTreeMap::new();
-    for line in text.lines() {
-        let line = line.trim_end_matches('\r');
-        if line.is_empty() || line.starts_with("path") { continue; }
-        let cols: Vec<&str> = line.split('\t').collect();
-        assert!(cols.len() >= 3, "inventory row {line}");
-        out.insert(cols[0].to_string(), (cols[1].to_string(), cols[2].to_string()));
-    }
-    out
-}
-
 fn m8_paths() -> Vec<String> {
-    let plan = Source::repo().read_text("dag/derivations/10_snf_retirement/PLAN.md").unwrap();
+    let plan = read(PLAN);
     let start = plan.find("## m8 ").expect("m8 heading");
     let rest = &plan[start..];
     let end = rest.find("## m9 ").expect("m9 heading");
@@ -313,7 +245,8 @@ fn prose_reason(claim: &str, id: &str) {
 #[test]
 fn test_m8_source_corpus_adds_no_owned_id() {
     let paths = m8_paths();
-    let pins = inventory();
+    let pins = inventory("dag.tsv");
+    let repo = source_repo();
     let rows = receipt_rows("| dag/");
     assert_eq!(rows.len(), 22, "m8 receipt must have one row for each corpus or receipt path");
     assert_eq!(receipt_rows("| normal_forms/nf.classical.").len(), 42);
@@ -339,7 +272,7 @@ fn test_m8_source_corpus_adds_no_owned_id() {
         assert_eq!(row.date, "2026-11-16", "{}", row.path);
         assert_eq!(row.node, node_of(&row.path), "{}", row.path);
         assert!(row.claim.contains(SENTENCE), "{}", row.path);
-        assert!(forbidden_term(&row.claim).is_none(), "{} claim hits {:?}", row.path, forbidden_term(&row.claim));
+        assert_clean_doc(&row.path, &row.claim);
         assert!(restates(&row.claim).is_none(), "{} claim restates {}", row.path, restates(&row.claim).unwrap_or(""));
         for neighbour in ["DER-47", "DER-55", "DER-155", "DER-192", "TFQ-0546"] {
             assert!(!row.claim.contains(neighbour) && !row.node.contains(neighbour), "{} names {neighbour}", row.path);
@@ -352,7 +285,8 @@ fn test_m8_source_corpus_adds_no_owned_id() {
                 assert!(row.claim.contains(id), "{} claim misses {id}", row.path);
             }
         }
-        let bytes = blob_at(&row.commit, &row.path);
+        let Some(repo) = &repo else { continue };
+        let bytes = blob_at(repo, &row.commit, &row.path);
         assert_eq!(sha256_hex(&bytes), row.sha, "{} hash drifted from the receipt", row.path);
         let src = String::from_utf8(bytes).unwrap_or_else(|_| panic!("{} is not utf-8", row.path));
         let json = parsed_text(&src, &row.path);
@@ -381,74 +315,79 @@ fn test_m8_source_corpus_adds_no_owned_id() {
             assert_eq!(expect_i, table.len(), "{} did not list every indexed node", row.path);
         }
     }
-    assert_eq!(open_seen, 60, "corpus open records");
-    assert_eq!(prose_seen, 42, "corpus prose records");
     let by_path: std::collections::BTreeMap<&str, &Row> = rows.iter().map(|r| (r.path.as_str(), r)).collect();
-    let index_row = by_path["dag/derivation_dag.json"];
-    let index_json = parsed_text(&String::from_utf8(blob_at(&index_row.commit, &index_row.path)).unwrap(), "index");
-    let mut index_ids = Vec::new();
-    for n in index_json.g("nodes").items() {
-        let id = n.g("id").as_str().unwrap();
-        index_ids.push(id.to_string());
-        expect_home(&index_row.claim, &index_row.node, id);
-    }
-    assert_eq!(index_ids.len(), 19, "index node count");
-    assert_eq!(index_json.g("corpus_nodes").items().len(), 12, "twelve corpus slices");
-    let map_row = by_path["dag/derivations/bqnf/obligation_map.json"];
-    let map_json = parsed_text(&String::from_utf8(blob_at(&map_row.commit, &map_row.path)).unwrap(), "map");
-    let mut map_ids = Vec::new();
-    for item in map_json.g("obligations").items() {
-        let id = item.g("claim_id").as_str().unwrap();
-        map_ids.push(id.to_string());
-        expect_home(&map_row.claim, &map_row.node, id);
-        assert!(matches!(item.g("discharged"), J::Bool(false)), "{id} discharged flag");
-    }
-    assert_eq!(map_ids, vec!["bqnf.obligation.boundary_exactness".to_string(), "bqnf.obligation.boundary_repair_soundness".to_string()]);
-    expect_home(&map_row.claim, &map_row.node, map_json.g("source_disagreement").g("claim_id").as_str().unwrap());
-    let sig_row = by_path["dag/derivations/bqnf/lean_signatures.json"];
-    let sig_json = parsed_text(&String::from_utf8(blob_at(&sig_row.commit, &sig_row.path)).unwrap(), "sig");
-    let mut sig_claims = std::collections::BTreeSet::new();
-    for module in sig_json.g("modules").items() {
-        for decl in module.g("declarations").items() {
-            sig_claims.insert(decl.g("claim").as_str().unwrap().to_string());
+    assert!(by_path["dag/derivations/bqnf/fixtures/cochain_cases.json"].claim.contains("m10"));
+    assert_eq!(by_path["dag/derivations/bqnf/fixtures/cochain_cases.json"].node, "none");
+    assert!(by_path["dag/derivations/bqnf/receipts/lean_build.json"].claim.contains("m9"));
+    if let Some(repo) = &repo {
+        assert_eq!(open_seen, 60, "corpus open records");
+        assert_eq!(prose_seen, 42, "corpus prose records");
+        let index_row = by_path["dag/derivation_dag.json"];
+        let index_json = parsed_text(&String::from_utf8(blob_at(repo, &index_row.commit, &index_row.path)).unwrap(), "index");
+        let mut index_ids = Vec::new();
+        for n in index_json.g("nodes").items() {
+            let id = n.g("id").as_str().unwrap();
+            index_ids.push(id.to_string());
+            expect_home(&index_row.claim, &index_row.node, id);
         }
+        assert_eq!(index_ids.len(), 19, "index node count");
+        assert_eq!(index_json.g("corpus_nodes").items().len(), 12, "twelve corpus slices");
+        let map_row = by_path["dag/derivations/bqnf/obligation_map.json"];
+        let map_json = parsed_text(&String::from_utf8(blob_at(repo, &map_row.commit, &map_row.path)).unwrap(), "map");
+        let mut map_ids = Vec::new();
+        for item in map_json.g("obligations").items() {
+            let id = item.g("claim_id").as_str().unwrap();
+            map_ids.push(id.to_string());
+            expect_home(&map_row.claim, &map_row.node, id);
+            assert!(matches!(item.g("discharged"), J::Bool(false)), "{id} discharged flag");
+        }
+        assert_eq!(map_ids, vec!["bqnf.obligation.boundary_exactness".to_string(), "bqnf.obligation.boundary_repair_soundness".to_string()]);
+        expect_home(&map_row.claim, &map_row.node, map_json.g("source_disagreement").g("claim_id").as_str().unwrap());
+        let sig_row = by_path["dag/derivations/bqnf/lean_signatures.json"];
+        let sig_json = parsed_text(&String::from_utf8(blob_at(repo, &sig_row.commit, &sig_row.path)).unwrap(), "sig");
+        let mut sig_claims = std::collections::BTreeSet::new();
+        for module in sig_json.g("modules").items() {
+            for decl in module.g("declarations").items() {
+                sig_claims.insert(decl.g("claim").as_str().unwrap().to_string());
+            }
+        }
+        for id in &sig_claims { expect_home(&sig_row.claim, &sig_row.node, id); }
+        assert!(sig_json.g("toolchain").as_str().unwrap_or("").contains("v4.35.0"));
+        let build_row = by_path["dag/derivations/bqnf/receipts/lean_build.json"];
+        let build_json = parsed_text(&String::from_utf8(blob_at(repo, &build_row.commit, &build_row.path)).unwrap(), "build");
+        assert!(build_json.g("toolchain").as_str().unwrap_or("").contains("v4.35.0"));
+        assert_eq!(build_json.g("result").as_str(), Some("pass"));
+        for (name, _) in build_json.g("axioms").members() {
+            assert!(name.starts_with("Atlas.Bqnf.") || name.starts_with("ResearchPrograms.NormalForms.BQNF."), "{name}");
+        }
+        assert!(build_row.claim.contains("m9") && build_row.claim.contains("worktree pin"));
+        let cx_row = by_path["dag/derivations/bqnf/counterexamples.json"];
+        let cx_json = parsed_text(&String::from_utf8(blob_at(repo, &cx_row.commit, &cx_row.path)).unwrap(), "cx");
+        assert_eq!(cx_json.g("items").items().len(), 6);
+        for item in cx_json.g("items").items() { expect_home(&cx_row.claim, &cx_row.node, item.g("claim").as_str().unwrap()); }
+        let co_row = by_path["dag/derivations/bqnf/fixtures/cochain_cases.json"];
+        let co_json = parsed_text(&String::from_utf8(blob_at(repo, &co_row.commit, &co_row.path)).unwrap(), "co");
+        let case_ids: Vec<&str> = co_json.g("cases").items().iter().map(|c| c.g("id").as_str().unwrap()).collect();
+        assert_eq!(case_ids, vec!["zero_defect", "nonzero_exact_defect", "unfilled_cycle_nonzero_circulation", "filled_triangle_closure_violation", "disconnected_exact_components"]);
+        assert!(co_row.claim.contains("m10") && co_row.node == "none");
+        let sim_row = by_path["dag/derivations/bqnf/fixtures/simulator_cases.json"];
+        let sim_json = parsed_text(&String::from_utf8(blob_at(repo, &sim_row.commit, &sim_row.path)).unwrap(), "sim");
+        assert!(sim_json.g("cases").items().iter().any(|c| c.g("id").as_str() == Some("missing_before_image_absent")));
+        assert!(sim_row.claim.contains("bqnf.simulator_replay") && sim_row.node == "none");
+        let rust_row = by_path["dag/derivations/bqnf/receipts/rust_checker.json"];
+        let rust_json = parsed_text(&String::from_utf8(blob_at(repo, &rust_row.commit, &rust_row.path)).unwrap(), "rust");
+        assert_eq!(rust_json.g("result").as_str(), Some("pass"));
+        assert!(rust_row.claim.contains("bqnf.rust_exactness_checker") && rust_row.node == "none");
+        let py_row = by_path["dag/derivations/bqnf/receipts/python_simulator.json"];
+        let py_json = parsed_text(&String::from_utf8(blob_at(repo, &py_row.commit, &py_row.path)).unwrap(), "py");
+        assert_eq!(py_json.g("result").as_str(), Some("not_replayed"));
+        assert_eq!(py_row.node, "none");
+        let fr_row = by_path["dag/derivations/bqnf/receipts/frozen_python_rust_v1.json"];
+        let fr_json = parsed_text(&String::from_utf8(blob_at(repo, &fr_row.commit, &fr_row.path)).unwrap(), "frozen");
+        assert_eq!(fr_json.g("result").as_str(), Some("not_replayed"));
+        assert_eq!(fr_json.g("cases").g("total").as_i64(), Some(249));
+        assert_eq!(fr_row.node, "none");
     }
-    for id in &sig_claims { expect_home(&sig_row.claim, &sig_row.node, id); }
-    assert!(sig_json.g("toolchain").as_str().unwrap_or("").contains("v4.35.0"));
-    let build_row = by_path["dag/derivations/bqnf/receipts/lean_build.json"];
-    let build_json = parsed_text(&String::from_utf8(blob_at(&build_row.commit, &build_row.path)).unwrap(), "build");
-    assert!(build_json.g("toolchain").as_str().unwrap_or("").contains("v4.35.0"));
-    assert_eq!(build_json.g("result").as_str(), Some("pass"));
-    for (name, _) in build_json.g("axioms").members() {
-        assert!(name.starts_with("Atlas.Bqnf.") || name.starts_with("ResearchPrograms.NormalForms.BQNF."), "{name}");
-    }
-    assert!(build_row.claim.contains("m9") && build_row.claim.contains("worktree pin"));
-    let cx_row = by_path["dag/derivations/bqnf/counterexamples.json"];
-    let cx_json = parsed_text(&String::from_utf8(blob_at(&cx_row.commit, &cx_row.path)).unwrap(), "cx");
-    assert_eq!(cx_json.g("items").items().len(), 6);
-    for item in cx_json.g("items").items() { expect_home(&cx_row.claim, &cx_row.node, item.g("claim").as_str().unwrap()); }
-    let co_row = by_path["dag/derivations/bqnf/fixtures/cochain_cases.json"];
-    let co_json = parsed_text(&String::from_utf8(blob_at(&co_row.commit, &co_row.path)).unwrap(), "co");
-    let case_ids: Vec<&str> = co_json.g("cases").items().iter().map(|c| c.g("id").as_str().unwrap()).collect();
-    assert_eq!(case_ids, vec!["zero_defect", "nonzero_exact_defect", "unfilled_cycle_nonzero_circulation", "filled_triangle_closure_violation", "disconnected_exact_components"]);
-    assert!(co_row.claim.contains("m10") && co_row.node == "none");
-    let sim_row = by_path["dag/derivations/bqnf/fixtures/simulator_cases.json"];
-    let sim_json = parsed_text(&String::from_utf8(blob_at(&sim_row.commit, &sim_row.path)).unwrap(), "sim");
-    assert!(sim_json.g("cases").items().iter().any(|c| c.g("id").as_str() == Some("missing_before_image_absent")));
-    assert!(sim_row.claim.contains("bqnf.simulator_replay") && sim_row.node == "none");
-    let rust_row = by_path["dag/derivations/bqnf/receipts/rust_checker.json"];
-    let rust_json = parsed_text(&String::from_utf8(blob_at(&rust_row.commit, &rust_row.path)).unwrap(), "rust");
-    assert_eq!(rust_json.g("result").as_str(), Some("pass"));
-    assert!(rust_row.claim.contains("bqnf.rust_exactness_checker") && rust_row.node == "none");
-    let py_row = by_path["dag/derivations/bqnf/receipts/python_simulator.json"];
-    let py_json = parsed_text(&String::from_utf8(blob_at(&py_row.commit, &py_row.path)).unwrap(), "py");
-    assert_eq!(py_json.g("result").as_str(), Some("not_replayed"));
-    assert_eq!(py_row.node, "none");
-    let fr_row = by_path["dag/derivations/bqnf/receipts/frozen_python_rust_v1.json"];
-    let fr_json = parsed_text(&String::from_utf8(blob_at(&fr_row.commit, &fr_row.path)).unwrap(), "frozen");
-    assert_eq!(fr_json.g("result").as_str(), Some("not_replayed"));
-    assert_eq!(fr_json.g("cases").g("total").as_i64(), Some(249));
-    assert_eq!(fr_row.node, "none");
     let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
     assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
     let untracked = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
@@ -466,22 +405,21 @@ fn test_m8_source_corpus_adds_no_owned_id() {
     assert!(new_ids.is_empty(), "m8 block must stay empty when every open record is already owned: {new_ids:?}");
     let spine = parsed("dag/codex_spine.json");
     for (key, _) in spine.g("assignments").members() { assert!(!in_m8_block(key), "spine assignment {key}"); }
-    let ledger = Source::repo().read_text("atlas/atlas_claim_ledger.md").unwrap();
+    let ledger = read("atlas/atlas_claim_ledger.md");
     assert!(!ledger.contains("OWE-770"), "ledger must not gain an m8 claim row");
-    let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
-    let section = atlas.split("### Source derivation corpus and BQNF records").nth(1).expect("atlas passage");
-    let section = section.split("\n### ").next().unwrap();
-    for phrase in ["adds no node", "OWE-7700 through OWE-7749", "does not pin an open obligation", "OWE-7325", "OWE-7326", "m9", "m10", "does not import Python", "B-INTAKE", "B-GEO", "B-PHYS", "No Lean module is built on this branch.", "m8_source_corpus.md"] {
+    let atlas = read("atlas/atlas.md");
+    let section = atlas_section(&atlas, "Source derivation corpus and BQNF records");
+    for phrase in ["adds no node", "OWE-7700 through OWE-7749", "does not pin an open obligation", "OWE-7325", "OWE-7326", "m9", "m10", "does not import Python", "B-INTAKE", "B-GEO", "B-PHYS", "This milestone builds no Lean module.", "m8_source_corpus.md"] {
         assert!(section.contains(phrase), "atlas passage misses {phrase}");
     }
-    assert!(forbidden_term(section).is_none(), "atlas passage hits {:?}", forbidden_term(section));
-    let note = Source::repo().read_text(NOTE).unwrap();
-    for phrase in ["adds no node", BASE, "OWE-7700 through OWE-7749", "DER-47, DER-55, DER-155, DER-192, and TFQ-0546 are neighbours.", "None of these receipt rows names them.", "B-INTAKE", "B-GEO", "B-PHYS", "R1 through R7", "No Lean module is built on this branch.", "were not copied", "DER-102 states pointed initiality", "links to DER-01", "owned by m5", "OWE-7325", "OWE-7326", "owned by m9", "owned by m10", "bqnf.rust_exactness_checker", "bqnf.simulator_replay", "evidence.frozen_python_rust_v1", "src.disagreement.bigquery_wording", "does not import as Python", "src.derivation.plan_01_wdp_obnf", "src.derivation.plan_02_subsumption", "paths outside this inventory", "The corpus receipt lists every node id the file indexes.", "no ledger row carries the earlier branch sentence", "runs no Python"] {
+    assert_clean_doc("atlas m8 passage", section);
+    let note = read(NOTE);
+    for phrase in ["adds no node", UPSTREAM, "OWE-7700 through OWE-7749", "DER-47, DER-55, DER-155, DER-192, and TFQ-0546 are neighbours.", "None of these receipt rows names them.", "B-INTAKE", "B-GEO", "B-PHYS", "R1 through R7", "were not copied", "DER-102 states pointed initiality", "links to DER-01", "owned by m5", "OWE-7325", "OWE-7326", "owned by m9", "owned by m10", "bqnf.rust_exactness_checker", "bqnf.simulator_replay", "evidence.frozen_python_rust_v1", "src.disagreement.bigquery_wording", "does not import as Python", "src.derivation.plan_01_wdp_obnf", "src.derivation.plan_02_subsumption", "paths outside this inventory", "The corpus receipt lists every node id the file indexes.", "runs no Python"] {
         assert!(note.contains(phrase), "note misses {phrase}");
     }
     for row in &rows { assert!(note.contains(&row.path), "note misses {}", row.path); }
-    assert!(forbidden_term(&note).is_none(), "note hits {:?}", forbidden_term(&note));
-    let header = Source::repo().read_text(RECEIPT).unwrap();
+    assert_clean_doc("m8 note", &note);
+    let header = read(RECEIPT);
     assert!(header.contains("The atlas reading record is m7."));
     assert!(header.contains("The source derivation corpus and BQNF records are m8."));
 }

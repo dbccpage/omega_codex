@@ -1,12 +1,12 @@
 # Epistemic observation contracts
 
-Milestone m2 records the open obligation of the nf.epistemic family. The node is OWED with status OPEN_PROOF_OBLIGATION. No Lean module is built on this branch. The node sits on band B-INTAKE and takes the recovered-claim admission from OWE-3000. It stays off rungs R1 through R7.
+Milestone m2 records the open obligation of the nf.epistemic family. The node is OWED with status OPEN_PROOF_OBLIGATION. This milestone builds no Lean module. The node sits on band B-INTAKE and takes the simplex normal forms intake admission snf_retirement_intake_2026_11_17 from OWE-7999. It stays off rungs R1 through R7.
 
 | Node | Contract | Obligation |
 | --- | --- | --- |
 | OWE-7050 | nf.epistemic.nar_nf | narnf.boxed_law_two |
 
-The yaml entry is id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. The upstream section is not evaluated on this branch.
+The yaml entry is id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. The upstream section is not evaluated in this repo.
 
 Authority, CNF, EFNF, ENF, freshness, location, observer, ODNF, ONF, PVNF, replica, SNNF, and state do not pin an open obligation. Their receipt rows use node id none. EFNF and the observer contract have no proof_obligations key. The other eleven of those thirteen have an empty proof_obligations list.
 

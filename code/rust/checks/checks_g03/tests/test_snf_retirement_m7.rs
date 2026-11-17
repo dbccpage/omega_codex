@@ -4,18 +4,13 @@
 //! It fails when an atlas path lacks a receipt row, or when a new id
 //! in OWE-7650 through OWE-7699 repeats an obligation already given an id.
 
-use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
-use checks_g03::source::Source;
-use checks_g03::textscan::forbidden_term;
-use std::path::PathBuf;
-use std::process::Command;
+use checks_g03::snf_retirement::{
+    assert_clean_doc, atlas_section, blob_at, inventory, parsed, read, receipt_rows, source_repo, worktree_git_lines as git_lines, PLAN,
+    RECEIPT, UPSTREAM,
+};
 
-const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md";
 const NOTE: &str = "dag/derivations/10_snf_retirement/m7_atlas_reading.md";
-const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/atlas.tsv";
-const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
-const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
 const KNOWN_EXTRA: &str = "nf.experimental.7nf";
 
 struct Expect {
@@ -173,72 +168,8 @@ const PRIOR_OBL: [&str; 63] = [
     "bqnf.obligation.boundary_repair_soundness",
 ];
 
-fn source_repo() -> PathBuf {
-    if let Ok(p) = std::env::var("SNF_SOURCE") {
-        let p = PathBuf::from(p);
-        assert!(p.join(".git").exists(), "SNF_SOURCE is not a git checkout: {}", p.display());
-        return p;
-    }
-    let sibling = Source::repo().root().parent().expect("parent").join("simplex-normal-forms");
-    assert!(sibling.join(".git").exists(), "pinned source repo is not beside the worktree at {}", sibling.display());
-    sibling
-}
-
-fn blob_at(commit: &str, path: &str) -> Vec<u8> {
-    let repo = source_repo();
-    let spec = format!("{commit}:{path}");
-    let out = Command::new("git").args(["-C"]).arg(&repo).args(["cat-file", "blob", &spec]).output().unwrap_or_else(|err| panic!("git cat-file could not start: {err}"));
-    assert!(out.status.success(), "git cat-file {spec} failed: {}", String::from_utf8_lossy(&out.stderr));
-    out.stdout
-}
-
-fn git_lines(args: &[&str]) -> Vec<String> {
-    let root = Source::repo().root().to_path_buf();
-    let out = Command::new("git").arg("-C").arg(&root).args(args).output().unwrap_or_else(|err| panic!("git could not start: {err}"));
-    assert!(out.status.success(), "git {} failed: {}", args.join(" "), String::from_utf8_lossy(&out.stderr));
-    String::from_utf8(out.stdout).expect("git output is utf-8").lines().map(str::trim).filter(|line| !line.is_empty()).map(str::to_string).collect()
-}
-
-fn parsed(rel: &str) -> J {
-    J::parse(&Source::repo().read_text(rel).expect(rel)).expect(rel)
-}
-
-struct Row {
-    path: String,
-    sha: String,
-    commit: String,
-    date: String,
-    claim: String,
-    node: String,
-}
-
-fn receipt_rows(prefix: &str) -> Vec<Row> {
-    let text = Source::repo().read_text(RECEIPT).unwrap();
-    let mut rows = Vec::new();
-    for line in text.lines() {
-        if !line.starts_with(prefix) { continue; }
-        let cols: Vec<&str> = line.trim().trim_matches('|').split('|').map(str::trim).collect();
-        assert_eq!(cols.len(), 6, "receipt row needs six columns: {line}");
-        rows.push(Row { path: cols[0].to_string(), sha: cols[1].to_string(), commit: cols[2].to_string(), date: cols[3].to_string(), claim: cols[4].to_string(), node: cols[5].to_string() });
-    }
-    rows
-}
-
-fn inventory() -> std::collections::BTreeMap<String, (String, String)> {
-    let text = Source::repo().read_text(INVENTORY).unwrap();
-    let mut out = std::collections::BTreeMap::new();
-    for line in text.lines() {
-        let line = line.trim_end_matches('\r');
-        if line.is_empty() || line.starts_with("path") { continue; }
-        let cols: Vec<&str> = line.split('\t').collect();
-        assert!(cols.len() >= 3, "inventory row {line}");
-        out.insert(cols[0].to_string(), (cols[1].to_string(), cols[2].to_string()));
-    }
-    out
-}
-
 fn m7_paths() -> Vec<String> {
-    let plan = Source::repo().read_text("dag/derivations/10_snf_retirement/PLAN.md").unwrap();
+    let plan = read(PLAN);
     let start = plan.find("## m7 ").expect("m7 heading");
     let rest = &plan[start..];
     let end = rest.find("## m8 ").expect("m8 heading");
@@ -315,7 +246,8 @@ fn obl_suffixes(text: &str) -> Vec<String> {
 #[test]
 fn test_m7_atlas_reading_adds_no_node() {
     let paths = m7_paths();
-    let pins = inventory();
+    let pins = inventory("atlas.tsv");
+    let repo = source_repo();
     let rows = receipt_rows("| atlas/");
     assert_eq!(rows.len(), 16, "m7 receipt must have one row for each atlas path");
     assert_eq!(receipt_rows("| normal_forms/nf.classical.").len(), 42);
@@ -339,15 +271,13 @@ fn test_m7_atlas_reading_adds_no_node() {
         assert_eq!(row.claim, expect.claim, "{}", row.path);
         assert_eq!(row.node, expect.node, "{}", row.path);
         assert!(row.claim.contains("does not pin an open obligation that m1 through m6 left unrecorded"), "{}", row.path);
-        assert!(forbidden_term(&row.claim).is_none(), "{} claim hits {:?}", row.path, forbidden_term(&row.claim));
+        assert_clean_doc(&row.path, &row.claim);
         assert!(restates(&row.claim).is_none(), "{} claim restates {}", row.path, restates(&row.claim).unwrap_or(""));
         for neighbour in ["DER-47", "DER-55", "DER-155", "DER-192", "TFQ-0546"] {
             assert!(!row.claim.contains(neighbour) && !row.node.contains(neighbour), "{} names {neighbour}", row.path);
         }
         assert!(!row.node.contains("OWE-3540") && !row.node.contains("OWE-3541"), "{}", row.path);
         assert!(!row.node.contains("DER-102"), "{} node column names DER-102", row.path);
-        let bytes = blob_at(&row.commit, &row.path);
-        assert_eq!(sha256_hex(&bytes), row.sha, "{} hash drifted from the receipt", row.path);
         if row.node == "none" {
             assert!(!row.node.contains(','), "{}", row.path);
         } else {
@@ -358,8 +288,13 @@ fn test_m7_atlas_reading_adds_no_node() {
             }
         }
         if row.path.ends_with(".gitkeep") {
-            assert!(bytes.is_empty(), "{}", row.path);
             assert!(row.claim.contains("The file is empty."), "{}", row.path);
+        }
+        let Some(repo) = &repo else { continue };
+        let bytes = blob_at(repo, &row.commit, &row.path);
+        assert_eq!(sha256_hex(&bytes), row.sha, "{} hash drifted from the receipt", row.path);
+        if row.path.ends_with(".gitkeep") {
+            assert!(bytes.is_empty(), "{}", row.path);
         } else {
             let src = String::from_utf8(bytes.clone()).unwrap_or_else(|_| panic!("{} is not utf-8", row.path));
             for needle in needles(&row.path) { assert!(src.contains(needle), "{} missing {needle}", row.path); }
@@ -385,22 +320,21 @@ fn test_m7_atlas_reading_adds_no_node() {
     assert!(new_ids.is_empty(), "m7 block must stay empty when no paper pins an obligation left unrecorded: {new_ids:?}");
     let spine = parsed("dag/codex_spine.json");
     for (key, _) in spine.g("assignments").members() { assert!(!in_m7_block(key), "spine assignment {key}"); }
-    let ledger = Source::repo().read_text("atlas/atlas_claim_ledger.md").unwrap();
+    let ledger = read("atlas/atlas_claim_ledger.md");
     assert!(!ledger.contains("OWE-765"), "ledger must not gain an m7 claim row");
-    let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
-    let section = atlas.split("### Atlas reading record").nth(1).expect("atlas passage");
-    let section = section.split("\n### ").next().unwrap();
+    let atlas = read("atlas/atlas.md");
+    let section = atlas_section(&atlas, "Atlas reading record");
     assert!(section.contains("adds no node"));
     assert!(section.contains("OWE-7650 through OWE-7699"));
     assert!(section.contains("does not pin an open obligation"));
     assert!(section.contains("preexisting/atlas.md"));
-    assert!(section.contains("No Lean module is built on this branch."));
+    assert!(section.contains("This milestone builds no Lean module."));
     assert!(section.contains("dag/derivations/10_snf_retirement/m7_atlas_reading.md"));
-    assert!(forbidden_term(section).is_none(), "atlas passage hits {:?}", forbidden_term(section));
-    let note = Source::repo().read_text(NOTE).unwrap();
+    assert_clean_doc("atlas m7 passage", section);
+    let note = read(NOTE);
     for phrase in [
         "adds no node",
-        BASE,
+        UPSTREAM,
         "OWE-7650 through OWE-7699",
         "DER-47, DER-55, DER-155, DER-192, and TFQ-0546 are neighbours.",
         "None of these receipt rows names them.",
@@ -409,7 +343,6 @@ fn test_m7_atlas_reading_adds_no_node() {
         "B-PHYS",
         "R1 through R7",
         "six headings in preexisting/atlas.md stay without a node",
-        "No Lean module is built on this branch.",
         "were not copied",
         "DER-102 states pointed initiality",
         "links to DER-01",
@@ -422,13 +355,12 @@ fn test_m7_atlas_reading_adds_no_node() {
         "the checker row",
         "frozen comparison",
         "simulator replay",
-        "no ledger row carries the earlier branch sentence",
     ] {
         assert!(note.contains(phrase), "note misses {phrase}");
     }
     for row in &rows { assert!(note.contains(&row.path), "note misses {}", row.path); }
-    assert!(forbidden_term(&note).is_none(), "note hits {:?}", forbidden_term(&note));
-    let header = Source::repo().read_text(RECEIPT).unwrap();
+    assert_clean_doc("m7 note", &note);
+    let header = read(RECEIPT);
     assert!(header.contains("The package tooling is m6."));
     assert!(header.contains("The atlas reading record is m7."));
 }

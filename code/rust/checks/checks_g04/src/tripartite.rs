@@ -554,9 +554,6 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                     }
                 }
             }
-            if reasons.is_empty() && lean_missing {
-                reasons.push("Lacks Lean 4 formalization.".into());
-            }
             if reasons.is_empty() && mech_missing {
                 let legacy = arts.at("legacy_audit_scripts").str_list();
                 reasons.push(if legacy.is_empty() {

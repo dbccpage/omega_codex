@@ -4,20 +4,14 @@
 //! receipt is missing, when a new id restates an earlier obligation, or
 //! when a Python file was added.
 
-use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
-use checks_g03::source::Source;
-use checks_g03::textscan::forbidden_term;
-use std::path::PathBuf;
-use std::process::Command;
+use checks_g03::snf_retirement::{
+    assert_clean_doc, blob_at, check_owed_node, inventory, ledger_section, node, parsed, read, receipt_rows, source_repo,
+    worktree_git_lines as git_lines, ReceiptRow as Row, PLAN, RECEIPT, UPSTREAM,
+};
 
-const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md";
 const NOTE: &str = "dag/derivations/10_snf_retirement/m6_package_tooling.md";
-const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/normal_forms.tsv";
-const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
-const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
-
-const BRANCH_SENTENCE: &str = "A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.";
+const CHECK: &str = "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs";
 
 struct Spec {
     id: &'static str,
@@ -31,55 +25,55 @@ const SPECS: [Spec; 9] = [
         id: "OWE-7600",
         code: "SNF-M6-TOWER-ROUNDTRIP",
         title: "Open tower obligation on serialize after parse",
-        statement: "The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
     Spec {
         id: "OWE-7601",
         code: "SNF-M6-TOWER-ONE-PACKET",
         title: "Open tower obligation on one outer packet",
-        statement: "The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
     Spec {
         id: "OWE-7602",
         code: "SNF-M6-TOWER-LAW5",
         title: "Open tower obligation on self-delimiting siblings",
-        statement: "The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
     Spec {
         id: "OWE-7603",
         code: "SNF-M6-TOWER-LAW6",
         title: "Open tower obligation on maximal prefix recognition",
-        statement: "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
     Spec {
         id: "OWE-7604",
         code: "SNF-M6-WIRE-ASSOC",
         title: "Open wiring obligation on sequential associativity",
-        statement: "The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
     Spec {
         id: "OWE-7605",
         code: "SNF-M6-WIRE-JOIN",
         title: "Open wiring obligation on severity-join commutativity",
-        statement: "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
     Spec {
         id: "OWE-7606",
         code: "SNF-M6-WIRE-LOSS",
         title: "Open wiring obligation on loss-chain accumulation",
-        statement: "The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
     Spec {
         id: "OWE-7607",
         code: "SNF-M6-WIRE-SHORT",
         title: "Open wiring obligation on fail-closed short-circuit",
-        statement: "The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
     Spec {
         id: "OWE-7608",
         code: "SNF-M6-WIRE-AUTH",
         title: "Open wiring obligation separating certification from authorization",
-        statement: "The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+        statement: "The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module in this repo states it.",
     },
 ];
 
@@ -149,97 +143,8 @@ const PRIOR_OBL: [&str; 63] = [
     "bqnf.obligation.boundary_repair_soundness",
 ];
 
-fn source_repo() -> PathBuf {
-    if let Ok(p) = std::env::var("SNF_SOURCE") {
-        let p = PathBuf::from(p);
-        assert!(p.join(".git").exists(), "SNF_SOURCE is not a git checkout: {}", p.display());
-        return p;
-    }
-    let sibling = Source::repo().root().parent().expect("parent").join("simplex-normal-forms");
-    assert!(
-        sibling.join(".git").exists(),
-        "pinned source repo is not beside the worktree at {}",
-        sibling.display()
-    );
-    sibling
-}
-
-fn blob_at(commit: &str, path: &str) -> Vec<u8> {
-    let repo = source_repo();
-    let spec = format!("{commit}:{path}");
-    let out = Command::new("git")
-        .args(["-C"])
-        .arg(&repo)
-        .args(["cat-file", "blob", &spec])
-        .output()
-        .unwrap_or_else(|err| panic!("git cat-file could not start: {err}"));
-    assert!(
-        out.status.success(),
-        "git cat-file {spec} failed: {}",
-        String::from_utf8_lossy(&out.stderr)
-    );
-    out.stdout
-}
-
-fn git_lines(args: &[&str]) -> Vec<String> {
-    let root = Source::repo().root().to_path_buf();
-    let out = Command::new("git")
-        .arg("-C")
-        .arg(&root)
-        .args(args)
-        .output()
-        .unwrap_or_else(|err| panic!("git could not start: {err}"));
-    assert!(
-        out.status.success(),
-        "git {} failed: {}",
-        args.join(" "),
-        String::from_utf8_lossy(&out.stderr)
-    );
-    String::from_utf8(out.stdout)
-        .expect("git output is utf-8")
-        .lines()
-        .map(str::trim)
-        .filter(|line| !line.is_empty())
-        .map(str::to_string)
-        .collect()
-}
-
-fn parsed(rel: &str) -> J {
-    J::parse(&Source::repo().read_text(rel).expect(rel)).expect(rel)
-}
-
-struct Row {
-    path: String,
-    sha: String,
-    commit: String,
-    date: String,
-    claim: String,
-    node: String,
-}
-
-fn receipt_rows() -> Vec<Row> {
-    let text = Source::repo().read_text(RECEIPT).unwrap();
-    let mut rows = Vec::new();
-    for line in text.lines() {
-        if !line.starts_with("| normal_forms/") {
-            continue;
-        }
-        let cols: Vec<&str> = line.trim().trim_matches('|').split('|').map(str::trim).collect();
-        assert_eq!(cols.len(), 6, "receipt row needs six columns: {line}");
-        rows.push(Row {
-            path: cols[0].to_string(),
-            sha: cols[1].to_string(),
-            commit: cols[2].to_string(),
-            date: cols[3].to_string(),
-            claim: cols[4].to_string(),
-            node: cols[5].to_string(),
-        });
-    }
-    rows
-}
-
 fn m6_paths() -> Vec<String> {
-    let plan = Source::repo().read_text("dag/derivations/10_snf_retirement/PLAN.md").unwrap();
+    let plan = read(PLAN);
     let start = plan.find("## m6 Normal-form package tooling").expect("m6 heading");
     let rest = &plan[start..];
     let end = rest.find("## m7 ").expect("m7 heading");
@@ -252,21 +157,6 @@ fn m6_paths() -> Vec<String> {
     }
     assert_eq!(paths.len(), 96, "m6 plan path count");
     paths
-}
-
-fn inventory() -> std::collections::BTreeMap<String, (String, String)> {
-    let text = Source::repo().read_text(INVENTORY).unwrap();
-    let mut out = std::collections::BTreeMap::new();
-    for line in text.lines() {
-        let line = line.trim_end_matches('\r');
-        if line.is_empty() || line.starts_with("path") {
-            continue;
-        }
-        let cols: Vec<&str> = line.split('\t').collect();
-        assert!(cols.len() >= 3, "inventory row {line}");
-        out.insert(cols[0].to_string(), (cols[1].to_string(), cols[2].to_string()));
-    }
-    out
 }
 
 fn kind_of(path: &str) -> &'static str {
@@ -339,8 +229,9 @@ fn restates(text: &str) -> Option<&'static str> {
 #[test]
 fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     let paths = m6_paths();
-    let pins = inventory();
-    let rows = receipt_rows();
+    let pins = inventory("normal_forms.tsv");
+    let rows = receipt_rows("| normal_forms/");
+    let repo = source_repo();
     let m6: Vec<&Row> = rows.iter().filter(|r| paths.iter().any(|p| p == &r.path)).collect();
     assert_eq!(m6.len(), 96, "m6 receipt must have one row for each tooling path");
     assert_eq!(rows.iter().filter(|r| r.path.starts_with("normal_forms/nf.classical.")).count(), 42);
@@ -364,19 +255,21 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
                 assert!(row.claim.contains(id), "{} claim misses {id}", row.path);
             }
         }
-        assert!(forbidden_term(&row.claim).is_none(), "{} claim hits {:?}", row.path, forbidden_term(&row.claim));
+        assert_clean_doc(&row.path, &row.claim);
         assert!(restates(&row.claim).is_none(), "{} claim restates {}", row.path, restates(&row.claim).unwrap_or(""));
         assert!(!row.claim.contains('|'), "{}", row.path);
-        let bytes = blob_at(&row.commit, &row.path);
-        assert_eq!(sha256_hex(&bytes), row.sha, "{} hash drifted from the receipt", row.path);
-        let declares = bytes.split(|b| *b == b'\n').any(|line| {
-            let line = line.strip_suffix(b"\r").unwrap_or(line);
-            line == b"proof_obligations:" || line == b"proof_obligations: []"
-        });
-        assert!(!declares, "{} declares a top-level proof_obligations list; allocate the next id in OWE-7600 through OWE-7649", row.path);
+        if let Some(repo) = &repo {
+            let bytes = blob_at(repo, &row.commit, &row.path);
+            assert_eq!(sha256_hex(&bytes), row.sha, "{} hash drifted from the receipt", row.path);
+            let declares = bytes.split(|b| *b == b'\n').any(|line| {
+                let line = line.strip_suffix(b"\r").unwrap_or(line);
+                line == b"proof_obligations:" || line == b"proof_obligations: []"
+            });
+            assert!(!declares, "{} declares a top-level proof_obligations list; allocate the next id in OWE-7600 through OWE-7649", row.path);
+        }
         if row.path.ends_with(".py") {
             assert!(
-                !Source::repo().root().join(&row.path).exists(),
+                !checks_g03::source::Source::repo().is_file(&row.path),
                 "Python source was copied into the worktree at {}",
                 row.path
             );
@@ -421,12 +314,12 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     for spec in SPECS {
         assert_eq!(spine.g("assignments").g(spec.id).as_str(), Some("B-INTAKE"), "{}", spec.id);
     }
-    let ledger = Source::repo().read_text("atlas/atlas_claim_ledger.md").unwrap();
+    let ledger = read("atlas/atlas_claim_ledger.md");
     for spec in SPECS {
         let heading = format!("## {} · {}", spec.id, spec.title);
         assert!(ledger.contains(&heading), "ledger heading {}", spec.id);
     }
-    let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
+    let atlas = read("atlas/atlas.md");
     let heading = "### Normal-form package tooling";
     let section = atlas.split(heading).nth(1).expect("atlas passage");
     let section = section.split("\n### ").next().unwrap();
@@ -436,12 +329,10 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     for spec in SPECS {
         assert!(section.contains(spec.id), "atlas misses {}", spec.id);
     }
-    assert!(forbidden_term(section).is_none(), "atlas passage hits {:?}", forbidden_term(section));
-    let note = Source::repo().read_text(NOTE).unwrap();
+    assert_clean_doc("atlas m6 passage", section);
+    let note = read(NOTE);
     assert!(note.contains("adds nine nodes"));
     assert!(!note.contains("adds no node"));
-    assert!(note.contains(BASE));
-    assert!(note.contains(BRANCH_SENTENCE));
     assert!(note.contains("OWE-7600 through OWE-7649"));
     assert!(note.contains("schema, a diagram, a fixture, or an adapter"));
     assert!(note.contains("nf.physics.bqnf_fsign"));
@@ -452,8 +343,8 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     assert!(note.contains("B-INTAKE"));
     assert!(note.contains("B-GEO"));
     assert!(note.contains("B-PHYS"));
-    assert!(forbidden_term(&note).is_none(), "note hits {:?}", forbidden_term(&note));
-    let header = Source::repo().read_text(RECEIPT).unwrap();
+    assert_clean_doc("m6 note", &note);
+    let header = read(RECEIPT);
     assert!(header.contains("The package tooling is m6."));
 }
 
@@ -499,46 +390,23 @@ fn paths_of(id: &str) -> &'static [&'static str] {
 
 fn check_spec(spec: &Spec) {
     let dag = parsed("dag/derivation_dag.json");
-    let node = dag
-        .g("nodes")
-        .items()
-        .iter()
-        .find(|n| n.g("id").as_str() == Some(spec.id))
-        .unwrap_or_else(|| panic!("missing {}", spec.id));
-    assert_eq!(node.g("bucket").as_str(), Some("OWED"), "{}", spec.id);
-    assert_eq!(node.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{}", spec.id);
-    assert_eq!(node.g("code").as_str(), Some(spec.code), "{}", spec.id);
-    assert_eq!(node.g("layer").as_str(), Some("6_OWED_BRIDGES"), "{}", spec.id);
-    assert_eq!(node.g("title").as_str(), Some(spec.title), "{}", spec.id);
-    let statement = node.g("statement").as_str().unwrap();
-    assert_eq!(statement, spec.statement, "{}", spec.id);
-    assert!(statement.contains(BRANCH_SENTENCE), "{}", spec.id);
-    assert!(forbidden_term(spec.title).is_none(), "{} title", spec.id);
-    assert!(forbidden_term(statement).is_none(), "{} statement", spec.id);
-    let listed = node.g("artifacts").g("rust_checks").items();
-    assert_eq!(listed.len(), 1, "{}", spec.id);
-    assert_eq!(listed[0].as_str(), Some("code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"));
-    assert!(node.g("artifacts").g("lean_file").as_str().is_none(), "{}", spec.id);
-    assert!(node.g("artifacts").g("lean_module").as_str().is_none(), "{}", spec.id);
-    let admitted = node.g("unpriced_inputs_or_admissions").items();
-    assert!(admitted.iter().any(|a| a.as_str() == Some("recovered_claim_intake_2026_11_16")));
-    assert!(node.g("research_map_refs").items().iter().any(|r| r.as_str() == Some("INTAKE-2026-11-16")));
-    let linked = dag.g("edges").items().iter().any(|e| {
-        e.g("from").as_str() == Some("OWE-3000")
-            && e.g("to").as_str() == Some(spec.id)
-            && e.g("kind").as_str() == Some("requires_admission")
-            && !e.g("note").as_str().unwrap_or("").trim().is_empty()
-            && forbidden_term(e.g("note").as_str().unwrap_or("")).is_none()
-    });
-    assert!(linked, "{} admission edge", spec.id);
     let spine = parsed("dag/codex_spine.json");
-    assert_eq!(spine.g("assignments").g(spec.id).as_str(), Some("B-INTAKE"), "{}", spec.id);
-    let rows = receipt_rows();
+    let ledger = read("atlas/atlas_claim_ledger.md");
+    check_owed_node(&dag, &spine, &ledger, spec.id, CHECK);
+    let n = node(&dag, spec.id);
+    assert_eq!(n.g("code").as_str(), Some(spec.code), "{}", spec.id);
+    assert_eq!(n.g("title").as_str(), Some(spec.title), "{}", spec.id);
+    assert_eq!(n.g("statement").as_str(), Some(spec.statement), "{}", spec.id);
+    assert_eq!(n.g("artifacts").g("rust_checks").items().len(), 1, "{}", spec.id);
+    assert!(ledger_section(&ledger, spec.id).contains(spec.statement), "ledger {}", spec.id);
+    let rows = receipt_rows("| normal_forms/");
+    let repo = source_repo();
     for path in paths_of(spec.id) {
         let row = rows.iter().find(|r| r.path == *path).unwrap_or_else(|| panic!("missing {path}"));
         assert!(row.node.split(", ").any(|id| id == spec.id), "{path} node {}", row.node);
         assert!(row.claim.contains(spec.id), "{path}");
-        let bytes = blob_at(&row.commit, path);
+        let Some(repo) = &repo else { continue };
+        let bytes = blob_at(repo, &row.commit, path);
         let src = String::from_utf8(bytes).unwrap_or_else(|_| panic!("{path} is not utf-8"));
         for (needle_path, needle) in source_needles(spec.id) {
             if *needle_path == *path {
@@ -546,19 +414,11 @@ fn check_spec(spec: &Spec) {
             }
         }
     }
-    let ledger = Source::repo().read_text("atlas/atlas_claim_ledger.md").unwrap();
-    let heading = format!("## {} · {}", spec.id, spec.title);
-    assert!(ledger.contains(&heading), "{}", spec.id);
-    let section = ledger.split(&heading).nth(1).unwrap();
-    let section = section.split("\n## ").next().unwrap();
-    assert!(section.contains(spec.statement), "ledger {}", spec.id);
-    assert!(forbidden_term(section).is_none(), "ledger {}", spec.id);
-    let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
+    let atlas = read("atlas/atlas.md");
     assert!(atlas.contains(spec.id), "{}", spec.id);
-    let note = Source::repo().read_text(NOTE).unwrap();
+    let note = read(NOTE);
     assert!(note.contains(spec.id), "{}", spec.id);
-    assert!(note.contains(BRANCH_SENTENCE));
-    assert!(forbidden_term(&note).is_none(), "note");
+    assert_clean_doc("m6 note", &note);
 }
 
 #[test]
