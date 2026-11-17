@@ -35,7 +35,8 @@ eight times that scale); `tabN` has scale `(4d)^N`. The two- and three-run table
 by their coefficient vectors (`tab2C`, `tab3C`); `tab2_conv` and `tab3_conv` prove they are
 the `N`-fold convolutions of the single-run table `d + s a b p` (scale `4d`).
 
-Not claimed here: the exact value of the ladder for `N ≥ 4`, that the maximum over real `c`
+Not claimed here: that the supremum of gluing `c` at a given `N ≥ 4` is strictly below
+`1/√2` (`all_runs_cap` bounds each rational `c`), the exact value of the ladder for `N ≥ 4`, that the maximum over real `c`
 is attained (`all_runs_cap` is about rational `c = p/d`), or the limit of the ladder as
 `N` grows, which is open. Sources: the c-cap tournament and referee reports of 2026-11-17
 (project Library `c_cap_tournament/`).
