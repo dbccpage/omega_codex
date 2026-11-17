@@ -54,9 +54,9 @@ A countermodel is not offered as a discharge route in the node, and the de Bruij
 
 ## §4. Admissions and Neighbours
 
-Admission defined by this node: `de_bruijn_window_sequence_admission`.
+Admission defined by this node: `de_bruijn_window_sequence_terms`.
 
-Admissions named in the DAG: `de_bruijn_window_sequence_admission` (OWE-43).
+Admissions named in the DAG: `de_bruijn_window_sequence_terms` (OWE-43).
 
 Edges:
 

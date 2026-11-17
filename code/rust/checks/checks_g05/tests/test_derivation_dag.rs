@@ -76,7 +76,7 @@ fn conditional_admission_results_leave_the_bridge_owed() {
         let conditional = node(&mut dag, id);
         assert_eq!(conditional.g("bucket").as_str(), Some("DERIVED"));
         assert!(!conditional.g("holds_on").items().iter().any(|admission| {
-            admission.as_str() == Some("pg_r_gap_diamond_to_root_admission")
+            admission.as_str() == Some("pg_r_gap_diamond_to_root_terms")
         }));
     }
     let edges = dag.g("edges").items();

@@ -57,7 +57,7 @@ What Omega has today is exhaustion at a fixed regime and its transport along an 
 not how a single event changes it. The neighbouring step-keep theorem of DER-137 is about pairs of
 data (`HoldsTwo`), not about a form.
 
-Admission (`exhaustion_step_keep_admission`): none is used by the carried results. A use of these
+Admission (`exhaustion_step_keep_terms`): none is used by the carried results. A use of these
 step-keep statements before they are derived would assume an event-by-event analysis of
 `Exhausted` on `RungRegime`.
 
@@ -87,9 +87,9 @@ with the corrected statement.
 
 ## §5. Admission and Neighbours
 
-Admissions named by the DAG node: `exhaustion_step_keep_admission`.
+Admissions named by the DAG node: `exhaustion_step_keep_terms`.
 
-Admission defined by this node: `exhaustion_step_keep_admission`.
+Admission defined by this node: `exhaustion_step_keep_terms`.
 
 Edges:
 

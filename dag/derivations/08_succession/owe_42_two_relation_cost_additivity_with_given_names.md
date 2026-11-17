@@ -44,7 +44,7 @@ The two halves exist on different carriers and have not been joined. Additivity 
 change count is carried with nothing given (no names). The destroyed-given cost is carried on one
 relation with two names. The legacy theorems are on a carrier that has both.
 
-Admission (`eighth_seed_named_forms_admission`): none is used by the carried results. The
+Admission (`eighth_seed_named_forms_terms`): none is used by the carried results. The
 statements with names are an extension of the carrier by two names and a second relation, chosen
 where used.
 
@@ -76,9 +76,9 @@ needs a corrected OWE-41 first.
 
 ## §5. Admission and Neighbours
 
-Admissions named by the DAG node: `eighth_seed_named_forms_admission`.
+Admissions named by the DAG node: `eighth_seed_named_forms_terms`.
 
-Admission defined by this node: `eighth_seed_named_forms_admission`.
+Admission defined by this node: `eighth_seed_named_forms_terms`.
 
 Edges:
 
