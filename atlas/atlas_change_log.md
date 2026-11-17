@@ -29,6 +29,12 @@ Added the triangle census, the losing-mass prices, the separator packing numeral
 
 Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
 
+## Peel one form: maps that make every fibre of a cubic quadratic
+
+[DER-11000](atlas_claim_ledger.md#der-11000), with [OWE-9000](atlas_claim_ledger.md#owe-9000). [Derivation](../dag/derivations/07_computation/der_11000_peel_one_form.md).
+
+Registered `lean4/Computation/PeelOneForm.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust search `code/rust/src/spine/information/peel_one_form.rs`. Lean checks that a null set cut out by at most k additive forms is reached by peeling k rows of the trilinear form, and conversely. The Rust search decides, for a cubic Boolean polynomial on up to 64 variables and a fixed k, whether a linear map of rank at most k makes every fibre quadratic, and returns the map or none; it agrees with exhaustive search on 6 to 8 variables and each answer is checked by evaluation. The count that bounds the search (9, 945, 893025 branches for k = 1, 2, 3) is written by hand and stays owed. The third-difference criterion of DER-9808 is the starting point; the one-form and two-form examples agree with DER-9807 and DER-9809. No search of the literature has been made.
+
 ## Perception divergence cascades
 
 [DER-10542](atlas_claim_ledger.md#der-10542) through [DER-10544](atlas_claim_ledger.md#der-10544), with [OWE-8025](atlas_claim_ledger.md#owe-8025). [Derivation](../dag/derivations/cw_migration/der_10542_perception_divergence.md).

@@ -5182,6 +5182,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/research_dossiers_verification.json"
+    },
+    {
+      "module": "Computation.PeelOneForm",
+      "namespace": "Computation.PeelOneForm.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json"
     }
   ]
 }

@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3220 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 616 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2596 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3260 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 644 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2608 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 616 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2515 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 644 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 259 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2526 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3220,
-    "perfected_count": 616,
+    "total_nodes": 3260,
+    "perfected_count": 644,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 2596,
+    "non_perfected_count": 2608,
     "bucket_counts": {
-      "DERIVED": 682,
-      "OWED": 2528,
+      "DERIVED": 711,
+      "OWED": 2539,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 678,
+      "lean_verified": 707,
       "lean_partial": 3,
-      "lean_missing": 2539,
-      "checks_present": 639,
-      "checks_missing": 2581,
-      "gated_nodes": 235,
+      "lean_missing": 2550,
+      "checks_present": 668,
+      "checks_missing": 2592,
+      "gated_nodes": 236,
       "gated_execution_verified": 90,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 258,
-      "prose_documented": 3220,
+      "rust_mechanized": 259,
+      "prose_documented": 3260,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 624
+      "nodes_with_ungated_checks": 653
     },
-    "lean_formalized_total_theorems": 13370,
-    "lean_formalized_total_modules": 526,
-    "unique_rust_checks": 414,
-    "nodes_with_rust_checks_count": 639,
+    "lean_formalized_total_theorems": 13697,
+    "lean_formalized_total_modules": 535,
+    "unique_rust_checks": 424,
+    "nodes_with_rust_checks_count": 668,
     "rust_verified": true,
-    "rust_files_present": 1013,
-    "rust_mechanized_nodes_count": 258
+    "rust_files_present": 1025,
+    "rust_mechanized_nodes_count": 259
   },
   "perfected_nodes": [
     "DER-52",
@@ -565,7 +565,6 @@
     "DER-9700",
     "DER-9701",
     "DER-9703",
-    "DER-9705",
     "DER-9707",
     "DER-9708",
     "DER-9709",
@@ -668,7 +667,36 @@
     "DER-10531",
     "DER-10532",
     "DER-10533",
-    "DER-10534"
+    "DER-10534",
+    "DER-10535",
+    "DER-10536",
+    "DER-10537",
+    "DER-10538",
+    "DER-10539",
+    "DER-10540",
+    "DER-10541",
+    "DER-10542",
+    "DER-10543",
+    "DER-10544",
+    "DER-10545",
+    "DER-10546",
+    "DER-10547",
+    "DER-10548",
+    "DER-10549",
+    "DER-10550",
+    "DER-10551",
+    "DER-10552",
+    "DER-10553",
+    "DER-10554",
+    "DER-10555",
+    "DER-10556",
+    "DER-10557",
+    "DER-10558",
+    "DER-10559",
+    "DER-10560",
+    "DER-10561",
+    "DER-10562",
+    "DER-11000"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -804,6 +832,7 @@
     "DER-9143",
     "DER-9702",
     "DER-9704",
+    "DER-9705",
     "DER-9706",
     "DER-9719",
     "DER-9720",
@@ -3276,7 +3305,18 @@
     "OWE-8017",
     "OWE-8018",
     "OWE-8019",
-    "OWE-8020"
+    "OWE-8020",
+    "OWE-8021",
+    "OWE-8022",
+    "OWE-8023",
+    "OWE-8024",
+    "OWE-8025",
+    "OWE-8026",
+    "OWE-8027",
+    "OWE-8028",
+    "OWE-8029",
+    "OWE-8030",
+    "OWE-9000"
   ],
   "nodes": [
     {
@@ -4653,7 +4693,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
-              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -39128,7 +39168,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
-              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -40297,7 +40337,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
-              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -40312,7 +40352,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs",
-              "commit": "4c424691b33e13a65bf9831438072739858edfa1",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -57299,7 +57339,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
-              "commit": "4df751876477906ad5463434d08a648db1d91424",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -58995,7 +59035,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
-              "commit": "4df751876477906ad5463434d08a648db1d91424",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -59549,7 +59589,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
-              "commit": "def1d258db66d2ebd6e186ac168582ed9d91eb17",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -59654,7 +59694,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-              "commit": "22275e31954be7d59ca3d7c88581803b3fc25c8f",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -68491,7 +68531,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
-              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -68607,10 +68647,12 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "LGGR F2: quantitative linear controls for the activation score and Horner polynomial bounds",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs (GATED_RECEIPT_MALFORMED). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -68746,23 +68788,19 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
-              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
+              "problems": [
+                "bound bytes differ at the recorded commit"
+              ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_f2_score_bounds.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 5
+              "status": "GATED_RECEIPT_MALFORMED"
             }
           ],
           "ungated_checks": [],
@@ -244586,6 +244624,3109 @@
           ],
           "research_map_refs": [
             "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10535",
+      "code": "CW-M08-FIBRE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Report fibre and authorization fixtures",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.AtlasSpineLinks",
+          "source_file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+          "receipt_file": "dag/derivations/cw_migration/atlas_spine_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "post_keeps_equal_report",
+            "same_report_blocks_two_answers",
+            "same_report_distinct_answers",
+            "post_still_agrees",
+            "disc_above_two",
+            "disc_not_above_four",
+            "mandate_blocks",
+            "both_flags",
+            "pairwise_overlaps",
+            "triple_empty",
+            "occupied_rejected",
+            "unoccupied_accepted"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_atlas_spine.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_atlas_spine.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10536",
+      "code": "CW-M08-CHSH",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "CHSH score and click numerals",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.AtlasSpineLinks",
+          "source_file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+          "receipt_file": "dag/derivations/cw_migration/atlas_spine_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "chsh_closed",
+            "score_344_above_two",
+            "score_14_above_two",
+            "fraction_344",
+            "repair_344",
+            "fraction_14",
+            "repair_14",
+            "nine_click",
+            "nine_restricted",
+            "nine_not_even_small",
+            "eighteen_rays",
+            "star_gap"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_atlas_spine.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_atlas_spine.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10537",
+      "code": "CW-M08-COCHAIN",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Ranking, stopping, and cochain numerals",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.AtlasSpineLinks",
+          "source_file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+          "receipt_file": "dag/derivations/cw_migration/atlas_spine_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 13,
+          "theorems": [
+            "two_edges_open",
+            "cover_three_short",
+            "early_is_index",
+            "seventh_repeats",
+            "product_is_six",
+            "alt_lag",
+            "budget_examples",
+            "slide",
+            "cancel_pair",
+            "triangle_telescopes",
+            "filled_triangle",
+            "unfilled_cycle",
+            "stale_cancel"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_atlas_spine.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_atlas_spine.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10538",
+      "code": "CW-M08-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Ledger status numerals sum to the stated total",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.AtlasSpineLinks",
+          "source_file": "lean4/CognitiveWarfare/AtlasSpineLinks.lean",
+          "receipt_file": "dag/derivations/cw_migration/atlas_spine_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "status_total",
+            "review_owed_not_total",
+            "rust_replay_row",
+            "lean_replay_related",
+            "changelog_headings",
+            "state_pair_cases"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_atlas_spine.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_atlas_spine.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8021",
+      "code": "CW-M08-PROSE",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Manuscript prose stays unformalized",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8021). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8022",
+      "code": "CW-M08-ROWS",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Individual ledger rows stay owed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8022). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8023",
+      "code": "CW-M08-LOG",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Change-log replay pointers stay observations",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8023). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10535_atlas_spine.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10539",
+      "code": "CW-M09-CRAMER",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Cramer residuals and singular fixtures",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.CodeArena",
+          "source_file": "lean4/CognitiveWarfare/CodeArena.lean",
+          "receipt_file": "dag/derivations/cw_migration/code_arena_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 13,
+          "theorems": [
+            "slide",
+            "residual_row0",
+            "residual_row1",
+            "pos_fixture",
+            "neg_fixture",
+            "singular_four",
+            "det3_invertible",
+            "cramer3_numerators",
+            "residual_3x3",
+            "singular_3x3",
+            "zero_misses_inconsistent",
+            "zero_fits_homogeneous",
+            "honeypot_matches_when_invertible"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_code_arena.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_code_arena.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10539_code_arena.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10540",
+      "code": "CW-M09-AUDIT",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Vacuous counter, altered solvers, and audit rungs",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.CodeArena",
+          "source_file": "lean4/CognitiveWarfare/CodeArena.lean",
+          "receipt_file": "dag/derivations/cw_migration/code_arena_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "phantom_green",
+            "phantom_kills_none",
+            "clean_witnesses",
+            "mutant_sign_swap_rows",
+            "mutant_column_and_bias",
+            "mutant_skip_singular",
+            "mutant_abs_denominator",
+            "mutant_skip_3x3",
+            "mutant_flip_cofactor",
+            "low_rungs_admit",
+            "high_rungs_refuse",
+            "defect_count_four"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_code_arena.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_code_arena.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10539_code_arena.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10541",
+      "code": "CW-M09-ROUTE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Mixed-batch routing and vote tallies",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.CodeArena",
+          "source_file": "lean4/CognitiveWarfare/CodeArena.lean",
+          "receipt_file": "dag/derivations/cw_migration/code_arena_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "batch_ten_four",
+            "share_endpoints",
+            "stance_tiers",
+            "witness_overrides_quarantine",
+            "quarantine_without_audit",
+            "vote_tallies",
+            "regular_batch_hides_defect",
+            "queries_agree_solvers_differ"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_code_arena.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_code_arena.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10539_code_arena.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8024",
+      "code": "CW-M09-PROSE",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Seat names and rumor text stay unformalized",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8024). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10539_code_arena.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10542",
+      "code": "CW-M10-DRIFT",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Threshold drift and identity channel",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.PerceptionDivergence",
+          "source_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+          "receipt_file": "dag/derivations/cw_migration/perception_divergence_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "step_mono",
+            "theta_mono",
+            "drift",
+            "gap_by_prefix",
+            "identity_channel"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_divergence.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_divergence.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10543",
+      "code": "CW-M10-GAP",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Residuals, collisions, and local mismatch",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.PerceptionDivergence",
+          "source_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+          "receipt_file": "dag/derivations/cw_migration/perception_divergence_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 16,
+          "theorems": [
+            "zero_forces_constant",
+            "challenger_gap",
+            "chain_residuals",
+            "no_drift_no_gap",
+            "gap_nonneg",
+            "local_green",
+            "global_red",
+            "top_always_zero",
+            "exp_spread",
+            "exp_attained",
+            "irreducible_two",
+            "collision_pair",
+            "unjustified_one",
+            "biased_channel",
+            "enum_bounds",
+            "cycle_returns"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_divergence.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_divergence.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10544",
+      "code": "CW-M10-CASCADE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Threshold counts and hidden signals",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.PerceptionDivergence",
+          "source_file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+          "receipt_file": "dag/derivations/cw_migration/perception_divergence_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "kstep_mono",
+            "kstep_le",
+            "room_stalls",
+            "room_tips",
+            "falsification_gap",
+            "tipping_one",
+            "bhw_hides"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_divergence.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_divergence.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8025",
+      "code": "CW-M10-PROSE",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Actor names and flight labels stay unformalized",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8025). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10545",
+      "code": "CW-M11-LOSS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Half-L1 loss gap and attaining event",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.DeficiencyLp",
+          "source_file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+          "receipt_file": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "ppart_pos",
+            "ppart_not_pos",
+            "part_diff",
+            "abs_as_parts",
+            "parts_reassoc",
+            "parts_balance",
+            "half_l1_three",
+            "coord_upper",
+            "coord_lower",
+            "gap_upper",
+            "gap_lower",
+            "variation_bounds",
+            "coord_attain",
+            "attaining_full",
+            "box_count",
+            "large_transport",
+            "near_far_gaps"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_deficiency_lp.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_deficiency_lp.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10546",
+      "code": "CW-M11-ERASURE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Erasure kernels, garbling rows, and the reverse channel",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.DeficiencyLp",
+          "source_file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+          "receipt_file": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 25,
+          "theorems": [
+            "two_max_covers",
+            "balanced_half",
+            "unbalanced_strict",
+            "checked_kernel_count",
+            "identity_garble_zero",
+            "noisy_garble_zero",
+            "binary_pair_closed",
+            "binary_pair_lower",
+            "three_max_bound",
+            "three_point_ratio",
+            "three_point_lower",
+            "three_mul",
+            "move_neg",
+            "neg_three_add",
+            "neg_add_three",
+            "lhs_form",
+            "rhs_form",
+            "reverse_split",
+            "reverse_span",
+            "reverse_quarter",
+            "reverse_identity",
+            "erasure_rows",
+            "dual_columns",
+            "certificate_ratio",
+            "row_five_moves"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_deficiency_lp.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_deficiency_lp.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10547",
+      "code": "CW-M11-PRIOR",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Prior-weight bound and uniform half",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.DeficiencyLp",
+          "source_file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+          "receipt_file": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "weighted_expand_left",
+            "weighted_expand_right",
+            "weighted_lower",
+            "weighted_attain_left",
+            "weighted_attain_right",
+            "twice_min_le",
+            "twice_min_eq",
+            "twice_min_lt",
+            "prior_grid",
+            "uniform_half_for_seven",
+            "identity_pad",
+            "garbling_scores_zero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_deficiency_lp.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_deficiency_lp.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10548",
+      "code": "CW-M11-COMPOSE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Composition budget, slacks, and support numerals",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.DeficiencyLp",
+          "source_file": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+          "receipt_file": "dag/derivations/cw_migration/deficiency_lp_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "compose_gap",
+            "compose_abs",
+            "natabs_mul_le",
+            "leg_spread",
+            "leg_budget",
+            "rectangular_image",
+            "slack_accepts",
+            "slack_rejects",
+            "large_slack",
+            "garble_rows",
+            "binary_gap_three_twentieths",
+            "class_two_thirds",
+            "pair_half",
+            "support_one_third",
+            "support_lower",
+            "point_fiber_half",
+            "tableau_cells"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_deficiency_lp.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_deficiency_lp.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8026",
+      "code": "CW-M11-PROSE",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Pivot search and named error enumerations stay unformalized",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8026). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10549",
+      "code": "CW-M12-TRIANGLE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Eight-mask triangle census",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.ProbabilisticGluing",
+          "source_file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+          "receipt_file": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "triangle_parity",
+            "triangle_all_unequal",
+            "triangle_pairs",
+            "triangle_projections",
+            "triangle_mask_count"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_probabilistic_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_probabilistic_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10550",
+      "code": "CW-M12-CYCLE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Losing-mass prices, tenth grid, and biased cycle numerals",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.ProbabilisticGluing",
+          "source_file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+          "receipt_file": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 18,
+          "theorems": [
+            "price_unique_through_eight",
+            "gap_numerators_through_eight",
+            "distance_cross_through_eight",
+            "symmetric_chsh",
+            "asymmetric_chsh",
+            "tenth_scale",
+            "tenth_grid_count",
+            "deterministic_scores",
+            "uniform_four_hits",
+            "odd_mass_profiles",
+            "priced_cycle_distances",
+            "square_overlaps",
+            "biased_closing",
+            "biased_interval",
+            "biased_row_sums",
+            "composition_count",
+            "consistent_triple_count",
+            "constant_row_cells"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_probabilistic_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_probabilistic_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10551",
+      "code": "CW-M12-GLUE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Separator packing, forest bound, and component roots",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.ProbabilisticGluing",
+          "source_file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+          "receipt_file": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "two_sum",
+            "l1_diracs",
+            "packing_bounds",
+            "capacity_sixth",
+            "separator_costs",
+            "forest_bound",
+            "lighter_context",
+            "elimination_shape",
+            "component_roots",
+            "singleton_l1",
+            "word_powers",
+            "independent_width"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_probabilistic_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_probabilistic_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10552",
+      "code": "CW-M12-CLICK",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Archived ray table, matchings, and hyperplane masks",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.ProbabilisticGluing",
+          "source_file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+          "receipt_file": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "basis_geometry",
+            "archived_matchings",
+            "k4_selection_sum",
+            "k4_feasible",
+            "hyperplane_patterns",
+            "first_ray_support"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_probabilistic_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_probabilistic_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8027",
+      "code": "CW-M12-PROSE",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Pivot limits and search branches stay unformalized",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8027). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10553",
+      "code": "CW-M13-COCHAIN",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Coboundary cancellation and edge-potential numerals",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.CochainBoundary",
+          "source_file": "lean4/CognitiveWarfare/CochainBoundary.lean",
+          "receipt_file": "dag/derivations/cw_migration/cochain_boundary_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "gradient_cancel",
+            "edge_double",
+            "potential_triangles",
+            "rewiring_cells",
+            "retained_change",
+            "delivery_numerators",
+            "closed_cycle",
+            "potential_sixths",
+            "empty_carrier"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_cochain_boundary.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_cochain_boundary.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10554",
+      "code": "CW-M13-BOUNDARY",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Archive boundary residuals and graph-case count",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.CochainBoundary",
+          "source_file": "lean4/CognitiveWarfare/CochainBoundary.lean",
+          "receipt_file": "dag/derivations/cw_migration/cochain_boundary_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "graph_cases",
+            "walk_shape",
+            "archive_residuals",
+            "star_boundary",
+            "star_clicks",
+            "loop_cancel",
+            "parallel_roots"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_cochain_boundary.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_cochain_boundary.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10555",
+      "code": "CW-M13-SUPPORT",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Support-overlap counts and the join certificate",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.CochainBoundary",
+          "source_file": "lean4/CognitiveWarfare/CochainBoundary.lean",
+          "receipt_file": "dag/derivations/cw_migration/cochain_boundary_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "feasible_count",
+            "cycle_minimum",
+            "pair_agreements",
+            "local_admission",
+            "shared_mismatch",
+            "consistent_global",
+            "join_certificate",
+            "chain_global"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_cochain_boundary.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_cochain_boundary.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8028",
+      "code": "CW-M13-PROSE",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Named errors and the amplitude comparison stay unformalized",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8028). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10556",
+      "code": "CW-M14-PREFIX",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Prefix-budget agreement and the last admitted state",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.GuardedQuery",
+          "source_file": "lean4/CognitiveWarfare/GuardedQuery.lean",
+          "receipt_file": "dag/derivations/cw_migration/guarded_query_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "reject_band",
+            "empty_trace",
+            "lift_trace",
+            "violating_step",
+            "guarded_blocked",
+            "guarded_admitted",
+            "guarded_invalid",
+            "case_product"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_guarded_query.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_guarded_query.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10556_guarded_query.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10557",
+      "code": "CW-M14-WINDOW",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Query gap and correction-window ticks",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.GuardedQuery",
+          "source_file": "lean4/CognitiveWarfare/GuardedQuery.lean",
+          "receipt_file": "dag/derivations/cw_migration/guarded_query_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "obstruction_gap",
+            "permission_split",
+            "window_ticks",
+            "duration_sums"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_guarded_query.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_guarded_query.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10556_guarded_query.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10558",
+      "code": "CW-M14-PLANNER",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Planner receipt, latency clip, and partition fixtures",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.GuardedQuery",
+          "source_file": "lean4/CognitiveWarfare/GuardedQuery.lean",
+          "receipt_file": "dag/derivations/cw_migration/guarded_query_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 26,
+          "theorems": [
+            "plan_accepted",
+            "plan_refusals",
+            "forged_spent",
+            "clip_skip",
+            "profile_cost",
+            "partition_identity",
+            "partition_swap",
+            "partition_split",
+            "partition_reports",
+            "memory_bits",
+            "invalid_rows",
+            "intervention_bounds",
+            "old_first",
+            "expanded_second",
+            "sample_ignore",
+            "comparison_gaps",
+            "wide_gap",
+            "bridge_tables",
+            "retained_weight",
+            "transport_zero",
+            "mark_collision",
+            "high_bit_count",
+            "one_root",
+            "terminal_masks",
+            "negative_tolerance",
+            "decoder_census"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_guarded_query.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_guarded_query.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10556_guarded_query.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8029",
+      "code": "CW-M14-PROSE",
+      "bucket": "OWED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Process clock and the large searches stay unformalized",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8029). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10556_guarded_query.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10559",
+      "code": "CW-M15-ARCHIVE",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Checked-archive append and recall numerals",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.ReportFibers",
+          "source_file": "lean4/CognitiveWarfare/ReportFibers.lean",
+          "receipt_file": "dag/derivations/cw_migration/report_fibers_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "archive_keep",
+            "archive_conflict",
+            "recall_local",
+            "archive_band"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_report_fibers.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_report_fibers.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10559_report_fibers.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10560",
+      "code": "CW-M15-MIDPOINT",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Shifted fibre midpoint and small fibre width",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.ReportFibers",
+          "source_file": "lean4/CognitiveWarfare/ReportFibers.lean",
+          "receipt_file": "dag/derivations/cw_migration/report_fibers_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "shifted_midpoint",
+            "small_fiber_width",
+            "forged_witness",
+            "fiber_band"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_report_fibers.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_report_fibers.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10559_report_fibers.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10561",
+      "code": "CW-M15-STOP",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Joint stop, memory contract, and distinguishing words",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.ReportFibers",
+          "source_file": "lean4/CognitiveWarfare/ReportFibers.lean",
+          "receipt_file": "dag/derivations/cw_migration/report_fibers_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "product_ceiling",
+            "forged_stops",
+            "memory_reverse_ok",
+            "memory_swap_mismatch",
+            "memory_shape",
+            "two_state_band",
+            "short_later_action",
+            "word_order",
+            "empty_word_and_cycle",
+            "invalid_rows",
+            "fiber_collision",
+            "search_numerals"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_report_fibers.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_report_fibers.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10559_report_fibers.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10562",
+      "code": "CW-M15-RANK",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Ranking, hold sync, and grounded order",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.ReportFibers",
+          "source_file": "lean4/CognitiveWarfare/ReportFibers.lean",
+          "receipt_file": "dag/derivations/cw_migration/report_fibers_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "longest_ranks",
+            "pair_and_cycle",
+            "trace_collision",
+            "serial_deadline",
+            "hold_cases",
+            "mixed_band",
+            "mixed_examples",
+            "admission_bound",
+            "admission_split",
+            "grounded_order",
+            "repeat_step"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/cw_report_fibers.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/cw_report_fibers.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10559_report_fibers.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8030",
+      "code": "CW-M15-PROSE",
+      "bucket": "OWED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Large searches and named error lists stay unformalized",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8030). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/cw_migration/der_10559_report_fibers.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11000",
+      "code": "PEEL-ONE-FORM",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Peel one form: a null set cut by k additive forms is reached by peeling k rows of a symmetric trilinear Bool form",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.PeelOneForm",
+          "source_file": "lean4/Computation/PeelOneForm.lean",
+          "receipt_file": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 18,
+          "theorems": [
+            "cut_nil",
+            "cut_cons",
+            "cut_true",
+            "all_false_or_some_true",
+            "peel_sound",
+            "row_vanishing_on_null",
+            "row_through_kernel_point",
+            "drop_one_form",
+            "null_or_witness",
+            "closed_cut_row",
+            "peel_complete",
+            "peel_iff_valid",
+            "det3_trilinear",
+            "whole_closed",
+            "det3_not_null",
+            "det3_peel_one",
+            "det3_valid_one",
+            "det3_not_valid_zero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_peel_one_form.rs",
+            "code/rust/checks/checks_g09/tests/test_peel_one_form_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_peel_one_form_mutations.rs",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_peel_one_form_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_peel_one_form.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/peel_one_form.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/07_computation/der_11000_peel_one_form.md"
+          ],
+          "research_map_refs": [
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-9000",
+      "code": "PEEL-ONE-FORM-CANDIDATE-COUNT",
+      "bucket": "OWED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Candidate count for peeling: trial points, contraction rank, and a row in the annihilator",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-9000). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_11000_peel_one_form.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N23"
           ],
           "all_docs_exist": true
         }

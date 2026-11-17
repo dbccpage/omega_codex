@@ -721,7 +721,9 @@ roots = [
   "Computation.ReachCertificate",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "Computation.SeparatedWordsStateBound",
-  "Computation.SortingNetworkObstructions"
+  "Computation.SortingNetworkObstructions",
+  # Peel one form (DER-11000): null subspaces of a symmetric trilinear Bool form; core only.
+  "Computation.PeelOneForm"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.

@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_peel_one_form_mutations.rs",
+  "nodes": [
+    "DER-11000"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_peel_one_form_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-17T03:49:24+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_peel_one_form_mutations.rs": "d1576150b84c3975d5640eae1d0c50d8d4bde3140f0ff90d05790fdb55ff275c",
+    "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json": "741479bb9867ba0a3f8f222ee66d6e802f50e81a9f72c5cac6a60eedb8859efb",
+    "lean4/Computation/PeelOneForm.lean": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
