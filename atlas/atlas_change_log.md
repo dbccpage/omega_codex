@@ -1,5 +1,17 @@
 # Atlas change log
 
+## Fixture names already stated
+
+OWE-3977 named `oLoop_o`, `d2Bare_o`, `d2Merged_o`, `s2_back` and `uhom_ext` and said no node stated them. The four fixture lemmas are theorems of [DER-705](atlas_claim_ledger.md#der-705). `uhom_ext` is a theorem of [DER-704](atlas_claim_ledger.md#der-704). The obligation is discharged by that citation. No new Lean module and no new Rust check are added. OWE-44 stays open. Nothing was deleted: the handoff axiom list remains a cited record.
+
+## The one-way rebuild is the pointing-floor rebuild
+
+[DER-706](atlas_claim_ledger.md#der-706) records that the reading O of DER-705 is the predicate OneWay of DER-331. The least relation on a supplied pair is one-way exactly when the endpoints differ, which is `rebuild_oneway_iff` under the name `rebuild_o_iff`. Both theorems in the receipt use no axioms. The finite sample is `least_edge_oneway_on_fin2` on Fin 2. The node discharges OWE-3976. OWE-44 stays open. Nothing was deleted: the handoff and the referee answer remain cited records.
+
+## One-way reading against the nine readings
+
+[DER-705](atlas_claim_ledger.md#der-705) takes section B of the involution handoff into `lean4/WitnessedDifference/OneWayReading.lean`. O says the designated edge runs from a to b and not back. O implies W and D, and O excludes Bs on every setting. Sixteen countermodels separate O from A, Bs, Bc, Bl, C, E and F in both directions. Axioms in the receipt are `propext` on twenty-two theorems; `imp_o_w`, `imp_o_d` and `o_excludes_bs` use none. The finite census is `one_way_cell_census`. The node discharges OWE-3197, OWE-3198, OWE-3199, OWE-3201 through OWE-3216, and OWE-3261. OWE-44 and OWE-3976 stay open. The unordered-pointings entry records what DER-704 left open, including this section. Nothing was deleted: the handoff and the referee answer remain cited records.
+
 ## Unordered pointings
 
 [DER-704](atlas_claim_ledger.md#der-704) takes section E of the involution handoff into `lean4/WitnessedDifference/UnorderedPointing.lean`. In a class of pointed witnessed relations that contains `s2`, no object is initial for morphisms that keep the pointing only as an unordered pair. When the target's designated edge has no reverse, such a morphism is ordered, and `d2` is initial among those targets. Axioms in the receipt are `propext` and `Quot.sound`. The finite census is `unordered_endo_census`. The node discharges OWE-3010, OWE-3011 and OWE-3200. OWE-202 and the one-way reading matrix of section B stay open. Nothing was deleted: the handoff, the referee answer, and `GEMINI_PROMPT_round3.md` remain cited records.

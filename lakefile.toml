@@ -381,6 +381,8 @@ roots = [
   "WitnessedDifference.FamilyKnowledge",
   "WitnessedDifference.PointedInitiality",
   "WitnessedDifference.UnorderedPointing",
+  "WitnessedDifference.OneWayReading",
+  "WitnessedDifference.RebuildOneWay",
   "WitnessedDifference.NineReadings",
   "WitnessedDifference.RungIso",
   "WitnessedDifference.DiscreteNoetherLadder",

@@ -8,6 +8,8 @@
 
 pub mod lean_checker;
 pub mod unordered_pointing;
+pub mod one_way_reading;
+pub mod rebuild_oneway;
 pub mod pyjson;
 pub mod tempdir;
 pub mod trotter;

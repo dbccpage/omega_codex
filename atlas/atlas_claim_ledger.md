@@ -11713,6 +11713,31 @@ In lean4/WitnessedDifference/UnorderedPointing.lean (section E of lean4/Handoffs
 - Discharges: [OWE-3010](#owe-3010), [OWE-3011](#owe-3011), [OWE-3200](#owe-3200)
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01)); objects `d2` and `s2` of [DER-102](#der-102)
 - Derivation: [dag/derivations/01_pregenesis/der_704_unordered_pointing.md](../dag/derivations/01_pregenesis/der_704_unordered_pointing.md)
+
+<a id="der-706"></a>
+
+## DER-706 · The one-way rebuild is the pointing-floor rebuild
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In lean4/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, N8 of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11; formal distinctions only, none an operational specification or a performed witnessing). The reading O of DER-705 is the predicate OneWay of DER-331 (o_iff_oneway). Therefore O holds of the least relation on a supplied pair exactly when the endpoints differ (rebuild_o_iff), which is the theorem rebuild_oneway_iff of DER-331. Admissions: S0_lean_core_host, the least-relation rebuild of DER-331, and the reading O of DER-705. Not claimed: a tenth column of the matrix of DER-103; a decision of the four OPEN cells into Bl (OWE-44); any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3976.
+
+- Discharges: [OWE-3976](#owe-3976)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01)); the least-relation rebuild of [DER-331](#der-331); the reading O of [DER-705](#der-705)
+- Derivation: [dag/derivations/01_pregenesis/der_706_rebuild_oneway.md](../dag/derivations/01_pregenesis/der_706_rebuild_oneway.md)
+
+<a id="der-705"></a>
+
+## DER-705 · One-way reading against the nine readings: two implications and sixteen countermodels
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In lean4/WitnessedDifference/OneWayReading.lean (section B of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). O says the designated edge runs from a to b and not back. O implies W and D (imp_o_w, imp_o_d). O excludes Bs on every setting (o_excludes_bs). Sixteen countermodels separate O from A, Bs, Bc, Bl, C, E and F in both directions (nimp_o_a, nimp_o_bs, nimp_o_bc, nimp_o_bl, nimp_o_c, nimp_o_e, nimp_o_f, nimp_w_o, nimp_a_o, nimp_bs_o, nimp_bc_o, nimp_bl_o, nimp_c_o, nimp_d_o, nimp_e_o, nimp_f_o). Fixture lemmas record the carriers (oLoop_o, oLoop_not_a, d2_no_back, d2Bare_o, d2Merged_o, s2_back). Admissions: S0_lean_core_host, and the nine readings of DER-103. Not claimed: a tenth column of the matrix kind / cell_sound of DER-103; a decision of the four OPEN cells into Bl (OWE-44); the near-duplicate rebuild characterization OWE-3976; any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3197, OWE-3198, OWE-3199, OWE-3201 through OWE-3216, and OWE-3261.
+
+- Discharges: [OWE-3197](#owe-3197), [OWE-3198](#owe-3198), [OWE-3199](#owe-3199), [OWE-3201](#owe-3201), [OWE-3202](#owe-3202), [OWE-3203](#owe-3203), [OWE-3204](#owe-3204), [OWE-3205](#owe-3205), [OWE-3206](#owe-3206), [OWE-3207](#owe-3207), [OWE-3208](#owe-3208), [OWE-3209](#owe-3209), [OWE-3210](#owe-3210), [OWE-3211](#owe-3211), [OWE-3212](#owe-3212), [OWE-3213](#owe-3213), [OWE-3214](#owe-3214), [OWE-3215](#owe-3215), [OWE-3216](#owe-3216), [OWE-3261](#owe-3261)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01)); the nine readings of [DER-103](#der-103)
+- Derivation: [dag/derivations/01_pregenesis/der_705_one_way_reading.md](../dag/derivations/01_pregenesis/der_705_one_way_reading.md)
+
 <a id="owe-3010"></a>
 
 ## OWE-3010 · no_initial_unordered: with unordered pointings, no class containing s2 has an initial object.
@@ -13851,9 +13876,9 @@ Recovered claim (medium value): D2 and S2 have the same collapse-collision profi
 
 ## OWE-3197 · nimp_o_a: O does not imply A (countermodel).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_o_a: O does not imply A (countermodel). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N10. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_a) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O does not imply A. The carrier is oLoop (nimp_o_a). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N10.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13863,9 +13888,9 @@ Recovered claim (medium value): nimp_o_a: O does not imply A (countermodel). Rea
 
 ## OWE-3198 · nimp_a_o: A does not imply O (countermodel).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_a_o: A does not imply O (countermodel). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N11. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_a_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. A does not imply O (nimp_a_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N11.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13875,9 +13900,9 @@ Recovered claim (medium value): nimp_a_o: A does not imply O (countermodel). Rea
 
 ## OWE-3199 · o_excludes_bs: O excludes Bs.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): o_excludes_bs: O excludes Bs. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N12. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:o_excludes_bs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O excludes Bs on every setting (o_excludes_bs). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N12.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13899,9 +13924,9 @@ Discharged by DER-704. When the target's designated edge has no reverse, an unor
 
 ## OWE-3201 · nimp_o_bs: O does not imply BS (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_o_bs: O does not imply BS (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_bs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O does not imply Bs (nimp_o_bs). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13911,9 +13936,9 @@ Recovered claim (medium value): nimp_o_bs: O does not imply BS (countermodel; pa
 
 ## OWE-3202 · nimp_o_bc: O does not imply BC (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_o_bc: O does not imply BC (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_bc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O does not imply Bc (nimp_o_bc). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13923,9 +13948,9 @@ Recovered claim (medium value): nimp_o_bc: O does not imply BC (countermodel; pa
 
 ## OWE-3203 · nimp_o_bl: O does not imply BL (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_o_bl: O does not imply BL (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_bl) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O does not imply Bl (nimp_o_bl). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13935,9 +13960,9 @@ Recovered claim (medium value): nimp_o_bl: O does not imply BL (countermodel; pa
 
 ## OWE-3204 · nimp_o_c: O does not imply C (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_o_c: O does not imply C (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_c) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O does not imply C (nimp_o_c). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13947,9 +13972,9 @@ Recovered claim (medium value): nimp_o_c: O does not imply C (countermodel; part
 
 ## OWE-3205 · nimp_o_e: O does not imply E (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_o_e: O does not imply E (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_e) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O does not imply E (nimp_o_e). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13959,9 +13984,9 @@ Recovered claim (medium value): nimp_o_e: O does not imply E (countermodel; part
 
 ## OWE-3206 · nimp_o_f: O does not imply F (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_o_f: O does not imply F (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_f) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O does not imply F (nimp_o_f). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13971,9 +13996,9 @@ Recovered claim (medium value): nimp_o_f: O does not imply F (countermodel; part
 
 ## OWE-3207 · nimp_w_o: W does not imply O (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_w_o: W does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_w_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. W does not imply O (nimp_w_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13983,9 +14008,9 @@ Recovered claim (medium value): nimp_w_o: W does not imply O (countermodel; part
 
 ## OWE-3208 · nimp_bs_o: BS does not imply O (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_bs_o: BS does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_bs_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. Bs does not imply O (nimp_bs_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -13995,9 +14020,9 @@ Recovered claim (medium value): nimp_bs_o: BS does not imply O (countermodel; pa
 
 ## OWE-3209 · nimp_bc_o: BC does not imply O (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_bc_o: BC does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_bc_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. Bc does not imply O (nimp_bc_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -14007,9 +14032,9 @@ Recovered claim (medium value): nimp_bc_o: BC does not imply O (countermodel; pa
 
 ## OWE-3210 · nimp_bl_o: BL does not imply O (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_bl_o: BL does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_bl_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. Bl does not imply O (nimp_bl_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -14019,9 +14044,9 @@ Recovered claim (medium value): nimp_bl_o: BL does not imply O (countermodel; pa
 
 ## OWE-3211 · nimp_c_o: C does not imply O (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_c_o: C does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_c_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. C does not imply O (nimp_c_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -14031,9 +14056,9 @@ Recovered claim (medium value): nimp_c_o: C does not imply O (countermodel; part
 
 ## OWE-3212 · nimp_d_o: D does not imply O (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_d_o: D does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_d_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. D does not imply O (nimp_d_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -14043,9 +14068,9 @@ Recovered claim (medium value): nimp_d_o: D does not imply O (countermodel; part
 
 ## OWE-3213 · nimp_e_o: E does not imply O (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_e_o: E does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_e_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. E does not imply O (nimp_e_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -14055,9 +14080,9 @@ Recovered claim (medium value): nimp_e_o: E does not imply O (countermodel; part
 
 ## OWE-3214 · nimp_f_o: F does not imply O (countermodel; part of 18-cell O-reading census).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): nimp_f_o: F does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_f_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. F does not imply O (nimp_f_o). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -14067,9 +14092,9 @@ Recovered claim (medium value): nimp_f_o: F does not imply O (countermodel; part
 
 ## OWE-3215 · imp_o_d: the one-way reading O implies D.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): imp_o_d: the one-way reading O implies D. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:imp_o_d) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O implies D (imp_o_d). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -14079,9 +14104,9 @@ Recovered claim (medium value): imp_o_d: the one-way reading O implies D. Read i
 
 ## OWE-3216 · imp_o_w: the one-way reading O implies W.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): imp_o_w: the one-way reading O implies W. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:imp_o_w) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. O implies W (imp_o_w). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -14619,9 +14644,9 @@ Recovered claim (medium value): Quadratic Gauss sum: sum of zeta^(y^2) over Z/N 
 
 ## OWE-3261 · WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O implies W and D, O excludes Bs, and non-implications O vs A, Bs, Bc, Bl, C, E, F and W, A, Bs, Bc, Bl, C, D, E vs O (o_excludes_bs, nimp_o_*, nimp_*_o) Read in dag/derivations/06_wdp/notes/wdp_pointing_floor.md (sha256 164b00b871e2), Not claimed / Against the source file. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:o_excludes_bs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-705. Section B is the one-way reading against the nine readings: O implies W and D, O excludes Bs, and the sixteen countermodels. Source: dag/derivations/06_wdp/notes/wdp_pointing_floor.md (sha256 164b00b871e2), Not claimed / Against the source file. OWE-44 stays open. OWE-3976 is discharged by DER-706.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-103](#der-103)
@@ -22864,9 +22889,9 @@ Recovered claim (low value): Functor from C2 to the trivial group collapses the 
 
 ## OWE-3976 · rebuild_o_iff: one-way reading rebuild characterization (near-duplicate of DER-331 rebuild_oneway_iff).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): rebuild_o_iff: one-way reading rebuild characterization (near-duplicate of DER-331 rebuild_oneway_iff). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N8. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:rebuild_o_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-706. The reading O holds of the least relation on a supplied pair exactly when the endpoints differ, because O is the predicate OneWay of DER-331 (o_iff_oneway, rebuild_o_iff). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N8.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-331](#der-331)
@@ -22876,13 +22901,13 @@ Recovered claim (low value): rebuild_o_iff: one-way reading rebuild characteriza
 
 ## OWE-3977 · oLoop_o, d2Bare_o, d2Merged_o, s2_back, uhom_ext: O-reading fixtures and hom extensionality.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): oLoop_o, d2Bare_o, d2Merged_o, s2_back, uhom_ext: O-reading fixtures and hom extensionality. Read in dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt (sha256 bea39aec39d1), list. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:oLoop_o/d2Bare_o/d2Merged_o/s2_back/uhom_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by citation. The fixture lemmas oLoop_o, d2Bare_o, d2Merged_o and s2_back are theorems of DER-705 in lean4/WitnessedDifference/OneWayReading.lean. Equality of unordered morphisms, uhom_ext, is a theorem of DER-704 in lean4/WitnessedDifference/UnorderedPointing.lean. No further module is required. Source: dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt (sha256 bea39aec39d1), list.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
-- Belongs next to: [DER-331](#der-331)
-- Document references: [dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt](../dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt)
+- Belongs next to: [DER-331](#der-331), [DER-704](#der-704), [DER-705](#der-705)
+- Document references: [dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt](../dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt), [dag/derivations/01_pregenesis/der_704_unordered_pointing.md](../dag/derivations/01_pregenesis/der_704_unordered_pointing.md), [dag/derivations/01_pregenesis/der_705_one_way_reading.md](../dag/derivations/01_pregenesis/der_705_one_way_reading.md)
 
 <a id="owe-3978"></a>
 

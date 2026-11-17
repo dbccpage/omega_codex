@@ -1966,6 +1966,30 @@
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json"
     },
     {
+      "module": "WitnessedDifference.OneWayReading",
+      "namespace": "WitnessedDifference.OneWayReading.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ApartnessSchemaPrices",
+        "WitnessedDifference.NineReadings"
+      ],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.RebuildOneWay",
+      "namespace": "WitnessedDifference.RebuildOneWay.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.PointingFloor",
+        "WitnessedDifference.OneWayReading"
+      ],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json"
+    },
+    {
       "module": "WitnessedDifference.NineReadings",
       "namespace": "WitnessedDifference.NineReadings.",
       "allowed_axioms": [
