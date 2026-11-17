@@ -1,0 +1,52 @@
+{
+  "schema": "simplex.bqnf.counterexamples.v1",
+  "authority_effect": "None",
+  "items": [
+    {
+      "id": "unfilled_cycle_weights_1_1_1",
+      "role": "obstruction fixture",
+      "weights": [1, 1, 1],
+      "faces": [],
+      "circulation": "nonzero",
+      "claim": "bqnf.nonzero_circulation_obstruction",
+      "fixture": "dag/derivations/bqnf/fixtures/cochain_cases.json#unfilled_cycle_nonzero_circulation"
+    },
+    {
+      "id": "filled_triangle_weights_1_0_0",
+      "role": "closure violation on a declared face",
+      "weights": [1, 0, 0],
+      "faces": [[0, 1, 2]],
+      "face_sum": "nonzero",
+      "claim": "bqnf.rust_exactness_checker",
+      "fixture": "dag/derivations/bqnf/fixtures/cochain_cases.json#filled_triangle_closure_violation"
+    },
+    {
+      "id": "balanced_weights_1_minus1_0",
+      "role": "not an obstruction",
+      "weights": [1, -1, 0],
+      "circulation": 0,
+      "why_not_used": "Zero circulation means this defect is not the nonzero-circulation fixture. The vendored theorem zero_potential_does_not_cancel_balanced_defect shows the zero potential leaves the weight-1 edge unchanged.",
+      "claim": "ext.bqnf.route_examples"
+    },
+    {
+      "id": "scalar_mean_two_histories",
+      "role": "a scalar mean does not determine the updated mean",
+      "history_a": {"sum": 6, "count": 2, "after_insert_9": "15/3"},
+      "history_b": {"sum": 9, "count": 3, "after_insert_9": "18/4"},
+      "claim": "ext.bqnf.scalar_mean_insufficiency"
+    },
+    {
+      "id": "missing_before_image",
+      "role": "refusal leaves simulator state unchanged",
+      "cases": ["missing_before_image_unmatched", "missing_before_image_absent"],
+      "claim": "bqnf.simulator_replay",
+      "fixture": "dag/derivations/bqnf/fixtures/simulator_cases.json"
+    },
+    {
+      "id": "nilpotence_does_not_name_the_group_sum",
+      "role": "separation of d1 d0 from grouped SUM",
+      "witness": "the same chained face and potential give face nilpotence, while the singleton North rows of amounts 0 and 1 give distinct group sums",
+      "claim": "bqnf.d1_d0_does_not_determine_group_sum"
+    }
+  ]
+}

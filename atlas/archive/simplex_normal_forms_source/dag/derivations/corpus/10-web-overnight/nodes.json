@@ -1,0 +1,428 @@
+{
+  "slice": "10-web-overnight",
+  "nodes": [
+    {
+      "id": "src.web.studio_routes",
+      "statement": "web/app.py mounts GET /healthz, GET /api/presets, POST /api/relational/normalize, POST /api/bqnf/simulate, POST /api/compiler/lower, POST /api/ai/lossledger, and static files at /static. GET / returns web/templates/front.html. GET /studio returns a 308 redirect to /studio/. GET /studio/ returns web/templates/index.html. Both HTML handlers set Cache-Control to no-cache. The FastAPI app version and the healthz body version are 0.1.0, and healthz returns service smplxnf-studio. index.html is a five-tab studio. The visible Experimental label is on Streaming Delta Repair, Constraint Trigger Compiler, and Context Token Budget Audit, both as tab badges and as panel headings. The relational tab is labeled Primary. front.html says those experimental tools live at /studio/. web/templates/overview.html has the same SHA-256 as front.html and is not named by any TemplateResponse.",
+      "assumptions": [
+        "The route list is the decorators and the StaticFiles mount in web/app.py.",
+        "Experimental means the visible badge text in the template that GET /studio/ returns."
+      ],
+      "scope": "Routes and labels in this checkout. Not a claim that a live host is serving them.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "web/app.py",
+        "web/templates/front.html",
+        "web/templates/index.html",
+        "web/templates/overview.html"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "web/app.py",
+          "sha256": "a3e59c98a653ab474f894b4844fe548b459af67c8d002f819919e32a58f0e61d"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "web/templates/front.html",
+          "sha256": "e883e487668507714c0909e4a59efadea7ffc913b614533afcfa8fc4a0fb7586"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "web/templates/index.html",
+          "sha256": "5a81d7847bd7be819ad41a0a6af7c918ebd7f09a8cb1527067e6da8dbe2f353e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "web/templates/overview.html",
+          "sha256": "e883e487668507714c0909e4a59efadea7ffc913b614533afcfa8fc4a0fb7586"
+        }
+      ],
+      "notes": "This is not a proof dependency and was not promoted to TESTED_*. The routes were not requested in this pass."
+    },
+    {
+      "id": "src.web.api_smoke_scope",
+      "statement": "web/test_api_smoke.py defines test_healthz, test_frontend_serving, test_relational_presets, test_bqnf_simulation, test_compiler_lowering, test_ai_lossledger, test_ddl_topological_order_and_sqlite_fk_execution, test_ddl_live_postgresql_validation, test_ddl_live_sqlserver_validation, and test_live_mongodb_validation. The module main path calls the first seven and does not call the three live database tests. Those three skip when the client binary or server is absent, and they fail instead of skipping when REQUIRE_LIVE_DB_TESTS is 1 and the client is missing or the server is unreachable. This pass did not re-run the module.",
+      "assumptions": [
+        "The function names are the def test_* entries in web/test_api_smoke.py.",
+        "Skip and fail behavior is the REQUIRE_LIVE_DB_TESTS branch in the three live tests."
+      ],
+      "scope": "What the smoke file asserts. Not a passing receipt, and not the tests named in code/python/test_replay_bqnf.py.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "web/test_api_smoke.py"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "web/test_api_smoke.py",
+          "sha256": "6d92ca7de06c9cfaf51e39777b2d7a4b64f5d1d96eca2f0361480500d93158bf"
+        }
+      ],
+      "notes": "This is not a proof dependency and was not promoted to TESTED_*. Status stays PROSE_ONLY because the dag checker only accepts TESTED_PYTHON for tests named in code/python/test_replay_bqnf.py with a passing receipt. This pass did not re-run web/test_api_smoke.py."
+    },
+    {
+      "id": "src.web.authority_hygiene",
+      "statement": "Home and the studio app say certification does not authorize an environment. wiki/Home.md sets AuthorityEffect to None and certified_implies_authorized to false. Its hygiene quadrant says the catalog does not grant operational authority or certify unmodeled external environments, and that the narrow claim is that every contract enforces certified_implies_authorized false. web/app.py states the same two lines in the module docstring. The loss-ledger response note says a mathematically certified context envelope remains unauthorized until evaluated by an independent policy verifier. web/templates/index.html says checking token accounting with certified_implies_authorized false does not authorize downstream tool execution without an independent policy check, and its footer repeats AuthorityEffect None and certified_implies_authorized false. wiki/Project-Status.md says no metadata status or certification confers operational authority. docs/PROJECT_STATUS.md says certification does not confer authority. wiki/Concrete-Examples.md and wiki/_Footer.md repeat AuthorityEffect None and certified_implies_authorized false. None of these sources says certification authorizes an environment.",
+      "assumptions": [
+        "The sentences are the ones in the cited files.",
+        "A response field named authorized is not by itself a claim that certification grants authority."
+      ],
+      "scope": "Wording in Home, the status guides, the app, and the studio template. Not an audit that every contract file enforces the flag.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/01-claim-discipline-and-five-regimes.md",
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "wiki/Home.md",
+        "wiki/Project-Status.md",
+        "wiki/Concrete-Examples.md",
+        "wiki/_Footer.md",
+        "docs/PROJECT_STATUS.md",
+        "web/app.py",
+        "web/templates/index.html",
+        "web/test_api_smoke.py"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Home.md",
+          "sha256": "3fa35506ebf8987578c6d14d2a8c808ec8e376930b4e51c9f823659c5b102bd4"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Project-Status.md",
+          "sha256": "59e1f93f697dc48136316c5d870c5e61f8567bd2fc15ac526e472530206acb61"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Concrete-Examples.md",
+          "sha256": "ad30579e923bcc918a0dccb0525f724910dd2c760008c54f4760c24eeb2e5b0c"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/_Footer.md",
+          "sha256": "686f5fce6273f3c229ac45b1e7f373c8c0c4b3070badeb31672e203ad9ec1e90"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/PROJECT_STATUS.md",
+          "sha256": "aabb06480444af1d42e5d3a1b666875037c41de3df3e9bc5b7895956bcc66103"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "web/app.py",
+          "sha256": "a3e59c98a653ab474f894b4844fe548b459af67c8d002f819919e32a58f0e61d"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "web/templates/index.html",
+          "sha256": "5a81d7847bd7be819ad41a0a6af7c918ebd7f09a8cb1527067e6da8dbe2f353e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "web/test_api_smoke.py",
+          "sha256": "6d92ca7de06c9cfaf51e39777b2d7a4b64f5d1d96eca2f0361480500d93158bf"
+        }
+      ],
+      "notes": "This is not a proof dependency and was not promoted to TESTED_*. Concrete-Examples also says the workbench executes deterministically against tests. That sentence was not replayed and is not a receipt. AuthorityEffect: None. certified_implies_authorized: false."
+    },
+    {
+      "id": "src.overnight.log_claims",
+      "statement": "overnight/LOG.md names baseline images overnight/baseline/front_1280x800.png and overnight/baseline/front_390x844.png, console overnight/baseline/browser_console.txt, timing overnight/baseline/first_result_timing.txt, and suite output overnight/baseline/test_suite_output.txt. The log says that timing file is 824 ms including preset load. The file records domInteractiveMs 345, loadEventEndMs 347, and wallClockFirstResultMs 1538, and it does not contain 824. The cited suite output records 1 failed and 231 passed in 37.50s, names TestSimplexNormalForms.test_zero_gtmur_across_contracts_wiki_and_code, and then says frontend component parsing and zero-step chase rendering passed. The console file records two Tailwind production warnings and two HTTP 404 errors and does not name the missing URL. Later entries claim commits 7f7d93c, a0946ba, 7c4fd57, be0efca, aa6e605, 2f83cff, and bdc8148, including 600 seeded property tests checked by tests/test_relational_properties.py, web/test_api_smoke.py, tests/test_frontend.cjs, and web/test_api_smoke.py::test_ddl_topological_order_and_sqlite_fk_execution. They name after images overnight/after_front_1280x800.png, overnight/after_front_390x844.png, overnight/after_studio_1280x800.png, and overnight/after_studio_390x844.png. They claim GitHub Actions run 42168133446 with 240 passed, 0 skipped on ubuntu-latest across Python 3.10 and 3.14, and 33/33 browser checks. Those checks were not replayed here. The PNG paths exist and were not opened.",
+      "assumptions": [
+        "The run id, pass counts, commits, and image paths are the ones printed in overnight/LOG.md.",
+        "The timing and suite disagreements are the bytes of the two text files the log cites."
+      ],
+      "scope": "What the log says ran, plus the text artifacts it names. Not a replay of GitHub Actions run 42168133446.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "overnight/LOG.md",
+        "overnight/baseline/browser_console.txt",
+        "overnight/baseline/first_result_timing.txt",
+        "overnight/baseline/test_suite_output.txt"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "overnight/LOG.md",
+          "sha256": "58f93b261309bb2877e9cc4081b62b749f673c781ef7c9428b4a20566b45d34a"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "overnight/baseline/browser_console.txt",
+          "sha256": "3789dfb3f867f23ac7bd3f46b08494598810ee495f171e1b9783a6f576398c2f"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "overnight/baseline/first_result_timing.txt",
+          "sha256": "b0b9b7c99b7c45c2d7b2f3f5f489d0ad9f049f87c157d62a9a90b54401d68274"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "overnight/baseline/test_suite_output.txt",
+          "sha256": "ee6c587300157cbba15080db792a5c1cae639a857d5245bce542ff5cd34a1c22"
+        }
+      ],
+      "notes": "This is not a proof dependency and was not promoted to TESTED_*. Image paths cited by the log and not hashed: overnight/baseline/front_1280x800.png, overnight/baseline/front_390x844.png, overnight/after_front_1280x800.png, overnight/after_front_390x844.png, overnight/after_studio_1280x800.png, overnight/after_studio_390x844.png."
+    },
+    {
+      "id": "src.overnight.not_done",
+      "statement": "The Not done section of overnight/LOG.md is one bullet: None — all unit, property-based (600 seeded cases), frontend, browser (33/33 checks across / and /studio/ at 1280px, 768px, 390px, and 320px), and live database container checks (postgres:16-alpine, mcr.microsoft.com/mssql/server:2022-latest, and mongo:7 with REQUIRE_LIVE_DB_TESTS=1, 240 passed, 0 skipped on ubuntu-latest) executed and passed in GitHub Actions (run 42168133446).",
+      "assumptions": [
+        "The section under the heading Not done is that single bullet and no other bullet."
+      ],
+      "scope": "The log's own claim that nothing in that list remains. Not a replay of run 42168133446. The baseline suite file cited earlier in the same log is a different artifact.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "overnight/LOG.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "overnight/LOG.md",
+          "sha256": "58f93b261309bb2877e9cc4081b62b749f673c781ef7c9428b4a20566b45d34a"
+        }
+      ],
+      "notes": "This is not a proof dependency and was not promoted to TESTED_*. The section was copied in substance and was not replayed."
+    },
+    {
+      "id": "src.wiki.home_contract_count",
+      "statement": "wiki/Home.md says the total of canonical normal form contracts is 112, each with a wiki treatise and an SVG diagram. It says contract pages describe declarations and intended behavior, and that their diagrams and Certified Output labels are not execution receipts. The directory section of the same page lists 112 distinct ids. That count and those labels were not treated as receipts.",
+      "assumptions": [
+        "The 112 in the opening is the page's stated total.",
+        "The 112 distinct ids are the contract links in the directory section, counted in this pass."
+      ],
+      "scope": "What Home.md says. Not a fresh census of identity.status, and not an execution receipt.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/00-reading-note.md",
+        "atlas/archive/01-claim-discipline-and-five-regimes.md"
+      ],
+      "sources": [
+        "wiki/Home.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Home.md",
+          "sha256": "3fa35506ebf8987578c6d14d2a8c808ec8e376930b4e51c9f823659c5b102bd4"
+        }
+      ],
+      "notes": "This is not a proof dependency and was not promoted to TESTED_*. Public pin: https://github.com/dbccpage/simplex-normal-forms/tree/main/wiki. The binding is the local SHA-256, not a fetched remote byte compare."
+    },
+    {
+      "id": "src.wiki.home_name_mismatches",
+      "statement": "Confirmed name and label mismatches, and no others of this kind. The regime table in wiki/Home.md links nf.physics.schlafli_regge, nf.physics.wdw, and nf.physics.page_wootters. No file normal_forms/nf.physics.schlafli_regge.yaml, normal_forms/nf.physics.wdw.yaml, or normal_forms/nf.physics.page_wootters.yaml exists, and no wiki page of those three names exists. The directory in the same Home.md, and wiki/_Sidebar.md, use nf.physics.schlafli_nf, nf.physics.wdwnf, and nf.physics.pwnf. Those identity ids are the files normal_forms/nf.physics.schlafli_nf.yaml, normal_forms/nf.physics.wdwnf.yaml, and normal_forms/nf.physics.pwnf.yaml. The directory Qualification column says Extended Form on every row, including eleven classical contracts whose definition.quadrilateral.qualifies_as_true_normal_form is true: nf.classical.1nf, nf.classical.2nf, nf.classical.3nf, nf.classical.4nf, nf.classical.5nf, nf.classical.6nf, nf.classical.bcnf, nf.classical.eknf, nf.classical.etnf, nf.classical.rfnf, and nf.classical.sknf. nf.classical.0nf, nf.classical.dknf, and nf.classical.nf2 set that flag to false, so their Extended Form cell is not this mismatch. Two directory ids have no normal_forms/nf.<id>.yaml but are not missing contracts: nf.change.bqnf is normal_forms/nf.change.bqnf.yaml and nf.change.bqnf_fermion_sign is normal_forms/nf.change.bqnf_fermion_sign.yaml, and both identity ids match those names. Aside from those three aliases and those two BQNF ids, every regime-table id and every directory id has normal_forms/nf.<id>.yaml.",
+      "assumptions": [
+        "A missing id was checked as normal_forms/nf.<id>.yaml, as normal_forms/bqnf/nf.<id>.yaml, and as wiki/nf.<id>.md.",
+        "The true-normal-form flag is definition.quadrilateral.qualifies_as_true_normal_form, and identity.id was read from each cited YAML."
+      ],
+      "scope": "Home regime table, Home directory Qualification column, and the contract paths named here. Not a rewrite of the wiki.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/01-claim-discipline-and-five-regimes.md",
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "wiki/Home.md",
+        "wiki/_Sidebar.md",
+        "normal_forms/nf.physics.schlafli_nf.yaml",
+        "normal_forms/nf.physics.wdwnf.yaml",
+        "normal_forms/nf.physics.pwnf.yaml",
+        "normal_forms/nf.classical.0nf.yaml",
+        "normal_forms/nf.classical.1nf.yaml",
+        "normal_forms/nf.classical.2nf.yaml",
+        "normal_forms/nf.classical.3nf.yaml",
+        "normal_forms/nf.classical.4nf.yaml",
+        "normal_forms/nf.classical.5nf.yaml",
+        "normal_forms/nf.classical.6nf.yaml",
+        "normal_forms/nf.classical.bcnf.yaml",
+        "normal_forms/nf.classical.dknf.yaml",
+        "normal_forms/nf.classical.eknf.yaml",
+        "normal_forms/nf.classical.etnf.yaml",
+        "normal_forms/nf.classical.nf2.yaml",
+        "normal_forms/nf.classical.rfnf.yaml",
+        "normal_forms/nf.classical.sknf.yaml",
+        "normal_forms/nf.change.bqnf.yaml",
+        "normal_forms/nf.change.bqnf_fermion_sign.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Home.md",
+          "sha256": "3fa35506ebf8987578c6d14d2a8c808ec8e376930b4e51c9f823659c5b102bd4"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/_Sidebar.md",
+          "sha256": "bf744108dfee47d1f5831c3432fd05987bf4eba1e74e8e24df090361504aff80"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.physics.schlafli_nf.yaml",
+          "sha256": "ebcdb1390f7e5f74177ceca34a676d5f65d89c5bfeaa3b83ced18f463f64d2a5"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.physics.wdwnf.yaml",
+          "sha256": "101eed35a8b942b459fceb7fb4b211a0b913617a2e7e2b248e2890e2b4c22c89"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.physics.pwnf.yaml",
+          "sha256": "e121905e87b73c25de73087ef081a88e4d2fe260390cf579feca709c1e261098"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.0nf.yaml",
+          "sha256": "102a6c8f157d59a0e93bf7e585954c29f401778a9fba313d2d0c164bb7f2ba0e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.1nf.yaml",
+          "sha256": "69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.2nf.yaml",
+          "sha256": "14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.3nf.yaml",
+          "sha256": "ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.4nf.yaml",
+          "sha256": "6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.5nf.yaml",
+          "sha256": "4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.6nf.yaml",
+          "sha256": "b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.bcnf.yaml",
+          "sha256": "21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.dknf.yaml",
+          "sha256": "d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.eknf.yaml",
+          "sha256": "36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.etnf.yaml",
+          "sha256": "4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.nf2.yaml",
+          "sha256": "841ed95a49d2038f0f1c2d0420e4545b6a9a2a57c37acbbd91fa2862a124ba4b"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.rfnf.yaml",
+          "sha256": "b3e7f32fb04777255ef627bfdd9145695d60e17bd22e2be3bd9b183401c73fcb"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.sknf.yaml",
+          "sha256": "95ee4abe526c840f52f2b0885af3f126c6c447285b46bc32e9c4aa7bd3fecf46"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.change.bqnf.yaml",
+          "sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.change.bqnf_fermion_sign.yaml",
+          "sha256": "7b02e391414833790bf544f5e111fea1a6b42198e7d3c66e4094f255e8d6d848"
+        }
+      ],
+      "notes": "This is not a proof dependency and was not promoted to TESTED_*. The three regime aliases are the name mismatches. The Extended Form column on the eleven true classical contracts is the label mismatch. The two BQNF paths are a storage-path difference, not absent contracts."
+    },
+    {
+      "id": "src.wiki.project_status_agrees_or_not",
+      "statement": "wiki/Project-Status.md and docs/PROJECT_STATUS.md agree on the requested counts. Both state 24 active, 87 draft, and 1 deprecated, and both state 35 executable, 75 absent, and 2 missing. Both also state theory status 48 established, 42 proposed, 11 experimental, 9 admitted, and 2 missing, and both say the catalog index separately lists 25 active and 87 draft entries plus a deprecated ACNF entry. Both say these are declared statuses rather than an independent verification of every contract. This pass compared the sentences and did not recount the YAML. They agree.",
+      "assumptions": [
+        "The wiki page is the 2026-11-02 status guide.",
+        "The docs counts are the table under How to read the catalog and wiki."
+      ],
+      "scope": "The printed 24/87/1 and 35/75/2 totals, with the theory line and the index side count because those sentences sit beside them. Not a new catalog audit. The wiki page still says full live browser acceptance is incomplete. That sentence is not one of the two count triples.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/00-reading-note.md",
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "wiki/Project-Status.md",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Project-Status.md",
+          "sha256": "59e1f93f697dc48136316c5d870c5e61f8567bd2fc15ac526e472530206acb61"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/PROJECT_STATUS.md",
+          "sha256": "aabb06480444af1d42e5d3a1b666875037c41de3df3e9bc5b7895956bcc66103"
+        }
+      ],
+      "notes": "This is not a proof dependency and was not promoted to TESTED_*. Agreement of the printed counts is not a receipt that every executable label has a passing test."
+    }
+  ]
+}
