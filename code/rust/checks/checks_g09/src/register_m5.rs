@@ -1,7 +1,7 @@
 //! Register the 64 Milestone 5 WDP nodes (TFQ-0615 to TFQ-0678) in the derivation DAG.
 //!
 //! The nodes form one chain hanging from TFQ-0614, each with a
-//! `requires_admission` edge from OWE-01. The paper table is
+//! `supplies_terms` edge from OWE-01. The paper table is
 //! `code/rust/checks/checks_g09/data/m5_papers.json` (the `PAPERS` table of the
 //! former `author_m5_papers` script). The titles and statements written here are
 //! built mechanically from the paper slug and the theorem names; they describe
@@ -120,8 +120,8 @@ pub fn register(
             ("title", J::Str(clean_title(slug))),
             ("statement", J::Str(clean_statement(slug, &thms))),
             ("research_map_refs", strs(&["N14", "RT-07"])),
-            ("unpriced_inputs_or_admissions", strs(&["S0_lean_core_host"])),
-            ("defines_admissions", J::Arr(vec![])),
+            ("holds_on", strs(&["S0_lean_core_host"])),
+            ("defines_terms", J::Arr(vec![])),
             ("lean_module", J::str(text(p, "lean_module")?)),
             ("lean_theorems", thms_json),
             ("rust_module", codex_check_common::python_port::map_kernel_source(&codex_check_common::repo_root(), text(p, "python_oracle")?).map(J::Str).unwrap_or(J::Null)),
@@ -147,7 +147,7 @@ pub fn register(
         new_edges.push(edge(
             "OWE-01",
             id,
-            "requires_admission",
+            "supplies_terms",
             format!("Node {id} requires explicit admission(s) provided by OWE-01."),
         ));
     }

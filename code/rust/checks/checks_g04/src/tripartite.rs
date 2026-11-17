@@ -303,7 +303,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     let mut bridge_deps: BTreeMap<&str, Vec<String>> = BTreeMap::new();
     for e in edges {
         if let (Some(from), Some(to)) = (e.at("from").as_str(), e.at("to").as_str()) {
-            if open_bridge_ids.contains(&from) && e.at("kind").as_str() == Some("requires_admission") {
+            if open_bridge_ids.contains(&from) && e.at("kind").as_str() == Some("supplies_terms") {
                 bridge_deps.entry(to).or_default().push(from.to_string());
             }
         }
@@ -504,7 +504,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             sorted.sort();
             let deps_str = sorted.join(", ");
             reasons.push(format!("Conditional on open bridge obligation(s): {deps_str}. Formalization covers simplified or stepped models rather than unconditional source discharge."));
-            reasons.push(format!("Maintains incoming requires_admission edge(s) from OWED provider(s): {deps_str}."));
+            reasons.push(format!("Maintains incoming supplies_terms edge(s) from OWED provider(s): {deps_str}."));
             "CONDITIONALLY_PERFECTED"
         } else {
             non_perfected.push(nid.clone());
@@ -525,7 +525,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                 reasons.push("Lacks Lean 4 formalization. Serves as empirical seed-record audit baseline checked solely by the Rust check code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs.".into());
             } else {
                 let lead = match status_detail {
-                    "SUPPLIED_HOST_ADMISSION" => Some((format!("Supplied host substrate admission ({nid}). Functions as an admitted foundation rather than a derived theorem."), false)),
+                    "SUPPLIED_HOST_TERMS" => Some((format!("Supplied host substrate admission ({nid}). Functions as an admitted foundation rather than a derived theorem."), false)),
                     "DISCHARGED_PROOF_OBLIGATION" => {
                         let sources = discharge_sources.get(nid.as_str())
                             .map(|sources| sources.join(", ")).unwrap_or_default();
@@ -598,8 +598,8 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             (
                 "admissions_and_bridges",
                 obj(vec![
-                    ("unpriced_inputs_or_admissions", n.get("unpriced_inputs_or_admissions").cloned().unwrap_or(J::Arr(vec![]))),
-                    ("defines_admissions", n.get("defines_admissions").cloned().unwrap_or(J::Arr(vec![]))),
+                    ("holds_on", n.get("holds_on").cloned().unwrap_or(J::Arr(vec![]))),
+                    ("defines_terms", n.get("defines_terms").cloned().unwrap_or(J::Arr(vec![]))),
                     ("open_bridge_dependencies", J::Arr(open_deps.iter().map(|d| s(d.as_str())).collect())),
                 ]),
             ),
@@ -734,7 +734,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     blocks.insert("@BLOCK6".into(), rows);
     let lean_cell = |n: &J, none: &str| if thm_count(n) != 0 { format!("`{}` ({} thms)", module(n), thm_count(n)) } else { none.to_string() };
     let mut rows = Vec::new();
-    for n in audited.iter().filter(|n| bucket_is(n, "OWED") && (status_is(n, "SUPPLIED_HOST_ADMISSION") || status_is(n, "UNFREEZING_CHOICE"))) {
+    for n in audited.iter().filter(|n| bucket_is(n, "OWED") && (status_is(n, "SUPPLIED_HOST_TERMS") || status_is(n, "UNFREEZING_CHOICE"))) {
         rows.push(format!("| `{}` | `{}` | `{}` | {} | {} | {} |", f(n, "id"), f(n, "code"), f(n, "status_detail"), lean_cell(n, "None (0 thms)"), or_none(scripts(n)), first_reason(n)?));
     }
     blocks.insert("@BLOCK7".into(), rows);

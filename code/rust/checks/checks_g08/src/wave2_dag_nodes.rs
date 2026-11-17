@@ -119,8 +119,8 @@ pub fn build() -> Result<(Vec<J>, Vec<J>), String> {
             "title" => title,
             "statement" => statement,
             "research_map_refs" => vec!["N14", "RT-07"],
-            "unpriced_inputs_or_admissions" => vec!["S0_lean_core_host"],
-            "defines_admissions" => Vec::<String>::new(),
+            "holds_on" => vec!["S0_lean_core_host"],
+            "defines_terms" => Vec::<String>::new(),
             "lean_module" => get("lean_module"),
             "lean_theorems" => theorem_list(&content),
             "rust_module" => codex_check_common::python_port::map_kernel_source(&codex_check_common::repo_root(), &get("python_oracle")).map(J::from).unwrap_or(J::Null),
@@ -137,7 +137,7 @@ pub fn build() -> Result<(Vec<J>, Vec<J>), String> {
     let mut new_edges = Vec::new();
     for nid in &ids {
         new_edges.push(crate::jobj! {
-            "from" => "OWE-01", "to" => *nid, "kind" => "requires_admission",
+            "from" => "OWE-01", "to" => *nid, "kind" => "supplies_terms",
             "note" => format!("Node {nid} requires explicit admission(s) provided by OWE-01."),
         });
     }

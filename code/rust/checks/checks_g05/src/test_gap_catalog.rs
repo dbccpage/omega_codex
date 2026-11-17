@@ -420,7 +420,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         let cov2 = adv2_c.g("current_coverage");
         let adv2_meta_only = cov2.g("meta_validation_only").truthy() && !rust;
         let status_detail = node.g("status_detail").text();
-        let supplied_admission = status_detail == "SUPPLIED_HOST_ADMISSION";
+        let supplied_admission = status_detail == "SUPPLIED_HOST_TERMS";
         let discharged_obligation = status_detail == "DISCHARGED_PROOF_OBLIGATION";
         let adv2_standalone = cov2.g("standalone_python_mechanization").truthy()
             || cov2.g("rust_checks").str_items().iter().any(|check| !is_meta_check(check))
@@ -442,7 +442,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
             vulns.push(J::s("Mechanization vulnerability: Missing dedicated executable Rust property tests."));
         }
         let no_admissions = J::Arr(vec![]);
-        let admissions = node.get("unpriced_inputs_or_admissions").unwrap_or(&no_admissions);
+        let admissions = node.get("holds_on").unwrap_or(&no_admissions);
         if admissions.truthy() && !discharged_obligation {
             vulns.push(J::s(format!("Admissions dependency: Relies on unpriced inputs {}.", py_repr(admissions))));
         }

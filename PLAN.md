@@ -16,7 +16,7 @@ This phase records the plan only. It adds no Lean module, no Rust check, and no 
 Recomputed from `dag/derivation_dag.json` at origin/main, before any migration node:
 
 - Nodes: 3060 (DERIVED 566, OWED 2484, IMAGINED 10).
-- Edges: 6846, of which 3200 are `requires_admission`.
+- Edges: 6846, of which 3200 are `supplies_terms`.
 - `claim_hygiene_scope` at this commit states 438 Lean modules and 11443 theorems. This phase did not re-sum theorem rows.
 - Inventory files: 3772. Carried: 40. Pending milestone files: 1663. Unmapped: 2069.
 - Allowed new ids, read and empty: DER-10500 through DER-10999, and OWE-8000 through OWE-8999. Smallest free ids are DER-10500 and OWE-8000. This phase allocates none. Each milestone says next free in range.

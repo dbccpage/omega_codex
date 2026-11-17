@@ -1198,7 +1198,7 @@
       "dag/derivations/integration/lean_receipts/wdp_shadow_phase_blind_descent_verification.json"
     ]
   ],
-  "new_admissions_catalog": [
+  "new_terms_catalog": [
     [
       "reciprocity_admission",
       "OWE-14"
@@ -1225,10 +1225,10 @@
         "N20",
         "RT-07"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "reciprocity_admission"
       ],
-      "defines_admissions": [
+      "defines_terms": [
         "reciprocity_admission"
       ],
       "artifacts": {
@@ -1256,10 +1256,10 @@
         "N20",
         "RT-11"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "capacity_conservation_admission"
       ],
-      "defines_admissions": [
+      "defines_terms": [
         "capacity_conservation_admission"
       ],
       "artifacts": {
@@ -1287,10 +1287,10 @@
         "N29",
         "RT-07"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "sqrt2_scalar_action_admission"
       ],
-      "defines_admissions": [
+      "defines_terms": [
         "sqrt2_scalar_action_admission"
       ],
       "artifacts": {
@@ -1319,11 +1319,11 @@
         "OQ-07",
         "RT-11"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target"
       ],
-      "defines_admissions": [],
+      "defines_terms": [],
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CountingCost.lean",
         "lean_module": "WitnessedDifference.CountingCost",
@@ -1358,11 +1358,11 @@
         "N20",
         "RT-11"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target"
       ],
-      "defines_admissions": [],
+      "defines_terms": [],
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
@@ -1397,11 +1397,11 @@
         "N20",
         "RT-07"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target"
       ],
-      "defines_admissions": [],
+      "defines_terms": [],
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
@@ -1432,11 +1432,11 @@
         "N20",
         "RT-11"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target"
       ],
-      "defines_admissions": [],
+      "defines_terms": [],
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
@@ -1471,12 +1471,12 @@
         "N29",
         "RT-07"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target",
         "M1_carrier_multiplicity"
       ],
-      "defines_admissions": [],
+      "defines_terms": [],
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/ReadoutPlurality.lean",
         "lean_module": "WitnessedDifference.ReadoutPlurality",
@@ -1515,11 +1515,11 @@
         "N20",
         "RT-11"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target"
       ],
-      "defines_admissions": [],
+      "defines_terms": [],
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/BookkeepingObstruction.lean",
         "lean_module": "WitnessedDifference.BookkeepingObstruction",
@@ -1552,14 +1552,14 @@
         "N29",
         "RT-07"
       ],
-      "unpriced_inputs_or_admissions": [
+      "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target",
         "reciprocity_admission",
         "capacity_conservation_admission",
         "sqrt2_scalar_action_admission"
       ],
-      "defines_admissions": [],
+      "defines_terms": [],
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/TwoMoves.lean",
         "lean_module": "WitnessedDifference.TwoMoves",
@@ -1590,109 +1590,109 @@
     {
       "from": "OWE-01",
       "to": "DER-76",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "CountingCost requires the Lean 4.33.0 core host substrate (S0)."
     },
     {
       "from": "OWE-03",
       "to": "DER-76",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "CountingCost requires the additive integer cost target (S5)."
     },
     {
       "from": "OWE-01",
       "to": "DER-77",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "CountingFailure Slice S2 requires the Lean 4.33.0 core host substrate (S0)."
     },
     {
       "from": "OWE-03",
       "to": "DER-77",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "CountingFailure Slice S2 requires the additive integer cost target (S5)."
     },
     {
       "from": "OWE-01",
       "to": "DER-78",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "CountingFailure Slice S3 requires the Lean 4.33.0 core host substrate (S0)."
     },
     {
       "from": "OWE-03",
       "to": "DER-78",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "CountingFailure Slice S3 requires the additive integer cost target (S5)."
     },
     {
       "from": "OWE-01",
       "to": "DER-79",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "CountingFailure Slice S4 requires the Lean 4.33.0 core host substrate (S0)."
     },
     {
       "from": "OWE-03",
       "to": "DER-79",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "CountingFailure Slice S4 requires the additive integer cost target (S5)."
     },
     {
       "from": "OWE-01",
       "to": "DER-80",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "ReadoutPlurality Slice S5 requires the Lean 4.33.0 core host substrate (S0)."
     },
     {
       "from": "OWE-03",
       "to": "DER-80",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "ReadoutPlurality Slice S5 requires the additive integer cost target (S5)."
     },
     {
       "from": "OWE-04",
       "to": "DER-80",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "ReadoutPlurality Slice S5 requires multi-sector carrier multiplicity (M1)."
     },
     {
       "from": "OWE-01",
       "to": "DER-81",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "BookkeepingObstruction Slice S6 requires the Lean 4.33.0 core host substrate (S0)."
     },
     {
       "from": "OWE-03",
       "to": "DER-81",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "BookkeepingObstruction Slice S6 requires the additive integer cost target (S5)."
     },
     {
       "from": "OWE-01",
       "to": "DER-82",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "TwoMoves Slices S7-S8 require the Lean 4.33.0 core host substrate (S0)."
     },
     {
       "from": "OWE-03",
       "to": "DER-82",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "TwoMoves Slices S7-S8 require the additive integer cost target (S5)."
     },
     {
       "from": "OWE-14",
       "to": "DER-82",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "TwoMoves Slices S7-S8 price presentation-observation reciprocity via OWE-14."
     },
     {
       "from": "OWE-15",
       "to": "DER-82",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "TwoMoves Slices S7-S8 price witness capacity conservation via OWE-15."
     },
     {
       "from": "OWE-16",
       "to": "DER-82",
-      "kind": "requires_admission",
+      "kind": "supplies_terms",
       "note": "TwoMoves Slices S7-S8 price the fixed real-embedded sqrt(2) scalar action via OWE-16."
     },
     {
