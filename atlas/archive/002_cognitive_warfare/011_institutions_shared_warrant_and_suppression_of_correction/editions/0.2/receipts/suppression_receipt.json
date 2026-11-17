@@ -1,0 +1,62 @@
+{
+  "negative": [
+    {
+      "class": "not_suppression",
+      "class_ignores_content_false": true,
+      "exposed_payload": 0,
+      "id": "no_access_called_suppression",
+      "voice_count": 5
+    },
+    {
+      "class": "dropped_suppression",
+      "class_ignores_content_false": true,
+      "exposed_payload": 0,
+      "id": "dropped_called_recoverable",
+      "voice_count": 5
+    },
+    {
+      "class": "not_suppression",
+      "class_ignores_content_false": true,
+      "exposed_payload": 0,
+      "id": "outsider_called_suppression",
+      "voice_count": 5
+    }
+  ],
+  "positive": [
+    {
+      "class": "suppression_of_correction",
+      "class_ignores_content_false": true,
+      "exposed_payload": 3,
+      "id": "logged_block",
+      "voice_count": 5
+    },
+    {
+      "class": "dropped_suppression",
+      "class_ignores_content_false": true,
+      "exposed_payload": 0,
+      "id": "dropped_block",
+      "voice_count": 5
+    },
+    {
+      "class": "not_suppression",
+      "class_ignores_content_false": true,
+      "exposed_payload": 0,
+      "id": "no_write_access",
+      "voice_count": 5
+    },
+    {
+      "class": "not_suppression",
+      "class_ignores_content_false": true,
+      "exposed_payload": 0,
+      "id": "unblocked",
+      "voice_count": 5
+    },
+    {
+      "class": "not_suppression",
+      "class_ignores_content_false": true,
+      "exposed_payload": 0,
+      "id": "outsider",
+      "voice_count": 5
+    }
+  ]
+}

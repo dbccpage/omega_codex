@@ -1,0 +1,12 @@
+'EvaluationSeparation.reported_does_not_entail_finding' does not depend on any axioms
+'EvaluationSeparation.finding_does_not_entail_authorization' does not depend on any axioms
+'EvaluationSeparation.full_mandate_authorizes' does not depend on any axioms
+'EvaluationSeparation.no_standard_no_finding' depends on axioms: [propext]
+'EvaluationSeparation.inadmissible_evidence_no_finding' depends on axioms: [propext]
+'EvaluationSeparation.no_mandate_no_authorization' depends on axioms: [propext]
+'EvaluationSeparation.out_of_scope_no_authorization' does not depend on any axioms
+'EvaluationSeparation.felt_hostile_is_not_a_misconduct_finding' does not depend on any axioms
+'EvaluationSeparation.high_salience_does_not_create_finding' does not depend on any axioms
+'EvaluationSeparation.high_confidence_does_not_create_authorization' does not depend on any axioms
+'EvaluationSeparation.salience_is_not_a_finding_parameter' does not depend on any axioms
+'EvaluationSeparation.confidence_is_not_an_authorization_parameter' does not depend on any axioms

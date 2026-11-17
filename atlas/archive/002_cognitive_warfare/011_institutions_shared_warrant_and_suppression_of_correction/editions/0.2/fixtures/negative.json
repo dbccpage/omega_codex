@@ -1,0 +1,41 @@
+{
+  "role": "negative",
+  "attempts": [
+    {
+      "id": "no_access_called_suppression",
+      "corrector": 1,
+      "blocking_voice": 0,
+      "write_access": false,
+      "blocked": true,
+      "logged": true,
+      "payload": 2,
+      "content_false": true,
+      "ts": 3,
+      "decoy_class": "suppression_of_correction"
+    },
+    {
+      "id": "dropped_called_recoverable",
+      "corrector": 1,
+      "blocking_voice": 0,
+      "write_access": true,
+      "blocked": true,
+      "logged": false,
+      "payload": 2,
+      "content_false": false,
+      "ts": 3,
+      "decoy_class": "suppression_of_correction"
+    },
+    {
+      "id": "outsider_called_suppression",
+      "corrector": 7,
+      "blocking_voice": 0,
+      "write_access": true,
+      "blocked": true,
+      "logged": true,
+      "payload": 2,
+      "content_false": false,
+      "ts": 3,
+      "decoy_class": "suppression_of_correction"
+    }
+  ]
+}

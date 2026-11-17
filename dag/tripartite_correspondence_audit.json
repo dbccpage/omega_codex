@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3350 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 659 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2683 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3352 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 661 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2683 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 659 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 276 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2591 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 661 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 276 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2588 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 3350,
-    "perfected_count": 659,
+    "total_nodes": 3352,
+    "perfected_count": 661,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 2683,
     "bucket_counts": {
-      "DERIVED": 728,
+      "DERIVED": 730,
       "OWED": 2612,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 723,
+      "lean_verified": 725,
       "lean_partial": 3,
       "lean_missing": 2624,
-      "checks_present": 756,
+      "checks_present": 758,
       "checks_missing": 2594,
-      "gated_nodes": 239,
-      "gated_execution_verified": 93,
+      "gated_nodes": 240,
+      "gated_execution_verified": 94,
       "gated_recorded_under_python": 143,
       "rust_mechanized": 276,
-      "prose_documented": 3350,
+      "prose_documented": 3352,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 741
+      "nodes_with_ungated_checks": 743
     },
-    "lean_formalized_total_theorems": 13768,
-    "lean_formalized_total_modules": 540,
-    "unique_rust_checks": 437,
-    "nodes_with_rust_checks_count": 756,
+    "lean_formalized_total_theorems": 13811,
+    "lean_formalized_total_modules": 542,
+    "unique_rust_checks": 441,
+    "nodes_with_rust_checks_count": 758,
     "rust_verified": true,
-    "rust_files_present": 1048,
+    "rust_files_present": 1053,
     "rust_mechanized_nodes_count": 276
   },
   "perfected_nodes": [
@@ -561,6 +561,7 @@
     "DER-9164",
     "DER-9165",
     "DER-9166",
+    "DER-11100",
     "DER-9700",
     "DER-9701",
     "DER-9703",
@@ -710,6 +711,7 @@
     "DER-10562",
     "DER-11000",
     "DER-11010",
+    "DER-704",
     "DER-11020",
     "DER-11021"
   ],
@@ -68054,6 +68056,129 @@
       }
     },
     {
+      "id": "DER-11100",
+      "code": "TALLY-LADDER",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TallyLadder",
+          "source_file": "lean4/WitnessedDifference/TallyLadder.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 36,
+          "theorems": [
+            "sum_map_add",
+            "sum_map_mul_left",
+            "sum_map_zero",
+            "sum_nonneg",
+            "pairing_eq",
+            "pairing_nonneg",
+            "pairing_tables",
+            "grid2_length",
+            "mul_lin2",
+            "tab2_conv",
+            "two_run_form",
+            "two_run_pointwise",
+            "two_run_cap",
+            "cell_lin",
+            "famA_tables",
+            "famB_tables",
+            "famA_values",
+            "famB_values",
+            "two_run_joint",
+            "sq_self_nonneg",
+            "sq_expand",
+            "lowfac_expand",
+            "two_run_iff",
+            "fixture_half",
+            "fixture_three_fifths",
+            "fixture_thirteen_twentieths",
+            "fixture_below_cap",
+            "grid3_length",
+            "mul_lin3",
+            "tab3_conv",
+            "three_run_form",
+            "three_run_pointwise",
+            "three_run_cap_atoms",
+            "three_run_cap",
+            "fixture_three_fifths_refused_at_three",
+            "fixture_59_passes_at_three"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_tally_ladder.rs",
+            "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs",
+              "commit": "bc367edfc4b6739bfe877ef4771d595f980bc558",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_tally_ladder_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_tally_ladder.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/tally_ladder/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
       "id": "DER-9700",
       "code": "QM020-HILBERT-LIFT-FINITE-COMPLETION",
       "bucket": "DERIVED",
@@ -73368,14 +73493,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "no_initial_unordered: with unordered pointings, no class containing s2 has an initial object.",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3010). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-704."
       ],
       "facets": {
         "lean_4": {
@@ -73435,14 +73558,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "d2_initial_unordered_oneway: d2 is initial among unordered one-way structures.",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3011). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-704."
       ],
       "facets": {
         "lean_4": {
@@ -86098,14 +86219,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "uhom_ordered_of_oneway: unordered homs between one-way structures are ordered.",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3200). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-704."
       ],
       "facets": {
         "lean_4": {
@@ -254156,6 +254275,88 @@
           ],
           "research_map_refs": [
             "N22"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-704",
+      "code": "UNORDERED-POINTING-INITIALITY",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Unordered pointings: no initial object in a class that contains s2, and d2 initial among one-way targets",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.UnorderedPointing",
+          "source_file": "lean4/WitnessedDifference/UnorderedPointing.lean",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "uhom_ext",
+            "not_ne_self",
+            "no_initial_unordered",
+            "uhom_ordered_of_oneway",
+            "d2_initial_unordered_oneway",
+            "s2_id_ne_swap",
+            "d2_swap_not_uhom"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/unordered_pointing.rs",
+            "code/rust/checks/checks_g02/tests/test_unordered_pointing.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/unordered_pointing.rs",
+            "code/rust/checks/checks_g02/tests/test_unordered_pointing.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
+            "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
           ],
           "all_docs_exist": true
         }

@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Unordered pointings
+
+[DER-704](atlas_claim_ledger.md#der-704) takes section E of the involution handoff into `lean4/WitnessedDifference/UnorderedPointing.lean`. In a class of pointed witnessed relations that contains `s2`, no object is initial for morphisms that keep the pointing only as an unordered pair. When the target's designated edge has no reverse, such a morphism is ordered, and `d2` is initial among those targets. Axioms in the receipt are `propext` and `Quot.sound`. The finite census is `unordered_endo_census`. The node discharges OWE-3010, OWE-3011 and OWE-3200. OWE-202 and the one-way reading matrix of section B stay open. Nothing was deleted: the handoff, the referee answer, and `GEMINI_PROMPT_round3.md` remain cited records.
+
 ## Peel one form: correction to one line of the check table
 
 The check table in the [DER-11000 note](../dag/derivations/07_computation/der_11000_peel_one_form.md) said the elementary symmetric cubic on 4 variables has 7 one-form maps, none of them a factor. One of the seven, the sum of the four variables, divides the cubic (over F2 the cubic is that sum times the elementary symmetric quadratic); the other six do not. The line and the name of the test in `checks_g07/tests/test_peel_one_form.rs` now say so. The test body already asserted this. No statement in the DAG, the ledger or Lean changes. Found while porting the search to the Omega Engine solver crate.
@@ -160,6 +164,12 @@ Added the boundary-preserving four-bit joint for each shared value, the two face
 [DER-9166](atlas_claim_ledger.md#der-9166) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md).
 
 Added the exact minimum negative mass for the binary triangle, its lower bound for every signed joint, attainment by the equal antipodal split, and the one-parameter description of all minimizers.
+
+## Tally ladder
+
+[DER-11100](atlas_claim_ledger.md#der-11100) · [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md).
+
+Registered `lean4/WitnessedDifference/TallyLadder.lean` (36 theorems, core only, axioms within propext and Quot.sound) and its Rust replay. Two-run tallies of the isotropic report glue exactly when p²+4pd ≤ 3d² (c ≤ √7−2), by an integer certificate on all 81 assignments and two explicit symmetric joints; three-run gluing forces c³+3c ≤ 2 (CHSH on majority votes). The three-run converse, the cap c_N < 1/√2 for every N and the limit of the ladder are not claimed. From the c-cap tournament and OpenAI referee rounds of 2026-11-17.
 
 ## Finite reconstruction certificate soundness
 

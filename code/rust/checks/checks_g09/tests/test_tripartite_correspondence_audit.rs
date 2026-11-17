@@ -51,20 +51,20 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3350);
-    assert_eq!(summary["perfected_count"], 659);
+    assert_eq!(summary["total_nodes"], 3352);
+    assert_eq!(summary["perfected_count"], 661);
     assert_eq!(summary["conditionally_perfected_count"], 8);
     assert_eq!(summary["non_perfected_count"], 2683);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 728, "OWED": 2612, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 13768);
-    assert_eq!(summary["lean_formalized_total_modules"], 540);
-    assert_eq!(summary["unique_rust_checks"], 437);
-    assert_eq!(summary["facet_counts"]["gated_nodes"], 239);
-    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 93);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 730, "OWED": 2612, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 13811);
+    assert_eq!(summary["lean_formalized_total_modules"], 542);
+    assert_eq!(summary["unique_rust_checks"], 441);
+    assert_eq!(summary["facet_counts"]["gated_nodes"], 240);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 94);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 143);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 1048);
+    assert_eq!(summary["rust_files_present"], 1053);
     assert_eq!(summary["rust_mechanized_nodes_count"], 276);
 }
 
@@ -81,7 +81,7 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 659);
+    assert_eq!(perfected.len(), 661);
     assert_eq!(cond_perfected.len(), 8);
     assert_eq!(non_perfected.len(), 2683);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();

@@ -446,6 +446,13 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         if admissions.truthy() && !discharged_obligation {
             vulns.push(J::s(format!("Admissions dependency: Relies on unpriced inputs {}.", py_repr(admissions))));
         }
+        // A discharged obligation drops the open-mechanization and admission lines.
+        // The catalog still names the closure so the node is not an empty vulnerability list.
+        if discharged_obligation && vulns.is_empty() {
+            vulns.push(J::s(
+                "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.",
+            ));
+        }
 
         let non_meta = node_checks.iter().any(|c| !is_meta_check(c));
         let standalone = non_meta || rust;
