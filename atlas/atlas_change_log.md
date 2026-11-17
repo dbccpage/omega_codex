@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Cochain and context boundaries
+
+[DER-10553](atlas_claim_ledger.md#der-10553) through [DER-10555](atlas_claim_ledger.md#der-10555), with [OWE-8028](atlas_claim_ledger.md#owe-8028). [Derivation](../dag/derivations/cw_migration/der_10553_cochain_boundary.md).
+
+Added the coboundary numerals, the archive boundary residuals, and the support-overlap counts. Named error enumerations, the exponential choice search, and the archived amplitude comparison stay owed. The three-window obstruction remains at DER-52.
+
 ## Probabilistic gluing and cycle repair
 
 [DER-10549](atlas_claim_ledger.md#der-10549) through [DER-10552](atlas_claim_ledger.md#der-10552), with [OWE-8027](atlas_claim_ledger.md#owe-8027). [Derivation](../dag/derivations/cw_migration/der_10549_probabilistic_gluing.md).

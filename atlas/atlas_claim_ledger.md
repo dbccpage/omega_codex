@@ -40280,3 +40280,46 @@ The 18 archived rays have components in {-1, 0, 1}, each first nonzero component
 Pivot search order, tableau-size branches, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose are not finite Bool or Int identities in CognitiveWarfare.ProbabilisticGluing. The one-click census beyond the two archived matchings and the K4 count is likewise unformalized. They stay owed. Triangle parity is DER-10549. Cycle numerals are DER-10550. Separator numerals are DER-10551. The archived ray table is DER-10552. Bell checks stay at DER-200.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10553"></a>
+
+## DER-10553 · Coboundary cancellation and edge-potential numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For all integers a, b, and c, (c - b) - (c - a) + (b - a) equals 0, and every integer x satisfies x - x = 0. On potentials 1, -7, 8, and 2, the oriented triples (3, 2, 1) and (0, 3, 1) have alternating face sum 0. The three rewired cells have face sums 0, 0, and 1. The retained cell changes by numerator -1 when face (0, 2) has weight 1 and the denominator 3 is nonzero. Live delivery on the triangle has numerator 0 and the one-held delivery has numerator -1, while the timestamps 0 and 1 on face (0, 1) differ and the denominator 5 is nonzero. The filled triangle of zero edges sums to 0 and the unfilled walk sums to 1. In sixths, the potential 0, 2, 11, 0 has differences -9, -2, 11, and 0, while 7 differs from 11 and 3 differs from 0. The empty carrier has length 0. These are finite identities in CognitiveWarfare.CochainBoundary. The three-window obstruction stays at DER-52.
+
+- Lean: `CognitiveWarfare.CochainBoundary`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10554"></a>
+
+## DER-10554 · Archive boundary residuals and graph-case count
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+There are 33867 pairs of a simple graph on at most 5 vertices and a vertex target, since 1 + 2 + 8 + 64 + 1024 + 32768 = 33867 and 2^(10+5) = 32768. The archive graph has 18 edges and 512 vertex masks. Its breadth-first order from vertex 0 is 0, 2, 1, 3, 4, 7, 8, 5, 6, with parents (1, 0, edge 1), (2, 0, edge 0), (3, 0, edge 2), (4, 0, edge 3), (5, 1, edge 5), (6, 1, edge 6), (7, 2, edge 7), and (8, 2, edge 8). For every mask below 512, the nearest residual equals the symmetric difference of the target and the selected boundary, and that residual is empty when the mask parity is even and is otherwise the singleton vertex 0. The three-edge star realizes the all-true 4-vertex target. Each of the three center choices leaves 2 mismatched rays. A loop and a repeated edge both evaluate to the zero boundary on 3 vertices. The target with vertices 1 and 2 set has residuals 0 and 2. These are finite identities in CognitiveWarfare.CochainBoundary. Bell checks stay at DER-200.
+
+- Lean: `CognitiveWarfare.CochainBoundary`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10555"></a>
+
+## DER-10555 · Support-overlap counts and the join certificate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Of the 4096 masks on three blocks of 4 bits, 3375 have every block nonzero, and 15 * 15 * 15 = 3375. On the three binary contexts whose rows are (0, 0) and (1, 1), closed by (0, 1) and (1, 0), the least overlap defect is 1 and no choice has defect 0. The pairs (0, 0) with (0, 0), (0, 0) with (0, 1), and (1, 0) with (0, 0) agree on the shared coordinate. Every singleton measurement-outcome on that cover is locally admitted, and none of the 8 full assignments is admitted. The four-context overlap count is 2. The consistent values are 1 at 300, 0 at 42, and 9 at 7, with those three keys distinct. The first child row that matches parent values 30 and 10 is index 1, the other row has 11 rather than 10, and the join assigns 7 measurements. One binary chain on measurements 0, 1, 2, and 3 has overlap defect 0, and 2^12 = 4096. These are finite identities in CognitiveWarfare.CochainBoundary. The contextual-fraction checks stay at DER-201.
+
+- Lean: `CognitiveWarfare.CochainBoundary`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8028"></a>
+
+## OWE-8028 · Named errors and the amplitude comparison stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Named error enumerations, the exponential choice search, and the archived amplitude comparison are not finite Bool or Int identities in CognitiveWarfare.CochainBoundary. They stay owed. Coboundary numerals are DER-10553. Boundary residuals are DER-10554. Support-overlap numerals are DER-10555. Report-only acceptance stays at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

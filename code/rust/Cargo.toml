@@ -143,3 +143,7 @@ path = "tests/cw_deficiency_lp.rs"
 [[test]]
 name = "cw_probabilistic_gluing"
 path = "tests/cw_probabilistic_gluing.rs"
+
+[[test]]
+name = "cw_cochain_boundary"
+path = "tests/cw_cochain_boundary.rs"
