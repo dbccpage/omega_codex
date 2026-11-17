@@ -87,7 +87,7 @@ rest on the count below.
 | Fibre criterion against truth tables, n = 4 and n = 5 | degree at most 2 on every fibre exactly when the kernel is null |
 | Form against the permanent formula | agree on all triples |
 | Search against exhaustive search over all families of k forms, k = 1, 2, 3, on 6 to 8 variables | same yes or no on every instance; each answer checked null |
-| Elementary symmetric cubic on 4 variables | 7 one-form maps, none a linear factor |
+| Elementary symmetric cubic on 4 variables | 7 one-form maps; one of them (the sum of the four variables) divides the cubic, the other six do not |
 | Two disjoint triples | no one-form map, a two-form map |
 | Five lines on seven points | no two-form map |
 | Disjoint triples after a change of coordinates | found at the planted count, none below |
