@@ -17,6 +17,7 @@ const NOTE: &str = "dag/derivations/10_snf_retirement/m11_test_suite.md";
 const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/tests.tsv";
 const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
 const PRIOR: &str = "5d37cb633da8f68b59d038a87b0ee49b950a261f";
+const MILESTONE: &str = "d454f2cd9625c536be563e5efb97fb5555717aee";
 
 const ALLOWED: [&str; 4] = [
     "atlas/atlas.md",
@@ -239,11 +240,8 @@ fn receipt_rows() -> Vec<Row> {
 }
 
 fn changed_paths() -> BTreeSet<String> {
-    let mut paths: BTreeSet<String> = git_lines(&["diff", "--name-only", PRIOR]).into_iter().collect();
-    for path in git_lines(&["ls-files", "--others", "--exclude-standard"]) {
-        paths.insert(path);
-    }
-    paths
+    // The milestone commit, not a later working tree.
+    git_lines(&["diff", "--name-only", PRIOR, MILESTONE]).into_iter().collect()
 }
 
 #[test]
@@ -258,7 +256,8 @@ fn test_m11_source_tests_allocate_no_id() {
     assert_eq!(got_paths, expect_paths, "m11 receipt paths");
     let prior_text = String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{PRIOR}:dag/derivation_dag.json")])).expect("prior dag");
     let prior = parsed_text(&prior_text, "prior dag");
-    let current = parsed_text(&Source::repo().read_text("dag/derivation_dag.json").unwrap(), "dag");
+    let current_text = String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{MILESTONE}:dag/derivation_dag.json")])).expect("milestone dag");
+    let current = parsed_text(&current_text, "milestone dag");
     let prior_ids = ids_of(&prior);
     let current_ids = ids_of(&current);
     assert_eq!(current_ids, prior_ids, "m11 allocated a new id");

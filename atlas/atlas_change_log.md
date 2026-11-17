@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Simplex-normal-forms retirement close-out
+
+The intake receipts cover 510 source paths. The graph now has 3299 nodes: 690 derived, 2599 owed, and 10 imagined, with 7241 edges and a Lean inventory of 528 modules and 13378 theorems. The new nodes are DER-10000 through DER-10006, DER-10050, and the open obligations OWE-7000 through OWE-7010, OWE-7050, OWE-7100 through OWE-7122, OWE-7300 through OWE-7326, and OWE-7600 through OWE-7608. Both new modules, SnfRetirement.BqnfSlice and SnfRetirement.ExternalBqnf, are registered. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
 ## Research dossiers, curriculum, and archive indexes
 
 [DER-10531](atlas_claim_ledger.md#der-10531) through [DER-10534](atlas_claim_ledger.md#der-10534), with [OWE-8018](atlas_claim_ledger.md#owe-8018), [OWE-8019](atlas_claim_ledger.md#owe-8019), and [OWE-8020](atlas_claim_ledger.md#owe-8020). [Derivation](../dag/derivations/cw_migration/der_10531_research_dossiers.md).

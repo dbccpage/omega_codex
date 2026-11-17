@@ -16,6 +16,7 @@ const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md
 const NOTE: &str = "dag/derivations/10_snf_retirement/m12_root_files.md";
 const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
 const PRIOR: &str = "d454f2cd9625c536be563e5efb97fb5555717aee";
+const MILESTONE: &str = "e198ca0d3e74795d8cf1bd2c208118b83c36b57f";
 
 const ALLOWED: [&str; 4] = [
     "atlas/atlas.md",
@@ -230,11 +231,8 @@ fn all_rows() -> Vec<Row> {
 }
 
 fn changed_paths() -> BTreeSet<String> {
-    let mut paths: BTreeSet<String> = git_lines(&["diff", "--name-only", PRIOR]).into_iter().collect();
-    for path in git_lines(&["ls-files", "--others", "--exclude-standard"]) {
-        paths.insert(path);
-    }
-    paths
+    // The milestone commit, not a later working tree.
+    git_lines(&["diff", "--name-only", PRIOR, MILESTONE]).into_iter().collect()
 }
 
 fn oid(spec_or_path: &[&str]) -> String {
@@ -302,15 +300,16 @@ fn test_m12_root_files_add_no_node() {
     assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
     let untracked_py = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked_py.is_empty(), "an untracked Python file is present: {untracked_py:?}");
-    let lean_changed = git_lines(&["diff", "--name-only", PRIOR, "--", "*.lean"]);
+    let lean_changed = git_lines(&["diff", "--name-only", PRIOR, MILESTONE, "--", "*.lean"]);
     assert!(lean_changed.is_empty(), "m12 added or edited a Lean file: {lean_changed:?}");
     let untracked_lean = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.lean"]);
     assert!(untracked_lean.is_empty(), "an untracked Lean file is present: {untracked_lean:?}");
-    assert_eq!(oid(&["rev-parse", &format!("{PRIOR}:dag/derivation_dag.json")]), oid(&["hash-object", "dag/derivation_dag.json"]), "m12 edited the DAG");
-    assert_eq!(oid(&["rev-parse", &format!("{PRIOR}:atlas/atlas_claim_ledger.md")]), oid(&["hash-object", "atlas/atlas_claim_ledger.md"]), "m12 added a ledger claim row");
+    assert_eq!(oid(&["rev-parse", &format!("{PRIOR}:dag/derivation_dag.json")]), oid(&["rev-parse", &format!("{MILESTONE}:dag/derivation_dag.json")]), "m12 edited the DAG");
+    assert_eq!(oid(&["rev-parse", &format!("{PRIOR}:atlas/atlas_claim_ledger.md")]), oid(&["rev-parse", &format!("{MILESTONE}:atlas/atlas_claim_ledger.md")]), "m12 added a ledger claim row");
     let prior_text = git_text(&["show", &format!("{PRIOR}:dag/derivation_dag.json")]);
     let prior = parsed_text(&prior_text, "prior dag");
-    let current = parsed_text(&Source::repo().read_text("dag/derivation_dag.json").unwrap(), "dag");
+    let current_text = git_text(&["show", &format!("{MILESTONE}:dag/derivation_dag.json")]);
+    let current = parsed_text(&current_text, "milestone dag");
     assert_eq!(ids_of(&current), ids_of(&prior), "m12 added a DAG node");
     let changed = changed_paths();
     let allowed: BTreeSet<String> = ALLOWED.iter().map(|p| (*p).to_string()).collect();

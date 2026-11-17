@@ -1,0 +1,16 @@
+#print axioms SnfRetirement.BqnfSlice.residual_zero_of_exact
+'SnfRetirement.BqnfSlice.residual_zero_of_exact' depends on axioms: [propext]
+#print axioms SnfRetirement.BqnfSlice.circulation_of_coboundary
+'SnfRetirement.BqnfSlice.circulation_of_coboundary' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.BqnfSlice.nonzero_circulation_rules_out_potential
+'SnfRetirement.BqnfSlice.nonzero_circulation_rules_out_potential' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.BqnfSlice.d1_d0_of_declared_face
+'SnfRetirement.BqnfSlice.d1_d0_of_declared_face' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.BqnfSlice.groupSum_append
+'SnfRetirement.BqnfSlice.groupSum_append' depends on axioms: [propext]
+#print axioms SnfRetirement.BqnfSlice.insert_agrees_with_recomputed_group_sum
+'SnfRetirement.BqnfSlice.insert_agrees_with_recomputed_group_sum' depends on axioms: [propext]
+#print axioms SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum
+'SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum' depends on axioms: [propext, Quot.sound]
+#print axioms SnfRetirement.ExternalBqnf.zero_defect_preserves
+'SnfRetirement.ExternalBqnf.zero_defect_preserves' does not depend on any axioms
