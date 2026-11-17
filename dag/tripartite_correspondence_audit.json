@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3413 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 669 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2735 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3413 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2715 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 669 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 689 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2582 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -22,9 +22,9 @@
   },
   "summary": {
     "total_nodes": 3413,
-    "perfected_count": 669,
+    "perfected_count": 689,
     "conditionally_perfected_count": 9,
-    "non_perfected_count": 2735,
+    "non_perfected_count": 2715,
     "bucket_counts": {
       "DERIVED": 771,
       "OWED": 2632,
@@ -34,20 +34,20 @@
       "lean_verified": 761,
       "lean_partial": 3,
       "lean_missing": 2649,
-      "checks_present": 778,
-      "checks_missing": 2635,
+      "checks_present": 799,
+      "checks_missing": 2614,
       "gated_nodes": 244,
       "gated_execution_verified": 96,
       "gated_recorded_under_python": 139,
       "rust_mechanized": 309,
       "prose_documented": 3413,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 763
+      "nodes_with_ungated_checks": 784
     },
     "lean_formalized_total_theorems": 14376,
     "lean_formalized_total_modules": 574,
-    "unique_rust_checks": 490,
-    "nodes_with_rust_checks_count": 778,
+    "unique_rust_checks": 525,
+    "nodes_with_rust_checks_count": 799,
     "rust_verified": true,
     "rust_files_present": 1172,
     "rust_mechanized_nodes_count": 309
@@ -708,7 +708,27 @@
     "DER-10565",
     "DER-10566",
     "DER-10567",
+    "DER-10575",
+    "DER-10576",
+    "DER-10577",
+    "DER-10578",
+    "DER-10579",
     "DER-10580",
+    "DER-10587",
+    "DER-10588",
+    "DER-10589",
+    "DER-10590",
+    "DER-10591",
+    "DER-10592",
+    "DER-10593",
+    "DER-10594",
+    "DER-10595",
+    "DER-10596",
+    "DER-10597",
+    "DER-10598",
+    "DER-10599",
+    "DER-10600",
+    "DER-10602",
     "DER-11000",
     "DER-11010",
     "DER-704",
@@ -3435,33 +3455,13 @@
     "DER-10572",
     "DER-10573",
     "DER-10574",
-    "DER-10575",
-    "DER-10576",
-    "DER-10577",
-    "DER-10578",
-    "DER-10579",
     "DER-10581",
     "DER-10582",
     "DER-10583",
     "DER-10584",
     "DER-10585",
     "DER-10586",
-    "DER-10587",
-    "DER-10588",
-    "DER-10589",
-    "DER-10590",
-    "DER-10591",
-    "DER-10592",
-    "DER-10593",
-    "DER-10594",
-    "DER-10595",
-    "DER-10596",
-    "DER-10597",
-    "DER-10598",
-    "DER-10599",
-    "DER-10600",
     "DER-10601",
-    "DER-10602",
     "OWE-8032",
     "OWE-8033",
     "OWE-8034",
@@ -44189,7 +44189,7 @@
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "8dd089c478fec3b31e55c687e6414493c64c645d4259a825b55ac1f826f6da0a",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "7f7891241ccf8262a99c740a156942e30a88cb32a45b0d9d696b145ac0338a4e",
+            "code/rust/checks/checks_g03/src/validate.rs": "99e11d67f67b65adf09f71ef9c40b43d07c9c7dc211e816f752d6e89109af86d",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44321,7 +44321,7 @@
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "8dd089c478fec3b31e55c687e6414493c64c645d4259a825b55ac1f826f6da0a",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "7f7891241ccf8262a99c740a156942e30a88cb32a45b0d9d696b145ac0338a4e",
+            "code/rust/checks/checks_g03/src/validate.rs": "99e11d67f67b65adf09f71ef9c40b43d07c9c7dc211e816f752d6e89109af86d",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44349,7 +44349,7 @@
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "8dd089c478fec3b31e55c687e6414493c64c645d4259a825b55ac1f826f6da0a",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "7f7891241ccf8262a99c740a156942e30a88cb32a45b0d9d696b145ac0338a4e",
+            "code/rust/checks/checks_g03/src/validate.rs": "99e11d67f67b65adf09f71ef9c40b43d07c9c7dc211e816f752d6e89109af86d",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44513,7 +44513,7 @@
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "8dd089c478fec3b31e55c687e6414493c64c645d4259a825b55ac1f826f6da0a",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "7f7891241ccf8262a99c740a156942e30a88cb32a45b0d9d696b145ac0338a4e",
+            "code/rust/checks/checks_g03/src/validate.rs": "99e11d67f67b65adf09f71ef9c40b43d07c9c7dc211e816f752d6e89109af86d",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -255367,13 +255367,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Bounded binary query plans and the open-margin deadline",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -255410,18 +255408,24 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 2,
+          "scripts": [
+            "code/cognitive_warfare/tests/adaptive_queries.rs",
+            "code/cognitive_warfare/tests/intervention_planning.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/adaptive_queries.rs",
+            "code/cognitive_warfare/tests/intervention_planning.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/adaptive_queries.rs"
@@ -255455,13 +255459,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Finite loss transfer, deficiency, and recovery bounds in integer units",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -255617,18 +255619,40 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 10,
+          "scripts": [
+            "code/cognitive_warfare/tests/bounded_loss.rs",
+            "code/cognitive_warfare/tests/deficiency.rs",
+            "code/cognitive_warfare/tests/deficiency_composition.rs",
+            "code/cognitive_warfare/tests/deficiency_decision.rs",
+            "code/cognitive_warfare/tests/deficiency_lp.rs",
+            "code/cognitive_warfare/tests/deficiency_simplex.rs",
+            "code/cognitive_warfare/tests/least_favorable.rs",
+            "code/cognitive_warfare/tests/primal_slacks.rs",
+            "code/cognitive_warfare/tests/prior_deficiency.rs",
+            "code/cognitive_warfare/tests/task_compression.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/bounded_loss.rs",
+            "code/cognitive_warfare/tests/deficiency.rs",
+            "code/cognitive_warfare/tests/deficiency_composition.rs",
+            "code/cognitive_warfare/tests/deficiency_decision.rs",
+            "code/cognitive_warfare/tests/deficiency_lp.rs",
+            "code/cognitive_warfare/tests/deficiency_simplex.rs",
+            "code/cognitive_warfare/tests/least_favorable.rs",
+            "code/cognitive_warfare/tests/primal_slacks.rs",
+            "code/cognitive_warfare/tests/prior_deficiency.rs",
+            "code/cognitive_warfare/tests/task_compression.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/bounded_loss.rs",
@@ -255668,13 +255692,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Three pairwise-satisfiable constraints with no common point",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -255698,18 +255720,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/constraint_triangle.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/constraint_triangle.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/constraint_triangle.rs"
@@ -255743,13 +255769,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Context-graph boundaries, syndromes, and the archived nine-point graph",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -255788,18 +255812,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/context_graph_boundary.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/context_graph_boundary.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/context_graph_boundary.rs"
@@ -255833,13 +255861,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Joint report stopping within the product of two carriers",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -255868,18 +255894,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/joint_report_stopping.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/joint_report_stopping.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/joint_report_stopping.rs"
@@ -256401,13 +256431,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Cap-bounded elimination search over permutations",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -256431,18 +256459,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/probabilistic_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/probabilistic_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs"
@@ -256476,13 +256508,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Certified guarded transition planner",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -256508,18 +256538,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/certified_guarded_transition_planner.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/certified_guarded_transition_planner.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/certified_guarded_transition_planner.rs"
@@ -256553,13 +256587,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Checked archive append and recall",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -256582,18 +256614,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/checked_archive.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/checked_archive.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/checked_archive.rs"
@@ -256627,13 +256663,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Finite prefix budget invariants",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -256656,18 +256690,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/prefix_budget.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/prefix_budget.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/prefix_budget.rs"
@@ -256701,13 +256739,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Bounded intervention planning with finite support",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -256771,18 +256807,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/intervention_planning.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/intervention_planning.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/intervention_planning.rs"
@@ -256816,13 +256856,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Tap and delete card programs",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -256848,18 +256886,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/minimum_rsi.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/minimum_rsi.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/minimum_rsi.rs"
@@ -256893,13 +256935,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Finite-support gluing, the minimum-defect solver, and running intersection",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -256938,18 +256978,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/finite_support_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/finite_support_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/finite_support_gluing.rs"
@@ -256983,13 +257027,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Latency endpoints, comparison evidence, and finite stream seeds",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -257072,18 +257114,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/latency_endpoints.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/latency_endpoints.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/latency_endpoints.rs"
@@ -257117,13 +257163,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Report fibres under update words and memory encodings",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -257163,18 +257207,32 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 6,
+          "scripts": [
+            "code/cognitive_warfare/tests/distinguishing_update_words.rs",
+            "code/cognitive_warfare/tests/future_equivalence_partition.rs",
+            "code/cognitive_warfare/tests/future_memory.rs",
+            "code/cognitive_warfare/tests/guarded_updates.rs",
+            "code/cognitive_warfare/tests/memory_updates.rs",
+            "code/cognitive_warfare/tests/report_fibers.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/distinguishing_update_words.rs",
+            "code/cognitive_warfare/tests/future_equivalence_partition.rs",
+            "code/cognitive_warfare/tests/future_memory.rs",
+            "code/cognitive_warfare/tests/guarded_updates.rs",
+            "code/cognitive_warfare/tests/memory_updates.rs",
+            "code/cognitive_warfare/tests/report_fibers.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/report_fibers.rs",
@@ -257210,13 +257268,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Report-grounded ranking, admission budgets, and sync horizons",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -257270,18 +257326,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/report_grounded_ranking.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/report_grounded_ranking.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/report_grounded_ranking.rs"
@@ -257315,13 +257375,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Shared report ranking exists exactly for acyclic relations",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -257348,18 +257406,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/shared_report_ranking.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/shared_report_ranking.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/shared_report_ranking.rs"
@@ -257393,13 +257455,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Whole-fibre acceptance is the greatest sound report-only acceptor",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -257423,18 +257483,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/whole_fiber.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/whole_fiber.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/whole_fiber.rs"
@@ -257468,13 +257532,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Fibre minimax in integer units with half-integer centres",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -257498,18 +257560,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/fiber_minimax.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/fiber_minimax.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/fiber_minimax.rs"
@@ -257543,13 +257609,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Inquiry boundary: an old grammar ignores the second bit",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -257578,18 +257642,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/inquiry_boundary.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/inquiry_boundary.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/lib.rs"
@@ -257699,13 +257767,11 @@
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Proof-knowledge obligations on the reserve split",
-      "status_detail": "LEAN4_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: no Rust check is registered."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -257731,18 +257797,22 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/proof_obligations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/proof_obligations.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/proof_obligations.rs"
@@ -257842,15 +257912,14 @@
       "code": "CW-PY-REPLAY-PORT",
       "bucket": "OWED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Rust port of three Python replays of the source, checked only by crate tests",
+      "title": "Rust port of three Python replays of the source, checked by crate tests",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
         "Open bridge proof obligation (OWE-8033). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Lacks Lean 4 formalization."
       ],
       "facets": {
         "lean_4": {
@@ -257868,18 +257937,22 @@
           "receipt_file_exists": false
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/papers_009_011.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/papers_009_011.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/cognitive_warfare/src/archived_lean.rs",

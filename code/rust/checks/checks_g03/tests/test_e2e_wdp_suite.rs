@@ -1025,7 +1025,7 @@ fn tier1_f12_dag_and_audit_hold_the_same_nodes() {
 
 #[test]
 fn tier1_f12_perfected_nodes_exact_count() {
-    assert_eq!(summary("perfected_count"), Some(669));
+    assert_eq!(summary("perfected_count"), Some(689));
 }
 
 #[test]
@@ -1036,7 +1036,7 @@ fn tier1_f12_conditional_nodes_exact_enumeration() {
 
 #[test]
 fn tier1_f12_non_perfected_nodes_exact_count() {
-    assert_eq!(summary("non_perfected_count"), Some(2735));
+    assert_eq!(summary("non_perfected_count"), Some(2715));
 }
 
 #[test]
@@ -1621,9 +1621,9 @@ fn tier4_scenario01_dag_and_tripartite_audit_census() {
     assert_eq!(bucket_counts(), (771, 2632, 10));
     assert_eq!(admission_edges(), 3555);
     assert_eq!(dag().g("edges").items().len(), 7543);
-    assert_eq!(summary("perfected_count"), Some(669));
+    assert_eq!(summary("perfected_count"), Some(689));
     assert_eq!(summary("conditionally_perfected_count"), Some(9));
-    assert_eq!(summary("non_perfected_count"), Some(2735));
+    assert_eq!(summary("non_perfected_count"), Some(2715));
 }
 
 #[test]

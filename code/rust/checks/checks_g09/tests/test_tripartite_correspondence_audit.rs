@@ -52,13 +52,13 @@ fn schema_and_summary_totals() {
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
     assert_eq!(summary["total_nodes"], 3413);
-    assert_eq!(summary["perfected_count"], 669);
+    assert_eq!(summary["perfected_count"], 689);
     assert_eq!(summary["conditionally_perfected_count"], 9);
-    assert_eq!(summary["non_perfected_count"], 2735);
+    assert_eq!(summary["non_perfected_count"], 2715);
     assert_eq!(summary["bucket_counts"], json!({"DERIVED": 771, "OWED": 2632, "IMAGINED": 10}));
     assert_eq!(summary["lean_formalized_total_theorems"], 14376);
     assert_eq!(summary["lean_formalized_total_modules"], 574);
-    assert_eq!(summary["unique_rust_checks"], 490);
+    assert_eq!(summary["unique_rust_checks"], 525);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 244);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 96);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 139);
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 669);
+    assert_eq!(perfected.len(), 689);
     assert_eq!(cond_perfected.len(), 9);
-    assert_eq!(non_perfected.len(), 2735);
+    assert_eq!(non_perfected.len(), 2715);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -136,8 +136,8 @@ fn non_perfected_derived_baseline() {
     // through DER-9718, DER-9800 through DER-9818, DER-9820 through DER-9824, DER-11100 and DER-11300
     // match their bound bytes, so the regenerated audit records them as perfected and DER-11301 as
     // conditionally perfected; a CRLF checkout records them GATED_RECEIPT_STALE.
-    // DER-10575 through DER-10579 and DER-10587 through DER-10602 are cognitive-warfare source
-    // Lean modules with receipts and no Rust check under code/rust.
+    // DER-10601 (InstitutionsCore) is a cognitive-warfare source Lean module with a receipt and no
+    // crate test that exercises a Rust twin of it.
     assert_eq!(
         derived_non_perfected,
         [
@@ -150,9 +150,7 @@ fn non_perfected_derived_baseline() {
             "DER-9334", "DER-9335", "DER-9336", "DER-9337", "DER-9338", "DER-9339", "DER-9340", "DER-9341",
             "DER-9342", "DER-9343", "DER-9344", "DER-9345", "DER-9347", "DER-9348", "DER-9350", "DER-9351",
             "DER-9352", "DER-9356", "DER-10050", "DER-10051", "DER-10052", "DER-10053", "DER-10054", "DER-10055",
-            "DER-10575", "DER-10576", "DER-10577", "DER-10578", "DER-10579", "DER-10587", "DER-10588", "DER-10589",
-            "DER-10590", "DER-10591", "DER-10592", "DER-10593", "DER-10594", "DER-10595", "DER-10596", "DER-10597",
-            "DER-10598", "DER-10599", "DER-10600", "DER-10601", "DER-10602"]
+            "DER-10601"]
     );
 }
 
