@@ -159,9 +159,9 @@ Added the exact minimum negative mass for the binary triangle, its lower bound f
 
 [DER-11100](atlas_claim_ledger.md#der-11100) · [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md).
 
-Registered `lean4/WitnessedDifference/TallyLadder.lean` (36 theorems, core only, axioms within propext and Quot.sound) and its Rust replay. Two-run tallies of the isotropic report glue exactly when p²+4pd ≤ 3d² (c ≤ √7−2), by an integer certificate on all 81 assignments and two explicit symmetric joints; three-run gluing forces c³+3c ≤ 2 (CHSH on majority votes). The three-run converse, the cap c_N < 1/√2 for every N and the limit of the ladder are not claimed. From the c-cap tournament and OpenAI referee rounds of 2026-11-17.
+Registered `lean4/WitnessedDifference/TallyLadder.lean` (36 theorems, core only, axioms within propext and Quot.sound) and its Rust replay. Two-run tallies of the isotropic report glue exactly when p²+4pd ≤ 3d² (c ≤ √7−2), by an integer certificate on all 81 assignments and two explicit symmetric joints; three-run gluing forces c³+3c ≤ 2 (CHSH on majority votes). The three-run converse, the cap c_N < 1/√2 for every N and the limit of the ladder are not claimed in this first pass (the second pass below closes the first and bounds the second). From the c-cap tournament and OpenAI referee rounds of 2026-11-17.
 
-Same day, second pass: the module now has 85 theorems. Three-run tallies glue exactly when c³+3c ≤ 2, by two explicit symmetric joints at eight times the table scale (13 and 9 orbits), and at every number of runs gluing forces 2p² < d², so every rung stays below 1/√2. Sixteen statement mutations fail to compile. The exact rung for N ≥ 4 and the limit of the ladder stay open.
+Same day, second pass: the module now has 85 theorems. Three-run tallies glue exactly when c³+3c ≤ 2, by two explicit symmetric joints at eight times the table scale (13 and 9 orbits), and at every number of runs gluing forces 2p² < d², so every gluing rational c stays below 1/√2. Sixteen statement mutations fail to compile. The exact rung for N ≥ 4 and the limit of the ladder stay open.
 
 ## Finite reconstruction certificate soundness
 

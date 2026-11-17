@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/TallyLadder.lean",
-  "source_sha256": "44130eed62dba500be1f654a085a48bc5d823d8332bc7246b42f32cf179ef0e2",
+  "source_sha256": "1650695a81511f85d09fbf8990d4b47954f7ef0c2eb1560948c7780937e3d5d5",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

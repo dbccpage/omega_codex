@@ -18,14 +18,14 @@ const TABLE: &[Mutation] = &[
         "      ↔ 2*(p*p) ≤ d*d := by",
     ),
     (
-        "M02_two_run_cap_atoms_loosened",
+        "M02_two_run_cap_atoms_tightened",
         "    Y + 4 * Z ≤ 3 * X := by",
-        "    Y + 3 * Z ≤ 3 * X := by",
+        "    Y + 5 * Z ≤ 3 * X := by",
     ),
     (
-        "M03_three_run_cap_loosened",
+        "M03_three_run_cap_tightened_below_one_half",
         "    p*p*p + 3*(d*d*p) ≤ 2*(d*d*d) := by",
-        "    p*p*p + 2*(d*d*p) ≤ 2*(d*d*d) := by",
+        "    p*p*p + 3*(d*d*p) ≤ d*d*d := by",
     ),
     (
         "M04_two_run_certificate_without_the_zero_count",
@@ -78,9 +78,9 @@ const TABLE: &[Mutation] = &[
         "d.natAbs ≤ m → d * d = p * p → d = 0",
     ),
     (
-        "M14_square_form_reads_a1_in_the_wrong_context",
-        "def kx (d : Int) (k : Nat × Nat × Int) : Int := if k.2.1 = 2 then d * d else 0",
-        "def kx (d : Int) (k : Nat × Nat × Int) : Int := if k.2.1 = 3 then d * d else 0",
+        "M14_all_runs_cap_at_zero_runs",
+        "theorem all_runs_cap (n : Nat) (hn : 0 < n) (d p : Int)",
+        "theorem all_runs_cap (n : Nat) (d p : Int)",
     ),
     (
         "M15_cross_moment_ignores_the_sign",

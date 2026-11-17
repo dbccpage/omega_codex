@@ -1,6 +1,6 @@
 # DER-11100 · Tally ladder: exact gluing of two- and three-run tallies, and the cap at every N
 
-Source: the c-cap tournament of 2026-11-17 (question: which independently motivated rule caps the isotropic CHSH correlator at 1/√2 and allows every value below it). Its winner, "shadow gluing", asks the DER-9165 gluing question of tallies of repeated runs instead of single runs. Two OpenAI referee and swarm rounds returned the exact two- and three-run values; this node books the parts that close in core Lean with integers only: both rungs as exact iffs, and the cap 2p² < d² at every number of runs.
+Source: the c-cap tournament of 2026-11-17 (question: which independently motivated rule caps the isotropic CHSH correlator at 1/√2 and allows every value below it). Its winner, "shadow gluing", asks the DER-9165 gluing question of tallies of repeated runs instead of single runs. Two OpenAI referee and swarm rounds returned the exact two- and three-run values; this node books the parts that close in core Lean with integers only: both rungs as exact iffs, and the bound 2p² < d² on every gluing rational c at every number of runs.
 
 ## Claim
 
@@ -11,7 +11,7 @@ Isotropic report: correlators c, c, c, -c on the contexts (A0,B0), (A0,B1), (A1,
 | 1 | ±1 | 2p ≤ d (DER-9161, DER-9165) | 1/2 |
 | 2 | -2, 0, 2 | p² + 4pd ≤ 3d² | √7 − 2 ≈ 0.64575 |
 | 3 | -3, -1, 1, 3 | p³ + 3pd² ≤ 2d³ | root of c³ + 3c = 2 ≈ 0.59607 |
-| every N ≥ 1 | -N, -N+2, …, N | forces 2p² < d² | below 1/√2 |
+| every N ≥ 1 | every integer in [−N, N] (wrong-parity cells are 0) | forces 2p² < d² | at most 1/√2; every rational gluing c is strictly below |
 
 Fixtures: c = 3/5 glues at two runs and is refused at three; c = 13/20 is refused at two runs although 2·13² < 20², so the two-run rung is strictly below 1/√2.
 
@@ -23,18 +23,19 @@ Fixtures: c = 3/5 glues at two runs and is refused at three; c = 13/20 is refuse
 
 **Two-run sufficiency.** Two joints constant on the orbits of the sixteen relabelings that keep S: family A (zero tally, three-equal, mixed and pair orbits) for X ≥ 3Y, family B (zero, full, three-equal, mixed) for X ≤ 3Y. `famA_tables` and `famB_tables` check, coefficient by coefficient, that each reproduces every pair table; their weights are nonnegative exactly under the cap and (d − p)² ≥ 0, (d − p)(d + 3p) ≥ 0 (`two_run_joint`, `two_run_iff`).
 
-**Three-run sufficiency.** Two joints at eight times the table scale, constant on the orbits of the same sixteen relabelings: the low family (13 orbits) for 2p ≤ d, the high family (9 orbits) for d ≤ 2p under the cubic cap. Each orbit weight is a nonnegative combination of products of the factors d, p, d − 2p (low) or d, d − p, 2p − d (high), plus, for the high family, the cap 2d³ − 3d²p − p³ itself. `famLow_tables` and `famHigh_tables` check every pair table cell by kernel decision; `famLow_nonneg`, `famHigh_nonneg`, `three_run_joint` and `three_run_iff` close the converse: a nonnegative joint with cells 8·tab3 exists iff p³ + 3pd² ≤ 2d³.
-
-**Every N.** For N runs the tables are built by summing over all 4^N lists of single-run outcomes (`tabN`); `tabN_two` and `tabN_three` show they agree with the two- and three-run tables. With A0, A1, B0, B1 the tallies, the square (dA0 − p(B0 + B1))² + (dA1 − p(B0 − B1))² is nonnegative on every assignment. Paired with the tables it equals 2R(d² − 2p²), where R > 0 is the second moment of one tally and the cross moments obey d·P_s = s·p·R (`mom_KN`, `pp_ra`, `ra_pos`). So gluing forces d² ≥ 2p², and d² = 2p² has no integer solution with d ≠ 0 (`sq_two_zero`, by descent on |d|). Hence `all_runs_cap`: 2p² < d² for every N ≥ 1.
-
 **Three-run necessity.** On every one of the 256 assignments, 4 − 2·S(sign) ≥ 0, since the signs of odd tallies are four values ±1 (`three_run_form`, `three_run_pointwise`). This is CHSH on majority votes. Paired with the three-run tables it gives 3V + Q ≤ 2U, that is p³ + 3pd² ≤ 2d³ (`three_run_cap`).
+
+**Three-run sufficiency.** Two joints at eight times the table scale, constant on the orbits of the same sixteen relabelings: the low family (13 orbits) for 2p ≤ d, the high family (9 orbits) for d ≤ 2p under the cubic cap. Each orbit weight is a nonnegative combination of products of the factors d, p, d − 2p (low) or d, d − p, 2p − d (high), plus, for the high family, the cap 2d³ − 3d²p − p³ itself. `famLow_tables` and `famHigh_tables` check every pair table cell by kernel decision; `famLow_values`, `famHigh_values`, `famLow_nonneg`, `famHigh_nonneg` (with `lin3`, `fact3`, `le_of_cap`), `three_run_joint` and `three_run_iff` close the converse; its necessity half is `three_run_cap_scaled`, the cap applied to 8·tab3: a nonnegative joint with cells 8·tab3 exists iff p³ + 3pd² ≤ 2d³.
+
+**Every N.** For N runs the tables are built by summing over all 4^N lists of single-run outcomes (`tabN`); `tabN_two` and `tabN_three` show they agree with the two- and three-run tables. With A0, A1, B0, B1 the tallies, the square (dA0 − p(B0 + B1))² + (dA1 − p(B0 − B1))² is nonnegative on every assignment. Paired with the tables it equals 2R(d² − 2p²), where R > 0 is the second moment of one tally and the cross moments obey d·P_s = s·p·R (`mom_KN`, `pp_ra`, `ra_pos`). So gluing forces d² ≥ 2p², and d² = 2p² has no integer solution with d ≠ 0 (`sq_two_zero`, by descent on |d|). Hence `all_runs_cap`: 2p² < d² for every N ≥ 1. The strictness comes only from the irrationality of √2: it bounds every rational gluing c below 1/√2, but the supremum over c at a fixed N ≥ 4 could still equal 1/√2 as far as this node goes.
 
 ## Receipts
 
-What these results are booked against: independent repetition inside each context (that is what makes the observed tables convolutions), one nonnegative joint of the four tallies, and integer scaling. No Gaussian, limit, real number or inner product enters. √7 − 2 and the cubic root appear only through the integer inequalities.
+What these results are booked against: independent repetition inside each context (that is what makes the observed tables convolutions), one nonnegative joint of the four tallies, and integer scaling. The iffs are stated for integer joints at fixed scales (256d² at two runs, 8·64d³ at three, (4d)^N in general); passing from a rational joint to these scales uses homogeneity of the tables (for example 8·tab3(d, p) = tab3(2d, 2p)), which is the integer-scaling receipt and is not a separate Lean theorem. The three-run iff is stated on tab3, which `tabN_three` identifies with the three-run `tabN`. No Gaussian, limit, real number or inner product enters. √7 − 2 and the cubic root appear only through the integer inequalities.
 
 ## Not claimed here
 
+- That the supremum of gluing c at a given N ≥ 4 is strictly below 1/√2: `all_runs_cap` gives this only for each rational c.
 - The exact value of the rung for N ≥ 4. Linear-programming values are not booked.
 - That the maximum over real c is attained at the cubic root. Everything here is stated for rational c = p/d.
 - c_N → 1/√2. Open. Numerically, for odd N the exact value matches the majority-vote CHSH threshold, and Sheppard's arcsine law would then give the limit, but sufficiency is not proved.
@@ -52,8 +53,12 @@ What these results are booked against: independent repetition inside each contex
 | `two_run_joint`, `two_run_iff`, `famA_values`, `famB_values` | joint nonnegative exactly under the cap | `two_run_joint_is_nonnegative_exactly_below_the_cap` (d ≤ 60, pair tables exact) |
 | `three_run_joint`, `three_run_iff`, `famLow_tables`, `famHigh_tables`, `famLow_nonneg`, `famHigh_nonneg` | three-run joint at 8× scale, nonnegative exactly under the cubic cap | `three_run_families_reproduce_eight_times_the_tables`, `three_run_joint_is_nonnegative_exactly_below_the_cubic_cap` (d ≤ 60) |
 | `mom_succ`, `ra_eq`, `ra_pos`, `pp_ra`, `mom_KN`, `table_pairing` | n-run moments and the square pairing 2R(d² − 2p²) | `n_run_moments_follow_the_square_moment` (n ≤ 6, d ≤ 6) |
-| `tabN_two`, `tabN_three` | n-run tables extend the two- and three-run tables | `n_run_tables_extend_the_two_and_three_run_tables` |
+| `tabN_two`, `tabN_three` | n-run tables extend the two- and three-run tables | `n_run_tables_extend_the_two_and_three_run_tables` (tables rebuilt from all 4^n run lists, as `tabN` builds them, for n ≤ 4; wrong-parity cells are 0) |
 | `sq_two_zero`, `all_runs_cap` | d² = 2p² only at d = 0, so 2p² < d² at every N | `two_p_squared_is_never_d_squared` (d ≤ 20000) |
+| `three_run_cap_scaled`, `cell_lin4`, `ev4_sc8`, `famLow_values`, `famHigh_values`, `lin3`, `fact3`, `le_of_cap` | the three-run converse's scaling, coefficient and factor steps | covered by the two three-run rows above |
+| `grid_coord`, `sum_sq_form`, `cellForm_KN` | the square written on the pair tables | `n_run_moments_follow_the_square_moment` (pairing identity) |
 | `fixture_*` | 1/2, 3/5, 13/20, 59/100 | `fixtures_mark_the_two_rungs` (plus 1 < 2 < cap ordering for d ≤ 200) |
 
-The remaining theorems are list-sum bookkeeping (`sum_map_add`, `sum_map_mul_left`, `sum_map_zero`, `sum_nonneg`, `pairing_eq`, `pairing_nonneg`, `pairing_tables`, `mul_lin2`, `mul_lin3`, `sq_self_nonneg`, `sq_expand`, `lowfac_expand`). The rest of the 85 theorems are list-sum and moment bookkeeping. All use no axioms beyond `propext` and `Quot.sound`. `test_tally_ladder_mutations.rs` holds sixteen statement mutations (cap moved to 2p² ≤ d², loosened caps, weakened certificates, wrong family weights at two and three runs, a wrong table cell, 3/5 accepted at three runs, the three-run iff loosened, the all-N cap moved to 1/√3, √1 called irrational, a wrong square coefficient, the cross moment without s, the n-run table off by eight); each fails to compile.
+The remaining theorems of the 85 are list-sum and moment bookkeeping: `sum_map_add`, `sum_map_mul_left`, `sum_map_zero`, `sum_nonneg`, `pairing_eq`, `pairing_nonneg`, `pairing_tables`, `mul_lin2`, `mul_lin3`, `sq_self_nonneg`, `sq_expand`, `lowfac_expand`, `sum_flatMap`, `sum_congr`, `sum_ite_zero`, `sum_ite`, `sum_ite2`, `sum_swap`, `mom_congr`, `mom_add`, `mom_mul`, `mom_shift`, `mom_zero`, `mm_succ`, `ra_succ`, `rb_succ`, `pp_succ`, `mm_pos`, `ra_nonneg`, `mem_ints`, `ints_nodup`, `mem_vsN`, `vsN_nodup`, `seqs_range`. All use no axioms beyond `propext` and `Quot.sound`.
+
+`test_tally_ladder_mutations.rs` holds sixteen mutations, each of which makes a definition or a headline statement false: the two-run cap moved to 2p² ≤ d², the two-run cap tightened to Y + 5Z ≤ 3X (3/5 glues and breaks it), the three-run cap tightened to p³ + 3pd² ≤ d³ (1/2 glues and breaks it), two weakened certificates, wrong family weights at two and three runs, a wrong table cell, 3/5 accepted at three runs, the three-run iff loosened, the all-N cap moved to 1/√3, √1 called irrational, the all-N cap without N ≥ 1 (zero runs glue at every c), the cross moment without s, and the n-run table off by eight. Each fails to compile with a Lean error. The compiling test runs only with `OMEGA_TEST_LEAN_MUTATIONS=1` and LEAN_PATH at the library build; the default run checks only that every anchor occurs once, and the gated receipt records the full run.

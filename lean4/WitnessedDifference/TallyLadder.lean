@@ -768,7 +768,7 @@ theorem mm_succ (n : Nat) (d p s : Int) :
   rw [mom_succ]
   simp only [pairs, run1, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
   generalize mom n d p s (fun _ => 1) = M
-  simp only [Int.add_mul, Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.one_mul, Int.mul_one,
+  simp only [Int.add_mul, Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.mul_one,
     Int.neg_neg]
   omega
 
@@ -862,7 +862,7 @@ theorem pp_ra (n : Nat) (d p s : Int) : d * PP n d p s = s * (p * RA n d p s) :=
     generalize PP n d p s = P at *
     generalize RA n d p s = R at *
     have key : d * (d * P) = d * (s * (p * R)) := by rw [ih]
-    simp only [Int.mul_add, Int.mul_comm, Int.mul_left_comm] at key ⊢
+    simp only [Int.mul_add, Int.mul_left_comm] at key ⊢
     omega
 
 /-! ### Tally values -/
@@ -1006,12 +1006,12 @@ theorem sum_sq_form (d p a0 a1 b0 b1 : Int) :
       (d * a0 - p * (b0 + b1)) * (d * a0 - p * (b0 + b1)) +
         (d * a1 - p * (b0 - b1)) * (d * a1 - p * (b0 - b1)) := by
   simp only [ctxs, KN, kx, ky, kz, coord, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  simp only [if_pos, if_neg, Int.mul_one, Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.zero_mul,
-    Int.mul_zero, Int.add_zero, Int.zero_add]
-  simp only [show (2:Nat) = 2 from rfl, show (3:Nat) ≠ 2 by decide, show (1:Nat) ≠ 0 by decide,
-    if_true, if_false]
-  simp only [Int.sub_mul, Int.mul_sub, Int.add_mul, Int.mul_add, Int.mul_comm, Int.mul_left_comm,
-    Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.mul_one, Int.zero_mul, Int.add_zero, Int.zero_add]
+  simp only [if_pos, Int.mul_one, Int.mul_neg, Int.neg_mul, Int.neg_neg,
+    Int.add_zero]
+  simp only [show (3:Nat) ≠ 2 by decide, show (1:Nat) ≠ 0 by decide,
+    if_false]
+  simp only [Int.mul_sub, Int.mul_add, Int.mul_comm, Int.mul_left_comm,
+    Int.mul_assoc]
   omega
 
 theorem cellForm_KN (n : Nat) (d p : Int) (z : Z4) (hz : z ∈ grid (vsN n)) :
@@ -1092,9 +1092,9 @@ theorem all_runs_cap (n : Nat) (hn : 0 < n) (d p : Int) (hd : 0 < d) (w : Z4 →
   have k2 := congrArg (fun x => d * (p * x)) hP2
   have hdR : 0 < d * R := Int.mul_pos hd hR
   have key : 0 ≤ (d * R + d * R) * (d * d - (p * p + p * p)) := by
-    simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.neg_mul, Int.mul_neg,
-      Int.mul_one, Int.one_mul, Int.neg_neg, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
-      Int.zero_mul, Int.add_zero, Int.zero_add] at k1 k2 hm ⊢
+    simp only [Int.mul_add, Int.mul_sub, Int.mul_neg,
+      Int.mul_one, Int.neg_neg, Int.mul_comm, Int.mul_left_comm,
+      Int.add_zero] at k1 k2 hm ⊢
     omega
   have hle : p * p + p * p ≤ d * d := by
     have h2 : 0 < d * R + d * R := by omega

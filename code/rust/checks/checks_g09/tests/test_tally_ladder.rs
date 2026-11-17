@@ -463,8 +463,32 @@ fn n_run_moments_follow_the_square_moment() {
 }
 
 /// n-run pair table at scale (4d)^n by enumeration of run lists.
+/// The n-run table built the way the Lean `tabN` is: every list of n single-run outcome pairs
+/// (`seqs`, grown by prepending one of the four `pairs`), its weight the product of
+/// d + s*a*b*p (`wt`), kept when its tallies (`ta`, `tb`) are the requested values. This walks
+/// lists recursively and does not share code with the bitmask `conv`.
 fn tab_n(n: u32, d: i64, p: i64, s: i64, a_tot: i64, b_tot: i64) -> i64 {
-    conv(n, d, p, s, a_tot, b_tot)
+    const PAIRS: [(i64, i64); 4] = [(1, 1), (1, -1), (-1, 1), (-1, -1)];
+    fn seqs(n: u32) -> Vec<Vec<(i64, i64)>> {
+        if n == 0 {
+            return vec![Vec::new()];
+        }
+        let mut out = Vec::new();
+        for &q in &PAIRS {
+            for tail in seqs(n - 1) {
+                let mut l = vec![q];
+                l.extend(tail);
+                out.push(l);
+            }
+        }
+        out
+    }
+    let all = seqs(n);
+    assert_eq!(all.len(), 4usize.pow(n));
+    all.iter()
+        .filter(|l| l.iter().map(|q| q.0).sum::<i64>() == a_tot && l.iter().map(|q| q.1).sum::<i64>() == b_tot)
+        .map(|l| l.iter().map(|q| d + s * q.0 * q.1 * p).product::<i64>())
+        .sum()
 }
 
 #[test]
@@ -477,8 +501,19 @@ fn n_run_tables_extend_the_two_and_three_run_tables() {
                         assert_eq!(16 * tab_n(2, d, p, k.2, a, b), ev(&tab2c(k.2, a, b), &[d * d, p * p, p * d]));
                     }
                 }
-                // odd tallies cannot occur at two runs
-                assert_eq!(tab_n(2, d, p, k.2, 1, 0), 0);
+                // on the Lean value list every integer in [-n, n] occurs; wrong-parity cells are 0
+                for n in 1..=4u32 {
+                    let n_i = n as i64;
+                    for a in -n_i..=n_i {
+                        for b in -n_i..=n_i {
+                            let t = tab_n(n, d, p, k.2, a, b);
+                            assert_eq!(t, conv(n, d, p, k.2, a, b));
+                            if (a + n_i) % 2 != 0 || (b + n_i) % 2 != 0 {
+                                assert_eq!(t, 0);
+                            }
+                        }
+                    }
+                }
                 for &a in &VALS3 {
                     for &b in &VALS3 {
                         let atoms = [d * d * d, d * d * p, d * p * p, p * p * p];
