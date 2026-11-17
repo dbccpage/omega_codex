@@ -1,0 +1,29 @@
+{
+  "schema": "review-provenance/1",
+  "date": "2026-11-15",
+  "review_artifacts": {
+    "cogwar_codex_integration_review.md": {
+      "sha256": "00e4fc08b02aac2ac180d9154efea01ed6fd913eb0e5d270685ba8b0d3c1d0b9",
+      "bytes": 38457
+    },
+    "finite_epistemic_witnesses.py": {
+      "sha256": "491870945905fc4a5a7cb5339a2b2edd55e394164865cff92fc331b2fe07d1a3",
+      "bytes": 6184
+    },
+    "source_manifest.json": {
+      "sha256": "6d0525a88d0cbb489fc56efbec17c66065e53bffd8ff9a91aa952dc98850c103",
+      "bytes": 8413
+    }
+  },
+  "repository_pins": {
+    "cognitive_warfare_and_institutional_and_actor_governance": {
+      "review_baseline_commit": "7968d138531b3a502fc8e7ff7589b4e720eb9b3b",
+      "head_commit_at_implementation": "314d97da9311c07e4325b477823a5f7d85983e3e"
+    },
+    "omega_codex": {
+      "review_baseline_commit": "3cc9f8506745639cdca9cd4ab83eba1522485b3e",
+      "local_sibling_head_at_implementation": "33531f7eb06f688db347c9317b2142afc592b0d3"
+    }
+  },
+  "scope_note": "Upstream omega_codex artifacts are cited by pinned commit hash and verified local read rather than mutated across repositories."
+}

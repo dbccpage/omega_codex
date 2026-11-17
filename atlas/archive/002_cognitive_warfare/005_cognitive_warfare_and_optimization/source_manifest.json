@@ -1,0 +1,9 @@
+{
+  "format": "cogwar-source/1",
+  "received_date": "2026-11-02",
+  "attribution": "User-supplied Gemini Notebook report; model-generated assertions, not verified findings. The message summary is reviewed separately in review.md.",
+  "filename": "gemini_source.txt",
+  "bytes": 40540,
+  "sha256": "e0ef5ab8dc247898cd37c6c81afad7358affc18cf326e4f85d74a4784f720388",
+  "base_commit": "1602113a6a22f77871febb4267979115f5865ef5"
+}

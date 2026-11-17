@@ -32,6 +32,10 @@ The [Lean module](lean4/PrimitiveDifference.lean) contains 26 checked theorems a
 
 The earlier [discussion of questions and judgment](dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md) preserves the candidate with two admitted items and one unary question, followed by the user's challenge that a performed judgment may already assume witnessing. Its formal separability result does not by itself establish an executing or registering subsystem.
 
+## Normal-form contracts
+
+The simplex normal-form contracts, diagrams, and the Python package that reads them live in [`normal_forms/`](normal_forms/README.md). The tree comes from `simplex-normal-forms` commit `17a9adfd`. Contract file bytes match that commit. AuthorityEffect is None.
+
 ## Existing evidence
 
 [Atlas](atlas/atlas.md) · [Claim ledger](atlas/atlas_claim_ledger.md) · [Change log and paper inventory](atlas/atlas_change_log.md).

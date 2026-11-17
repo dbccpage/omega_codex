@@ -1,0 +1,103 @@
+{
+ "2": {
+  "partitions": 2,
+  "nonconstant_pairs": 1,
+  "pairs_with_no_nonconstant_common_invariant": 0,
+  "example_no_common": null,
+  "mutual_information_loss_pairs": 0,
+  "mutual_loss_but_joint_injective": 0,
+  "example_mutual_loss_joint_injective": null,
+  "min_extra_bits_histogram": {
+   "0": 1
+  }
+ },
+ "3": {
+  "partitions": 5,
+  "nonconstant_pairs": 16,
+  "pairs_with_no_nonconstant_common_invariant": 6,
+  "example_no_common": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "mutual_information_loss_pairs": 6,
+  "mutual_loss_but_joint_injective": 6,
+  "example_mutual_loss_joint_injective": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "min_extra_bits_histogram": {
+   "0": 7,
+   "1": 9
+  }
+ },
+ "4": {
+  "partitions": 15,
+  "nonconstant_pairs": 196,
+  "pairs_with_no_nonconstant_common_invariant": 90,
+  "example_no_common": [
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "mutual_information_loss_pairs": 120,
+  "mutual_loss_but_joint_injective": 84,
+  "example_mutual_loss_joint_injective": [
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    2,
+    0
+   ]
+  ],
+  "min_extra_bits_histogram": {
+   "0": 45,
+   "1": 135,
+   "2": 16
+  }
+ },
+ "join_characterization_check": "nonconstant common invariant exists <=> join of kernels not total: OK for |S| = 2,3,4",
+ "mirror_underdetermination": {
+  "note": "every referent partition is compatible with the presentation-level table",
+  "by_carrier_size": {
+   "2": {
+    "referent_assignments": 2,
+    "compatible_with_xor_presentation_table": 2
+   },
+   "3": {
+    "referent_assignments": 5,
+    "compatible_with_xor_presentation_table": 5
+   }
+  }
+ }
+}

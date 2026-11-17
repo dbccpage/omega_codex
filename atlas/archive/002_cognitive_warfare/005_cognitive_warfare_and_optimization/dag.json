@@ -1,0 +1,283 @@
+{
+  "format": "cogwar-research-dag/1",
+  "date": "2026-11-02",
+  "authority_effect": "none",
+  "semantics": "Edges schedule research prerequisites; they do not assert causation, theorem implication or completed integration. Knowledge/feedback graphs can contain cycles; time-index their transitions when constructing an execution DAG.",
+  "upstream_ownership": "documentation/programme/README.md (Genesis-to-Reality dependency crosswalk) remains the cross-repository crosswalk; upstream derivation ledgers stay canonical.",
+  "nodes": [
+    {
+      "id": "FOUNDATIONS",
+      "title": "Scoped actor/presentation and action-sufficiency contracts",
+      "owner": "Genesis/19L57G1 and native mathematical owners",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/programme/research_core.md",
+        "documentation/programme/README.md"
+      ],
+      "acceptance": "Reuse each result with its domain, observation and action assumptions.",
+      "remaining_obligation": "No Genesis-to-physics derivation or universal cognitive geometry inferred."
+    },
+    {
+      "id": "CORPUS",
+      "title": "Supplied catalogues with source custody",
+      "owner": "This repository",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/README.md"
+      ],
+      "acceptance": "Keep imported bytes, record identities and source attribution.",
+      "remaining_obligation": "Catalogue presence and historical ratings are not validated mechanisms."
+    },
+    {
+      "id": "CURATION",
+      "title": "Evidence-aware catalogue view and conflict register",
+      "owner": "This repository",
+      "state": "defined",
+      "evidence": [
+        "tools/audit_cogwar.py",
+        "atlas/archive/005_cognitive_warfare_and_optimization/catalogue_audit.json"
+      ],
+      "acceptance": "Reproduce scoped audit; retain conflicting variants and lexical coverage locations.",
+      "remaining_obligation": "Resolve variants through reviewed overlay records; do not select last UID occurrence."
+    },
+    {
+      "id": "INSTITUTION",
+      "title": "Evidence, checking, obligations, revision and authority separation",
+      "owner": "This repository",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/programme/institution.md",
+        "witnessed_decisions/institution_checker.py"
+      ],
+      "acceptance": "Reuse versioned receipts and independent evaluation without transferring authority.",
+      "remaining_obligation": "Real source authentication, deployment identity and model adequacy remain separate."
+    },
+    {
+      "id": "RETENTION",
+      "title": "Longitudinal retained-capability baseline",
+      "owner": "This repository",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/experiments/longitudinal.md"
+      ],
+      "acceptance": "Replay fixed-query correct capacity, false certainty, repair and separate costs.",
+      "remaining_obligation": "Existing interventions disclose source failures; no autonomous source discovery demonstrated."
+    },
+    {
+      "id": "CASES",
+      "title": "Small defensible mechanism-case bank",
+      "owner": "This repository",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Admit six synthetic failure/control pairs with source provenance, expected observation and independent oracle.",
+      "remaining_obligation": "Specify borrowed-authority, check-theater, correlated testimony, update-order, overload and recovery-loss cases; no human effect assumed."
+    },
+    {
+      "id": "SOURCE_REPAIR",
+      "title": "Blind source challenge and institutional repair experiment",
+      "owner": "This repository",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Compare checklist and ledger policies at equal budgets with hidden truth and held-out source families.",
+      "remaining_obligation": "Implement discovery without supplied error labels; retain false suspicion and missed-failure outcomes."
+    },
+    {
+      "id": "OPTIMIZATION",
+      "title": "Bounded evidence-acquisition and repair scheduling",
+      "owner": "WDP/PFP owners; reference experiment here",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Report correct retained capability versus observation, verification, compute, storage and recovery costs on held-out tasks.",
+      "remaining_obligation": "No composite wisdom/immunity score; declare any weights, prices, constraints and stopping rules before comparisons."
+    },
+    {
+      "id": "ACTOR_RESEARCH",
+      "title": "Attributed actor/institution research packets",
+      "owner": "This repository; Omega Engine runtime owner",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "A packet distinguishes observed statement, interpretation, uncertainty, correspondence, role and consent scope.",
+      "remaining_obligation": "Evaluate attribution and correction; do not infer private intent, pathology or manipulability from text."
+    },
+    {
+      "id": "PEDAGOGY",
+      "title": "Retained understanding and transfer pilot",
+      "owner": "APS in this repository",
+      "state": "proposed",
+      "evidence": [
+        "aps/README.md"
+      ],
+      "acceptance": "Test prediction, explanation, delayed recall, novel transfer and correction against a competent lesson baseline.",
+      "remaining_obligation": "Current preview has no learner-outcome evidence; separate synthetic tasks from a consented human study."
+    },
+    {
+      "id": "CODE_REVIEW",
+      "title": "Evidence-bound patch review pilot",
+      "owner": "Anomalon engineering owners",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Bind findings to exact diff/source, tests and independent checks; use blinded seeded defects and clean controls.",
+      "remaining_obligation": "Evaluate missed defects, false findings and correct abstention before any merge authority."
+    },
+    {
+      "id": "MUTATION",
+      "title": "Mutation and test-quality pilot",
+      "owner": "Anomalon mutation/testing owners",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Keep frozen held-out tests and admissible patches; count valid killed, surviving, invalid and equivalent/unknown mutants separately.",
+      "remaining_obligation": "A test edit cannot erase evidence of a source defect; verify sandbox and rollback before executing candidate changes."
+    },
+    {
+      "id": "RECOVERY",
+      "title": "High availability and disaster recovery pilot",
+      "owner": "Anomalon HADR owners; local synthetic reference",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Restore receipts, source correspondence and policy/mandate versions; measure recovery time, data loss and retained correct capability.",
+      "remaining_obligation": "Exercise replica divergence, stale backup and revoked mandate; restored bytes do not restore authority."
+    },
+    {
+      "id": "ENGINE_GATE",
+      "title": "Existing native cognitive-warfare binding gate",
+      "owner": "Anomalon",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/cognitive_warfare_defense_registry.json"
+      ],
+      "acceptance": "Consult native gate and disposition report at pinned source; keep AuthorityEffect None.",
+      "remaining_obligation": "Local registry paths are imported references; source inspection is not fresh execution or immunity evidence."
+    },
+    {
+      "id": "ENGINE_ADAPTER",
+      "title": "Typed runtime adapters and acceptance through actual callers",
+      "owner": "Anomalon/Omega Engine",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Replay each admitted case through real caller, explicit resource refusal and independently checked output; roles gate actions.",
+      "remaining_obligation": "Map curated case IDs to existing native gate/canaries without a silent Python fallback or copied engine framework."
+    }
+  ],
+  "edges": [
+    {
+      "from": "CORPUS",
+      "to": "CURATION",
+      "kind": "imported",
+      "obligation": "Imported bytes are source material; review conflicting bodies before selecting a view."
+    },
+    {
+      "from": "FOUNDATIONS",
+      "to": "INSTITUTION",
+      "kind": "conditional",
+      "obligation": "Reuse finite statements with their original hypotheses."
+    },
+    {
+      "from": "INSTITUTION",
+      "to": "RETENTION",
+      "kind": "integration",
+      "obligation": "Existing bounded experiment uses ledger custody; no empirical promotion."
+    },
+    {
+      "from": "CURATION",
+      "to": "CASES",
+      "kind": "conditional",
+      "obligation": "A named record must be translated into an observable falsifiable mechanism."
+    },
+    {
+      "from": "CASES",
+      "to": "SOURCE_REPAIR",
+      "kind": "conditional",
+      "obligation": "Freeze challenge/control cases and truth sidecar before policy evaluation."
+    },
+    {
+      "from": "RETENTION",
+      "to": "SOURCE_REPAIR",
+      "kind": "integration",
+      "obligation": "Reuse the existing longitudinal checker and competent checklist comparator."
+    },
+    {
+      "from": "SOURCE_REPAIR",
+      "to": "OPTIMIZATION",
+      "kind": "conditional",
+      "obligation": "Measure discovery and false certainty before optimizing cost."
+    },
+    {
+      "from": "FOUNDATIONS",
+      "to": "OPTIMIZATION",
+      "kind": "conditional",
+      "obligation": "Keep compatible states distinct from reachable/control states."
+    },
+    {
+      "from": "SOURCE_REPAIR",
+      "to": "ACTOR_RESEARCH",
+      "kind": "conditional",
+      "obligation": "Source qualification and correspondence are required for attributed packets."
+    },
+    {
+      "from": "SOURCE_REPAIR",
+      "to": "PEDAGOGY",
+      "kind": "conditional",
+      "obligation": "Institutional mechanism evidence informs a pilot, not a human learning claim."
+    },
+    {
+      "from": "CASES",
+      "to": "CODE_REVIEW",
+      "kind": "conditional",
+      "obligation": "Instantiate the same abstract failure in a separately adjudicated engineering fixture."
+    },
+    {
+      "from": "INSTITUTION",
+      "to": "CODE_REVIEW",
+      "kind": "integration",
+      "obligation": "Bind findings to exact source and checker/policy versions."
+    },
+    {
+      "from": "CODE_REVIEW",
+      "to": "MUTATION",
+      "kind": "conditional",
+      "obligation": "Freeze defect oracles and sandbox/rollback boundaries before mutation runs."
+    },
+    {
+      "from": "SOURCE_REPAIR",
+      "to": "RECOVERY",
+      "kind": "conditional",
+      "obligation": "Recovery evaluation includes unreliable and changed source admission."
+    },
+    {
+      "from": "RETENTION",
+      "to": "RECOVERY",
+      "kind": "integration",
+      "obligation": "Measure lost and restored query capability, not just byte recovery."
+    },
+    {
+      "from": "OPTIMIZATION",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Use native WDP owner and explicit observation versus computational limits."
+    },
+    {
+      "from": "ENGINE_GATE",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Consume native registry/canary contracts; resolve version and path mappings."
+    },
+    {
+      "from": "CODE_REVIEW",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Engineering admission must pass actual caller-facing tests."
+    },
+    {
+      "from": "MUTATION",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Preserve held-out checks and controlled mutation execution."
+    },
+    {
+      "from": "RECOVERY",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Recovery acceptance requires current policy and mandate re-evaluation."
+    }
+  ]
+}

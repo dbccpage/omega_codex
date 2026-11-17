@@ -1,0 +1,17 @@
+'ObserverBridge.kerLE_of_translates' does not depend on any axioms
+'ObserverBridge.translates_of_kerLE_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObserverBridge.listTranslate_spec' depends on axioms: [propext, Quot.sound]
+'ObserverBridge.parity_half_mutual_loss' depends on axioms: [propext, Quot.sound]
+'ObserverBridge.parity_half_joint_sharp' depends on axioms: [propext, Quot.sound]
+'ObserverBridge.commonInvariant_const_on_join' does not depend on any axioms
+'ObserverBridge.joinQuot_common' depends on axioms: [Quot.sound]
+'ObserverBridge.nontrivial_common_of_join_not_total' depends on axioms: [propext]
+'ObserverBridge.no_nontrivial_common_of_join_total' does not depend on any axioms
+'ObserverBridge.bool_nonconstant_same_kernel' does not depend on any axioms
+'ObserverBridge.fin3_no_common_invariant' depends on axioms: [propext]
+'ObserverBridge.aligned_channel_repairs' does not depend on any axioms
+'ObserverBridge.misaligned_channel_fails' depends on axioms: [propext, Quot.sound]
+'ObserverBridge.kerLE_not_decidable_from_A_alone' depends on axioms: [propext]
+'ObserverBridge.kerLE_not_decidable_misaligned' depends on axioms: [propext, Quot.sound]
+'ObserverBridge.aligned_decides_pos' depends on axioms: [propext]
+'ObserverBridge.aligned_decides_neg' depends on axioms: [propext]

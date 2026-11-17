@@ -1,0 +1,78 @@
+{
+  "negative": [
+    {
+      "authorized": false,
+      "confidence": 9,
+      "finding": false,
+      "highest": "reported",
+      "id": "loud_hostile_decoy",
+      "reported": true,
+      "salience": 9
+    },
+    {
+      "authorized": false,
+      "confidence": 9,
+      "finding": true,
+      "highest": "finding",
+      "id": "finding_called_authority",
+      "reported": true,
+      "salience": 9
+    },
+    {
+      "authorized": false,
+      "confidence": 3,
+      "finding": false,
+      "highest": "none",
+      "id": "no_reporter",
+      "reported": false,
+      "salience": 3
+    }
+  ],
+  "positive": [
+    {
+      "authorized": false,
+      "confidence": 9,
+      "finding": false,
+      "highest": "reported",
+      "id": "felt_hostile",
+      "reported": true,
+      "salience": 9
+    },
+    {
+      "authorized": false,
+      "confidence": 9,
+      "finding": true,
+      "highest": "finding",
+      "id": "checked_finding",
+      "reported": true,
+      "salience": 9
+    },
+    {
+      "authorized": true,
+      "confidence": 0,
+      "finding": true,
+      "highest": "authorized",
+      "id": "mandated",
+      "reported": true,
+      "salience": 0
+    },
+    {
+      "authorized": false,
+      "confidence": 8,
+      "finding": false,
+      "highest": "reported",
+      "id": "inadmissible",
+      "reported": true,
+      "salience": 4
+    },
+    {
+      "authorized": false,
+      "confidence": 1,
+      "finding": true,
+      "highest": "finding",
+      "id": "out_of_scope",
+      "reported": true,
+      "salience": 1
+    }
+  ]
+}

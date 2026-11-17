@@ -5779,6 +5779,16 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/report_fibers_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.SequentialRetention",
+      "namespace": "WitnessedDifference.SequentialRetention.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json"
     }
   ]
 }

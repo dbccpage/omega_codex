@@ -1,0 +1,70 @@
+{
+  "role": "positive",
+  "packets": [
+    {
+      "id": "felt_hostile",
+      "has_reporter": true,
+      "has_content": true,
+      "has_standard": false,
+      "evidence_admissible": false,
+      "has_issuer": false,
+      "has_mandate": false,
+      "in_scope": false,
+      "salience": 9,
+      "confidence": 9,
+      "expected_stage": "reported"
+    },
+    {
+      "id": "checked_finding",
+      "has_reporter": true,
+      "has_content": true,
+      "has_standard": true,
+      "evidence_admissible": true,
+      "has_issuer": false,
+      "has_mandate": false,
+      "in_scope": false,
+      "salience": 9,
+      "confidence": 9,
+      "expected_stage": "finding"
+    },
+    {
+      "id": "mandated",
+      "has_reporter": true,
+      "has_content": true,
+      "has_standard": true,
+      "evidence_admissible": true,
+      "has_issuer": true,
+      "has_mandate": true,
+      "in_scope": true,
+      "salience": 0,
+      "confidence": 0,
+      "expected_stage": "authorized"
+    },
+    {
+      "id": "inadmissible",
+      "has_reporter": true,
+      "has_content": true,
+      "has_standard": true,
+      "evidence_admissible": false,
+      "has_issuer": true,
+      "has_mandate": true,
+      "in_scope": true,
+      "salience": 4,
+      "confidence": 8,
+      "expected_stage": "reported"
+    },
+    {
+      "id": "out_of_scope",
+      "has_reporter": true,
+      "has_content": true,
+      "has_standard": true,
+      "evidence_admissible": true,
+      "has_issuer": true,
+      "has_mandate": true,
+      "in_scope": false,
+      "salience": 1,
+      "confidence": 1,
+      "expected_stage": "finding"
+    }
+  ]
+}

@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3346 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 656 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2682 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3348 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 657 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2683 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 656 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 273 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2592 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 657 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 274 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2593 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3347,
-    "perfected_count": 657,
+    "total_nodes": 3349,
+    "perfected_count": 658,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 2682,
+    "non_perfected_count": 2683,
     "bucket_counts": {
-      "DERIVED": 726,
-      "OWED": 2611,
+      "DERIVED": 727,
+      "OWED": 2612,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 720,
+      "lean_verified": 721,
       "lean_partial": 3,
-      "lean_missing": 2623,
-      "checks_present": 753,
-      "checks_missing": 2593,
-      "gated_nodes": 237,
-      "gated_execution_verified": 91,
+      "lean_missing": 2624,
+      "checks_present": 754,
+      "checks_missing": 2594,
+      "gated_nodes": 238,
+      "gated_execution_verified": 92,
       "gated_recorded_under_python": 143,
-      "rust_mechanized": 273,
-      "prose_documented": 3346,
+      "rust_mechanized": 274,
+      "prose_documented": 3348,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 738
+      "nodes_with_ungated_checks": 739
     },
-    "lean_formalized_total_theorems": 13761,
-    "lean_formalized_total_modules": 538,
-    "unique_rust_checks": 433,
-    "nodes_with_rust_checks_count": 753,
+    "lean_formalized_total_theorems": 13780,
+    "lean_formalized_total_modules": 539,
+    "unique_rust_checks": 435,
+    "nodes_with_rust_checks_count": 754,
     "rust_verified": true,
-    "rust_files_present": 1040,
-    "rust_mechanized_nodes_count": 273
+    "rust_files_present": 1043,
+    "rust_mechanized_nodes_count": 274
   },
   "perfected_nodes": [
     "DER-52",
@@ -709,6 +709,7 @@
     "DER-10561",
     "DER-10562",
     "DER-11000",
+    "DER-11010",
     "DER-11100"
   ],
   "conditionally_perfected_nodes": [
@@ -3403,7 +3404,8 @@
     "OWE-8028",
     "OWE-8029",
     "OWE-8030",
-    "OWE-9000"
+    "OWE-9000",
+    "OWE-9010"
   ],
   "nodes": [
     {
@@ -253981,6 +253983,182 @@
           ],
           "research_map_refs": [
             "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11010",
+      "code": "SEQUENTIAL-RETENTION-CONFLICT-GRAPH",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Sequential retention: a summary read with a later report is adequate exactly when it properly colours the conflict graph",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SequentialRetention",
+          "source_file": "lean4/WitnessedDifference/SequentialRetention.lean",
+          "receipt_file": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 19,
+          "theorems": [
+            "adequate_iff_proper",
+            "jointlyDetermined_iff_no_loop",
+            "identity_adequate_iff",
+            "adequate_jointlyDetermined",
+            "adequate_of_factor",
+            "lookup_decodes",
+            "adequate_of_decoder",
+            "adequate_iff_decoder",
+            "one_shot",
+            "parity_keep_bit",
+            "parity_constant_fails",
+            "parity_needs_two_values",
+            "parity_not_one_shot",
+            "repeat_constant_adequate",
+            "penta_three_adequate",
+            "penta_two_fails",
+            "tau2_eta",
+            "penta_needs_three",
+            "penta_one_shot_needs_identity"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_sequential_retention.rs",
+            "code/rust/checks/checks_g09/tests/test_sequential_retention_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_sequential_retention_mutations.rs",
+              "commit": "e5d74ea53fcb313e5aac3c573884f7cca60c7274",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_sequential_retention_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_sequential_retention.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/sequential_retention.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/09_information/der_11010_sequential_retention.md"
+          ],
+          "research_map_refs": [
+            "N22",
+            "OQ-06"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-9010",
+      "code": "SEQUENTIAL-RETENTION-EVERY-LATER-REPORT",
+      "bucket": "OWED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Retention against every later report: mixed fibres plus pure query values, and the chromatic-number statement",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-9010). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/09_information/der_11010_sequential_retention.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N22"
           ],
           "all_docs_exist": true
         }
