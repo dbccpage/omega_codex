@@ -1,0 +1,14 @@
+{
+  "input_sha256": {
+    "code/rust/src/lib.rs": "eb040fbeb40ebbb1f8caaf7ae1965dadaacc1cd9f3a80acf1d612d3594fe0f16",
+    "code/rust/tests/bqnf_checker.rs": "852b8352ee5ce76680213da64d90d85a2fe3d878f2fbf4ac594dc548bad0fdf6",
+    "dag/derivations/bqnf/fixtures/cochain_cases.json": "b783229178c0b746b740bf980ced640a231dbedf617ff3e578ee5607d93b946f"
+  },
+  "revision": "content-addressed",
+  "revision_role": "The checker and fixtures are bound by input_sha256. This receipt does not name a Simplex commit that contains itself.",
+  "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28); cargo 1.99.0 (5f94df478 2026-08-27)",
+  "command": "cd code/rust && cargo test --test bqnf_checker",
+  "result": "pass",
+  "replayed": "2026-11-15",
+  "observed": "7 passed; 0 failed; 0 ignored"
+}

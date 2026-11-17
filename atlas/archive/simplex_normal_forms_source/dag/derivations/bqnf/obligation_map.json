@@ -1,0 +1,50 @@
+{
+  "schema": "simplex.bqnf.obligation_map.v1",
+  "authority_effect": "None",
+  "contract_id": "nf.change.bqnf",
+  "contract_path": "normal_forms/nf.change.bqnf.yaml",
+  "contract_sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451",
+  "theory_status": "proposed",
+  "contract_status": "draft",
+  "verification_status": "absent",
+  "note": "One contract maps to several claims. A mapped claim does not discharge an obligation. Archive citations are provenance and are not edges in the derivation DAG.",
+  "obligations": [
+    {
+      "obligation_id": "bqnf.boundary_exactness",
+      "section": "6.1",
+      "declared_status": "theorem_shaped",
+      "claim_id": "bqnf.obligation.boundary_exactness",
+      "atlas_status": "OPEN",
+      "related_claims": [
+        "bqnf.repair_residual_zero",
+        "bqnf.circulation_of_coboundary",
+        "bqnf.nonzero_circulation_obstruction",
+        "bqnf.d1_d0",
+        "ext.bqnf.d1_d0_cancellation",
+        "ext.bqnf.circulation_obstruction"
+      ],
+      "discharged": false
+    },
+    {
+      "obligation_id": "bqnf.boundary_repair_soundness",
+      "section": "6.2",
+      "declared_status": "theorem_shaped",
+      "claim_id": "bqnf.obligation.boundary_repair_soundness",
+      "atlas_status": "OPEN",
+      "related_claims": [
+        "bqnf.repair_residual_zero",
+        "bqnf.sum_update_agrees_with_recompute",
+        "bqnf.simulator_replay",
+        "ext.bqnf.repair_laws",
+        "ext.bqnf.sum_count_examples"
+      ],
+      "discharged": false
+    }
+  ],
+  "source_disagreement": {
+    "claim_id": "src.disagreement.bigquery_wording",
+    "wording": "BigQuery Normal Form",
+    "contract_name": "Boundary-Quotient Normal Form",
+    "is_proof_dependency": false
+  }
+}

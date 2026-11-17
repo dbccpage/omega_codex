@@ -4992,6 +4992,28 @@
       "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json"
     },
     {
+      "module": "WitnessedDifference.ShiftSumPhiOne",
+      "namespace": "WitnessedDifference.ShiftSumPhiOne.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.GaugeCostDistance"
+      ],
+      "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json"
+    },
+    {
+      "module": "WitnessedDifference.CornerHolonomy",
+      "namespace": "WitnessedDifference.CornerHolonomy.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json"
+    },
+    {
       "module": "BookedPhase.Kernel",
       "namespace": "BookedPhase.Kernel.",
       "allowed_axioms": [
@@ -6073,6 +6095,34 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.HarmonicResidualL1",
+      "namespace": "WitnessedDifference.HarmonicResidualL1.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ObserverCensus",
+      "namespace": "WitnessedDifference.ObserverCensus.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.RepairPieces",
+      "namespace": "WitnessedDifference.RepairPieces.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.DisjointAdditiveGauge",
+      "namespace": "WitnessedDifference.DisjointAdditiveGauge.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json"
     }
   ]
 }
