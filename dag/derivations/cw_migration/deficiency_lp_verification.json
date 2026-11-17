@@ -1,0 +1,168 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/DeficiencyLp.lean",
+  "source_sha256": "26fba40b4d76345bfcf0a349762d4508914fa4296dc1488ec5dcabe8aa36d326",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 71,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "ppart_pos": [],
+    "ppart_not_pos": [],
+    "part_diff": [
+      "propext"
+    ],
+    "abs_as_parts": [
+      "propext"
+    ],
+    "parts_reassoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "parts_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "half_l1_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coord_upper": [
+      "propext"
+    ],
+    "coord_lower": [
+      "propext"
+    ],
+    "gap_upper": [
+      "propext"
+    ],
+    "gap_lower": [
+      "propext"
+    ],
+    "variation_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coord_attain": [
+      "propext"
+    ],
+    "attaining_full": [
+      "propext"
+    ],
+    "box_count": [],
+    "large_transport": [],
+    "near_far_gaps": [],
+    "two_max_covers": [
+      "propext"
+    ],
+    "balanced_half": [
+      "propext"
+    ],
+    "unbalanced_strict": [
+      "propext"
+    ],
+    "checked_kernel_count": [],
+    "identity_garble_zero": [],
+    "noisy_garble_zero": [],
+    "binary_pair_closed": [],
+    "binary_pair_lower": [],
+    "three_max_bound": [
+      "propext"
+    ],
+    "three_point_ratio": [],
+    "three_point_lower": [],
+    "three_mul": [
+      "propext"
+    ],
+    "move_neg": [
+      "propext"
+    ],
+    "neg_three_add": [
+      "propext"
+    ],
+    "neg_add_three": [
+      "propext"
+    ],
+    "lhs_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rhs_form": [
+      "propext"
+    ],
+    "reverse_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reverse_span": [
+      "propext"
+    ],
+    "reverse_quarter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reverse_identity": [
+      "propext"
+    ],
+    "erasure_rows": [],
+    "dual_columns": [],
+    "certificate_ratio": [],
+    "row_five_moves": [],
+    "weighted_expand_left": [
+      "propext"
+    ],
+    "weighted_expand_right": [
+      "propext"
+    ],
+    "weighted_lower": [
+      "propext"
+    ],
+    "weighted_attain_left": [],
+    "weighted_attain_right": [
+      "propext"
+    ],
+    "twice_min_le": [
+      "propext"
+    ],
+    "twice_min_eq": [
+      "propext"
+    ],
+    "twice_min_lt": [
+      "propext"
+    ],
+    "prior_grid": [],
+    "uniform_half_for_seven": [],
+    "identity_pad": [],
+    "garbling_scores_zero": [],
+    "compose_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compose_abs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natabs_mul_le": [
+      "propext"
+    ],
+    "leg_spread": [],
+    "leg_budget": [],
+    "rectangular_image": [],
+    "slack_accepts": [],
+    "slack_rejects": [],
+    "large_slack": [],
+    "garble_rows": [],
+    "binary_gap_three_twentieths": [],
+    "class_two_thirds": [],
+    "pair_half": [],
+    "support_one_third": [],
+    "support_lower": [],
+    "point_fiber_half": [],
+    "tableau_cells": []
+  }
+}

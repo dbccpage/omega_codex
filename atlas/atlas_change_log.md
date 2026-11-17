@@ -1,5 +1,34 @@
 # Atlas change log
 
+## Report fibres, memory, and ranking
+
+[DER-10559](atlas_claim_ledger.md#der-10559) through [DER-10562](atlas_claim_ledger.md#der-10562), with [OWE-8030](atlas_claim_ledger.md#owe-8030). [Derivation](../dag/derivations/cw_migration/der_10559_report_fibers.md).
+
+Added the checked-archive numerals, the shifted fibre midpoint, the joint-stop and memory numerals, and the ranking fixtures. The large searches and the named error lists stay owed. The unshifted width-31 midpoint remains at DER-219.
+## Guarded query and latency planning
+
+[DER-10556](atlas_claim_ledger.md#der-10556) through [DER-10558](atlas_claim_ledger.md#der-10558), with [OWE-8029](atlas_claim_ledger.md#owe-8029). [Derivation](../dag/derivations/cw_migration/der_10556_guarded_query.md).
+
+Added the prefix-budget numerals, the query-gap and correction-window ticks, and the planner, latency, and partition fixtures. The process clock, named refusal enumerations, and the large searches stay owed. The depth-2 query fixture remains at DER-152.
+
+## Cochain and context boundaries
+
+[DER-10553](atlas_claim_ledger.md#der-10553) through [DER-10555](atlas_claim_ledger.md#der-10555), with [OWE-8028](atlas_claim_ledger.md#owe-8028). [Derivation](../dag/derivations/cw_migration/der_10553_cochain_boundary.md).
+
+Added the coboundary numerals, the archive boundary residuals, and the support-overlap counts. Named error enumerations, the exponential choice search, and the archived amplitude comparison stay owed. The three-window obstruction remains at DER-52.
+
+## Probabilistic gluing and cycle repair
+
+[DER-10549](atlas_claim_ledger.md#der-10549) through [DER-10552](atlas_claim_ledger.md#der-10552), with [OWE-8027](atlas_claim_ledger.md#owe-8027). [Derivation](../dag/derivations/cw_migration/der_10549_probabilistic_gluing.md).
+
+Added the triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table. Pivot limits, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose stay owed. The three-window obstruction remains at DER-52.
+
+## Deficiency LP and bounded loss
+
+[DER-10545](atlas_claim_ledger.md#der-10545) through [DER-10548](atlas_claim_ledger.md#der-10548), with [OWE-8026](atlas_claim_ledger.md#owe-8026). [Derivation](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
+
+Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
+
 ## Peel one form: maps that make every fibre of a cubic quadratic
 
 [DER-11000](atlas_claim_ledger.md#der-11000), with [OWE-9000](atlas_claim_ledger.md#owe-9000). [Derivation](../dag/derivations/07_computation/der_11000_peel_one_form.md).

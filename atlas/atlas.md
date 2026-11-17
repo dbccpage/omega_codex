@@ -59,6 +59,25 @@ The code-arena solver, the audit rungs, and the call-share routing are recorded 
 
 The perception-divergence thresholds, residuals, and cascade counts are recorded on a side branch. Checked statements are DER-10542 through DER-10544 in `CognitiveWarfare.PerceptionDivergence`, with host admission from OWE-01. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153. The query budget stays at DER-152. OWE-8025 keeps actor names, flight labels, and the assumption essay unformalized. The note is [der_10542_perception_divergence.md](../dag/derivations/cw_migration/der_10542_perception_divergence.md).
 
+## Deficiency LP and bounded loss
+
+The half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals are recorded on a side branch. Checked statements are DER-10545 through DER-10548 in `CognitiveWarfare.DeficiencyLp`, with host admission from OWE-01. The fibre criterion stays at DER-117. Bell checks stay at DER-200. The query budget stays at DER-152. Report-only acceptance stays at DER-153. OWE-8026 keeps pivot search order and named error enumerations unformalized. The note is [der_10545_deficiency_lp.md](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
+
+
+## Probabilistic gluing and cycle repair
+
+The triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table are recorded on a side branch. Checked statements are DER-10549 through DER-10552 in `CognitiveWarfare.ProbabilisticGluing`, with host admission from OWE-01. The three-window obstruction stays at DER-52. Bell checks stay at DER-200. The contextual-fraction checks stay at DER-201. Report-only acceptance stays at DER-153. OWE-8027 keeps pivot limits, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose unformalized. The note is [der_10549_probabilistic_gluing.md](../dag/derivations/cw_migration/der_10549_probabilistic_gluing.md).
+
+## Cochain and context boundaries
+
+The coboundary numerals, the archive boundary residuals, and the support-overlap counts are recorded on a side branch. Checked statements are DER-10553 through DER-10555 in `CognitiveWarfare.CochainBoundary`, with host admission from OWE-01. The three-window obstruction stays at DER-52. Bell checks stay at DER-200. The contextual-fraction checks stay at DER-201. Report-only acceptance stays at DER-153. OWE-8028 keeps named error enumerations, the exponential choice search, and the archived amplitude comparison unformalized. ## Guarded query and latency planning
+
+The prefix-budget numerals, the query-gap and correction-window ticks, and the planner, latency, and partition fixtures are recorded on a side branch. Checked statements are DER-10556 through DER-10558 in `CognitiveWarfare.GuardedQuery`, with host admission from OWE-01. The depth-2 query fixture stays at DER-152. The three-window obstruction stays at DER-52. Report-only acceptance stays at DER-153. OWE-8029 keeps the process clock, named refusal enumerations, and the large searches unformalized. The note is [der_10556_guarded_query.md](../dag/derivations/cw_migration/der_10556_guarded_query.md).
+
+## Report fibres, memory, and ranking
+
+The checked-archive numerals, the shifted fibre midpoint, the joint-stop and memory numerals, and the ranking fixtures are recorded on a side branch. Checked statements are DER-10559 through DER-10562 in `CognitiveWarfare.ReportFibers`, with host admission from OWE-01. The unshifted width-31 midpoint stays at DER-219. Report-only acceptance stays at DER-153. The query budget stays at DER-152. OWE-8030 keeps the large searches and the named error lists unformalized. The note is [der_10559_report_fibers.md](../dag/derivations/cw_migration/der_10559_report_fibers.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.

@@ -40173,6 +40173,252 @@ Actor names, flight labels, and the assumption essay in the perception-divergenc
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
+<a id="der-10545"></a>
+
+## DER-10545 · Half-L1 loss gap and attaining event
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The positive part of an integer is the integer when it is positive and zero otherwise. For any integers a and b, the sum of the absolute values of a, b, and -(a+b) equals twice the sum of those positive parts. For a scale s and losses x, y, z each from 0 through s, the gap a*x + b*y + (-(a+b))*z lies between -(v*s) and v*s, where v is that positive-part sum, and the full-scale choice on each positive coordinate attains v*s. The box of differences from -3 through 3 and losses from 0 through 3 has 7*7*4*4*4 = 3136 cells. The absolute values of 2^180, -(2^180), and 0 sum to 2*(2^180), and (2^180)*0 + (-(2^180))*(2^180) = -(2^360), while (2^180)*(2^180) = 2^360. The near gap 8 - 3*2 equals 2 and 2*(5-0) equals 10; the far gap 8 - 3*0 equals 8 and 8*5 equals 40. These are finite identities in CognitiveWarfare.DeficiencyLp. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.DeficiencyLp`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10546"></a>
+
+## DER-10546 · Erasure kernels, garbling rows, and the reverse channel
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For a denominator d and a left mass at most d, d is at most twice the larger output mass, with agreement when the two masses agree and a strict gap when they differ. The pairs with d from 1 through 32 number (32*33)/2 + 32 = 560. The identity rows on masses (4,0) and (0,4) and the noisy rows (3,1) and (1,3) reproduce those images. On output masses at most 4 the signed pair identities close, and for every source mass below 9 the larger absolute deviation is at least four times the output gap. Three nonnegative integers are at most three times their maximum. Every split of 3 into three parts at most 3 has maximum residual 2, and 2*3 = 3*2. For a at most D and b at least 0, D is at most the larger of 4*D - 3*a - b and a + 3*b, and both sides equal D when a = D and b = 0. The erasure rows include 5*1 + (-1)*5 + 1*10 = 5*2 and (-2)*5 + 5 + 5 + 0 = 0. The dual columns include (-2)*(-1) + (-2)*(-1) = 4. The certificate ratio is 5*4 = 10*2, and the fifth-row move (-2)*4 + 5 + 5 + 0 equals 2, which differs from 0. These are finite identities in CognitiveWarfare.DeficiencyLp. Bell checks stay at DER-200.
+
+- Lean: `CognitiveWarfare.DeficiencyLp`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10547"></a>
+
+## DER-10547 · Prior-weight bound and uniform half
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For natural numbers a, b, k, and D with k at most D, the mixture a*(D-k) + b*k is at least (min a b)*D. The bound is met by k = 0 when a is at most b, and by k = D when b is at most a. Twice the minimum of a and b is at most a+b, and the two sides agree when a = b and differ when a and b differ. The prior grid 6*6 - 1 equals 35. Seven equal unit weights sum to 7, and twice that sum is 14. Adding zero leaves a mass unchanged. The garbling scores 4-4 and 0-0 are both 0, and 4+0 = 4. These are finite identities in CognitiveWarfare.DeficiencyLp. The query budget stays at DER-152.
+
+- Lean: `CognitiveWarfare.DeficiencyLp`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10548"></a>
+
+## DER-10548 · Composition budget, slacks, and support numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For integers c, d, q, r, and delta, the outer gap c*(2*q+delta) + d*((3+3)-(2*q+delta)) - (3+3)*r equals 2*(c*q + d*(3-q) - 3*r) + (c-d)*delta, and its absolute value is at most the sum of the absolute values of those two summands. A coefficient whose absolute value is at most 3 multiplies a delta by at most 3 times the absolute value of delta. Every pair of levels below 4 differs by at most 3. The checked leg budget is 5*2 = 10 and 10*3 = 30, with half-gaps 4 and 9, and 4*3 + 9*2 = 30, while 3 < 4 and 8 < 9. The rectangular image of mass 2 is 2, 8, and 2. Slacks of 2 and of 8 stay within scale 8, and 8+9 = 17 exceeds 16. (2^180)*(2^180) equals 2^360 and (2^180)*0 equals 0. The garble row sums are 1, 3, 2, 2, 3, and 1. The four positive parts sum to 72, the compared sum is 60, the gap is 12, and 12*20 = 80*3. The class identity (3-1)*3 = 3*2 and the pair identity (2-1)*2 = 2*1. Support 2 against 3 meets 2*3 = 6. Every split of 3 into three parts at most 3 satisfies that 2*3 is at most 3 times the maximum of 2x, 2y, and 2z. The point fibre repeats (2-1)*2 = 2*1. The tableau width 11+17+1 equals 29 and 12*29 equals 348. These are finite identities in CognitiveWarfare.DeficiencyLp. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.DeficiencyLp`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8026"></a>
+
+## OWE-8026 · Pivot search and named error enumerations stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Pivot search order, named error enumerations, and malformed-row branches in the deficiency comparison are not finite Bool or Int identities in CognitiveWarfare.DeficiencyLp. They stay owed. The loss-gap numerals are DER-10545. Bell checks stay at DER-200.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10549"></a>
+
+## DER-10549 · Eight-mask triangle census
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For each of the 8 edge-sign masks, a global 3-bit assignment exists exactly when the three signs have even parity, and the all-unequal mask 7 has neither. Every pair of edges and every singleton projection is realized by some assignment. Exactly 4 of the 8 masks are even, and the mask list has length 8. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The three-window obstruction stays at DER-52.
+
+- Lean: `CognitiveWarfare.ProbabilisticGluing`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10550"></a>
+
+## DER-10550 · Losing-mass prices, tenth grid, and biased cycle numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For each cycle length n from 3 through 8, the price 2 + (i+2) mod n is smallest at i = n-2 and equals 2 there, and it is strictly larger at every other index. The gap numerator identity 2*n*n - n*(n-1) = n*(n+1) holds, and the distance cross-multiplication 2*2*(n+1)*(3*n) = 2*(n+1)*(3*2*n) holds with both 2*(n+1) and 3*n positive. The symmetric losses 3,3,3,3 on scale 20 leave numerator 8, and 8*5 = 20*2, while 2*8*5 = 4*20. The asymmetric losses 25,25,25,81 on scale 250 leave 94, and 94*125 = 250*47, while 2*47 = 94. For every natural k, 2*k*5 = k*10. The box of four coordinates from 0 through 10 with sum at most 10 has 1001 cells, and 14*13*12*11 = 24*1001. Exactly 8 of the 16 deterministic strategies score +2 and the rest score -2, including the positive indices 0, 1, 4, 6, 9, 11, 14, and 15. The four strategies 0, 3, 12, and 15 hit each context-outcome pair once. The interval profiles (20,20,20), (0,0,10), and (1,2,15) close at 20, 10, and 12. The priced distances meet 2*2*1 = 4, 2*0*1 = 0, and 2*4*3*5 = 8*3*5, with 12*5 = 20*3. On the 4-cycle, an adjacent pair overlaps in one vertex and the opposite pair overlaps in none, and a later edge misses the shared vertices. The biased closing value is 2. The closing-mass interval is (0,0), and 2*(1-0) = 2. The row sums 2+0+0+1 and 1+1+1+0 both equal 3, and the three pairwise column sums agree. There are 10 compositions of 2 into 4 parts, and 40 ordered triples whose adjacent row sides agree. The constant-row numerals are 2*1+0 = 2, 2+1 = 3, and 0+0 = 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Bell checks stay at DER-200.
+
+- Lean: `CognitiveWarfare.ProbabilisticGluing`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10551"></a>
+
+## DER-10551 · Separator packing, forest bound, and component roots
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For natural numbers x, y, and z, (y+z)+(x+z)+(x+y) equals (x+y+z)+(x+y+z), and twice the left side equals 4*(x+y+z). The packing numerals are 3*1*2 = 2*3, 1*2 = 2, 2 < 3, and 4 = 2*2. The capacity numeral is 1*2*6 = 4*3*1. Separator costs are 4+5 = 9, 2+5 = 7, and 2+4 = 6, with 6 < 7 < 9, and the unit cost is 2+2 = 4. The forest numeral is 1*2+1*3 = 5, with 2*5*3 = 6*5 and 10*3 = 6*5. The lighter-context comparison is 2*2 = 4 and 1*3 < 4*2. Elimination lengths 1, 2, and 3 are at most 3, the parent indices satisfy 0 < 1, 1 < 2, and 1 < 3, and the assigned indices 3 and 2 are below 4. After joining index 3 with 0 and then index 0 with 4, the roots are 4, 1, 2, 4, and 4. The singleton gap is (3-2)+(3-2) = 2 and the complement is 5-2 = 3. Also 2^5 = 32, a shift by 5 equals 32, a shift by 130 equals 2^130, and an index list of 130 positions has length 130. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The contextual-fraction checks stay at DER-201.
+
+- Lean: `CognitiveWarfare.ProbabilisticGluing`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10552"></a>
+
+## DER-10552 · Archived ray table, matchings, and hyperplane masks
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The 18 archived rays have components in {-1, 0, 1}, each first nonzero component is +1, and the rays are pairwise distinct. Sorting each of the 9 earlier bases agrees with the later bases under the index map 0, 1, 3, 5, 2, 7, 4, 6, 8. Distinct rays inside each earlier basis are orthogonal, and those 9 bases contribute 54 ordered pairs. Each ray meets exactly two later contexts, and those contexts are the archived endpoints. The matching 1, 11, 7, 12 with extra ray 16 has hit sum 9, extra hit 1, and four mutual hits of 2. The matching 1, 7, 9, 14 with extra ray 17 has the same hit pattern. Every local selection on the 4-vertex 6-edge graph has defect sum 4. Of the 4096 endpoint masks, 2401 are feasible, and 7*7*7*7 = 2401. The triple normals of the 18 rays produce 96 distinct support masks, the three generating rays are orthogonal to each normal, and the largest off-support count is 7. The first four dots with (0, 0, 1, 0) are 1, 0, 0, and 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.ProbabilisticGluing`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8027"></a>
+
+## OWE-8027 · Pivot limits and search branches stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Pivot search order, tableau-size branches, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose are not finite Bool or Int identities in CognitiveWarfare.ProbabilisticGluing. The one-click census beyond the two archived matchings and the K4 count is likewise unformalized. They stay owed. Triangle parity is DER-10549. Cycle numerals are DER-10550. Separator numerals are DER-10551. The archived ray table is DER-10552. Bell checks stay at DER-200.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10553"></a>
+
+## DER-10553 · Coboundary cancellation and edge-potential numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For all integers a, b, and c, (c - b) - (c - a) + (b - a) equals 0, and every integer x satisfies x - x = 0. On potentials 1, -7, 8, and 2, the oriented triples (3, 2, 1) and (0, 3, 1) have alternating face sum 0. The three rewired cells have face sums 0, 0, and 1. The retained cell changes by numerator -1 when face (0, 2) has weight 1 and the denominator 3 is nonzero. Live delivery on the triangle has numerator 0 and the one-held delivery has numerator -1, while the timestamps 0 and 1 on face (0, 1) differ and the denominator 5 is nonzero. The filled triangle of zero edges sums to 0 and the unfilled walk sums to 1. In sixths, the potential 0, 2, 11, 0 has differences -9, -2, 11, and 0, while 7 differs from 11 and 3 differs from 0. The empty carrier has length 0. These are finite identities in CognitiveWarfare.CochainBoundary. The three-window obstruction stays at DER-52.
+
+- Lean: `CognitiveWarfare.CochainBoundary`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10554"></a>
+
+## DER-10554 · Archive boundary residuals and graph-case count
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+There are 33867 pairs of a simple graph on at most 5 vertices and a vertex target, since 1 + 2 + 8 + 64 + 1024 + 32768 = 33867 and 2^(10+5) = 32768. The archive graph has 18 edges and 512 vertex masks. Its breadth-first order from vertex 0 is 0, 2, 1, 3, 4, 7, 8, 5, 6, with parents (1, 0, edge 1), (2, 0, edge 0), (3, 0, edge 2), (4, 0, edge 3), (5, 1, edge 5), (6, 1, edge 6), (7, 2, edge 7), and (8, 2, edge 8). For every mask below 512, the nearest residual equals the symmetric difference of the target and the selected boundary, and that residual is empty when the mask parity is even and is otherwise the singleton vertex 0. The three-edge star realizes the all-true 4-vertex target. Each of the three center choices leaves 2 mismatched rays. A loop and a repeated edge both evaluate to the zero boundary on 3 vertices. The target with vertices 1 and 2 set has residuals 0 and 2. These are finite identities in CognitiveWarfare.CochainBoundary. Bell checks stay at DER-200.
+
+- Lean: `CognitiveWarfare.CochainBoundary`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10555"></a>
+
+## DER-10555 · Support-overlap counts and the join certificate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Of the 4096 masks on three blocks of 4 bits, 3375 have every block nonzero, and 15 * 15 * 15 = 3375. On the three binary contexts whose rows are (0, 0) and (1, 1), closed by (0, 1) and (1, 0), the least overlap defect is 1 and no choice has defect 0. The pairs (0, 0) with (0, 0), (0, 0) with (0, 1), and (1, 0) with (0, 0) agree on the shared coordinate. Every singleton measurement-outcome on that cover is locally admitted, and none of the 8 full assignments is admitted. The four-context overlap count is 2. The consistent values are 1 at 300, 0 at 42, and 9 at 7, with those three keys distinct. The first child row that matches parent values 30 and 10 is index 1, the other row has 11 rather than 10, and the join assigns 7 measurements. One binary chain on measurements 0, 1, 2, and 3 has overlap defect 0, and 2^12 = 4096. These are finite identities in CognitiveWarfare.CochainBoundary. The contextual-fraction checks stay at DER-201.
+
+- Lean: `CognitiveWarfare.CochainBoundary`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8028"></a>
+
+## OWE-8028 · Named errors and the amplitude comparison stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Named error enumerations, the exponential choice search, and the archived amplitude comparison are not finite Bool or Int identities in CognitiveWarfare.CochainBoundary. They stay owed. Coboundary numerals are DER-10553. Boundary residuals are DER-10554. Support-overlap numerals are DER-10555. Report-only acceptance stays at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+<a id="der-10556"></a>
+
+## DER-10556 · Prefix-budget agreement and the last admitted state
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For every budget, remaining, and charge below 8, the subtraction rejection test agrees with the sum test. The empty trace spends 0. The charges 0, 1, 0, and 1 on remainings 5, 4, 4, and 2, from budget 5, spend 2, and the accepted prefixes keep spent plus remaining at most 5. The step with remaining 4 and charge 2 from budget 5 is rejected by both tests. Overwriting from the pair (false, false) through the blocked pair stays at (false, false), and the word blocked, admitted, blocked ends at (true, false). An unsafe initial state 1 returns no state. The guarded case product 27 * 27 * 8 * 3 * 15 equals 262440. These are finite identities in CognitiveWarfare.GuardedQuery. The query budget stays at DER-152.
+
+- Lean: `CognitiveWarfare.GuardedQuery`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10557"></a>
+
+## DER-10557 · Query gap and correction-window ticks
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The values 5 and -1 differ by 6. That gap is above tolerance 5 and not above tolerance 6, and -1 is at most 5. The pair agrees on a shared false answer and differs when the second answer is true. With growth 2 and initial bound 1, margin 14 on horizon 100 has last tick 6, margin 13 has last tick 5, horizon 5 has last tick 5, and margin 1 has no tick. Zero growth on horizon 0 has last tick 0. The durations 2 and 1 sum to 3, and 2 and 4 sum to 6. Then 1 + 2 * 3 = 7 and 1 + 2 * 6 = 13, with 7 and 13 below 14, while 13 is not below 13. These are finite identities in CognitiveWarfare.GuardedQuery. The depth-2 query fixture stays at DER-152.
+
+- Lean: `CognitiveWarfare.GuardedQuery`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10558"></a>
+
+## DER-10558 · Planner receipt, latency clip, and partition fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Plan actions 0 then 1 from state 0 spend 1 + 2 = 3 and stop at state 2 under budget 3. Budget 2, an unsafe successor, a missed goal, an unsupported action, an unsafe start, and action 9 each refuse. Recorded spend 0 does not equal 3. Clip of tick 3 by lag 5 yields 0. Skipping an incomplete tick yields no tick. Ticks 5 and 6 with lag 5 yield 0 and 1. The scaled profile pieces 44 - 40 and -1 - -2 are 4 and 1, and 4 + 1 = 5, which is below 40 and below 45. The cross identity 2 * 5 * 2 = 1 * 5 * 4 records the half cost. A zero factor gives cost 0. Unit distance matches the weight by 2 * 1 * 5 = 2 * 5 * 1. The identity partition is 0, 0, 1, 1. Adding the swap yields 0, 1, 2, 3. The two-action split yields 0, 1, 2, 3. Reports 3, 4, 3 with no update yield 0, 1, 0. The empty carrier stays empty. Two classes need one bit and four classes need two bits, since 1 < 2 = 2^1 and 2 < 4 = 2^2. A row of length 0 is not length 1, and index 1 is not strictly below 1. Intervention costs 2 + 4 = 6. Bound 9 is below 10, 10 is not below 10, and -1 is negative. Old evaluation of the first coordinate ignores the second. The standalone second coordinate evaluates to that bit, and a compound that still contains it does not. Sampled old questions ignore the second coordinate. Absolute gaps accept (0, 0) at tolerance 0, reject (0, 3) at tolerance 2, and accept (0, 3) at tolerance 4. Two copies of 2^200 sum to 2^201, and 2^201 - 1 is below 2^201. The empty observation list keeps both Boolean tables (false, true) and (true, false). Observation (false, true) keeps only (true, false). Retained weights 3 and 1 sit at index 1 of the lists 1, 3 and 3, 1. Target 0 accepts 0 and rejects the empty target. Duplicate answers on one mark collide, and one answer does not. Two of four width-2 tables set the high bit. Three equal roots have one distinct value. Across the sixteen presence masks, the all-present test and the always-false test are accepted and the always-true test is rejected. Tolerance -1 is negative and the empty pair list has length 0. On all 64 report-question pairs of width 3, a completing table exists exactly when the pairs do not collide. These are finite identities in CognitiveWarfare.GuardedQuery. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.GuardedQuery`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8029"></a>
+
+## OWE-8029 · Process clock and the large searches stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The process CPU clock, named refusal enumerations, the 65536-row partition search, the 262440-row guarded replay beyond the product 262440, the optimal query search beyond the recorded ticks, and the intervention search that returns initial error 7 are not finite Bool or Int identities in CognitiveWarfare.GuardedQuery. They stay owed. Prefix numerals are DER-10556. Query numerals are DER-10557. Planner and latency numerals are DER-10558. The query budget stays at DER-152.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+<a id="der-10559"></a>
+
+## DER-10559 · Checked-archive append and recall numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Equal labels with equal values keep the ordered concatenation of length 5 on labels 0, 1, and 2. Conflicting values 1 and 2 on label 0 are rejected in either side and across the join. Recall of label 0 at value 1 succeeds, and recall of 0 at 2, of 1 at 1, of a missing label, and of the empty archive fails. Across lengths 0, 1, and 2 and each code below 4 to that length, the conflict scan agrees with pairwise compatibility and recall agrees with the specification. The band size is 1 + 4 + 16 = 21. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.ReportFibers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10560"></a>
+
+## DER-10560 · Shifted fibre midpoint and small fibre width
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+With base equal to the negation of 2^150, the values base plus 112 and base plus 143 differ by 31 and sum to 2 times base plus 255. On rows (0, 1), (0, 4), and (1, 8), the width is 3 and the twice-midpoints are 5 and 16. The empty row list has width 0 and no midpoint. A witness that pairs different labels fails the same-label test, and 4 minus 1 equals 3, which is not 4. Across counts 0 through 4 and each base-6 code, the fibre radius equals the same-label gap. The band size is 1 + 6 + 36 + 216 + 1296 = 1555. These are finite identities in CognitiveWarfare.ReportFibers. The unshifted width-31 midpoint stays at DER-219.
+
+- Lean: `CognitiveWarfare.ReportFibers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10561"></a>
+
+## DER-10561 · Joint stop, memory contract, and distinguishing words
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For each width and height from 1 through 6, the first width times height mixed-radix pairs do not stop, and the next pair repeats the first pair. The rectangle count is 6 * 6 = 36. The list with pairs (0, 0, false), (0, 0, false), (0, 0, true) stops as a repeat of the first pair, and a refusal reading of that list does not match the scan. A repeat whose first index is not strictly earlier fails. The empty list is clear. The pair that leaves the carrier 0, 1 is outside at the later tick. On the left carrier 0, the tied pair is a refusal, not a repeat. The reversed encode 0, 2, 1, 3 with reports false, false, true, true matches both the identity memory and the reversed memory. The first-bit encode 0, 0, 1, 1 with memory rows 0, 1 and 0, 1 mismatches at the second state. A short list fails the shape test, and the empty list passes. Across the 4^5 = 1024 two-state tables, the contract agrees with the four-step prefix. The later action separates states 0 and 1 on reports 0, 0, 0, 1, and the earlier action does not. The other update needs the word 1 then 0. Reports 0, 1 with no update separate on the empty word. Reports 0, 0 with the swap update stay unseparated. A row that leaves the state set is invalid, and a one-state row whose entry is 1 is invalid. Reports 0, 0, 1 with update 1, 2, 2 collide, and the empty domain does not. The search sizes 8 * 27 * 27 = 5832, 4^5 * 32 = 32768, 2^9 = 512, and 3^4 = 81 are recorded numerals. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.ReportFibers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10562"></a>
+
+## DER-10562 · Ranking, hold sync, and grounded order
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On the six states, the longest-path ranks are 0, 0, 1, 2, 3, 0. The pairs 0 to 1, 1 to 2, and 2 to 0 are present, and the opposite edges are absent. Trace 0, 1, 0 collides at the first and third positions, and position 100 is absent. For each count from 1 through 8 and each hold from 0 through 6, one fewer than count windows stay open and the next window refuses. The band size is 8 * 7 = 56. The window 2, 1, 2 with hold 2 refuses at the first attempt, with an increase and without stability. The windows 1 and then 2, 2 stay open. An empty window is invalid. Hold 0 on 1, 1 is invalid. Report 3 is unknown. Mixed steps with one budget and two free admissions stay open, the same steps with one free admission stop for a budget reason, a zero budget stops at the first step, and a large budget stays open. Across counts, budgets, and free counts below 6, the capped prefix stays open and the next step stops at the cap. The band size is 216. Across counts 1 through 8 and initial budgets 0 through 8, the charged prefix stays open and the next charged step is a joint refusal. The band size is 8 * 9 = 72. A charged step from budget 0 stops for a budget reason. Report 2 lies outside a local order of size 2. The grounded rows on reports 0, 1, 0 are irreflexive, the two rows for report 0 agree, and the relation is transitive on 0, 1, 2. Report 1 ranks above 0, and report 0 does not rank above 1. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.ReportFibers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8030"></a>
+
+## OWE-8030 · Large searches and named error lists stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Archive lengths 3 through 5, the five-tick scan of size 32768, the three-state word search of size 5832, the 512-mask shared graph, rank traces beyond the six-state fixture, overflow at the largest machine word, fibres other than the one shifted fixture, and named error enumerations are not finite Bool or Int identities in CognitiveWarfare.ReportFibers. They stay owed. Archive numerals are DER-10559. Fibre numerals are DER-10560. Stop, memory, and word numerals are DER-10561. Ranking numerals are DER-10562. The unshifted width-31 midpoint stays at DER-219. Report-only acceptance stays at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
 <a id="der-11000"></a>
 
 ## DER-11000 · Peel one form: a null set cut by k additive forms is reached by peeling k rows of a symmetric trilinear Bool form
