@@ -63,7 +63,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_evaluator_residual.rs",
-      "sha256_lf": "9fcc0abd9a3edf4f57c73ffbae120fd428e1422d329cb19457ab0d683940c45b"
+      "sha256_lf": "60ecbdeb7f3d57a5c73900cc98f286091c2fab8029b5c770249f9ed5436edd4d"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",

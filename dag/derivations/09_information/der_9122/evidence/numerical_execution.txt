@@ -1,7 +1,7 @@
-warn: could not canonicalize path C:\Users\a343o
-   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
 warning: function `gcd` is never used
-   --> src\spine\succession\quadratic_path_sum.rs:115:4
+   --> src/spine/succession/quadratic_path_sum.rs:115:4
     |
 115 | fn gcd(a: i128, b: i128) -> i128 {
     |    ^^^
@@ -9,13 +9,13 @@ warning: function `gcd` is never used
     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
 
 warning: `omega_codex_kernels` (lib) generated 1 warning
-    Finished `test` profile [unoptimized] target(s) in 30.68s
-     Running tests\spine\information.rs (code\rust\target\debug\deps\spine_information-a4aa3826588ac7a5.exe)
+    Finished `test` profile [unoptimized] target(s) in 0.05s
+     Running tests/spine/information.rs (code/rust/target/debug/deps/spine_information-c47ba99ddaa851da)
 
 running 3 tests
 test lggr_global_failure::tests::e18_actual_lean_comparison ... ok
 test lggr_global_failure::tests::e18_empty_exact_legacy_and_refusal_boundaries ... ok
 test lggr_global_failure::tests::e18_exhaustive_lists_and_witness_guards ... ok
 
-test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 275 filtered out; finished in 69.16s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 278 filtered out; finished in 65.79s
 

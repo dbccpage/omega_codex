@@ -1,0 +1,258 @@
+{
+  "schema": "omega_codex.lggr_e7_source_custody/1",
+  "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "bytes": 3314
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "bytes": 24773
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
+      "bytes": 3951
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
+      "bytes": 5729
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
+      "bytes": 1872
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
+      "bytes": 2746
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
+      "bytes": 2488
+    }
+  ],
+  "earlier_omega_root": {
+    "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "unchanged": true
+  },
+  "reused_source_blocks": [
+    {
+      "id": "pointwise_source_proof",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "text_lf": "theorem pointwise_egd_iff_ngd_or_pgd (t : EvalTriple) :\n    isEGDTriple t = true ↔ isNGDTriple t = true ∨ isPGDTriple t = true := by\n  rcases t with ⟨e1, e2, eg⟩\n  cases e1 <;> cases e2 <;> cases eg <;> decide",
+      "sha256_lf": "2eed53232b22c8a93175ad7e7d8fdeeb722239dba9e4d622d49f773ebb2e3dc9"
+    },
+    {
+      "id": "source_subtraction_proof",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "text_lf": "theorem egd_count_eq_length_minus_zdr_count (samples : List EvalTriple) :\n    egdCount samples = samples.length - classCount isZDRTriple samples := by\n  have h := egd_zdr_count_partition samples\n  omega",
+      "sha256_lf": "74ac23839661a89cbc26e1537940e32f9e613c3155e08e385a4289d935d86077"
+    },
+    {
+      "id": "complete_source_e7_root",
+      "source_destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "text_lf": "theorem E7_egd_decomposition (samples : List EvalTriple) :\n    egdCount samples = classCount isNGDTriple samples + classCount isPGDTriple samples ∧\n    egdCount samples + classCount isZDRTriple samples = samples.length :=\n  ⟨egd_count_eq_ngd_plus_pgd samples, egd_zdr_count_partition samples⟩",
+      "sha256_lf": "34fe20ffbc64feb8c152ad14928f64d9238b7c16a0a1912d2d4d78c6504da61a"
+    }
+  ],
+  "adapted_source_declarations": [
+    {
+      "name": "egd_count_eq_ngd_plus_pgd",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "statement_lf": "theorem egd_count_eq_ngd_plus_pgd (samples : List EvalTriple) :\n    egdCount samples =\n      classCount isNGDTriple samples + classCount isPGDTriple samples",
+      "original_text_lf": "theorem egd_count_eq_ngd_plus_pgd (samples : List EvalTriple) :\n    egdCount samples =\n      classCount isNGDTriple samples + classCount isPGDTriple samples := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons x xs ih =>\n      have ih' : classCount isEGDTriple xs =\n          classCount isNGDTriple xs + classCount isPGDTriple xs := by\n        simpa [egdCount] using ih\n      rcases x with ⟨e1, e2, eg⟩\n      cases e1 <;> cases e2 <;> cases eg <;>\n        simp [\n          egdCount,\n          classCount,\n          isEGDTriple,\n          isNGDTriple,\n          isPGDTriple,\n          isNGD,\n          isPGD,\n          deltaEval,\n          localProduct,\n          b2i,\n          Nat.add_assoc,\n          Nat.add_left_comm\n        ]\n      all_goals omega",
+      "original_sha256_lf": "1d3d3000e51f30c8b81b50e385af398f0faf0f767addb0a433e46866092ff325",
+      "original_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "replacement_text_lf": "theorem egd_count_eq_ngd_plus_pgd (samples : List EvalTriple) :\n    egdCount samples =\n      classCount isNGDTriple samples + classCount isPGDTriple samples :=\n  (WitnessedDifference.LggrIDecomposition.source_decomposition_from_omega samples).1",
+      "replacement_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": "Preserve the original source induction and unchanged statement. The active proof term uses current Omega count identities through the exact E1/E6 source adapters to avoid Classical.choice.",
+      "audit_replay": {
+        "source": "dag/derivations/09_information/der_9111/evidence/LegacyProofAudit.lean",
+        "log": "dag/derivations/09_information/der_9111/evidence/legacy_proof_audit.txt",
+        "command": "lake env lean dag/derivations/09_information/der_9111/evidence/LegacyProofAudit.lean",
+        "exit_code": 0,
+        "scope": "Full historical source leaf replay; outside active theorem registry."
+      }
+    },
+    {
+      "name": "egd_zdr_count_partition",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "statement_lf": "theorem egd_zdr_count_partition (samples : List EvalTriple) :\n    egdCount samples + classCount isZDRTriple samples = samples.length",
+      "original_text_lf": "theorem egd_zdr_count_partition (samples : List EvalTriple) :\n    egdCount samples + classCount isZDRTriple samples = samples.length := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons x xs ih =>\n      have ih' :\n          classCount isEGDTriple xs + classCount isZDRTriple xs = xs.length := by\n        simpa [egdCount] using ih\n      rcases x with ⟨e1, e2, eg⟩\n      cases e1 <;> cases e2 <;> cases eg <;>\n        simp [\n          egdCount,\n          classCount,\n          isEGDTriple,\n          isNGDTriple,\n          isPGDTriple,\n          isZDRTriple,\n          isNGD,\n          isPGD,\n          isZDR,\n          deltaEval,\n          localProduct,\n          b2i,\n          Nat.add_assoc,\n          Nat.add_left_comm\n        ]\n      all_goals omega",
+      "original_sha256_lf": "feeca6da0b2dfedd0655d45d4234c2e8b5eb3b2ff2c11090103b8950121d365a",
+      "original_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "replacement_text_lf": "theorem egd_zdr_count_partition (samples : List EvalTriple) :\n    egdCount samples + classCount isZDRTriple samples = samples.length :=\n  (WitnessedDifference.LggrIDecomposition.source_decomposition_from_omega samples).2",
+      "replacement_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "reason": "Preserve the original source induction and unchanged statement. The active proof term uses current Omega count identities through the exact E1/E6 source adapters to avoid Classical.choice.",
+      "audit_replay": {
+        "source": "dag/derivations/09_information/der_9111/evidence/LegacyProofAudit.lean",
+        "log": "dag/derivations/09_information/der_9111/evidence/legacy_proof_audit.txt",
+        "command": "lake env lean dag/derivations/09_information/der_9111/evidence/LegacyProofAudit.lean",
+        "exit_code": 0,
+        "scope": "Full historical source leaf replay; outside active theorem registry."
+      }
+    }
+  ],
+  "omega_proof_reuse": [
+    "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd",
+    "WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length",
+    "WitnessedDifference.EvaluatorGluingDefect.egd_eq_length_sub_zdr",
+    "WitnessedDifference.LggrIZeroGate.source_egd_count",
+    "WitnessedDifference.LggrIMetricDefinitions.source_class_count",
+    "WitnessedDifference.LggrIMetricDefinitions.source_ngd",
+    "WitnessedDifference.LggrIMetricDefinitions.source_pgd",
+    "WitnessedDifference.LggrIMetricDefinitions.source_zdr"
+  ],
+  "remote_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+    }
+  ],
+  "bridge_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/144"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "sha256_lf": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/144"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+      "sha256_lf": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+      "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/144"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "sha256_lf": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+      "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/144"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "sha256_lf": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
+      "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/144"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "sha256_lf": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+      "remote_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/144"
+    }
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "sha256_lf": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_decomposition.rs",
+      "sha256_lf": "af0b2959cfd55a65b14ab6ee0ac6171dbf40588c5066a5262290f4adadfbf94c"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
+      "sha256_lf": "be6e5b03b632b69373fda10e955164446116e98c5015b99a3555c2d267f83389"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9111/evidence/E7Oracle.lean",
+      "sha256_lf": "0fdb19ef266e90ad670480c091493b038075df0b6d06ecfbb7c785dfb4f05583"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9111/evidence/theorem_types.txt",
+      "sha256_lf": "a2eb24faa1de000f8bed96ab7c34b394b89b7919c147e20a13faaa17a366c10a"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9111/evidence/LegacyProofAudit.lean",
+      "sha256_lf": "5872be0186f4ecd75e7b35833d8d8bd2bf22c495179e4d650f832a312a53a276"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9111/evidence/legacy_proof_audit.txt",
+      "sha256_lf": "6693edb8c2d88fb05b41039272899ce8eada21cb743b6d3c65a3cdf46cdfc682"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "scope": "Both exact E7 additive identities for every finite list of Boolean evaluation triples, including empty lists and repeated occurrences. All four original leaf proofs are preserved and replayed for historical dependency audit. Two active proof terms are replaced without changing their statements; two source proof terms and the complete root delegation are retained. Current Omega count/partition/subtraction proofs and exact source adapters derive the full claim. Numerical checks cover lengths zero through five separately from the arbitrary-list theorem. Count identities alone do not identify a trace. No empirical evaluator adequacy, nonbinary generalization or publication-migration closure.",
+  "archived_source_audit": {
+    "full_leaf_text_lf": "theorem pointwise_egd_iff_ngd_or_pgd (t : EvalTriple) :\n    isEGDTriple t = true ↔ isNGDTriple t = true ∨ isPGDTriple t = true := by\n  rcases t with ⟨e1, e2, eg⟩\n  cases e1 <;> cases e2 <;> cases eg <;> decide\n\ntheorem egd_count_eq_ngd_plus_pgd (samples : List EvalTriple) :\n    egdCount samples =\n      classCount isNGDTriple samples + classCount isPGDTriple samples := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons x xs ih =>\n      have ih' : classCount isEGDTriple xs =\n          classCount isNGDTriple xs + classCount isPGDTriple xs := by\n        simpa [egdCount] using ih\n      rcases x with ⟨e1, e2, eg⟩\n      cases e1 <;> cases e2 <;> cases eg <;>\n        simp [\n          egdCount,\n          classCount,\n          isEGDTriple,\n          isNGDTriple,\n          isPGDTriple,\n          isNGD,\n          isPGD,\n          deltaEval,\n          localProduct,\n          b2i,\n          Nat.add_assoc,\n          Nat.add_left_comm\n        ]\n      all_goals omega\n\ntheorem egd_zdr_count_partition (samples : List EvalTriple) :\n    egdCount samples + classCount isZDRTriple samples = samples.length := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons x xs ih =>\n      have ih' :\n          classCount isEGDTriple xs + classCount isZDRTriple xs = xs.length := by\n        simpa [egdCount] using ih\n      rcases x with ⟨e1, e2, eg⟩\n      cases e1 <;> cases e2 <;> cases eg <;>\n        simp [\n          egdCount,\n          classCount,\n          isEGDTriple,\n          isNGDTriple,\n          isPGDTriple,\n          isZDRTriple,\n          isNGD,\n          isPGD,\n          isZDR,\n          deltaEval,\n          localProduct,\n          b2i,\n          Nat.add_assoc,\n          Nat.add_left_comm\n        ]\n      all_goals omega\n\ntheorem egd_count_eq_length_minus_zdr_count (samples : List EvalTriple) :\n    egdCount samples = samples.length - classCount isZDRTriple samples := by\n  have h := egd_zdr_count_partition samples\n  omega",
+    "full_leaf_sha256_lf": "d3b5019c45ec6e82e0f85b2ab96c0f78f655f2be680c991e8fa44723de32a941",
+    "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+    "replay_source": "dag/derivations/09_information/der_9111/evidence/LegacyProofAudit.lean",
+    "log": "dag/derivations/09_information/der_9111/evidence/legacy_proof_audit.txt",
+    "theorems": 4,
+    "axiom_free": 1,
+    "other_three_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "comparison_fixture": {
+    "path": "dag/derivations/09_information/der_9110/evidence/comparison.tsv",
+    "sha256_raw": "1f3357760b6a4502c469b5d04151892a1093524a72648e8110d2ed162e4ae2f9",
+    "git_blob_sha": "0fe2ea52c47d574be9405830ddaf86097624d16a",
+    "parent_commit": "34548d1240cf423b2f55c46d8d5bf4655145e087",
+    "rows": 37449,
+    "min_length": 0,
+    "max_length": 5,
+    "producer": "code/rust/src/spine/information/lggr_zero_gate.rs",
+    "scope": "Reused bytes; fresh Rust regeneration and E7 Lean execution verify all fields and additive identities."
+  }
+}

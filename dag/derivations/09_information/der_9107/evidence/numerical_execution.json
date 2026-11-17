@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_e3_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e3_ -- --include-ignored",
   "exit_code": 0,
   "tests_passed": 4,
@@ -28,8 +28,8 @@
     "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
     "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
-    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c"
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b"
   },
-  "log_sha256": "6cecf0c41399f34d263b44b9135e87f749a9bf7b95d493400feb96ae732d2ceb",
+  "log_sha256": "80da50bd691f48ee6d169956a9ea7e86bfadf1c2df102550fd6a07f77f3203dd",
   "scope": "Actual Lean source/Omega counters and sums agree with fresh Rust for all ordered list pairs through length two. Every witness condition and both actual registered fixtures are checked; seven corrupted tables are rejected."
 }

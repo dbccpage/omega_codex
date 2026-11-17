@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_e6_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e6_ -- --include-ignored",
   "exit_code": 0,
   "tests_passed": 4,
@@ -38,10 +38,10 @@
     "dag/derivations/09_information/der_9110/evidence/legacy_proof_audit.txt": "264969349af4aa3314943ee1be0f458d139bb0438478960812a82265ae63dbc1",
     "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
     "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
   },
-  "log_sha256": "cec0e5bf1a63c4a0cc8e87f90710891e3ed760a6da2625b0caf7edea447be6f4",
+  "log_sha256": "2cfdf99d50a2d30d3d2b2bd908bd5794514f2a1872cd819e83707be89c691419",
   "scope": "Actual source/Omega list counts, universal Boolean values, three classes, signed sums and occurrence flags on every ordered list of lengths zero through five. The arbitrary-list iff is proved separately in Lean; no empirical or publication migration closure."
 }

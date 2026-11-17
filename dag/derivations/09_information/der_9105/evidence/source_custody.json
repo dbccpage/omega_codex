@@ -113,7 +113,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
-      "sha256_lf": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872"
+      "sha256_lf": "946177a45005f389d6528dad7ed71f8c9e6019ca2e84c453b7745a98db68444d"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
