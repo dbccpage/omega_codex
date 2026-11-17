@@ -4,9 +4,13 @@
 Kernel `K(x,y) = z^(c(y-x))` on `Z/N`, `z` of exact order `M`, `c : Z/N -> Z/M`,
 normalised `c 0 = 0` (a global phase removed).
 Mass keeping `K K^dagger = N I` is: for every shift `d != 0`, the sum
-`sum_x z^(c(x+d) - c(x))` is zero. With `z` of exact order `M` a sum
-`sum_j n_j z^j` (integer counts) is zero iff the count polynomial is divisible by the
-cyclotomic polynomial `Phi_M`. Everything below is integer polynomial arithmetic.
+`sum_x z^(c(x+d) - c(x))` is zero. Read this in the characteristic-zero cyclotomic
+ring `Z[zeta_M]`, with `z = zeta_M` and conjugation `z* = z^(-1)`. An integer-count
+sum `sum_j n_j z^j` is zero iff its count polynomial is divisible by `Phi_M`, the
+minimal polynomial of `z`. Exact order alone in an arbitrary ring does not give
+this converse (see the finite-field counterexample in `place_cost_p5.rs`).
+Everything below is integer polynomial arithmetic; the cyclotomic interpretation
+is stated here and is not formalised by these finite computation theorems.
 Self-composition: `K K = lam K'` with `K'` again a shift-invariant phase kernel,
 i.e. `S(0) != 0` and each `S(d) = z^j S(0)` for some `j`, where
 `S(d) = sum_k z^(c k + c (d-k))`.

@@ -104,12 +104,12 @@ step that keeps mass exactly is U = K/G(a), see (3). Over all p^p functions c:
 
 So at p = 3, 5, 7, translation invariance plus mass keeping **forces** the step cost
 to be quadratic in the step. The linear part b is a momentum offset and e a global
-phase. For every prime p this matches a known theorem on planar functions over prime
+phase. For every odd prime p this matches a known theorem on planar functions over prime
 fields (Gluck 1990, Discrete Math. 80, 97–100; Rónyai and Szőnyi 1989; Hiramine 1989).
 We cite it as an imported theorem and do not check it beyond p = 7. A precise
 reference is Theorem 2.2 of Minami and Nakagawa, [On planar functions of elementary
 abelian p-group type](https://www.math.sci.hokudai.ac.jp/hmj/page/37-3/pdf/730.pdf)
-(2008), which states the prime-degree result and credits those authors.
+(2008), which states the result for odd prime degree and credits those authors.
 
 Then completing the square gives the plane-wave law. For c(d) = a d² + b d + e and
 G(a) = Σ_d z^(a d²): K e_k = G(a) · z^(e − (k + b)²/(4a)) · e_k, or in components

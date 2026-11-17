@@ -1,5 +1,9 @@
 # PR #293 review, repairs and next operations
 
+Latest follow-up: see [the native review below](#follow-up-review-on-07d84582)
+and [its source-bound replay record](review_293_replay.json). Earlier review and
+execution reports are retained below as historical records.
+
 Reviewed 2026-11-17 at source head
 `0a98352d66164355ae9e0cc452eff329d8f8ac90`, on
 `claude/project-thread-227rib`, against main
@@ -336,4 +340,63 @@ rustc 1.97.0, every standalone file in `dag/derivations/10_quantum_intake/phase_
 Repository checks selected by `select_checks --base origin/main` are recorded in the
 PR. Not run here: the PowerShell suites (`test_swarm3.ps1`, with and without
 `-IncludeProcessTests`); they need Windows PowerShell on the laptop. No paid model call.
+
+## Follow-up review on 07d84582
+
+Reviewed 2026-11-17 at `07d8458292baa7c8a82b5e2cd1993e61386bce59`.
+This follow-up checks the contract/family split and replays the standalone evidence.
+The new [replay record](review_293_replay.json) contains source hashes, native results,
+and all 81 theorem axiom reports. It is a record of this review, with no authority
+to promote a DAG result.
+
+### Confirmed defects repaired
+
+| Priority | Finding | Repair |
+|---|---|---|
+| High | The hash helper `H` collides with PowerShell's built-in `h` alias for `Get-History`. The untouched suite fails at its first hash call; normal execution uses the same helper before saving the initial run receipt. | Rename the helper and its calls to `Get-TextSha256`. Keep the built-in alias intact and verify the SHA-256 known vector. |
+| Medium | `Record` accepts a one-element array around the record, coerces numeric/object scope and numeric narrowing into strings, and accepts a scalar theorem-name field. | Require one JSON object, exact verdict/version vocabulary, string scope/narrowing, and an array of string theorem names. Add malformed-record controls and valid v2/empty-array controls. |
+| Medium | A failure inside `Start-Job` occurs before a job is added to the cleanup list, leaving the completed run's call status at `dispatched`. | Persist `dispatch_failed`, retain the charged launch and unknown usage, and stop as `INFRASTRUCTURE_ERROR`. |
+| Scope | The imported planar-function classification was described as covering every prime, although the cited Theorem 2.2 specifies odd primes. | State odd primes in the note and family prompt. |
+| Scope | The root-order header treated exact root order as sufficient for the integer-count divisibility criterion. | State the characteristic-zero cyclotomic carrier and minimal-polynomial term explicitly, retaining the finite-field exception and the interpretation boundary. |
+
+No new false finite identity or census was found. The denominator theorem remains a
+statement about WD/Orth arithmetic; the general cycle results remain divisibility
+and eigenvector theorems with their stated matrix bridges. The p=5 completeness
+result remains an exact Rust census, with its Lean completeness proof open.
+
+### Fresh native results
+
+| Check | Result |
+|---|---|
+| `HbarTurnQuantum.lean` on pinned Lean 4.33.0 | Pass; 9 theorem axiom reports |
+| `PlaceCostP5.lean` on pinned Lean 4.33.0 | Pass; 12 theorem axiom reports |
+| `QuadraticCycle.lean` on pinned Lean 4.33.0 | Pass; 22 theorem axiom reports |
+| `QuadraticMassKeeping.lean` on pinned Lean 4.33.0 | Pass; 31 theorem axiom reports |
+| `RootOrderForced.lean` on pinned Lean 4.33.0 | Pass; 7 theorem axiom reports |
+| Five Rust programs on rustc 1.100.0 | 5 + 12 + 5 + 8 + 6 = 36 tests passed |
+| PowerShell 7.4.22/Linux, default offline suite | 97 assertions passed |
+| PowerShell 7.4.22/Linux, `-IncludeProcessTests` | 126 assertions passed |
+
+All 81 pinned Lean axiom sets are subsets of `{propext, Quot.sound}`. The audit
+appended explicit `#print axioms` commands for every theorem to scratch copies;
+the committed mathematical definitions and theorem bodies were unchanged. An
+initial compatibility run on Lean 4.35.0 compiled all five files but introduced
+`Classical.choice` dependencies in the cycle and root-order computations. The
+4.33.0 replay has none. Keep compiler identity bound to any axiom-policy claim.
+
+The extended PowerShell suite runs the actual controller in temporary copies with
+mocked API jobs. It checks an eight-call two-round completion and token accounting,
+budget preflight, failed job dispatch, and an incomplete final reviewer. In the
+last case the new integration stays pending, the final field retains the previous
+reviewed bytes, and the incomplete reply never enters the cache. Native child
+exit-code and timeout controls also pass. No live API calls or real credential
+reads occurred; the four controller fixtures each use an explicit fake key.
+
+The two changed derivation-file inventory rows were rebound to their current bytes;
+all other inventory rows and historical receipts are preserved. This was a scoped
+source snapshot: full-workspace Cargo/Lake builds, DAG/Atlas gates and the complete
+repository file-inventory gate were not rerun. The prior reports above retain their
+own revision scopes. Windows PowerShell 5.1 and live provider calls remain untested
+by this follow-up. The standalone files are still outside ordinary Cargo/Lake
+discovery, so successful local replay is not DAG registration.
 

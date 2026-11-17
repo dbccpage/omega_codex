@@ -20,7 +20,7 @@ param(
 )
 $ErrorActionPreference = "Stop"
 $utf8 = New-Object Text.UTF8Encoding $false
-function H($s) {
+function Get-TextSha256($s) {
   $sha = [Security.Cryptography.SHA256]::Create()
   try { return [BitConverter]::ToString($sha.ComputeHash($utf8.GetBytes([string]$s))).Replace("-", "").ToLowerInvariant() }
   finally { $sha.Dispose() }
@@ -49,11 +49,20 @@ function Record($txt) {
   $block = Block $txt "json"
   if (-not $block) { return $null }
   try {
+    # ConvertFrom-Json unwraps a one-element root array in Windows PowerShell.
+    # The record must be one object with typed fields, not a coerced container.
+    if (-not $block.TrimStart().StartsWith("{")) { return $null }
     $record = $block | ConvertFrom-Json
-    if ($record.verdict -notin @("ESTABLISHED", "REFUTED", "UNKNOWN")) { return $null }
-    if ($record.claim_version -notin @("v1", "v2")) { return $null }
-    if (-not ([string]$record.scope).Trim()) { return $null }
+    if ($record -isnot [pscustomobject]) { return $null }
+    if ($record.verdict -isnot [string] -or $record.verdict -cnotin @("ESTABLISHED", "REFUTED", "UNKNOWN")) { return $null }
+    if ($record.claim_version -isnot [string] -or $record.claim_version -cnotin @("v1", "v2")) { return $null }
+    if ($record.scope -isnot [string] -or -not $record.scope.Trim()) { return $null }
+    if ($null -ne $record.narrowing -and $record.narrowing -isnot [string]) { return $null }
     if ($record.claim_version -eq "v2" -and -not ([string]$record.narrowing).Trim()) { return $null }
+    if ($record.lean_theorems -isnot [System.Array]) { return $null }
+    foreach ($name in $record.lean_theorems) {
+      if ($name -isnot [string] -or -not $name.Trim()) { return $null }
+    }
     return $record
   } catch { return $null }
 }
@@ -81,7 +90,7 @@ function Read-CacheEnvelope($envelope, $requestSha) {
   if ($envelope.schema -ne "omega.swarm3.cache.v2" -or $envelope.request_sha -ne $requestSha) {
     throw "INVALID_CACHE (request binding)"
   }
-  if ($envelope.response_sha -ne (H $envelope.response_json)) { throw "INVALID_CACHE (response digest)" }
+  if ($envelope.response_sha -ne (Get-TextSha256 $envelope.response_json)) { throw "INVALID_CACHE (response digest)" }
   return Read-CompletedResponse $envelope.response_json
 }
 
@@ -196,14 +205,14 @@ function Test-LeanAudit($result, $names) {
 
 function Evidence($txt, $name) {
   $null = Get-SecondsLeft $deadline
-  $e = [ordered]@{ candidate_sha = (H $txt); claim_sha = (H $task); claim_correspondence = "UNVERIFIED"
+  $e = [ordered]@{ candidate_sha = (Get-TextSha256 $txt); claim_sha = (Get-TextSha256 $task); claim_correspondence = "UNVERIFIED"
     rust = "absent"; rust_tests = 0; lean = "absent"; lean_axioms_ok = $false; selected_lean_declarations = @(); processes = @(); log = "" }
   try {
   $rustBlocks = @(Blocks $txt "rust")
   if ($rustBlocks.Count -gt 1) { $e.rust = "ambiguous_blocks" }
   if ($rustBlocks.Count -eq 1) {
     $rs = $rustBlocks[0]; $sourcePath = Join-Path $run "r$name.rs"; $binaryPath = Join-Path $run "r$name.exe"
-    W $sourcePath $rs; $e.rust_sha = H $rs
+    W $sourcePath $rs; $e.rust_sha = Get-TextSha256 $rs
     if (Test-Path $binaryPath) { Remove-Item $binaryPath -Force } # Never run a stale binary.
     $rustc = Get-Command rustc -CommandType Application -ErrorAction SilentlyContinue
     if (-not $ExecuteCandidates) { $e.rust = "not_run_execution_disabled" }
@@ -226,13 +235,13 @@ function Evidence($txt, $name) {
   $leanBlocks = @(Blocks $txt "lean")
   if ($leanBlocks.Count -gt 1) { $e.lean = "ambiguous_blocks" }
   if ($leanBlocks.Count -eq 1) {
-    $ln = $leanBlocks[0]; W (Join-Path $run "L$name.lean") $ln; $e.lean_sha = H $ln
+    $ln = $leanBlocks[0]; W (Join-Path $run "L$name.lean") $ln; $e.lean_sha = Get-TextSha256 $ln
     $record = Record $txt
     try {
       $names = @($record.lean_theorems | Where-Object { $_ })
       $audit = Get-LeanAuditSource $ln $names
       $e.selected_lean_declarations = $names
-      $auditPath = Join-Path $run "L$name.audit.lean"; W $auditPath $audit; $e.lean_audit_sha = H $audit
+      $auditPath = Join-Path $run "L$name.audit.lean"; W $auditPath $audit; $e.lean_audit_sha = Get-TextSha256 $audit
       $lean = Get-Command lean -CommandType Application -ErrorAction SilentlyContinue
       if (-not $ExecuteCandidates) { $e.lean = "not_run_execution_disabled" }
       elseif (-not $lean) { $e.lean = "not_run" }
@@ -323,9 +332,9 @@ $runId = (Get-Date -Format "yyyyMMdd-HHmmss") + "-" + [IO.Path]::GetFileNameWith
 $run = [IO.Path]::GetFullPath((Join-Path $Out $runId))
 $cacheDirectory = Join-Path $PSScriptRoot "cache"
 $null = New-Item -ItemType Directory -Force -Path $run, $cacheDirectory
-$R = [ordered]@{ run_id = $runId; schema = "omega.swarm3.run.v2"; claim_v1_sha = (H $task); system_sha = (H $system)
-  contract_sha = (H $contract); family = $family; family_sha = (H $familyText)
-  harness_sha = (H ([IO.File]::ReadAllText($PSCommandPath, $utf8))); expected_lean_version = $expectedLeanVersion
+$R = [ordered]@{ run_id = $runId; schema = "omega.swarm3.run.v2"; claim_v1_sha = (Get-TextSha256 $task); system_sha = (Get-TextSha256 $system)
+  contract_sha = (Get-TextSha256 $contract); family = $family; family_sha = (Get-TextSha256 $familyText)
+  harness_sha = (Get-TextSha256 ([IO.File]::ReadAllText($PSCommandPath, $utf8))); expected_lean_version = $expectedLeanVersion
   models = @{ sol = $Sol; astra = $Astra; effort = $Effort; falsifier_effort = $FalsifierEffort }
   execute_candidates = [bool]$ExecuteCandidates; isolation = "NOT_PROVIDED_BY_THIS_HARNESS"
   started_utc = $started.ToString("o"); max_launches = $MaxLaunches; requested_rounds = $Rounds; minutes = $Minutes
@@ -342,7 +351,7 @@ function AskMany($items, [int]$ReserveLaunches = 0) {
   foreach ($item in $items) {
     $body = [ordered]@{ model = $item.model; instructions = $system; input = $item.text; reasoning = [ordered]@{ effort = $item.effort }
       max_output_tokens = $MaxOutputTokens; prompt_cache_key = "omega-swarm3-$family" } | ConvertTo-Json -Depth 8 -Compress
-    $requestSha = H $body; $cachePath = Join-Path $cacheDirectory "$requestSha.json"
+    $requestSha = Get-TextSha256 $body; $cachePath = Join-Path $cacheDirectory "$requestSha.json"
     W (Join-Path $run "$($item.tag).request.json") $body
     $cached = $null
     if (Test-Path $cachePath) {
@@ -361,8 +370,10 @@ function AskMany($items, [int]$ReserveLaunches = 0) {
     foreach ($request in $pending) {
       $left = Get-SecondsLeft $deadline
       $R.launches++ # Charge and persist before dispatch, including failed calls.
-      $R.calls += [ordered]@{ tag = $request.item.tag; request_sha = $request.request_sha; cache_hit = $false; status = "dispatched"; usage_status = "unknown" }
+      $call = [ordered]@{ tag = $request.item.tag; request_sha = $request.request_sha; cache_hit = $false; status = "dispatched"; usage_status = "unknown" }
+      $R.calls += $call
       Save-Run
+      try {
       $job = Start-Job -ArgumentList @($utf8.GetBytes($request.body), $key, $left) -ScriptBlock {
         param($bytes, $apiKey, $timeout)
         [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -375,6 +386,12 @@ function AskMany($items, [int]$ReserveLaunches = 0) {
           # Do not save response bodies or error strings that could echo authorization data.
           return @{ ok = $false; error_type = $_.Exception.GetType().FullName }
         }
+      }
+      } catch {
+        # No job exists for the cleanup loop when Start-Job itself fails.
+        $call.status = "dispatch_failed"
+        Save-Run
+        throw "INFRASTRUCTURE_ERROR ($($request.item.tag) job dispatch failed)"
       }
       $jobs += @{ job = $job; request = $request }
     }
@@ -392,7 +409,7 @@ function AskMany($items, [int]$ReserveLaunches = 0) {
       if ($received.Count -ne 1 -or -not $received[0].ok) { $call.status = "request_failed"; throw "INFRASTRUCTURE_ERROR ($tag request failed)" }
       $raw = [string]$received[0].json
       W (Join-Path $run "$tag.response.json") $raw
-      $call.response_sha = H $raw
+      $call.response_sha = Get-TextSha256 $raw
       # Usage can be reported for an incomplete/failed paid response too.
       try {
         $payload = $raw | ConvertFrom-Json
@@ -407,7 +424,7 @@ function AskMany($items, [int]$ReserveLaunches = 0) {
       } catch { $call.usage_status = "unknown" }
       try { $parsed = Read-CompletedResponse $raw } catch { $call.status = "response_rejected"; throw }
       $call.status = "completed"; $call.model = $parsed.response.model
-      $envelope = [ordered]@{ schema = "omega.swarm3.cache.v2"; request_sha = $request.request_sha; response_sha = (H $raw); response_json = $raw }
+      $envelope = [ordered]@{ schema = "omega.swarm3.cache.v2"; request_sha = $request.request_sha; response_sha = (Get-TextSha256 $raw); response_json = $raw }
       $temporary = $request.cache + "." + [guid]::NewGuid().ToString("N") + ".tmp"
       W $temporary ($envelope | ConvertTo-Json -Depth 6)
       Move-Item $temporary $request.cache -Force
@@ -431,7 +448,7 @@ function AskMany($items, [int]$ReserveLaunches = 0) {
           if ($unprocessed.Count -eq 1 -and $unprocessed[0].ok) {
             $raw = [string]$unprocessed[0].json
             W (Join-Path $run "$tag.response.json") $raw
-            $call.response_sha = H $raw; $call.status = "response_unprocessed"
+            $call.response_sha = Get-TextSha256 $raw; $call.status = "response_unprocessed"
           } else { $call.status = "request_failed" }
         } catch { $call.status = "response_unavailable" }
       }
@@ -471,7 +488,7 @@ function Review-Candidates($candidates, $names, $label) {
     $file = "r$label-F$($names[$j]).md"; W (Join-Path $run $file) $findings[$j]
     $rows += [ordered]@{ name = $names[$j]; candidate_sha = $evidence[$j].candidate_sha; evidence = $evidence[$j]
       record = (Record $candidates[$j]); admitted = (Admit (Record $candidates[$j]) $evidence[$j])
-      falsifier_status = "completed_advisory"; falsifier_candidate_sha = $evidence[$j].candidate_sha; falsifier_sha = (H $findings[$j]); falsifier_file = $file; findings = $findings[$j] }
+      falsifier_status = "completed_advisory"; falsifier_candidate_sha = $evidence[$j].candidate_sha; falsifier_sha = (Get-TextSha256 $findings[$j]); falsifier_file = $file; findings = $findings[$j] }
   }
   $R.rounds += [ordered]@{ round = $label; candidates = $rows }
   $R.pending = @(); Save-Run
@@ -491,7 +508,7 @@ try {
   $names = @("A", "B")
   W (Join-Path $run "r1_P1_sol.md") $candidates[0]; W (Join-Path $run "r1_P2_astra.md") $candidates[1]
   for ($round = 1; $round -le $Rounds; $round++) {
-    $R.pending = @($candidates | ForEach-Object { @{ candidate_sha = (H $_); status = "awaiting_execution_and_falsifier" } }); Save-Run
+    $R.pending = @($candidates | ForEach-Object { @{ candidate_sha = (Get-TextSha256 $_); status = "awaiting_execution_and_falsifier" } }); Save-Run
     $lastReviewed = @(Review-Candidates $candidates $names ([string]$round))
     foreach ($row in $lastReviewed) { $seen[$row.candidate_sha] = $row }
     $packet = ""
@@ -506,7 +523,7 @@ try {
         "Do not claim prior checks cover your revised code.`n$recordInstruction`n`nCLAIM v1:`n$task$packet" }) -ReserveLaunches 1)
     $candidates = @($integrated[0]); $names = @("X$round")
     W (Join-Path $run "r$round-X_astra.md") $candidates[0]
-    $digest = H $candidates[0]
+    $digest = Get-TextSha256 $candidates[0]
     $R.pending = @(@{ candidate_sha = $digest; status = "awaiting_execution_and_falsifier" }); Save-Run
     if ($seen.ContainsKey($digest)) { $lastReviewed = @($seen[$digest]); $R.pending = @(); $R.stop = "STALLED"; break }
   }

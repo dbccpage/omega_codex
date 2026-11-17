@@ -55,10 +55,17 @@ powershell -NoProfile -File .\test_swarm3.ps1 -IncludeProcessTests
 ```
 
 The second command additionally exercises harmless PowerShell child processes,
-including nonzero exit and timeout controls. The suite also checks the family split:
+including nonzero exit and timeout controls. It runs the actual controller in
+temporary copies with mocked API jobs: two-round completion, launch-budget
+exhaustion, job startup failure, and an incomplete final falsifier. The fixtures
+use a fake key and make no network requests. The suite also checks the family split:
 the `FAMILY:` line parser, that every problem names an existing family file, and
-that `contract.md` carries no family text. These tests were source-reviewed but not
-executed: PowerShell is unavailable in the cloud review environment.
+that `contract.md` carries no family text.
+
+Native replay on PowerShell 7.4.22/Linux passed 97 assertions in the default suite
+and 126 with `-IncludeProcessTests`. On that host use `pwsh` in place of
+`powershell`. Windows PowerShell 5.1 still needs its own replay. The source hashes,
+baseline failure, commands, and results are in [review_293_replay.json](review_293_replay.json).
 
 ## A normal run
 
@@ -93,7 +100,10 @@ launch/time/output-token budget, not a dollar budget or a full input-token cap.
 ## Evidence and verdicts
 
 `claim_v1.md` is frozen. A narrowed statement must identify itself as v2 and explain
-the change. The single JSON record names the exact selected Lean declarations to
+the change. The single JSON record must be an object, with exact verdict/version
+names, string scope and narrowing, and an array of string Lean declaration names.
+Arrays wrapping a record and values coerced into strings are rejected. The record
+names the exact selected Lean declarations to
 audit. The harness prints their types and axiom dependencies itself, accepting only
 `propext` and `Quot.sound`; the source profile is deliberately restricted to
 standalone core Lean. It does not claim to audit all declarations or the semantics
@@ -131,6 +141,8 @@ mean that the mathematical claim has been established.
 SHA-256 digests for the frozen claim, prompt, candidates,
 source files, requests, responses and evidence, plus process exit/status records,
 reported token use, unknown usage, pending candidates and the stop reason.
+A failed job startup has terminal status `dispatch_failed`; its launch remains
+charged and its usage remains unknown.
 Partial evidence is saved if the deadline interrupts a check.
 
 Only completed, nonempty Responses API replies enter the local cache. Envelopes

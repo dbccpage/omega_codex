@@ -15,7 +15,7 @@ BACKGROUND (retain the evidence scope of each statement):
   There "counts n_j with sum n_j z^j = 0 iff all n_j equal" holds for N prime (Phi_N is
   minimal); in a finite field it fails (F11, z = 3: 2z^3 + 3z^4 = 0).
 - Z/p, site-independent cost: mass keeping iff cost = a d^2 + b d + e, a != 0
-  (census p = 3,5,7; all primes = planar-function theorem: Gluck, Ronyai-Szonyi, Hiramine,
+  (census p = 3,5,7; all odd primes = planar-function theorem: Gluck, Ronyai-Szonyi, Hiramine,
   imported, not checked). The direction quadratic => mass keeping is in Lean for every
   odd prime.
 - Plane waves: for c = a d^2 + b d + e, K e_k = G(a) z^(e - (k+b)^2/(4a)) e_k with
