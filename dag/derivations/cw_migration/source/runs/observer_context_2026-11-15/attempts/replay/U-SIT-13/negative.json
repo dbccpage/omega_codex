@@ -1,0 +1,51 @@
+{
+  "role": "negative",
+  "mechanism": "every cell also carries the embodied role, so every nonconstant function is covered by embodied and none is exclusively enacted",
+  "expected_failure": "enacted_adds_no_information",
+  "cell_roles": {
+    "0": [
+      "enacted",
+      "embodied"
+    ],
+    "1": [
+      "embodied"
+    ],
+    "2": [
+      "embodied"
+    ]
+  },
+  "ledger": {
+    "claim": "function x0 is enacted",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

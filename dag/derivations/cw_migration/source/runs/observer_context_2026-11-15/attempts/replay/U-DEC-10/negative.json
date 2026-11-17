@@ -1,0 +1,27 @@
+{
+  "role": "negative",
+  "mechanism": "the block is silent: the log holds no blocked_correction record, so suppression goes undetected",
+  "voices": [
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5"
+  ],
+  "write_access": [
+    "v1",
+    "v2"
+  ],
+  "attempt": {
+    "corrector": "v2",
+    "correction": "claim X -> X2",
+    "blocked_by": "registrar"
+  },
+  "log_after": [
+    {
+      "id": "e1",
+      "kind": "assertion"
+    }
+  ],
+  "observed_class": "not_suppression"
+}

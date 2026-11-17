@@ -1,0 +1,49 @@
+{
+  "role": "negative",
+  "mechanism": "The audit marks the rounding step repairable although its inverse cannot reproduce 12.7.",
+  "original": {
+    "amount": 12.7,
+    "unit": "kg"
+  },
+  "chain": [
+    {
+      "op": "rename",
+      "from": "amount",
+      "to": "qty"
+    },
+    {
+      "op": "round",
+      "field": "qty"
+    }
+  ],
+  "claimed_repairable": [
+    true,
+    true
+  ],
+  "gap_step": null,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "compression_chain"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 8,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "compression_chain"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "role": "negative",
+  "mechanism": "report map separates the states, so Case B instances are recoverable and compression did not erase the distinction",
+  "report": {
+    "w1": "r",
+    "w2": "s"
+  },
+  "instances": [
+    {
+      "mechanism": "reasoning",
+      "case": "A",
+      "pre_world": "w1",
+      "post_world": "w1"
+    },
+    {
+      "mechanism": "learning",
+      "case": "B",
+      "pre_world": "w1",
+      "post_world": "w2"
+    },
+    {
+      "mechanism": "hope",
+      "case": "A",
+      "pre_world": "w2",
+      "post_world": "w2"
+    },
+    {
+      "mechanism": "prayer_rule_B",
+      "case": "B",
+      "pre_world": "w2",
+      "post_world": "w1"
+    }
+  ]
+}

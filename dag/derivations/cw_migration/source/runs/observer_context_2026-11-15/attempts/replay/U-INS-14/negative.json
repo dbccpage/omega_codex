@@ -1,0 +1,44 @@
+{
+  "role": "negative",
+  "mechanism": "comparison needs the pooled witness set W_union",
+  "comparison_inputs": [
+    "profile_1",
+    "profile_2",
+    "W_union"
+  ],
+  "expected_order": "incomparable",
+  "institutions": [
+    {
+      "W": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5"
+      ],
+      "errors": [
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "W": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "errors": [
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8"
+      ]
+    }
+  ]
+}

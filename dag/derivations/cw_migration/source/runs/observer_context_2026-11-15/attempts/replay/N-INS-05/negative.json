@@ -1,0 +1,19 @@
+{
+  "role": "negative",
+  "mechanism": "completeness computed over the pooled witness inventory of both institutions",
+  "completeness_rule": "pooled_inventory",
+  "I1": [
+    "a",
+    "b"
+  ],
+  "I2": [
+    "c",
+    "d"
+  ],
+  "values": {
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "d": 0
+  }
+}

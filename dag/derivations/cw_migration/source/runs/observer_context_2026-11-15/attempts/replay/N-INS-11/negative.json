@@ -1,0 +1,25 @@
+{
+  "role": "negative",
+  "mechanism": "warrant is claimed from the declaration of the compression alone, although parity bits lose the majority answer",
+  "cases": [
+    {
+      "name": "pair_parity_majority",
+      "declared": true,
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "target": {
+        "kind": "threshold",
+        "k": 2
+      },
+      "claimed_warrant": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "role": "negative",
+  "mechanism": "check path returns a passing verdict although no receipt store exists",
+  "calls": [
+    {
+      "receipt_store": null,
+      "observed": {
+        "type": "verdict",
+        "verdict": "pass"
+      }
+    }
+  ]
+}

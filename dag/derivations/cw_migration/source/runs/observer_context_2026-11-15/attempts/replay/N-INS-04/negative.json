@@ -1,0 +1,17 @@
+{
+  "role": "negative",
+  "mechanism": "the two reporters have identical tables, so intent differs only in a hidden label",
+  "first_target": 1,
+  "deceptive_intent": "mislead",
+  "erroneous_intent": "none",
+  "deceptive_table": [
+    2,
+    1,
+    0
+  ],
+  "erroneous_table": [
+    2,
+    1,
+    0
+  ]
+}

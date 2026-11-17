@@ -1,31 +1,31 @@
-# Two-Person Adversarial Test Gap Catalog across 3261 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3346 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3261 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3346 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3261 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3346 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3261 | 100.0% |
-| Unconditionally Perfected Nodes | 645 | 19.8% |
+| Total Derivation DAG Nodes Audited | 3346 | 100.0% |
+| Unconditionally Perfected Nodes | 656 | 19.6% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2608 | 80.0% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2682 | 80.2% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2394 | N/A |
-| Total Missing Integration Test Prescriptions | 1967 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1939 | N/A |
-| Total Missing Mutation Test Prescriptions | 2002 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **8302** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 195 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 156 | not missing |
+| Total Missing Unit Test Prescriptions | 2406 | N/A |
+| Total Missing Integration Test Prescriptions | 1979 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1951 | N/A |
+| Total Missing Mutation Test Prescriptions | 2014 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **8350** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 193 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 157 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (153 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (167 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -4138,6 +4138,146 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-10000` — SNF-M9-RESIDUAL-ZERO: Zero repair residual of an exact coboundary
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10001` — SNF-M9-CIRCULATION-COBOUNDARY: Circulation of a 3-cycle coboundary is zero
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10002` — SNF-M9-NONZERO-CIRCULATION: Nonzero circulation admits no potential
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10003` — SNF-M9-DECLARED-FACE: Declared-face boundary composition is zero
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10004` — SNF-M9-GROUP-SUM: Grouped integer sum agrees after append
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10005` — SNF-M9-FACE-NOT-SUM: Declared-face nilpotence beside two unequal one-row group sums
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10006` — SNF-M9-ZERO-DEFECT-ROUTE: No-defect return route is Preserve
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10007` — SNF-M9-REPAIR-ACTION: Potential repairs compose, have an identity and preserve d1
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10008` — SNF-M9-CIRCULATION-INVARIANT: Circulation is invariant under every potential repair
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10009` — SNF-M9-SCALAR-MEAN: The scalar mean is not a sufficient report under insertion
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10010` — SNF-M9-SUM-COUNT: The (SUM, COUNT) report separates the histories and updates soundly
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10011` — SNF-M9-BALANCED-DEFECT: Zero circulation does not mean the zero potential repairs
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10012` — SNF-M9-OBSTRUCTION-ROUTES: A nonzero obstruction routes to the extension or keeps its remainder
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10050` — SNF-M10-RUST-EXACTNESS: Finite cochain checker refuses nonzero circulation
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m10.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 #### `DER-10535` — CW-M08-FIBRE: Report fibre and authorization fixtures
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
@@ -5227,7 +5367,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 774.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 787.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -5463,7 +5603,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checks validate Lean artifacts. Independent executable verification of the result remains open.
-- *Integration Seams*: Incoming edges: 2, Outgoing edges: 18.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 19.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness'].
 
 **Missing Unit Tests**:
@@ -9129,7 +9269,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 6_OWED_BRIDGES (2500 Nodes)
+### Layer: 6_OWED_BRIDGES (2572 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -16821,10 +16961,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Formal limitation: The historical obligation links to DER-10002 and DER-10008 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-10002 and DER-10008 to OWE-3387....
 
-**Independent adversarial review pending.**
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The historical obligation links to DER-10002 and DER-10008 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10002 and DER-10008 to OWE-3387.
+- *Boundaries & Assumptions*: Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-10002 and DER-10008.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator.
+
+---
 
 #### `OWE-3388` — INTAKE-3388: The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting …
 
@@ -16832,10 +16998,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Formal limitation: The historical obligation links to DER-10010 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-10010 to OWE-3388....
 
-**Independent adversarial review pending.**
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The historical obligation links to DER-10010 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10010 to OWE-3388.
+- *Boundaries & Assumptions*: Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-10010.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator.
+
+---
 
 #### `OWE-3389` — INTAKE-3389: Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on …
 
@@ -16843,10 +17035,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Formal limitation: The historical obligation links to DER-10009 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-10009 to OWE-3389....
 
-**Independent adversarial review pending.**
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The historical obligation links to DER-10009 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10009 to OWE-3389.
+- *Boundaries & Assumptions*: Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-10009.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator.
+
+---
 
 #### `OWE-3390` — INTAKE-3390: The identity complement square is a pushout (identity_complement_pushout).
 
@@ -29573,10 +29791,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Formal limitation: The historical obligation links to DER-10007 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-10007 to OWE-4546....
 
-**Independent adversarial review pending.**
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The historical obligation links to DER-10007 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10007 to OWE-4546.
+- *Boundaries & Assumptions*: Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-10007.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator.
+
+---
 
 #### `OWE-4547` — INTAKE-4547: A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero …
 
@@ -29584,10 +29828,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Formal limitation: The historical obligation links to DER-10011 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-10011 to OWE-4547....
 
-**Independent adversarial review pending.**
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The historical obligation links to DER-10011 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10011 to OWE-4547.
+- *Boundaries & Assumptions*: Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-10011.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator.
+
+---
 
 #### `OWE-4548` — INTAKE-4548: An obstruction routes to the extension, and without extension the remainder is retained …
 
@@ -29595,10 +29865,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Formal limitation: The historical obligation links to DER-10012 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-10012 to OWE-4548....
 
-**Independent adversarial review pending.**
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The historical obligation links to DER-10012 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10012 to OWE-4548.
+- *Boundaries & Assumptions*: Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-10012.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator.
+
+---
 
 #### `OWE-4549` — INTAKE-4549: A frozen state is absorbing under the budgeted transition (frozen_absorbing).
 
@@ -39222,6 +39518,727 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7000` — SNF-M1-1NF: Open 1NF obligation on set semantics and domain admissibility
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7001` — SNF-M1-2NF: Open 2NF obligation on partial dependency elimination
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7002` — SNF-M1-3NF: Open 3NF obligation on Zaniolo membership
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7003` — SNF-M1-4NF: Open 4NF obligation on multivalued dependency splits
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7004` — SNF-M1-5NF: Open 5NF obligation on project-join membership
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7005` — SNF-M1-6NF: Open 6NF obligation on trivial join dependencies
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7006` — SNF-M1-BCNF: Open BCNF obligation on the superkey determinant condition
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7007` — SNF-M1-DKNF: Open DKNF obligation on domain and key constraints
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7008` — SNF-M1-EKNF: Open EKNF obligation on subsumption of 3NF
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7009` — SNF-M1-ETNF: Open ETNF obligation on placement between 4NF and 5NF
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7010` — SNF-M1-NF2: Open NF2 obligation on nest and unnest inverses
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7050` — SNF-M2-NARNF: Open NAR-NF obligation on boxed law two
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m2.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7100` — SNF-M3-AONF-TWO-RULE: Open AONF obligation on the two-rule at an active obstruction
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7101` — SNF-M3-AONF-PROPOSAL: Open AONF obligation on a proposal that is not execution
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7102` — SNF-M3-AONF-EXTENSION: Open AONF obligation on extension resolution
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7103` — SNF-M3-AONF-REFUSAL: Open AONF obligation on an inert refusal
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7104` — SNF-M3-AONF-STATION: Open AONF obligation on a supplied station order
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7105` — SNF-M3-APNF-EQUIV: Open APNF obligation on indistinguishability equivalence
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7106` — SNF-M3-APNF-EXHAUST: Open APNF obligation on minimal countermodel exhaustion
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7107` — SNF-M3-OBNF-COLLIDE: Open OBNF obligation on identification as a collision
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7108` — SNF-M3-OBNF-IRREFL: Open OBNF obligation on a collision under irreflexivity
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7109` — SNF-M3-PDNF-DISTINCT: Open PDNF obligation on irreflexivity and distinctness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7110` — SNF-M3-PDNF-SUBSINGLETON: Open PDNF obligation on a subsingleton with no witness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7111` — SNF-M3-PDNF-TWO: Open PDNF obligation on two-element realization
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7112` — SNF-M3-PDNF-HORN: Open PDNF obligation on a Horn axiom lattice
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7113` — SNF-M3-PDNF-INITIAL: Open PDNF obligation on morphism-class initiality
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7114` — SNF-M3-PDNF-WITNESS: Open PDNF obligation on witness types
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7115` — SNF-M3-RPNF-REPLAY: Open RPNF obligation on deterministic replay
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7116` — SNF-M3-RPNF-PRESENT: Open RPNF obligation on presentation distinct from admission
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7117` — SNF-M3-RPNF-READING: Open RPNF obligation on an unresolved reading of admission
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7118` — SNF-M3-SCNF-SEPARATION: Open SCNF obligation on a first separation of two items
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7119` — SNF-M3-SCNF-TIED: Open SCNF obligation on tied item-count minimizers
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7120` — SNF-M3-SCNF-LEX: Open SCNF obligation on a lexicographic measure up to isomorphism
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7121` — SNF-M3-SCNF-DECLARED: Open SCNF obligation on measures that are declared
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7122` — SNF-M3-SERNF-RETRACT: Open SERNF obligation on split retraction identity
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7300` — SNF-M5-GBQNF-STOKES: Open GBQNF obligation on the Stokes nilpotence identity
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7301` — SNF-M5-GBQNF-REPAIR: Open GBQNF obligation on coboundary repair soundness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7302` — SNF-M5-MSSN-BQNF-NIL: Open MSSN boundary-quotient obligation on nilpotence
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7303` — SNF-M5-MSSN-BQNF-EXACT: Open MSSN boundary-quotient obligation on exactness solvability
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7304` — SNF-M5-MSSN-BQNF-FIREWALL: Open MSSN boundary-quotient obligation on an unverified receipt firewall
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7305` — SNF-M5-EQNF-HYGIENE: Open EQNF obligation on the claim-hygiene invariant
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7306` — SNF-M5-EFNF-PERMISSION: Open EFNF obligation on a permission-soundness precondition
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7307` — SNF-M5-EFNF-SQUARE: Open EFNF obligation on a typed commutation square
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7308` — SNF-M5-SQL-TOTALITY: Open schema-totality obligation on semantic fourth through sixth forms
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7309` — SNF-M5-TSNF-NIL: Open TSNF obligation on the boundary nilpotence identity
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7310` — SNF-M5-TSNF-EULER: Open TSNF obligation on Euler-Poincare invariance
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7311` — SNF-M5-ASCNF-GLUING: Open ASCNF obligation on sheaf-gluing exactness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7312` — SNF-M5-BSSNF-HOLONOMY: Open BSSNF obligation on holonomy soundness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7313` — SNF-M5-MICNF-INVOLUTION: Open MICNF obligation on involution-cancellation soundness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7314` — SNF-M5-MSSN-RETRACT: Open MSSN obligation on split-extension retraction
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7315` — SNF-M5-MSSN-RENT: Open MSSN obligation on rent-rule diagonal avoidance
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7316` — SNF-M5-MSSN-FIREWALL: Open MSSN obligation on syntactic firewall soundness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7317` — SNF-M5-MSSN-VOID: Open MSSN obligation on radical-void container refusal
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7318` — SNF-M5-HENF-EXTERIOR: Open HENF obligation on exterior authority soundness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7319` — SNF-M5-LRBNF-LOCALITY: Open LRBNF obligation on a finite locality bound
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7320` — SNF-M5-ZFNF-OPTIMAL: Open ZFNF obligation on zero-float optimality
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7321` — SNF-M5-7NF-CONJECTURE: Open seventh-form obligation with no declared id
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7322` — SNF-M5-WDNF-FLOOR: Open WDNF obligation on a support-size floor
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7323` — SNF-M5-PFNF-RETRACT: Open PFNF obligation on base-retraction invariance
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7324` — SNF-M5-BRIDGE-ENCODING: Open bridge obligation on lossless relvar encoding
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7325` — SNF-M5-BQNF-EXACT: Open BQNF obligation on boundary exactness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7326` — SNF-M5-BQNF-REPAIR: Open BQNF obligation on boundary repair soundness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7600` — SNF-M6-TOWER-ROUNDTRIP: Open tower obligation on serialize after parse
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7601` — SNF-M6-TOWER-ONE-PACKET: Open tower obligation on one outer packet
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7602` — SNF-M6-TOWER-LAW5: Open tower obligation on self-delimiting siblings
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7603` — SNF-M6-TOWER-LAW6: Open tower obligation on maximal prefix recognition
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7604` — SNF-M6-WIRE-ASSOC: Open wiring obligation on sequential associativity
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7605` — SNF-M6-WIRE-JOIN: Open wiring obligation on severity-join commutativity
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7606` — SNF-M6-WIRE-LOSS: Open wiring obligation on loss-chain accumulation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7607` — SNF-M6-WIRE-SHORT: Open wiring obligation on fail-closed short-circuit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7608` — SNF-M6-WIRE-AUTH: Open wiring obligation separating certification from authorization
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-7999` — SNF-INTAKE-HUB: Simplex normal forms retirement intake
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
 
 **Independent adversarial review pending.**
 
@@ -50021,7 +51038,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (160 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (159 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -52864,7 +53881,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-219` — CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH: Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 37 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs', 'code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -52909,7 +53926,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
-- `code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -53738,16 +54755,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs']`
-
-**Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
-
-**Independent adversarial review pending.**
-
-#### `DER-11100` — TALLY-LADDER: Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report
-
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 36 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_tally_ladder.rs', 'code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -56549,7 +57556,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 37 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 37 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 71 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -56724,7 +57731,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9164` | `RATIONAL-FORM-TRANSPORT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9165` | `BELL-FRAGMENT-GLUING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9166` | `TRIANGLE-NEGATIVE-MASS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 36 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 53 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9702` | `LGGR-F2-FUNDAMENTAL-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 70 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -57152,9 +58158,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-3384` | `INTAKE-3384` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3385` | `INTAKE-3385` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3386` | `INTAKE-3386` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-3387` | `INTAKE-3387` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-3388` | `INTAKE-3388` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-3389` | `INTAKE-3389` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-3387` | `INTAKE-3387` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-3388` | `INTAKE-3388` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-3389` | `INTAKE-3389` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-3390` | `INTAKE-3390` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3391` | `INTAKE-3391` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3392` | `INTAKE-3392` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -58311,9 +59317,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-4543` | `INTAKE-4543` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-4544` | `INTAKE-4544` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-4545` | `INTAKE-4545` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-4546` | `INTAKE-4546` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-4547` | `INTAKE-4547` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-4548` | `INTAKE-4548` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-4546` | `INTAKE-4546` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-4547` | `INTAKE-4547` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-4548` | `INTAKE-4548` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-4549` | `INTAKE-4549` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-4550` | `INTAKE-4550` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-4551` | `INTAKE-4551` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -59307,6 +60313,92 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-8018` | `CW-M07-PROSE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-8019` | `CW-M07-LOG` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-8020` | `CW-M07-ESSAY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7000` | `SNF-M1-1NF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7001` | `SNF-M1-2NF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7002` | `SNF-M1-3NF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7003` | `SNF-M1-4NF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7004` | `SNF-M1-5NF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7005` | `SNF-M1-6NF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7006` | `SNF-M1-BCNF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7007` | `SNF-M1-DKNF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7008` | `SNF-M1-EKNF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7009` | `SNF-M1-ETNF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7010` | `SNF-M1-NF2` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7050` | `SNF-M2-NARNF` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7100` | `SNF-M3-AONF-TWO-RULE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7101` | `SNF-M3-AONF-PROPOSAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7102` | `SNF-M3-AONF-EXTENSION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7103` | `SNF-M3-AONF-REFUSAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7104` | `SNF-M3-AONF-STATION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7105` | `SNF-M3-APNF-EQUIV` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7106` | `SNF-M3-APNF-EXHAUST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7107` | `SNF-M3-OBNF-COLLIDE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7108` | `SNF-M3-OBNF-IRREFL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7109` | `SNF-M3-PDNF-DISTINCT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7110` | `SNF-M3-PDNF-SUBSINGLETON` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7111` | `SNF-M3-PDNF-TWO` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7112` | `SNF-M3-PDNF-HORN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7113` | `SNF-M3-PDNF-INITIAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7114` | `SNF-M3-PDNF-WITNESS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7115` | `SNF-M3-RPNF-REPLAY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7116` | `SNF-M3-RPNF-PRESENT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7117` | `SNF-M3-RPNF-READING` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7118` | `SNF-M3-SCNF-SEPARATION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7119` | `SNF-M3-SCNF-TIED` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7120` | `SNF-M3-SCNF-LEX` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7121` | `SNF-M3-SCNF-DECLARED` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7122` | `SNF-M3-SERNF-RETRACT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7300` | `SNF-M5-GBQNF-STOKES` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7301` | `SNF-M5-GBQNF-REPAIR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7302` | `SNF-M5-MSSN-BQNF-NIL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7303` | `SNF-M5-MSSN-BQNF-EXACT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7304` | `SNF-M5-MSSN-BQNF-FIREWALL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7305` | `SNF-M5-EQNF-HYGIENE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7306` | `SNF-M5-EFNF-PERMISSION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7307` | `SNF-M5-EFNF-SQUARE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7308` | `SNF-M5-SQL-TOTALITY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7309` | `SNF-M5-TSNF-NIL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7310` | `SNF-M5-TSNF-EULER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7311` | `SNF-M5-ASCNF-GLUING` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7312` | `SNF-M5-BSSNF-HOLONOMY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7313` | `SNF-M5-MICNF-INVOLUTION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7314` | `SNF-M5-MSSN-RETRACT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7315` | `SNF-M5-MSSN-RENT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7316` | `SNF-M5-MSSN-FIREWALL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7317` | `SNF-M5-MSSN-VOID` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7318` | `SNF-M5-HENF-EXTERIOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7319` | `SNF-M5-LRBNF-LOCALITY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7320` | `SNF-M5-ZFNF-OPTIMAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7321` | `SNF-M5-7NF-CONJECTURE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7322` | `SNF-M5-WDNF-FLOOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7323` | `SNF-M5-PFNF-RETRACT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7324` | `SNF-M5-BRIDGE-ENCODING` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7325` | `SNF-M5-BQNF-EXACT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7326` | `SNF-M5-BQNF-REPAIR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7600` | `SNF-M6-TOWER-ROUNDTRIP` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7601` | `SNF-M6-TOWER-ONE-PACKET` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7602` | `SNF-M6-TOWER-LAW5` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7603` | `SNF-M6-TOWER-LAW6` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7604` | `SNF-M6-WIRE-ASSOC` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7605` | `SNF-M6-WIRE-JOIN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7606` | `SNF-M6-WIRE-LOSS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7607` | `SNF-M6-WIRE-SHORT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7608` | `SNF-M6-WIRE-AUTH` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-7999` | `SNF-INTAKE-HUB` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10000` | `SNF-M9-RESIDUAL-ZERO` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10001` | `SNF-M9-CIRCULATION-COBOUNDARY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10002` | `SNF-M9-NONZERO-CIRCULATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10003` | `SNF-M9-DECLARED-FACE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10004` | `SNF-M9-GROUP-SUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10005` | `SNF-M9-FACE-NOT-SUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10006` | `SNF-M9-ZERO-DEFECT-ROUTE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10007` | `SNF-M9-REPAIR-ACTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10008` | `SNF-M9-CIRCULATION-INVARIANT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10009` | `SNF-M9-SCALAR-MEAN` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10010` | `SNF-M9-SUM-COUNT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10011` | `SNF-M9-BALANCED-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10012` | `SNF-M9-OBSTRUCTION-ROUTES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10050` | `SNF-M10-RUST-EXACTNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10535` | `CW-M08-FIBRE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10536` | `CW-M08-CHSH` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10537` | `CW-M08-COCHAIN` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |

@@ -1,0 +1,23 @@
+{
+  "role": "positive",
+  "mechanism": "separation record is a precaution keyed to an admitted complaint; no assertion changes and no finding is written",
+  "complaint": {
+    "id": "c1",
+    "kind": "complaint",
+    "admitted": true
+  },
+  "separation": {
+    "complaint_receipt": "c1",
+    "separated_party": "p1",
+    "ts": 3,
+    "determination_status": "pending",
+    "reversible": true
+  },
+  "assertions_before": [
+    "A1"
+  ],
+  "assertions_after": [
+    "A1"
+  ],
+  "breach_findings": []
+}

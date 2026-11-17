@@ -1,0 +1,23 @@
+{
+  "role": "negative",
+  "mechanism": "warrant rule checks agreement with the target only",
+  "evidence_rule": "agreement_only",
+  "target": 1,
+  "voices": [
+    {
+      "name": "v1",
+      "report": 1,
+      "would_issue_same_report": true
+    },
+    {
+      "name": "v2",
+      "report": 1,
+      "would_issue_same_report": false
+    },
+    {
+      "name": "v3",
+      "report": 1,
+      "would_issue_same_report": false
+    }
+  ]
+}

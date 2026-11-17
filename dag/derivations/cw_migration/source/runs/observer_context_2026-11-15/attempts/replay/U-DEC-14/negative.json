@@ -1,0 +1,19 @@
+{
+  "role": "negative",
+  "mechanism": "acceptance happens to coincide with truth, soundness and mandate, so the purported countermodel witnesses nothing",
+  "models": [
+    {
+      "name": "m2",
+      "accepts": [
+        "p"
+      ],
+      "truth": {
+        "p": true
+      },
+      "authority": [
+        "p"
+      ],
+      "subject": "p"
+    }
+  ]
+}

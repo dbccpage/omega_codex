@@ -1,0 +1,18 @@
+{
+  "role": "positive",
+  "mechanism": "decoder existence comes from fiber constancy; authorization comes from a separate mandate check",
+  "carrier": [
+    "w1",
+    "w2"
+  ],
+  "report_map": {
+    "w1": "r",
+    "w2": "r"
+  },
+  "action": {
+    "w1": "suspend",
+    "w2": "suspend"
+  },
+  "mandate": [],
+  "authorized_claimed": false
+}

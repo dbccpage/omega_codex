@@ -1,0 +1,13 @@
+{
+  "role": "positive",
+  "mechanism": "self-measured completeness compares reports to the institution's own unanimous report; the external probe compares to the target",
+  "reports": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "target": 1,
+  "self_measure_reference": "own_report"
+}

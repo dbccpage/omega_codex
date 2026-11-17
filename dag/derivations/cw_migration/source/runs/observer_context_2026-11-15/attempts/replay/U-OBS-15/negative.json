@@ -1,0 +1,60 @@
+{
+  "role": "negative",
+  "mechanism": "the practice event itself is admitted as evidence by I2's rule",
+  "worlds": [
+    "w1",
+    "w2",
+    "w3"
+  ],
+  "actual": "w1",
+  "report": {
+    "w1": "r",
+    "w2": "r",
+    "w3": "r"
+  },
+  "produced": [
+    "x1",
+    "c1",
+    "p0"
+  ],
+  "observations": {
+    "x1": {
+      "kind": "external",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 0
+      }
+    },
+    "c1": {
+      "kind": "communal_introspective",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 1
+      }
+    },
+    "p0": {
+      "kind": "practice",
+      "values": {
+        "w1": 0,
+        "w2": 1,
+        "w3": 1
+      }
+    }
+  },
+  "institutions": {
+    "I1": {
+      "rule": [
+        "external"
+      ]
+    },
+    "I2": {
+      "rule": [
+        "external",
+        "communal_introspective",
+        "practice"
+      ]
+    }
+  }
+}

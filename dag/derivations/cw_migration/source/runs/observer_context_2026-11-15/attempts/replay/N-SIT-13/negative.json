@@ -1,0 +1,92 @@
+{
+  "role": "negative",
+  "mechanism": "the rehearsal practice carries an extra effect on the question field with scope all, so it changes domain B's question set",
+  "expected_failure": "rehearsal_changes_question_in_other_domain",
+  "domains": {
+    "A": {
+      "observation": 0,
+      "record": 0,
+      "question": [
+        0
+      ],
+      "cadence": 2,
+      "evidence_rule": "base"
+    },
+    "B": {
+      "observation": 0,
+      "record": 0,
+      "question": [
+        0
+      ],
+      "cadence": 2,
+      "evidence_rule": "base"
+    }
+  },
+  "practices": [
+    {
+      "kind": "rehearsal",
+      "trained": "A",
+      "effects": [
+        {
+          "field": "record",
+          "scope": "trained",
+          "value": 5
+        },
+        {
+          "field": "question",
+          "scope": "all",
+          "value": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "question_change",
+      "trained": "A",
+      "effects": [
+        {
+          "field": "question",
+          "scope": "all",
+          "value": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "ledger": {
+    "claim": "the practice transferred to domain B",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

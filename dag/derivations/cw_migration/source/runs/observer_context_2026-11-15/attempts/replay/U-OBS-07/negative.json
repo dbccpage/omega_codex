@@ -1,0 +1,46 @@
+{
+  "role": "negative",
+  "mechanism": "a new observation e2 arrives during what is labelled inference, so the admitted evidence set changed",
+  "declared_mechanism": "inference",
+  "worlds": [
+    "w1",
+    "w2",
+    "w3",
+    "w4"
+  ],
+  "prior": {
+    "w1": 0.25,
+    "w2": 0.25,
+    "w3": 0.25,
+    "w4": 0.25
+  },
+  "likelihood": {
+    "w1": 0.9,
+    "w2": 0.01,
+    "w3": 0.05,
+    "w4": 0.04
+  },
+  "threshold": 0.5,
+  "pre": {
+    "evidence": [
+      "e1"
+    ],
+    "supported": [
+      "w1",
+      "w2",
+      "w3",
+      "w4"
+    ],
+    "confidence": 0.25
+  },
+  "post": {
+    "evidence": [
+      "e1",
+      "e2"
+    ],
+    "supported": [
+      "w1"
+    ],
+    "confidence": 0.9
+  }
+}

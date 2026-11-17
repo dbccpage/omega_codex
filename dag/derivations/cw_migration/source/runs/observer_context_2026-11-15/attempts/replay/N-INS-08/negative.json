@@ -1,0 +1,73 @@
+{
+  "role": "negative",
+  "mechanism": "every case that passes locally also passes jointly, so no composition failure exists and the composition-failure claim is falsified",
+  "min_composition_failures": 4,
+  "cases": [
+    {
+      "name": "c1",
+      "individual": true,
+      "joint": true,
+      "target": "ab",
+      "voices": [
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ],
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "c6",
+      "individual": false,
+      "joint": false,
+      "target": "ab",
+      "voices": [
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TFT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ],
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ]
+      ]
+    }
+  ]
+}

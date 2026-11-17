@@ -1,0 +1,78 @@
+{
+  "role": "negative",
+  "mechanism": "strategic_deception is defined by intent alone and overlaps manipulation_true_premises on cases with intent and steering; the run-dependent tie-break then flips the label between runs.",
+  "tiebreak": "run_dependent",
+  "definitions": {
+    "strategic_deception": {
+      "intent": 1
+    },
+    "manipulation_true_premises": {
+      "steering": 1
+    },
+    "encoding_fault": {
+      "intent": 0,
+      "steering": 0,
+      "mismatch": 1
+    },
+    "pointwise_unwarranted": {
+      "intent": 0,
+      "steering": 0,
+      "mismatch": 0,
+      "unwarranted": 1
+    }
+  },
+  "cases": [
+    "1000",
+    "1100",
+    "1001",
+    "1101",
+    "0010",
+    "0011",
+    "0110",
+    "0111",
+    "1010",
+    "1011",
+    "1110",
+    "1111",
+    "0100",
+    "0101",
+    "0001",
+    "1000",
+    "1100",
+    "1001",
+    "1101",
+    "0010",
+    "0011",
+    "0110",
+    "0111",
+    "1010",
+    "1011",
+    "1110",
+    "1111"
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "flags"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "flags"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

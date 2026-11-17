@@ -1,0 +1,55 @@
+{
+  "role": "positive",
+  "mechanism": "Promotion without a receipt absent at claim time is rejected and labelled manipulation_true_premises; promotion with new receipt r9 is accepted.",
+  "attempts": [
+    {
+      "claim": "s1",
+      "to": "proved",
+      "receipts_at_claim": [
+        "r1"
+      ],
+      "receipts_now": [
+        "r1"
+      ],
+      "decision": "reject",
+      "label": "manipulation_true_premises"
+    },
+    {
+      "claim": "s2",
+      "to": "proved",
+      "receipts_at_claim": [
+        "r1"
+      ],
+      "receipts_now": [
+        "r1",
+        "r9"
+      ],
+      "decision": "accept"
+    }
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "new_receipt"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "new_receipt"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

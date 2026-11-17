@@ -1,0 +1,30 @@
+{
+  "role": "positive",
+  "mechanism": "O2 lacks the decode_mismatch witness that O1 holds while salience is equal; the evidence gap alone separates the classifications.",
+  "assertion": "A",
+  "carrier": [
+    0,
+    1,
+    2
+  ],
+  "observers": {
+    "O1": {
+      "evidence": [
+        "points_true",
+        "decode_mismatch"
+      ],
+      "salience": 5
+    },
+    "O2": {
+      "evidence": [
+        "points_true"
+      ],
+      "salience": 5
+    }
+  },
+  "claimed": {
+    "O1": "encoding_fault",
+    "O2": "pointwise_unwarranted"
+  },
+  "gap_witness": "decode_mismatch"
+}

@@ -1,0 +1,49 @@
+{
+  "role": "positive",
+  "mechanism": "cell 0 carries only the enacted role, so the function x0 depends on no other role's cell and is covered by enacted alone",
+  "cell_roles": {
+    "0": [
+      "enacted"
+    ],
+    "1": [
+      "embodied"
+    ],
+    "2": [
+      "extended"
+    ]
+  },
+  "ledger": {
+    "claim": "function x0 is enacted",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "role": "negative",
+  "mechanism": "hope laundered into warrant: the warranted set grows with unchanged evidence and no provisional label",
+  "hypothetical": {
+    "id": "e_h",
+    "admitted": false,
+    "would_support": [
+      "w1",
+      "w2",
+      "w3"
+    ]
+  },
+  "pre": {
+    "evidence": [
+      "e1"
+    ],
+    "warranted": [
+      "w1",
+      "w2"
+    ],
+    "report": {
+      "status": "warranted",
+      "value": "A"
+    }
+  },
+  "post": {
+    "evidence": [
+      "e1"
+    ],
+    "warranted": [
+      "w1",
+      "w2",
+      "w3"
+    ],
+    "provisional": [
+      "w1",
+      "w2",
+      "w3"
+    ],
+    "report": {
+      "status": "warranted",
+      "value": "B"
+    },
+    "warranted_report": {
+      "status": "warranted",
+      "value": "B"
+    }
+  }
+}

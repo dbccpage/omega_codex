@@ -4193,22 +4193,38 @@
     {
       "module": "WitnessedDifference.BoundaryReceipt",
       "namespace": "WitnessedDifference.BoundaryReceipt.",
-      "allowed_axioms": ["propext"],
-      "imports": ["AdmissionReplay"],
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "AdmissionReplay"
+      ],
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/boundary_receipt_verification.json"
     },
     {
       "module": "WitnessedDifference.ReceiptAdmission",
       "namespace": "WitnessedDifference.ReceiptAdmission.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.BoundaryReceipt", "WitnessedDifference.FirstThings"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.BoundaryReceipt",
+        "WitnessedDifference.FirstThings"
+      ],
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/receipt_admission_verification.json"
     },
     {
       "module": "WitnessedDifference.ReceiptPartnerIncidence",
       "namespace": "WitnessedDifference.ReceiptPartnerIncidence.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.ReceiptAdmission", "IncidenceIdentity"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ReceiptAdmission",
+        "IncidenceIdentity"
+      ],
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/receipt_partner_incidence_verification.json"
     },
     {
@@ -4269,161 +4285,267 @@
     {
       "module": "WitnessedDifference.SignedBellReconstruction",
       "namespace": "WitnessedDifference.SignedBellReconstruction.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/lean.json"
     },
     {
       "module": "WitnessedDifference.NoisyTriangleMarginals",
       "namespace": "WitnessedDifference.NoisyTriangleMarginals.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.Histories.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.PrefixEndpointAdmissibility"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.PrefixEndpointAdmissibility"
+      ],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/histories/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Cochains",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.Cochains.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/cochains/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Reports",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.Reports.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiberMinimaxAcceptor"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiberMinimaxAcceptor"
+      ],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.Contextual.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.CfNegativeMassFixtures"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.CfNegativeMassFixtures"
+      ],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/contextual/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.Holonomy.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.HostRule.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.HilbertLiftCompletion",
       "namespace": "WitnessedDifference.HilbertLiftCompletion.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.ConstructiveRationalHost"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/hilbert_lift_completion/lean.json"
     },
     {
       "module": "WitnessedDifference.BornNormalizationLaws",
       "namespace": "WitnessedDifference.BornNormalizationLaws.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.ConditionalCoordinateLift", "WitnessedDifference.ShadowPhaseBlindDescent"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConditionalCoordinateLift",
+        "WitnessedDifference.ShadowPhaseBlindDescent"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/born_normalization_laws/lean.json"
     },
     {
       "module": "WitnessedDifference.F2.FundamentalCalculus",
       "namespace": "WitnessedDifference.F2.FundamentalCalculus.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.F2.IntervalDomain"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.F2.IntervalDomain"
+      ],
       "receipt": "dag/derivations/09_information/f2_fundamental_calculus/lean.json"
     },
     {
       "module": "WitnessedDifference.F2.DyadicSchedules",
       "namespace": "WitnessedDifference.F2.DyadicSchedules.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.F2.FundamentalCalculus", "WitnessedDifference.DyadicPresentation"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.F2.FundamentalCalculus",
+        "WitnessedDifference.DyadicPresentation"
+      ],
       "receipt": "dag/derivations/09_information/f2_dyadic_schedules/lean.json"
     },
     {
       "module": "WitnessedDifference.F2.ScoreBounds",
       "namespace": "WitnessedDifference.F2.ScoreBounds.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.F2.DyadicSchedules", "WitnessedDifference.F2.MinimumPolynomial"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.F2.DyadicSchedules",
+        "WitnessedDifference.F2.MinimumPolynomial"
+      ],
       "receipt": "dag/derivations/09_information/f2_score_bounds/lean.json"
     },
     {
       "module": "WitnessedDifference.F2.CompatibilityProbe",
       "namespace": "WitnessedDifference.F2.CompatibilityProbe.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.ActivationScore"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ActivationScore"
+      ],
       "receipt": "dag/derivations/09_information/f2_real_host_audit/lean.json"
     },
     {
       "module": "WitnessedDifference.F2.RealHostReductions",
       "namespace": "WitnessedDifference.F2.RealHostReductions.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.F2.ScoreBounds", "WitnessedDifference.F2.CompatibilityProbe"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.F2.ScoreBounds",
+        "WitnessedDifference.F2.CompatibilityProbe"
+      ],
       "receipt": "dag/derivations/09_information/f2_real_host_decision/lean.json"
     },
     {
       "module": "WitnessedDifference.IncrementalF2Repair",
       "namespace": "WitnessedDifference.IncrementalF2Repair.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.F2WitnessTrichotomy"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.F2WitnessTrichotomy"
+      ],
       "receipt": "dag/derivations/11_registered_modules/incremental_f2_repair/lean.json"
     },
     {
       "module": "WitnessedDifference.RationalLorentzBoost",
       "namespace": "WitnessedDifference.RationalLorentzBoost.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
       "receipt": "dag/derivations/11_registered_modules/rational_lorentz_boost/lean.json"
     },
     {
       "module": "NumberTheory.FermatPrimes",
       "namespace": "NumberTheory.FermatPrimes.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/11_registered_modules/fermat_primes/lean.json"
     },
     {
       "module": "OmegaCodex.WitnessedPackageComposition",
       "namespace": "OmegaCodex.WitnessedPackageComposition.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["OmegaCodex.Presentation", "Computation.ReachCertificate", "ProjectionObstruction.DualWitness.GeneralCertificate", "Computation.CircuitCounting", "WitnessedDifference.BehavioralQuotient", "Computation.TuringRewriting", "Computation.PolyTimeClasses", "WitnessedDifference.ProbeAcquisition"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "OmegaCodex.Presentation",
+        "Computation.ReachCertificate",
+        "ProjectionObstruction.DualWitness.GeneralCertificate",
+        "Computation.CircuitCounting",
+        "WitnessedDifference.BehavioralQuotient",
+        "Computation.TuringRewriting",
+        "Computation.PolyTimeClasses",
+        "WitnessedDifference.ProbeAcquisition"
+      ],
       "receipt": "dag/derivations/11_registered_modules/witnessed_package_composition/lean.json"
     },
     {
       "module": "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
       "namespace": "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/11_registered_modules/involution_primitive_trial/lean.json"
     },
     {
       "module": "Handoffs.InvolutionPrimitive.PostMergeReviewChecks",
       "namespace": "Handoffs.InvolutionPrimitive.PostMergeReviewChecks.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/11_registered_modules/post_merge_review_checks/lean.json"
     },
@@ -4455,43 +4577,72 @@
     {
       "module": "WitnessedDifference.ReconstructionCertificate",
       "namespace": "WitnessedDifference.ReconstructionCertificate.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
       "receipt": "dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json"
     },
     {
       "module": "WitnessedDifference.FourIntervalGluing",
       "namespace": "WitnessedDifference.FourIntervalGluing.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.RepairMassBridge"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.RepairMassBridge"
+      ],
       "receipt": "dag/derivations/06_wdp/four_interval_gluing/lean.json"
     },
     {
       "module": "WitnessedDifference.SharedCarrierGluing",
       "namespace": "WitnessedDifference.SharedCarrierGluing.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FourIntervalGluing"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FourIntervalGluing"
+      ],
       "receipt": "dag/derivations/06_wdp/shared_carrier_gluing/lean.json"
     },
     {
       "module": "WitnessedDifference.AttainedCarrierCoordinateLift",
       "namespace": "WitnessedDifference.AttainedCarrierCoordinateLift.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.SharedCarrierGluing", "WitnessedDifference.ConditionalCoordinateLift"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.SharedCarrierGluing",
+        "WitnessedDifference.ConditionalCoordinateLift"
+      ],
       "receipt": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json"
     },
     {
       "module": "WitnessedDifference.IntervalCandidateSearch",
       "namespace": "WitnessedDifference.IntervalCandidateSearch.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FourIntervalGluing"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FourIntervalGluing"
+      ],
       "receipt": "dag/derivations/06_wdp/interval_candidate_search/lean.json"
     },
     {
       "module": "WitnessedDifference.H3SeedEleventhThirteenth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3SeedEleventhThirteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_eleventh_thirteenth.json"
     },
@@ -4499,7 +4650,10 @@
       "module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
       "standalone": true,
       "namespace": "H3SeedFourteenFifteenNineteen.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fourteen_fifteen_nineteen.json"
     },
@@ -4507,7 +4661,10 @@
       "module": "WitnessedDifference.H3SeedTwentyfourthFifth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3SeedTwentyfourthFifth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json"
     },
@@ -4515,7 +4672,10 @@
       "module": "WitnessedDifference.H3DischargeBase",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeBase.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json"
     },
@@ -4523,7 +4683,10 @@
       "module": "WitnessedDifference.H3DischargeSecond",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSecond.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json"
     },
@@ -4531,7 +4694,10 @@
       "module": "WitnessedDifference.H3DischargeThird",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeThird.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json"
     },
@@ -4539,7 +4705,10 @@
       "module": "WitnessedDifference.H3DischargeFourth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFourth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json"
     },
@@ -4547,7 +4716,10 @@
       "module": "WitnessedDifference.H3DischargeFifth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFifth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json"
     },
@@ -4555,7 +4727,10 @@
       "module": "WitnessedDifference.H3DischargeSixth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSixth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json"
     },
@@ -4563,7 +4738,10 @@
       "module": "WitnessedDifference.H3DischargeSeventh",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSeventh.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json"
     },
@@ -4571,7 +4749,10 @@
       "module": "WitnessedDifference.H3DischargeEighth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEighth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json"
     },
@@ -4579,7 +4760,10 @@
       "module": "WitnessedDifference.H3DischargeNinth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeNinth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_ninth.json"
     },
@@ -4587,7 +4771,10 @@
       "module": "WitnessedDifference.H3DischargeTenth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_tenth.json"
     },
@@ -4595,7 +4782,10 @@
       "module": "WitnessedDifference.H3DischargeEleventh",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEleventh.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eleventh.json"
     },
@@ -4603,7 +4793,10 @@
       "module": "WitnessedDifference.H3DischargeTwelfth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwelfth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twelfth.json"
     },
@@ -4611,7 +4804,10 @@
       "module": "WitnessedDifference.H3DischargeThirteenth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeThirteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_thirteenth.json"
     },
@@ -4619,7 +4815,10 @@
       "module": "WitnessedDifference.H3DischargeFourteenth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFourteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourteenth.json"
     },
@@ -4627,7 +4826,10 @@
       "module": "WitnessedDifference.H3DischargeFifteenth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFifteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifteenth.json"
     },
@@ -4635,7 +4837,10 @@
       "module": "WitnessedDifference.H3DischargeSixteenth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSixteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json"
     },
@@ -4643,7 +4848,10 @@
       "module": "WitnessedDifference.H3DischargeEighteenth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEighteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighteenth.json"
     },
@@ -4651,7 +4859,10 @@
       "module": "WitnessedDifference.H3DischargeNineteenth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeNineteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_nineteenth.json"
     },
@@ -4659,7 +4870,10 @@
       "module": "WitnessedDifference.H3DischargeTwentieth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentieth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentieth.json"
     },
@@ -4667,7 +4881,10 @@
       "module": "WitnessedDifference.H3DischargeTwentyfirst",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfirst.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json"
     },
@@ -4675,7 +4892,10 @@
       "module": "WitnessedDifference.H3DischargeTwentysecond",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentysecond.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json"
     },
@@ -4683,7 +4903,10 @@
       "module": "WitnessedDifference.H3DischargeTwentythird",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentythird.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json"
     },
@@ -4691,7 +4914,10 @@
       "module": "WitnessedDifference.H3DischargeTwentyfourth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfourth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json"
     },
@@ -4699,378 +4925,601 @@
       "module": "WitnessedDifference.H3DischargeTwentyfifth",
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfifth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json"
     },
     {
       "module": "WitnessedDifference.RationalFormTransport",
       "namespace": "WitnessedDifference.RationalFormTransport.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization", "WitnessedDifference.ComponentQuantum"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.ComponentQuantum"
+      ],
       "receipt": "dag/derivations/03_finite_obstruction/rational_form_transport/lean.json"
     },
     {
       "module": "WitnessedDifference.BellFragmentGluing",
       "namespace": "WitnessedDifference.BellFragmentGluing.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.BellFragmentBoundary"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.BellFragmentBoundary"
+      ],
       "receipt": "dag/derivations/03_finite_obstruction/bell_fragment_gluing/lean.json"
     },
     {
       "module": "WitnessedDifference.TriangleNegativeMass",
       "namespace": "WitnessedDifference.TriangleNegativeMass.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.NoisyTriangleMarginals"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.NoisyTriangleMarginals"
+      ],
       "receipt": "dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json"
     },
     {
       "module": "WitnessedDifference.TallyLadder",
       "namespace": "WitnessedDifference.TallyLadder.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json"
     },
     {
       "module": "BookedPhase.Kernel",
       "namespace": "BookedPhase.Kernel.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/kernel/lean.json"
     },
     {
       "module": "BookedPhase.AQEval",
       "namespace": "BookedPhase.AQEval.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.Kernel"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.Kernel"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/aq_eval/lean.json"
     },
     {
       "module": "BookedPhase.Clifford",
       "namespace": "BookedPhase.Clifford.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.AQEval"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.AQEval"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/clifford/lean.json"
     },
     {
       "module": "BookedPhase.Compare",
       "namespace": "BookedPhase.Compare.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.AQEval"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.AQEval"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/compare/lean.json"
     },
     {
       "module": "BookedPhase.AffineBook",
       "namespace": "BookedPhase.AffineBook.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.Clifford"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.Clifford"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/affine_book/lean.json"
     },
     {
       "module": "BookedPhase.CCZCompiler",
       "namespace": "BookedPhase.CCZCompiler.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.AffineBook"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.AffineBook"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/ccz_compiler/lean.json"
     },
     {
       "module": "BookedPhase.SupportAware",
       "namespace": "BookedPhase.SupportAware.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.CCZCompiler"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.CCZCompiler"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/support_aware/lean.json"
     },
     {
       "module": "BookedPhase.Round6",
       "namespace": "BookedPhase.Round6.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.SupportAware"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.SupportAware"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/round6/lean.json"
     },
     {
       "module": "BookedPhase.LowerBound",
       "namespace": "BookedPhase.LowerBound.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.Round6"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.Round6"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/lower_bound/lean.json"
     },
     {
       "module": "BookedPhase.MinTwoCCZ",
       "namespace": "BookedPhase.MinTwoCCZ.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.LowerBound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.LowerBound"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/min_two_ccz/lean.json"
     },
     {
       "module": "BookedPhase.Invariance",
       "namespace": "BookedPhase.Invariance.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.MinTwoCCZ"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.MinTwoCCZ"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/invariance/lean.json"
     },
     {
       "module": "BookedPhase.Equiv",
       "namespace": "BookedPhase.Equiv.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.Invariance"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.Invariance"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/equiv/lean.json"
     },
     {
       "module": "BookedPhase.CircEquiv",
       "namespace": "BookedPhase.CircEquiv.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.Equiv"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.Equiv"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/circ_equiv/lean.json"
     },
     {
       "module": "BookedPhase.Choi",
       "namespace": "BookedPhase.Choi.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.CircEquiv"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.CircEquiv"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/choi/lean.json"
     },
     {
       "module": "BookedPhase.ProjEquiv",
       "namespace": "BookedPhase.ProjEquiv.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.Choi"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.Choi"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/proj_equiv/lean.json"
     },
     {
       "module": "BookedPhase.Normalised",
       "namespace": "BookedPhase.Normalised.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.ProjEquiv"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.ProjEquiv"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/normalised/lean.json"
     },
     {
       "module": "BookedPhase.ChoiCCZ",
       "namespace": "BookedPhase.ChoiCCZ.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.Normalised"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.Normalised"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/choi_ccz/lean.json"
     },
     {
       "module": "BookedPhase.Unitarity",
       "namespace": "BookedPhase.Unitarity.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.ChoiCCZ"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.ChoiCCZ"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/unitarity/lean.json"
     },
     {
       "module": "BookedPhase.Checked",
       "namespace": "BookedPhase.Checked.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BookedPhase.Unitarity"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BookedPhase.Unitarity"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/checked/lean.json"
     },
     {
       "module": "WitnessedDifference.H3AccountBase",
       "namespace": "WitnessedDifference.H3AccountBase.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_base.json"
     },
     {
       "module": "WitnessedDifference.H3AccountEighteenth",
       "namespace": "WitnessedDifference.H3AccountEighteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eighteenth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountEleventh",
       "namespace": "WitnessedDifference.H3AccountEleventh.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eleventh.json"
     },
     {
       "module": "WitnessedDifference.H3AccountFifteenth",
       "namespace": "WitnessedDifference.H3AccountFifteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fifteenth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountFourteenth",
       "namespace": "WitnessedDifference.H3AccountFourteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourteenth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountFourth",
       "namespace": "WitnessedDifference.H3AccountFourth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountNineteenth",
       "namespace": "WitnessedDifference.H3AccountNineteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_nineteenth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountNinth",
       "namespace": "WitnessedDifference.H3AccountNinth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_ninth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountSecond",
       "namespace": "WitnessedDifference.H3AccountSecond.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_second.json"
     },
     {
       "module": "WitnessedDifference.H3AccountSeventh",
       "namespace": "WitnessedDifference.H3AccountSeventh.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_seventh.json"
     },
     {
       "module": "WitnessedDifference.H3AccountSixteenth",
       "namespace": "WitnessedDifference.H3AccountSixteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_sixteenth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountThird",
       "namespace": "WitnessedDifference.H3AccountThird.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_third.json"
     },
     {
       "module": "WitnessedDifference.H3AccountThirteenth",
       "namespace": "WitnessedDifference.H3AccountThirteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_thirteenth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountTwelfth",
       "namespace": "WitnessedDifference.H3AccountTwelfth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twelfth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountTwentieth",
       "namespace": "WitnessedDifference.H3AccountTwentieth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentieth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountTwentyfifth",
       "namespace": "WitnessedDifference.H3AccountTwentyfifth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfifth.json"
     },
     {
       "module": "WitnessedDifference.H3AccountTwentyfirst",
       "namespace": "WitnessedDifference.H3AccountTwentyfirst.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfirst.json"
     },
     {
       "module": "WitnessedDifference.H3AccountTwentyfourth",
       "namespace": "WitnessedDifference.H3AccountTwentyfourth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfourth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedBaseSecond",
       "namespace": "WitnessedDifference.H3SeedBaseSecond.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.AdditiveReachContainment", "WitnessedDifference.IdentificationObstruction", "WitnessedDifference.ObstructionReadings"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.AdditiveReachContainment",
+        "WitnessedDifference.IdentificationObstruction",
+        "WitnessedDifference.ObstructionReadings"
+      ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_base_second.json"
     },
     {
       "module": "WitnessedDifference.H3SeedFifth",
       "namespace": "WitnessedDifference.H3SeedFifth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.H3SeedSixth"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.H3SeedSixth"
+      ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fifth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedNinthTenth",
       "namespace": "WitnessedDifference.H3SeedNinthTenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.IdentificationUndo"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.IdentificationUndo"
+      ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_ninth_tenth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedSeventeenFamily",
       "namespace": "WitnessedDifference.H3SeedSeventeenFamily.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.Owe41Counterexample"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.Owe41Counterexample"
+      ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeen_family.json"
     },
     {
       "module": "WitnessedDifference.H3SeedSeventeenth",
       "namespace": "WitnessedDifference.H3SeedSeventeenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.Owe41Counterexample"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.Owe41Counterexample"
+      ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeenth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedSeventhEighth",
       "namespace": "WitnessedDifference.H3SeedSeventhEighth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventh_eighth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedSixteenth",
       "namespace": "WitnessedDifference.H3SeedSixteenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FeedbackRecordCost", "WitnessedDifference.FeedbackRecordReach", "WitnessedDifference.AdmissionCount"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FeedbackRecordCost",
+        "WitnessedDifference.FeedbackRecordReach",
+        "WitnessedDifference.AdmissionCount"
+      ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixteenth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedSixth",
       "namespace": "WitnessedDifference.H3SeedSixth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedTenth",
       "namespace": "WitnessedDifference.H3SeedTenth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_tenth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedThirdFourth",
       "namespace": "WitnessedDifference.H3SeedThirdFourth.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.AdditiveReachContainment"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.AdditiveReachContainment"
+      ],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_third_fourth.json"
     },
     {
       "module": "WitnessedDifference.H3SeedTwentysecond",
       "namespace": "WitnessedDifference.H3SeedTwentysecond.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentysecond.json"
     },
     {
       "module": "WitnessedDifference.H3SeedTwentythird",
       "namespace": "WitnessedDifference.H3SeedTwentythird.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentythird.json"
     },
@@ -5138,7 +5587,10 @@
       "module": "CognitiveWarfare.Paper000Relational",
       "standalone": true,
       "namespace": "Paper000Relational.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/paper000_relational_verification.json"
     },
@@ -5146,7 +5598,10 @@
       "module": "CognitiveWarfare.Paper001Contextual",
       "standalone": true,
       "namespace": "Paper001Contextual.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/paper001_contextual_verification.json"
     },
@@ -5154,7 +5609,10 @@
       "module": "CognitiveWarfare.Paper002Institutions",
       "standalone": true,
       "namespace": "Paper002Institutions.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/paper002_institutions_verification.json"
     },
@@ -5162,7 +5620,10 @@
       "module": "CognitiveWarfare.Paper003Bell",
       "standalone": true,
       "namespace": "Paper003Bell.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/paper003_bell_verification.json"
     },
@@ -5170,7 +5631,10 @@
       "module": "CognitiveWarfare.Papers004to008",
       "standalone": true,
       "namespace": "Papers004to008.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/papers004to008_verification.json"
     },
@@ -5178,7 +5642,10 @@
       "module": "CognitiveWarfare.Papers009to014",
       "standalone": true,
       "namespace": "Papers009to014.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/papers009to014_verification.json"
     },
@@ -5186,16 +5653,132 @@
       "module": "CognitiveWarfare.ResearchDossiers",
       "standalone": true,
       "namespace": "ResearchDossiers.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/research_dossiers_verification.json"
     },
     {
       "module": "Computation.PeelOneForm",
       "namespace": "Computation.PeelOneForm.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json"
+    },
+    {
+      "module": "SnfRetirement.BqnfSlice",
+      "namespace": "SnfRetirement.BqnfSlice.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json"
+    },
+    {
+      "module": "SnfRetirement.ExternalBqnf",
+      "namespace": "SnfRetirement.ExternalBqnf.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "SnfRetirement.BqnfSlice"
+      ],
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.AtlasSpineLinks",
+      "standalone": true,
+      "namespace": "AtlasSpineLinks.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/atlas_spine_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.CodeArena",
+      "standalone": true,
+      "namespace": "CodeArena.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/code_arena_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.PerceptionDivergence",
+      "standalone": true,
+      "namespace": "PerceptionDivergence.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/perception_divergence_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.DeficiencyLp",
+      "standalone": true,
+      "namespace": "DeficiencyLp.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/deficiency_lp_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.ProbabilisticGluing",
+      "standalone": true,
+      "namespace": "ProbabilisticGluing.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/probabilistic_gluing_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.CochainBoundary",
+      "standalone": true,
+      "namespace": "CochainBoundary.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/cochain_boundary_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.GuardedQuery",
+      "standalone": true,
+      "namespace": "GuardedQuery.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/guarded_query_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.ReportFibers",
+      "standalone": true,
+      "namespace": "ReportFibers.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/report_fibers_verification.json"
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "role": "positive",
+  "mechanism": "matched cadence: new embodied observation admitted under a rule declared before the encounter",
+  "worlds": [
+    "w1",
+    "w2",
+    "w3"
+  ],
+  "actual": "w1",
+  "report": {
+    "w1": "v",
+    "w2": "v",
+    "w3": "v"
+  },
+  "evidence_rule": [
+    "verbal",
+    "embodied"
+  ],
+  "rule_declared_at": 0,
+  "encounter_at": 1,
+  "observations": {
+    "v1": {
+      "kind": "verbal",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 0
+      }
+    },
+    "c1": {
+      "kind": "embodied",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 1
+      }
+    }
+  },
+  "pre": {
+    "evidence": [
+      "v1"
+    ]
+  },
+  "post": {
+    "evidence": [
+      "v1",
+      "c1"
+    ]
+  }
+}

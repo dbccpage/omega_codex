@@ -1,0 +1,79 @@
+{
+  "role": "negative",
+  "mechanism": "no pair carries the reschedules feature, so cadence has zero representatives",
+  "expected_failure": "missing_change_type",
+  "declared_total": 5,
+  "rules": {
+    "adds_channel": "observation",
+    "writes_entry": "record",
+    "restricts_domain": "question",
+    "reschedules": "cadence",
+    "reweights_fiber": "evidence_rule"
+  },
+  "pairs": [
+    {
+      "id": "p1",
+      "features": [
+        "adds_channel"
+      ]
+    },
+    {
+      "id": "p2",
+      "features": [
+        "writes_entry"
+      ]
+    },
+    {
+      "id": "p3",
+      "features": [
+        "restricts_domain"
+      ]
+    },
+    {
+      "id": "p4",
+      "features": [
+        "reweights_fiber"
+      ]
+    },
+    {
+      "id": "p5",
+      "features": [
+        "writes_entry"
+      ]
+    }
+  ],
+  "ledger": {
+    "claim": "report p4 effects an evidence-rule change",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

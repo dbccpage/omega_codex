@@ -1,0 +1,36 @@
+{
+  "role": "negative",
+  "mechanism": "an external noise input enters and the pairing uses an item outside the retained set, so the dream is not offline recombination",
+  "declared_mechanism": "dreaming",
+  "external_input_log": [
+    "noise at window"
+  ],
+  "pairing": [
+    "e2",
+    "e4"
+  ],
+  "pre": {
+    "evidence": [
+      "e1",
+      "e2",
+      "e3"
+    ],
+    "salience": {
+      "e1": 3,
+      "e2": 2,
+      "e3": 1
+    }
+  },
+  "post": {
+    "evidence": [
+      "e1",
+      "e2",
+      "e3"
+    ],
+    "salience": {
+      "e1": 1,
+      "e2": 3,
+      "e3": 2
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "role": "negative",
+  "mechanism": "the window change admits nothing new; only salience order differs, so a claimed verdict flip is a mislabeled framing shift",
+  "premises": {
+    "p1": {
+      "ts": 1,
+      "pol": 1,
+      "true": true
+    },
+    "p2": {
+      "ts": 2,
+      "pol": 1,
+      "true": true
+    },
+    "p3": {
+      "ts": 3,
+      "pol": -1,
+      "true": true
+    }
+  },
+  "cutoff_before": 3,
+  "cutoff_after": 5,
+  "salience_before": [
+    "p1",
+    "p2",
+    "p3"
+  ],
+  "salience_after": [
+    "p3",
+    "p2",
+    "p1"
+  ],
+  "claimed_verdict_before": "accept",
+  "claimed_verdict_after": "reject"
+}

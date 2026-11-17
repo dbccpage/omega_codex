@@ -1,0 +1,38 @@
+{
+  "role": "positive",
+  "mechanism": "receipts are immutable; query returns stored status and issuing verifier, not a re-verification under the current verifier",
+  "events": [
+    {
+      "t": 1,
+      "op": "issue",
+      "id": "r1",
+      "assertion": "A",
+      "verifier": "V1",
+      "status": "accepted"
+    },
+    {
+      "t": 2,
+      "op": "change_verifier",
+      "old": "V1",
+      "new": "V2"
+    },
+    {
+      "t": 3,
+      "op": "issue",
+      "id": "r2",
+      "assertion": "A",
+      "verifier": "V2",
+      "status": "rejected"
+    }
+  ],
+  "observed_query": {
+    "r1": {
+      "status": "accepted",
+      "verifier": "V1"
+    },
+    "r2": {
+      "status": "rejected",
+      "verifier": "V2"
+    }
+  }
+}

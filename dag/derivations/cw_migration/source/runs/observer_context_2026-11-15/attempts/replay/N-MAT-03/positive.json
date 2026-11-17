@@ -1,0 +1,42 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "No register entry is marked proved without a Lean or Agda source.",
+  "data": {
+    "register": [
+      {
+        "claim": "Paper 007 lift of observer-kernel quotient",
+        "finite_fact": "kernel quotient on finite carriers",
+        "assumption": "univalence-style identification not discharged",
+        "status": "outstanding",
+        "source": null
+      },
+      {
+        "claim": "Paper 008 lift of carrier-relative bridge",
+        "finite_fact": "finite carrier-relative presentation",
+        "assumption": "higher-category structure not discharged",
+        "status": "outstanding",
+        "source": null
+      }
+    ]
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "register entries",
+      "no mechanical source"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "register entries",
+      "no mechanical source"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

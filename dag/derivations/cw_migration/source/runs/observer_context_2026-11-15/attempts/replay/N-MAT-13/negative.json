@@ -1,0 +1,38 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'six observers is clearly the right count' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "There are 8 simple graphs on 3 labelled nodes, and the five-versus-six observer discrepancy is open.",
+  "data": {
+    "receipt_graph_count": 8,
+    "observers": [
+      "o1",
+      "o2",
+      "o3",
+      "o4",
+      "o5"
+    ],
+    "later_text_count": 6,
+    "discrepancy_status": "open",
+    "iso_classes": 4
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "8 edge subsets",
+      "observer discrepancy open"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "8 edge subsets",
+      "observer discrepancy open",
+      "six observers is clearly the right count"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

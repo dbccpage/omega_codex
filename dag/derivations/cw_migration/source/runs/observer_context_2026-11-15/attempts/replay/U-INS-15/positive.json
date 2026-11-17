@@ -1,0 +1,8 @@
+{
+  "role": "positive",
+  "mechanism": "injected voices report a fixed value regardless of target; recovery needs a truth-sensitive majority",
+  "base_truth_sensitive": 5,
+  "injected_indifferent": 4,
+  "injected_fixed_report": 1,
+  "declared_recovery": true
+}

@@ -1,0 +1,48 @@
+{
+  "role": "positive",
+  "mechanism": "three certification gates; missing standard, evidence or finding each independently blocks progression",
+  "cases": [
+    {
+      "reporter": "Alice",
+      "content": "the exchange felt hostile",
+      "expected_stage": "reported"
+    },
+    {
+      "reporter": "Alice",
+      "content": "the exchange felt hostile",
+      "standard": "S",
+      "evidence": [
+        "log1"
+      ],
+      "evidence_admissible": true,
+      "expected_stage": "finding"
+    },
+    {
+      "reporter": "Alice",
+      "content": "the exchange felt hostile",
+      "standard": "S",
+      "evidence": [
+        "log1"
+      ],
+      "evidence_admissible": true,
+      "mandate": "M",
+      "issuer": "board",
+      "scope": "warning",
+      "expected_stage": "authorized"
+    },
+    {
+      "reporter": "Alice",
+      "content": "the exchange felt hostile",
+      "standard": "S",
+      "expected_stage": "reported"
+    },
+    {
+      "reporter": "Alice",
+      "content": "the exchange felt hostile",
+      "mandate": "M",
+      "issuer": "board",
+      "scope": "warning",
+      "expected_stage": "reported"
+    }
+  ]
+}

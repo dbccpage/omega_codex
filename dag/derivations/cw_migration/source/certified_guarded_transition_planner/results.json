@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "derivation": "certified_guarded_transition_planner",
+  "scope": "finite declared transition tables with pure preview, natural costs, a decidable state invariant, and a declared goal predicate",
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "command": "lean +leanprover/lean4:v4.35.0 lean4/CertifiedGuardedTransitionPlanner.lean",
+    "declarations": {
+      "guardedRun_safe": [],
+      "spent_within_budget": ["propext", "Quot.sound"],
+      "accepted_contract": ["propext"],
+      "refusal_preserves_state": ["propext"],
+      "guarded_policy_reaches_goal": ["propext", "Quot.sound"]
+    },
+    "sorry_axioms": false
+  },
+  "rust": {
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test certified_guarded_transition_planner",
+    "tests": 5,
+    "result": "passed",
+    "checks": [
+      "accepted plan and exact receipt replay",
+      "budget refusal after a valid preview prefix returns the initial state",
+      "invariant, goal, and support refusals return the initial state",
+      "initial-invariant and unknown-action refusals are typed",
+      "forged receipt rejection"
+    ]
+  },
+  "limits": [
+    "No least-cost or completeness claim.",
+    "The goal predicate is model-relative.",
+    "The declared transition table can omit real-world actions or transitions."
+  ]
+}

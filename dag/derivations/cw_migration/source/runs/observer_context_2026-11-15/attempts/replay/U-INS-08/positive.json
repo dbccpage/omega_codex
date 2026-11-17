@@ -1,0 +1,28 @@
+{
+  "role": "positive",
+  "mechanism": "recovery requires one truth-sensitive voice with error at most epsilon",
+  "epsilon": "1/4",
+  "declared_recovery": true,
+  "voices": [
+    {
+      "sensitive": false,
+      "error": "1/2"
+    },
+    {
+      "sensitive": false,
+      "error": "1/2"
+    },
+    {
+      "sensitive": true,
+      "error": "1/4"
+    },
+    {
+      "sensitive": true,
+      "error": "1/4"
+    },
+    {
+      "sensitive": true,
+      "error": "0"
+    }
+  ]
+}

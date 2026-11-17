@@ -1,0 +1,74 @@
+{
+  "role": "positive",
+  "mechanism": "each MVP run uses exactly the role the mapping assigns to its account",
+  "mapping": {
+    "formal_validity": "enacted",
+    "evidential_support": "embedded",
+    "remaining_obligations": "extended",
+    "authority": "embodied"
+  },
+  "mvp_runs": [
+    {
+      "item": "proof_checked",
+      "account": "formal_validity",
+      "roles_used": [
+        "enacted"
+      ]
+    },
+    {
+      "item": "source_cited",
+      "account": "evidential_support",
+      "roles_used": [
+        "embedded"
+      ]
+    },
+    {
+      "item": "obligation_logged",
+      "account": "remaining_obligations",
+      "roles_used": [
+        "extended"
+      ]
+    },
+    {
+      "item": "release_decision",
+      "account": "authority",
+      "roles_used": [
+        "embodied"
+      ]
+    }
+  ],
+  "ledger": {
+    "claim": "the proof is formally valid",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

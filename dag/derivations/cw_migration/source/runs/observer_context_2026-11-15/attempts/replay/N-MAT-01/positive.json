@@ -1,0 +1,30 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "At size 3 there are 396 obstructed pairs and none that is explained on all proper sub-carriers but fails overall.",
+  "data": {
+    "n": 3,
+    "expected_obstructed": 396
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "size-3 enumeration",
+      "396 obstructed",
+      "0 emergent"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "size-3 enumeration",
+      "396 obstructed",
+      "0 emergent"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

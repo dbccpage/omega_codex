@@ -1,0 +1,52 @@
+{
+  "role": "negative",
+  "mechanism": "a premise d is added to admitted evidence and the flip is labelled a framing shift, but the admitted set changed",
+  "premises": {
+    "a": {
+      "pol": 1,
+      "true": true
+    },
+    "b": {
+      "pol": -1,
+      "true": true
+    },
+    "c": {
+      "pol": -1,
+      "true": true
+    },
+    "d": {
+      "pol": -1,
+      "true": true
+    }
+  },
+  "weights": [
+    4,
+    2,
+    1,
+    1
+  ],
+  "admitted_before": [
+    "a",
+    "b",
+    "c"
+  ],
+  "admitted_after": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "salience_before": [
+    "a",
+    "b",
+    "c"
+  ],
+  "salience_after": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "claimed_verdict_before": "accept",
+  "claimed_verdict_after": "reject"
+}

@@ -1,0 +1,19 @@
+{
+  "role": "positive",
+  "mechanism": "completeness computed from an institution's own witnesses only, on a shared query q",
+  "completeness_rule": "own_witnesses",
+  "I1": [
+    "a",
+    "b"
+  ],
+  "I2": [
+    "c",
+    "d"
+  ],
+  "values": {
+    "a": 1,
+    "b": 1,
+    "c": 0,
+    "d": 0
+  }
+}

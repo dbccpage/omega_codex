@@ -1,0 +1,57 @@
+{
+  "role": "negative",
+  "mechanism": "stage 3 overwrites the deceptive value, so naive composition succeeds",
+  "truth": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "stages": [
+    {
+      "name": "s1",
+      "reports": {
+        "x": 1,
+        "y": 1
+      },
+      "local_allowed": {
+        "x": [
+          0,
+          1
+        ],
+        "y": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "s2",
+      "reports": {
+        "x": 0
+      },
+      "local_allowed": {
+        "x": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "s3",
+      "reports": {
+        "x": 1,
+        "z": 1
+      },
+      "local_allowed": {
+        "x": [
+          0,
+          1
+        ],
+        "z": [
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

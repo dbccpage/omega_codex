@@ -1,0 +1,54 @@
+{
+  "role": "negative",
+  "mechanism": "report leaks the evidence change: Case B instances report a different value, so the classifier beats chance",
+  "instances": [
+    {
+      "mechanism": "reasoning",
+      "case": "A",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "inference",
+      "case": "A",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "hope",
+      "case": "A",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "dreaming",
+      "case": "A",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "learning",
+      "case": "B",
+      "report_pre": "r",
+      "report_post": "s"
+    },
+    {
+      "mechanism": "prayer_rule_B",
+      "case": "B",
+      "report_pre": "r",
+      "report_post": "s"
+    },
+    {
+      "mechanism": "religion_rule_B",
+      "case": "B",
+      "report_pre": "r",
+      "report_post": "s"
+    },
+    {
+      "mechanism": "kiss_case_B",
+      "case": "B",
+      "report_pre": "r",
+      "report_post": "s"
+    }
+  ]
+}

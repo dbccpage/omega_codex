@@ -1,0 +1,53 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "Moore partition refinement and Myhill\u2013Nerode equivalence give the same minimal quotient on this 3-state DFA.",
+  "data": {
+    "states": [
+      0,
+      1,
+      2
+    ],
+    "alphabet": [
+      "a",
+      "b"
+    ],
+    "delta": {
+      "0": {
+        "a": 1,
+        "b": 2
+      },
+      "1": {
+        "a": 1,
+        "b": 2
+      },
+      "2": {
+        "a": 1,
+        "b": 2
+      }
+    },
+    "accepting": [
+      1,
+      2
+    ]
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "DFA table",
+      "two-class quotient from both methods"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "DFA table",
+      "two-class quotient from both methods"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

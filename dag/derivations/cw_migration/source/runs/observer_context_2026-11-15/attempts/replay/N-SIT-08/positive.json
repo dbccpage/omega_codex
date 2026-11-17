@@ -1,0 +1,145 @@
+{
+  "role": "positive",
+  "mechanism": "four contexts overlap pairwise on shared observables; the deterministic classical box has CHSH value 2 (defect 0) while PR and near-Tsirelson boxes exceed 2",
+  "cover": {
+    "A0B0": [
+      "A0",
+      "B0"
+    ],
+    "A0B1": [
+      "A0",
+      "B1"
+    ],
+    "A1B0": [
+      "A1",
+      "B0"
+    ],
+    "A1B1": [
+      "A1",
+      "B1"
+    ]
+  },
+  "boxes": {
+    "classical": {
+      "kind": "control",
+      "table": {
+        "A0B0": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "A0B1": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "A1B0": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "A1B1": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "pr": {
+      "kind": "violator",
+      "table": {
+        "A0B0": [
+          "1/2",
+          "0",
+          "0",
+          "1/2"
+        ],
+        "A0B1": [
+          "1/2",
+          "0",
+          "0",
+          "1/2"
+        ],
+        "A1B0": [
+          "1/2",
+          "0",
+          "0",
+          "1/2"
+        ],
+        "A1B1": [
+          "0",
+          "1/2",
+          "1/2",
+          "0"
+        ]
+      }
+    },
+    "near_tsirelson": {
+      "kind": "violator",
+      "table": {
+        "A0B0": [
+          "17071/40000",
+          "2929/40000",
+          "2929/40000",
+          "17071/40000"
+        ],
+        "A0B1": [
+          "17071/40000",
+          "2929/40000",
+          "2929/40000",
+          "17071/40000"
+        ],
+        "A1B0": [
+          "17071/40000",
+          "2929/40000",
+          "2929/40000",
+          "17071/40000"
+        ],
+        "A1B1": [
+          "2929/40000",
+          "17071/40000",
+          "17071/40000",
+          "2929/40000"
+        ]
+      }
+    }
+  },
+  "ledger": {
+    "claim": "the obstruction witnesses the embedded role",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

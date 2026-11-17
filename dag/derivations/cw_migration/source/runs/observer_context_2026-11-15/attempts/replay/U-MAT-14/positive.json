@@ -1,0 +1,36 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "Paper 009 references Codex chapters 04, 05, 10 at commit 3cc9f850; the private tree is absent.",
+  "data": {
+    "readme_refs": {
+      "chapters": [
+        "04",
+        "05",
+        "10"
+      ],
+      "commit": "3cc9f850"
+    },
+    "pinned_commit": "3cc9f850",
+    "private_tree_in_repo": false
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "README refs 04,05,10",
+      "commit 3cc9f850"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "README refs 04,05,10",
+      "commit 3cc9f850"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

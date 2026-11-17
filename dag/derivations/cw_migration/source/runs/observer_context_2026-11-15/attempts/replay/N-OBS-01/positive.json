@@ -1,0 +1,28 @@
+{
+  "role": "positive",
+  "mechanism": "non-injective report map: one model constant on a report fiber, the other splits it",
+  "carrier": [
+    "a",
+    "b"
+  ],
+  "report": {
+    "a": "r",
+    "b": "r"
+  },
+  "model1": {
+    "a": "e1",
+    "b": "e1"
+  },
+  "model2": {
+    "a": "e1",
+    "b": "e2"
+  },
+  "report_under_model1": {
+    "a": "r",
+    "b": "r"
+  },
+  "report_under_model2": {
+    "a": "r",
+    "b": "r"
+  }
+}

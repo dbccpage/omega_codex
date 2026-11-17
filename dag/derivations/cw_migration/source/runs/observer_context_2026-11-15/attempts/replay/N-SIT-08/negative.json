@@ -1,0 +1,88 @@
+{
+  "role": "negative",
+  "mechanism": "the box labelled as the classical control carries PR correlations, so its defect is nonzero and the negative control fails",
+  "expected_failure": "negative_control_nonzero",
+  "cover": {
+    "A0B0": [
+      "A0",
+      "B0"
+    ],
+    "A0B1": [
+      "A0",
+      "B1"
+    ],
+    "A1B0": [
+      "A1",
+      "B0"
+    ],
+    "A1B1": [
+      "A1",
+      "B1"
+    ]
+  },
+  "boxes": {
+    "classical": {
+      "kind": "control",
+      "table": {
+        "A0B0": [
+          "1/2",
+          "0",
+          "0",
+          "1/2"
+        ],
+        "A0B1": [
+          "1/2",
+          "0",
+          "0",
+          "1/2"
+        ],
+        "A1B0": [
+          "1/2",
+          "0",
+          "0",
+          "1/2"
+        ],
+        "A1B1": [
+          "0",
+          "1/2",
+          "1/2",
+          "0"
+        ]
+      }
+    }
+  },
+  "ledger": {
+    "claim": "the obstruction witnesses the embedded role",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "role": "negative",
+  "mechanism": "warrant rule checks truth only",
+  "warrant_rule": "truth_only",
+  "target": [
+    1,
+    0
+  ],
+  "report": [
+    1,
+    0
+  ],
+  "sensitive": [
+    false,
+    false
+  ],
+  "quadrant": "truthful+indifferent"
+}

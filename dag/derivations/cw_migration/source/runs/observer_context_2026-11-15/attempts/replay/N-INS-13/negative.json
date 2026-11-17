@@ -1,0 +1,28 @@
+{
+  "role": "negative",
+  "mechanism": "carriers secretly share witnesses a, b, c, so refinement succeeds without any adapter and adapter necessity is falsified",
+  "pairs": [
+    {
+      "r1": {
+        "a": 0,
+        "b": 0,
+        "c": 1
+      },
+      "r2": {
+        "a": 0,
+        "b": 1,
+        "c": 1
+      },
+      "T": {
+        "a": 0,
+        "b": 1,
+        "c": 1
+      },
+      "adapter": {
+        "a": "a",
+        "b": "b",
+        "c": "c"
+      }
+    }
+  ]
+}

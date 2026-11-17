@@ -1,0 +1,79 @@
+{
+  "role": "positive",
+  "mechanism": "source-to-role map classifies each assertion's warrant source; counts span four roles and the recomputed outcome equals the recorded outcome",
+  "source_to_role": {
+    "agent_action": "enacted",
+    "agent_state": "embodied",
+    "tool_state": "extended",
+    "environment": "embedded"
+  },
+  "assertions": [
+    {
+      "id": "a1",
+      "source": "agent_action",
+      "pass": true
+    },
+    {
+      "id": "a2",
+      "source": "agent_state",
+      "pass": true
+    },
+    {
+      "id": "a3",
+      "source": "tool_state",
+      "pass": true
+    },
+    {
+      "id": "a4",
+      "source": "environment",
+      "pass": true
+    },
+    {
+      "id": "a5",
+      "source": "environment",
+      "pass": true
+    }
+  ],
+  "outcome_before": "PASS",
+  "outcome_after": "PASS",
+  "summary": {
+    "enacted": 1,
+    "embodied": 1,
+    "extended": 1,
+    "embedded": 2
+  },
+  "ledger": {
+    "claim": "assertion a4 is warranted",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

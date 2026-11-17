@@ -1,0 +1,11 @@
+{
+  "role": "negative",
+  "mechanism": "a reported evaluation is declared a finding although no standard or admissible evidence exists",
+  "cases": [
+    {
+      "reporter": "Alice",
+      "content": "the exchange felt hostile",
+      "expected_stage": "finding"
+    }
+  ]
+}

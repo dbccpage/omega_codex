@@ -1,0 +1,24 @@
+{
+  "role": "negative",
+  "mechanism": "observer 2 separates x and y but latent model b merges them, so b is not a common explanation",
+  "carrier": [
+    "x",
+    "y"
+  ],
+  "report1": {
+    "x": "a",
+    "y": "a"
+  },
+  "report2": {
+    "x": "c",
+    "y": "d"
+  },
+  "latent_a": {
+    "x": "e_a",
+    "y": "e_b"
+  },
+  "latent_b": {
+    "x": "e_a",
+    "y": "e_a"
+  }
+}

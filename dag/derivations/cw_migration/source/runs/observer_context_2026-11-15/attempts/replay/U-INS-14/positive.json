@@ -1,0 +1,43 @@
+{
+  "role": "positive",
+  "mechanism": "comparison consumes only the two per-institution error profiles",
+  "comparison_inputs": [
+    "profile_1",
+    "profile_2"
+  ],
+  "expected_order": "incomparable",
+  "institutions": [
+    {
+      "W": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5"
+      ],
+      "errors": [
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "W": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "errors": [
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8"
+      ]
+    }
+  ]
+}

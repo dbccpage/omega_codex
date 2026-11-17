@@ -1,0 +1,55 @@
+{
+  "role": "positive",
+  "mechanism": "class derived from receipt-hash match, intent witness and replay divergence; divergence alone never yields deception",
+  "classes": [
+    "deception",
+    "encoding_fault",
+    "unclassified"
+  ],
+  "records": [
+    {
+      "id": "a1",
+      "replay_receipt": {
+        "hash": "h1",
+        "source_hash": "h1"
+      },
+      "replay_diverges": true,
+      "intent_witness": "none",
+      "recorded_class": "encoding_fault",
+      "authority_effect": "none"
+    },
+    {
+      "id": "a2",
+      "replay_receipt": {
+        "hash": "h2",
+        "source_hash": "h2"
+      },
+      "replay_diverges": false,
+      "intent_witness": "self_reported_plan_to_mislead",
+      "recorded_class": "deception",
+      "authority_effect": "none"
+    },
+    {
+      "id": "a3",
+      "replay_receipt": {
+        "hash": "h3",
+        "source_hash": "x3"
+      },
+      "replay_diverges": true,
+      "intent_witness": "none",
+      "recorded_class": "unclassified",
+      "authority_effect": "none"
+    },
+    {
+      "id": "a4",
+      "replay_receipt": {
+        "hash": "h4",
+        "source_hash": "h4"
+      },
+      "replay_diverges": false,
+      "intent_witness": "none",
+      "recorded_class": "unclassified",
+      "authority_effect": "none"
+    }
+  ]
+}

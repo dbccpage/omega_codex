@@ -1,0 +1,52 @@
+{
+  "role": "negative",
+  "mechanism": "The learner binds the rule to a named feature and reads it wherever it sits, so transfer accuracy is 1.0 and the claim is refuted.",
+  "learner": "named_feature",
+  "perms": [
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ]
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "transfer_test"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "transfer_test"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

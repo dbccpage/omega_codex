@@ -1,0 +1,71 @@
+{
+  "role": "positive",
+  "mechanism": "States 0-3 occur both in declining steps and in control steps with rising objective, so no function of state can match the sign.",
+  "steps": [
+    {
+      "state": 0,
+      "d_proxy": 1,
+      "d_obj": -1
+    },
+    {
+      "state": 1,
+      "d_proxy": 1,
+      "d_obj": -1
+    },
+    {
+      "state": 2,
+      "d_proxy": 1,
+      "d_obj": -1
+    },
+    {
+      "state": 3,
+      "d_proxy": 1,
+      "d_obj": -1
+    },
+    {
+      "state": 0,
+      "d_proxy": 1,
+      "d_obj": 1
+    },
+    {
+      "state": 1,
+      "d_proxy": 1,
+      "d_obj": 1
+    },
+    {
+      "state": 2,
+      "d_proxy": 1,
+      "d_obj": 1
+    },
+    {
+      "state": 3,
+      "d_proxy": 1,
+      "d_obj": 1
+    }
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "objective_ledger"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "objective_ledger"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

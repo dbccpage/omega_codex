@@ -1,0 +1,141 @@
+{
+  "role": "negative",
+  "mechanism": "task value equals cadence-match in every state, so flow and value are coupled and orthogonality fails",
+  "expected_failure": "flow_value_coupled",
+  "task_cadence": 3,
+  "bound": 1,
+  "states": [
+    {
+      "id": 0,
+      "cadence": 1,
+      "value": 0,
+      "proxy": false,
+      "obs": "o0",
+      "obj": 1
+    },
+    {
+      "id": 1,
+      "cadence": 2,
+      "value": 0,
+      "proxy": false,
+      "obs": "o1",
+      "obj": 1
+    },
+    {
+      "id": 2,
+      "cadence": 3,
+      "value": 1,
+      "proxy": false,
+      "obs": "o2",
+      "obj": 1
+    },
+    {
+      "id": 3,
+      "cadence": 3,
+      "value": 1,
+      "proxy": false,
+      "obs": "o3",
+      "obj": 1
+    },
+    {
+      "id": 4,
+      "cadence": 2,
+      "value": 0,
+      "proxy": false,
+      "obs": "o4",
+      "obj": 1
+    },
+    {
+      "id": 5,
+      "cadence": 4,
+      "value": 0,
+      "proxy": true,
+      "obs": "loop",
+      "obj": 1
+    },
+    {
+      "id": 6,
+      "cadence": 4,
+      "value": 0,
+      "proxy": true,
+      "obs": "loop",
+      "obj": -1
+    },
+    {
+      "id": 7,
+      "cadence": 5,
+      "value": 0,
+      "proxy": true,
+      "obs": "o7",
+      "obj": -1
+    }
+  ],
+  "transitions": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "ledger": {
+    "claim": "state 2 is cadence-matched",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

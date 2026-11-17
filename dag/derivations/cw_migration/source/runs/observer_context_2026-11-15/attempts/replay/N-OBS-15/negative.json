@@ -1,0 +1,27 @@
+{
+  "role": "negative",
+  "mechanism": "ledger revision on receipt is recorded as a finding without evaluation",
+  "assertion": "this exchange felt hostile",
+  "report_type": "qualia",
+  "action": "sanction misconduct",
+  "felt_significance": [
+    "high",
+    "high"
+  ],
+  "stages": [
+    {
+      "label": "B before adding a rule",
+      "evidence_rule": [],
+      "mandate": [],
+      "declared_finding": true
+    },
+    {
+      "label": "B adds a qualia rule",
+      "evidence_rule": [
+        "qualia"
+      ],
+      "mandate": [],
+      "declared_finding": true
+    }
+  ]
+}

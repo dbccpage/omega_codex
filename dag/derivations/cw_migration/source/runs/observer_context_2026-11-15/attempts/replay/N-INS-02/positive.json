@@ -1,0 +1,38 @@
+{
+  "role": "positive",
+  "mechanism": "warrant is a path from witness to claim through non-constant nodes over faithful edges",
+  "warrant_rule": "nonconstant",
+  "witness": "w",
+  "claim": "c",
+  "nodes": {
+    "w": {
+      "constant": false
+    },
+    "m": {
+      "constant": true
+    },
+    "x": {
+      "constant": false
+    },
+    "c": {
+      "constant": false
+    }
+  },
+  "edges": [
+    [
+      "w",
+      "m",
+      true
+    ],
+    [
+      "m",
+      "c",
+      true
+    ],
+    [
+      "w",
+      "x",
+      true
+    ]
+  ]
+}

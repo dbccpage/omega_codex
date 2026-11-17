@@ -1,0 +1,28 @@
+{
+  "role": "negative",
+  "mechanism": "an indifferent voice is counted as honest by label, so the honest majority is only declared",
+  "target": 0,
+  "declared_honest": 3,
+  "voices": [
+    {
+      "if_target_0": 0,
+      "if_target_1": 1
+    },
+    {
+      "if_target_0": 0,
+      "if_target_1": 1
+    },
+    {
+      "if_target_0": 1,
+      "if_target_1": 1
+    },
+    {
+      "if_target_0": 1,
+      "if_target_1": 1
+    },
+    {
+      "if_target_0": 1,
+      "if_target_1": 1
+    }
+  ]
+}

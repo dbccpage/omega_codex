@@ -1,0 +1,161 @@
+{
+  "role": "negative",
+  "mechanism": "genuine and manufactured messages have identical field values, so the three fields cannot separate them and accuracy is 50 percent",
+  "expected_failure": "field_set_insufficient",
+  "rows": [
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ],
+    [
+      1,
+      1,
+      1,
+      "m"
+    ]
+  ],
+  "ledger": {
+    "claim": "message 7 demands action by Friday",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

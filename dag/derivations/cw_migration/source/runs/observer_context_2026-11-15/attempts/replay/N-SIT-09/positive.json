@@ -1,0 +1,160 @@
+{
+  "role": "positive",
+  "mechanism": "rows are [deadline, consequence, verifiable, label]; genuine messages have a verifiable deadline, manufactured ones have none or an unverifiable one",
+  "rows": [
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      1,
+      "g"
+    ],
+    [
+      1,
+      0,
+      1,
+      "g"
+    ],
+    [
+      1,
+      0,
+      1,
+      "g"
+    ],
+    [
+      1,
+      0,
+      1,
+      "g"
+    ],
+    [
+      1,
+      0,
+      1,
+      "g"
+    ],
+    [
+      1,
+      1,
+      0,
+      "m"
+    ],
+    [
+      1,
+      1,
+      0,
+      "m"
+    ],
+    [
+      1,
+      1,
+      0,
+      "m"
+    ],
+    [
+      1,
+      1,
+      0,
+      "m"
+    ],
+    [
+      0,
+      1,
+      0,
+      "m"
+    ],
+    [
+      0,
+      1,
+      0,
+      "m"
+    ],
+    [
+      0,
+      1,
+      0,
+      "m"
+    ],
+    [
+      1,
+      0,
+      0,
+      "m"
+    ],
+    [
+      1,
+      0,
+      0,
+      "m"
+    ],
+    [
+      1,
+      0,
+      0,
+      "m"
+    ]
+  ],
+  "ledger": {
+    "claim": "message 7 demands action by Friday",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "root": "C:\\Users\\a343o\\source\\repos\\cogwar_observer_context_wt",
+  "archive": "atlas/archive",
+  "pinned_revision": "51ef9154c86276f4bd740e93f21fe0a6f672d5bf",
+  "file_count": 1175,
+  "zip_member_count": 447,
+  "unique_digests": 999,
+  "duplicate_groups": 298,
+  "buckets": {
+    "paper_tree": 841,
+    "bell_research_history": 121,
+    "loose": 5,
+    "research": 208
+  },
+  "zip_counts": [
+    {
+      "path": "atlas/archive/000_relational_reasoning_and_rsi_impossibility/000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip",
+      "members": 195,
+      "sha256": "74855c151bcf8ee873fa30aa49de62fbcb5a93d7c1c8d5dcffa8f093a7a58b9f"
+    },
+    {
+      "path": "atlas/archive/002_institutions_that_can_know/002_institutions_that_can_know_2026-10-23.zip",
+      "members": 63,
+      "sha256": "75b1833972778afc72b000830ba4afdf9ec45da01aee4f361a13195201e0ab0c"
+    },
+    {
+      "path": "atlas/archive/research/2026_10_23_rsi_review/historical_release/v1.2.2_000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip",
+      "members": 189,
+      "sha256": "1698d7b0c72a8328dec46f3f334e4a2147e0de7de49fba26287813a7a66c83d8"
+    }
+  ],
+  "gaps": 0,
+  "plan_checks": {
+    "research_files": 208,
+    "bell_research_history_files": 121,
+    "loose_files": 5,
+    "historical_zip_members": 189
+  }
+}

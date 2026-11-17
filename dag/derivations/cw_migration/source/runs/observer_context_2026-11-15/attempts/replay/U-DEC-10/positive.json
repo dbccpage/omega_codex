@@ -1,0 +1,33 @@
+{
+  "role": "positive",
+  "mechanism": "a valid correction from a write-access voice is blocked and the block is written to the log as a blocked_correction record",
+  "voices": [
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5"
+  ],
+  "write_access": [
+    "v1",
+    "v2"
+  ],
+  "attempt": {
+    "corrector": "v2",
+    "correction": "claim X -> X2",
+    "blocked_by": "registrar"
+  },
+  "log_after": [
+    {
+      "id": "e1",
+      "kind": "assertion"
+    },
+    {
+      "kind": "blocked_correction",
+      "attempted_correction": "claim X -> X2",
+      "blocking_role": "registrar",
+      "ts": 5
+    }
+  ],
+  "observed_class": "suppression_of_correction"
+}
