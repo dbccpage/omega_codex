@@ -68058,7 +68058,7 @@
       "code": "TALLY-LADDER",
       "bucket": "DERIVED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
-      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,

@@ -54789,7 +54789,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `DER-11100` — TALLY-LADDER: Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs
+#### `DER-11100` — TALLY-LADDER: Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 97 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_tally_ladder.rs', 'code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs']`

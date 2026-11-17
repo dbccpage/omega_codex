@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3350 Derivation DAG Nodes",
-  "generated_at": "2026-11-17T19:37:57.722242+00:00",
+  "generated_at": "2026-11-17T20:39:06.308461+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -39571,7 +39571,7 @@
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1",
       "current_coverage": {
         "lean_theorems_count": 97,
         "rust_checks": [

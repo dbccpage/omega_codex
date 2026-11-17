@@ -649,15 +649,20 @@ fn the_two_and_three_run_joints_extend_by_zero_to_n_run_joints() {
     let big2 = grid(&[-2, -1, 0, 1, 2]);
     let kept: Vec<Z4> = big2.iter().filter(|z| on(&VALS2, z)).copied().collect();
     assert_eq!(kept, grid(&VALS2), "the right-parity part of {{-2..2}}^4 is grid2, in order");
-    let mut glued2 = 0;
+    let (mut glued_a, mut glued_b) = (0, 0);
     for d in 1..=8i64 {
         for p in 0..=d {
             if !two_run_cap(d, p) {
                 continue;
             }
-            glued2 += 1;
             let atoms = [d * d, p * p, p * d];
-            let fam: fn(&Z4) -> [i64; 3] = if 3 * atoms[1] <= atoms[0] { fam_a } else { fam_b };
+            let use_a = 3 * atoms[1] <= atoms[0];
+            if use_a {
+                glued_a += 1;
+            } else {
+                glued_b += 1;
+            }
+            let fam: fn(&Z4) -> [i64; 3] = if use_a { fam_a } else { fam_b };
             let w = |z: &Z4| if on(&VALS2, z) { ev(&fam(z), &atoms) } else { 0 };
             assert!(big2.iter().all(|z| w(z) >= 0));
             for k in CTXS {
@@ -676,15 +681,21 @@ fn the_two_and_three_run_joints_extend_by_zero_to_n_run_joints() {
     let kept: Vec<Z4> = big3.iter().filter(|z| on(&VALS3, z)).copied().collect();
     assert_eq!(kept, grid(&VALS3), "the right-parity part of {{-3..3}}^4 is grid3, in order");
     let (low, high) = (spread(&FAM_LOW), spread(&FAM_HIGH));
-    let mut glued3 = 0;
-    for d in 1..=6i64 {
+    // the high family first occurs at (d, p) = (7, 4); d <= 9 also reaches (9, 5)
+    let (mut glued_low, mut glued_high) = (0, 0);
+    for d in 1..=9i64 {
         for p in 0..=d {
             if !three_run_cap(d, p) {
                 continue;
             }
-            glued3 += 1;
             let atoms = [d * d * d, d * d * p, d * p * p, p * p * p];
-            let fam = if 2 * p <= d { &low } else { &high };
+            let use_low = 2 * p <= d;
+            if use_low {
+                glued_low += 1;
+            } else {
+                glued_high += 1;
+            }
+            let fam = if use_low { &low } else { &high };
             let w = |z: &Z4| if on(&VALS3, z) { ev(&fam.get(z).copied().unwrap_or([0; 4]), &atoms) } else { 0 };
             assert!(big3.iter().all(|z| w(z) >= 0));
             for k in CTXS {
@@ -698,5 +709,7 @@ fn the_two_and_three_run_joints_extend_by_zero_to_n_run_joints() {
             }
         }
     }
-    assert!(glued2 > 0 && glued3 > 0);
+    // every one of the four families is exercised
+    assert!(glued_a > 0 && glued_b > 0, "famA {glued_a}, famB {glued_b}");
+    assert_eq!((glued_low, glued_high), (29, 2), "famLow and famHigh");
 }

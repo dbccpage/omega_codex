@@ -11133,7 +11133,7 @@ For three supplied binary edge tables with uniform singles and disagreement nume
 
 <a id="der-11100"></a>
 
-## DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs
+## DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
 

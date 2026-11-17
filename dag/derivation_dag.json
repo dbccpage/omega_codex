@@ -45042,7 +45042,7 @@
     {
       "id": "DER-11100",
       "code": "TALLY-LADDER",
-      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
@@ -45165,7 +45165,7 @@
         "doc_refs": [
           "dag/derivations/03_finite_obstruction/tally_ladder/README.md"
         ],
-        "rust_correspondence": "The Rust target rebuilds the 81- and 256-assignment grids, recomputes every two- and three-run pair table by enumerating single runs for d at most 7 and all p in [-d,d], checks both certificates pointwise on every assignment and their pairing with the tables for d at most 40, checks that the two-run families reproduce the tables and that the chosen one is nonnegative exactly below the two-run cap for d at most 60, regenerates the sixteen CHSH relabelings and spreads both three-run families over their orbits, checks they reproduce eight times the three-run tables, and that the chosen one is nonnegative exactly below the cubic cap with exact tables for d at most 60, recomputes the n-run moments for n at most 6 (M=(4d)^n, R=nM, d*P_s=s*p*R), checks that the n-run tables rebuilt from run lists extend the two- and three-run tables and are 0 on wrong-parity cells for n at most 4, evaluates the square on every assignment of {-n..n}^4 for n at most 3 and pairs it with the n-run tables for n at most 4, which gives 2R(d^2-2p^2), checks that the two- and three-run joints extended by zero have the n-run tables at (4d,4p) and (2d,2p) and that every table is 1 at zero runs, and that d^2=2p^2 has no solution for d up to 20000. Eighteen statement mutations of the Lean module fail to compile."
+        "rust_correspondence": "The Rust target rebuilds the 81- and 256-assignment grids, recomputes every two- and three-run pair table by enumerating single runs for d at most 7 and all p in [-d,d], checks both certificates pointwise on every assignment and their pairing with the tables for d at most 40, checks that the two-run families reproduce the tables and that the chosen one is nonnegative exactly below the two-run cap for d at most 60, regenerates the sixteen CHSH relabelings and spreads both three-run families over their orbits, checks they reproduce eight times the three-run tables, and that the chosen one is nonnegative exactly below the cubic cap with exact tables for d at most 60, recomputes the n-run moments for n at most 6 (M=(4d)^n, R=nM, d*P_s=s*p*R), checks that the n-run tables rebuilt from run lists extend the two- and three-run tables and are 0 on wrong-parity cells for n at most 4, evaluates the square on every assignment of {-n..n}^4 for n at most 3 and pairs it with the n-run tables for n at most 4, which gives 2R(d^2-2p^2), checks that the two- and three-run joints extended by zero have the n-run tables at (4d,4p) for d at most 8 and at (2d,2p) for d at most 9, with each of the four families counted (the high three-run family occurs at (7,4) and (9,5) only), and that every table is 1 at zero runs, and that d^2=2p^2 has no solution for d up to 20000. Eighteen statement mutations of the Lean module fail to compile."
       }
     },
     {
