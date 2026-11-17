@@ -5649,6 +5649,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CognitiveWarfare.ProbabilisticGluing",
+      "source": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+      "receipt": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+      "theorems_checked": 41,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -112845,6 +112855,166 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-10549",
+      "code": "CW-M12-TRIANGLE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Eight-mask triangle census",
+      "statement": "For each of the 8 edge-sign masks, a global 3-bit assignment exists exactly when the three signs have even parity, and the all-unequal mask 7 has neither. Every pair of edges and every singleton projection is realized by some assignment. Exactly 4 of the 8 masks are even, and the mask list has length 8. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The three-window obstruction stays at DER-52.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+        "lean_module": "CognitiveWarfare.ProbabilisticGluing",
+        "receipt_json": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+        "lean_theorems": [
+          "triangle_parity",
+          "triangle_all_unequal",
+          "triangle_pairs",
+          "triangle_projections",
+          "triangle_mask_count"
+        ],
+        "rust_checks": ["code/rust/tests/cw_probabilistic_gluing.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10550",
+      "code": "CW-M12-CYCLE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Losing-mass prices, tenth grid, and biased cycle numerals",
+      "statement": "For each cycle length n from 3 through 8, the price 2 + (i+2) mod n is smallest at i = n-2 and equals 2 there, and it is strictly larger at every other index. The gap numerator identity 2*n*n - n*(n-1) = n*(n+1) holds, and the distance cross-multiplication 2*2*(n+1)*(3*n) = 2*(n+1)*(3*2*n) holds with both 2*(n+1) and 3*n positive. The symmetric losses 3,3,3,3 on scale 20 leave numerator 8, and 8*5 = 20*2, while 2*8*5 = 4*20. The asymmetric losses 25,25,25,81 on scale 250 leave 94, and 94*125 = 250*47, while 2*47 = 94. For every natural k, 2*k*5 = k*10. The box of four coordinates from 0 through 10 with sum at most 10 has 1001 cells, and 14*13*12*11 = 24*1001. Exactly 8 of the 16 deterministic strategies score +2 and the rest score -2, including the positive indices 0, 1, 4, 6, 9, 11, 14, and 15. The four strategies 0, 3, 12, and 15 hit each context-outcome pair once. The interval profiles (20,20,20), (0,0,10), and (1,2,15) close at 20, 10, and 12. The priced distances meet 2*2*1 = 4, 2*0*1 = 0, and 2*4*3*5 = 8*3*5, with 12*5 = 20*3. On the 4-cycle, an adjacent pair overlaps in one vertex and the opposite pair overlaps in none, and a later edge misses the shared vertices. The biased closing value is 2. The closing-mass interval is (0,0), and 2*(1-0) = 2. The row sums 2+0+0+1 and 1+1+1+0 both equal 3, and the three pairwise column sums agree. There are 10 compositions of 2 into 4 parts, and 40 ordered triples whose adjacent row sides agree. The constant-row numerals are 2*1+0 = 2, 2+1 = 3, and 0+0 = 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Bell checks stay at DER-200.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+        "lean_module": "CognitiveWarfare.ProbabilisticGluing",
+        "receipt_json": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+        "lean_theorems": [
+          "price_unique_through_eight",
+          "gap_numerators_through_eight",
+          "distance_cross_through_eight",
+          "symmetric_chsh",
+          "asymmetric_chsh",
+          "tenth_scale",
+          "tenth_grid_count",
+          "deterministic_scores",
+          "uniform_four_hits",
+          "odd_mass_profiles",
+          "priced_cycle_distances",
+          "square_overlaps",
+          "biased_closing",
+          "biased_interval",
+          "biased_row_sums",
+          "composition_count",
+          "consistent_triple_count",
+          "constant_row_cells"
+        ],
+        "rust_checks": ["code/rust/tests/cw_probabilistic_gluing.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10551",
+      "code": "CW-M12-GLUE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Separator packing, forest bound, and component roots",
+      "statement": "For natural numbers x, y, and z, (y+z)+(x+z)+(x+y) equals (x+y+z)+(x+y+z), and twice the left side equals 4*(x+y+z). The packing numerals are 3*1*2 = 2*3, 1*2 = 2, 2 < 3, and 4 = 2*2. The capacity numeral is 1*2*6 = 4*3*1. Separator costs are 4+5 = 9, 2+5 = 7, and 2+4 = 6, with 6 < 7 < 9, and the unit cost is 2+2 = 4. The forest numeral is 1*2+1*3 = 5, with 2*5*3 = 6*5 and 10*3 = 6*5. The lighter-context comparison is 2*2 = 4 and 1*3 < 4*2. Elimination lengths 1, 2, and 3 are at most 3, the parent indices satisfy 0 < 1, 1 < 2, and 1 < 3, and the assigned indices 3 and 2 are below 4. After joining index 3 with 0 and then index 0 with 4, the roots are 4, 1, 2, 4, and 4. The singleton gap is (3-2)+(3-2) = 2 and the complement is 5-2 = 3. Also 2^5 = 32, a shift by 5 equals 32, a shift by 130 equals 2^130, and an index list of 130 positions has length 130. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The contextual-fraction checks stay at DER-201.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+        "lean_module": "CognitiveWarfare.ProbabilisticGluing",
+        "receipt_json": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+        "lean_theorems": [
+          "two_sum",
+          "l1_diracs",
+          "packing_bounds",
+          "capacity_sixth",
+          "separator_costs",
+          "forest_bound",
+          "lighter_context",
+          "elimination_shape",
+          "component_roots",
+          "singleton_l1",
+          "word_powers",
+          "independent_width"
+        ],
+        "rust_checks": ["code/rust/tests/cw_probabilistic_gluing.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10552",
+      "code": "CW-M12-CLICK",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Archived ray table, matchings, and hyperplane masks",
+      "statement": "The 18 archived rays have components in {-1, 0, 1}, each first nonzero component is +1, and the rays are pairwise distinct. Sorting each of the 9 earlier bases agrees with the later bases under the index map 0, 1, 3, 5, 2, 7, 4, 6, 8. Distinct rays inside each earlier basis are orthogonal, and those 9 bases contribute 54 ordered pairs. Each ray meets exactly two later contexts, and those contexts are the archived endpoints. The matching 1, 11, 7, 12 with extra ray 16 has hit sum 9, extra hit 1, and four mutual hits of 2. The matching 1, 7, 9, 14 with extra ray 17 has the same hit pattern. Every local selection on the 4-vertex 6-edge graph has defect sum 4. Of the 4096 endpoint masks, 2401 are feasible, and 7*7*7*7 = 2401. The triple normals of the 18 rays produce 96 distinct support masks, the three generating rays are orthogonal to each normal, and the largest off-support count is 7. The first four dots with (0, 0, 1, 0) are 1, 0, 0, and 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Report-only acceptance stays at DER-153.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+        "lean_module": "CognitiveWarfare.ProbabilisticGluing",
+        "receipt_json": "dag/derivations/cw_migration/probabilistic_gluing_verification.json",
+        "lean_theorems": [
+          "basis_geometry",
+          "archived_matchings",
+          "k4_selection_sum",
+          "k4_feasible",
+          "hyperplane_patterns",
+          "first_ray_support"
+        ],
+        "rust_checks": ["code/rust/tests/cw_probabilistic_gluing.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8027",
+      "code": "CW-M12-PROSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Pivot limits and search branches stay unformalized",
+      "statement": "Pivot search order, tableau-size branches, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose are not finite Bool or Int identities in CognitiveWarfare.ProbabilisticGluing. The one-click census beyond the two archived matchings and the K4 count is likewise unformalized. They stay owed. Triangle parity is DER-10549. Cycle numerals are DER-10550. Separator numerals are DER-10551. The archived ray table is DER-10552. Bell checks stay at DER-200.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -156059,6 +156229,66 @@
       "to": "OWE-8026",
       "kind": "motivates_bridge",
       "note": "Pivot search and named error enumerations stay owed beside the Bell checks at DER-200."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10549",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the triangle census."
+    },
+    {
+      "from": "DER-52",
+      "to": "DER-10549",
+      "kind": "extends_to",
+      "note": "Records the triangle census beside the three-window obstruction at DER-52."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10550",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the losing-mass prices."
+    },
+    {
+      "from": "DER-200",
+      "to": "DER-10550",
+      "kind": "extends_to",
+      "note": "Records the losing-mass prices beside the Bell checks at DER-200."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10551",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the separator packing numerals."
+    },
+    {
+      "from": "DER-201",
+      "to": "DER-10551",
+      "kind": "extends_to",
+      "note": "Records the separator packing numerals beside the contextual-fraction checks at DER-201."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10552",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the archived ray table."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10552",
+      "kind": "extends_to",
+      "note": "Records the archived ray table beside report-only acceptance at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8027",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unformalized pivot limits."
+    },
+    {
+      "from": "DER-200",
+      "to": "OWE-8027",
+      "kind": "motivates_bridge",
+      "note": "Pivot limits and amplitude prose stay owed beside the Bell checks at DER-200."
     }
   ],
   "admissions_catalog": {
@@ -156160,11 +156390,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 696,
+      "count": 700,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2534,
+      "count": 2535,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -156173,9 +156403,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 696 derived results (checked by 13545 constructive Lean 4.33.0 theorems across 530 modules with 100% theorem coverage and Rust check programs), 2534 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2521 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3240-node derivation DAG is explicitly typed as DERIVED (696), OWED (2534), or IMAGINED (10), all 13545 theorems across 530 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 700 derived results (checked by 13586 constructive Lean 4.33.0 theorems across 531 modules with 100% theorem coverage and Rust check programs), 2535 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2522 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3245-node derivation DAG is explicitly typed as DERIVED (700), OWED (2535), or IMAGINED (10), all 13586 theorems across 531 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

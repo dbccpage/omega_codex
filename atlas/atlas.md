@@ -64,6 +64,10 @@ The perception-divergence thresholds, residuals, and cascade counts are recorded
 The half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals are recorded on a side branch. Checked statements are DER-10545 through DER-10548 in `CognitiveWarfare.DeficiencyLp`, with host admission from OWE-01. The fibre criterion stays at DER-117. Bell checks stay at DER-200. The query budget stays at DER-152. Report-only acceptance stays at DER-153. OWE-8026 keeps pivot search order and named error enumerations unformalized. The note is [der_10545_deficiency_lp.md](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
 
 
+## Probabilistic gluing and cycle repair
+
+The triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table are recorded on a side branch. Checked statements are DER-10549 through DER-10552 in `CognitiveWarfare.ProbabilisticGluing`, with host admission from OWE-01. The three-window obstruction stays at DER-52. Bell checks stay at DER-200. The contextual-fraction checks stay at DER-201. Report-only acceptance stays at DER-153. OWE-8027 keeps pivot limits, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose unformalized. The note is [der_10549_probabilistic_gluing.md](../dag/derivations/cw_migration/der_10549_probabilistic_gluing.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.

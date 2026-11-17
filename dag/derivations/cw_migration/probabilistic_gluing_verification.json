@@ -1,0 +1,83 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+  "source_sha256": "e0637bdf517fa146cb4a5b136667e4437b63756bac17a8d9e1d898309cd14b7a",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 41,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "triangle_parity": [
+      "propext"
+    ],
+    "triangle_all_unequal": [
+      "propext"
+    ],
+    "triangle_pairs": [
+      "propext"
+    ],
+    "triangle_projections": [
+      "propext"
+    ],
+    "triangle_mask_count": [
+      "propext"
+    ],
+    "price_unique_through_eight": [],
+    "gap_numerators_through_eight": [],
+    "distance_cross_through_eight": [],
+    "symmetric_chsh": [],
+    "asymmetric_chsh": [],
+    "tenth_scale": [
+      "propext"
+    ],
+    "tenth_grid_count": [],
+    "deterministic_scores": [
+      "propext"
+    ],
+    "uniform_four_hits": [
+      "propext"
+    ],
+    "odd_mass_profiles": [],
+    "priced_cycle_distances": [],
+    "square_overlaps": [],
+    "biased_closing": [],
+    "biased_interval": [],
+    "biased_row_sums": [],
+    "composition_count": [],
+    "consistent_triple_count": [],
+    "constant_row_cells": [],
+    "two_sum": [
+      "propext"
+    ],
+    "l1_diracs": [
+      "propext"
+    ],
+    "packing_bounds": [],
+    "capacity_sixth": [],
+    "separator_costs": [],
+    "forest_bound": [],
+    "lighter_context": [],
+    "elimination_shape": [],
+    "component_roots": [],
+    "singleton_l1": [],
+    "word_powers": [],
+    "independent_width": [],
+    "basis_geometry": [
+      "propext"
+    ],
+    "archived_matchings": [],
+    "k4_selection_sum": [],
+    "k4_feasible": [
+      "propext"
+    ],
+    "hyperplane_patterns": [
+      "propext"
+    ],
+    "first_ray_support": []
+  }
+}

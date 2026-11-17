@@ -40226,3 +40226,57 @@ For integers c, d, q, r, and delta, the outer gap c*(2*q+delta) + d*((3+3)-(2*q+
 Pivot search order, named error enumerations, and malformed-row branches in the deficiency comparison are not finite Bool or Int identities in CognitiveWarfare.DeficiencyLp. They stay owed. The loss-gap numerals are DER-10545. Bell checks stay at DER-200.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10549"></a>
+
+## DER-10549 · Eight-mask triangle census
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For each of the 8 edge-sign masks, a global 3-bit assignment exists exactly when the three signs have even parity, and the all-unequal mask 7 has neither. Every pair of edges and every singleton projection is realized by some assignment. Exactly 4 of the 8 masks are even, and the mask list has length 8. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The three-window obstruction stays at DER-52.
+
+- Lean: `CognitiveWarfare.ProbabilisticGluing`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10550"></a>
+
+## DER-10550 · Losing-mass prices, tenth grid, and biased cycle numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For each cycle length n from 3 through 8, the price 2 + (i+2) mod n is smallest at i = n-2 and equals 2 there, and it is strictly larger at every other index. The gap numerator identity 2*n*n - n*(n-1) = n*(n+1) holds, and the distance cross-multiplication 2*2*(n+1)*(3*n) = 2*(n+1)*(3*2*n) holds with both 2*(n+1) and 3*n positive. The symmetric losses 3,3,3,3 on scale 20 leave numerator 8, and 8*5 = 20*2, while 2*8*5 = 4*20. The asymmetric losses 25,25,25,81 on scale 250 leave 94, and 94*125 = 250*47, while 2*47 = 94. For every natural k, 2*k*5 = k*10. The box of four coordinates from 0 through 10 with sum at most 10 has 1001 cells, and 14*13*12*11 = 24*1001. Exactly 8 of the 16 deterministic strategies score +2 and the rest score -2, including the positive indices 0, 1, 4, 6, 9, 11, 14, and 15. The four strategies 0, 3, 12, and 15 hit each context-outcome pair once. The interval profiles (20,20,20), (0,0,10), and (1,2,15) close at 20, 10, and 12. The priced distances meet 2*2*1 = 4, 2*0*1 = 0, and 2*4*3*5 = 8*3*5, with 12*5 = 20*3. On the 4-cycle, an adjacent pair overlaps in one vertex and the opposite pair overlaps in none, and a later edge misses the shared vertices. The biased closing value is 2. The closing-mass interval is (0,0), and 2*(1-0) = 2. The row sums 2+0+0+1 and 1+1+1+0 both equal 3, and the three pairwise column sums agree. There are 10 compositions of 2 into 4 parts, and 40 ordered triples whose adjacent row sides agree. The constant-row numerals are 2*1+0 = 2, 2+1 = 3, and 0+0 = 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Bell checks stay at DER-200.
+
+- Lean: `CognitiveWarfare.ProbabilisticGluing`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10551"></a>
+
+## DER-10551 · Separator packing, forest bound, and component roots
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For natural numbers x, y, and z, (y+z)+(x+z)+(x+y) equals (x+y+z)+(x+y+z), and twice the left side equals 4*(x+y+z). The packing numerals are 3*1*2 = 2*3, 1*2 = 2, 2 < 3, and 4 = 2*2. The capacity numeral is 1*2*6 = 4*3*1. Separator costs are 4+5 = 9, 2+5 = 7, and 2+4 = 6, with 6 < 7 < 9, and the unit cost is 2+2 = 4. The forest numeral is 1*2+1*3 = 5, with 2*5*3 = 6*5 and 10*3 = 6*5. The lighter-context comparison is 2*2 = 4 and 1*3 < 4*2. Elimination lengths 1, 2, and 3 are at most 3, the parent indices satisfy 0 < 1, 1 < 2, and 1 < 3, and the assigned indices 3 and 2 are below 4. After joining index 3 with 0 and then index 0 with 4, the roots are 4, 1, 2, 4, and 4. The singleton gap is (3-2)+(3-2) = 2 and the complement is 5-2 = 3. Also 2^5 = 32, a shift by 5 equals 32, a shift by 130 equals 2^130, and an index list of 130 positions has length 130. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The contextual-fraction checks stay at DER-201.
+
+- Lean: `CognitiveWarfare.ProbabilisticGluing`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10552"></a>
+
+## DER-10552 · Archived ray table, matchings, and hyperplane masks
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The 18 archived rays have components in {-1, 0, 1}, each first nonzero component is +1, and the rays are pairwise distinct. Sorting each of the 9 earlier bases agrees with the later bases under the index map 0, 1, 3, 5, 2, 7, 4, 6, 8. Distinct rays inside each earlier basis are orthogonal, and those 9 bases contribute 54 ordered pairs. Each ray meets exactly two later contexts, and those contexts are the archived endpoints. The matching 1, 11, 7, 12 with extra ray 16 has hit sum 9, extra hit 1, and four mutual hits of 2. The matching 1, 7, 9, 14 with extra ray 17 has the same hit pattern. Every local selection on the 4-vertex 6-edge graph has defect sum 4. Of the 4096 endpoint masks, 2401 are feasible, and 7*7*7*7 = 2401. The triple normals of the 18 rays produce 96 distinct support masks, the three generating rays are orthogonal to each normal, and the largest off-support count is 7. The first four dots with (0, 0, 1, 0) are 1, 0, 0, and 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.ProbabilisticGluing`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8027"></a>
+
+## OWE-8027 · Pivot limits and search branches stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Pivot search order, tableau-size branches, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose are not finite Bool or Int identities in CognitiveWarfare.ProbabilisticGluing. The one-click census beyond the two archived matchings and the K4 count is likewise unformalized. They stay owed. Triangle parity is DER-10549. Cycle numerals are DER-10550. Separator numerals are DER-10551. The archived ray table is DER-10552. Bell checks stay at DER-200.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

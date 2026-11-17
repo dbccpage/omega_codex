@@ -139,3 +139,7 @@ path = "tests/cw_divergence.rs"
 [[test]]
 name = "cw_deficiency_lp"
 path = "tests/cw_deficiency_lp.rs"
+
+[[test]]
+name = "cw_probabilistic_gluing"
+path = "tests/cw_probabilistic_gluing.rs"

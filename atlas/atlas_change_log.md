@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Probabilistic gluing and cycle repair
+
+[DER-10549](atlas_claim_ledger.md#der-10549) through [DER-10552](atlas_claim_ledger.md#der-10552), with [OWE-8027](atlas_claim_ledger.md#owe-8027). [Derivation](../dag/derivations/cw_migration/der_10549_probabilistic_gluing.md).
+
+Added the triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table. Pivot limits, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose stay owed. The three-window obstruction remains at DER-52.
+
 ## Deficiency LP and bounded loss
 
 [DER-10545](atlas_claim_ledger.md#der-10545) through [DER-10548](atlas_claim_ledger.md#der-10548), with [OWE-8026](atlas_claim_ledger.md#owe-8026). [Derivation](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
