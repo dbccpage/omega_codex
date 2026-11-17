@@ -16,7 +16,7 @@ Prior work this module leans on and does not restate: `Setting`, reading `A`, `I
 NineReadings (DER-103); `PtdRel`, `Hom`, `loop`, `hom_ext` of PointedInitiality (DER-102);
 `edge`, `edge_holds`, `edge_irrefl_iff`, `qRel` of PointingFloor (DER-331); `BoolComp` of
 LocatedCellPrices; `WLEM` of ApartnessSchemaPrices (DER-90). Related and not restated:
-`instance_without_law_allows_singleton` of PrimitiveTermsFloor (DER-45) and
+`instance_without_law_allows_singleton` of PrimitiveAdmissionFloor (DER-45) and
 `not_forced_of_model` of Beginning (DER-333).
 
 Content.
