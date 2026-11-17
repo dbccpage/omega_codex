@@ -2002,6 +2002,16 @@
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json"
     },
     {
+      "module": "LinkCensus",
+      "namespace": "OmegaCodex.LinkCensus.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json"
+    },
+    {
       "module": "WitnessedDifference.NineReadings",
       "namespace": "WitnessedDifference.NineReadings.",
       "allowed_axioms": [

@@ -25,7 +25,7 @@ mod streaming;
 #[path="../../../../../dag/derivations/08_succession/lggr_history_recovery/source/rust/history.rs"]
 mod source;
 const DIR: &str = "dag/derivations/08_succession/lggr_history_recovery";
-const INPUTS_SHA: &str = "03158496c085b3f47293268dbd01b9e7e5cc6c0f81f9f4e2bfb2018c83e98c9b";
+const INPUTS_SHA: &str = "52c90d99e8ca1dc81d80984a8c471a39f65f2a55141035bcd91d5021bbc96289";
 fn verify_inputs() {
     let root = repo_root();
     let raw = fs::read_to_string(root.join(DIR).join("inputs_u0_relocation.json"))

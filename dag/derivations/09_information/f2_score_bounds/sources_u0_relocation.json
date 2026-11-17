@@ -84,7 +84,7 @@
     },
     {
       "path": "lakefile.toml",
-      "sha256": "49d04142c91e6801dd8892adf58dca7d1bf1679baaaaef2d5570b2d14b9f6ad2"
+      "sha256": "c3ec218d408015eff252345996d660596fe7b9d7893584dabcd6971310e2ce21"
     },
     {
       "path": "lean-toolchain",

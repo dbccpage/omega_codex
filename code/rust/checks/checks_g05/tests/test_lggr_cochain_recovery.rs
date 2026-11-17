@@ -38,7 +38,7 @@ mod canon;
 #[path="../../../../../dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs"]
 mod streaming;
 const DIR: &str = "dag/derivations/06_wdp/lggr_cochain_recovery";
-const INPUTS_SHA: &str = "299d7c982d7b7654332087952f024b7c8b837014c0bc9bc71941a7a89055181a";
+const INPUTS_SHA: &str = "7fba6a8357d7ec896f2308ea7783b4578b72e1d4241aeb3154c5779b298562f5";
 fn verify_inputs() {
     let root = repo_root();
     let raw = fs::read_to_string(root.join(DIR).join("inputs_u0_relocation.json"))

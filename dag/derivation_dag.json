@@ -4304,6 +4304,16 @@
       ]
     },
     {
+      "module": "LinkCensus",
+      "source": "lean4/LinkCensus.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.EnergySlopeExperiment",
       "source": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
       "receipt": "dag/derivations/09_information/lean_receipts/energy_slope_recovery_verification.json",
@@ -72158,10 +72168,10 @@
       "id": "OWE-3979",
       "code": "INTAKE-3979",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Link census: K=2 gives (64, 7, 2); K=3 gives (32768, 243, 64).",
-      "statement": "Recovered claim (low value): Link census: K=2 gives (64, 7, 2); K=3 gives (32768, 243, 64). Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), census. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-708. One incidence is (2, 1, 1) and two incidences are (64, 7, 2). Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop link_census returns (32768, 243, 64) for three incidences. Source: dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), section 9.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117384,6 +117394,44 @@
           "dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md"
         ]
       }
+    },
+    {
+      "id": "DER-708",
+      "code": "LINK-CENSUS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Link census on incidence poles",
+      "statement": "In lean4/LinkCensus.lean (section 9 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md; formal distinctions for the one-incidence and two-incidence triples and for the three-incidence presentation count, and a performed Rust execution of the same loop for the class counts; none an operational specification). Poles are 0 .. 2*k. A presentation is any subset of the unordered pairs. It is faithful when the two poles of each incidence stay in different classes, and two-point when it is faithful and has exactly two classes. census_k1 is (2, 1, 1) and census_k2 is (64, 7, 2). Three incidences have 15 unordered pairs (edges_k3), so the presentation count is 32768 (census_k3_total). censusFrom_total says the first component of a fuel-bounded walk equals the starting total plus the fuel. The Rust function link_census returns (32768, 243, 64) on three incidences. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3979.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/LinkCensus.lean",
+        "lean_module": "LinkCensus",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json",
+        "lean_theorems": [
+          "census_k1",
+          "census_k2",
+          "censusFrom_total",
+          "edges_k3",
+          "census_k3_total"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/link_census.rs",
+          "code/rust/checks/checks_g02/tests/test_link_census.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_708_link_census.md",
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -117602,6 +117650,18 @@
       "to": "OWE-3978",
       "kind": "extends_to",
       "note": "DER-707 discharges satisfiability under exchange of end labels."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-708",
+      "kind": "requires_admission",
+      "note": "Node DER-708 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-708",
+      "to": "OWE-3979",
+      "kind": "extends_to",
+      "note": "DER-708 discharges the link census on one, two and three incidences."
     },
     {
       "from": "OWE-01",
@@ -161846,7 +161906,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 731,
+      "count": 732,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -161859,9 +161919,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 731 derived results (checked by 13823 constructive Lean 4.33.0 theorems across 543 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2567 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3353-node derivation DAG is explicitly typed as DERIVED (731), OWED (2612), or IMAGINED (10), all 13823 theorems across 543 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 732 derived results (checked by 13828 constructive Lean 4.33.0 theorems across 544 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2566 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3354-node derivation DAG is explicitly typed as DERIVED (732), OWED (2612), or IMAGINED (10), all 13828 theorems across 544 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

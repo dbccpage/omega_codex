@@ -11726,6 +11726,18 @@ In lean4/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01)); the two-pole model of [DER-9140](#der-9140)
 - Derivation: [dag/derivations/01_pregenesis/der_707_label_exchange.md](../dag/derivations/01_pregenesis/der_707_label_exchange.md)
 
+<a id="der-708"></a>
+
+## DER-708 · Link census on incidence poles
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In lean4/LinkCensus.lean (section 9 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md; formal distinctions for the one-incidence and two-incidence triples and for the three-incidence presentation count, and a performed Rust execution of the same loop for the class counts; none an operational specification). Poles are 0 .. 2*k. A presentation is any subset of the unordered pairs. It is faithful when the two poles of each incidence stay in different classes, and two-point when it is faithful and has exactly two classes. census_k1 is (2, 1, 1) and census_k2 is (64, 7, 2). Three incidences have 15 unordered pairs (edges_k3), so the presentation count is 32768 (census_k3_total). censusFrom_total says the first component of a fuel-bounded walk equals the starting total plus the fuel. The Rust function link_census returns (32768, 243, 64) on three incidences. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3979.
+
+- Discharges: [OWE-3979](#owe-3979)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Derivation: [dag/derivations/01_pregenesis/der_708_link_census.md](../dag/derivations/01_pregenesis/der_708_link_census.md)
+
 <a id="der-706"></a>
 
 ## DER-706 · The one-way rebuild is the pointing-floor rebuild
@@ -22937,9 +22949,9 @@ Discharged by DER-707. An end exchange assigns to each incidence an involution o
 
 ## OWE-3979 · Link census: K=2 gives (64, 7, 2); K=3 gives (32768, 243, 64).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Link census: K=2 gives (64, 7, 2); K=3 gives (32768, 243, 64). Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), census. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-708. One incidence is (2, 1, 1) and two incidences are (64, 7, 2). Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop link_census returns (32768, 243, 64) for three incidences. Source: dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), section 9.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9150](#der-9150)

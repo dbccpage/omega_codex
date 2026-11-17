@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Link census on one, two and three incidences
+
+[DER-708](atlas_claim_ledger.md#der-708) records the finite link census. One incidence is `(2, 1, 1)` and two incidences are `(64, 7, 2)`. Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop returns `(32768, 243, 64)` for three incidences. Axioms in the receipt are `propext` and `Quot.sound`; `edges_k3` uses none. The count is not a minimum: no comparison class and no cost measure are fixed. The node discharges OWE-3979. OWE-44 stays open. Nothing was deleted: the route-foundation note remains a cited record.
+
 ## End labels are a coordinate choice
 
 [DER-707](atlas_claim_ledger.md#der-707) records that an involution of the two end labels at each incidence leaves local non-collapse and the existence of a completion unchanged (`no_local_collapse_iff_renamed`, `completion_invariant`). The two-pole identification is the one in [DER-9140](atlas_claim_ledger.md#der-9140). Axioms in the receipt are `propext` and `Quot.sound`. The finite sample on three incidences is not a minimum: no comparison class and no cost measure are fixed. The node discharges OWE-3978. OWE-44 stays open. Nothing was deleted: the codex extension note remains a cited record.

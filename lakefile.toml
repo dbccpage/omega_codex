@@ -5,6 +5,7 @@ defaultTargets = [
   "MirrorNonIdentification",
   "IncidenceIdentity",
   "IncidenceLabelExchange",
+  "LinkCensus",
   "IncidenceBudgets",
   "IncidenceGraphBudgets",
   "ZeroEquivalence",
@@ -89,6 +90,10 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "IncidenceLabelExchange"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "LinkCensus"
 srcDir = "lean4"
 
 [[lean_lib]]
