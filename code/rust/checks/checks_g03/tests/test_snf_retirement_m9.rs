@@ -12,6 +12,7 @@ use std::process::Command;
 use std::sync::OnceLock;
 
 const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
+const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
 const SENTENCE: &str = "A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.";
 const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md";
 const NOTE: &str = "dag/derivations/10_snf_retirement/m9_bqnf_slice.md";
@@ -146,7 +147,7 @@ fn check_global(dag: &J, spine: &J, rows: &[Row]) {
     let mut fresh: Vec<String> = ids.iter().filter(|id| in_block(id, "DER-", 10000, 10049) || in_block(id, "OWE-", 7800, 7849)).cloned().collect();
     fresh.sort();
     assert_eq!(fresh, vec!["DER-10000", "DER-10001", "DER-10002", "DER-10003", "DER-10004", "DER-10005", "DER-10006"]);
-    let base = J::parse(&String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{BASE}:dag/derivation_dag.json")])).unwrap()).expect("base dag");
+    let base = J::parse(&String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{UPSTREAM}:dag/derivation_dag.json")])).unwrap()).expect("base dag");
     for n in dag.g("nodes").items() {
         let id = n.g("id").as_str().unwrap_or("");
         if !forbidden_id(id) { continue; }
