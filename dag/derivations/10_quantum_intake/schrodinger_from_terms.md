@@ -15,6 +15,13 @@ U = K/G(a)), the census carrier is named (Z[ζ_p], characteristic zero), the N =
 composition case is split off, the root-order census carries its bounds, and §6 now
 records a p = 5 counterexample from the review.
 
+Further review of the same PR distinguishes the reduced phase denominator from
+its numerator, supplies a self-composing p = 5 counterexample in the fixed shift
+coordinate, and records an exhaustive p = 5 reduction under diagonal gauge and
+global phase. The added Lean and Rust regressions are source-reviewed; native
+replay remains required because the review environment has neither toolchain.
+See `experiments/swarm3/review_293.md` for the exact verification boundary.
+
 ## 1. What the whiteboard path needs
 
 The textbook route has five inputs. Only the first two are mathematics; the rest are
@@ -96,7 +103,10 @@ So at p = 3, 5, 7, translation invariance plus mass keeping **forces** the step 
 to be quadratic in the step. The linear part b is a momentum offset and e a global
 phase. For every prime p this matches a known theorem on planar functions over prime
 fields (Gluck 1990, Discrete Math. 80, 97–100; Rónyai and Szőnyi 1989; Hiramine 1989).
-We cite it as an imported theorem and do not check it beyond p = 7.
+We cite it as an imported theorem and do not check it beyond p = 7. A precise
+reference is Theorem 2.2 of Minami and Nakagawa, [On planar functions of elementary
+abelian p-group type](https://www.math.sci.hokudai.ac.jp/hmj/page/37-3/pdf/730.pdf)
+(2008), which states the prime-degree result and credits those authors.
 
 Then completing the square gives the plane-wave law. For c(d) = a d² + b d + e and
 G(a) = Σ_d z^(a d²): K e_k = G(a) · z^(e − (k + b)²/(4a)) · e_k, or in components
@@ -121,12 +131,15 @@ orthogonal rows) needs only a ring without zero divisors (`row_orth`, §7).
 ### (3) Why evolution is linear and keeps the norm
 
 Linear: the amplitude is a sum (DER-344, `mul_sum`), so linearity is the term OWE-118
-(amplitudes add), not a result. Norm keeping: no node derives it. The census above
-shows it **selects** the quadratic cost rather than following from it.
+(amplitudes add), not a result. Choosing mass keeping as a requirement is a term.
+On the stated algebraic terms, a nondegenerate quadratic cost does imply scaled
+mass keeping (`row_orth` and `row_diag`, §7). Conversely, in the shift-invariant
+characteristic-zero census, mass keeping selects the quadratic costs. Neither
+direction establishes that a physical evolution must satisfy those terms.
 
 K K† = p·I is scaled: the raw K multiplies the squared norm by p, and its eigenvalues
 carry the Gauss factor G(a). The step that keeps the norm exactly is U = G(a)⁻¹ K over
-Q(ζ_p), where G(a) G(a)* = p makes G(a) invertible: then U U† = I and, for b = 0,
+Q(ζ_p), where G(a) G(a)* = p makes G(a) invertible: then U U† = I and, for b = e = 0,
 U e_k = z^(−k²/(4a)) e_k, so U^p = I. The raw K returns only up to a scalar,
 K^p = G(a)^p·I; at p = 3, a = 1, G = 1 + 2ζ and K³ = (−3 − 6ζ)·I ≠ I
 (`raw_kernel_returns_up_to_the_gauss_scalar`, p ≤ 11). Dividing by √p instead leaves a
@@ -143,9 +156,10 @@ claim holds for V, and is sharper than it said for the kinetic part.
 
 ## 4. What a functional is
 
-A function takes a number and returns a number. A **functional** takes a whole path
-and returns one number. Finite form: a path is a list of integers, one per tick,
-and the action adds a cost for each step.
+A function maps inputs to outputs; its inputs need not be numbers. Here a
+**functional** is a function whose input is a whole path and whose output is one
+number. Finite form: a path is a list of integers, one per tick, and the action adds
+a cost for each step.
 
 Example (cost a = 1 per squared step, no potential), paths from 0 to 4 in three steps:
 
@@ -171,7 +185,7 @@ DER-174), and composition of the quadratic kernel is on main (DER-347).
 
 **One step further (scratch, not yet on main):** on Z/p, mass keeping plus translation
 invariance forces the quadratic step cost (p = 3, 5, 7), and under the normalised
-step U = K/G(a) (b = 0) the plane waves then evolve by z^(−k²/(4a)) per tick. That is
+step U = K/G(a) (b = e = 0) the plane waves then evolve by z^(−k²/(4a)) per tick. That is
 the exact discrete-time, discrete-space free
 evolution with a dispersion quadratic in momentum: the finite shape of W4, which the
 whiteboard had to put in by hand.
@@ -186,8 +200,11 @@ easy direction (quadratic ⇒ c(x+a) − c(x) is a bijection ⇒ K K† = p·I, 
 character sum of DER-176) and the plane-wave law by the shift reindexing already in
 DER-347; this also gives |G(a)|² = p and discharges OWE-3123 for prime p; (b) the Rust
 census of the appendix for p = 3, 5, 7 as the check of the hard direction, with the
-general prime case recorded as a cited known theorem. After that, the next step is
-OWE-120 item 2 (the limit) for the quadratic kernel only.
+general prime case recorded as a cited theorem. Before OWE-120 item 2 (the limit),
+specify a family of finite kernels, maps between their state spaces, compatible
+observables, a normalization and clock scaling, and a quantitative defect under
+those maps. A single exact finite identity supplies none of those choices. The
+concrete proposed operations are in `experiments/swarm3/review_293.md`.
 
 ## 6. Can the step cost change from place to place?
 
@@ -210,7 +227,7 @@ P(x) + Q(y) − 2axy, whose mixed difference is the constant −2a; this W has m
 differences (2, 4, 2, 1, 1) along y, and second differences in d at d = 0 of
 (0, 3, 3, 0, 4), varying with the site. Lean `phase_kernels_swarm/PlaceCostP5.lean`
 (`rows_flat`, `rep_mixed`, `not_rep`; core-only, axioms within propext and Quot.sound)
-and Rust `place_cost_p5.rs` (8 tests).
+and Rust `place_cost_p5.rs` (original suite: 8 tests; review regressions below).
 
 Why p = 3 closed: every K = ζ^(x σ(y)) keeps mass, and its mixed differences are
 σ(y + 1) − σ(y), constant iff σ is affine. All 6 permutations of Z/3 are affine; of the
@@ -223,10 +240,64 @@ kernels? One candidate is self-composition (Step 9: K·K is a scalar times a pha
 kernel). None of the 120 kernels ζ^(x σ(y)) at p = 5 self-composes, while the
 translation-invariant quadratic does (`none_of_the_sigma_kernels_self_composes`); at
 p = 3, 324 of the 486 keepers self-compose, 18 of them translation invariant
-(`p3_keepers_that_self_compose`). Whether mass keeping plus self-composition forces a
-relabelled quadratic at p = 5 is open; it is the revised swarm problem in
-`experiments/swarm3/problem_place_cost.md`. Not claimed: anything about gravity or a
-physical metric.
+(`p3_keepers_that_self_compose`). That excludes one structured family; it does not
+establish the converse for every table.
+
+**Mass keeping plus self-composition still does not force the fixed-coordinate
+family.** Use the same σ on both site indices:
+
+```text
+W(x,y) = (σ(y) − σ(x))² mod 5,
+W = [[0,4,1,4,1], [4,0,1,1,4], [1,1,0,4,4],
+     [4,1,4,0,1], [1,4,4,1,0]].
+```
+
+It is a simultaneous permutation conjugate of the usual quadratic kernel, so it
+keeps mass. Completing the square after the bijective substitution m ↦ σ(m) gives
+
+`K²(x,y) = G(2) ζ^(3 W(x,y))`, with `G(2) = 1 + 2ζ² + 2ζ³ ≠ 0`.
+
+The mixed differences at (0,0) and (0,1) are 2 and 4. Every fixed-coordinate
+`a(y−x)²+b(y−x)+f(y)−f(x)+g(x)` has constant mixed difference −2a, so this table is
+outside that family. The new `conjugated_*` Lean statements check finite count
+vectors and the obstruction; the two named Rust regressions replay mass keeping,
+all 25 square identities and the mixed differences. Their native replay is pending.
+
+The witness is inside the broader family when an arbitrary simultaneous site
+bijection is allowed. The translation operator must be transported with that
+bijection if it is to describe the same coordinates. Also, diagonal conjugation
+is a change of basis, whereas an arbitrary onsite factor g changes the dynamics;
+these operations must not be conflated.
+
+**Exhaustive p = 5 reduction (independent exact arithmetic; Rust replay pending).**
+Dephase a table by `Axy = Wxy − Wx0 − W0y + W00`. Its first row and column are zero,
+and each other row must permute 1,2,3,4. Checking pairwise row differences gives
+144 dephased mass-keeping tables. Write `W=A+r(x)+c(y)`. Diagonal conjugation and
+a global phase reduce it uniquely to `A+s(y)`, with `s(0)=0`; both operations
+preserve mass keeping and self-composition. Thus 144·5⁴ = 90,000 representatives
+cover every mass-keeping p = 5 table for this question.
+
+Exactly 480 representatives self-compose. They are precisely
+`Wxy = k u(x)u(y) + c u(y)² + d u(y)`, where u permutes Z/5 and fixes 0 and 1,
+`k,c ≠ 0`, and d is arbitrary. There are 6·4·4·5 = 480 such tables. Restoring the
+diagonal gauge and global phase gives 1,500,000 self-composing tables out of
+281,250,000 mass keepers. This supports the broader family with simultaneous site
+relabeling and arbitrary onsite phases at p = 5; it is a finite census, not an
+all-prime Lean classification. Only 24 canonical tables have constant diagonal
+(`c = −k`, `d = 0`) and belong to the ordinary translation-invariant quadratic
+orbit under diagonal gauge, simultaneous site relabeling and global phase.
+
+The revised swarm problem asks for the exact larger-prime obstruction or
+classification with the coordinate and equivalence terms fixed. Nothing here
+establishes a gravitational field or a physical metric.
+
+**Composition scope.** A self-composing kernel's phase-kernel output need not itself
+self-compose. At p = 7, `Wxy=xy+2y²` gives `K²=G(2)K'`, with
+`W'xy=6x²+5xy+y²`, but `(K')²=7J`, where Jxy is 1 for y=−x and 0 otherwise.
+The added Rust regression `p7_self_composition_is_not_closed_under_repeated_squaring`
+checks both stages as exact histograms. This is an obstruction to repeated closure
+of the all-entry-phase class, not a counterexample to the broader family-membership
+question. Its native replay is pending with the other review regressions.
 
 ## 7. Swarm: forcing ħ, the phases and the cycle (2026-11-17)
 
@@ -236,17 +307,28 @@ axioms within propext and Quot.sound, no sorry, no native_decide) and a Rust tes
 (integers only); both were re-run by the adversary and again by the thread on
 2026-11-17. The files sit in [`phase_kernels_swarm/`](phase_kernels_swarm/) next to
 this write-up, **unregistered**: no DAG node, no lake target, no cargo target yet (see
-"Next"). Statements below are the checked ones; each paragraph opens with the claim,
-then gives its bounds and terms.
+"Next"). These original checks are the author's recorded runs. The added numerator
+and simultaneous-relabeling regressions in this review have not been compiled here;
+their source and independent arithmetic checks are recorded separately. Each
+paragraph gives its bounds and terms.
 
 **ħ (`HbarTurnQuantum.lean`, theorems `forced_denominator`, `least_units`, `attained`,
-`units_not_forced`, general in N, M, A; Rust 4 tests).** On Z/N take the phase
+`units_not_forced`, general in N, M, A; original Rust suite: 4 tests).** On Z/N take the phase
 z^(A d²), z of order M. Being a function of d mod N (M | 2AN, M | AN²) and the
 mass-keeping test (M ∤ 2Au for 0 < u < N) force M / gcd(A, M) = D(N), with D(N) = N for
-odd N and 2N for even N. So the smallest step of action is 1/D(N) of a turn, reached at
-A = 1. The relabelling (M, A) → (kM, kA) keeps both tests and every readout, so the
-number of cost units per turn, the size of ħ, is a unit choice. **ħ itself is not
-forced; its fraction of a turn per site count is.** At N = 4 the test needs eight units
+odd N and 2N for even N. This fixes the order of the coefficient phase z^A and its
+reduced denominator; it does not fix its reduced numerator. At N=M=5, A=1 and A=2
+both pass WD and Orth, but the phase at displacement 1 is respectively 1/5 and 2/5
+of a turn. For A=2 the phases appearing at individual displacements are 0, 2/5
+and 3/5; the increment 1/5 belongs to the generated phase group and need not occur
+as a single-step phase. `coefficient_phase_not_forced` and
+`denominator_does_not_fix_the_coefficient_phase` record this regression.
+
+The representative A=1, M=D(N) attains the least denominator. The relabelling
+(M, A) → (kM, kA) keeps both tests and every readout, so M itself depends on the
+cost-unit convention. **The denominator is forced on these arithmetic terms;
+neither a unique coefficient fraction nor a physical value of ħ is forced.**
+At N = 4 the test needs eight units
 per turn, so the z = i kernel of DER-345 already fails mass keeping. Orthogonality and
 composition are separate tests, though: with an eighth root w the quadratic kernel's
 first row (1, w, −1, w) keeps mass, but its square has first row
@@ -292,17 +374,18 @@ composes, and their phases are not confined (N = 8, M = 8: 32 of 64 use order 8)
 tested bounds (N-th roots at N = 3, 5, 7; i at N = 2); for every odd prime p, at M = p,
 the forward direction (quadratic ⇒ mass keeping) is in Lean and the converse is the
 cited planar-function theorem; arbitrary M is open. The cycle is forced (projective
-period p for K, period p for U = K/G(a)). The fraction of a turn per step of action is
-forced (1/D(N)); the size of ħ in cost units is not, it is a unit choice. The number of
-sites N is still not fixed by anything here.
+period p for K, period p for U = K/G(a)). The reduced denominator of the quadratic
+coefficient is D(N), while its reduced numerator remains free. A cost-unit change
+does not determine a physical ħ. The number of sites N is still not fixed here.
 
 **Next.** Register these as DAG nodes, moving their Lean from `phase_kernels_swarm/`
 into `lean4/` and their Rust into `code/rust`, as its own change. That waited on the
 terms rename of the DAG schema (#288), which landed on main as a76e3013, so it is now
 unblocked. `PlaceCostP5.lean` and `place_cost_p5.rs` (§6) came from the review, not the
-swarm, and go with them. The revised open question (§6: does self-composition exclude
-the p = 5 place-dependent kernels?) is the swarm problem in
-`experiments/swarm3/problem_place_cost.md`.
+swarm, and go with them after native replay of the new regressions. Section 6 now
+answers the fixed-coordinate question negatively and records the full p = 5
+canonical census. `experiments/swarm3/problem_place_cost.md` fixes the broader
+family and asks what survives beyond that checked finite scope.
 
 ## Appendix: the scratch check
 

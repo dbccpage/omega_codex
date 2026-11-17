@@ -1,5 +1,7 @@
-// place_cost_p5.rs: integers only. A place-dependent step cost at p = 5 that keeps mass
-// and is no relabelled quadratic (review of PR #293, 2026-11-17), and why p = 3 closed.
+// place_cost_p5.rs: integers only. Place-dependent p = 5 kernels outside the
+// fixed-coordinate quadratic family, including one that also self-composes.
+// Simultaneous site permutation, diagonal gauge, and onsite phases are distinct.
+// Review regressions added 2026-11-17 await native Rust replay.
 //
 // Elements of Z[z], z of exact order p prime, in characteristic zero: count vectors
 // n[j] (coefficient of z^j), equal in Z[z] iff their difference is a constant vector
@@ -178,4 +180,203 @@ fn p3_keepers_that_self_compose() {
         }
     }
     assert_eq!((keep, sc, ti), (486, 324, 18));
+}
+
+fn conjugated_quadratic_table() -> Table {
+    (0..5).map(|x| (0..5).map(|y| {
+        let d = (SIGMA[y] + 5 - SIGMA[x]) % 5;
+        d * d % 5
+    }).collect()).collect()
+}
+
+#[test]
+fn a_site_permuted_quadratic_keeps_mass_and_self_composes() {
+    let e = conjugated_quadratic_table();
+    assert_eq!(e, vec![
+        vec![0, 4, 1, 4, 1], vec![4, 0, 1, 1, 4],
+        vec![1, 1, 0, 4, 4], vec![4, 1, 4, 0, 1], vec![1, 4, 4, 1, 0],
+    ]);
+    assert!(keeps_mass(&e, 5));
+    assert!(self_composes(&e, 5));
+    let gauss2 = vec![1i64, 0, 2, 2, 0];
+    assert!(!zero_mod(&gauss2));
+    for x in 0..5 { for y in 0..5 {
+        let mut square = vec![0i64; 5];
+        for m in 0..5 { square[(e[x][m] + e[m][y]) % 5] += 1; }
+        // K^2(x,y) = G(2) z^{3 (sigma(y)-sigma(x))^2}, 2^{-1} = 3 mod 5.
+        // Equality of these count vectors is stronger than cyclotomic equality.
+        assert_eq!(square, rot(&gauss2, 3 * e[x][y] % 5));
+    }}
+}
+
+#[test]
+fn self_composition_does_not_force_quadratic_in_the_fixed_shift_coordinate() {
+    let e = conjugated_quadratic_table();
+    let m = mixed(&e, 5);
+    assert_eq!(&m[..5], &[2, 4, 2, 1, 1]);
+    assert_ne!(m[0], m[1]);
+    // Every a(y-x)^2+b(y-x)+f(y)-f(x)+g(x) has constant mixed difference.
+    // This excludes precisely that fixed-coordinate family. The witness IS a
+    // simultaneous site-permutation conjugate of the ordinary quadratic kernel;
+    // it does not refute equivalence classes allowing arbitrary site bijections.
+    for x in 0..5 { for y in 0..5 {
+        let d = (SIGMA[y] + 5 - SIGMA[x]) % 5;
+        assert_eq!(e[x][y], d * d % 5);
+    }}
+}
+
+/// Every mass-keeping p = 5 phase table can be dephased to a table A whose first
+/// row and column are zero. Each remaining row is (0, a permutation of 1..4),
+/// and every pair of rows has each difference residue exactly once.
+fn all_dephased_mass_tables_p5() -> Vec<Table> {
+    let rows: Vec<Vec<usize>> = perms(5).into_iter().filter(|r| r[0] == 0).collect();
+    assert_eq!(rows.len(), 24);
+    fn extend(prefix: &mut Table, rows: &[Vec<usize>], out: &mut Vec<Table>) {
+        if prefix.len() == 5 {
+            out.push(prefix.clone());
+            return;
+        }
+        for row in rows {
+            let compatible = prefix.iter().all(|other| {
+                let mut h = [0usize; 5];
+                for y in 0..5 { h[(row[y] + 5 - other[y]) % 5] += 1; }
+                h == [1; 5]
+            });
+            if compatible {
+                prefix.push(row.clone());
+                extend(prefix, rows, out);
+                prefix.pop();
+            }
+        }
+    }
+    let mut out = Vec::new();
+    extend(&mut vec![vec![0; 5]], &rows, &mut out);
+    out
+}
+
+#[test]
+fn complete_p5_census_modulo_diagonal_conjugacy_and_global_phase() {
+    // For any exponent table W, let
+    //   A[x][y] = W[x][y] - W[x][0] - W[0][y] + W[0][0],
+    //   r[x] = W[x][0] - W[0][0], c[y] = W[0][y].
+    // Then W=A+r[x]+c[y]. Diagonal conjugacy by z^r[x] leaves A+s[y]
+    // with s=r+c; a global phase makes s[0]=0. Both operations preserve
+    // mass keeping and scalar-times-phase self-composition. Thus the 144
+    // dephased A and 5^4 profiles s cover ALL p=5 tables, modulo those two
+    // operations. Each orbit has 5^5 raw tables. This uses Z[zeta_5]: exact
+    // order in an arbitrary characteristic is insufficient.
+    let dephased = all_dephased_mass_tables_p5();
+    assert_eq!(dephased.len(), 144);
+    assert!(dephased.iter().all(|a| keeps_mass(a, 5)));
+
+    // Finite classification to compare with the exhaustive census:
+    // A[x][y]=k*u[x]*u[y], s[y]=c*u[y]^2+d*u[y], all modulo 5,
+    // with u a permutation fixing 0 and 1, k,c != 0, and d arbitrary.
+    // There are 6*4*4*5 = 480 distinct canonical candidates.
+    let mut expected = std::collections::HashSet::new();
+    for u in perms(5).into_iter().filter(|u| u[0] == 0 && u[1] == 1) {
+        for k in 1..5 {
+            let a: Vec<usize> = (0..25).map(|i| k * u[i / 5] * u[i % 5] % 5).collect();
+            for c in 1..5 { for d in 0..5 {
+                let s: Vec<usize> = (0..5).map(|y| (c * u[y] * u[y] + d * u[y]) % 5).collect();
+                assert!(expected.insert((a.clone(), s)));
+            }}
+        }
+    }
+    assert_eq!(expected.len(), 480);
+
+    let (mut checked, mut accepted, mut accepting_a) = (0usize, 0usize, 0usize);
+    for a in &dephased {
+        let key_a: Vec<usize> = a.iter().flatten().copied().collect();
+        let mut per_a = 0;
+        for code in 0..5usize.pow(4) {
+            let mut n = code;
+            let mut s = vec![0usize; 5];
+            for y in 1..5 { s[y] = n % 5; n /= 5; }
+            let e: Table = (0..5).map(|x| (0..5).map(|y| (a[x][y] + s[y]) % 5).collect()).collect();
+            let actual = self_composes(&e, 5);
+            let predicted = expected.contains(&(key_a.clone(), s.clone()));
+            assert_eq!(actual, predicted, "A={a:?}, s={s:?}");
+            checked += 1;
+            per_a += actual as usize;
+        }
+        let symmetric = (0..5).all(|x| (0..5).all(|y| a[x][y] == a[y][x]));
+        assert_eq!(per_a, if symmetric { 20 } else { 0 });
+        accepted += per_a;
+        accepting_a += (per_a != 0) as usize;
+    }
+    assert_eq!((checked, accepted, accepting_a), (90_000, 480, 24));
+    assert_eq!(dephased.len() * 5usize.pow(9), 281_250_000); // all raw mass keepers
+    assert_eq!(accepted * 5usize.pow(5), 1_500_000); // all raw self-composing keepers
+}
+// Repeated-composition control using exact characteristic-zero cyclotomic helpers.
+// Native Rust replay is pending.
+
+#[test]
+fn p7_self_composition_is_not_closed_under_repeated_squaring() {
+    // In Z[zeta_7], W(x,y) = xy + 2y^2 keeps mass. Completing the square gives
+    // K^2 = G(2) K', with W'(x,y) = 6x^2 + 5xy + y^2 and
+    // G(2) = sum_m zeta_7^(2m^2) != 0. However, (K')^2 = 7J, where
+    // J(x,y) = 1 exactly when y = -x. Thus K self-composes but K' does not.
+    // Both identities below check all 49 entries as exact integer histograms.
+    let p = 7usize;
+    let w: Table = (0..p).map(|x| (0..p).map(|y|
+        (x * y + 2 * y * y) % p
+    ).collect()).collect();
+    let next: Table = (0..p).map(|x| (0..p).map(|y|
+        (6 * x * x + 5 * x * y + y * y) % p
+    ).collect()).collect();
+
+    assert!(keeps_mass(&w, p));
+    assert!(keeps_mass(&next, p));
+    assert!(self_composes(&w, p));
+    assert!(!self_composes(&next, p));
+
+    let mut gauss2 = vec![0i64; p];
+    for m in 0..p { gauss2[2 * m * m % p] += 1; }
+    assert_eq!(gauss2, vec![1, 2, 2, 0, 2, 0, 0]);
+    assert!(!zero_mod(&gauss2));
+
+    // G(2) conjugate(G(2)) = 7; the difference from 7 is 6 Phi_7.
+    let mut gauss_norm = vec![0i64; p];
+    for m in 0..p { for n in 0..p {
+        let a = 2 * m * m % p;
+        let b = 2 * n * n % p;
+        gauss_norm[(a + p - b) % p] += 1;
+    }}
+    assert_eq!(gauss_norm, vec![13, 6, 6, 6, 6, 6, 6]);
+    assert!(zeq(&gauss_norm, &[7, 0, 0, 0, 0, 0, 0]));
+
+    let (mut nonzero, mut zero) = (0usize, 0usize);
+    for x in 0..p { for y in 0..p {
+        let mut square = vec![0i64; p];
+        let mut next_square = vec![0i64; p];
+        for m in 0..p {
+            square[(w[x][m] + w[m][y]) % p] += 1;
+            next_square[(next[x][m] + next[m][y]) % p] += 1;
+        }
+
+        // 8 = 1 mod 7, so 2y^2 - (x+y)^2/(4*2)
+        // equals 6x^2 + 5xy + y^2. Count equality is stronger than zeq.
+        assert_eq!(square, rot(&gauss2, next[x][y]),
+            "first square at ({},{})", x, y);
+        assert!(!zero_mod(&square));
+
+        if (x + y) % p == 0 {
+            // The intermediate phase is constantly zero: sum = 7.
+            assert_eq!(next_square, vec![7, 0, 0, 0, 0, 0, 0],
+                "second square at ({},{})", x, y);
+            assert!(!zero_mod(&next_square));
+            nonzero += 1;
+        } else {
+            // The intermediate phase hits every residue once: sum = 0.
+            assert_eq!(next_square, vec![1; p],
+                "second square at ({},{})", x, y);
+            assert!(zero_mod(&next_square));
+            zero += 1;
+        }
+    }}
+    assert_eq!((nonzero, zero), (7, 42));
+    // Consequently K^4 = 7 G(2)^2 J is sparse. One selfcomposition receipt
+    // does not certify closure under repeated squaring or arbitrary products.
 }

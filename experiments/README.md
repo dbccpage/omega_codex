@@ -16,6 +16,6 @@ Rules for this folder:
 
 | Folder | What it is | Landed |
 |---|---|---|
-| `swarm3/` | Five-seat OpenAI swarm (Sol and Astra proposers, local rustc/lean check, Sol falsifiers, Astra integrator) for the phase-kernel problem family. Laptop only: the cloud box cannot reach OpenAI. | Nothing yet. First problems: `problem_seed_false.md` (calibration), `problem_place_cost.md`. |
+| `swarm3/` | Five-seat OpenAI swarm with optional local Rust/Lean execution, advisory falsifiers and an integrator. Generated code is recorded without execution by default; results retain candidate status. | No DAG promotion. `review_293.md` records the finite p=5 classification, regression sources and pending native gates. Problems: `problem_seed_false.md` and the explicitly scoped p=7 `problem_place_cost.md`. |
 
 Started 2026-11-17 at Jeremy's request.

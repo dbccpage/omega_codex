@@ -39,9 +39,14 @@ family of Theorem 7.
   the four obstructions mapped to nodes and owed items, a finite example of a functional,
   and a scratch census on Z/p (p = 3, 5, 7) where mass keeping forces a quadratic step
   cost. Registers no node; names the next obligation.
-- `phase_kernels_swarm/`: the four checked swarm results of that write-up's §7 (ħ as a
-  turn fraction, mass keeping for every odd prime, the cycle period, the root order),
-  each a core-only Lean file and an integer-only Rust test file, plus the review's p = 5
-  counterexample to place-independent costs (`PlaceCostP5.lean`, `place_cost_p5.rs`).
+- `phase_kernels_swarm/`: the four swarm results of that write-up's §7 (the reduced
+  phase denominator, mass keeping for every odd prime, the cycle period, the root
+  order), each a core-only Lean file and an integer-only Rust test file, plus the
+  review's p = 5 counterexamples and canonical census (`PlaceCostP5.lean`,
+  `place_cost_p5.rs`). A forced denominator does not fix the phase numerator. The
+  self-composing counterexample distinguishes a fixed shift coordinate from an
+  arbitrary simultaneous site relabeling. Original checks are author-reported;
+  native replay of the added review regressions is pending, as recorded in
+  `experiments/swarm3/review_293.md`.
   Unregistered: they are owed as DAG nodes in `lean4/` and `code/rust`, in their own
   change.

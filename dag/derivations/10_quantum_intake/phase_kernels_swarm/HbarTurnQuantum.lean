@@ -8,12 +8,15 @@
   WD N M A   : the phase z^(A d^2) is a function of d mod N
                (z^(A((d+N)^2-d^2)) = 1 for all d  <->  M | 2AN and M | A N^2).
   Orth N M A : for 0 < u < N, z^(2Au) /= 1, i.e. not (M | 2Au).
-               On the term "the N powers of a root w /= 1 with w^N = 1 sum to 0"
-               (DER-176 freq_sum_nonmultiple), Orth is exactly K K^dagger = N I.
+               In the characteristic-zero cyclotomic reading, with WD and N,M > 0,
+               Orth corresponds to K K^dagger = N I: nontrivial character sums
+               vanish, while N ones is nonzero. Exact order in an arbitrary
+               positive-characteristic field does not suffice for the converse.
 
   Scope of the Lean part. Here M is only a modulus and z does not appear. The tie
-  between the arithmetic tests WD, Orth and a real root z of exact order M, and
-  so between Orth and mass keeping K K^dagger = N I, is the root-sum term above.
+  between the arithmetic tests WD, Orth and a chosen cyclotomic root z of exact
+  order M, and so between Orth and mass keeping K K^dagger = N I, requires the
+  stated carrier and character-sum terms (DER-176 freq_sum_nonmultiple).
   It is not proved here; the Rust census checks it exactly in Z[zeta_M] for
   N <= 8, M <= 24. The theorems below are about WD and Orth as stated.
 
@@ -24,6 +27,9 @@
   * D N with A = 1 works (WD and Orth hold).
   * relabelling: (M, A) -> (k M, k A) keeps WD, Orth and every phase readout
     (the reduced fraction (A d^2 mod M)/M). So M itself is a unit choice.
+  * coefficient_phase_not_forced: at N=M=5, both A=1 and A=2 satisfy WD and Orth,
+    with denominator 5 but different phases at displacement 1. No unique numerator
+    or physical value of hbar is forced. This added regression awaits native replay.
 -/
 
 def D (N : Nat) : Nat := if N % 2 = 1 then N else 2 * N
@@ -200,3 +206,19 @@ example : ∀ A, A < 4 → ¬ (WD 4 4 A ∧ Orth 4 4 A) := by
 #print axioms relabel_Orth
 #print axioms relabel_readout
 #print axioms units_not_forced
+
+/-! The forced denominator does not fix the numerator of the phase of a unit displacement.
+These are two different kernels on the same carrier and with the same cost-unit convention. -/
+theorem coefficient_phase_not_forced :
+    WD 5 5 1 ∧ Orth 5 5 1 ∧ WD 5 5 2 ∧ Orth 5 5 2 ∧
+    redDen 5 1 = 5 ∧ redDen 5 2 = 5 ∧
+    readout 5 1 1 = (1, 5) ∧ readout 5 2 1 = (2, 5) ∧
+    readout 5 1 1 ≠ readout 5 2 1 := by
+  refine ⟨by decide, ?_, by decide, ?_, by decide, by decide,
+    by decide, by decide, by decide⟩
+  all_goals
+    intro u hu hlt
+    have h : u = 1 ∨ u = 2 ∨ u = 3 ∨ u = 4 := by omega
+    rcases h with rfl | rfl | rfl | rfl <;> decide
+
+#print axioms coefficient_phase_not_forced
