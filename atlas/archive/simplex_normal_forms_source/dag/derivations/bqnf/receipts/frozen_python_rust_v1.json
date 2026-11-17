@@ -1,0 +1,31 @@
+{
+  "input_sha256": {
+    "omega_engine/crates_rs/tests/omega_solvers/fixtures/python_normal_forms_v1.json": "18167a50d5cdea8cd24c0c7c09c88e4e6e7865baec2ff241d1b02592aed7ebfc"
+  },
+  "revision": "703dd6de38ecd1b244f19811f2957f781538e687",
+  "repository": "https://github.com/dbccpage/anomalon.git",
+  "path": "omega_engine/crates_rs/tests/omega_solvers/fixtures/python_normal_forms_v1.json",
+  "bytes": 191004,
+  "freeze": "python-pfp-normal-forms-and-finite-dpo-v1",
+  "fixture_source_commit_field": "eb5b7d675",
+  "fixture_source_commit": "eb5b7d675e20b23a0af0f374d9f37e7f92078e75",
+  "cases": {
+    "total": 249,
+    "relational": 177,
+    "relational_raw": 8,
+    "dpo": 26,
+    "bqnf": 16,
+    "micnf": 12,
+    "tsnf": 10
+  },
+  "tests": [
+    "every_captured_case_matches",
+    "empty_payloads_are_refused_not_dropped"
+  ],
+  "test_path": "omega_engine/crates_rs/tests/omega_solvers/normal_forms_parity.rs",
+  "toolchain": "not run",
+  "command": "not run; cargo test of normal_forms_parity.rs was not executed for this record",
+  "result": "not_replayed",
+  "replayed": "2026-11-15",
+  "distinct_from": "dag/derivations/bqnf/receipts/python_simulator.json"
+}

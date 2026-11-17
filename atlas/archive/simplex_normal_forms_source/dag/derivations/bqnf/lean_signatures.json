@@ -1,0 +1,61 @@
+{
+  "schema": "simplex.bqnf.lean_signatures.v1",
+  "authority_effect": "None",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "replay_receipt": "dag/derivations/bqnf/receipts/lean_build.json",
+  "modules": [
+    {
+      "module": "Atlas.Bqnf",
+      "source": "lean4/SimplexNf/BqnfSlice.lean",
+      "sha256": "2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341",
+      "declarations": [
+        {"name": "residual_zero_of_exact", "claim": "bqnf.repair_residual_zero", "axioms": ["propext"]},
+        {"name": "circulation_of_coboundary", "claim": "bqnf.circulation_of_coboundary", "axioms": ["propext", "Quot.sound"]},
+        {"name": "nonzero_circulation_rules_out_potential", "claim": "bqnf.nonzero_circulation_obstruction", "axioms": ["propext", "Quot.sound"]},
+        {"name": "d1_d0_of_declared_face", "claim": "bqnf.d1_d0", "axioms": ["propext", "Quot.sound"]},
+        {"name": "groupSum_append", "claim": "bqnf.sum_update_agrees_with_recompute", "axioms": "not printed; elaborated with the module"},
+        {"name": "insert_agrees_with_recomputed_group_sum", "claim": "bqnf.sum_update_agrees_with_recompute", "axioms": ["propext", "Quot.sound"]},
+        {"name": "d1_d0_does_not_determine_group_sum", "claim": "bqnf.d1_d0_does_not_determine_group_sum", "axioms": ["propext", "Quot.sound"]}
+      ]
+    },
+    {
+      "module": "ResearchPrograms.NormalForms.BQNF",
+      "source": "lean4/SimplexNf/ExternalBqnf.lean",
+      "sha256": "655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e",
+      "origin": {
+        "repository": "https://github.com/dbccpage/anomalon.git",
+        "commit": "703dd6de38ecd1b244f19811f2957f781538e687",
+        "path": "lean4/research_programs/normal_forms/BQNF.lean",
+        "header": "Elaboration not observed in this edit."
+      },
+      "declarations": [
+        {"name": "distinct_of_witnessed_difference", "claim": "ext.bqnf.witnessed_difference", "axioms": []},
+        {"name": "d1_d0_cancellation", "claim": "ext.bqnf.d1_d0_cancellation", "axioms": ["propext", "Quot.sound"]},
+        {"name": "repair_composition", "claim": "ext.bqnf.repair_laws", "axioms": ["propext", "Quot.sound"]},
+        {"name": "repair_identity", "claim": "ext.bqnf.repair_laws", "axioms": ["propext", "Quot.sound"]},
+        {"name": "repair_preserves_d1", "claim": "ext.bqnf.repair_laws", "axioms": ["propext", "Quot.sound"]},
+        {"name": "exact_repair_vanishes", "claim": "ext.bqnf.repair_laws", "axioms": ["propext", "Quot.sound"]},
+        {"name": "circulation_coboundary_zero", "claim": "ext.bqnf.circulation_obstruction", "axioms": ["propext", "Quot.sound"]},
+        {"name": "circulation_invariant_under_repairs", "claim": "ext.bqnf.circulation_obstruction", "axioms": ["propext", "Quot.sound"]},
+        {"name": "non_exact_circulation_unrepairable", "claim": "ext.bqnf.circulation_obstruction", "axioms": ["propext", "Quot.sound"]},
+        {"name": "history_a_mean_initial", "claim": "ext.bqnf.scalar_mean_insufficiency", "axioms": "not printed; elaborated with the module"},
+        {"name": "history_b_mean_initial", "claim": "ext.bqnf.scalar_mean_insufficiency", "axioms": "not printed; elaborated with the module"},
+        {"name": "updated_means_distinct", "claim": "ext.bqnf.scalar_mean_insufficiency", "axioms": "not printed; elaborated with the module"},
+        {"name": "report_insufficiency_scalar_mean", "claim": "ext.bqnf.scalar_mean_insufficiency", "axioms": ["propext", "Quot.sound"]},
+        {"name": "extended_representation_separates_fibers", "claim": "ext.bqnf.sum_count_examples", "axioms": "not printed; elaborated with the module"},
+        {"name": "extended_insert_sound_hist_a", "claim": "ext.bqnf.sum_count_examples", "axioms": []},
+        {"name": "extended_insert_sound_hist_b", "claim": "ext.bqnf.sum_count_examples", "axioms": "not printed; elaborated with the module"},
+        {"name": "extended_update_sound", "claim": "ext.bqnf.sum_count_examples", "axioms": []},
+        {"name": "extended_delete_sound", "claim": "ext.bqnf.sum_count_examples", "axioms": []},
+        {"name": "empty_sum_count_delete_is_refused", "claim": "ext.bqnf.sum_count_examples", "axioms": []},
+        {"name": "zero_defect_preserves", "claim": "ext.bqnf.route_examples", "axioms": []},
+        {"name": "exact_zero_circulation_is_not_the_zero_potential", "claim": "ext.bqnf.route_examples", "axioms": "not printed; elaborated with the module"},
+        {"name": "balanced_edge_values", "claim": "ext.bqnf.route_examples", "axioms": "not printed; elaborated with the module"},
+        {"name": "balanced_defect_has_zero_circulation", "claim": "ext.bqnf.route_examples", "axioms": "not printed; elaborated with the module"},
+        {"name": "zero_potential_does_not_cancel_balanced_defect", "claim": "ext.bqnf.route_examples", "axioms": "not printed; elaborated with the module"},
+        {"name": "obstruction_routes_to_extension", "claim": "ext.bqnf.route_examples", "axioms": ["propext"]},
+        {"name": "unextended_obstruction_retains_remainder", "claim": "ext.bqnf.route_examples", "axioms": ["propext"]}
+      ]
+    }
+  ]
+}

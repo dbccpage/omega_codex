@@ -4992,6 +4992,28 @@
       "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json"
     },
     {
+      "module": "WitnessedDifference.ShiftSumPhiOne",
+      "namespace": "WitnessedDifference.ShiftSumPhiOne.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.GaugeCostDistance"
+      ],
+      "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json"
+    },
+    {
+      "module": "WitnessedDifference.CornerHolonomy",
+      "namespace": "WitnessedDifference.CornerHolonomy.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json"
+    },
+    {
       "module": "BookedPhase.Kernel",
       "namespace": "BookedPhase.Kernel.",
       "allowed_axioms": [

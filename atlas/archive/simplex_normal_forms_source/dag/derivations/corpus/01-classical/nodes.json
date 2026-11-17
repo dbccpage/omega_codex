@@ -1,0 +1,573 @@
+{
+  "slice": "01-classical",
+  "nodes": [
+    {
+      "id": "obl.1nf.set_semantics_and_domain_admissibility",
+      "statement": "The contract nf.classical.1nf declares this obligation 1nf.set_semantics_and_domain_admissibility with status theorem_shaped. A 1NF relvar is a set of tuples over the declared scalar domains, with identity given by a candidate key. Domain scalarity is the schema's operator declaration.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.1nf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.1nf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.1nf.yaml",
+          "sha256": "69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain implied_by 2NF, 3NF, EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
+      "contract": {
+        "id": "nf.classical.1nf",
+        "path": "normal_forms/nf.classical.1nf.yaml",
+        "obligation_id": "1nf.set_semantics_and_domain_admissibility",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "obl.2nf.partial_dependency_elimination",
+      "statement": "The contract nf.classical.2nf declares this obligation 2nf.partial_dependency_elimination with status theorem_shaped. Membership is first normal form plus the absence of a non-prime attribute that depends on a proper subset of a candidate key. The Heath split on that dependency is lossless.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.2nf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.2nf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.2nf.yaml",
+          "sha256": "14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF and implied_by 3NF, EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
+      "contract": {
+        "id": "nf.classical.2nf",
+        "path": "normal_forms/nf.classical.2nf.yaml",
+        "obligation_id": "2nf.partial_dependency_elimination",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "obl.3nf.zaniolo_membership",
+      "statement": "The contract nf.classical.3nf declares this obligation 3nf.zaniolo_membership with status theorem_shaped. Under functional dependencies, Codd's transitive-dependence condition and Zaniolo's superkey-or-prime condition define the same schemas. The Lean checker is_3nf_compliant implements the second condition on a caller-supplied list of non-trivial dependencies.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.3nf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.3nf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.3nf.yaml",
+          "sha256": "ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF, 2NF and implied_by EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge. identity.verification_status is executable and stays on contract.verification_status. It does not discharge the obligation. A checker or theorem named inside the declared text is not a lean_theorems entry and does not discharge the obligation.",
+      "contract": {
+        "id": "nf.classical.3nf",
+        "path": "normal_forms/nf.classical.3nf.yaml",
+        "obligation_id": "3nf.zaniolo_membership",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "obl.4nf.fagin_multivalued_dependency_theorem",
+      "statement": "The contract nf.classical.4nf declares this obligation 4nf.fagin_multivalued_dependency_theorem with status theorem_shaped. Every non-trivial multivalued dependency has a superkey determinant. The Fagin split on a violating multivalued dependency is lossless.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.4nf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.4nf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.4nf.yaml",
+          "sha256": "6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain requires BCNF and implied_by ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
+      "contract": {
+        "id": "nf.classical.4nf",
+        "path": "normal_forms/nf.classical.4nf.yaml",
+        "obligation_id": "4nf.fagin_multivalued_dependency_theorem",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "obl.5nf.fagin_project_join_theorem",
+      "statement": "The contract nf.classical.5nf declares this obligation 5nf.fagin_project_join_theorem with status theorem_shaped. Fifth normal form means every non-trivial join dependency implied by the constraints is logically implied by the candidate keys. The superkey component screen defines SKNF and is strictly weaker than 5NF. Constraints that are not join dependencies remain the subject of domain-key normal form.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.5nf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.5nf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.5nf.yaml",
+          "sha256": "4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain requires SKNF, RFNF, ETNF, 4NF, BCNF and implied_by 6NF. That is a declared chain, not a depends_on edge.",
+      "contract": {
+        "id": "nf.classical.5nf",
+        "path": "normal_forms/nf.classical.5nf.yaml",
+        "obligation_id": "5nf.fagin_project_join_theorem",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "obl.6nf.trivial_jd_characterization",
+      "statement": "The contract nf.classical.6nf declares this obligation 6nf.trivial_jd_characterization with status theorem_shaped. A relvar is in sixth normal form when every join dependency it satisfies is trivial.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.6nf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.6nf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.6nf.yaml",
+          "sha256": "b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain requires 5NF and implied_by an empty list. That is a declared chain, not a depends_on edge. identity.verification_status is executable and stays on contract.verification_status. It does not discharge the obligation.",
+      "contract": {
+        "id": "nf.classical.6nf",
+        "path": "normal_forms/nf.classical.6nf.yaml",
+        "obligation_id": "6nf.trivial_jd_characterization",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "obl.bcnf.functional_dependency_superkey_condition",
+      "statement": "The contract nf.classical.bcnf declares this obligation bcnf.functional_dependency_superkey_condition with status theorem_shaped. Every non-trivial functional dependency has a superkey determinant. The Lean theorem bcnf_implies_3nf shows that a list passing the Boyce-Codd checker also passes the third-normal-form checker. Dependency preservation across a decomposition is a separate obligation and can fail.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.bcnf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.bcnf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.bcnf.yaml",
+          "sha256": "21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF, 2NF, 3NF, EKNF and implied_by 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge. A checker or theorem named inside the declared text is not a lean_theorems entry and does not discharge the obligation.",
+      "contract": {
+        "id": "nf.classical.bcnf",
+        "path": "normal_forms/nf.classical.bcnf.yaml",
+        "obligation_id": "bcnf.functional_dependency_superkey_condition",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "obl.dknf.fagin_ultimate_normal_form",
+      "statement": "The contract nf.classical.dknf declares this obligation dknf.fagin_ultimate_normal_form with status theorem_shaped. Fagin's theorem: a schema in which every constraint follows from domains and keys has no insertion or deletion anomaly expressible by those constraints. Membership for an arbitrary constraint language is not a decision procedure. The source table's enclosure phrase names this consequence relation, not an algorithm that always produces the form.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.dknf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.dknf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.dknf.yaml",
+          "sha256": "d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain has no requires and no implied_by. Its keys (implies_when_join_dependencies_are_constraints, does_not_imply, not_implied_by) are not a depends_on edge.",
+      "contract": {
+        "id": "nf.classical.dknf",
+        "path": "normal_forms/nf.classical.dknf.yaml",
+        "obligation_id": "dknf.fagin_ultimate_normal_form",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "obl.eknf.subsumption_of_3nf",
+      "statement": "The contract nf.classical.eknf declares this obligation eknf.subsumption_of_3nf with status theorem_shaped. Every relvar in EKNF is in 3NF, and every relvar in BCNF is in EKNF",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.eknf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.eknf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.eknf.yaml",
+          "sha256": "36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain requires 3NF and implied_by BCNF, 4NF, ETNF, 5NF, 6NF, with strict_gap_below BCNF and strict_gap_above 3NF. That is a declared chain, not a depends_on edge.",
+      "contract": {
+        "id": "nf.classical.eknf",
+        "path": "normal_forms/nf.classical.eknf.yaml",
+        "obligation_id": "eknf.subsumption_of_3nf",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "draft",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "obl.etnf.between_4nf_and_5nf",
+      "statement": "The contract nf.classical.etnf declares this obligation etnf.between_4nf_and_5nf with status theorem_shaped. For functional and join dependencies, essential tuple normal form holds exactly when every implied non-trivial join dependency has at least one superkey component. Fifth normal form implies this form, and this form implies fourth normal form. Both inclusions are strict in the literature. This tree does not prove those inclusions.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.etnf as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.etnf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.etnf.yaml",
+          "sha256": "4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain requires 4NF, BCNF and implied_by RFNF, SKNF, 5NF, 6NF, with strict_gap_below 5NF and strict_gap_above 4NF. That is a declared chain, not a depends_on edge.",
+      "contract": {
+        "id": "nf.classical.etnf",
+        "path": "normal_forms/nf.classical.etnf.yaml",
+        "obligation_id": "etnf.between_4nf_and_5nf",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "established",
+        "contract_status": "active",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "obl.nf2.nest_unnest_algebraic_isomorphism",
+      "statement": "The contract nf.classical.nf2 declares this obligation nf2.nest_unnest_algebraic_isomorphism with status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.classical.nf2 as declared. Atlas status stays OPEN.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.nf2.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.nf2.yaml",
+          "sha256": "841ed95a49d2038f0f1c2d0420e4545b6a9a2a57c37acbbd91fa2862a124ba4b"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. definition.chain has no requires and no implied_by. Its keys (orthogonal_to) are not a depends_on edge.",
+      "contract": {
+        "id": "nf.classical.nf2",
+        "path": "normal_forms/nf.classical.nf2.yaml",
+        "obligation_id": "nf2.nest_unnest_algebraic_isomorphism",
+        "section": null,
+        "declared_status": "theorem_shaped",
+        "theory_status": "proposed",
+        "contract_status": "draft",
+        "verification_status": "absent"
+      }
+    },
+    {
+      "id": "src.classical.etnf_inclusion_verb",
+      "statement": "wiki/nf.classical.etnf.md embeds obligation etnf.between_4nf_and_5nf ending with this tree does not support those inclusions. normal_forms/nf.classical.etnf.yaml ends the same obligation with this tree does not prove those inclusions. The two sources disagree on that verb. Neither sentence discharges the obligation.",
+      "assumptions": [
+        "both texts are quoted from the pinned files"
+      ],
+      "scope": "Wording of one embedded obligation. No theorem or test is claimed.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "normal_forms/nf.classical.etnf.yaml",
+        "wiki/nf.classical.etnf.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.etnf.yaml",
+          "sha256": "4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.etnf.md",
+          "sha256": "e747d082f56d5cca89c3159cbf9d282f38bf1d6a4889ca2fa6317aa96f559a0f"
+        }
+      ],
+      "notes": "The wiki embed is not the contract text. This disagreement does not discharge obl.etnf.between_4nf_and_5nf and is not a depends_on edge."
+    },
+    {
+      "id": "src.classical.wiki_native_implemented",
+      "statement": "Ten wiki deep-dives set Evidential Grade to NATIVE IMPLEMENTED and say the form was Verified in a tests/normal_forms Python file: test_tranche3_advanced_relational_nfs.py for 0nf, 1nf, 2nf, 3nf, 6nf, bcnf, dknf, and eknf; test_relational_confluence_and_4nf_mvd.py for 4nf; test_pjnf_5nf_join_dependency_chase.py for 5nf; and test_normal_forms.py as a second cite on 1nf. Those paths are not in this checkout. YAML verification_status is executable for nf.classical.0nf, nf.classical.3nf, and nf.classical.6nf, and absent for nf.classical.1nf, nf.classical.2nf, nf.classical.4nf, nf.classical.5nf, nf.classical.bcnf, nf.classical.dknf, and nf.classical.eknf. The wiki grade is not the contract verification_status.",
+      "assumptions": [
+        "both texts are quoted from the pinned files"
+      ],
+      "scope": "Verification label only. The cited tests/normal_forms paths are not files in this checkout. No theorem or test is claimed.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/02-classical-relational-normal-forms.md"
+      ],
+      "sources": [
+        "wiki/nf.classical.0nf.md",
+        "normal_forms/nf.classical.0nf.yaml",
+        "wiki/nf.classical.1nf.md",
+        "normal_forms/nf.classical.1nf.yaml",
+        "wiki/nf.classical.2nf.md",
+        "normal_forms/nf.classical.2nf.yaml",
+        "wiki/nf.classical.3nf.md",
+        "normal_forms/nf.classical.3nf.yaml",
+        "wiki/nf.classical.4nf.md",
+        "normal_forms/nf.classical.4nf.yaml",
+        "wiki/nf.classical.5nf.md",
+        "normal_forms/nf.classical.5nf.yaml",
+        "wiki/nf.classical.6nf.md",
+        "normal_forms/nf.classical.6nf.yaml",
+        "wiki/nf.classical.bcnf.md",
+        "normal_forms/nf.classical.bcnf.yaml",
+        "wiki/nf.classical.dknf.md",
+        "normal_forms/nf.classical.dknf.yaml",
+        "wiki/nf.classical.eknf.md",
+        "normal_forms/nf.classical.eknf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.0nf.md",
+          "sha256": "0a6c18f1d15426ebf4965561594fe487bd2d36e1602e259902d1dd5dde5b558f"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.0nf.yaml",
+          "sha256": "102a6c8f157d59a0e93bf7e585954c29f401778a9fba313d2d0c164bb7f2ba0e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.1nf.md",
+          "sha256": "8f20fa4d9153d48031b3dcaed3561af15050afa98e5af0d906c31dc56b4d0476"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.1nf.yaml",
+          "sha256": "69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.2nf.md",
+          "sha256": "072970580b84e922e24c56e08e80a643495244cc4119477cc26cc7dfa360e9d1"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.2nf.yaml",
+          "sha256": "14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.3nf.md",
+          "sha256": "b645ef2f89b432d61fb950989cd7a39772bddfcaed5061abf59496ff3cdc9cff"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.3nf.yaml",
+          "sha256": "ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.4nf.md",
+          "sha256": "8ed97a8d3f3c1cd26b9ec61148337802c00757ea17f61bdbd14b5c44ce630c65"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.4nf.yaml",
+          "sha256": "6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.5nf.md",
+          "sha256": "a08ee3ffb4cbc00b7327c56d26f9de0bebd30a7135417e77c898385cc02cdcaf"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.5nf.yaml",
+          "sha256": "4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.6nf.md",
+          "sha256": "7d313361cc14482ffd2f50b76c83d04a03e63d22b50c1274d76689830814c70a"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.6nf.yaml",
+          "sha256": "b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.bcnf.md",
+          "sha256": "bb9041c29b2c7a723deba41b535d3b6cc7ce5deabd1769e7a0713b31caddd6cf"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.bcnf.yaml",
+          "sha256": "21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.dknf.md",
+          "sha256": "65b755849b2f4e5d60ba486a6a61e23776001401a91f9e8e46bd071881e2b6b9"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.dknf.yaml",
+          "sha256": "d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.classical.eknf.md",
+          "sha256": "2c89c492b81843eacaccf788cb03d45374da6fa335b87a543b44749b6cd20018"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.classical.eknf.yaml",
+          "sha256": "36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808"
+        }
+      ],
+      "notes": "A wiki grade does not discharge any classical obligation and is not a depends_on edge. executable stays on contract.verification_status."
+    }
+  ]
+}
