@@ -3,7 +3,7 @@
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 3413 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
 1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (574 modules, 14437 theorems).
-2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 799 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 1172 Rust source files covering 309 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 244 nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes (96 nodes with every gated check verified by a receipt of its own run; 139 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 799 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 1172 Rust source files covering 309 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 244 nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes (99 nodes with every gated check verified by a receipt of its own run; 136 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `dag/derivations/`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
@@ -34,7 +34,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
 | **Facet 1: Lean 4 Formalization** | 761 derived + 3 partial | 2649 missing | 14437 theorems across 574 modules |
-| **Facet 2: Rust Mechanization** | 771 derived + 81 owed (309 Rust-mechanized) | 2614 missing | 525 Rust checks + 1172 Rust kernel files (presence; 96/244 gated nodes with verified Rust execution receipts, 139 recorded under Python) |
+| **Facet 2: Rust Mechanization** | 771 derived + 81 owed (309 Rust-mechanized) | 2614 missing | 525 Rust checks + 1172 Rust kernel files (presence; 99/244 gated nodes with verified Rust execution receipts, 136 recorded under Python) |
 | **Facet 3: Mathematical Prose** | 3413 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
