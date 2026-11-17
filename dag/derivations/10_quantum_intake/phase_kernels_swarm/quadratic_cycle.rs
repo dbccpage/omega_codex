@@ -123,3 +123,52 @@ fn shift_eigenvalues_are_powers_of_z() {
         for r in &roots { assert!((0..p).any(|j| zeq(r, &zmono(p, j)))); }
     }
 }
+
+/// conjugate in Z[z]: z^j -> z^(-j)
+fn zconj(p: usize, u: &[i64]) -> Vec<i64> { (0..p).map(|j| u[(p - j) % p]).collect() }
+
+fn kpow(p: usize, a: i64, t: usize) -> Vec<i64> {
+    let r = row(p, a);
+    let mut cur = r.clone();
+    for _ in 1..t { cur = conv(p, &cur, &r); }
+    cur
+}
+
+#[test]
+fn raw_kernel_returns_up_to_the_gauss_scalar() {
+    // K K† = p·I is scaled mass keeping, and K^p is the scalar G(a)^p, not I. The step that
+    // keeps mass exactly is U = K / G(a) (G(a) is invertible in Q(z) since G G* = p); then
+    // U U† = I and U^p = I. So p is K's projective period and U's period.
+    for &p in &[3usize, 5, 7, 11] {
+        for a in 1..p as i64 {
+            let g = eig(p, a, 0);
+            let mut pp = vec![0i64; p]; pp[0] = p as i64;
+            assert!(zeq(&zmul(p, &g, &zconj(p, &g)), &pp), "G G* = p, p={} a={}", p, a);
+            let kp = kpow(p, a, p);
+            assert!(scalar(p, &kp));
+            let mut gp = zmono(p, 0);
+            for _ in 0..p { gp = zmul(p, &gp, &g); }
+            assert!(zeq(&kp[0..p], &gp), "K^p = G^p I, p={} a={}", p, a);
+        }
+    }
+    // p = 3, a = 1: G = 1 + 2z, G^2 = -3, K^3 = (-3 - 6z) I, which is not I
+    let g = eig(3, 1, 0);
+    assert!(zeq(&g, &[1, 2, 0]));
+    assert!(zeq(&zmul(3, &g, &g), &[-3, 0, 0]));
+    let k3 = kpow(3, 1, 3);
+    assert!(zeq(&k3[0..3], &[-3, -6, 0]) && !zeq(&k3[0..3], &[1, 0, 0]));
+}
+
+#[test]
+fn linear_term_keeps_mode_minus_2b_in_step() {
+    // c(d) = a d^2 + b d: the eigenvalue on e_k is eig(a, k + b). Mode k = -2b has the same
+    // eigenvalue as mode 0 (d -> -d), so "every nonzero mode returns only at multiples of p"
+    // needs b = 0, or momentum measured from -b.
+    for &p in &[3usize, 5, 7, 11] {
+        for a in 1..p as i64 { for b in 1..p as i64 {
+            let k = md(-2 * b, p as i64) as i64;
+            assert!(k != 0);
+            assert!(zeq(&eig(p, a, k + b), &eig(p, a, b)), "p={} a={} b={}", p, a, b);
+        }}
+    }
+}

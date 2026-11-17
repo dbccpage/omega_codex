@@ -280,7 +280,8 @@ theorem sq_periodic (a u v : Int) : a * u * u - a * v * v = (u - v) * (a * (u + 
   simp only [Int.mul_sub, Int.add_mul, Int.mul_add, Int.mul_comm, Int.mul_left_comm]
   omega
 
-/-- Plane-wave law: `K e_k = G(a) · z^(ky − wk²) · e_k` when `4aw ≡ 1 (mod p)`. -/
+/-- Plane-wave law, component form: `(K e_k)(y) = G(a) · z^(ky − wk²)` when `4aw ≡ 1 (mod p)`;
+in vector form `K e_k = G(a) · z^(−wk²) · e_k`. -/
 theorem plane_wave (hp : 0 < p) (hper : pow S z p = S.one) (a w : Int)
     (hw : (p : Int) ∣ (4 * a * w - 1)) (k y : Int) :
     sumTo S (fun x : Nat => zp S p z (a * ((x : Int) - y) * ((x : Int) - y) + k * x)) p

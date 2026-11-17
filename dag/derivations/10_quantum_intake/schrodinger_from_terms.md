@@ -9,6 +9,12 @@ count. Nothing here is a statement about a physical system: every result is a fi
 identity or a finite census, and the physics names (ħ, m, energy, momentum) are used
 only to say which standard reading we are **not** deriving.
 
+Revised the same day after a review of PR #293: the plane-wave law had its spatial
+factor twice, mass keeping is now stated as scaled (with the normalised step
+U = K/G(a)), the census carrier is named (Z[ζ_p], characteristic zero), the N = 2
+composition case is split off, the root-order census carries its bounds, and §6 now
+records a p = 5 counterexample from the review.
+
 ## 1. What the whiteboard path needs
 
 The textbook route has five inputs. Only the first two are mathematics; the rest are
@@ -42,10 +48,10 @@ appendix), not on main; **imagined** / **owed** = no Lean; **none** = no node.
 | 6 L1 → L2 pairing | the polarised pairing is the readout | DER-82 on OWE-14, 15, 16; DER-9145, DER-9154 | cond.; the bridge IMG-03 is imagined (being built in another thread) |
 | 7 Phase | phase of a path = z^(action); costs add, phases multiply | DER-343, DER-176, DER-262 | L+R; a root of exact order N is a term (DER-176); every dyadic order owed (OWE-49); the circle owed (OWE-48) |
 | 8 Amplitudes add | sum over middle configurations; composition of path sums | DER-344 `amp_compose` | L+R on the term OWE-118 (amplitudes add) |
-| 9 Quadratic kernel composes | two steps of cost a(Δx)² = one step of cost (a/2)(Δx)² times an end-free factor, every odd N and N = 2; fails at N = 4 | DER-347 `quadratic_middle_sum`, DER-345 | L+R; the factor (a Gauss sum) is not evaluated |
-| 10 Mass keeping | which step costs give a kernel K with K K† = N·I | this note | scratch (p = 3, 5, 7); Gauss-sum modulus owed (OWE-3123) |
+| 9 Quadratic kernel composes | two steps of cost a(Δx)² = one step of cost a·2⁻¹(Δx)² times an end-free factor at odd N = 2h + 1 (2⁻¹ = h + 1 mod N); at N = 2 the endpoint coefficient is a itself; DER-345 gives an explicit N = 4 counterexample (z = i) to the composition rule | DER-347 `quadratic_middle_sum` (odd N), `two_units_middle_sum` (N = 2), DER-345 `fourth_period_obstruction` | L+R; the factor (a Gauss sum) is not evaluated |
+| 10 Mass keeping | which step costs give a kernel K with K K† = N·I (scaled; read in Z[ζ_p] with ζ* = ζ⁻¹) | this note | scratch (p = 3, 5, 7); Gauss-sum modulus owed (OWE-3123) |
 | 11 Plane waves | characters of Z/N | DER-174 | L |
-| 12 Quadratic in momentum | K e_k = G(a) z^(kx − k²/(4a)) on Z/p | this note | scratch (p = 3, 5, 7) |
+| 12 Quadratic in momentum | K e_k = G(a) z^(−k²/(4a)) e_k on Z/p, i.e. (K e_k)(x) = G(a) z^(kx − k²/(4a)) | this note | scratch (p = 3, 5, 7, 11) |
 | 13 Potential | a site phase z^(−V(x)) inside the sum | DER-345 gauge covariance covers end factors only | none |
 | 14 Limit | finite path sum → integral, difference → derivative, i ħ ∂ψ/∂t = … | OWE-120 (items 1–4), OWE-46 | owed |
 | 15 ħ, m | units per turn and the cost coefficient as physical constants | none | none |
@@ -73,11 +79,12 @@ route; we do not derive the exponential, we hold it on the terms above.
 ### (2) Why kinetic energy is quadratic in momentum
 
 On main: DER-347 shows the quadratic step cost is special: its two-step sum is again
-a quadratic phase (Step 9), and DER-345 shows this breaks at N = 4.
+a quadratic phase (Step 9), and DER-345 gives an explicit N = 4 counterexample.
 
 New here (scratch, appendix): take a translation-invariant kernel
 K(x, y) = z^(c(y − x)) on Z/p, p prime, with c any function Z/p → Z/p. Ask for mass
-keeping, K K† = p·I. Over all p^p functions c:
+keeping, K K† = p·I, read in Z[ζ_p] with ζ* = ζ⁻¹. This is scaled mass keeping; the
+step that keeps mass exactly is U = K/G(a), see (3). Over all p^p functions c:
 
 | p | all step costs | mass keeping | quadratic (a x² + b x + e, a ≠ 0) | mass keeping, not quadratic |
 |---|---|---|---|---|
@@ -88,23 +95,42 @@ keeping, K K† = p·I. Over all p^p functions c:
 So at p = 3, 5, 7, translation invariance plus mass keeping **forces** the step cost
 to be quadratic in the step. The linear part b is a momentum offset and e a global
 phase. For every prime p this matches a known theorem on planar functions over prime
-fields (Gluck 1990; Rónyai and Szőnyi 1989; Hiramine 1989). We cite it and do not check
-it beyond p = 7.
+fields (Gluck 1990, Discrete Math. 80, 97–100; Rónyai and Szőnyi 1989; Hiramine 1989).
+We cite it as an imported theorem and do not check it beyond p = 7.
 
-Then completing the square gives the plane-wave law (scratch, all a ≠ 0, all k, x):
-K e_k = G(a) · z^(kx − k²/(4a)) · e_k. The eigenphase is quadratic in the momentum
-index k. Completing the square is the finite trace of the Legendre transform
-(max over v of pv − av² is p²/(4a)). This gives the shape of W4. The constants (a ↔
-m/(2ħε)) are standard physics we do not claim.
+Then completing the square gives the plane-wave law. For c(d) = a d² + b d + e and
+G(a) = Σ_d z^(a d²): K e_k = G(a) · z^(e − (k + b)²/(4a)) · e_k, or in components
+(K e_k)(x) = G(a) · z^(kx + e − (k + b)²/(4a)). With b = e = 0 the eigenvalue is
+G(a) · z^(−k²/(4a)), and the eigenphase is quadratic in the momentum index k. Checked
+exactly as count vectors for every a ≠ 0, b, e, k and site x at p = 3, 5, 7
+(`plane_wave_law_general_cost_p3_p5_p7` in `phase_kernels_swarm/quadratic_mass_keeping.rs`;
+b = e = 0 also at p = 11); `doubled_spatial_factor_is_wrong` guards the formula an
+earlier draft printed. Completing the square is the finite trace of the Legendre
+transform: over the reals with a > 0 the maximum of kv − av² is k²/(4a); over Z/p there
+is no order, only the completed-square identity. This gives the shape of W4. The
+constants (a ↔ m/(2ħε)) are standard physics we do not claim.
 
-Terms: translation invariance (the shift, as in the DER-348 fixture); a root of exact
-order p, used as "Σ n_j z^j = 0 iff all n_j are equal"; mass keeping itself.
+Terms: translation invariance (the shift, as in the DER-348 fixture); mass keeping
+itself; the carrier Z[ζ_p], characteristic zero, ζ of exact order p, where
+Φ_p = 1 + X + … + X^(p−1) is the minimal polynomial, so Σ n_j ζ^j = 0 iff all n_j are
+equal. Exact order alone does not give that: in F₁₁, z = 3 has order 5 and
+2z³ + 3z⁴ = 0 with the uneven counts (0, 0, 0, 2, 3)
+(`finite_field_breaks_the_histogram_converse`). The forward direction (quadratic ⇒
+orthogonal rows) needs only a ring without zero divisors (`row_orth`, §7).
 
 ### (3) Why evolution is linear and keeps the norm
 
 Linear: the amplitude is a sum (DER-344, `mul_sum`), so linearity is the term OWE-118
 (amplitudes add), not a result. Norm keeping: no node derives it. The census above
-shows it **selects** the quadratic cost rather than following from it. The L2 form
+shows it **selects** the quadratic cost rather than following from it.
+
+K K† = p·I is scaled: the raw K multiplies the squared norm by p, and its eigenvalues
+carry the Gauss factor G(a). The step that keeps the norm exactly is U = G(a)⁻¹ K over
+Q(ζ_p), where G(a) G(a)* = p makes G(a) invertible: then U U† = I and, for b = 0,
+U e_k = z^(−k²/(4a)) e_k, so U^p = I. The raw K returns only up to a scalar,
+K^p = G(a)^p·I; at p = 3, a = 1, G = 1 + 2ζ and K³ = (−3 − 6ζ)·I ≠ I
+(`raw_kernel_returns_up_to_the_gauss_scalar`, p ≤ 11). Dividing by √p instead leaves a
+common Gauss phase and need not give period p. The L2 form
 (DER-9700) is on main; the conjugate pairing that makes K† meaningful is IMG-03
 (imagined). The chatbot is right that this is not forced by L1 plus L2 alone.
 
@@ -132,8 +158,9 @@ Example (cost a = 1 per squared step, no potential), paths from 0 to 4 in three 
 
 The "derivative of a functional" is how S changes when one entry moves. Moving the
 middle entry c between neighbours p and q by e changes S by
-e·2(2c − p − q) + 2e² (DER-336 `amp_step`, Lean). The coefficient of e is the second
-difference; setting it to zero is the finite Euler–Lagrange equation, and DER-348
+e·2(2c − p − q) + 2e² (DER-336 `amp_step`, Lean). The coefficient of e, 2(2c − p − q),
+is minus twice the second difference p − 2c + q; setting it to zero is the finite
+Euler–Lagrange equation, and DER-348
 turns it into a kept charge for the shift. The quantum version weights each path by
 z^S and adds the weights (DER-344).
 
@@ -143,8 +170,9 @@ z^S and adds the weights (DER-344).
 DER-174), and composition of the quadratic kernel is on main (DER-347).
 
 **One step further (scratch, not yet on main):** on Z/p, mass keeping plus translation
-invariance forces the quadratic step cost (p = 3, 5, 7), and the plane waves then
-evolve by z^(−k²/(4a)) per tick. That is the exact discrete-time, discrete-space free
+invariance forces the quadratic step cost (p = 3, 5, 7), and under the normalised
+step U = K/G(a) (b = 0) the plane waves then evolve by z^(−k²/(4a)) per tick. That is
+the exact discrete-time, discrete-space free
 evolution with a dispersion quadratic in momentum: the finite shape of W4, which the
 whiteboard had to put in by hand.
 
@@ -161,22 +189,44 @@ census of the appendix for p = 3, 5, 7 as the check of the hard direction, with 
 general prime case recorded as a cited known theorem. After that, the next step is
 OWE-120 item 2 (the limit) for the quadratic kernel only.
 
-## 6. Can the step cost change from place to place? (p = 3)
+## 6. Can the step cost change from place to place?
 
 Question: let c(x, d) be the cost of the step from site x to site x + d on Z/p, so
 the kernel is K(x, x + d) = z^(c(x, d)) and any site may use its own rule. Which such
 costs keep mass (K K† = p·I)? If a coefficient a(x) of d² could vary from site to site
 and still keep mass, the bookkeeping alone would carry a place-dependent "ruler".
 
-Scratch census at p = 3 (all 3^9 = 19,683 tables, Rust, integers): **486 keep mass, and
-all 486 are a·d² + b·d + f(x + d) − f(x) + g(x) with a ≠ 0 constant**: one rule seen
-through a relabelling of phases at the sites (f) and a phase per row (g). No keeper
-has a second difference in d that varies with x.
+**p = 3 (census).** All 3^9 = 19,683 tables, Rust, integers: **486 keep mass, and all
+486 are a·d² + b·d + f(x + d) − f(x) + g(x) with a ≠ 0 constant.** Here f is a change of
+basis (K → D_f⁻¹ K D_f) but g is not: it is an onsite phase after the step, keeps
+K K† = 3·I and changes the dynamics (at a = 1, f = 0, g = (0, 0, 1) the trace goes from
+3 to 2 + ζ, `onsite_phase_g_changes_the_spectrum`). So the family is one quadratic rule,
+a basis change and an onsite phase, not one dynamics seen in different bases.
 
-Reading: at p = 3, mass keeping forces the quadratic rule to be the same at every
-site. A place-dependent coefficient needs an extra term beyond mass keeping. Open: the
-same statement for every odd prime (p = 5 has 5^25 tables, so it needs a proof or a
-structured search). Not claimed: anything about gravity or a physical metric.
+**p = 5 (counterexample, from the review).** σ = (0, 2, 1, 3, 4) on Z/5,
+K(x, y) = ζ^(x σ(y)), c(x, d) = x σ(x + d) mod 5. K is a column-permuted Fourier matrix,
+so K K† = 5·I. Every member of the family above has W(x, y) = c(x, y − x) of the form
+P(x) + Q(y) − 2axy, whose mixed difference is the constant −2a; this W has mixed
+differences (2, 4, 2, 1, 1) along y, and second differences in d at d = 0 of
+(0, 3, 3, 0, 4), varying with the site. Lean `phase_kernels_swarm/PlaceCostP5.lean`
+(`rows_flat`, `rep_mixed`, `not_rep`; core-only, axioms within propext and Quot.sound)
+and Rust `place_cost_p5.rs` (8 tests).
+
+Why p = 3 closed: every K = ζ^(x σ(y)) keeps mass, and its mixed differences are
+σ(y + 1) − σ(y), constant iff σ is affine. All 6 permutations of Z/3 are affine; of the
+120 permutations of Z/5 only 20 are, so 100 such kernels lie outside the family
+(`p5_has_100_outside_p3_has_none`). The p = 3 result is a small-number accident.
+
+Reading: mass keeping alone does not force one quadratic rule at every site; at p = 5
+it allows a place-dependent cost. Next question: which further term excludes these
+kernels? One candidate is self-composition (Step 9: K·K is a scalar times a phase
+kernel). None of the 120 kernels ζ^(x σ(y)) at p = 5 self-composes, while the
+translation-invariant quadratic does (`none_of_the_sigma_kernels_self_composes`); at
+p = 3, 324 of the 486 keepers self-compose, 18 of them translation invariant
+(`p3_keepers_that_self_compose`). Whether mass keeping plus self-composition forces a
+relabelled quadratic at p = 5 is open; it is the revised swarm problem in
+`experiments/swarm3/problem_place_cost.md`. Not claimed: anything about gravity or a
+physical metric.
 
 ## 7. Swarm: forcing ħ, the phases and the cycle (2026-11-17)
 
@@ -186,7 +236,8 @@ axioms within propext and Quot.sound, no sorry, no native_decide) and a Rust tes
 (integers only); both were re-run by the adversary and again by the thread on
 2026-11-17. The files sit in [`phase_kernels_swarm/`](phase_kernels_swarm/) next to
 this write-up, **unregistered**: no DAG node, no lake target, no cargo target yet (see
-"Next"). Statements below are the checked ones, 500 characters or less.
+"Next"). Statements below are the checked ones; each paragraph opens with the claim,
+then gives its bounds and terms.
 
 **ħ (`HbarTurnQuantum.lean`, theorems `forced_denominator`, `least_units`, `attained`,
 `units_not_forced`, general in N, M, A; Rust 4 tests).** On Z/N take the phase
@@ -195,51 +246,70 @@ mass-keeping test (M ∤ 2Au for 0 < u < N) force M / gcd(A, M) = D(N), with D(N
 odd N and 2N for even N. So the smallest step of action is 1/D(N) of a turn, reached at
 A = 1. The relabelling (M, A) → (kM, kA) keeps both tests and every readout, so the
 number of cost units per turn, the size of ħ, is a unit choice. **ħ itself is not
-forced; its fraction of a turn per site count is.** This also explains the N = 4
-failure of DER-345: four sites need eight units per turn. Terms: shift-invariant
-quadratic cost; the step from the arithmetic test to K K† = N·I is the root-sum term of
-DER-176, checked exactly in Z[ζ_M] by Rust for N ≤ 8, M ≤ 24, not in Lean.
+forced; its fraction of a turn per site count is.** At N = 4 the test needs eight units
+per turn, so the z = i kernel of DER-345 already fails mass keeping. Orthogonality and
+composition are separate tests, though: with an eighth root w the quadratic kernel's
+first row (1, w, −1, w) keeps mass, but its square has first row
+(2 + 2w², 0, −2 + 2w², 0), so it still does not compose into a phase kernel
+(`four_sites_no_self_composition`). Terms: shift-invariant quadratic cost; the step from
+the arithmetic test to K K† = N·I is a term (the forward direction is DER-176's
+character sum; both directions are checked exactly in Z[ζ_M], modulo Φ_M, by Rust for
+N ≤ 8, M ≤ 24, not in Lean).
 
 **Mass keeping (`QuadraticMassKeeping.lean`, theorems `row_orth`, `row_diag`,
-`plane_wave`, general for every odd prime; Rust census 6 tests).** For every odd prime
+`plane_wave`, general for every odd prime; Rust census 8 tests).** For every odd prime
 p (Euclid property, p ∤ 2), z of exact order p in a ring without zero divisors, and
 c(d) = αd² + βd + γ with p ∤ α: Σ_x z^(c(x−y) − c(x−y')) is 0 for y ≢ y' and p ones for
-y = y'. If 4aw ≡ 1: Σ_x z^(a(x−y)² + kx) = G(a)·z^(ky − wk²), G(a) = Σ_x z^(ax²). The
-converse (mass keeping ⇒ quadratic) is the census of §3 at p = 3, 5, 7 only. A fixture
+y = y'. If 4aw ≡ 1: Σ_x z^(a(x−y)² + kx) = G(a)·z^(ky − wk²), G(a) = Σ_x z^(ax²) (the
+component form of K e_k = G(a) z^(−wk²) e_k). The converse (mass keeping ⇒ quadratic)
+is the census of §3, in Z[ζ_p], at p = 3, 5, 7 only. A fixture
 (Z/7, z = 2, p = 3) shows the terms can be met. The K K† reading still needs IMG-03.
 
 **Cycle (`QuadraticCycle.lean`, theorems `mode_period`, `all_modes_period`,
-`least_period`, `eigen_is_wave`, `eigen_root`; Rust 3 tests).** Given the plane-wave
-law, mode k ≢ 0 comes back in step with mode 0 exactly when p | t, so the kernel's
-period is p and the coefficient a sets the phases, never the period. K^t is checked
-scalar at t = p and at no 0 < t < p directly on the kernel for p = 3, 5 (all a) and
-p = 7 (a = 1, 3, 6) in Lean, and for p ≤ 13 in Rust. Shift eigenvectors are exactly the
-waves λ^x with λ^p = 1 ("a wave is z^x").
+`least_period`, `eigen_is_wave`, `eigen_root`; Rust 5 tests).** Given the plane-wave
+law with b = 0, mode k ≢ 0 comes back in step with mode 0 exactly when p | t, so K^t is
+a scalar exactly when p | t, and the coefficient a sets the phases, never the period.
+That makes p the **projective** period of K: K^p = G(a)^p·I, not I. It is the true
+period of U = K/G(a): U^p = I (`raw_kernel_returns_up_to_the_gauss_scalar`, p ≤ 11).
+With a linear term b ≠ 0 the mode k = −2b stays in step with mode 0, so "every nonzero
+mode" needs b = 0 or momentum counted from −b (`linear_term_keeps_mode_minus_2b_in_step`).
+K^t is checked scalar at t = p and at no 0 < t < p directly on the kernel for p = 3, 5
+(all a) and p = 7 (a = 1, 3, 6) in Lean, and for p ≤ 13 in Rust. Shift eigenvectors are
+exactly the multiples f(0)·λ^x of the waves λ^x with λ^p = 1, when f(0) cancels ("a wave
+is z^x", up to a factor).
 
 **Root order (`RootOrderForced.lean`, finite census by `decide`; Rust 6 tests).**
-Shift-invariant kernels on Z/N with c(0) = 0 and K K† = N·I: at N = 2 they exist exactly
-when 4 | M (phase ±i); at N = p ∈ {3, 5, 7} exactly when p | M, always p(p − 1) of them,
-every phase of order p, all self-composing, and a larger M adds nothing. Rival: N = 4,
-6, 8 keep mass but none composes, and their phases are not confined (N = 8, M = 8: 32
-of 64 use order 8). Lean covers N = 2, 3, 5, 4; N = 7 is Rust only.
+Shift-invariant kernels on Z/N with c(0) = 0 and K K† = N·I in Z[ζ_M], **for the tested
+M only**. N = 2 (M ≤ 16 Lean, M ≤ 24 Rust): they exist exactly when 4 | M (phase ±i).
+N = 3 (M ≤ 12 Lean, ≤ 30 Rust), N = 5 (M ≤ 6 Lean, ≤ 20 Rust), N = 7 (M ≤ 14, Rust
+only): they exist exactly when N | M, always N(N − 1) of them, all self-composing, every
+phase an N-th root of unity (the phases generate the group of order N), so within these
+bounds a larger M adds no kernel. No reduction from arbitrary M to these bounds is
+proved. Rival: N = 4 (M ≤ 8 Lean, ≤ 16 Rust), 6 (M ≤ 12), 8 (M ≤ 8) keep mass but none
+composes, and their phases are not confined (N = 8, M = 8: 32 of 64 use order 8).
 
-**Answer to "force ħ, the phases, the cycle":** the phase order is forced (p at an odd
-prime number of sites, i at two); the cycle is forced (period p); the fraction of a
-turn per step of action is forced (1/D(N)); the size of ħ in cost units is not, it is
-a unit choice. The number of sites N is still not fixed by anything here.
+**Answer to "force ħ, the phases, the cycle":** the phase order is forced within the
+tested bounds (N-th roots at N = 3, 5, 7; i at N = 2); for every odd prime p, at M = p,
+the forward direction (quadratic ⇒ mass keeping) is in Lean and the converse is the
+cited planar-function theorem; arbitrary M is open. The cycle is forced (projective
+period p for K, period p for U = K/G(a)). The fraction of a turn per step of action is
+forced (1/D(N)); the size of ħ in cost units is not, it is a unit choice. The number of
+sites N is still not fixed by anything here.
 
 **Next.** Register these as DAG nodes, moving their Lean from `phase_kernels_swarm/`
 into `lean4/` and their Rust into `code/rust`, as its own change. That waited on the
 terms rename of the DAG schema (#288), which landed on main as a76e3013, so it is now
-unblocked. The next open question
-(can the step cost change from place to place, for every odd prime, not only p = 3) is
-set up as a swarm problem in `experiments/swarm3/problem_place_cost.md`.
+unblocked. `PlaceCostP5.lean` and `place_cost_p5.rs` (§6) came from the review, not the
+swarm, and go with them. The revised open question (§6: does self-composition exclude
+the p = 5 place-dependent kernels?) is the swarm problem in
+`experiments/swarm3/problem_place_cost.md`.
 
 ## Appendix: the scratch check
 
-Rust, integers only, about 0.5 s. A sum Σ_j n_j z^j with z of exact order p (p prime)
-is zero exactly when all n_j are equal, so K K† = p·I exactly when, for every shift
-a ≠ 0, each residue occurs equally often among c(x + a) − c(x).
+Rust, integers only, about 0.5 s. In Z[ζ_p] (characteristic zero, Φ_p the minimal
+polynomial; not in a finite field, see §3) a sum Σ_j n_j ζ^j is zero exactly when all
+n_j are equal, so K K† = p·I exactly when, for every shift a ≠ 0, each residue occurs
+equally often among c(x + a) − c(x).
 
 ```rust
 fn keeps_mass(c: &[usize], p: usize) -> bool {
@@ -256,8 +326,6 @@ fn is_quadratic(c: &[usize], p: usize) -> bool {
     }}}
     false
 }
-// Plane-wave law, as multisets of exponents (exact without reduction):
-// { a(y-x)^2 + k y : y } = { a u^2 + k x - k^2/(4a) : u }  for all a != 0, k, x.
 fn main() {
     for &p in &[3usize, 5, 7] {
         let (mut keep, mut quad, mut bad) = (0, 0, 0);
@@ -272,8 +340,11 @@ fn main() {
 }
 ```
 
-Output: `p=3: 18, 18, 0`; `p=5: 100, 100, 0`; `p=7: 294, 294, 0`. The plane-wave
-multiset check passed for every a ≠ 0, k and x at p = 3, 5, 7.
+Output: `p=3: 18, 18, 0`; `p=5: 100, 100, 0`; `p=7: 294, 294, 0`. This program does not
+check the plane-wave law; the executable check is in
+`phase_kernels_swarm/quadratic_mass_keeping.rs` (`plane_wave_law_p3_p5_p7_p11`,
+`plane_wave_law_general_cost_p3_p5_p7`, `doubled_spatial_factor_is_wrong`), run with
+`rustc --edition 2021 --test quadratic_mass_keeping.rs -o t && ./t`: 8 passed.
 
 ### Place-dependent census (p = 3)
 

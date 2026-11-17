@@ -9,8 +9,10 @@ re-checked for p up to 13 in quadratic_cycle.rs): K e_k = G(a) z^(e_k) e_k with
 4a e_k + k^2 = 0 (mod p). After t ticks mode k carries z^(t e_k) relative to mode 0.
 
 Part A: mode k is back in step with mode 0 after t ticks iff p | t k^2, iff p | t
-        (k != 0 mod p). So K^t is a scalar iff p | t: the period is exactly p, the
-        same for every nonzero mode, and a plays no part.
+        (k != 0 mod p). So K^t is a scalar iff p | t: the projective period is
+        exactly p (K^p = G(a)^p I, not I), the same for every nonzero mode, and a
+        plays no part. U = K / G(a) has U^p = I (quadratic_cycle.rs). Pure quadratic
+        cost only: with a linear term b != 0 the mode k = -2b stays in step with 0.
         SCOPE: Part A is Nat arithmetic only. It does not mention K, z or Z[z].
         The bridge "K^t scalar iff z^(t e_k) = 1 for all k iff p | t e_k" is NOT
         proved here. It needs (i) the plane-wave form, (ii) G(a)^t cancellable in
@@ -18,7 +20,8 @@ Part A: mode k is back in step with mode 0 after t ticks iff p | t k^2, iff p | 
         p | e. For K itself the period is kernel-checked only in Part C (p = 3,5,7).
 Part B: in any carrier with an associative product and a unit, a shift eigenvector
         f(x+1) = lam f(x) is f(x) = lam^x f(0); if f is p-periodic and f(0) cancels,
-        lam^p = 1. So every shift eigenvector is a plane wave lam^x with lam^p = 1.
+        lam^p = 1. So every shift eigenvector is a multiple f(0) lam^x of a plane
+        wave with lam^p = 1 (an eigenline, not a normalised vector).
 Part C: kernel computation in Z[C_p x C_p] (the circulant row of K^t), modulo the
         relation 1 + z + ... + z^(p-1) = 0: K^t is scalar for t = p and not for
         0 < t < p, at p = 3 (a = 1, 2), p = 5 (a = 1..4), p = 7 (a = 1, 3, 6).

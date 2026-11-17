@@ -122,6 +122,69 @@ fn plane_wave_law_p3_p5_p7_p11() {
     assert_eq!(plane_wave_holds(11), 10 * 121);
 }
 
+/// Equality in Z[z] (z of exact order p, characteristic zero): the difference of the
+/// count vectors is a constant vector.
+fn zeq32(u: &[u32], v: &[u32]) -> bool {
+    let d: Vec<i64> = u.iter().zip(v).map(|(&a, &b)| a as i64 - b as i64).collect();
+    d.iter().all(|&t| t == d[0])
+}
+
+/// General cost c(d) = a d^2 + b d + e, component form, exact as count vectors:
+/// (K e_k)(y) = sum_x z^(c(x - y) + kx) = G(a) * z^(ky + e - w(k + b)^2), 4aw = 1 mod p.
+/// The vector form is K e_k = G(a) z^(e - w(k + b)^2) e_k; b = e = 0 gives z^(-wk^2).
+fn plane_wave_general_holds(p: usize) -> usize {
+    let pi = p as i64;
+    let mut checked = 0;
+    for a in 1..pi {
+        let w = (1..pi).find(|&w| md(4 * a * w, pi) == 1).unwrap();
+        let mut g = vec![0u32; p];
+        for x in 0..pi { g[md(a * x * x, pi)] += 1; }
+        for b in 0..pi { for e in 0..pi { for k in 0..pi { for y in 0..pi {
+            let mut lhs = vec![0u32; p];
+            for x in 0..pi {
+                let d = x - y;
+                lhs[md(a * d * d + b * d + e + k * x, pi)] += 1;
+            }
+            let rhs = rotate(&g, md(k * y + e - w * (k + b) * (k + b), pi));
+            assert_eq!(lhs, rhs, "p={} a={} b={} e={} k={} y={}", p, a, b, e, k, y);
+            checked += 1;
+        }}}}
+    }
+    checked
+}
+
+#[test]
+fn plane_wave_law_general_cost_p3_p5_p7() {
+    assert_eq!(plane_wave_general_holds(3), 2 * 81);
+    assert_eq!(plane_wave_general_holds(5), 4 * 625);
+    assert_eq!(plane_wave_general_holds(7), 6 * 2401);
+}
+
+#[test]
+fn doubled_spatial_factor_is_wrong() {
+    // An earlier draft of the note printed K e_k = G(a) z^(ky - wk^2) e_k, which puts the
+    // spatial factor in twice: component G(a) z^(2ky - wk^2). In Z[z] that disagrees with the
+    // true component exactly when p does not divide ky. At p = 3, a = k = y = 1 the true
+    // value is 1 + 2z and the doubled one is z(1 + 2z) = -2 - z.
+    for &p in &[3usize, 5, 7] {
+        let pi = p as i64;
+        for a in 1..pi {
+            let w = (1..pi).find(|&w| md(4 * a * w, pi) == 1).unwrap();
+            let mut g = vec![0u32; p];
+            for x in 0..pi { g[md(a * x * x, pi)] += 1; }
+            for k in 0..pi { for y in 0..pi {
+                let mut lhs = vec![0u32; p];
+                for x in 0..pi { lhs[md(a * (x - y) * (x - y) + k * x, pi)] += 1; }
+                let doubled = rotate(&g, md(2 * k * y - w * k * k, pi));
+                assert_eq!(zeq32(&lhs, &doubled), md(k * y, pi) == 0, "p={} a={} k={} y={}", p, a, k, y);
+            }}
+        }
+    }
+    let mut lhs = vec![0u32; 3];
+    for x in 0..3i64 { lhs[md((x - 1) * (x - 1) + x, 3)] += 1; }
+    assert_eq!(lhs, vec![1, 2, 0]); // 1 + 2z
+}
+
 #[test]
 fn rival_cubic_fails_at_p7() {
     // c(d) = d^3 on Z/7: not quadratic, and the census rejects it.
