@@ -3,7 +3,7 @@
     "OWE-120": {
       "soundness": "No theorem is attached. The node lists five obligations and, for each, the finite theorem on main that a continuum statement would have as its finite instances. Vulnerability: the pairing of each owed item with a finite theorem is a judgement about what the limit should be, and no check in the repository tests that pairing.",
       "prose_vs_code": "The carried statements named in the node (phase, iph, amp, amp_compose, the quadratic middle sum, StationaryAt, stationary_iff_variation) are declared in the cited Lean modules. The readings of hbar as a count of units to the turn and of the end-free factor as a normalisation are marked as readings and have no Lean statement.",
-      "boundaries_assumptions": "Nothing is discharged. Items (1) to (4) need a host with real numbers and limits (real_analysis_host_admission of OWE-46). OWE-46, OWE-48 and OWE-49 keep their own statements; this node cites them. The list of five items is not claimed to be complete.",
+      "boundaries_assumptions": "Nothing is discharged. Items (1) to (4) need a host with real numbers and limits (real_analysis_host_terms of OWE-46). OWE-46, OWE-48 and OWE-49 keep their own statements; this node cites them. The list of five items is not claimed to be complete.",
       "missing_unit": "Unit: (1) A core-only finite statement toward item (3), for one cost that is not quadratic, would show whether any exact finite form of stationary phase exists beyond DER-347.",
       "missing_integration": "Integration: (1) A statement joining the dyadic tower of OWE-49 to the integer phase iph of DER-347 at every level would connect item (1) to the existing bridge nodes.",
       "missing_e2e": "End-to-End: (1) No worked evaluation is attached; a table of the end-free factor of DER-347 for small n in the cyclotomic integers would give item (2) a finite quantity to compare a normalisation with.",
@@ -1864,11 +1864,11 @@
       "missing_mutation": "Mutation: Apply rt2_double once instead of twice in conservation_on_grid; verify conservation check fails closed."
     },
     "OWE-17": {
-      "soundness": "Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_homogeneous_on_grid). Tracks sqrt(2)-homogeneity of an abstract readout on pair scalars (sqrt2_homogeneity_admission) as a priced admission.",
+      "soundness": "Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_homogeneous_on_grid). Tracks sqrt(2)-homogeneity of an abstract readout on pair scalars (sqrt2_homogeneity_terms) as a priced admission.",
       "prose_vs_code": "Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstract readout law priced by OWE-17.",
       "boundaries_assumptions": "Boundary conditions: Pair scalar sqrt2 = (0, 1); 25-point Rt2 grid [-2..2]^2.",
       "missing_unit": "Unit: (1) Lean proof of general gConj sqrt(2)-homogeneity for all x : Rt2; (2) Python unit test checking non-homogeneous readout rivals under multiplication by sqrt2.",
-      "missing_integration": "Integration: Seam test linking DER-85 normalized comparison theorems to OWE-17 sqrt2_homogeneity_admission.",
+      "missing_integration": "Integration: Seam test linking DER-85 normalized comparison theorems to OWE-17 sqrt2_homogeneity_terms.",
       "missing_e2e": "End-to-End: Full claim-hygiene and DAG validation run confirming OWE-17 gates IMG-03.",
       "missing_mutation": "Mutation: Change OWE-17 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED; verify validator fails closed."
     },
@@ -2647,7 +2647,7 @@
       "missing_mutation": "Mutation: Extend the expected-count mutations in tests/test_check_identification_undo_census.py with mutations of the enumeration itself (a dropped case, a widened class)."
     },
     "OWE-18": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission transcript_evaluator_converse_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission transcript_evaluator_converse_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-122 and no outgoing edge.",
       "boundaries_assumptions": "Admission: Sharpness of a transcript-computed evaluator on every partition-fixing probe transcript is admitted as a hypothesis; only the necessity half and the complete-table case are carried. Discharge: A Lean rule R : Tr -> Eval with axiom report within propext and Quot.sound such that, for all n and T, Fixes n T implies R T is Sharp on 0..n-1 for every actor consistent with T; or a carried countermodel for the candidate rule.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2656,7 +2656,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-18 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-19": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission at_most_n_probe_count_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission at_most_n_probe_count_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-122, DER-101 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The probe count under a class-count promise is admitted as a hypothesis for n and N beyond the finite game model, with the protocol and rule supplied as external functions. Discharge: A core-only Lean theorem for every n and N equating the worst-case probe cost over actors with at most N classes to N(N-1)/2+(n-N)(N-1), or a carried countermodel at one pair (n, N).",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2665,7 +2665,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-19 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-20": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exchange_linear_forest_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exchange_linear_forest_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-155 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The linear-forest criterion is admitted as a hypothesis outside the finite census (n <= 5), with root walks per configuration component supplied when the gauge criterion is used. Discharge: A core-only Lean theorem stating, for every finite graph, that the two-occupant exchange matrix is diagonally +-1 rephasable iff each component is a path or isolated vertex, or a carried countermodel graph.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2674,7 +2674,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-20 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-21": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission demand_decidability_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission demand_decidability_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-136, DER-106 and no outgoing edge.",
       "boundaries_assumptions": "Admission: Decidability of HasDemand at a regime is admitted as an instance argument or excluded middle on HasDemand until an enumeration over well-formed contexts is carried. Discharge: A core-only Lean function demandDecide with a theorem demandDecide S r = true iff HasDemand S r for every declared Stake S and RungRegime r.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2683,7 +2683,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-21 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-22": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission unary_check_converse_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission unary_check_converse_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The converse of the unary Boolean separation check is admitted only as a hypothesis for arity-one regimes until a Lean theorem carries it. Discharge: A core-only Lean theorem that for well-formed regimes with all forms of arity one, unarySeparatedBool r i j = true iff separable r i j, with collapse read as its negation.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2692,7 +2692,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-22 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-23": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_rule_readings_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_rule_readings_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-135 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The invariance of the readings of E2, E5, E6, E7 and E9 under regime isomorphism is admitted as a hypothesis with a chosen rule-to-reading table and supplied profile-size and class-count readouts. Discharge: Core-only Lean readings of E2, E5, E6, E7 and E9 each with a theorem that the reading is carried under every Iso r s at admitted data, or a carried countermodel.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2701,7 +2701,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-23 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-24": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission engine_simulation_morphism_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission engine_simulation_morphism_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-74 and no outgoing edge.",
       "boundaries_assumptions": "Admission: A behavioural simulation relation and run semantics for engine declarations are admitted as supplied choices until a Lean definition and a decided initial-member statement are carried. Discharge: A core-only Lean simulation order on EngineDecl with run semantics and a decided theorem that allEngines has, or has not, an initial member under it.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2710,7 +2710,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-24 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-25": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission rule_label_map_capability_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission rule_label_map_capability_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-135, DER-74 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The refined capability list per stake rule is a chosen declaration, and any minimum over engines built from it needs its class and cost measure stated. Discharge: A core-only Lean definition of the refined list with its label-map entry computed from the rule's reading, a theorem that E3 and E4 receive different lists, and the least refined count over allEngines stated with task, class and cost measure.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2719,7 +2719,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-25 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-26": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission carrying_criterion_sufficiency_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission carrying_criterion_sufficiency_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-145, DER-144 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The existence of a carrying map from g to h enters as a hypothesis on the pair of states, under the record reading by occurrence count and admission typed as an assertion addition. Discharge: A core-only Lean theorem that a carrying map from g to h yields Reach16 g h k for some k, or a carried countermodel.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2728,7 +2728,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-26 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-27": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission class_count_representative_length_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission class_count_representative_length_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-137, DER-106 and no outgoing edge.",
       "boundaries_assumptions": "Admission: Equal length of two representative lists of one regime is used only through excluded middle on collapse over every well formed context, or a supplied decision of collapse. Discharge: A core-only Lean theorem that any two representative lists of one RungRegime have equal length, or a carried regime with two such lists of different lengths.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2791,7 +2791,7 @@
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     },
     "OWE-34": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission translation_event_list_selection_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission translation_event_list_selection_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-127 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The target event lists of a translation between step systems are supplied by its author, not selected by a rule. Discharge: A core-only Lean selection construction for a stated class of source systems, or a carried countermodel showing that the lists are not determined by the source.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2800,7 +2800,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-34 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-35": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission record_totals_map_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission record_totals_map_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-144, DER-145 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The pair-level record change system and the aggregate totals change system are declared separately, and their identification through a totals map is a chosen reading. Discharge: A core-only Lean totals map from the record state with a theorem that record changes map to aggregate changes with equal potentials, or a decided case where they do not.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2809,7 +2809,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-35 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-36": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission undone_excluded_middle_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission undone_excluded_middle_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-146 and no outgoing edge.",
       "boundaries_assumptions": "Admission: Excluded middle on the proposition Undone G H (decidability of whether one later change restores G up to renaming). Discharge: A core-only Lean theorem of totality of the leftover classification, for example through a decision procedure for Undone over the finitely many successors of H.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2818,7 +2818,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-36 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-37": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission ordered_pair_edge_cochain_translation_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission ordered_pair_edge_cochain_translation_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-97, DER-148, DER-114 and no outgoing edge.",
       "boundaries_assumptions": "Admission: A chosen presentation of the ordered pairs of a state, loops included, as oriented weighted edges of a declared complex for the cochain problem. Discharge: A core-only Lean theorem relating the least shift sum to Phi_1 for a stated class of tables, or a carried statement of the matching of weights and orientations with the exact residual no shift moves.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2827,7 +2827,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-37 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-38": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission split_colouring_domain_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission split_colouring_domain_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-147 and no outgoing edge.",
       "boundaries_assumptions": "Admission: The colouring is defined on all of Nat and only the endpoints of asserted pairs are tested. Discharge: A core-only Lean theorem that the least split number is at least the size of any clique of asserted pairs, with a fixture where the bound is strict.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2836,7 +2836,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-38 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-39": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_weaker_than_uniform_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_weaker_than_uniform_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no outgoing edge.",
       "boundaries_assumptions": "Admission: A chosen condition on the declared stake, weaker than Uniform, used as a hypothesis for two-way demand transport along an Iso. Discharge: A core-only Lean theorem that two-way demand transport along every Iso implies Uniform S, or a carried non-uniform stake with that transport.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2845,7 +2845,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-39 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-40": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exhaustion_step_keep_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exhaustion_step_keep_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no outgoing edge.",
       "boundaries_assumptions": "Admission: An event-by-event analysis of Exhausted and Distinguishes on RungRegime, taken as a hypothesis where used. Discharge: Core-only Lean theorems on RungRegime for the two step-keep statements, the fresh-form statement, the two genesis statements and the four begin and end exhibits, or a carried fixture showing a legacy form fails on RungRegime with the corrected statement.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2854,7 +2854,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-40 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-41": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission cost_bound_attainment_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission cost_bound_attainment_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-95 and no outgoing edge.",
       "boundaries_assumptions": "Admission: Attainment of the unobstructed change-count bound at a target, taken as a hypothesis per target where used. Discharge: A core-only Lean theorem giving, for each loop-free well-formed target with a = 0 and b in {0,1}, a Reach17 sequence of n changes with n + 3 = costA g and n + 4 = costB g.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2863,7 +2863,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-41 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-42": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission eighth_seed_named_forms_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission eighth_seed_named_forms_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-99 and no outgoing edge.",
       "boundaries_assumptions": "Admission: A two-relation carrier with two named terms and a destroyed-given cost, chosen where the named forms of additivity and reachability are used. Discharge: Core-only Lean theorems for per-relation additivity of the destroyed-given cost and for reachability by the r part, on a two-relation carrier with two named terms.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2872,7 +2872,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-42 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-43": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission de_bruijn_window_sequence_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission de_bruijn_window_sequence_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-100 and no outgoing edge.",
       "boundaries_assumptions": "Admission: Existence of a linear sequence over k symbols whose windows of length 2d+1 are pairwise distinct and exhaust the k^(2d+1) words, for every k and d, is admitted as an external classical theorem; it is carried in core Lean only at radius 0 and, for two colours, at radii 1 and 2. Discharge: A core-only Lean construction, for every k >= 1 and d >= 0, of a colouring below k on {0, ..., k^(2d+1)+2d+1} with pairwise distinct deep radius-d windows.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2881,7 +2881,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-43 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-44": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission located_relation_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission located_relation_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-103, DER-90 and no outgoing edge.",
       "boundaries_assumptions": "Admission: A Boolean locating function for the relation of a Setting, supplied per use. Discharge: For each of the four cells, a core-only Lean derivation, a core-only Lean statement tying it to a named principle with carried status, or a carried countermodel.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2890,7 +2890,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-44 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-45": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission decidable_carrier_equality_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission decidable_carrier_equality_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-112 and no outgoing edge.",
       "boundaries_assumptions": "Admission: Decidable equality on the carrier, supplied as an explicit instance argument. Discharge: A core-only Lean theorem of the converse without a DecidableEq instance, or a carried reduction of it to a named principle with carried status.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2899,7 +2899,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-45 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-46": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission real_analysis_host_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission real_analysis_host_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-107 and no outgoing edge.",
       "boundaries_assumptions": "Admission: A real-analysis host (reals, derivatives, differentiable weights, one-parameter groups) supplied as a declared admission. Discharge: A Lean theorem of the smooth statement over a declared analysis host with both premises shown needed.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
@@ -2980,36 +2980,36 @@
       "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "OWE-47": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission stay named hypotheses until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms stay named hypotheses until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177.",
-      "boundaries_assumptions": "Admissions: dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission. Discharge: as stated in the node.",
+      "boundaries_assumptions": "Admissions: dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms. Discharge: as stated in the node.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
       "missing_integration": "Integration: Seam test from DER-177 to OWE-47 confirming that the carried statements named in the node exist in their receipts.",
       "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
       "missing_mutation": "Mutation: Reclassify OWE-47 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-48": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission circle_haar_integral_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission circle_haar_integral_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-175, DER-176, OWE-47, OWE-49.",
-      "boundaries_assumptions": "Admission: circle_haar_integral_admission. Discharge: as stated in the node.",
+      "boundaries_assumptions": "Admission: circle_haar_integral_terms. Discharge: as stated in the node.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
       "missing_integration": "Integration: Seam test from DER-175 to OWE-48 confirming that the carried statements named in the node exist in their receipts.",
       "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
       "missing_mutation": "Mutation: Reclassify OWE-48 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-49": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission primitive_dyadic_root_tower_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission primitive_dyadic_root_tower_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-176.",
-      "boundaries_assumptions": "Admission: primitive_dyadic_root_tower_admission. Discharge: as stated in the node.",
+      "boundaries_assumptions": "Admission: primitive_dyadic_root_tower_terms. Discharge: as stated in the node.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
       "missing_integration": "Integration: Seam test from DER-176 to OWE-49 confirming that the carried statements named in the node exist in their receipts.",
       "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
       "missing_mutation": "Mutation: Reclassify OWE-49 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-50": {
-      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission declared_regularity_constant_admission stays a named hypothesis until the discharge condition is met.",
+      "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission declared_regularity_constant_terms stays a named hypothesis until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-180, DER-181.",
-      "boundaries_assumptions": "Admission: declared_regularity_constant_admission. Discharge: as stated in the node.",
+      "boundaries_assumptions": "Admission: declared_regularity_constant_terms. Discharge: as stated in the node.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
       "missing_integration": "Integration: Seam test from DER-180 to OWE-50 confirming that the carried statements named in the node exist in their receipts.",
       "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
@@ -3205,9 +3205,9 @@
       "missing_mutation": "Mutation: Reclassify OWE-58 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-59": {
-      "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: real_analysis_host_admission stays a named admission until the discharge condition is met.",
+      "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: real_analysis_host_terms stays a named admission until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-46, DER-184, DER-185.",
-      "boundaries_assumptions": "Admissions: real_analysis_host_admission. Discharge as stated in the node.",
+      "boundaries_assumptions": "Admissions: real_analysis_host_terms. Discharge as stated in the node.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
       "missing_integration": "Integration: Seam test from OWE-46, DER-184, DER-185 to OWE-59 confirming that the carried statements named in the node exist in their receipts.",
       "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
@@ -3223,9 +3223,9 @@
       "missing_mutation": "Mutation: Reclassify OWE-60 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "OWE-61": {
-      "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: complex_matrix_host_admission stays a named admission until the discharge condition is met.",
+      "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: complex_matrix_host_terms stays a named admission until the discharge condition is met.",
       "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-194.",
-      "boundaries_assumptions": "Admissions: complex_matrix_host_admission. Discharge as stated in the node.",
+      "boundaries_assumptions": "Admissions: complex_matrix_host_terms. Discharge as stated in the node.",
       "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
       "missing_integration": "Integration: Seam test from DER-194 to OWE-61 confirming that the carried statements named in the node exist in their receipts.",
       "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
@@ -3675,7 +3675,7 @@
     "DER-259": {
       "soundness": "80 Lean theorems in LocalTomographyTensor.lean; every one depends on at most propext and Quot.sound (2 on none). Vulnerability: all matrix data are integer or Gaussian-integer numerators of rational data; positivity is given by explicit Gram or Lagrange identities, never by eigenvalues; the separability statement covers finite nonnegative integer mixtures of unnormalised product projectors, which is the cleared form of rational mixtures, not the closed real cone.",
       "prose_vs_code": "The legacy prose states the selection d = 0 or d = 2 (unrestricted) and d = 2 for d > 0; the source states the selection for multiplicativity over all n, m >= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity (dimension_identity). For d in {1, 2} the count equality is equivalent to the products filling the composite (cited, not stated). The source's displayed computation of the witness on the dephased Bell mixture gives 1/4, an arithmetic slip that its own note corrects; the Lean carries 0 (bell_mixture_collision). The legacy Pauli Y statement is carried for every integer R with R^2 = k^2 I, k != 0, with no symmetry assumed (no_real_pauli_y). The legacy bilinear interface requires two symmetric factors and homogeneity; the Lean carries one symmetric factor (real_product_orthogonality) and derives homogeneity from additivity over Int (additive_int_linear).",
-      "boundaries_assumptions": "Boundary conditions: n = 1 or m = 1 (K_trivial_factor; mutation M3 refutes dropping n >= 2), d = 0 (mutation M7), c = 0 in bell_not_separable (M18), k = 0 in uniform_table_entangled (M20), q = 0 in psiU_product_iff and phase_gate_entangles (M25, M32), non-unitary V in no_signalling (M24), k^2 I square condition in no_real_pauli_y (M33), Kraus sum in no_signalling_channel (M37), d = 0 in der72_case (M40), u = 1 in phase_gate_entangles (M44). Unstated assumption made explicit: the composite pairing tr(rho (A (x) B)) is declared as composite_tensor_pairing_admission and is not derived.",
+      "boundaries_assumptions": "Boundary conditions: n = 1 or m = 1 (K_trivial_factor; mutation M3 refutes dropping n >= 2), d = 0 (mutation M7), c = 0 in bell_not_separable (M18), k = 0 in uniform_table_entangled (M20), q = 0 in psiU_product_iff and phase_gate_entangles (M25, M32), non-unitary V in no_signalling (M24), k^2 I square condition in no_real_pauli_y (M33), Kraus sum in no_signalling_channel (M37), d = 0 in der72_case (M40), u = 1 in phase_gate_entangles (M44). Unstated assumption made explicit: the composite pairing tr(rho (A (x) B)) is declared as composite_tensor_pairing_terms and is not derived.",
       "missing_unit": "Unit: (1) a Lean statement of the quaternion span ranks (6, 28, 31, 28, 6), now only in scripts/check_local_tomography.py; (2) the doubled hidden-coordinate countermodel to L in Lean (Python only); (3) Lean statements for the product fiducial frames, the two-qubit tomographic basis determinant and the Tiles certificate; (4) the range-criterion lemma for Tiles; (5) the equivalence of the count equality with product spanning for d in {1, 2}.",
       "missing_integration": "Integration: seam test between this node and DER-62 (GaussianIntQuantumReadout) so that GI here and GaussianInt there are shown isomorphic; seam with TFQ-0695 import5 showing the sum-type split there is the rival excluded by the delta law here.",
       "missing_e2e": "End to end: no test replays the full chain from the count table through the real witness to the complex fix (sigma_y) with one receipt; the receipt dag/derivations/integration/lean_receipts/wdp_local_tomography_tensor_verification.json is proposed, not generated.",
@@ -3882,7 +3882,7 @@
     "OWE-350": {
       "soundness": "Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types.",
       "prose_vs_code": "Plan only (docs/cubical_agda_track.md); nothing installed or built.",
-      "boundaries_assumptions": "Admission univalent_identity_host_admission, named and used by no derived node.",
+      "boundaries_assumptions": "Admission univalent_identity_host_terms, named and used by no derived node.",
       "missing_unit": "Unit: (1) The structure identity principle for presentations in Cubical Agda.",
       "missing_integration": "Integration: (1) Line-by-line comparison of the Agda and Lean records.",
       "missing_e2e": "End-to-End: (1) The two automorphisms of xor on Bool as two distinct paths.",
@@ -4098,7 +4098,7 @@
     "OWE-121": {
       "soundness": "Open obligation, no Lean statement of its own. DER-349 decides what the fibre criterion says about a justified no-change, the kinds of local green and global red and obligations over supplied models; it does not decide anything about a running system, an institution or the world outside the admitted model.",
       "prose_vs_code": "Statement in dag/derivation_dag.json and dag/derivations/integration/der_349_accountability_instances.md. The finding that no audited proposal type has a no-change variant comes from a reading of the source repositories at fixed commits on 2026-11-14 and is not bound to a hash in this repository.",
-      "boundaries_assumptions": "Admission: accountability_operational_binding_admission. Citing DER-349, a passing fixture run, or a signature by a labelled role does not discharge any item. Item (5), model membership, cannot be discharged by replay inside the model.",
+      "boundaries_assumptions": "Admission: accountability_operational_binding_terms. Citing DER-349, a passing fixture run, or a signature by a labelled role does not discharge any item. Item (5), model membership, cannot be discharged by replay inside the model.",
       "missing_unit": "Unit: (1) A formal statement of authority that does not reduce to equality of supplied labels; (2) a statement of what stale evidence supports under a declared validity window.",
       "missing_integration": "Integration: (1) A proposal type with a no-change variant in an engine and a check of Correct on it; (2) a dependence model for sensors with a count of independent observations.",
       "missing_e2e": "End-to-End: (1) A run on records of a real handoff; (2) a stated form for an attestation from outside the model.",
@@ -5720,7 +5720,7 @@
         "Counterexample unit tests verifying that l1 counting cost with asymmetric probe scaling violates reciprocity."
       ],
       "missing_integration_tests": [
-        "Integration tests verifying that OWE-14 is registered in terms_catalog under reciprocity_admission.",
+        "Integration tests verifying that OWE-14 is registered in terms_catalog under reciprocity_terms.",
         "Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-14.",
         "Tripartite audit integration tests checking that OWE-14 is classified as NON_PERFECTED open bridge obligation."
       ],
@@ -5730,7 +5730,7 @@
         "Ledger consistency end-to-end tests verifying IMG-03 cites OWE-14 in its statement."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting reciprocity_admission and verifying DAG validation fails closed.",
+        "Admission catalog mutation tests deleting reciprocity_terms and verifying DAG validation fails closed.",
         "Edge kind mutation tests changing OWE-14 -> DER-82 from supplies_terms to derives.",
         "Status mutation tests marking OWE-14 as PERFECTED without Lean formalization."
       ]
@@ -5758,7 +5758,7 @@
         "Defect unit tests measuring N(u+v) + N(u-v) - 2*(N(u)+N(v)) across l1, l2, and l4 readouts."
       ],
       "missing_integration_tests": [
-        "Integration tests verifying that OWE-15 is registered in terms_catalog under capacity_conservation_admission.",
+        "Integration tests verifying that OWE-15 is registered in terms_catalog under capacity_conservation_terms.",
         "Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-15.",
         "Tripartite audit integration tests checking that OWE-15 is classified as NON_PERFECTED open bridge obligation."
       ],
@@ -5768,7 +5768,7 @@
         "Ledger consistency end-to-end tests verifying IMG-03 cites OWE-15 in its statement."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting capacity_conservation_admission and verifying DAG validation fails closed.",
+        "Admission catalog mutation tests deleting capacity_conservation_terms and verifying DAG validation fails closed.",
         "Parallelogram coefficient mutation tests changing 2*(N(u)+N(v)) to (N(u)+N(v)) in capacity conservation checks.",
         "Status mutation tests marking DER-82 as unconditionally PERFECTED while depending on OWE-15."
       ]
@@ -5796,7 +5796,7 @@
         "Order-reversal unit tests checking that mixed-surd vectors flip sector preference under Galois conjugation."
       ],
       "missing_integration_tests": [
-        "Integration tests verifying that OWE-16 is registered in terms_catalog under sqrt2_scalar_action_admission.",
+        "Integration tests verifying that OWE-16 is registered in terms_catalog under sqrt2_scalar_action_terms.",
         "Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-16.",
         "Tripartite audit integration tests checking that OWE-16 is classified as NON_PERFECTED open bridge obligation."
       ],
@@ -5806,7 +5806,7 @@
         "Ledger consistency end-to-end tests verifying IMG-03 cites OWE-16 in its statement."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting sqrt2_scalar_action_admission and verifying DAG validation fails closed.",
+        "Admission catalog mutation tests deleting sqrt2_scalar_action_terms and verifying DAG validation fails closed.",
         "Embedding sign mutation tests conflating sigma(sqrt(2)) = -sqrt(2) with +sqrt(2).",
         "Bucket mutation tests promoting IMG-03 to DERIVED while OWE-16 remains open."
       ]
@@ -12052,13 +12052,13 @@
         "outgoing_edge_count": 1
       },
       "missing_unit_tests": [
-        "Unit tests verifying OWE-17 bucket, status_detail, and sqrt2_homogeneity_admission in derivation_dag.json.",
+        "Unit tests verifying OWE-17 bucket, status_detail, and sqrt2_homogeneity_terms in derivation_dag.json.",
         "Scalar homogeneity unit tests checking gQuad and gConj under multiplication by sqrt2 = (0, 1).",
         "Documentation unit tests confirming 02_glossary.md and 05_dag_changes.md record OWE-17."
       ],
       "missing_integration_tests": [
         "Integration tests verifying gates edge from OWE-17 to IMG-03.",
-        "Catalog integration tests confirming sqrt2_homogeneity_admission maps to OWE-17.",
+        "Catalog integration tests confirming sqrt2_homogeneity_terms maps to OWE-17.",
         "Audit integration tests checking that OWE-17 is classified as NON_PERFECTED in tripartite_correspondence_audit.json."
       ],
       "missing_end_to_end_tests": [
@@ -12068,7 +12068,7 @@
       ],
       "missing_mutation_tests": [
         "Unearned promotion mutation tests setting OWE-17 bucket to DERIVED and verifying validator failure.",
-        "Catalog removal mutation tests deleting sqrt2_homogeneity_admission.",
+        "Catalog removal mutation tests deleting sqrt2_homogeneity_terms.",
         "Claim hygiene mutation tests injecting forbidden words into OWE-17 statement and verifying rejection."
       ]
     },
@@ -15451,7 +15451,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-18 is registered in terms_catalog under transcript_evaluator_converse_admission.",
+        "Integration tests that OWE-18 is registered in terms_catalog under transcript_evaluator_converse_terms.",
         "Upstream integration tests from DER-122.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15461,7 +15461,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting transcript_evaluator_converse_admission.",
+        "Admission catalog mutation tests deleting transcript_evaluator_converse_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-18 DERIVED without Lean formalization."
       ]
@@ -15487,7 +15487,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-19 is registered in terms_catalog under at_most_n_probe_count_admission.",
+        "Integration tests that OWE-19 is registered in terms_catalog under at_most_n_probe_count_terms.",
         "Upstream integration tests from DER-122, DER-101.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15497,7 +15497,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting at_most_n_probe_count_admission.",
+        "Admission catalog mutation tests deleting at_most_n_probe_count_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-19 DERIVED without Lean formalization."
       ]
@@ -15523,7 +15523,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-20 is registered in terms_catalog under exchange_linear_forest_admission.",
+        "Integration tests that OWE-20 is registered in terms_catalog under exchange_linear_forest_terms.",
         "Upstream integration tests from DER-155.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15533,7 +15533,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting exchange_linear_forest_admission.",
+        "Admission catalog mutation tests deleting exchange_linear_forest_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-20 DERIVED without Lean formalization."
       ]
@@ -15559,7 +15559,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-21 is registered in terms_catalog under demand_decidability_admission.",
+        "Integration tests that OWE-21 is registered in terms_catalog under demand_decidability_terms.",
         "Upstream integration tests from DER-136, DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15569,7 +15569,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting demand_decidability_admission.",
+        "Admission catalog mutation tests deleting demand_decidability_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-21 DERIVED without Lean formalization."
       ]
@@ -15595,7 +15595,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-22 is registered in terms_catalog under unary_check_converse_admission.",
+        "Integration tests that OWE-22 is registered in terms_catalog under unary_check_converse_terms.",
         "Upstream integration tests from DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15605,7 +15605,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting unary_check_converse_admission.",
+        "Admission catalog mutation tests deleting unary_check_converse_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-22 DERIVED without Lean formalization."
       ]
@@ -15631,7 +15631,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-23 is registered in terms_catalog under stake_rule_readings_admission.",
+        "Integration tests that OWE-23 is registered in terms_catalog under stake_rule_readings_terms.",
         "Upstream integration tests from DER-135.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15641,7 +15641,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting stake_rule_readings_admission.",
+        "Admission catalog mutation tests deleting stake_rule_readings_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-23 DERIVED without Lean formalization."
       ]
@@ -15667,7 +15667,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-24 is registered in terms_catalog under engine_simulation_morphism_admission.",
+        "Integration tests that OWE-24 is registered in terms_catalog under engine_simulation_morphism_terms.",
         "Upstream integration tests from DER-74.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15677,7 +15677,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting engine_simulation_morphism_admission.",
+        "Admission catalog mutation tests deleting engine_simulation_morphism_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-24 DERIVED without Lean formalization."
       ]
@@ -15703,7 +15703,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-25 is registered in terms_catalog under rule_label_map_capability_admission.",
+        "Integration tests that OWE-25 is registered in terms_catalog under rule_label_map_capability_terms.",
         "Upstream integration tests from DER-135, DER-74.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15713,7 +15713,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting rule_label_map_capability_admission.",
+        "Admission catalog mutation tests deleting rule_label_map_capability_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-25 DERIVED without Lean formalization."
       ]
@@ -15739,7 +15739,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-26 is registered in terms_catalog under carrying_criterion_sufficiency_admission.",
+        "Integration tests that OWE-26 is registered in terms_catalog under carrying_criterion_sufficiency_terms.",
         "Upstream integration tests from DER-145, DER-144.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15749,7 +15749,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting carrying_criterion_sufficiency_admission.",
+        "Admission catalog mutation tests deleting carrying_criterion_sufficiency_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-26 DERIVED without Lean formalization."
       ]
@@ -15775,7 +15775,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-27 is registered in terms_catalog under class_count_representative_length_admission.",
+        "Integration tests that OWE-27 is registered in terms_catalog under class_count_representative_length_terms.",
         "Upstream integration tests from DER-137, DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15785,7 +15785,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting class_count_representative_length_admission.",
+        "Admission catalog mutation tests deleting class_count_representative_length_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-27 DERIVED without Lean formalization."
       ]
@@ -15979,7 +15979,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-34 is registered in terms_catalog under translation_event_list_selection_admission.",
+        "Integration tests that OWE-34 is registered in terms_catalog under translation_event_list_selection_terms.",
         "Upstream integration tests from DER-127.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15989,7 +15989,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting translation_event_list_selection_admission.",
+        "Admission catalog mutation tests deleting translation_event_list_selection_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-34 DERIVED without Lean formalization."
       ]
@@ -16015,7 +16015,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-35 is registered in terms_catalog under record_totals_map_admission.",
+        "Integration tests that OWE-35 is registered in terms_catalog under record_totals_map_terms.",
         "Upstream integration tests from DER-144, DER-145.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16025,7 +16025,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting record_totals_map_admission.",
+        "Admission catalog mutation tests deleting record_totals_map_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-35 DERIVED without Lean formalization."
       ]
@@ -16051,7 +16051,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-36 is registered in terms_catalog under undone_excluded_middle_admission.",
+        "Integration tests that OWE-36 is registered in terms_catalog under undone_excluded_middle_terms.",
         "Upstream integration tests from DER-146.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16061,7 +16061,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting undone_excluded_middle_admission.",
+        "Admission catalog mutation tests deleting undone_excluded_middle_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-36 DERIVED without Lean formalization."
       ]
@@ -16087,7 +16087,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-37 is registered in terms_catalog under ordered_pair_edge_cochain_translation_admission.",
+        "Integration tests that OWE-37 is registered in terms_catalog under ordered_pair_edge_cochain_translation_terms.",
         "Upstream integration tests from DER-97, DER-148, DER-114.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16097,7 +16097,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting ordered_pair_edge_cochain_translation_admission.",
+        "Admission catalog mutation tests deleting ordered_pair_edge_cochain_translation_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-37 DERIVED without Lean formalization."
       ]
@@ -16123,7 +16123,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-38 is registered in terms_catalog under split_colouring_domain_admission.",
+        "Integration tests that OWE-38 is registered in terms_catalog under split_colouring_domain_terms.",
         "Upstream integration tests from DER-147.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16133,7 +16133,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting split_colouring_domain_admission.",
+        "Admission catalog mutation tests deleting split_colouring_domain_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-38 DERIVED without Lean formalization."
       ]
@@ -16159,7 +16159,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-39 is registered in terms_catalog under stake_weaker_than_uniform_admission.",
+        "Integration tests that OWE-39 is registered in terms_catalog under stake_weaker_than_uniform_terms.",
         "Upstream integration tests from DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16169,7 +16169,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting stake_weaker_than_uniform_admission.",
+        "Admission catalog mutation tests deleting stake_weaker_than_uniform_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-39 DERIVED without Lean formalization."
       ]
@@ -16195,7 +16195,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-40 is registered in terms_catalog under exhaustion_step_keep_admission.",
+        "Integration tests that OWE-40 is registered in terms_catalog under exhaustion_step_keep_terms.",
         "Upstream integration tests from DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16205,7 +16205,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting exhaustion_step_keep_admission.",
+        "Admission catalog mutation tests deleting exhaustion_step_keep_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-40 DERIVED without Lean formalization."
       ]
@@ -16231,7 +16231,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-41 is registered in terms_catalog under cost_bound_attainment_admission.",
+        "Integration tests that OWE-41 is registered in terms_catalog under cost_bound_attainment_terms.",
         "Upstream integration tests from DER-95.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16241,7 +16241,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting cost_bound_attainment_admission.",
+        "Admission catalog mutation tests deleting cost_bound_attainment_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-41 DERIVED without Lean formalization."
       ]
@@ -16267,7 +16267,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-42 is registered in terms_catalog under eighth_seed_named_forms_admission.",
+        "Integration tests that OWE-42 is registered in terms_catalog under eighth_seed_named_forms_terms.",
         "Upstream integration tests from DER-99.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16277,7 +16277,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting eighth_seed_named_forms_admission.",
+        "Admission catalog mutation tests deleting eighth_seed_named_forms_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-42 DERIVED without Lean formalization."
       ]
@@ -16303,7 +16303,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-43 is registered in terms_catalog under de_bruijn_window_sequence_admission.",
+        "Integration tests that OWE-43 is registered in terms_catalog under de_bruijn_window_sequence_terms.",
         "Upstream integration tests from DER-100.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16313,7 +16313,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting de_bruijn_window_sequence_admission.",
+        "Admission catalog mutation tests deleting de_bruijn_window_sequence_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-43 DERIVED without Lean formalization."
       ]
@@ -16339,7 +16339,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-44 is registered in terms_catalog under located_relation_admission.",
+        "Integration tests that OWE-44 is registered in terms_catalog under located_relation_terms.",
         "Upstream integration tests from DER-103, DER-90.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16349,7 +16349,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting located_relation_admission.",
+        "Admission catalog mutation tests deleting located_relation_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-44 DERIVED without Lean formalization."
       ]
@@ -16375,7 +16375,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-45 is registered in terms_catalog under decidable_carrier_equality_admission.",
+        "Integration tests that OWE-45 is registered in terms_catalog under decidable_carrier_equality_terms.",
         "Upstream integration tests from DER-112.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16385,7 +16385,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting decidable_carrier_equality_admission.",
+        "Admission catalog mutation tests deleting decidable_carrier_equality_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-45 DERIVED without Lean formalization."
       ]
@@ -16411,7 +16411,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-46 is registered in terms_catalog under real_analysis_host_admission.",
+        "Integration tests that OWE-46 is registered in terms_catalog under real_analysis_host_terms.",
         "Upstream integration tests from DER-107.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16421,7 +16421,7 @@
         "Ledger consistency end-to-end tests between the node and the wave OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting real_analysis_host_admission.",
+        "Admission catalog mutation tests deleting real_analysis_host_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-46 DERIVED without Lean formalization."
       ]
@@ -16765,7 +16765,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-47 is registered in terms_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
+        "Integration tests that OWE-47 is registered in terms_catalog under dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms.",
         "Upstream integration tests from DER-177.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16775,7 +16775,7 @@
         "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
+        "Admission catalog mutation tests deleting dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-47 DERIVED without Lean formalization."
       ]
@@ -16801,7 +16801,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-48 is registered in terms_catalog under circle_haar_integral_admission.",
+        "Integration tests that OWE-48 is registered in terms_catalog under circle_haar_integral_terms.",
         "Upstream integration tests from DER-175, DER-176, OWE-47, OWE-49.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16811,7 +16811,7 @@
         "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting circle_haar_integral_admission.",
+        "Admission catalog mutation tests deleting circle_haar_integral_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-48 DERIVED without Lean formalization."
       ]
@@ -16837,7 +16837,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-49 is registered in terms_catalog under primitive_dyadic_root_tower_admission.",
+        "Integration tests that OWE-49 is registered in terms_catalog under primitive_dyadic_root_tower_terms.",
         "Upstream integration tests from DER-176.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16847,7 +16847,7 @@
         "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting primitive_dyadic_root_tower_admission.",
+        "Admission catalog mutation tests deleting primitive_dyadic_root_tower_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-49 DERIVED without Lean formalization."
       ]
@@ -16873,7 +16873,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-50 is registered in terms_catalog under declared_regularity_constant_admission.",
+        "Integration tests that OWE-50 is registered in terms_catalog under declared_regularity_constant_terms.",
         "Upstream integration tests from DER-180, DER-181.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16883,7 +16883,7 @@
         "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting declared_regularity_constant_admission.",
+        "Admission catalog mutation tests deleting declared_regularity_constant_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-50 DERIVED without Lean formalization."
       ]
@@ -17708,7 +17708,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-59 is registered in terms_catalog under real_analysis_host_admission.",
+        "Integration tests that OWE-59 is registered in terms_catalog under real_analysis_host_terms.",
         "Upstream integration tests from OWE-46, DER-184, DER-185.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17718,7 +17718,7 @@
         "Ledger consistency end-to-end tests between the node and the wave report OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting real_analysis_host_admission.",
+        "Admission catalog mutation tests deleting real_analysis_host_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-59 DERIVED without Lean formalization."
       ]
@@ -17780,7 +17780,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-61 is registered in terms_catalog under complex_matrix_host_admission.",
+        "Integration tests that OWE-61 is registered in terms_catalog under complex_matrix_host_terms.",
         "Upstream integration tests from DER-194.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17790,7 +17790,7 @@
         "Ledger consistency end-to-end tests between the node and the wave report OWED table."
       ],
       "missing_mutation_tests": [
-        "Admission catalog mutation tests deleting complex_matrix_host_admission.",
+        "Admission catalog mutation tests deleting complex_matrix_host_terms.",
         "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "Status mutation tests marking OWE-61 DERIVED without Lean formalization."
       ]

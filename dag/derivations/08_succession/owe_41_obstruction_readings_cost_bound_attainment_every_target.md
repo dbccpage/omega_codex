@@ -42,7 +42,7 @@ The legacy proof of attainment for every target goes through a base step relatio
 embedding into the unobstructed sequences; Omega has no base step relation on this carrier, so
 that proof cannot be ported as it stands.
 
-Admission while open (`cost_bound_attainment_admission`): a base step relation with an embedding
+Admission while open (`cost_bound_attainment_terms`): a base step relation with an embedding
 into `Reach17`; where attainment is used before discharge it is an unpriced hypothesis per target.
 
 ## §3. Partial Results Already Carried
@@ -82,9 +82,9 @@ Each candidate is OPEN, and the analogous corrected statement for `givenB` is OP
 
 ## §5. Admission and Neighbours
 
-Admissions named by the DAG node: `cost_bound_attainment_admission`.
+Admissions named by the DAG node: `cost_bound_attainment_terms`.
 
-Admission defined by this node: `cost_bound_attainment_admission`.
+Admission defined by this node: `cost_bound_attainment_terms`.
 
 Edges:
 

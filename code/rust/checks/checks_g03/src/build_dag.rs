@@ -594,7 +594,7 @@ real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois \
 plurality boundary (DER-80).";
 const IMG_04_SUFFIX: &str = " Remains IMAGINED: while DER-79 bounds capacity-respecting two-setting \
 readouts by s^2 <= 8, full frame additivity across multi-outcome projectors \
-still requires discharging frame_additivity_admission.";
+still requires discharging frame_additivity_terms.";
 
 fn node_id(n: &J) -> &str {
     n.g("id").as_str().unwrap_or("")

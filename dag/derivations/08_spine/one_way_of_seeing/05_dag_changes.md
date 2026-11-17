@@ -94,8 +94,8 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
     "python_checks": ["scripts/check_omega_codex_seam.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/03_master_chain.md"]
   },
-  "unpriced_inputs_or_admissions": ["reciprocity_admission"],
-  "defines_admissions": ["reciprocity_admission"]
+  "unpriced_inputs_or_admissions": ["reciprocity_terms"],
+  "defines_admissions": ["reciprocity_terms"]
 }
 ```
 
@@ -117,8 +117,8 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
     "python_checks": ["scripts/check_omega_codex_seam.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/03_master_chain.md"]
   },
-  "unpriced_inputs_or_admissions": ["capacity_conservation_admission"],
-  "defines_admissions": ["capacity_conservation_admission"]
+  "unpriced_inputs_or_admissions": ["capacity_conservation_terms"],
+  "defines_admissions": ["capacity_conservation_terms"]
 }
 ```
 
@@ -140,8 +140,8 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
     "python_checks": ["scripts/check_omega_codex_seam.py"],
     "doc_refs": ["docs/one_way_of_seeing/02_glossary.md", "docs/one_way_of_seeing/seam_slices.md"]
   },
-  "unpriced_inputs_or_admissions": ["sqrt2_homogeneity_admission"],
-  "defines_admissions": ["sqrt2_homogeneity_admission"]
+  "unpriced_inputs_or_admissions": ["sqrt2_homogeneity_terms"],
+  "defines_admissions": ["sqrt2_homogeneity_terms"]
 }
 ```
 
@@ -149,7 +149,7 @@ Status: blueprint; the JSON below is the exact content to insert into `dag/deriv
 
 | Node | Decision | Written reason |
 |---|---|---|
-| IMG-03 | stays IMAGINED | the pairing it asks for exists under the law (`pairing_from_law`), but the law is not derived from the counting cost: `countCapacity_violates_law`; the law is now a priced admission (OWE-15); no receipt discharges `parseval_l2_pairing_admission` |
+| IMG-03 | stays IMAGINED | the pairing it asks for exists under the law (`pairing_from_law`), but the law is not derived from the counting cost: `countCapacity_violates_law`; the law is now a priced admission (OWE-15); no receipt discharges `parseval_l2_pairing_terms` |
 | IMG-04 | stays IMAGINED | the quadratic readout's mass partition (DER-62) and the bit clause (DER-84) are its finite shadows; frame-additivity over all projectors is not stated |
 | IMG-05 | untouched | — |
 
@@ -209,9 +209,9 @@ Acyclicity (Derived from the list): every new edge goes from an existing node or
 `admissions_catalog` gains three entries:
 
 ```json
-"reciprocity_admission": "OWE-14",
-"capacity_conservation_admission": "OWE-15",
-"sqrt2_homogeneity_admission": "OWE-17"
+"reciprocity_terms": "OWE-14",
+"capacity_conservation_terms": "OWE-15",
+"sqrt2_homogeneity_terms": "OWE-17"
 ```
 
 `claim_hygiene_scope` becomes:

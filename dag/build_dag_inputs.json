@@ -1200,15 +1200,15 @@
   ],
   "new_terms_catalog": [
     [
-      "reciprocity_admission",
+      "reciprocity_terms",
       "OWE-14"
     ],
     [
-      "capacity_conservation_admission",
+      "capacity_conservation_terms",
       "OWE-15"
     ],
     [
-      "sqrt2_scalar_action_admission",
+      "sqrt2_scalar_action_terms",
       "OWE-16"
     ]
   ],
@@ -1226,10 +1226,10 @@
         "RT-07"
       ],
       "holds_on": [
-        "reciprocity_admission"
+        "reciprocity_terms"
       ],
       "defines_terms": [
-        "reciprocity_admission"
+        "reciprocity_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -1257,10 +1257,10 @@
         "RT-11"
       ],
       "holds_on": [
-        "capacity_conservation_admission"
+        "capacity_conservation_terms"
       ],
       "defines_terms": [
-        "capacity_conservation_admission"
+        "capacity_conservation_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -1288,10 +1288,10 @@
         "RT-07"
       ],
       "holds_on": [
-        "sqrt2_scalar_action_admission"
+        "sqrt2_scalar_action_terms"
       ],
       "defines_terms": [
-        "sqrt2_scalar_action_admission"
+        "sqrt2_scalar_action_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -1555,9 +1555,9 @@
       "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target",
-        "reciprocity_admission",
-        "capacity_conservation_admission",
-        "sqrt2_scalar_action_admission"
+        "reciprocity_terms",
+        "capacity_conservation_terms",
+        "sqrt2_scalar_action_terms"
       ],
       "defines_terms": [],
       "artifacts": {

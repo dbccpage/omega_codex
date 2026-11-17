@@ -60,9 +60,9 @@ Work a discharge would have to supply: the promise as a predicate on actors that
 
 ## §4. Admissions and Neighbours
 
-Admission defined by this node: `at_most_n_probe_count_admission`.
+Admission defined by this node: `at_most_n_probe_count_terms`.
 
-Admissions named in the DAG: `at_most_n_probe_count_admission` (OWE-19).
+Admissions named in the DAG: `at_most_n_probe_count_terms` (OWE-19).
 
 Edges:
 

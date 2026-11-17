@@ -186,7 +186,7 @@ fn swap_providers_in_both_catalog_and_defines_fails_downstream_edges() {
 #[test]
 fn partial_bridge_debt_token_drop_on_multi_debt_node_fails() {
     // DER-23 requires OWE-07 and OWE-13; the OWE-07 token is dropped while its edge remains
-    let token = "operational_witness_acquisition_invocation_admission";
+    let token = "operational_witness_acquisition_invocation_terms";
     stress(
         |d| {
             let admissions = list(node(d, "DER-23"), "holds_on");
@@ -202,7 +202,7 @@ fn partial_bridge_debt_token_drop_on_multi_debt_node_fails() {
 #[test]
 fn stealth_debt_stripping_on_conditional_derivation_fails() {
     // the OWE-12 token and its edge are both stripped from DER-12
-    let token = "wdp_ch01_d03_full_represented_world_bridge_admission";
+    let token = "wdp_ch01_d03_full_represented_world_bridge_terms";
     stress(
         |d| {
             list(node(d, "DER-12"), "holds_on").retain(|a| a.as_str() != Some(token));

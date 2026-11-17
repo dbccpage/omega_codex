@@ -45,7 +45,7 @@ holds for an arbitrary pair is excluded middle on `Undone`, which the allowed ax
 by case split under `open Classical`; the node records that no Lean theorem of the source states
 totality of the relation either.
 
-Admission while open (`undone_excluded_middle_admission`): excluded middle on `Undone`, that is,
+Admission while open (`undone_excluded_middle_terms`): excluded middle on `Undone`, that is,
 a decision of `Undone` for each pair of states.
 
 ## §3. Partial Results Already Carried
@@ -80,9 +80,9 @@ a hypothesis and say so.
 
 ## §5. Admission and Neighbours
 
-Admissions named by the DAG node: `undone_excluded_middle_admission`.
+Admissions named by the DAG node: `undone_excluded_middle_terms`.
 
-Admission defined by this node: `undone_excluded_middle_admission`.
+Admission defined by this node: `undone_excluded_middle_terms`.
 
 Edges:
 

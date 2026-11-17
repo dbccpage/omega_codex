@@ -5566,7 +5566,7 @@
           "S0_lean_core_host",
           "S4_retention_state_bit",
           "S5_additive_cost_target",
-          "wdp_ch01_d03_full_represented_world_bridge_admission"
+          "wdp_ch01_d03_full_represented_world_bridge_terms"
         ],
         "defines_terms": [],
         "open_bridge_dependencies": [
@@ -6478,7 +6478,7 @@
           "S0_lean_core_host",
           "M2_indexed_context_family",
           "M3_step_history_dynamics",
-          "ten_stick_carrier_and_period_four_necessity_admission"
+          "ten_stick_carrier_and_period_four_necessity_terms"
         ],
         "defines_terms": [],
         "open_bridge_dependencies": [
@@ -6602,8 +6602,8 @@
           "S0_lean_core_host",
           "M2_indexed_context_family",
           "M3_step_history_dynamics",
-          "operational_witness_acquisition_invocation_admission",
-          "multi_round_law_and_repair_persistence_admission"
+          "operational_witness_acquisition_invocation_terms",
+          "multi_round_law_and_repair_persistence_terms"
         ],
         "defines_terms": [],
         "open_bridge_dependencies": [
@@ -9562,10 +9562,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "pg_r_gap_diamond_to_root_admission"
+          "pg_r_gap_diamond_to_root_terms"
         ],
         "defines_terms": [
-          "pg_r_gap_diamond_to_root_admission"
+          "pg_r_gap_diamond_to_root_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -9631,10 +9631,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "pg_r_gap_genesis_to_window_admission"
+          "pg_r_gap_genesis_to_window_terms"
         ],
         "defines_terms": [
-          "pg_r_gap_genesis_to_window_admission"
+          "pg_r_gap_genesis_to_window_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -9701,10 +9701,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "operational_witness_acquisition_invocation_admission"
+          "operational_witness_acquisition_invocation_terms"
         ],
         "defines_terms": [
-          "operational_witness_acquisition_invocation_admission"
+          "operational_witness_acquisition_invocation_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -9773,10 +9773,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "ten_stick_carrier_and_period_four_necessity_admission"
+          "ten_stick_carrier_and_period_four_necessity_terms"
         ],
         "defines_terms": [
-          "ten_stick_carrier_and_period_four_necessity_admission"
+          "ten_stick_carrier_and_period_four_necessity_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -9851,10 +9851,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "canonical_admissibility_pricing_functional_admission"
+          "canonical_admissibility_pricing_functional_terms"
         ],
         "defines_terms": [
-          "canonical_admissibility_pricing_functional_admission"
+          "canonical_admissibility_pricing_functional_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -9921,10 +9921,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "infinite_completion_admission"
+          "infinite_completion_terms"
         ],
         "defines_terms": [
-          "infinite_completion_admission"
+          "infinite_completion_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -9992,10 +9992,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "wdp_ch01_d03_full_represented_world_bridge_admission"
+          "wdp_ch01_d03_full_represented_world_bridge_terms"
         ],
         "defines_terms": [
-          "wdp_ch01_d03_full_represented_world_bridge_admission"
+          "wdp_ch01_d03_full_represented_world_bridge_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10062,10 +10062,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "multi_round_law_and_repair_persistence_admission"
+          "multi_round_law_and_repair_persistence_terms"
         ],
         "defines_terms": [
-          "multi_round_law_and_repair_persistence_admission"
+          "multi_round_law_and_repair_persistence_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10132,10 +10132,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "higher_simplicial_carrier_admission"
+          "higher_simplicial_carrier_terms"
         ],
         "defines_terms": [
-          "higher_simplicial_carrier_admission"
+          "higher_simplicial_carrier_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10200,10 +10200,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "causal_poset_window_admission"
+          "causal_poset_window_terms"
         ],
         "defines_terms": [
-          "causal_poset_window_admission"
+          "causal_poset_window_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10269,10 +10269,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "parseval_l2_pairing_admission"
+          "parseval_l2_pairing_terms"
         ],
         "defines_terms": [
-          "parseval_l2_pairing_admission"
+          "parseval_l2_pairing_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10337,10 +10337,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "frame_additivity_admission"
+          "frame_additivity_terms"
         ],
         "defines_terms": [
-          "frame_additivity_admission"
+          "frame_additivity_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10404,10 +10404,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "composite_tensor_pairing_admission"
+          "composite_tensor_pairing_terms"
         ],
         "defines_terms": [
-          "composite_tensor_pairing_admission"
+          "composite_tensor_pairing_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10472,10 +10472,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "discrete_variational_stationarity_admission"
+          "discrete_variational_stationarity_terms"
         ],
         "defines_terms": [
-          "discrete_variational_stationarity_admission"
+          "discrete_variational_stationarity_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10540,10 +10540,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "gauge_group_fiber_admission"
+          "gauge_group_fiber_terms"
         ],
         "defines_terms": [
-          "gauge_group_fiber_admission"
+          "gauge_group_fiber_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10608,10 +10608,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "simplicial_metric_edge_admission"
+          "simplicial_metric_edge_terms"
         ],
         "defines_terms": [
-          "simplicial_metric_edge_admission"
+          "simplicial_metric_edge_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10678,10 +10678,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "bath_partition_admission"
+          "bath_partition_terms"
         ],
         "defines_terms": [
-          "bath_partition_admission"
+          "bath_partition_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -10748,10 +10748,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "internal_syntax_encoding_admission"
+          "internal_syntax_encoding_terms"
         ],
         "defines_terms": [
-          "internal_syntax_encoding_admission"
+          "internal_syntax_encoding_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -13150,10 +13150,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "sqrt2_homogeneity_admission"
+          "sqrt2_homogeneity_terms"
         ],
         "defines_terms": [
-          "sqrt2_homogeneity_admission"
+          "sqrt2_homogeneity_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -13221,10 +13221,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "reciprocity_admission"
+          "reciprocity_terms"
         ],
         "defines_terms": [
-          "reciprocity_admission"
+          "reciprocity_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -13292,10 +13292,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "capacity_conservation_admission"
+          "capacity_conservation_terms"
         ],
         "defines_terms": [
-          "capacity_conservation_admission"
+          "capacity_conservation_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -13363,10 +13363,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "sqrt2_scalar_action_admission"
+          "sqrt2_scalar_action_terms"
         ],
         "defines_terms": [
-          "sqrt2_scalar_action_admission"
+          "sqrt2_scalar_action_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -13985,9 +13985,9 @@
         "holds_on": [
           "S0_lean_core_host",
           "S5_additive_cost_target",
-          "reciprocity_admission",
-          "capacity_conservation_admission",
-          "sqrt2_scalar_action_admission"
+          "reciprocity_terms",
+          "capacity_conservation_terms",
+          "sqrt2_scalar_action_terms"
         ],
         "defines_terms": [],
         "open_bridge_dependencies": [
@@ -41521,10 +41521,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "transcript_evaluator_converse_admission"
+          "transcript_evaluator_converse_terms"
         ],
         "defines_terms": [
-          "transcript_evaluator_converse_admission"
+          "transcript_evaluator_converse_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -41590,10 +41590,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "at_most_n_probe_count_admission"
+          "at_most_n_probe_count_terms"
         ],
         "defines_terms": [
-          "at_most_n_probe_count_admission"
+          "at_most_n_probe_count_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -41663,10 +41663,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "exchange_linear_forest_admission"
+          "exchange_linear_forest_terms"
         ],
         "defines_terms": [
-          "exchange_linear_forest_admission"
+          "exchange_linear_forest_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -41732,10 +41732,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "demand_decidability_admission"
+          "demand_decidability_terms"
         ],
         "defines_terms": [
-          "demand_decidability_admission"
+          "demand_decidability_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -41801,10 +41801,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "unary_check_converse_admission"
+          "unary_check_converse_terms"
         ],
         "defines_terms": [
-          "unary_check_converse_admission"
+          "unary_check_converse_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -41870,10 +41870,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "stake_rule_readings_admission"
+          "stake_rule_readings_terms"
         ],
         "defines_terms": [
-          "stake_rule_readings_admission"
+          "stake_rule_readings_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -41940,10 +41940,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "engine_simulation_morphism_admission"
+          "engine_simulation_morphism_terms"
         ],
         "defines_terms": [
-          "engine_simulation_morphism_admission"
+          "engine_simulation_morphism_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42009,10 +42009,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "rule_label_map_capability_admission"
+          "rule_label_map_capability_terms"
         ],
         "defines_terms": [
-          "rule_label_map_capability_admission"
+          "rule_label_map_capability_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42078,10 +42078,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "carrying_criterion_sufficiency_admission"
+          "carrying_criterion_sufficiency_terms"
         ],
         "defines_terms": [
-          "carrying_criterion_sufficiency_admission"
+          "carrying_criterion_sufficiency_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42147,10 +42147,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "class_count_representative_length_admission"
+          "class_count_representative_length_terms"
         ],
         "defines_terms": [
-          "class_count_representative_length_admission"
+          "class_count_representative_length_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42217,10 +42217,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "holonomy_root_choice_admission"
+          "holonomy_root_choice_terms"
         ],
         "defines_terms": [
-          "holonomy_root_choice_admission"
+          "holonomy_root_choice_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42285,10 +42285,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "heterogeneous_crossing_carrier_admission"
+          "heterogeneous_crossing_carrier_terms"
         ],
         "defines_terms": [
-          "heterogeneous_crossing_carrier_admission"
+          "heterogeneous_crossing_carrier_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42353,10 +42353,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "presentation_record_equality_admission"
+          "presentation_record_equality_terms"
         ],
         "defines_terms": [
-          "presentation_record_equality_admission"
+          "presentation_record_equality_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42421,10 +42421,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "family_arrow_relations_admission"
+          "family_arrow_relations_terms"
         ],
         "defines_terms": [
-          "family_arrow_relations_admission"
+          "family_arrow_relations_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42489,10 +42489,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "heterogeneous_family_closure_admission"
+          "heterogeneous_family_closure_terms"
         ],
         "defines_terms": [
-          "heterogeneous_family_closure_admission"
+          "heterogeneous_family_closure_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42557,10 +42557,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "obstruction_witness_under_closure_admission"
+          "obstruction_witness_under_closure_terms"
         ],
         "defines_terms": [
-          "obstruction_witness_under_closure_admission"
+          "obstruction_witness_under_closure_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42626,10 +42626,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "translation_event_list_selection_admission"
+          "translation_event_list_selection_terms"
         ],
         "defines_terms": [
-          "translation_event_list_selection_admission"
+          "translation_event_list_selection_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42695,10 +42695,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "record_totals_map_admission"
+          "record_totals_map_terms"
         ],
         "defines_terms": [
-          "record_totals_map_admission"
+          "record_totals_map_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42764,10 +42764,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "undone_excluded_middle_admission"
+          "undone_excluded_middle_terms"
         ],
         "defines_terms": [
-          "undone_excluded_middle_admission"
+          "undone_excluded_middle_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42831,10 +42831,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "ordered_pair_edge_cochain_translation_admission"
+          "ordered_pair_edge_cochain_translation_terms"
         ],
         "defines_terms": [
-          "ordered_pair_edge_cochain_translation_admission"
+          "ordered_pair_edge_cochain_translation_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42900,10 +42900,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "split_colouring_domain_admission"
+          "split_colouring_domain_terms"
         ],
         "defines_terms": [
-          "split_colouring_domain_admission"
+          "split_colouring_domain_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -42969,10 +42969,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "stake_weaker_than_uniform_admission"
+          "stake_weaker_than_uniform_terms"
         ],
         "defines_terms": [
-          "stake_weaker_than_uniform_admission"
+          "stake_weaker_than_uniform_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -43039,10 +43039,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "exhaustion_step_keep_admission"
+          "exhaustion_step_keep_terms"
         ],
         "defines_terms": [
-          "exhaustion_step_keep_admission"
+          "exhaustion_step_keep_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -43108,10 +43108,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "cost_bound_attainment_admission"
+          "cost_bound_attainment_terms"
         ],
         "defines_terms": [
-          "cost_bound_attainment_admission"
+          "cost_bound_attainment_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -43177,10 +43177,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "eighth_seed_named_forms_admission"
+          "eighth_seed_named_forms_terms"
         ],
         "defines_terms": [
-          "eighth_seed_named_forms_admission"
+          "eighth_seed_named_forms_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -43246,10 +43246,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "de_bruijn_window_sequence_admission"
+          "de_bruijn_window_sequence_terms"
         ],
         "defines_terms": [
-          "de_bruijn_window_sequence_admission"
+          "de_bruijn_window_sequence_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -43314,10 +43314,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "located_relation_admission"
+          "located_relation_terms"
         ],
         "defines_terms": [
-          "located_relation_admission"
+          "located_relation_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -43381,10 +43381,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "decidable_carrier_equality_admission"
+          "decidable_carrier_equality_terms"
         ],
         "defines_terms": [
-          "decidable_carrier_equality_admission"
+          "decidable_carrier_equality_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -43449,10 +43449,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "real_analysis_host_admission"
+          "real_analysis_host_terms"
         ],
         "defines_terms": [
-          "real_analysis_host_admission"
+          "real_analysis_host_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -44178,7 +44178,7 @@
             "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/bqnf_exactness.rs": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "1994e969ba84777ff9c3b4e2741dc5da2d2ec652d31ca8d92ced14f4e7212d0f",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
@@ -44310,7 +44310,7 @@
             "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/bqnf_exactness.rs": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "1994e969ba84777ff9c3b4e2741dc5da2d2ec652d31ca8d92ced14f4e7212d0f",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
@@ -44338,7 +44338,7 @@
             "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/bqnf_exactness.rs": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "1994e969ba84777ff9c3b4e2741dc5da2d2ec652d31ca8d92ced14f4e7212d0f",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
@@ -44502,7 +44502,7 @@
             "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/bqnf_exactness.rs": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "1994e969ba84777ff9c3b4e2741dc5da2d2ec652d31ca8d92ced14f4e7212d0f",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
@@ -44584,12 +44584,12 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "dyadic_integer_thread_selection_admission",
-          "integer_thread_discrete_topology_admission"
+          "dyadic_integer_thread_selection_terms",
+          "integer_thread_discrete_topology_terms"
         ],
         "defines_terms": [
-          "dyadic_integer_thread_selection_admission",
-          "integer_thread_discrete_topology_admission"
+          "dyadic_integer_thread_selection_terms",
+          "integer_thread_discrete_topology_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -44654,10 +44654,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "circle_haar_integral_admission"
+          "circle_haar_integral_terms"
         ],
         "defines_terms": [
-          "circle_haar_integral_admission"
+          "circle_haar_integral_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -44722,10 +44722,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "primitive_dyadic_root_tower_admission"
+          "primitive_dyadic_root_tower_terms"
         ],
         "defines_terms": [
-          "primitive_dyadic_root_tower_admission"
+          "primitive_dyadic_root_tower_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -44790,10 +44790,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "declared_regularity_constant_admission"
+          "declared_regularity_constant_terms"
         ],
         "defines_terms": [
-          "declared_regularity_constant_admission"
+          "declared_regularity_constant_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -47313,7 +47313,7 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "real_analysis_host_admission"
+          "real_analysis_host_terms"
         ],
         "defines_terms": [],
         "open_bridge_dependencies": [
@@ -47448,10 +47448,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "complex_matrix_host_admission"
+          "complex_matrix_host_terms"
         ],
         "defines_terms": [
-          "complex_matrix_host_admission"
+          "complex_matrix_host_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -56551,10 +56551,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "univalent_identity_host_admission"
+          "univalent_identity_host_terms"
         ],
         "defines_terms": [
-          "univalent_identity_host_admission"
+          "univalent_identity_host_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -58242,10 +58242,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "action_continuum_bridge_admission"
+          "action_continuum_bridge_terms"
         ],
         "defines_terms": [
-          "action_continuum_bridge_admission"
+          "action_continuum_bridge_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -58854,10 +58854,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "accountability_operational_binding_admission"
+          "accountability_operational_binding_terms"
         ],
         "defines_terms": [
-          "accountability_operational_binding_admission"
+          "accountability_operational_binding_terms"
         ],
         "open_bridge_dependencies": []
       }
@@ -64349,7 +64349,7 @@
       "admissions_and_bridges": {
         "holds_on": [
           "S0_lean_core_host",
-          "f3_mean_value_witness_admission"
+          "f3_mean_value_witness_terms"
         ],
         "defines_terms": [],
         "open_bridge_dependencies": [
@@ -64416,10 +64416,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "real_analysis_host_admission"
+          "real_analysis_host_terms"
         ],
         "defines_terms": [
-          "f3_mean_value_witness_admission"
+          "f3_mean_value_witness_terms"
         ],
         "open_bridge_dependencies": [
           "OWE-46"
@@ -64641,7 +64641,7 @@
       "admissions_and_bridges": {
         "holds_on": [
           "S0_lean_core_host",
-          "f4_real_gibbs_weight_admission"
+          "f4_real_gibbs_weight_terms"
         ],
         "defines_terms": [],
         "open_bridge_dependencies": [
@@ -64708,10 +64708,10 @@
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "real_analysis_host_admission"
+          "real_analysis_host_terms"
         ],
         "defines_terms": [
-          "f4_real_gibbs_weight_admission"
+          "f4_real_gibbs_weight_terms"
         ],
         "open_bridge_dependencies": [
           "OWE-46"
