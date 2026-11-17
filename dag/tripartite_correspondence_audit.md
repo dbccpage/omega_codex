@@ -2,7 +2,7 @@
 
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 3413 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (574 modules, 14376 theorems).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (574 modules, 14437 theorems).
 2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 799 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 1172 Rust source files covering 309 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 244 nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes (96 nodes with every gated check verified by a receipt of its own run; 139 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `dag/derivations/`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
@@ -33,7 +33,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 761 derived + 3 partial | 2649 missing | 14376 theorems across 574 modules |
+| **Facet 1: Lean 4 Formalization** | 761 derived + 3 partial | 2649 missing | 14437 theorems across 574 modules |
 | **Facet 2: Rust Mechanization** | 771 derived + 81 owed (309 Rust-mechanized) | 2614 missing | 525 Rust checks + 1172 Rust kernel files (presence; 96/244 gated nodes with verified Rust execution receipts, 139 recorded under Python) |
 | **Facet 3: Mathematical Prose** | 3413 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
@@ -580,7 +580,7 @@ The nodes:
 | `DER-9164` | `RATIONAL-FORM-TRANSPORT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.RationalFormTransport` | 21 | `code/rust/checks/checks_g09/tests/test_rational_form_transport.rs` | `dag/derivations/03_finite_obstruction/rational_form_transport/README.md` |
 | `DER-9165` | `BELL-FRAGMENT-GLUING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.BellFragmentGluing` | 9 | `code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs` | `dag/derivations/03_finite_obstruction/bell_fragment_gluing/README.md` |
 | `DER-9166` | `TRIANGLE-NEGATIVE-MASS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TriangleNegativeMass` | 9 | `code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs` | `dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md` |
-| `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TallyLadder` | 36 | `code/rust/checks/checks_g09/tests/test_tally_ladder.rs` | `dag/derivations/03_finite_obstruction/tally_ladder/README.md` |
+| `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TallyLadder` | 97 | `code/rust/checks/checks_g09/tests/test_tally_ladder.rs` | `dag/derivations/03_finite_obstruction/tally_ladder/README.md` |
 | `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.HilbertLiftCompletion` | 53 | `code/rust/checks/checks_g07/tests/test_hilbert_lift_completion.rs` | `dag/derivations/10_quantum_intake/hilbert_lift_completion/README.md` |
 | `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.BornNormalizationLaws` | 63 | `code/rust/checks/checks_g07/tests/test_born_normalization_laws.rs` | `dag/derivations/10_quantum_intake/born_normalization_laws/README.md` |
 | `DER-9703` | `LGGR-F2-DYADIC-SCHEDULES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.F2.DyadicSchedules` | 92 | `code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs` | `dag/derivations/09_information/f2_dyadic_schedules/README.md` |
@@ -4198,7 +4198,7 @@ The 2715 non-perfected nodes include the following records.
 | `DER-9164` | `RATIONAL-FORM-TRANSPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RationalFormTransport` | 21 | 1 scripts | `PERFECTED` |
 | `DER-9165` | `BELL-FRAGMENT-GLUING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BellFragmentGluing` | 9 | 1 scripts | `PERFECTED` |
 | `DER-9166` | `TRIANGLE-NEGATIVE-MASS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TriangleNegativeMass` | 9 | 1 scripts | `PERFECTED` |
-| `DER-11100` | `TALLY-LADDER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TallyLadder` | 36 | 2 scripts | `PERFECTED` |
+| `DER-11100` | `TALLY-LADDER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.TallyLadder` | 97 | 2 scripts | `PERFECTED` |
 | `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.HilbertLiftCompletion` | 53 | 2 scripts | `PERFECTED` |
 | `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.BornNormalizationLaws` | 63 | 2 scripts | `PERFECTED` |
 | `DER-9702` | `LGGR-F2-FUNDAMENTAL-CALCULUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.F2.FundamentalCalculus` | 70 | 1 scripts | `NON_PERFECTED` |
@@ -6980,7 +6980,7 @@ The 2715 non-perfected nodes include the following records.
 
 ### 5.1 Lean 4.33.0 Formalization Facet
 - **Total Modules Bound**: 574 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 14376 theorems checked in constructive core Lean 4.33.0.
+- **Total Theorems Audited**: 14437 theorems checked in constructive core Lean 4.33.0.
 - **Axiom Audit**: Verified `#print axioms` across all 574 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt at its registered DAG artifact path matching the source file SHA-256 and direct import hashes.
 - **Coverage**: 761 of 771 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 10 (`DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`).

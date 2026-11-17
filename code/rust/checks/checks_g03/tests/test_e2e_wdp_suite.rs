@@ -1006,7 +1006,7 @@ fn tier1_f11_allowed_axioms_within_propext_and_quot_sound() {
 
 #[test]
 fn tier1_f11_theorem_census_exact_enumeration() {
-    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 14376);
+    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 14437);
 }
 
 #[test]
@@ -1132,7 +1132,7 @@ fn tier1_f13_module_receipt_census() {
 
 #[test]
 fn tier1_f13_audit_theorem_total() {
-    assert_eq!(summary("lean_formalized_total_theorems"), Some(14376));
+    assert_eq!(summary("lean_formalized_total_theorems"), Some(14437));
 }
 
 #[test]
@@ -1684,7 +1684,7 @@ fn tier4_scenario05_claim_hygiene_and_receipt_gate() {
             assert!(!axioms.items().iter().any(|a| matches!(a.as_str(), Some("sorryAx") | Some("Classical.choice"))));
         }
     }
-    assert_eq!((inventory().len(), total), (574, 14376));
+    assert_eq!((inventory().len(), total), (574, 14437));
     // 3. open bridge obligations are not perfected
     for id in ["OWE-05", "OWE-06", "OWE-07", "OWE-08", "OWE-09", "OWE-10", "OWE-12", "OWE-13", "OWE-14", "OWE-15", "OWE-16", "OWE-17"] {
         assert_ne!(classification(id), "PERFECTED", "{id}");

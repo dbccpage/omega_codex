@@ -4660,7 +4660,7 @@
       "module": "WitnessedDifference.TallyLadder",
       "source": "lean4/WitnessedDifference/TallyLadder.lean",
       "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json",
-      "theorems_checked": 36,
+      "theorems_checked": 97,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -45376,7 +45376,7 @@
     {
       "id": "DER-11100",
       "code": "TALLY-LADDER",
-      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
@@ -45384,7 +45384,7 @@
         "N08",
         "RT-03"
       ],
-      "statement": "For the isotropic report c,c,c,-c with c=p/d (0<=p, 0<d), a reader who keeps only the tallies of N independent runs asks for one nonnegative joint of the four tallies whose pair tables are exactly the N-fold convolutions of the single-run table. At N=2 the tallies glue iff p^2+4pd<=3d^2 (c<=sqrt7-2): necessity is the integer certificate 2*#{contexts with (a,b) != (0,0)} - S >= 0 on all 81 assignments, sufficiency two explicit symmetric joint families. At N=3 gluing forces p^3+3pd^2<=2d^3 (c^3+3c<=2): CHSH on majority votes is at most 2. So 3/5 glues at two runs and is refused at three, and 13/20 is refused at two although 2*13^2<20^2. Receipts: independent repetition inside each context, one positive joint, integer scaling; no Gaussian, limit, reals or inner product. Not claimed: the three-run converse, c_N<1/sqrt2 for every N, or the limit of the ladder.",
+      "statement": "For the isotropic report c,c,c,-c with c=p/d (0<=p, 0<d), a reader who keeps only the tallies of N independent runs asks for one nonnegative joint of the four tallies whose pair tables are exactly the N-fold convolutions of the single-run table. At N=2 the tallies glue iff p^2+4pd<=3d^2 (c<=sqrt7-2): necessity is the integer certificate 2*#{contexts with (a,b) != (0,0)} - S >= 0 on all 81 assignments, sufficiency two explicit symmetric joint families. At N=3 the tallies glue iff p^3+3pd^2<=2d^3 (c^3+3c<=2): necessity is CHSH on majority votes, sufficiency two explicit symmetric joints at eight times the table scale, nonnegative for 2p<=d and for d<=2p under the cap. At every N>=1 (tables built from all 4^N run lists, any integer p) gluing forces 2p^2<d^2: pairing (dA0-p(B0+B1))^2+(dA1-p(B0-B1))^2 with the tables gives 2R(d^2-2p^2) with R>0 the second moment of a tally, and d^2=2p^2 has no integer solution with d != 0, so every gluing rational c is below 1/sqrt2; N>=1 is needed, since at zero runs every report glues. The N-run tables vanish on wrong-parity cells, so a nonnegative joint on {-N..N}^4 lives on the right-parity grid, and with the hypothesis of that cap read at (4d,4p) for N=2 and at (2d,2p) for N=3 the tallies glue iff p^2+4pd<=3d^2, respectively iff p^3+3pd^2<=2d^3. So 3/5 glues at two runs and is refused at three, and 13/20 is refused at two although 2*13^2<20^2. Receipts: independent repetition inside each context, one positive joint, integer scaling; no Gaussian, limit, reals or inner product. Not claimed: that the supremum of gluing c at a given N>=4 is strictly below 1/sqrt2, the exact ladder value for N>=4, attainment of the maximum over real c, or the limit of the ladder as N grows (open).",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -45429,7 +45429,68 @@
           "three_run_cap_atoms",
           "three_run_cap",
           "fixture_three_fifths_refused_at_three",
-          "fixture_59_passes_at_three"
+          "fixture_59_passes_at_three",
+          "cell_lin4",
+          "ev4_sc8",
+          "famLow_tables",
+          "famHigh_tables",
+          "famLow_values",
+          "famHigh_values",
+          "lin3",
+          "fact3",
+          "famLow_nonneg",
+          "le_of_cap",
+          "famHigh_nonneg",
+          "three_run_joint",
+          "three_run_cap_scaled",
+          "three_run_iff",
+          "sum_flatMap",
+          "sum_congr",
+          "mom_succ",
+          "mom_congr",
+          "mom_add",
+          "mom_mul",
+          "mom_shift",
+          "mm_succ",
+          "ra_succ",
+          "rb_succ",
+          "pp_succ",
+          "mom_zero",
+          "mm_pos",
+          "ra_eq",
+          "ra_nonneg",
+          "ra_pos",
+          "pp_ra",
+          "mem_ints",
+          "ints_nodup",
+          "mem_vsN",
+          "vsN_nodup",
+          "seqs_range",
+          "sum_ite_zero",
+          "sum_ite",
+          "sum_ite2",
+          "sum_swap",
+          "table_pairing",
+          "grid_coord",
+          "sum_sq_form",
+          "cellForm_KN",
+          "mom_KN",
+          "sq_two_zero",
+          "all_runs_cap",
+          "zero_runs_glue",
+          "tabN_two",
+          "tabN_three",
+          "seqs_parity",
+          "tabN_parity",
+          "seqs_length",
+          "wt_scale",
+          "tabN_scale",
+          "term_le_sum",
+          "sum_filter",
+          "off_grid_zero",
+          "glue_parity",
+          "two_run_iff_tabN",
+          "three_run_iff_tabN"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_tally_ladder.rs",
@@ -45438,7 +45499,7 @@
         "doc_refs": [
           "dag/derivations/03_finite_obstruction/tally_ladder/README.md"
         ],
-        "rust_correspondence": "The Rust target rebuilds the 81- and 256-assignment grids, recomputes every two- and three-run pair table by enumerating single runs for d at most 7 and all p in [-d,d], checks both certificates pointwise on every assignment, pairs them with the tables to get 512(3d^2-p^2-4pd) and 128(2d^3-3d^2p-p^3) for d at most 40, checks that both joint families reproduce the two-run tables coefficient by coefficient, and that the chosen family is nonnegative exactly below the two-run cap with exact pair tables for d at most 60. Eight statement mutations of the Lean module fail to compile."
+        "rust_correspondence": "The Rust target rebuilds the 81- and 256-assignment grids, recomputes every two- and three-run pair table by enumerating single runs for d at most 7 and all p in [-d,d], checks both certificates pointwise on every assignment and their pairing with the tables for d at most 40, checks that the two-run families reproduce the tables and that the chosen one is nonnegative exactly below the two-run cap for d at most 60, regenerates the sixteen CHSH relabelings and spreads both three-run families over their orbits, checks they reproduce eight times the three-run tables, and that the chosen one is nonnegative exactly below the cubic cap with exact tables for d at most 60, recomputes the n-run moments for n at most 6 (M=(4d)^n, R=nM, d*P_s=s*p*R), checks that the n-run tables rebuilt from run lists extend the two- and three-run tables and are 0 on wrong-parity cells for n at most 4, evaluates the square on every assignment of {-n..n}^4 for n at most 3 and pairs it with the n-run tables for n at most 4, which gives 2R(d^2-2p^2), checks that the two- and three-run joints extended by zero have the n-run tables at (4d,4p) for d at most 8 and at (2d,2p) for d at most 9, with each of the four families counted (the high three-run family occurs at (7,4) and (9,5) only), and that every table is 1 at zero runs, and that d^2=2p^2 has no solution for d up to 20000. Eighteen statement mutations of the Lean module fail to compile."
       }
     },
     {
@@ -165670,9 +165731,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 771 derived results (checked by 14376 constructive Lean 4.33.0 theorems across 574 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 771 derived results (checked by 14437 constructive Lean 4.33.0 theorems across 574 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3413-node derivation DAG is explicitly typed as DERIVED (771), OWED (2632), or IMAGINED (10), all 14376 theorems across 574 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3413-node derivation DAG is explicitly typed as DERIVED (771), OWED (2632), or IMAGINED (10), all 14437 theorems across 574 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
