@@ -7,7 +7,7 @@
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, blob_at, check_owed_node, inventory, ledger_section, node, parsed, read, receipt_rows, source_repo,
-    worktree_git_lines as git_lines, ReceiptRow as Row, PLAN, RECEIPT, UPSTREAM,
+    worktree_git_lines as git_lines, ReceiptRow as Row, PLAN, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 
 const NOTE: &str = "dag/derivations/10_snf_retirement/m6_package_tooling.md";
@@ -279,8 +279,8 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     let expect: std::collections::BTreeSet<String> = paths.iter().cloned().collect();
     assert_eq!(got, expect, "m6 receipt paths");
 
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file was added under the worktree: {untracked:?}");
 

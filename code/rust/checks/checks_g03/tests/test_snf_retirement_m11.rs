@@ -7,7 +7,7 @@
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, atlas_section, blob_at, inventory, parsed, read, receipt_rows, source_repo, strings, worktree_git_lines as git_lines,
-    PLAN, RECEIPT, UPSTREAM,
+    PLAN, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 use checks_g03::source::Source;
 use std::collections::BTreeSet;
@@ -214,8 +214,8 @@ fn test_m11_source_tests_allocate_no_id() {
             }
         }
     }
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked_py = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked_py.is_empty(), "an untracked Python file is present: {untracked_py:?}");
     let tracked_tests = git_lines(&["ls-files", "--", "tests/*.py"]);

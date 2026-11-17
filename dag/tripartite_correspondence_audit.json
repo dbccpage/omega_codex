@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3353 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 660 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2684 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3358 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 660 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2689 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 660 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 274 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 660 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 279 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2590 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3353,
+    "total_nodes": 3358,
     "perfected_count": 660,
     "conditionally_perfected_count": 9,
-    "non_perfected_count": 2684,
+    "non_perfected_count": 2689,
     "bucket_counts": {
-      "DERIVED": 730,
+      "DERIVED": 735,
       "OWED": 2613,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 725,
       "lean_partial": 3,
-      "lean_missing": 2625,
-      "checks_present": 758,
+      "lean_missing": 2630,
+      "checks_present": 763,
       "checks_missing": 2595,
       "gated_nodes": 240,
       "gated_execution_verified": 94,
       "gated_recorded_under_python": 143,
-      "rust_mechanized": 274,
-      "prose_documented": 3353,
+      "rust_mechanized": 279,
+      "prose_documented": 3358,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 743
+      "nodes_with_ungated_checks": 748
     },
     "lean_formalized_total_theorems": 13815,
     "lean_formalized_total_modules": 542,
-    "unique_rust_checks": 443,
-    "nodes_with_rust_checks_count": 758,
+    "unique_rust_checks": 471,
+    "nodes_with_rust_checks_count": 763,
     "rust_verified": true,
-    "rust_files_present": 1054,
-    "rust_mechanized_nodes_count": 274
+    "rust_files_present": 1149,
+    "rust_mechanized_nodes_count": 279
   },
   "perfected_nodes": [
     "DER-52",
@@ -3397,6 +3397,11 @@
     "OWE-7608",
     "OWE-7999",
     "DER-10050",
+    "DER-10051",
+    "DER-10052",
+    "DER-10053",
+    "DER-10054",
+    "DER-10055",
     "OWE-8021",
     "OWE-8022",
     "OWE-8023",
@@ -44145,7 +44150,7 @@
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/checks/checks_g03/src/snf_retirement.rs": "67a8ccbba0edf688cd4d3569d6189e42b916686a642a93a420beb67607426d84",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs": "8dd089c478fec3b31e55c687e6414493c64c645d4259a825b55ac1f826f6da0a",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "7f7891241ccf8262a99c740a156942e30a88cb32a45b0d9d696b145ac0338a4e",
@@ -44276,7 +44281,7 @@
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/checks/checks_g03/src/snf_retirement.rs": "67a8ccbba0edf688cd4d3569d6189e42b916686a642a93a420beb67607426d84",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs": "8dd089c478fec3b31e55c687e6414493c64c645d4259a825b55ac1f826f6da0a",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "7f7891241ccf8262a99c740a156942e30a88cb32a45b0d9d696b145ac0338a4e",
@@ -44303,7 +44308,7 @@
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/checks/checks_g03/src/snf_retirement.rs": "67a8ccbba0edf688cd4d3569d6189e42b916686a642a93a420beb67607426d84",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs": "8dd089c478fec3b31e55c687e6414493c64c645d4259a825b55ac1f826f6da0a",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "7f7891241ccf8262a99c740a156942e30a88cb32a45b0d9d696b145ac0338a4e",
@@ -44466,7 +44471,7 @@
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/checks/checks_g03/src/snf_retirement.rs": "67a8ccbba0edf688cd4d3569d6189e42b916686a642a93a420beb67607426d84",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs": "8dd089c478fec3b31e55c687e6414493c64c645d4259a825b55ac1f826f6da0a",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "7f7891241ccf8262a99c740a156942e30a88cb32a45b0d9d696b145ac0338a4e",
@@ -250996,6 +251001,472 @@
           "doc_files": [
             "dag/derivations/10_snf_retirement/m10_rust_python_checkers.md",
             "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10051",
+      "code": "SNF-M13-RUST-CONTRACTS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms contract layer matches pinned Python outputs",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-10051); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 5,
+          "scripts": [
+            "code/rust/checks/normal_forms/tests/contracts_catalog.rs",
+            "code/rust/checks/normal_forms/tests/contracts_evaluator.rs",
+            "code/rust/checks/normal_forms/tests/contracts_model.rs",
+            "code/rust/checks/normal_forms/tests/contracts_mutations.rs",
+            "code/rust/checks/normal_forms/tests/contracts_totality.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/normal_forms/tests/contracts_catalog.rs",
+            "code/rust/checks/normal_forms/tests/contracts_evaluator.rs",
+            "code/rust/checks/normal_forms/tests/contracts_model.rs",
+            "code/rust/checks/normal_forms/tests/contracts_mutations.rs",
+            "code/rust/checks/normal_forms/tests/contracts_totality.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/normal_forms/src/lib.rs",
+              "code/rust/checks/normal_forms/src/contracts/catalog.rs",
+              "code/rust/checks/normal_forms/src/contracts/evaluator.rs",
+              "code/rust/checks/normal_forms/src/contracts/golden/contract_schema.rs",
+              "code/rust/checks/normal_forms/src/contracts/golden/definitions.rs",
+              "code/rust/checks/normal_forms/src/contracts/golden/lax.rs",
+              "code/rust/checks/normal_forms/src/contracts/golden/mod.rs",
+              "code/rust/checks/normal_forms/src/contracts/golden/standard_schema.rs",
+              "code/rust/checks/normal_forms/src/contracts/json.rs",
+              "code/rust/checks/normal_forms/src/contracts/mod.rs",
+              "code/rust/checks/normal_forms/src/contracts/model.rs",
+              "code/rust/checks/normal_forms/src/contracts/parser.rs",
+              "code/rust/checks/normal_forms/src/contracts/paths.rs",
+              "code/rust/checks/normal_forms/src/contracts/pyvalue.rs",
+              "code/rust/checks/normal_forms/src/contracts/schema_totality.rs",
+              "code/rust/checks/normal_forms/src/contracts/validate_v0.rs",
+              "code/rust/checks/normal_forms/src/contracts/validate_v1.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_snf_retirement/m13_rust_port.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10052",
+      "code": "SNF-M13-RUST-COCHAIN",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms cochain and BQNF layer matches pinned Python outputs",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-10052); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 10,
+          "scripts": [
+            "code/rust/checks/normal_forms/tests/cochain_bqnf_fsign.rs",
+            "code/rust/checks/normal_forms/tests/cochain_bqnf_validator.rs",
+            "code/rust/checks/normal_forms/tests/cochain_fixtures.rs",
+            "code/rust/checks/normal_forms/tests/cochain_normal_forms.rs",
+            "code/rust/checks/normal_forms/tests/cochain_pyval.rs",
+            "code/rust/checks/normal_forms/tests/cochain_quantile_boundaries.rs",
+            "code/rust/checks/normal_forms/tests/cochain_rop.rs",
+            "code/rust/checks/normal_forms/tests/cochain_sn_forms.rs",
+            "code/rust/checks/normal_forms/tests/cochain_store.rs",
+            "code/rust/checks/normal_forms/tests/cochain_streams.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/normal_forms/tests/cochain_bqnf_fsign.rs",
+            "code/rust/checks/normal_forms/tests/cochain_bqnf_validator.rs",
+            "code/rust/checks/normal_forms/tests/cochain_fixtures.rs",
+            "code/rust/checks/normal_forms/tests/cochain_normal_forms.rs",
+            "code/rust/checks/normal_forms/tests/cochain_pyval.rs",
+            "code/rust/checks/normal_forms/tests/cochain_quantile_boundaries.rs",
+            "code/rust/checks/normal_forms/tests/cochain_rop.rs",
+            "code/rust/checks/normal_forms/tests/cochain_sn_forms.rs",
+            "code/rust/checks/normal_forms/tests/cochain_store.rs",
+            "code/rust/checks/normal_forms/tests/cochain_streams.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/normal_forms/src/cochain/bqnf_extrema.rs",
+              "code/rust/checks/normal_forms/src/cochain/bqnf_fsign.rs",
+              "code/rust/checks/normal_forms/src/cochain/bqnf_repair.rs",
+              "code/rust/checks/normal_forms/src/cochain/bqnf_validator.rs",
+              "code/rust/checks/normal_forms/src/cochain/evaluator.rs",
+              "code/rust/checks/normal_forms/src/cochain/fixture_ports.rs",
+              "code/rust/checks/normal_forms/src/cochain/mod.rs",
+              "code/rust/checks/normal_forms/src/cochain/pyval.rs",
+              "code/rust/checks/normal_forms/src/cochain/relational_eval.rs",
+              "code/rust/checks/normal_forms/src/cochain/rop.rs",
+              "code/rust/checks/normal_forms/src/cochain/sales_cochain.rs",
+              "code/rust/checks/normal_forms/src/cochain/sn_dispatch.rs",
+              "code/rust/checks/normal_forms/src/cochain/sn_forms.rs",
+              "code/rust/checks/normal_forms/src/cochain/store.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_snf_retirement/m13_rust_port.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10053",
+      "code": "SNF-M13-RUST-DOMAIN",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms domain layer matches pinned Python outputs",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-10053); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 6,
+          "scripts": [
+            "code/rust/checks/normal_forms/tests/domain_contracts.rs",
+            "code/rust/checks/normal_forms/tests/domain_forms_reference.rs",
+            "code/rust/checks/normal_forms/tests/domain_relational_properties.rs",
+            "code/rust/checks/normal_forms/tests/domain_relational_reference.rs",
+            "code/rust/checks/normal_forms/tests/domain_research_forum.rs",
+            "code/rust/checks/normal_forms/tests/domain_tower_golden.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/normal_forms/tests/domain_contracts.rs",
+            "code/rust/checks/normal_forms/tests/domain_forms_reference.rs",
+            "code/rust/checks/normal_forms/tests/domain_relational_properties.rs",
+            "code/rust/checks/normal_forms/tests/domain_relational_reference.rs",
+            "code/rust/checks/normal_forms/tests/domain_research_forum.rs",
+            "code/rust/checks/normal_forms/tests/domain_tower_golden.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/normal_forms/src/domain/asrf.rs",
+              "code/rust/checks/normal_forms/src/domain/contract_validation.rs",
+              "code/rust/checks/normal_forms/src/domain/contracts.rs",
+              "code/rust/checks/normal_forms/src/domain/error.rs",
+              "code/rust/checks/normal_forms/src/domain/examples.rs",
+              "code/rust/checks/normal_forms/src/domain/mod.rs",
+              "code/rust/checks/normal_forms/src/domain/nf_domain_index.rs",
+              "code/rust/checks/normal_forms/src/domain/pyfmt.rs",
+              "code/rust/checks/normal_forms/src/domain/quantum_forms.rs",
+              "code/rust/checks/normal_forms/src/domain/reconciliation.rs",
+              "code/rust/checks/normal_forms/src/domain/relational.rs",
+              "code/rust/checks/normal_forms/src/domain/relational_advanced.rs",
+              "code/rust/checks/normal_forms/src/domain/relational_extensions.rs",
+              "code/rust/checks/normal_forms/src/domain/scalar.rs",
+              "code/rust/checks/normal_forms/src/domain/topology.rs",
+              "code/rust/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+              "code/rust/checks/normal_forms/src/domain/tower/grammar.rs",
+              "code/rust/checks/normal_forms/src/domain/tower/mod.rs",
+              "code/rust/checks/normal_forms/src/domain/tower/parser.rs",
+              "code/rust/checks/normal_forms/src/domain/tower_forms.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_snf_retirement/m13_rust_port.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10054",
+      "code": "SNF-M13-RUST-COMPOSITION",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms multi-hop composition matches pinned Python outputs",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-10054); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/normal_forms/tests/composition_examples.rs",
+            "code/rust/checks/normal_forms/tests/composition_multi_hop.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/normal_forms/tests/composition_examples.rs",
+            "code/rust/checks/normal_forms/tests/composition_multi_hop.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/normal_forms/src/composition/examples.rs",
+              "code/rust/checks/normal_forms/src/composition/ledger.rs",
+              "code/rust/checks/normal_forms/src/composition/mod.rs",
+              "code/rust/checks/normal_forms/src/composition/pyhelp.rs",
+              "code/rust/checks/normal_forms/src/composition/relational_hop.rs",
+              "code/rust/checks/normal_forms/src/composition/stream_hops.rs",
+              "code/rust/checks/normal_forms/src/composition/transport_hops.rs",
+              "code/rust/checks/normal_forms/src/composition/watermark.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_snf_retirement/m13_rust_port.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10055",
+      "code": "SNF-M13-RUST-IR",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms IR layer matches pinned Python outputs",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-10055); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 5,
+          "scripts": [
+            "code/rust/checks/normal_forms/tests/ir_kernel.rs",
+            "code/rust/checks/normal_forms/tests/ir_lowering.rs",
+            "code/rust/checks/normal_forms/tests/ir_pyrandom.rs",
+            "code/rust/checks/normal_forms/tests/ir_subsumption.rs",
+            "code/rust/checks/normal_forms/tests/ir_wiring.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/normal_forms/tests/ir_kernel.rs",
+            "code/rust/checks/normal_forms/tests/ir_lowering.rs",
+            "code/rust/checks/normal_forms/tests/ir_pyrandom.rs",
+            "code/rust/checks/normal_forms/tests/ir_subsumption.rs",
+            "code/rust/checks/normal_forms/tests/ir_wiring.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/normal_forms/src/ir/kernel.rs",
+              "code/rust/checks/normal_forms/src/ir/lowering.rs",
+              "code/rust/checks/normal_forms/src/ir/mod.rs",
+              "code/rust/checks/normal_forms/src/ir/pyrandom.rs",
+              "code/rust/checks/normal_forms/src/ir/subsumption.rs",
+              "code/rust/checks/normal_forms/src/ir/wiring.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_snf_retirement/m13_rust_port.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
