@@ -11,7 +11,7 @@
     {
       "path": "code/rust/Cargo.toml",
       "raw": false,
-      "sha256": "bfef87f67db8c8b858d5bf9f55ba07c1a2bb84ea07820c635b8c65b309308d6a"
+      "sha256": "277025e9f5e2e4a3d63e4f8d300b2fcaf29c01a28e0bf8593f066cc592bb3417"
     },
     {
       "path": "code/rust/checks/checks_g05/Cargo.toml",
@@ -101,7 +101,7 @@
     {
       "path": "lakefile.toml",
       "raw": false,
-      "sha256": "211a1ee8b88ed0b0bde2328edf004df4c80683df02fa0a38c4314e1483536c06"
+      "sha256": "f0f4304fdee881a23d13201f3e8d82968fec116a0fccf35c903ed040afdfe323"
     },
     {
       "path": "lean-toolchain",

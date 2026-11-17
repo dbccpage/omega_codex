@@ -1,8 +1,61 @@
 # Atlas change log
 
-## Simplex-normal-forms retirement close-out
+## Simplex normal forms retirement
 
-The intake receipts cover 510 source paths. The graph now has 3299 nodes: 690 derived, 2599 owed, and 10 imagined, with 7241 edges and a Lean inventory of 528 modules and 13378 theorems. The new nodes are DER-10000 through DER-10006, DER-10050, and the open obligations OWE-7000 through OWE-7010, OWE-7050, OWE-7100 through OWE-7122, OWE-7300 through OWE-7326, and OWE-7600 through OWE-7608. Both new modules, SnfRetirement.BqnfSlice and SnfRetirement.ExternalBqnf, are registered. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+The intake receipts cover all 511 files tracked at simplex-normal-forms 17a9adf ([receipts](../dag/derivations/10_snf_retirement/source_file_receipts.md)). Added [DER-10000](atlas_claim_ledger.md#der-10000) through [DER-10012](atlas_claim_ledger.md#der-10012) in two core Lean modules, SnfRetirement.BqnfSlice and SnfRetirement.ExternalBqnf (28 theorems, axioms inside propext and Quot.sound), with the Rust twin code/rust/checks/checks_g03/src/bqnf_slice.rs; [DER-10050](atlas_claim_ledger.md#der-10050), the finite exactness checker code/rust/checks/checks_g03/src/bqnf_exactness.rs; the intake hub [OWE-7999](atlas_claim_ledger.md#owe-7999); and 71 open contract obligations OWE-7000 through OWE-7608. DER-10002 and DER-10007 through DER-10012 discharge the historical obligations OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547 and OWE-4548. After this merge the graph has 3346 nodes: 725 derived, 2611 owed and 10 imagined, with 7349 links and a Lean inventory of 537 modules and 13725 theorems.
+
+## Report fibres, memory, and ranking
+
+[DER-10559](atlas_claim_ledger.md#der-10559) through [DER-10562](atlas_claim_ledger.md#der-10562), with [OWE-8030](atlas_claim_ledger.md#owe-8030). [Derivation](../dag/derivations/cw_migration/der_10559_report_fibers.md).
+
+Added the checked-archive numerals, the shifted fibre midpoint, the joint-stop and memory numerals, and the ranking fixtures. The large searches and the named error lists stay owed. The unshifted width-31 midpoint remains at DER-219.
+## Guarded query and latency planning
+
+[DER-10556](atlas_claim_ledger.md#der-10556) through [DER-10558](atlas_claim_ledger.md#der-10558), with [OWE-8029](atlas_claim_ledger.md#owe-8029). [Derivation](../dag/derivations/cw_migration/der_10556_guarded_query.md).
+
+Added the prefix-budget numerals, the query-gap and correction-window ticks, and the planner, latency, and partition fixtures. The process clock, named refusal enumerations, and the large searches stay owed. The depth-2 query fixture remains at DER-152.
+
+## Cochain and context boundaries
+
+[DER-10553](atlas_claim_ledger.md#der-10553) through [DER-10555](atlas_claim_ledger.md#der-10555), with [OWE-8028](atlas_claim_ledger.md#owe-8028). [Derivation](../dag/derivations/cw_migration/der_10553_cochain_boundary.md).
+
+Added the coboundary numerals, the archive boundary residuals, and the support-overlap counts. Named error enumerations, the exponential choice search, and the archived amplitude comparison stay owed. The three-window obstruction remains at DER-52.
+
+## Probabilistic gluing and cycle repair
+
+[DER-10549](atlas_claim_ledger.md#der-10549) through [DER-10552](atlas_claim_ledger.md#der-10552), with [OWE-8027](atlas_claim_ledger.md#owe-8027). [Derivation](../dag/derivations/cw_migration/der_10549_probabilistic_gluing.md).
+
+Added the triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table. Pivot limits, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose stay owed. The three-window obstruction remains at DER-52.
+
+## Deficiency LP and bounded loss
+
+[DER-10545](atlas_claim_ledger.md#der-10545) through [DER-10548](atlas_claim_ledger.md#der-10548), with [OWE-8026](atlas_claim_ledger.md#owe-8026). [Derivation](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
+
+Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
+
+## Peel one form: maps that make every fibre of a cubic quadratic
+
+[DER-11000](atlas_claim_ledger.md#der-11000), with [OWE-9000](atlas_claim_ledger.md#owe-9000). [Derivation](../dag/derivations/07_computation/der_11000_peel_one_form.md).
+
+Registered `lean4/Computation/PeelOneForm.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust search `code/rust/src/spine/information/peel_one_form.rs`. Lean checks that a null set cut out by at most k additive forms is reached by peeling k rows of the trilinear form, and conversely. The Rust search decides, for a cubic Boolean polynomial on up to 64 variables and a fixed k, whether a linear map of rank at most k makes every fibre quadratic, and returns the map or none; it agrees with exhaustive search on 6 to 8 variables and each answer is checked by evaluation. The count that bounds the search (9, 945, 893025 branches for k = 1, 2, 3) is written by hand and stays owed. The third-difference criterion of DER-9808 is the starting point; the one-form and two-form examples agree with DER-9807 and DER-9809. No search of the literature has been made.
+
+## Perception divergence cascades
+
+[DER-10542](atlas_claim_ledger.md#der-10542) through [DER-10544](atlas_claim_ledger.md#der-10544), with [OWE-8025](atlas_claim_ledger.md#owe-8025). [Derivation](../dag/derivations/cw_migration/der_10542_perception_divergence.md).
+
+Added the threshold drift, the residual and collision numerals, and the threshold-count cascade. Actor names, flight labels, and the assumption essay stay owed. The fibre criterion remains at DER-117.
+
+
+## Code manipulation arena
+
+[DER-10539](atlas_claim_ledger.md#der-10539) through [DER-10541](atlas_claim_ledger.md#der-10541), with [OWE-8024](atlas_claim_ledger.md#owe-8024). [Derivation](../dag/derivations/cw_migration/der_10539_code_arena.md).
+
+Added the Cramer residual identities, the vacuous counter and audit rungs, and the mixed-batch routing numerals. Seat names, transcript prose, and rumor text stay owed. The fibre criterion remains at DER-117.
+## Atlas spine manuscript and claim ledger
+
+[DER-10535](atlas_claim_ledger.md#der-10535) through [DER-10538](atlas_claim_ledger.md#der-10538), with [OWE-8021](atlas_claim_ledger.md#owe-8021), [OWE-8022](atlas_claim_ledger.md#owe-8022), and [OWE-8023](atlas_claim_ledger.md#owe-8023). [Derivation](../dag/derivations/cw_migration/der_10535_atlas_spine.md).
+
+Added the report-fibre fixtures, the CHSH and click numerals, the ranking and cochain numerals, and the ledger status sum. Manuscript prose, individual ledger rows, and change-log notes stay owed. The fibre criterion remains at DER-117.
 
 ## Research dossiers, curriculum, and archive indexes
 

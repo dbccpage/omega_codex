@@ -1,0 +1,78 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/PeelOneForm.lean",
+  "source_sha256": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "cut_nil": [
+      "propext"
+    ],
+    "cut_cons": [
+      "propext"
+    ],
+    "cut_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_false_or_some_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peel_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "row_vanishing_on_null": [
+      "propext",
+      "Quot.sound"
+    ],
+    "row_through_kernel_point": [
+      "propext",
+      "Quot.sound"
+    ],
+    "drop_one_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "null_or_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_cut_row": [
+      "propext"
+    ],
+    "peel_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peel_iff_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det3_trilinear": [
+      "propext"
+    ],
+    "whole_closed": [
+      "propext"
+    ],
+    "det3_not_null": [],
+    "det3_peel_one": [],
+    "det3_valid_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det3_not_valid_zero": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

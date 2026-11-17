@@ -5,7 +5,7 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "bfef87f67db8c8b858d5bf9f55ba07c1a2bb84ea07820c635b8c65b309308d6a",
+    "code/rust/Cargo.toml": "2ce051924f6c537d002b5a978b5a263fe1c5d04ccd5b083405de805283ca9fac",
     "code/rust/src/lib.rs": "7e1fc35427408d0b0dd97759863f39a3b4cd3ddd7b73c06c44e7e796c4f82b17",
     "code/rust/tests/unit/test_kernels_unit.rs": "4dbfc6490f632ee847b456f139616931adacc9696c2f9f2547db9b45b67f3d2b",
     "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
@@ -42,7 +42,7 @@
       "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_2026-11-16/kernels_debug.txt",
       "release": "dag/derivations/integration/verification/rust_kernels_rerecord_2026-11-16/kernels_release.txt"
     },
-    "note": "The library root gained the comparison_propagation export in PR #249 after the previous receipt was recorded. The manifest now also registers the seven CognitiveWarfare integration tests; lib.rs and the four kernel suites remain the bytes already bound here. Both original four-tier suites passed on the merged inputs before that manifest addition. This receipt retains its original kernel scope."
+    "note": "The library root gained the comparison_propagation export in PR #249 after the previous receipt was recorded. The manifest now also registers the seven CognitiveWarfare integration tests; lib.rs and the four kernel suites remain the bytes already bound here. Both original four-tier suites passed on the merged inputs before that manifest addition. On 2026-11-17 the manifest gained nine more CognitiveWarfare integration tests (PR #263 and PR #267); both commands above were run again on that manifest and passed, 9 tests each, with lib.rs and the four kernel suites still the bytes bound here. This receipt retains its original kernel scope."
   },
   "supersedes": {
     "path": "dag/derivations/integration/verification/rust_kernels_rerecord_2026-11-16/previous_receipt.json",

@@ -311,3 +311,8 @@ required-features = ["grp_c"]
 name = "test_cheap_phases"
 path = "tests/test_cheap_phases.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_peel_one_form"
+path = "tests/test_peel_one_form.rs"
+required-features = ["grp_c"]

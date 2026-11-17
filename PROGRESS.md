@@ -14,14 +14,14 @@ A milestone is done only when this file says done. The lowest milestone that is 
 - M05 papers 004-008 institutional, warfare, observer, and first-contact drafts: done
 - M06 papers 009-014 warrant, inquiry, correction, and evaluation drafts: done
 - M07 research dossiers, curriculum, and archive indexes: done
-- M08 atlas spine manuscript and claim ledger: not done
-- M09 code manipulation arena: not done
-- M10 perception divergence cascades: not done
-- M11 deficiency LP and bounded loss: not done
-- M12 probabilistic gluing and cycle repair: not done
-- M13 cochain and context boundaries: not done
-- M14 guarded query and latency planning: not done
-- M15 report fibers, memory, and ranking: not done
+- M08 atlas spine manuscript and claim ledger: done
+- M09 code manipulation arena: done
+- M10 perception divergence cascades: done
+- M11 deficiency LP and bounded loss: done
+- M12 probabilistic gluing and cycle repair: done
+- M13 cochain and context boundaries: done
+- M14 guarded query and latency planning: done
+- M15 report fibers, memory, and ranking: done
 - M16 synthetic trials and repository audit: not done
 - M17 claim graph, catalogue, and axiom census: not done
 - M18 observer editions, Bell replay, and obligation fixtures: not done
