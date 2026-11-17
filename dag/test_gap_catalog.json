@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3363 Derivation DAG Nodes",
-  "generated_at": "2026-11-17T19:10:00.371644+00:00",
+  "generated_at": "2026-11-17T19:29:03.177544+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 3363,
-    "perfected_nodes": 663,
+    "perfected_nodes": 664,
     "conditionally_perfected_nodes": 9,
-    "non_perfected_nodes": 2691,
+    "non_perfected_nodes": 2690,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 200,
-    "existing_tests_with_insufficient_execution_evidence": 158
+    "existing_tests_with_sufficient_execution_evidence": 201,
+    "existing_tests_with_insufficient_execution_evidence": 157
   },
   "nodes": {
     "DER-52": {
@@ -37471,7 +37471,7 @@
       "code": "LGGR-F2-INTERVAL-DOMAIN",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: interval curves and extension-independent interior derivatives",
       "current_coverage": {
@@ -37528,8 +37528,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_f2_registration.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
