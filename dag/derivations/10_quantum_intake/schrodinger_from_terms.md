@@ -161,6 +161,23 @@ census of the appendix for p = 3, 5, 7 as the check of the hard direction, with 
 general prime case recorded as a cited known theorem. After that, the next step is
 OWE-120 item 2 (the limit) for the quadratic kernel only.
 
+## 6. Can the step cost change from place to place? (p = 3)
+
+Question: let c(x, d) be the cost of the step from site x to site x + d on Z/p, so
+the kernel is K(x, x + d) = z^(c(x, d)) and any site may use its own rule. Which such
+costs keep mass (K K† = p·I)? If a coefficient a(x) of d² could vary from site to site
+and still keep mass, the bookkeeping alone would carry a place-dependent "ruler".
+
+Scratch census at p = 3 (all 3^9 = 19,683 tables, Rust, integers): **486 keep mass, and
+all 486 are a·d² + b·d + f(x + d) − f(x) + g(x) with a ≠ 0 constant**: one rule seen
+through a relabelling of phases at the sites (f) and a phase per row (g). No keeper
+has a second difference in d that varies with x.
+
+Reading: at p = 3, mass keeping forces the quadratic rule to be the same at every
+site. A place-dependent coefficient needs an extra term beyond mass keeping. Open: the
+same statement for every odd prime (p = 5 has 5^25 tables, so it needs a proof or a
+structured search). Not claimed: anything about gravity or a physical metric.
+
 ## Appendix: the scratch check
 
 Rust, integers only, about 0.5 s. A sum Σ_j n_j z^j with z of exact order p (p prime)
@@ -200,3 +217,40 @@ fn main() {
 
 Output: `p=3: 18, 18, 0`; `p=5: 100, 100, 0`; `p=7: 294, 294, 0`. The plane-wave
 multiset check passed for every a ≠ 0, k and x at p = 3, 5, 7.
+
+### Place-dependent census (p = 3)
+
+```rust
+use std::collections::HashSet;
+fn main() {
+    let p = 3usize; let n = p * p;
+    let mut keep = HashSet::new();
+    for m in 0..p.pow(n as u32) {
+        let mut c = vec![0usize; n]; let mut t = m;
+        for i in 0..n { c[i] = t % p; t /= p; }          // c[x * p + d]
+        let ok = (0..p).all(|y| (0..p).all(|y2| y == y2 || {
+            let mut h = vec![0; p];
+            for x in 0..p {
+                let (d1, d2) = ((x + p - y) % p, (x + p - y2) % p);
+                h[(c[y * p + d1] + p - c[y2 * p + d2]) % p] += 1;
+            }
+            h.iter().all(|&v| v == h[0])
+        }));
+        if ok { keep.insert(c); }
+    }
+    let mut gauge = HashSet::new();                        // a d^2 + b d + f(x+d) - f(x) + g(x)
+    for a in 1..p { for b in 0..p { for f in 0..p.pow(p as u32) { for g in 0..p.pow(p as u32) {
+        let fv: Vec<usize> = (0..p).map(|i| f / p.pow(i as u32) % p).collect();
+        let gv: Vec<usize> = (0..p).map(|i| g / p.pow(i as u32) % p).collect();
+        let mut c = vec![0; n];
+        for x in 0..p { for d in 0..p {
+            c[x * p + d] = (a * d * d + b * d + fv[(x + d) % p] + p - fv[x] + gv[x]) % p;
+        }}
+        gauge.insert(c);
+    }}}}
+    println!("keep {}, relabelled quadratic {}, keep outside {}",
+        keep.len(), gauge.len(), keep.difference(&gauge).count());
+}
+```
+
+Output: `keep 486, relabelled quadratic 486, keep outside 0`.
