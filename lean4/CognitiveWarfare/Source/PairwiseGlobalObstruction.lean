@@ -1,5 +1,3 @@
-import Std.Tactic
-
 namespace PairwiseGlobalObstruction
 
 structure Point where

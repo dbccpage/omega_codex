@@ -1,5 +1,3 @@
-import Std.Tactic
-
 namespace ProofKnowledgeObligations
 
 def compatible (observedB : List Int) (a : Int) : Prop :=
