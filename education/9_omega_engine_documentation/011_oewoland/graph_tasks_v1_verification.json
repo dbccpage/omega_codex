@@ -1,0 +1,182 @@
+{
+  "authority_effect": "None",
+  "carried_regression_evidence": {
+    "command": "py -3.12 -m pytest omega_engine_woland/tests/intelligence_mining/test_intelligence_miner.py omega_engine_woland/tests/test_structurebench_quad_persistence.py omega_engine_woland/tests/test_bout_service_units.py --basetemp tests/.tmp/graph-port-regressions -o addopts='' -q",
+    "evidence": "Observed terminal output in this implementation session; no saved log.",
+    "failed": 0,
+    "passed": 50,
+    "unchanged_test_and_use_case_blobs_since": "58ad873d5"
+  },
+  "code_bytes_identical_after_main_refresh": true,
+  "custody_controls": [
+    "Changed bytes in every persisted control file refuse replay and mining.",
+    "Each control file replaced by a non-regular directory containing the same bytes refuses replay.",
+    "A native subprocess that mutates retained evidence is refused by the post-call custody recheck.",
+    "Unreadable retained inventory refuses replay.",
+    "Candidate, task, source-event and native certificate corruption cannot harvest evidence.",
+    "All pinned graph source files were rehashed after build and test subprocesses."
+  ],
+  "demonstration": {
+    "bundle": {
+      "dda_actions.jsonl": "15883720b136ad5af0973129683b4d7b0bf433ff5ff68ba503d782ad01714039",
+      "novella.md": "aa9ed545858e0eb4d8b97984a2cc0eca049c84493f1362794126b4cb41865012",
+      "receipt.json": "d2c802627bff1f429dc9830271f7e8edf1d9822f350ceedf39a04fd7cc8df504",
+      "summary.json": "4151c1e9d23aa49bb086c1a2945737f3c037a80d677bbb60ecd953024d1ad72a"
+    },
+    "command": "py -3.12 -m omega_engine_woland.entrypoints.cli run-graph --task omega_engine_woland/_fixtures/graph/triangle_repair.json --mode repair --output-dir .artifacts/graph-demo-merged --native-host .artifacts/epic0-cargo/debug/omega_symbol_game.exe --fixture",
+    "harvest_kinds": [
+      "ANTIBODY",
+      "SKILL"
+    ],
+    "harvest_status": "CANDIDATE; AuthorityEffect None",
+    "independent_persisted_replay": "PASSED",
+    "metrics": {
+      "catalog_candidates": 2,
+      "checker_calls": 2,
+      "checker_cost_scope": "permission check plus native evaluation and certificate replay; excludes mining replay",
+      "checker_elapsed_ns": 1209864900,
+      "critic_localization_scope": "candidate-bound witness reproduced by native challenge checker",
+      "critic_rounds": 2,
+      "independently_checked_catalog_candidates": 2,
+      "native_valid_challenges": 1,
+      "proposal_turns": 1,
+      "proposal_validity_scope": "actual finite-language bytes and independently replayed decode receipt",
+      "valid_proposals": 1,
+      "verified_repair_candidates": 1,
+      "verified_repair_coverage_scope": "declared catalog",
+      "well_formed_critic_responses": 2
+    },
+    "optimality_scope": "Only the declared two-candidate catalog.",
+    "original": {
+      "gamma2": "0",
+      "phi1": "1"
+    },
+    "receipt_id": "sha256:0ec77d5db199adaa80281815f81f220ce185b8de888efc7e2382aff6d174307b",
+    "receipt_ref": "sha256:d2c802627bff1f429dc9830271f7e8edf1d9822f350ceedf39a04fd7cc8df504",
+    "repair": {
+      "edit_cost": "1",
+      "gamma2": "0",
+      "phi1": "0"
+    },
+    "search_complete": true,
+    "selected_candidate_ref": "sha256:70293c4165c62e5e2fc1c24d82ba70e1a013c442a1d7e26951523e12a1ac4afc",
+    "task_ref": "sha256:6945c5f434a32bbf1cd96aed99fd4fe3973bf30ad10158ca1291706e392aad06"
+  },
+  "focused_tests": [
+    {
+      "command": "py -3.12 -m pytest omega_engine_woland/tests/test_graph_tasks.py omega_engine_woland/tests/test_graph_replay.py omega_engine_woland/tests/test_graph_boundaries.py --basetemp tests/.tmp/graph-final-merged -o addopts='' -q",
+      "failed": 0,
+      "log": ".artifacts/graph-final-python.log",
+      "log_sha256": "8998989af54845e1c0d5b9314a3da733f4d870bc82d6bb78ab95ee2f71962768",
+      "passed": 55,
+      "skipped": 0
+    },
+    {
+      "command": "py -3.12 -m pytest omega_engine_pfp/tests/test_decode_controls.py omega_engine_woland/tests/test_human_projection_adapter.py omega_engine_pfp/tests/test_functional_boundary.py -k 'not test_legacy_cli_refuses_before_writing' --basetemp tests/.tmp/graph-final-regressions -o addopts='' -q",
+      "deselected": 3,
+      "failed": 0,
+      "log": ".artifacts/graph-final-regressions.log",
+      "log_sha256": "c3ed526d739a279e1f63cdc16c6424d6397df04a43021f544a515b776d794af6",
+      "passed": 33
+    },
+    {
+      "command": "cargo test --manifest-path omega_engine/crates_rs/Cargo.toml --locked --offline -j 1 -p omega_symbol_game --lib graph::tests",
+      "failed": 0,
+      "log": ".artifacts/graph-final-native-tests.log",
+      "log_sha256": "f89ff4115d97a29c903cacb3c10a0b31ef89354316be9f0fb42bf609e8f1d91e",
+      "passed": 2
+    },
+    {
+      "command": "cargo test --manifest-path omega_engine/crates_rs/Cargo.toml --locked --offline -j 1 -p omega_symbol_game --lib decode_v2::tests",
+      "failed": 0,
+      "log": ".artifacts/graph-final-decode-tests.log",
+      "log_sha256": "b47f0da58cbf5f795e7218a492c11b845829baa287e43c3dc29afe55b4da0c8c",
+      "passed": 1
+    },
+    {
+      "command": "cargo test --manifest-path omega_engine/crates_rs/Cargo.toml --locked --offline -j 1 -p omega_functional --lib phi1::tests",
+      "failed": 0,
+      "log": ".artifacts/graph-final-phi1-tests.log",
+      "log_sha256": "8cb4fdaf679b7c4013a58709891b2f14c100abea8b3c731d7bf9de6f93cf7caa",
+      "passed": 14
+    }
+  ],
+  "integrated_head_before_report": "a6c6a4325b543666238528cfd24d7d7aede70afd",
+  "known_baseline_failures": {
+    "candidate_changes_to_these_paths": false,
+    "classification": "Relevant unchanged caller, parser and test blobs match exact main.",
+    "count": 3,
+    "failure": "Existing legacy commands create output directories and prompt artifacts before returning RUST_FUNCTIONAL_REQUIRED.",
+    "tests": [
+      "test_legacy_cli_refuses_before_writing[run-turn]",
+      "test_legacy_cli_refuses_before_writing[run-bout]",
+      "test_legacy_cli_refuses_before_writing[run]"
+    ],
+    "trusted_blobs": {
+      "omega_engine_pfp/entrypoints/cli/parser.py": "6ff7974bebe7adac22c327662d2c3a637d854bed",
+      "omega_engine_pfp/entrypoints/cli/run_commands.py": "d6e95387bdafecb01e1393879891fdb0b1c9b43d",
+      "omega_engine_pfp/tests/test_functional_boundary.py": "2f6a9e01d6849eda2f5836e646672d733c382e98"
+    }
+  },
+  "limits": [
+    "No full-suite claim.",
+    "No live provider calls or model performance evaluation.",
+    "No natural-language translation theorem.",
+    "Observer coverage applies to the declared identity edge-residual space.",
+    "No automatic skill admission, guard activation, carrier extension or execution authority.",
+    "This local test report is not itself a native mathematical certificate."
+  ],
+  "lint": {
+    "git_diff_check": "PASS",
+    "markdownlint": "PASS on both changed documents using cached CLI and task-local frozen-surface exclusions",
+    "ruff": "PASS on all 19 graph PR Python files",
+    "rustfmt": "PASS on graph.rs, decode_v2.rs and phi1.rs",
+    "test_isolation_checker": "PASS",
+    "utf8_no_bom": "PASS on all 28 source paths"
+  },
+  "main_base": "adc3d57001a0491945fce1ccd203f696c57c389b",
+  "native_build": {
+    "command": "cargo build --manifest-path omega_engine/crates_rs/Cargo.toml --locked --offline -j 1 -p omega_symbol_game --bin omega_symbol_game",
+    "host_sha256": "b158af5a012612ac1ee7254f849a963fd256b8517a8f3ad5759229c89812e0f1",
+    "lock_sha256": "7baa49216c7a2312ddbe0939923332b42888c12b55a675b0e943cb9846c11951",
+    "log": ".artifacts/graph-merged-native-build.log",
+    "log_sha256": "f7bea799c8d4f2d5ea7bc41a8db04bb910c7651fc9531c242b65e587d7dbc846",
+    "scope": "Final native host; inherited compiler warnings remain.",
+    "status": "PASSED",
+    "target_cache": ".artifacts/epic0-cargo"
+  },
+  "schema_version": "omega.woland.graph-local-verification.v1",
+  "source_sha256": {
+    "omega_engine/crates_rs/omega_functional/src/phi1.rs": "c91517fdf4a908485fbb40f74aa5f4c7a6004af6158230b8d832ea3d28e470c9",
+    "omega_engine/crates_rs/omega_symbol_game/src/decode_v2.rs": "dc64dd7b27da4eb00e06d9395125b7e525ff70ba05994445927ef8400f5de2ff",
+    "omega_engine/crates_rs/omega_symbol_game/src/graph.rs": "ca90f89435a157aaa3965d5178673933d2062dc8e6d685f9214dbca20b394c8c",
+    "omega_engine/crates_rs/omega_symbol_game/src/invoke.rs": "cd6357f41fe6689250f2b5563ed7b441717021115d414e9f036953fa6ccfffdd",
+    "omega_engine/crates_rs/omega_symbol_game/src/lggr.rs": "85b523c9e3b3691762232bcd25b386440552f50837014e1dea43e290e8e6563e",
+    "omega_engine/crates_rs/omega_symbol_game/src/lib.rs": "48fd2d36ac80c4289854ff093430550d91428a6fb9be6dffc6a62172bc383210",
+    "omega_engine_providers/adapters/graph_task_adapter.py": "98b0f1585252264268de9745edeab2ed12c3b175aea571ccb3638b33772fcccd",
+    "omega_engine_pfp/domain/ports/decode_control_port.py": "6e4fea7cdc12d25c4974ba7ccafe3564abe69f3f5f4933d1b848068082dd37f1",
+    "omega_engine_pfp/infrastructure/adapters/decode_controls/local_hf_mechanism.py": "5c115bc0c1a3d24d27f5017f0564e78e18256fe8bd29f81cb750d501ef179105",
+    "omega_engine_pfp/infrastructure/adapters/decode_controls/vllm_decode_adapter.py": "ef0e89cae393e652dcef03f1a36866f31532455a139d6a04731eda6fc35019bf",
+    "omega_engine_pfp/tests/test_decode_controls.py": "1ed190367ae19b399b66eb9321adfc6525449710f4d7c72926e85f74246fe872",
+    "omega_engine_pfp/use_cases/symbol_game_runner.py": "8dc9c78888f7ee389e5122c2691e87ce1c1dcda31ff2154c8a213d95c3458582",
+    "omega_engine_education/documentation/120_the_woland_retinue_swarm/deterministic_intelligence_miner_v1.md": "a85129b13df68a2b536a43660bf69adaf51ee0c7725162332c73892108c7f6f1",
+    "omega_engine_education/documentation/120_the_woland_retinue_swarm/graph_tasks_v1.md": "6118112c3cc4304d775e169752419f2ccd608520470220f29874b75116f661ed",
+    "omega_engine_woland/_fixtures/graph/triangle_repair.json": "29bfce3e0353c4a755c9fd1d58368af49ee51f544402d599f3e6568e304da12c",
+    "omega_engine_woland/controllers/woland_controller.py": "26a1a089b1827d285e0b7b73c3b4a3840353181305f4919efab9ca3c586010da",
+    "omega_engine_woland/domain/graph_ports.py": "d91da1dc44425195918ed95736ff5effcbf619e2b742cc76b66dfa5f1615225d",
+    "omega_engine_woland/domain/graph_task.py": "afab9161ec9f02e1b13b3ac1dd356aba59e6c5a9791b11620f7632c2ee9a05da",
+    "omega_engine_woland/entrypoints/cli.py": "a53a5f6e210253080edcbb169d2420df8eb9e24fe892402a5c0154adbbd8d143",
+    "omega_engine_woland/infrastructure/graph_adapter.py": "adccc7cc6014eff8b987aa07c70ffa3ef6696eb1b1b703a274c5d038083013e1",
+    "omega_engine_woland/infrastructure/graph_persistence.py": "ab16ccb82730f27b94b9d4c2c1e99c72c8480b428f40a2b72a705e6675a0c38a",
+    "omega_engine_woland/infrastructure/graph_replay_adapter.py": "c73b3398b1b9b3a0c6b071eab42a9555f430c7bac28f079f9a5a713891f442bf",
+    "omega_engine_woland/runtime.py": "2502bcffcfc9fe3ff77db67bb2d2cf31cefd37817a58865ac8429057b91f29cb",
+    "omega_engine_woland/tests/test_graph_boundaries.py": "bcdba1ecf0b37bff6e31c1e59ba68c80cce3c5cd1c0ab7b204891453cfdec330",
+    "omega_engine_woland/tests/test_graph_replay.py": "b11234088c32d8275923b21124117dcb886792cd4f69bb1a6c0e15b6bb27b2df",
+    "omega_engine_woland/tests/test_graph_tasks.py": "ece61a92f70f7ec1faf84ef8d9ddf958a2437601e3bf10276a6635cada6c87ba",
+    "omega_engine_woland/use_cases/bout_service.py": "b0f0b6e8b9f97877a2377fd501f3f038dbbf8d05a47b0e36970f603ea5561504",
+    "omega_engine_woland/use_cases/run_graph.py": "241c4696cad0b13910293fa0fb3d23abd6571ec6938eec01e6452f3be1f6ab0e"
+  },
+  "status": "GRAPH_SLICE_VERIFIED_WITH_KNOWN_BASELINE_FAILURES",
+  "verified_code_head": "b505a32b7661d40a22d8e4a106831fd8e1833cf3",
+  "working_copy_note": "Eight inherited Atlas source trace JSONL files appear modified because their committed CRLF bytes conflict with existing text normalization attributes. Every raw file equals its HEAD blob. They were left untouched and unstaged."
+}

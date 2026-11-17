@@ -35,6 +35,7 @@ not part of the import.
 | [6_genesis_foundations](6_genesis_foundations/this_repo.md) | Genesis | 3, written here |
 | [7_genesis_language](7_genesis_language/SPEC.md) | Genesis | 1, written here |
 | [8_witnessed_difference_programme](8_witnessed_difference_programme/README.md) | WDP | 329 imported |
+| [9_omega_engine_documentation](9_omega_engine_documentation/README.md) | Omega Engine curriculum | 1,540 moved from anomalon |
 
 This destination import does not establish that the upstream files were deleted,
 that ownership transferred, or that all included mathematics or code is correct.
