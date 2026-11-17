@@ -1,0 +1,38 @@
+{
+  "role": "positive",
+  "mechanism": "Pairwise procedure does one step per (carrier point, carrier point, report), so steps = n^2 * |R|.",
+  "procedure": "pairwise",
+  "sizes": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "report_space": 3,
+  "c": 1,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "audit_record"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 3,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 6,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "audit_record"
+        ],
+        "salience": 3,
+        "verdict": true
+      }
+    ]
+  }
+}

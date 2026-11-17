@@ -1,0 +1,29 @@
+{
+  "role": "negative",
+  "mutation": "the deduction rule is changed to require e3, so the output no longer matches the declared specification",
+  "runs": [
+    {
+      "mechanism": "reasoning",
+      "input": {
+        "claim": "c",
+        "evidence": [
+          "e1",
+          "e2"
+        ],
+        "rules": [
+          {
+            "if": [
+              "e1",
+              "e3"
+            ],
+            "then": "c"
+          }
+        ]
+      },
+      "expected": [
+        "unwarranted",
+        "warranted"
+      ]
+    }
+  ]
+}

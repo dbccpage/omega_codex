@@ -1,0 +1,37 @@
+{
+  "role": "negative",
+  "mechanism": "No voice has an error, so a blocked channel has nothing to suppress and flow stays 1.0.",
+  "steps": 10,
+  "errors": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "repair_channel_open"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "repair_channel_open"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

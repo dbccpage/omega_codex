@@ -1,0 +1,38 @@
+{
+  "role": "negative",
+  "mechanism": "warrant is treated as plain reachability, ignoring constant nodes",
+  "warrant_rule": "plain_reachability",
+  "witness": "w",
+  "claim": "c",
+  "nodes": {
+    "w": {
+      "constant": false
+    },
+    "m": {
+      "constant": true
+    },
+    "x": {
+      "constant": false
+    },
+    "c": {
+      "constant": false
+    }
+  },
+  "edges": [
+    [
+      "w",
+      "m",
+      true
+    ],
+    [
+      "m",
+      "c",
+      true
+    ],
+    [
+      "w",
+      "x",
+      true
+    ]
+  ]
+}

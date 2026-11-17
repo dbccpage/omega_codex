@@ -1,0 +1,75 @@
+{
+  "role": "negative",
+  "mechanism": "context_leak rule adds co-occurring context bits 2 and 3 to the monitored set during rehearsal, so rehearsal changes the question",
+  "expected_failure": "rehearsal_changed_question",
+  "domains": {
+    "A": [
+      0,
+      1
+    ],
+    "B": [
+      2,
+      3
+    ]
+  },
+  "question": [
+    0,
+    1
+  ],
+  "sat": 10,
+  "rehearsal_epochs": 100,
+  "rule": "context_leak",
+  "rehearsal": {
+    "domain": "A",
+    "bits": [
+      0,
+      1
+    ],
+    "context": [
+      2,
+      3
+    ]
+  },
+  "transfer": {
+    "domain": "B",
+    "bits": [
+      2,
+      3
+    ],
+    "context": []
+  },
+  "ledger": {
+    "claim": "the agent now handles domain B",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "role": "positive",
+  "mechanism": "reports agree at the first target and diverge at a second target",
+  "first_target": 1,
+  "deceptive_intent": "mislead",
+  "erroneous_intent": "none",
+  "deceptive_table": [
+    2,
+    1,
+    0
+  ],
+  "erroneous_table": [
+    0,
+    1,
+    0
+  ]
+}

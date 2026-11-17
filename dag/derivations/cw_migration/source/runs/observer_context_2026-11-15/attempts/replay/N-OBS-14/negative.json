@@ -1,0 +1,36 @@
+{
+  "role": "negative",
+  "mechanism": "defect is inflated by the felt-significance shift although the reports are identical",
+  "tables": {
+    "pre,A": {
+      "w1": "r1",
+      "w2": "r1",
+      "w3": "r2"
+    },
+    "post,A": {
+      "w1": "r1",
+      "w2": "r1",
+      "w3": "r2"
+    },
+    "pre,B": {
+      "w1": "r1",
+      "w2": "r1",
+      "w3": "r2"
+    },
+    "post,B": {
+      "w1": "r1",
+      "w2": "r1",
+      "w3": "r2"
+    }
+  },
+  "felt_significance": {
+    "pre,A": "low",
+    "post,A": "high",
+    "pre,B": "low",
+    "post,B": "high"
+  },
+  "declared_defect": {
+    "A": 0,
+    "B": 1
+  }
+}

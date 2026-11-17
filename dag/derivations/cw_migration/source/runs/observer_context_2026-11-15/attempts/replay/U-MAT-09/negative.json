@@ -1,0 +1,40 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'Lean proof feels complete' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "On a size-3 carrier o2 does not factor through o1 because ker o1 is not inside ker o2.",
+  "data": {
+    "n": 3,
+    "o1": [
+      0,
+      0,
+      1
+    ],
+    "o2": [
+      0,
+      1,
+      1
+    ],
+    "theorems": 17,
+    "custom_axioms": 0
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "o1=[0,0,1] o2=[0,1,1]",
+      "no factoring map"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "o1=[0,0,1] o2=[0,1,1]",
+      "no factoring map",
+      "Lean proof feels complete"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

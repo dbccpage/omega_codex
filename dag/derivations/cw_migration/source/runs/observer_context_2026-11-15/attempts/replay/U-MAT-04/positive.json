@@ -1,0 +1,94 @@
+{
+  "role": "positive",
+  "mechanism": "weights are the CHSH form with one negated context; every deterministic assignment scores at most 2 but the PR box scores 4",
+  "pr": {
+    "A0B0": [
+      "1/2",
+      "0",
+      "0",
+      "1/2"
+    ],
+    "A0B1": [
+      "1/2",
+      "0",
+      "0",
+      "1/2"
+    ],
+    "A1B0": [
+      "1/2",
+      "0",
+      "0",
+      "1/2"
+    ],
+    "A1B1": [
+      "0",
+      "1/2",
+      "1/2",
+      "0"
+    ]
+  },
+  "certificate": {
+    "weights": {
+      "A0B0": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "A0B1": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "A1B0": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "A1B1": [
+        -1,
+        1,
+        1,
+        -1
+      ]
+    },
+    "bound": "2",
+    "claimed_defect": "2"
+  },
+  "ledger": {
+    "claim": "the PR box has no global distribution",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

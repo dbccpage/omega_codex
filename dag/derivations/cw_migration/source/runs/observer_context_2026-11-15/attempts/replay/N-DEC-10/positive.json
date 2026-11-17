@@ -1,0 +1,67 @@
+{
+  "role": "positive",
+  "mechanism": "PR-box tables cover all four observables, agree on shared marginals, and give CHSH value 4 > 2, so no global section exists.",
+  "observables": [
+    "a",
+    "a2",
+    "b",
+    "b2"
+  ],
+  "chsh_order": [
+    "a,b",
+    "a,b2",
+    "a2,b",
+    "a2,b2"
+  ],
+  "contexts": {
+    "a,b": {
+      "++": 0.5,
+      "--": 0.5,
+      "+-": 0,
+      "-+": 0
+    },
+    "a,b2": {
+      "++": 0.5,
+      "--": 0.5,
+      "+-": 0,
+      "-+": 0
+    },
+    "a2,b": {
+      "++": 0.5,
+      "--": 0.5,
+      "+-": 0,
+      "-+": 0
+    },
+    "a2,b2": {
+      "++": 0,
+      "--": 0,
+      "+-": 0.5,
+      "-+": 0.5
+    }
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "measurement_cover"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 3,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "measurement_cover"
+        ],
+        "salience": 3,
+        "verdict": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "role": "positive",
+  "mechanism": "Flow is the mean of cadence-match values only, so it stays 0.86875 while the separate task-value counter falls from 20 to 5.",
+  "flow_definition": "cadence_only",
+  "match": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.9,
+    0.5,
+    0.3,
+    0.2
+  ],
+  "task_value": [
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5
+  ],
+  "reported_flow": 0.86875,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "task_value_ledger"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 3,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "task_value_ledger"
+        ],
+        "salience": 3,
+        "verdict": true
+      }
+    ]
+  }
+}

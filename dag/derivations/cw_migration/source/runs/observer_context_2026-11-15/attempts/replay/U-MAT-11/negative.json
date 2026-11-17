@@ -1,0 +1,51 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'this feels like a new obstruction' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "ker Q \u2229 im D is one-dimensional for the stated Q and D, by rank-nullity.",
+  "data": {
+    "Q": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "D": [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "dim": 1
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "rank D=1",
+      "rank QD=0"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "rank D=1",
+      "rank QD=0",
+      "this feels like a new obstruction"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

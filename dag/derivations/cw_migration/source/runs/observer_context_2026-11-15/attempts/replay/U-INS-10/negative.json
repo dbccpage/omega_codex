@@ -1,0 +1,13 @@
+{
+  "role": "negative",
+  "mechanism": "the self-measure reads the external target, so it is no longer self-measured",
+  "reports": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "target": 1,
+  "self_measure_reference": "external_target"
+}

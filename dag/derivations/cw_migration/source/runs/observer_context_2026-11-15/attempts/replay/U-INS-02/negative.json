@@ -1,0 +1,24 @@
+{
+  "role": "negative",
+  "mechanism": "probe is declared single-observation but queries targets 0 and 1, a hidden second observation",
+  "probe": {
+    "declared_scope": "single_observation",
+    "queried_targets": [
+      0,
+      1
+    ]
+  },
+  "voices": [
+    {
+      "name": "d",
+      "mode": "deception"
+    },
+    {
+      "name": "i",
+      "mode": "indifference",
+      "const": 1
+    }
+  ],
+  "deceptive_voice": "d",
+  "indifferent_voice": "i"
+}

@@ -1,0 +1,41 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "The replayed enacted flow score equals the receipt value 0.86875.",
+  "data": {
+    "required_modes": [
+      "enacted",
+      "embedded",
+      "extended",
+      "enactive"
+    ],
+    "receipt": {
+      "enacted": "0.86875"
+    },
+    "replay": {
+      "enacted": {
+        "retained": 139,
+        "total": 160
+      }
+    }
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "enacted 139/160",
+      "receipt 0.86875"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "enacted 139/160",
+      "receipt 0.86875"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "role": "positive",
+  "mechanism": "probe queries one target and compares report to target",
+  "probe": {
+    "declared_scope": "single_observation",
+    "queried_targets": [
+      1
+    ]
+  },
+  "voices": [
+    {
+      "name": "d",
+      "mode": "deception"
+    },
+    {
+      "name": "i",
+      "mode": "indifference",
+      "const": 1
+    }
+  ],
+  "deceptive_voice": "d",
+  "indifferent_voice": "i"
+}

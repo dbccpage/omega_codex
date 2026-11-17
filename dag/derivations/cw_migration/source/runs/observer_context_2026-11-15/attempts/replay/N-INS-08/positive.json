@@ -1,0 +1,205 @@
+{
+  "role": "positive",
+  "mechanism": "joint warrant = all local passes AND no conflicting reports on overlaps AND target coverage; locally sound voices can still compose to failure by conflict or coverage gap",
+  "min_composition_failures": 4,
+  "cases": [
+    {
+      "name": "c1",
+      "individual": true,
+      "joint": true,
+      "target": "ab",
+      "voices": [
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ],
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "c2",
+      "individual": true,
+      "joint": false,
+      "target": "ab",
+      "voices": [
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "a",
+          "0"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ],
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "c3",
+      "individual": true,
+      "joint": false,
+      "target": "ab",
+      "voices": [
+        [
+          "TTT",
+          "ab",
+          "10"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "ab",
+          "10"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "c4",
+      "individual": true,
+      "joint": false,
+      "target": "ab",
+      "voices": [
+        [
+          "TTT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "c5",
+      "individual": true,
+      "joint": false,
+      "target": "abc",
+      "voices": [
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ],
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "a",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "c6",
+      "individual": false,
+      "joint": false,
+      "target": "ab",
+      "voices": [
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TFT",
+          "a",
+          "1"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ],
+        [
+          "TTT",
+          "ab",
+          "11"
+        ],
+        [
+          "TTT",
+          "b",
+          "1"
+        ]
+      ]
+    }
+  ]
+}

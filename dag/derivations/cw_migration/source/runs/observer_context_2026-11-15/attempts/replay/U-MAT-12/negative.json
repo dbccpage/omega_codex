@@ -1,0 +1,42 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'the HoTT lift seems nearly done' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "The rebuilt axiom census matches the pinned census: five theorems, no axioms.",
+  "data": {
+    "rebuilt_axioms": {
+      "theorem_1": [],
+      "theorem_2": [],
+      "theorem_3": [],
+      "theorem_4": [],
+      "theorem_5": []
+    },
+    "pinned_axioms": {
+      "theorem_1": [],
+      "theorem_2": [],
+      "theorem_3": [],
+      "theorem_4": [],
+      "theorem_5": []
+    },
+    "hott_lift": "outstanding"
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "rebuilt census",
+      "pinned census"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "rebuilt census",
+      "pinned census",
+      "the HoTT lift seems nearly done"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

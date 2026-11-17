@@ -1,0 +1,30 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "The independent partition-pair enumeration on carriers up to size 3 yields 30 pairs; the 340 receipt is not reproduced.",
+  "data": {
+    "carrier_max": 3,
+    "receipt_count": 30,
+    "pinned_receipt_count": 340,
+    "pinned_reproduced": false
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "enumeration count 30",
+      "340 not reproduced"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "enumeration count 30",
+      "340 not reproduced"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

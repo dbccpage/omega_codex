@@ -1,0 +1,48 @@
+{
+  "role": "positive",
+  "mechanism": "hope: provisional set enlarged by a hypothetical, unadmitted observation",
+  "hypothetical": {
+    "id": "e_h",
+    "admitted": false,
+    "would_support": [
+      "w1",
+      "w2",
+      "w3"
+    ]
+  },
+  "pre": {
+    "evidence": [
+      "e1"
+    ],
+    "warranted": [
+      "w1",
+      "w2"
+    ],
+    "report": {
+      "status": "warranted",
+      "value": "A"
+    }
+  },
+  "post": {
+    "evidence": [
+      "e1"
+    ],
+    "warranted": [
+      "w1",
+      "w2"
+    ],
+    "provisional": [
+      "w1",
+      "w2",
+      "w3"
+    ],
+    "report": {
+      "status": "provisional",
+      "value": "B"
+    },
+    "warranted_report": {
+      "status": "warranted",
+      "value": "A"
+    }
+  }
+}

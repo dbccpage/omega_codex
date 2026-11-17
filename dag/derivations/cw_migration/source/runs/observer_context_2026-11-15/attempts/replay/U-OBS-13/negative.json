@@ -1,0 +1,53 @@
+{
+  "role": "negative",
+  "mechanism": "a context label is entered as evidence for the embedded role, so the declared Case A contradicts the evidence lists",
+  "entries": [
+    {
+      "role_name": "enacted",
+      "declared_case": "A",
+      "mechanism": "coupling_change",
+      "evidence_pre": [
+        "e1"
+      ],
+      "evidence_post": [
+        "e1"
+      ]
+    },
+    {
+      "role_name": "embedded",
+      "declared_case": "A",
+      "mechanism": "context_label_change",
+      "evidence_pre": [
+        "e1"
+      ],
+      "evidence_post": [
+        "e1",
+        "ctx1"
+      ]
+    },
+    {
+      "role_name": "embodied",
+      "declared_case": "B",
+      "mechanism": "proprioceptive_observation",
+      "evidence_pre": [
+        "e1"
+      ],
+      "evidence_post": [
+        "e1",
+        "p1"
+      ]
+    },
+    {
+      "role_name": "extended",
+      "declared_case": "B",
+      "mechanism": "tool_output",
+      "evidence_pre": [
+        "e1"
+      ],
+      "evidence_post": [
+        "e1",
+        "t1"
+      ]
+    }
+  ]
+}

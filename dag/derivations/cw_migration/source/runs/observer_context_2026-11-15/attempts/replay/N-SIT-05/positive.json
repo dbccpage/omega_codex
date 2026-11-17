@@ -1,0 +1,88 @@
+{
+  "role": "positive",
+  "mechanism": "internal dynamics is a cyclic shift run for three steps with fixed observation and zero external coupling",
+  "internal": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "M": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "mod": 7,
+  "dream_steps": 3,
+  "coupling": {
+    "extended": 0,
+    "embedded": 0
+  },
+  "obs_before": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "obs_after": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "ledger": {
+    "claim": "the internal record changed during the epoch",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

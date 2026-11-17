@@ -1,0 +1,71 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'the paradox seems to refute realism' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "No deterministic \u00b11 assignment satisfies all six Peres\u2013Mermin context constraints.",
+  "data": {
+    "rows": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "cols": [
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        2,
+        5,
+        8
+      ]
+    ],
+    "row_sign": [
+      1,
+      1,
+      1
+    ],
+    "col_sign": [
+      1,
+      1,
+      -1
+    ]
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "512 assignments enumerated",
+      "0 valid"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "512 assignments enumerated",
+      "0 valid",
+      "the paradox seems to refute realism"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

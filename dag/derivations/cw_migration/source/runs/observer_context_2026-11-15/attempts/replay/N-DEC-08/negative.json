@@ -1,0 +1,31 @@
+{
+  "role": "negative",
+  "mechanism": "Both observers hold identical evidence and differ only in felt significance, so classification is identical and no evidence gap exists.",
+  "assertion": "A",
+  "carrier": [
+    0,
+    1,
+    2
+  ],
+  "observers": {
+    "O1": {
+      "evidence": [
+        "points_true",
+        "decode_mismatch"
+      ],
+      "salience": 2
+    },
+    "O2": {
+      "evidence": [
+        "points_true",
+        "decode_mismatch"
+      ],
+      "salience": 9
+    }
+  },
+  "claimed": {
+    "O1": "encoding_fault",
+    "O2": "encoding_fault"
+  },
+  "gap_witness": "decode_mismatch"
+}

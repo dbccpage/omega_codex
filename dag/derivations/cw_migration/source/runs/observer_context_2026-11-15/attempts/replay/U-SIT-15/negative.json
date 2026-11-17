@@ -1,0 +1,88 @@
+{
+  "role": "negative",
+  "mechanism": "the constraint-aware search test requires both embedded and enacted roles, so one component needs two roles",
+  "expected_failure": "component_requires_two_roles",
+  "mapping": {
+    "representation_space": "embodied",
+    "reachability": "enacted",
+    "constraint_awareness": "embedded",
+    "repair_witness": "extended"
+  },
+  "constraint_order": [
+    "representation_space",
+    "reachability",
+    "constraint_awareness",
+    "repair_witness"
+  ],
+  "role_order": [
+    "embodied",
+    "enacted",
+    "embedded",
+    "extended"
+  ],
+  "tests": [
+    {
+      "name": "t_rep",
+      "component": "representation_space",
+      "requires": [
+        "embodied"
+      ]
+    },
+    {
+      "name": "t_reach",
+      "component": "reachability",
+      "requires": [
+        "enacted"
+      ]
+    },
+    {
+      "name": "t_constraint",
+      "component": "constraint_awareness",
+      "requires": [
+        "embedded",
+        "enacted"
+      ]
+    },
+    {
+      "name": "t_repair",
+      "component": "repair_witness",
+      "requires": [
+        "extended"
+      ]
+    }
+  ],
+  "ledger": {
+    "claim": "constraint-aware search is embedded",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

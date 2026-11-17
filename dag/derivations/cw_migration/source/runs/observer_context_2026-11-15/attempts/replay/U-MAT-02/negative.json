@@ -1,0 +1,73 @@
+{
+  "role": "negative",
+  "mechanism": "the derivation asserts gluing for sections whose A0 marginals disagree, skipping the overlap check",
+  "expected_failure": "gluing_asserted_without_overlap_agreement",
+  "examples": [
+    {
+      "name": "agree",
+      "s1": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "s2": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "asserted_glued": true
+    },
+    {
+      "name": "disagree",
+      "s1": [
+        "1/2",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "s2": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "asserted_glued": true
+    }
+  ],
+  "ledger": {
+    "claim": "the two local sections glue",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "The filled 3-agent 2-complex has H^1 = 0 over Q.",
+  "data": {
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected_h1": 0
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "boundary matrices",
+      "rank d1=2 rank d2=1"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "boundary matrices",
+      "rank d1=2 rank d2=1"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

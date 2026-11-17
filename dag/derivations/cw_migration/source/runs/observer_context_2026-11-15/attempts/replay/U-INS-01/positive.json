@@ -1,0 +1,23 @@
+{
+  "role": "positive",
+  "mechanism": "warrant requires truth plus counterfactual sensitivity (would_issue_same_report false)",
+  "evidence_rule": "counterfactual_sensitive",
+  "target": 1,
+  "voices": [
+    {
+      "name": "v1",
+      "report": 1,
+      "would_issue_same_report": true
+    },
+    {
+      "name": "v2",
+      "report": 1,
+      "would_issue_same_report": false
+    },
+    {
+      "name": "v3",
+      "report": 1,
+      "would_issue_same_report": false
+    }
+  ]
+}

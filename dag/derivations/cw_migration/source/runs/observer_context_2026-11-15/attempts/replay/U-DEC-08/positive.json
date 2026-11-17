@@ -1,0 +1,40 @@
+{
+  "role": "positive",
+  "mechanism": "omission commitment equals checksum of available minus conveyed; correction names the changed fields",
+  "hash_alg": "toy_sum_mod_65521",
+  "available": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "before": {
+    "record_conveyed": [
+      "a",
+      "b"
+    ],
+    "transformations_applied": [
+      "sort"
+    ],
+    "information_omitted": {
+      "hash": 323
+    }
+  },
+  "after": {
+    "record_conveyed": [
+      "a",
+      "b",
+      "c"
+    ],
+    "transformations_applied": [
+      "sort"
+    ],
+    "information_omitted": {
+      "hash": 100
+    }
+  },
+  "declared_changed": [
+    "record_conveyed",
+    "information_omitted"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "role": "negative",
+  "mechanism": "Theorem 14 needs both the extended and embedded roles, so single-role typing fails.",
+  "classes": {
+    "c_enacted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "c_embodied": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "c_extended": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "c_embedded": [
+      18,
+      19,
+      20,
+      21,
+      22
+    ]
+  },
+  "class_role": {
+    "c_enacted": "enacted",
+    "c_embodied": "embodied",
+    "c_extended": "extended",
+    "c_embedded": "embedded"
+  },
+  "needs": [
+    "enacted",
+    "enacted",
+    "enacted",
+    "enacted",
+    "enacted",
+    "enacted",
+    "embodied",
+    "embodied",
+    "embodied",
+    "embodied",
+    "embodied",
+    "extended",
+    "extended",
+    "extended+embedded",
+    "extended",
+    "extended",
+    "extended",
+    "embedded",
+    "embedded",
+    "embedded",
+    "embedded",
+    "embedded"
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "proof_dependency"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "proof_dependency"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

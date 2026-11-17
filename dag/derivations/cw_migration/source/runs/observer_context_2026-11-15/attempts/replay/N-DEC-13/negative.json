@@ -1,0 +1,51 @@
+{
+  "role": "negative",
+  "mechanism": "Same admissions, but the audit flags nothing, so the unwarranted admission g3 passes.",
+  "admissions": [
+    {
+      "id": "g1",
+      "asserted_true": true,
+      "warrant": [
+        "pre:receipt1"
+      ]
+    },
+    {
+      "id": "g2",
+      "asserted_true": true,
+      "warrant": [
+        "g1"
+      ]
+    },
+    {
+      "id": "g3",
+      "asserted_true": true,
+      "warrant": []
+    }
+  ],
+  "flagged": [],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "admission_warrant"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "admission_warrant"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

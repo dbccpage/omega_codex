@@ -1,0 +1,67 @@
+{
+  "role": "negative",
+  "mechanism": "Flow is defined as cadence times the value ratio, so the declining value drags flow to 0.625 and the separation disappears.",
+  "flow_definition": "cadence_times_value_ratio",
+  "match": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "task_value": [
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5
+  ],
+  "reported_flow": 0.625,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "task_value_ledger"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 3,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "task_value_ledger"
+        ],
+        "salience": 3,
+        "verdict": true
+      }
+    ]
+  }
+}

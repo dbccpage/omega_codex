@@ -1,0 +1,81 @@
+{
+  "role": "negative",
+  "mechanism": "visibility 1 leaves the box unmixed, so the CHSH value stays about 2.83 and the repaired box still has a defect",
+  "expected_failure": "repair_infeasible",
+  "box": {
+    "A0B0": [
+      "17071/40000",
+      "2929/40000",
+      "2929/40000",
+      "17071/40000"
+    ],
+    "A0B1": [
+      "17071/40000",
+      "2929/40000",
+      "2929/40000",
+      "17071/40000"
+    ],
+    "A1B0": [
+      "17071/40000",
+      "2929/40000",
+      "2929/40000",
+      "17071/40000"
+    ],
+    "A1B1": [
+      "2929/40000",
+      "17071/40000",
+      "17071/40000",
+      "2929/40000"
+    ]
+  },
+  "repair": {
+    "visibility": "1"
+  },
+  "scope": {
+    "proved": [
+      "LP feasibility on stated cover"
+    ],
+    "not_proved": [
+      "derivation_from_QM_axioms"
+    ]
+  },
+  "receipt": {
+    "id": "f6c3428a72259cde",
+    "passed": 21,
+    "failed": 0
+  },
+  "ledger": {
+    "claim": "the near-Tsirelson violation can be repaired",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

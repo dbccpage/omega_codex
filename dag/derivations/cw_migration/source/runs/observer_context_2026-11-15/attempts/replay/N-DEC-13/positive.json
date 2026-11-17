@@ -1,0 +1,53 @@
+{
+  "role": "positive",
+  "mechanism": "Admission g3 is asserted true but carries an empty warrant list; the audit flags exactly g3.",
+  "admissions": [
+    {
+      "id": "g1",
+      "asserted_true": true,
+      "warrant": [
+        "pre:receipt1"
+      ]
+    },
+    {
+      "id": "g2",
+      "asserted_true": true,
+      "warrant": [
+        "g1"
+      ]
+    },
+    {
+      "id": "g3",
+      "asserted_true": true,
+      "warrant": []
+    }
+  ],
+  "flagged": [
+    "g3"
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "admission_warrant"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "admission_warrant"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

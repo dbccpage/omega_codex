@@ -1,0 +1,8 @@
+{
+  "role": "negative",
+  "mechanism": "the indifferent incumbent still pays a reputational cost equal to the erring incumbent's",
+  "challenger_cost_error": 3,
+  "challenger_cost_indifference": 3,
+  "incumbent_cost_error": 2,
+  "incumbent_cost_indifference": 2
+}

@@ -1,0 +1,30 @@
+{
+  "role": "positive",
+  "mechanism": "suppression deletes the voice from the shared record; intent evidence is dependence of the decision on truth value",
+  "record": [
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5"
+  ],
+  "dissent_voice": "v5",
+  "dissent_truth": "true",
+  "suppression_scope": "record",
+  "scenarios": [
+    {
+      "name": "deliberate",
+      "decision": {
+        "true": true,
+        "false": false
+      }
+    },
+    {
+      "name": "indifferent",
+      "decision": {
+        "true": true,
+        "false": true
+      }
+    }
+  ]
+}

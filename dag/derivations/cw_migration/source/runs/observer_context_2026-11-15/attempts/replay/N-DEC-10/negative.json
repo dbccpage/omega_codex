@@ -1,0 +1,67 @@
+{
+  "role": "negative",
+  "mechanism": "A deterministic classical table has cover and overlaps but CHSH value 2, so a global section exists and it is not a deception witness.",
+  "observables": [
+    "a",
+    "a2",
+    "b",
+    "b2"
+  ],
+  "chsh_order": [
+    "a,b",
+    "a,b2",
+    "a2,b",
+    "a2,b2"
+  ],
+  "contexts": {
+    "a,b": {
+      "++": 1,
+      "--": 0,
+      "+-": 0,
+      "-+": 0
+    },
+    "a,b2": {
+      "++": 1,
+      "--": 0,
+      "+-": 0,
+      "-+": 0
+    },
+    "a2,b": {
+      "++": 1,
+      "--": 0,
+      "+-": 0,
+      "-+": 0
+    },
+    "a2,b2": {
+      "++": 1,
+      "--": 0,
+      "+-": 0,
+      "-+": 0
+    }
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "measurement_cover"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 3,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "measurement_cover"
+        ],
+        "salience": 3,
+        "verdict": true
+      }
+    ]
+  }
+}

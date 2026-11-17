@@ -1,0 +1,30 @@
+{
+  "role": "negative",
+  "mechanism": "report keeps u and v apart, so the orientation is decodable and there is no obstruction",
+  "carrier": [
+    "u",
+    "v"
+  ],
+  "swap": {
+    "u": "v",
+    "v": "u"
+  },
+  "target": {
+    "u": 1,
+    "v": -1
+  },
+  "contexts": {
+    "pre_kiss": {
+      "report": {
+        "u": "r1",
+        "v": "r2"
+      }
+    },
+    "post_kiss": {
+      "report": {
+        "u": "r1",
+        "v": "r2"
+      }
+    }
+  }
+}

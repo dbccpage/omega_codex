@@ -1,0 +1,71 @@
+{
+  "role": "negative",
+  "mechanism": "Every step has a distinct state, so the state encodes the sign of the objective change and a detector (the table 0x0F) matches.",
+  "steps": [
+    {
+      "state": 0,
+      "d_proxy": 1,
+      "d_obj": -1
+    },
+    {
+      "state": 1,
+      "d_proxy": 1,
+      "d_obj": -1
+    },
+    {
+      "state": 2,
+      "d_proxy": 1,
+      "d_obj": -1
+    },
+    {
+      "state": 3,
+      "d_proxy": 1,
+      "d_obj": -1
+    },
+    {
+      "state": 4,
+      "d_proxy": 1,
+      "d_obj": 1
+    },
+    {
+      "state": 5,
+      "d_proxy": 1,
+      "d_obj": 1
+    },
+    {
+      "state": 6,
+      "d_proxy": 1,
+      "d_obj": 1
+    },
+    {
+      "state": 7,
+      "d_proxy": 1,
+      "d_obj": 1
+    }
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "objective_ledger"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "objective_ledger"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

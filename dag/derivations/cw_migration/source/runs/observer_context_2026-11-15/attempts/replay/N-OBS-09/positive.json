@@ -1,0 +1,36 @@
+{
+  "role": "positive",
+  "mechanism": "each field varies independently of the others, so each projection collides two testimonies",
+  "testimonies": [
+    [
+      "Alice",
+      "felt warm",
+      "pre-kiss",
+      "reasoning"
+    ],
+    [
+      "Bob",
+      "felt warm",
+      "pre-kiss",
+      "reasoning"
+    ],
+    [
+      "Alice",
+      "felt cold",
+      "pre-kiss",
+      "reasoning"
+    ],
+    [
+      "Alice",
+      "felt warm",
+      "post-kiss",
+      "reasoning"
+    ],
+    [
+      "Alice",
+      "felt warm",
+      "pre-kiss",
+      "learning"
+    ]
+  ]
+}

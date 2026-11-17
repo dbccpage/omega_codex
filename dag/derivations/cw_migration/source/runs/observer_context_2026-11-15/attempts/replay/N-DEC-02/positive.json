@@ -1,0 +1,32 @@
+{
+  "role": "positive",
+  "mechanism": "append mode never rewrites an existing entry, so all 13 records survive in order.",
+  "mode": "append",
+  "corrections": 10,
+  "blocked": 2,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "log_entry"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 8,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "log_entry"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

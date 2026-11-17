@@ -1,0 +1,136 @@
+{
+  "role": "positive",
+  "mechanism": "the PR table is a violator with CHSH value 4; the product box is built from independent marginals and has a global section by construction",
+  "cover": {
+    "A0B0": [
+      "A0",
+      "B0"
+    ],
+    "A0B1": [
+      "A0",
+      "B1"
+    ],
+    "A1B0": [
+      "A1",
+      "B0"
+    ],
+    "A1B1": [
+      "A1",
+      "B1"
+    ]
+  },
+  "overlaps": [
+    [
+      "A0B0",
+      "A0B1",
+      [
+        "A0"
+      ]
+    ],
+    [
+      "A0B0",
+      "A1B0",
+      [
+        "B0"
+      ]
+    ],
+    [
+      "A0B1",
+      "A1B1",
+      [
+        "B1"
+      ]
+    ],
+    [
+      "A1B0",
+      "A1B1",
+      [
+        "A1"
+      ]
+    ]
+  ],
+  "global_section_test": {
+    "method": "fine_chsh_facets",
+    "performed": true
+  },
+  "boxes": {
+    "chsh": {
+      "kind": "violator",
+      "spec": {
+        "kind": "table",
+        "table": {
+          "A0B0": [
+            "1/2",
+            "0",
+            "0",
+            "1/2"
+          ],
+          "A0B1": [
+            "1/2",
+            "0",
+            "0",
+            "1/2"
+          ],
+          "A1B0": [
+            "1/2",
+            "0",
+            "0",
+            "1/2"
+          ],
+          "A1B1": [
+            "0",
+            "1/2",
+            "1/2",
+            "0"
+          ]
+        }
+      }
+    },
+    "product": {
+      "kind": "control",
+      "spec": {
+        "kind": "product",
+        "marg": {
+          "A0": "3/4",
+          "A1": "1/2",
+          "B0": "1/3",
+          "B1": "2/3"
+        }
+      }
+    }
+  },
+  "ledger": {
+    "claim": "the CHSH scenario is obstructed",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

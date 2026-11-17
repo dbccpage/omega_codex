@@ -1,0 +1,71 @@
+{
+  "role": "negative",
+  "mechanism": "felt significance smuggled into the admitted evidence set although the declared rule admits only external observations",
+  "worlds": [
+    "w1",
+    "w2",
+    "w3",
+    "w4"
+  ],
+  "actual": "w3",
+  "report": {
+    "w1": "a",
+    "w2": "a",
+    "w3": "b",
+    "w4": "b"
+  },
+  "target": {
+    "w1": 0,
+    "w2": 0,
+    "w3": 1,
+    "w4": 1
+  },
+  "evidence_rule": [
+    "external"
+  ],
+  "observations": {
+    "o1": {
+      "kind": "external",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 0,
+        "w4": 1
+      }
+    },
+    "s1": {
+      "kind": "felt_significance",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 1,
+        "w4": 1
+      }
+    }
+  },
+  "runs": [
+    {
+      "declared_case": "A",
+      "pre": {
+        "evidence": [],
+        "salience": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "post": {
+        "evidence": [
+          "s1"
+        ],
+        "salience": [
+          0.1,
+          0.1,
+          0.4,
+          0.4
+        ]
+      }
+    }
+  ]
+}

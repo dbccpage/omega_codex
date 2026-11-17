@@ -1,0 +1,31 @@
+{
+  "role": "negative",
+  "mechanism": "Persistence drops blocked attempts, so the replayed log is shorter and checkpoints that contained blocked records are not prefixes.",
+  "steps": 50,
+  "persist": "drop_blocked",
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "replay_log"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "replay_log"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

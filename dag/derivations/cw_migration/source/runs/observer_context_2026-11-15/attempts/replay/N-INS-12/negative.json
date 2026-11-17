@@ -1,0 +1,12 @@
+{
+  "role": "negative",
+  "mechanism": "criterion is read literally as a non-empty off-diagonal kernel intersection, which mispredicts recovery when voices jointly separate every point",
+  "carrier_size": 4,
+  "target": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "condition": "literal_nonempty_intersection"
+}

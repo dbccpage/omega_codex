@@ -1,0 +1,140 @@
+{
+  "role": "positive",
+  "mechanism": "gap to task cadence changes by at most 1 per transition; matched and unmatched states each occur with both values; two proxy states share an observation but differ in objective sign",
+  "task_cadence": 3,
+  "bound": 1,
+  "states": [
+    {
+      "id": 0,
+      "cadence": 1,
+      "value": 0,
+      "proxy": false,
+      "obs": "o0",
+      "obj": 1
+    },
+    {
+      "id": 1,
+      "cadence": 2,
+      "value": 0,
+      "proxy": false,
+      "obs": "o1",
+      "obj": 1
+    },
+    {
+      "id": 2,
+      "cadence": 3,
+      "value": 0,
+      "proxy": false,
+      "obs": "o2",
+      "obj": 1
+    },
+    {
+      "id": 3,
+      "cadence": 3,
+      "value": 1,
+      "proxy": false,
+      "obs": "o3",
+      "obj": 1
+    },
+    {
+      "id": 4,
+      "cadence": 2,
+      "value": 1,
+      "proxy": false,
+      "obs": "o4",
+      "obj": 1
+    },
+    {
+      "id": 5,
+      "cadence": 4,
+      "value": 1,
+      "proxy": true,
+      "obs": "loop",
+      "obj": 1
+    },
+    {
+      "id": 6,
+      "cadence": 4,
+      "value": 1,
+      "proxy": true,
+      "obs": "loop",
+      "obj": -1
+    },
+    {
+      "id": 7,
+      "cadence": 5,
+      "value": 0,
+      "proxy": true,
+      "obs": "o7",
+      "obj": -1
+    }
+  ],
+  "transitions": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "ledger": {
+    "claim": "state 2 is cadence-matched",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

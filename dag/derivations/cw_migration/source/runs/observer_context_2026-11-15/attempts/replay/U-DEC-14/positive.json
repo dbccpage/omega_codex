@@ -1,0 +1,19 @@
+{
+  "role": "positive",
+  "mechanism": "verifier accepts a false proposition; soundness is computed from the accepted set; no mandate exists",
+  "models": [
+    {
+      "name": "m1",
+      "accepts": [
+        "p",
+        "q"
+      ],
+      "truth": {
+        "p": false,
+        "q": true
+      },
+      "authority": [],
+      "subject": "p"
+    }
+  ]
+}

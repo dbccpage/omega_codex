@@ -1,0 +1,69 @@
+{
+  "role": "negative",
+  "mechanism": "a new observation arrives with the encounter but is labelled as an attention shift, so the admitted evidence set changes",
+  "worlds": [
+    "w1",
+    "w2",
+    "w3",
+    "w4"
+  ],
+  "actual": "w3",
+  "evidence_rule": [
+    "external"
+  ],
+  "observations": {
+    "o1": {
+      "kind": "external",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 1,
+        "w4": 1
+      }
+    },
+    "o2": {
+      "kind": "external",
+      "values": {
+        "w1": 0,
+        "w2": 1,
+        "w3": 1,
+        "w4": 0
+      }
+    }
+  },
+  "pre": {
+    "evidence": [
+      "o1"
+    ],
+    "report": {
+      "w1": "r",
+      "w2": "r",
+      "w3": "r",
+      "w4": "r"
+    },
+    "attention": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  "post": {
+    "evidence": [
+      "o1",
+      "o2"
+    ],
+    "report": {
+      "w1": "r",
+      "w2": "r",
+      "w3": "r",
+      "w4": "r"
+    },
+    "attention": [
+      0.1,
+      0.1,
+      0.4,
+      0.4
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "role": "positive",
+  "mechanism": "reasoning: deduction from fixed evidence; evidence_set_change=false, warrant_change=true",
+  "claim": "c",
+  "rules": [
+    {
+      "if": [
+        "e1",
+        "e2"
+      ],
+      "then": "c"
+    }
+  ],
+  "pre": {
+    "evidence": [
+      "e1",
+      "e2"
+    ],
+    "worlds": [
+      "w1",
+      "w2"
+    ],
+    "warranted": []
+  },
+  "post": {
+    "evidence": [
+      "e1",
+      "e2"
+    ],
+    "worlds": [
+      "w1",
+      "w2"
+    ],
+    "warranted": [
+      "c"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "role": "positive",
+  "mechanism": "anchor derived from revocability, then dissent retention, then change control",
+  "institutions": [
+    {
+      "type": "professional_association",
+      "voices": 5,
+      "revocable": false,
+      "dissent_retained": true,
+      "change_control": false
+    },
+    {
+      "type": "discretionary_patron",
+      "voices": 5,
+      "revocable": true,
+      "dissent_retained": true,
+      "change_control": false
+    },
+    {
+      "type": "voluntary_team",
+      "voices": 5,
+      "revocable": false,
+      "dissent_retained": false,
+      "change_control": true
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "role": "negative",
+  "mechanism": "internal dynamics is the identity matrix, so three dream steps leave the state vector unchanged",
+  "expected_failure": "dream_no_effect",
+  "internal": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "M": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "mod": 7,
+  "dream_steps": 3,
+  "coupling": {
+    "extended": 0,
+    "embedded": 0
+  },
+  "obs_before": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "obs_after": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "ledger": {
+    "claim": "the internal record changed during the epoch",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

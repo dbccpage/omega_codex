@@ -1,0 +1,36 @@
+{
+  "role": "negative",
+  "mechanism": "warrant is claimed from reasoning but the rule premises are not all in the admitted evidence",
+  "claim": "c",
+  "rules": [
+    {
+      "if": [
+        "e1",
+        "e2"
+      ],
+      "then": "c"
+    }
+  ],
+  "pre": {
+    "evidence": [
+      "e1"
+    ],
+    "worlds": [
+      "w1",
+      "w2"
+    ],
+    "warranted": []
+  },
+  "post": {
+    "evidence": [
+      "e1"
+    ],
+    "worlds": [
+      "w1",
+      "w2"
+    ],
+    "warranted": [
+      "c"
+    ]
+  }
+}

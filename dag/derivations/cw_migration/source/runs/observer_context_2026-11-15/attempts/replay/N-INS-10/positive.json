@@ -1,0 +1,65 @@
+{
+  "role": "positive",
+  "mechanism": "suppression deletes witness 3, the only witness in the triple overlap; the nerve loses its 2-simplex, leaving a hollow triangle with H1=1 and a transition record that is a cocycle but not a coboundary",
+  "hott_lift": "outstanding",
+  "runs": [
+    {
+      "name": "baseline",
+      "suppressed": false,
+      "domains": {
+        "V1": [
+          0,
+          1,
+          3
+        ],
+        "V2": [
+          1,
+          2,
+          3
+        ],
+        "V3": [
+          0,
+          2,
+          3
+        ]
+      },
+      "transition": {
+        "V1-V2": 1,
+        "V1-V3": 2,
+        "V2-V3": 1
+      }
+    },
+    {
+      "name": "suppress_V2_witness3",
+      "suppressed": true,
+      "suppression": {
+        "voice": "V2",
+        "deleted_witnesses": [
+          3
+        ]
+      },
+      "domains": {
+        "V1": [
+          0,
+          1,
+          3
+        ],
+        "V2": [
+          1,
+          2,
+          3
+        ],
+        "V3": [
+          0,
+          2,
+          3
+        ]
+      },
+      "transition": {
+        "V1-V2": 1,
+        "V1-V3": 0,
+        "V2-V3": 1
+      }
+    }
+  ]
+}

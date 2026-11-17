@@ -1,0 +1,60 @@
+{
+  "role": "positive",
+  "mechanism": "the optimistic rule pursues edges with prior at least 0.3 while the pessimistic rule needs 0.5; the edge b to c has prior 0.4",
+  "states": [
+    "a",
+    "b",
+    "c"
+  ],
+  "start": "a",
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "prior": 0.8
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "prior": 0.4
+    }
+  ],
+  "rules": {
+    "pessimistic": 0.5,
+    "optimistic": 0.3
+  },
+  "ledger": {
+    "claim": "state c is worth pursuing",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}
