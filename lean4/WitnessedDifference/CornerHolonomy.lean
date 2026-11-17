@@ -43,7 +43,7 @@ counterclockwise seen from outside the cube unless it is called clockwise.
   crossing of the cube is one of the six turns (`fold_rule`). Reading, no theorem: a loop based
   on the face `x = 1` is a sequence of fold crossings that brings its normal `e_x` back, so the
   holonomies based on that face commute.
-* `hinges_do_not_commute`, `two_hinge_loop_axis`: two quarter-turn hinges along different lines
+* `hinges_do_not_commute`, `two_hinge_product_axis`: two quarter-turn hinges along different lines
   (`z` and `x`) do not commute, and the product of the two hinge turns sends no coordinate axis
   to itself or to its negative; it is a turn of order three about the diagonal `(1, −1, 1)`.
   `d_1 ω` adds; these compose.
@@ -330,7 +330,7 @@ theorem hinges_do_not_commute :
 
 /-- The product of the two hinge turns is a turn of order three about the diagonal
 `(1, −1, 1)`: an axis that neither hinge line supplies. -/
-theorem two_hinge_loop_axis :
+theorem two_hinge_product_axis :
     IsTurn (mul qx qz) ∧ act (mul qx qz) ⟨1, -1, 1⟩ = ⟨1, -1, 1⟩ ∧
       mul qx qz ≠ one ∧ mul (mul qx qz) (mul qx qz) ≠ one ∧
       mul (mul qx qz) (mul (mul qx qz) (mul qx qz)) = one := by decide
