@@ -1,0 +1,38 @@
+{
+  "role": "negative",
+  "mechanism": "Cubic procedure adds an extra pass over the carrier for each pair-report step, so steps grow as n^3 * |R| and exceed the quadratic bound.",
+  "procedure": "cubic",
+  "sizes": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "report_space": 3,
+  "c": 1,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "audit_record"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 3,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 6,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "audit_record"
+        ],
+        "salience": 3,
+        "verdict": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "three-way-v1",
+  "context": "synthetic-review-board/v1",
+  "assumptions": ["enumerated finite family", "deterministic truthful test table", "true model in family", "stipulated action permissions; mandate separate", "positive integer observation costs"],
+  "models": ["m1", "m2", "m3"],
+  "actions": {"m1": ["a", "b"], "m2": ["b", "c"], "m3": ["a", "c"]},
+  "tests": {
+    "t1": {"cost": 1, "outcomes": {"m1": "0", "m2": "1", "m3": "1"}},
+    "t2": {"cost": 10, "outcomes": {"m1": "0", "m2": "0", "m3": "1"}}
+  }
+}

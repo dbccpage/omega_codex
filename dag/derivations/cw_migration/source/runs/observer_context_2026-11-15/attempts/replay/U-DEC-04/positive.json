@@ -1,0 +1,30 @@
+{
+  "role": "positive",
+  "mechanism": "presence of a receipt store gates whether a verdict may be returned; absence yields a recorded null rejection",
+  "calls": [
+    {
+      "receipt_store": null,
+      "observed": {
+        "type": "NullReceiptRejection",
+        "attempted": "check:A1",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "reason": "no receipt store",
+        "negation_established": false
+      }
+    },
+    {
+      "receipt_store": {
+        "id": "s1"
+      },
+      "observed": {
+        "type": "verdict",
+        "verdict": "pass",
+        "receipt": {
+          "hash": "h1",
+          "timestamp": "2026-01-01T00:00:01Z",
+          "exit_status": 0
+        }
+      }
+    }
+  ]
+}

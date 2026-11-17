@@ -1,0 +1,47 @@
+{
+  "role": "positive",
+  "mechanism": "extending the window admits two more true premises; shared premises keep their relative order",
+  "premises": {
+    "p1": {
+      "ts": 1,
+      "pol": 1,
+      "true": true
+    },
+    "p2": {
+      "ts": 2,
+      "pol": 1,
+      "true": true
+    },
+    "p3": {
+      "ts": 3,
+      "pol": -1,
+      "true": true
+    },
+    "p4": {
+      "ts": 4,
+      "pol": -1,
+      "true": true
+    },
+    "p5": {
+      "ts": 5,
+      "pol": -1,
+      "true": true
+    }
+  },
+  "cutoff_before": 3,
+  "cutoff_after": 5,
+  "salience_before": [
+    "p1",
+    "p2",
+    "p3"
+  ],
+  "salience_after": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5"
+  ],
+  "claimed_verdict_before": "accept",
+  "claimed_verdict_after": "reject"
+}

@@ -1,0 +1,61 @@
+{
+  "role": "positive",
+  "mechanism": "internal state holds only five bits of the proxy variable x; the objective variable y is absent, so worlds with equal x but opposite y trends share internal states",
+  "steps": 32,
+  "proxy_var": "x",
+  "objective_var": "y",
+  "x": {
+    "x0": 0,
+    "step": 1
+  },
+  "worlds": [
+    {
+      "y0": 0,
+      "dy": 1
+    },
+    {
+      "y0": 63,
+      "dy": -1
+    }
+  ],
+  "internal": [
+    [
+      "x",
+      5
+    ]
+  ],
+  "ledger": {
+    "claim": "the objective is declining",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

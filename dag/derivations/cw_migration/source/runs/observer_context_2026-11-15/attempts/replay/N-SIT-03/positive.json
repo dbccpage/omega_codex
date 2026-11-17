@@ -1,0 +1,72 @@
+{
+  "role": "positive",
+  "mechanism": "repair channel is gated by cadence match: a voice passes only if its cadence is within threshold of the institution's cadence",
+  "institution_cadence": 4,
+  "thresholds": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "cadence": 4,
+      "valid": false
+    },
+    {
+      "id": "v2",
+      "cadence": 5,
+      "valid": true
+    },
+    {
+      "id": "v3",
+      "cadence": 4,
+      "valid": false
+    },
+    {
+      "id": "v4",
+      "cadence": 6,
+      "valid": true
+    },
+    {
+      "id": "v5",
+      "cadence": 3,
+      "valid": false
+    }
+  ],
+  "ledger": {
+    "claim": "voice v2's correction is valid",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

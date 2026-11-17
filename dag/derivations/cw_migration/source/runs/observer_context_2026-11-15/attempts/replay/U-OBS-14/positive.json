@@ -1,0 +1,54 @@
+{
+  "role": "positive",
+  "mechanism": "report map hides the evidence change: identical pre/post reports in every instance",
+  "instances": [
+    {
+      "mechanism": "reasoning",
+      "case": "A",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "inference",
+      "case": "A",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "hope",
+      "case": "A",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "dreaming",
+      "case": "A",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "learning",
+      "case": "B",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "prayer_rule_B",
+      "case": "B",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "religion_rule_B",
+      "case": "B",
+      "report_pre": "r",
+      "report_post": "r"
+    },
+    {
+      "mechanism": "kiss_case_B",
+      "case": "B",
+      "report_pre": "r",
+      "report_post": "r"
+    }
+  ]
+}

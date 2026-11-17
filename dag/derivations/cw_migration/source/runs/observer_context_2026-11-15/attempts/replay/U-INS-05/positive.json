@@ -1,0 +1,8 @@
+{
+  "role": "positive",
+  "mechanism": "burden ratio is challenger cost over incumbent cost; an indifferent incumbent has zero cost of being wrong",
+  "challenger_cost_error": 3,
+  "challenger_cost_indifference": 3,
+  "incumbent_cost_error": 2,
+  "incumbent_cost_indifference": 0
+}

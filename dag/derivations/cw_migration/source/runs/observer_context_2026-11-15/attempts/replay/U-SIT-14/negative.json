@@ -1,0 +1,67 @@
+{
+  "role": "negative",
+  "mechanism": "all assertions depend on the environment source, so role attribution maps every assertion to the embedded role and adds no information",
+  "expected_failure": "single_role",
+  "source_to_role": {
+    "agent_action": "enacted",
+    "agent_state": "embodied",
+    "tool_state": "extended",
+    "environment": "embedded"
+  },
+  "assertions": [
+    {
+      "id": "a1",
+      "source": "environment",
+      "pass": true
+    },
+    {
+      "id": "a2",
+      "source": "environment",
+      "pass": true
+    },
+    {
+      "id": "a3",
+      "source": "environment",
+      "pass": true
+    }
+  ],
+  "outcome_before": "PASS",
+  "outcome_after": "PASS",
+  "summary": {
+    "embedded": 3
+  },
+  "ledger": {
+    "claim": "assertion a1 is warranted",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

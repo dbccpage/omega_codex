@@ -1,0 +1,84 @@
+{
+  "role": "positive",
+  "mechanism": "rehearsal effect is scoped to the trained domain's record; question-change effect is scoped to all domains",
+  "domains": {
+    "A": {
+      "observation": 0,
+      "record": 0,
+      "question": [
+        0
+      ],
+      "cadence": 2,
+      "evidence_rule": "base"
+    },
+    "B": {
+      "observation": 0,
+      "record": 0,
+      "question": [
+        0
+      ],
+      "cadence": 2,
+      "evidence_rule": "base"
+    }
+  },
+  "practices": [
+    {
+      "kind": "rehearsal",
+      "trained": "A",
+      "effects": [
+        {
+          "field": "record",
+          "scope": "trained",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "kind": "question_change",
+      "trained": "A",
+      "effects": [
+        {
+          "field": "question",
+          "scope": "all",
+          "value": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "ledger": {
+    "claim": "the practice transferred to domain B",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

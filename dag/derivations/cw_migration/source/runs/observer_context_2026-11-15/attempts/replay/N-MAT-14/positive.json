@@ -1,0 +1,75 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "Model A has overlap defect 0 and model B has defect 7/20, so at most one is admissible.",
+  "data": {
+    "pin": "arXiv:1102.0264v7",
+    "overlaps": [
+      {
+        "obs": "a1",
+        "A": [
+          "1/2",
+          "1/2"
+        ],
+        "B": [
+          "17/40",
+          "3/40"
+        ]
+      },
+      {
+        "obs": "a2",
+        "A": [
+          "1/2",
+          "1/2"
+        ],
+        "B": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      {
+        "obs": "b1",
+        "A": [
+          "1/2",
+          "1/2"
+        ],
+        "B": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      {
+        "obs": "b2",
+        "A": [
+          "1/2",
+          "1/2"
+        ],
+        "B": [
+          "1/2",
+          "1/2"
+        ]
+      }
+    ],
+    "defect_A": "0",
+    "defect_B": "7/20"
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "defect A = 0",
+      "defect B = 7/20"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "defect A = 0",
+      "defect B = 7/20"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

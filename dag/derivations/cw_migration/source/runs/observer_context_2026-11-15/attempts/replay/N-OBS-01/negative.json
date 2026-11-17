@@ -1,0 +1,28 @@
+{
+  "role": "negative",
+  "mechanism": "injective report map: no fiber to split, so the premise of the separation fails",
+  "carrier": [
+    "a",
+    "b"
+  ],
+  "report": {
+    "a": "r1",
+    "b": "r2"
+  },
+  "model1": {
+    "a": "e1",
+    "b": "e1"
+  },
+  "model2": {
+    "a": "e1",
+    "b": "e2"
+  },
+  "report_under_model1": {
+    "a": "r1",
+    "b": "r2"
+  },
+  "report_under_model2": {
+    "a": "r1",
+    "b": "r2"
+  }
+}

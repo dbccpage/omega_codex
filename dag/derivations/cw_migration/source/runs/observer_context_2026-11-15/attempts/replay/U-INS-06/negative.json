@@ -1,0 +1,18 @@
+{
+  "role": "negative",
+  "mechanism": "reopen rule checks only that the dissent is in the record",
+  "reopen_rule": "record_only",
+  "institution": {
+    "voices": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ],
+    "dissent_in_record": true,
+    "route_role": null,
+    "route_obligation": null,
+    "role_authorized": false
+  }
+}

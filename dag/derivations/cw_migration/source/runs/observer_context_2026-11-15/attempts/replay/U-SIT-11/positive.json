@@ -1,0 +1,84 @@
+{
+  "role": "positive",
+  "mechanism": "rules table maps each report function's structural feature to exactly one change type; coverage requires all five types",
+  "declared_total": 6,
+  "rules": {
+    "adds_channel": "observation",
+    "writes_entry": "record",
+    "restricts_domain": "question",
+    "reschedules": "cadence",
+    "reweights_fiber": "evidence_rule"
+  },
+  "pairs": [
+    {
+      "id": "p1",
+      "features": [
+        "adds_channel"
+      ]
+    },
+    {
+      "id": "p2",
+      "features": [
+        "writes_entry"
+      ]
+    },
+    {
+      "id": "p3",
+      "features": [
+        "restricts_domain"
+      ]
+    },
+    {
+      "id": "p4",
+      "features": [
+        "reschedules"
+      ]
+    },
+    {
+      "id": "p5",
+      "features": [
+        "reweights_fiber"
+      ]
+    },
+    {
+      "id": "p6",
+      "features": [
+        "writes_entry"
+      ]
+    }
+  ],
+  "ledger": {
+    "claim": "report p4 effects a cadence change",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

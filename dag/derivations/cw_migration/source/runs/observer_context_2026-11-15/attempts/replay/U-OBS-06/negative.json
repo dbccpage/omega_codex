@@ -1,0 +1,52 @@
+{
+  "role": "negative",
+  "mechanism": "observation e2 has no external source; evidence is generated from nothing and called learning",
+  "declared_mechanism": "learning",
+  "worlds": [
+    "w1",
+    "w2",
+    "w3"
+  ],
+  "actual": "w2",
+  "report": {
+    "w1": "r",
+    "w2": "r",
+    "w3": "r"
+  },
+  "evidence_rule": [
+    "external"
+  ],
+  "rule_declared_at": 0,
+  "arrival_at": 1,
+  "observations": {
+    "e1": {
+      "kind": "external",
+      "source": "external",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 0
+      }
+    },
+    "e2": {
+      "kind": "external",
+      "source": "none",
+      "values": {
+        "w1": 0,
+        "w2": 0,
+        "w3": 1
+      }
+    }
+  },
+  "pre": {
+    "evidence": [
+      "e1"
+    ]
+  },
+  "post": {
+    "evidence": [
+      "e1",
+      "e2"
+    ]
+  }
+}

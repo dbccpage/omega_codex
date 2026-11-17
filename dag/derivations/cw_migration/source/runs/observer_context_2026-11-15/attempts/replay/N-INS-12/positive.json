@@ -1,0 +1,12 @@
+{
+  "role": "positive",
+  "mechanism": "criterion is kernel inclusion: intersection of non-trivial voice kernels is contained in the target kernel; all 3-voice partition configurations on 4 points are enumerated",
+  "carrier_size": 4,
+  "target": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "condition": "kernel_inclusion"
+}

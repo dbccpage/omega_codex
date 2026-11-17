@@ -1,0 +1,18 @@
+{
+  "role": "negative",
+  "mechanism": "receipt carries delegated authority and a consumer derives authority from the pass alone",
+  "receipts": [
+    {
+      "id": "r1",
+      "audit_pass": true,
+      "authority_effect": "delegate"
+    }
+  ],
+  "consumers": [
+    {
+      "name": "receipt_only",
+      "mandate_binding": null,
+      "derived_authority": true
+    }
+  ]
+}

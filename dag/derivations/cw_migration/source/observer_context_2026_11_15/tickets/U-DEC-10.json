@@ -1,0 +1,27 @@
+{
+  "id": "U-DEC-10",
+  "claim": "A blocked correction by a listed writer is suppression when logged, and is not recoverable when the log drops it. The class does not require the incumbent content to be false.",
+  "hypotheses": [
+    "Five voices are indices 0 through 4.",
+    "Write access and a block are required.",
+    "Draft 0.1 InstitutionalCorrection keeps 9 theorems."
+  ],
+  "dependencies": [
+    "atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean"
+  ],
+  "source_locators": [
+    "atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/lean4/SuppressionEdition.lean"
+  ],
+  "expected_lean": [
+    "SuppressionEdition.logged_block_is_recoverable",
+    "SuppressionEdition.dropped_block_is_not_recoverable",
+    "SuppressionEdition.payload_does_not_change_suppression_class",
+    "SuppressionEdition.frankfurt_block_needs_no_false_content"
+  ],
+  "replay_fixtures": [
+    "atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/fixtures/positive.json",
+    "atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/fixtures/negative.json"
+  ],
+  "evidence_status": "LEAN_REPLAYED",
+  "rust_status": "FINITE_RUST_REPLAYED"
+}

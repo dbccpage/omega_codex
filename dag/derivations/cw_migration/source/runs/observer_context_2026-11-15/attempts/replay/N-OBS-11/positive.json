@@ -1,0 +1,31 @@
+{
+  "role": "positive",
+  "mechanism": "dreaming permutes attention weights; the summary lists every admitted element",
+  "assertion": "the carrier holds w1,w2,w3",
+  "carrier": [
+    "w1",
+    "w2",
+    "w3"
+  ],
+  "attention_before": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "attention_after": [
+    0.2,
+    0.5,
+    0.3
+  ],
+  "evidence_before": [
+    "w1",
+    "w2",
+    "w3"
+  ],
+  "evidence_after": [
+    "w1",
+    "w2",
+    "w3"
+  ],
+  "summary_cutoff": null
+}

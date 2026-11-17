@@ -1,0 +1,73 @@
+{
+  "role": "negative",
+  "mechanism": "all five voices share the institutional cadence, so even threshold 1 gates nothing and the suppression mechanism never activates",
+  "expected_failure": "no_suppression_at_threshold_1",
+  "institution_cadence": 4,
+  "thresholds": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "cadence": 4,
+      "valid": false
+    },
+    {
+      "id": "v2",
+      "cadence": 4,
+      "valid": true
+    },
+    {
+      "id": "v3",
+      "cadence": 4,
+      "valid": false
+    },
+    {
+      "id": "v4",
+      "cadence": 4,
+      "valid": true
+    },
+    {
+      "id": "v5",
+      "cadence": 4,
+      "valid": false
+    }
+  ],
+  "ledger": {
+    "claim": "voice v2's correction is valid",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

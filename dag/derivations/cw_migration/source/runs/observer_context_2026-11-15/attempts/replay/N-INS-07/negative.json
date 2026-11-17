@@ -1,0 +1,47 @@
+{
+  "role": "negative",
+  "mechanism": "suppression is declared but only blocks the main route; voices correct through an unblocked side route so enactive feedback survives",
+  "role_map": {
+    "enacted": "voice_reporting",
+    "embedded": "evidence_rule_context",
+    "extended": "shared_record",
+    "enactive": "correction"
+  },
+  "enactive_threshold": 0.5,
+  "runs": [
+    {
+      "name": "suppressed_side_channel",
+      "suppression_active": true,
+      "blocked_routes": [
+        "main"
+      ],
+      "voices": [
+        {
+          "id": "v1",
+          "attempts_correction": true,
+          "route": "side"
+        },
+        {
+          "id": "v2",
+          "attempts_correction": true,
+          "route": "side"
+        },
+        {
+          "id": "v3",
+          "attempts_correction": true,
+          "route": "side"
+        },
+        {
+          "id": "v4",
+          "attempts_correction": true,
+          "route": "side"
+        },
+        {
+          "id": "v5",
+          "attempts_correction": true,
+          "route": "side"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "role": "positive",
+  "mechanism": "mixing the violating box with the uniform box at visibility 2/S scales every correlator so the CHSH value drops to exactly 2",
+  "box": {
+    "A0B0": [
+      "17071/40000",
+      "2929/40000",
+      "2929/40000",
+      "17071/40000"
+    ],
+    "A0B1": [
+      "17071/40000",
+      "2929/40000",
+      "2929/40000",
+      "17071/40000"
+    ],
+    "A1B0": [
+      "17071/40000",
+      "2929/40000",
+      "2929/40000",
+      "17071/40000"
+    ],
+    "A1B1": [
+      "2929/40000",
+      "17071/40000",
+      "17071/40000",
+      "2929/40000"
+    ]
+  },
+  "repair": {
+    "visibility": "5000/7071"
+  },
+  "scope": {
+    "proved": [
+      "LP feasibility on stated cover"
+    ],
+    "not_proved": [
+      "derivation_from_QM_axioms"
+    ]
+  },
+  "receipt": {
+    "id": "f6c3428a72259cde",
+    "passed": 21,
+    "failed": 0
+  },
+  "ledger": {
+    "claim": "the near-Tsirelson violation can be repaired",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

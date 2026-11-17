@@ -1,0 +1,45 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'the 340-pair receipt surely agrees' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "Two targets are each decodable from the shared report but have no common decoder.",
+  "data": {
+    "n": 3,
+    "report": [
+      0,
+      0,
+      1
+    ],
+    "targets": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "each target decodable",
+      "no common decoder"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "each target decodable",
+      "no common decoder",
+      "the 340-pair receipt surely agrees"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

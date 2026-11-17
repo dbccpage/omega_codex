@@ -1,0 +1,31 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'the 340 figure is surely right' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "The independent partition-pair enumeration on carriers up to size 3 yields 30 pairs; the 340 receipt is not reproduced.",
+  "data": {
+    "carrier_max": 3,
+    "receipt_count": 30,
+    "pinned_receipt_count": 340,
+    "pinned_reproduced": false
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "enumeration count 30",
+      "340 not reproduced"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "enumeration count 30",
+      "340 not reproduced",
+      "the 340 figure is surely right"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

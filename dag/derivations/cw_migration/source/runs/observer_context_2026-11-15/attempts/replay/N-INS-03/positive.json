@@ -1,0 +1,28 @@
+{
+  "role": "positive",
+  "mechanism": "majority vote over single-bit reports; honesty means the report tracks the target",
+  "target": 0,
+  "declared_honest": 3,
+  "voices": [
+    {
+      "if_target_0": 0,
+      "if_target_1": 1
+    },
+    {
+      "if_target_0": 0,
+      "if_target_1": 1
+    },
+    {
+      "if_target_0": 0,
+      "if_target_1": 1
+    },
+    {
+      "if_target_0": 1,
+      "if_target_1": 0
+    },
+    {
+      "if_target_0": 1,
+      "if_target_1": 1
+    }
+  ]
+}

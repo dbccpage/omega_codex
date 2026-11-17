@@ -1,0 +1,50 @@
+{
+  "role": "positive",
+  "mechanism": "Every voice has an error to repair; with the channel blocked the error stays pending and the voice leaves cadence, giving flow 0.26.",
+  "steps": 10,
+  "errors": [
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      2
+    ]
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "repair_channel_open"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "repair_channel_open"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "The rebuilt axiom census matches the pinned census: five theorems, no axioms.",
+  "data": {
+    "rebuilt_axioms": {
+      "theorem_1": [],
+      "theorem_2": [],
+      "theorem_3": [],
+      "theorem_4": [],
+      "theorem_5": []
+    },
+    "pinned_axioms": {
+      "theorem_1": [],
+      "theorem_2": [],
+      "theorem_3": [],
+      "theorem_4": [],
+      "theorem_5": []
+    },
+    "hott_lift": "outstanding"
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "rebuilt census",
+      "pinned census"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "rebuilt census",
+      "pinned census"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

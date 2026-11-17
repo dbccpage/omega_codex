@@ -1,0 +1,51 @@
+{
+  "role": "negative",
+  "mechanism": "retraction is defined by withdrawal alone, so an event that both replaces and withdraws is a correction and a retraction at once.",
+  "definitions": {
+    "correction": {
+      "replaces": true,
+      "withdrawn": false,
+      "blocked": false
+    },
+    "retraction": {
+      "withdrawn": true
+    },
+    "suppression": {
+      "blocked": true
+    }
+  },
+  "events": [
+    {
+      "id": "e4",
+      "replaces": true,
+      "withdrawn": true,
+      "blocked": false,
+      "logged_before_block": false
+    }
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "event_log_entry"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "event_log_entry"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

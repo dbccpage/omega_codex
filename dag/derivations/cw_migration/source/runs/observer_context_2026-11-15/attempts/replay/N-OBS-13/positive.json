@@ -1,0 +1,51 @@
+{
+  "role": "positive",
+  "mechanism": "bridge computed from carrier and report map only",
+  "bridge_inputs": [
+    "carrier",
+    "report_map"
+  ],
+  "carrier": [
+    "w1",
+    "w2",
+    "w3"
+  ],
+  "observers": [
+    {
+      "name": "O1",
+      "location": "mental space north",
+      "report_map": {
+        "w1": "r",
+        "w2": "r",
+        "w3": "s"
+      },
+      "declared_bridge": [
+        [
+          "w1",
+          "w2"
+        ],
+        [
+          "w3"
+        ]
+      ]
+    },
+    {
+      "name": "O2",
+      "location": "mental space south",
+      "report_map": {
+        "w1": "r",
+        "w2": "r",
+        "w3": "s"
+      },
+      "declared_bridge": [
+        [
+          "w1",
+          "w2"
+        ],
+        [
+          "w3"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "role": "negative",
+  "mechanism": "separation is conflated with a misconduct finding: status is set to found and a breach finding is written",
+  "complaint": {
+    "id": "c1",
+    "kind": "complaint",
+    "admitted": true
+  },
+  "separation": {
+    "complaint_receipt": "c1",
+    "separated_party": "p1",
+    "ts": 3,
+    "determination_status": "misconduct_found",
+    "reversible": true
+  },
+  "assertions_before": [
+    "A1"
+  ],
+  "assertions_after": [
+    "A1"
+  ],
+  "breach_findings": [
+    "b1"
+  ]
+}

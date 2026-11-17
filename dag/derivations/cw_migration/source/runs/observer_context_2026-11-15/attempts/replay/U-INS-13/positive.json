@@ -1,0 +1,30 @@
+{
+  "role": "positive",
+  "mechanism": "textual search for reflexivity applied to the correction relation, plus a finite irreflexive transitive model",
+  "pairs": [
+    [
+      "s0",
+      "s1"
+    ],
+    [
+      "s1",
+      "s2"
+    ],
+    [
+      "s0",
+      "s2"
+    ]
+  ],
+  "lean_lines": [
+    "theorem t1 := by simp",
+    "theorem t2 := by simp",
+    "theorem t3 := by simp",
+    "theorem t4 := by simp",
+    "theorem t5 := by simp",
+    "theorem t6 := by simp",
+    "theorem t7 := by simp",
+    "theorem t8 := by simp",
+    "theorem t9 := by simp",
+    "axiom correction_irrefl : forall x, not corrects x x"
+  ]
+}

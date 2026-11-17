@@ -1,0 +1,44 @@
+{
+  "role": "positive",
+  "mechanism": "Felt significance rises 0.2 to 0.9 (salience only); the admitted evidence list and the authority level are identical before and after, so only salience moved.",
+  "claim": "Two targets are each decodable from the shared report but have no common decoder.",
+  "data": {
+    "n": 3,
+    "report": [
+      0,
+      0,
+      1
+    ],
+    "targets": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "each target decodable",
+      "no common decoder"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "each target decodable",
+      "no common decoder"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "record_only"
+  }
+}

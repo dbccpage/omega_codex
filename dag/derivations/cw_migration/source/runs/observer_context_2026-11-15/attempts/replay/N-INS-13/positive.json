@@ -1,0 +1,94 @@
+{
+  "role": "positive",
+  "mechanism": "carriers share no witness so the common domain is empty; a total adapter into the second carrier supplies the missing joint domain",
+  "pairs": [
+    {
+      "r1": {
+        "a1": 0,
+        "a2": 0,
+        "a3": 1
+      },
+      "r2": {
+        "b1": 0,
+        "b2": 1,
+        "b3": 1
+      },
+      "T": {
+        "a1": 0,
+        "a2": 1,
+        "a3": 2
+      },
+      "adapter": {
+        "a1": "b1",
+        "a2": "b2",
+        "a3": "b3"
+      }
+    },
+    {
+      "r1": {
+        "x1": 0,
+        "x2": 0,
+        "x3": 1
+      },
+      "r2": {
+        "y1": 1,
+        "y2": 0,
+        "y3": 0
+      },
+      "T": {
+        "x1": 0,
+        "x2": 1,
+        "x3": 1
+      },
+      "adapter": {
+        "x1": "y1",
+        "x2": "y2",
+        "x3": "y3"
+      }
+    },
+    {
+      "r1": {
+        "p": 0,
+        "q": 1,
+        "s": 1
+      },
+      "r2": {
+        "u": 0,
+        "v": 0,
+        "w": 1
+      },
+      "T": {
+        "p": 0,
+        "q": 0,
+        "s": 1
+      },
+      "adapter": {
+        "p": "u",
+        "q": "v",
+        "s": "w"
+      }
+    },
+    {
+      "r1": {
+        "m": 0,
+        "n": 0,
+        "o": 0
+      },
+      "r2": {
+        "k": 0,
+        "l": 1,
+        "j": 2
+      },
+      "T": {
+        "m": 0,
+        "n": 1,
+        "o": 1
+      },
+      "adapter": {
+        "m": "k",
+        "n": "l",
+        "o": "j"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "role": "negative",
+  "mechanism": "all four contexts use the same positive sign, so the deterministic assignment with all outcomes equal scores 4 and exceeds the bound; the certificate is not dual-feasible",
+  "expected_failure": "certificate_not_dual_feasible",
+  "pr": {
+    "A0B0": [
+      "1/2",
+      "0",
+      "0",
+      "1/2"
+    ],
+    "A0B1": [
+      "1/2",
+      "0",
+      "0",
+      "1/2"
+    ],
+    "A1B0": [
+      "1/2",
+      "0",
+      "0",
+      "1/2"
+    ],
+    "A1B1": [
+      "0",
+      "1/2",
+      "1/2",
+      "0"
+    ]
+  },
+  "certificate": {
+    "weights": {
+      "A0B0": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "A0B1": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "A1B0": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "A1B1": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    "bound": "2",
+    "claimed_defect": "2"
+  },
+  "ledger": {
+    "claim": "the PR box has no global distribution",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

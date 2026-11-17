@@ -1,0 +1,28 @@
+{
+  "role": "negative",
+  "mechanism": "recovery declared by headcount although every sensitive voice exceeds epsilon",
+  "epsilon": "1/4",
+  "declared_recovery": true,
+  "voices": [
+    {
+      "sensitive": false,
+      "error": "1/2"
+    },
+    {
+      "sensitive": false,
+      "error": "1/2"
+    },
+    {
+      "sensitive": true,
+      "error": "5/8"
+    },
+    {
+      "sensitive": true,
+      "error": "5/8"
+    },
+    {
+      "sensitive": true,
+      "error": "5/8"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "role": "positive",
+  "mechanism": "census counts only pairs with identical report sequences within a cell",
+  "cells": [
+    {
+      "carrier": [
+        "w1",
+        "w2"
+      ],
+      "evidence": [
+        "e1"
+      ],
+      "outputs": {
+        "reasoning": [
+          "r",
+          "r"
+        ],
+        "inference": [
+          "r",
+          "r"
+        ],
+        "hope": [
+          "r",
+          "s"
+        ]
+      }
+    },
+    {
+      "carrier": [
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "evidence": [
+        "e1"
+      ],
+      "outputs": {
+        "reasoning": [
+          "r",
+          "r",
+          "r"
+        ],
+        "inference": [
+          "r",
+          "s",
+          "s"
+        ],
+        "hope": [
+          "r",
+          "s",
+          "s"
+        ]
+      }
+    }
+  ],
+  "claimed_collisions": {
+    "inference|reasoning": 1,
+    "hope|inference": 1
+  }
+}

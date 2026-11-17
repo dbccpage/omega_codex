@@ -1,0 +1,58 @@
+{
+  "role": "negative",
+  "mechanism": "T' contains every witness and every admitted kind of T, so a containing institution exists and c is warranted in both",
+  "claims": [
+    "c",
+    "d"
+  ],
+  "evidence": {
+    "e1": {
+      "kind": "shared",
+      "supports": []
+    },
+    "e2": {
+      "kind": "verbal",
+      "supports": [
+        "c"
+      ]
+    },
+    "e3": {
+      "kind": "embodied",
+      "supports": [
+        "d"
+      ]
+    }
+  },
+  "presentations": {
+    "T": {
+      "witnesses": [
+        "e1",
+        "e2"
+      ],
+      "rule": [
+        "shared",
+        "verbal"
+      ],
+      "claims": [
+        "c",
+        "d"
+      ]
+    },
+    "Tp": {
+      "witnesses": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "rule": [
+        "shared",
+        "verbal",
+        "embodied"
+      ],
+      "claims": [
+        "c",
+        "d"
+      ]
+    }
+  }
+}

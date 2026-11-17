@@ -1,0 +1,65 @@
+{
+  "role": "positive",
+  "mechanism": "Witness w2 has no receipt and was knowingly listed, so W_T is strategic_deception; the reported audit agrees with the recomputation.",
+  "institution": {
+    "W": [
+      {
+        "id": "w1",
+        "receipt": "r1"
+      },
+      {
+        "id": "w2",
+        "receipt": null,
+        "knowing": true
+      }
+    ],
+    "R": [
+      {
+        "id": "rule1",
+        "versions": [
+          "v1",
+          "v1"
+        ],
+        "change_receipt": null
+      }
+    ],
+    "A": [
+      {
+        "claim": "c1",
+        "warrant": [
+          "w1"
+        ]
+      }
+    ]
+  },
+  "reported": {
+    "W": "strategic_deception",
+    "R": "clean",
+    "A": "clean"
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "witness_receipt"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "witness_receipt"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

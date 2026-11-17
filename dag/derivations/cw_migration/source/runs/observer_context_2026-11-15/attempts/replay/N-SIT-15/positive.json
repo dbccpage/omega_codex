@@ -1,0 +1,125 @@
+{
+  "role": "positive",
+  "mechanism": "every row cites a paper receipt that appears in the supplied list of existing files",
+  "existing_files": [
+    "p013/receipt.json",
+    "p014/receipt.json",
+    "p015/receipt.json",
+    "p016/receipt.json",
+    "p017/receipt.json",
+    "p018/receipt.json"
+  ],
+  "rows": [
+    {
+      "mechanism": "flow",
+      "changes": [
+        "cadence"
+      ],
+      "roles": [
+        "enacted",
+        "embodied"
+      ],
+      "consequence": "cadence match with task",
+      "limit": "orthogonal to task value",
+      "paper": "p013/receipt.json"
+    },
+    {
+      "mechanism": "prayer",
+      "changes": [
+        "cadence",
+        "question"
+      ],
+      "roles": [
+        "embodied"
+      ],
+      "consequence": "interval shift with identical logs",
+      "limit": "no external evidence added",
+      "paper": "p014/receipt.json"
+    },
+    {
+      "mechanism": "religion",
+      "changes": [
+        "cadence",
+        "evidence_rule"
+      ],
+      "roles": [
+        "embedded",
+        "extended"
+      ],
+      "consequence": "correction suppressed at tight threshold",
+      "limit": "toy institution",
+      "paper": "p015/receipt.json"
+    },
+    {
+      "mechanism": "hope",
+      "changes": [
+        "evidence_rule"
+      ],
+      "roles": [
+        "embodied"
+      ],
+      "consequence": "reachable set grows by one state",
+      "limit": "no outcome claim",
+      "paper": "p016/receipt.json"
+    },
+    {
+      "mechanism": "dreaming",
+      "changes": [
+        "record"
+      ],
+      "roles": [
+        "embodied"
+      ],
+      "consequence": "internal state differs, observation same",
+      "limit": "zero external coupling",
+      "paper": "p017/receipt.json"
+    },
+    {
+      "mechanism": "learning",
+      "changes": [
+        "question"
+      ],
+      "roles": [
+        "enacted",
+        "embodied"
+      ],
+      "consequence": "monitored set changes on transfer",
+      "limit": "depends on update rule",
+      "paper": "p018/receipt.json"
+    }
+  ],
+  "ledger": {
+    "claim": "hope is recorded as an evidence-rule change",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": false,
+    "salience_changed": true,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.2,
+      "confidence": 0.7,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "n1",
+          "source": "narrative"
+        }
+      ],
+      "salience": 0.9,
+      "confidence": 0.7,
+      "authority": "report_only"
+    }
+  }
+}

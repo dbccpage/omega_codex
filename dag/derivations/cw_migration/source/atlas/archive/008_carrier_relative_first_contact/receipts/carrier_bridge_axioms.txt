@@ -1,0 +1,9 @@
+'CarrierBridge.kerLE_of_lawful' does not depend on any axioms
+'CarrierBridge.kerLE_of_commEvent' does not depend on any axioms
+'CarrierBridge.interpTransport_iff_kerLE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarrierBridge.interpTransport_computed' depends on axioms: [propext, Quot.sound]
+'CarrierBridge.acceptance_blocks_despite_interp_transport' does not depend on any axioms
+'CarrierBridge.image_conditions_insufficient' does not depend on any axioms
+'CarrierBridge.kerLE_not_decidable_from_sender' depends on axioms: [propext]
+'CarrierBridge.missing_field_not_contact' depends on axioms: [propext]
+'CarrierBridge.raw_inscription_not_contact' depends on axioms: [propext]

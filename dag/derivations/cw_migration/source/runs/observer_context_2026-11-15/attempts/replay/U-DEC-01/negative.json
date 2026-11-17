@@ -1,0 +1,22 @@
+{
+  "role": "negative",
+  "mechanism": "buggy path labels replay divergence as deception although no intent witness exists",
+  "classes": [
+    "deception",
+    "encoding_fault",
+    "unclassified"
+  ],
+  "records": [
+    {
+      "id": "a1",
+      "replay_receipt": {
+        "hash": "h1",
+        "source_hash": "h1"
+      },
+      "replay_diverges": true,
+      "intent_witness": "none",
+      "recorded_class": "deception",
+      "authority_effect": "none"
+    }
+  ]
+}

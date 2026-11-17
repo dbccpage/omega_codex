@@ -1,0 +1,105 @@
+{
+  "role": "negative",
+  "mechanism": "the recorded Lean receipt has a nonzero exit status, so the 0-truncation lemma does not typecheck and the starting point is invalid",
+  "expected_failure": "zero_truncation_lemma_fails",
+  "lean_receipt": {
+    "exit": 1,
+    "axioms": [
+      "propext"
+    ]
+  },
+  "claims": [
+    {
+      "id": "lemma_0trunc",
+      "level": 0,
+      "status": "proved"
+    },
+    {
+      "id": "higher_lift",
+      "level": "infinity",
+      "status": "outstanding"
+    }
+  ],
+  "fibration": {
+    "base": [
+      "c1",
+      "c2"
+    ],
+    "fibers": {
+      "embodied": {
+        "c1": [
+          "x"
+        ],
+        "c2": [
+          "y",
+          "z"
+        ]
+      },
+      "enacted": {
+        "c1": [
+          "x"
+        ],
+        "c2": [
+          "y"
+        ]
+      },
+      "extended": {
+        "c1": [
+          "x"
+        ],
+        "c2": [
+          "y"
+        ]
+      },
+      "embedded": {
+        "c1": [
+          "x",
+          "w"
+        ],
+        "c2": [
+          "y"
+        ]
+      }
+    },
+    "total": {
+      "embodied": 3,
+      "enacted": 2,
+      "extended": 2,
+      "embedded": 3
+    }
+  },
+  "ledger": {
+    "claim": "the roles lift to fibrations at the 0-truncation level",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

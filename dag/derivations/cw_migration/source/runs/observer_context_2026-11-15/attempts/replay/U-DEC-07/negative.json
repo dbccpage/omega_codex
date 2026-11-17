@@ -1,0 +1,26 @@
+{
+  "role": "negative",
+  "mechanism": "query re-verifies under the current verifier, overwriting the earlier receipt status",
+  "events": [
+    {
+      "t": 1,
+      "op": "issue",
+      "id": "r1",
+      "assertion": "A",
+      "verifier": "V1",
+      "status": "accepted"
+    },
+    {
+      "t": 2,
+      "op": "change_verifier",
+      "old": "V1",
+      "new": "V2"
+    }
+  ],
+  "observed_query": {
+    "r1": {
+      "status": "rejected",
+      "verifier": "V2"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "role": "negative",
+  "mechanism": "census miscount: hope and reasoning are counted as colliding although their sequences differ",
+  "cells": [
+    {
+      "carrier": [
+        "w1",
+        "w2"
+      ],
+      "evidence": [
+        "e1"
+      ],
+      "outputs": {
+        "reasoning": [
+          "r",
+          "r"
+        ],
+        "inference": [
+          "r",
+          "r"
+        ],
+        "hope": [
+          "r",
+          "s"
+        ]
+      }
+    }
+  ],
+  "claimed_collisions": {
+    "inference|reasoning": 1,
+    "hope|reasoning": 1
+  }
+}

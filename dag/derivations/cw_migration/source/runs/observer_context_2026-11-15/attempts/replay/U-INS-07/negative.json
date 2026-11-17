@@ -1,0 +1,24 @@
+{
+  "role": "negative",
+  "mechanism": "institutional warrant is granted for unanimous correct reports",
+  "institution_rule": "unanimity_and_correct",
+  "target": 1,
+  "voices": [
+    {
+      "report": 1,
+      "indifferent": true
+    },
+    {
+      "report": 1,
+      "indifferent": true
+    },
+    {
+      "report": 1,
+      "indifferent": true
+    },
+    {
+      "report": 1,
+      "indifferent": true
+    }
+  ]
+}

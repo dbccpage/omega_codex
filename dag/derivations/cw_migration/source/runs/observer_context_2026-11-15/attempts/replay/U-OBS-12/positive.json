@@ -1,0 +1,30 @@
+{
+  "role": "positive",
+  "mechanism": "report merges u and v; the label swap is invisible to the report in both presentations",
+  "carrier": [
+    "u",
+    "v"
+  ],
+  "swap": {
+    "u": "v",
+    "v": "u"
+  },
+  "target": {
+    "u": 1,
+    "v": -1
+  },
+  "contexts": {
+    "pre_kiss": {
+      "report": {
+        "u": "r",
+        "v": "r"
+      }
+    },
+    "post_kiss": {
+      "report": {
+        "u": "r",
+        "v": "r"
+      }
+    }
+  }
+}

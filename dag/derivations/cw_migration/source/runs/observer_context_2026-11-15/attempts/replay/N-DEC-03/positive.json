@@ -1,0 +1,32 @@
+{
+  "role": "positive",
+  "mechanism": "Verdict = (first item + number of ones) >= 3, so it is sensitive to order and to content; both one-way cases exist.",
+  "rule": "first_plus_count",
+  "thr": 3,
+  "n": 5,
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "premise_set"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 1,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 7,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "premise_set"
+        ],
+        "salience": 1,
+        "verdict": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "role": "negative",
+  "mechanism": "the supplied box is deterministic and local, so it has a global section and shows no obstruction",
+  "expected_failure": "no_obstruction",
+  "pin": {
+    "source": "arXiv:1102.0264v7",
+    "definition": "8.1",
+    "theorem": "8.3",
+    "locator_verified": false,
+    "claims_qm_theorem": false
+  },
+  "table": {
+    "A0B0": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "A0B1": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "A1B0": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "A1B1": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "ledger": {
+    "claim": "the Hardy box has a global section",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

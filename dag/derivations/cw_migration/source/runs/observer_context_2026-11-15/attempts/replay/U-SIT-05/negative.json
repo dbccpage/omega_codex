@@ -1,0 +1,42 @@
+{
+  "role": "negative",
+  "mechanism": "The forcing sequence is all zeros, so the zero-friction trajectory equals the geodesic and no forcing witness exists.",
+  "friction": 0,
+  "carriers": [
+    {
+      "n": 4,
+      "start": 0,
+      "target": 3,
+      "forcing": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "forcing_term"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "forcing_term"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

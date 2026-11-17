@@ -1,0 +1,19 @@
+{
+  "role": "negative",
+  "mechanism": "constraint is read as unanimous conjunction of per-voice rules, so 3 of 5 truth-sensitive voices fail to converge and sufficiency is falsified",
+  "constraint": "unanimous_conjunction",
+  "truth": "101",
+  "decoy": "010",
+  "split_decoys": [
+    "010",
+    "011",
+    "100"
+  ],
+  "configs": [
+    [
+      5,
+      3,
+      "shared"
+    ]
+  ]
+}

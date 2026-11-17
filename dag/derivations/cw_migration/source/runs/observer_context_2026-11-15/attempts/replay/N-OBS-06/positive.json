@@ -1,0 +1,56 @@
+{
+  "role": "positive",
+  "mechanism": "different witnesses and evidence rules: warrant diverges in both directions without containment",
+  "claims": [
+    "c",
+    "d"
+  ],
+  "evidence": {
+    "e1": {
+      "kind": "shared",
+      "supports": []
+    },
+    "e2": {
+      "kind": "verbal",
+      "supports": [
+        "c"
+      ]
+    },
+    "e3": {
+      "kind": "embodied",
+      "supports": [
+        "d"
+      ]
+    }
+  },
+  "presentations": {
+    "T": {
+      "witnesses": [
+        "e1",
+        "e2"
+      ],
+      "rule": [
+        "shared",
+        "verbal"
+      ],
+      "claims": [
+        "c",
+        "d"
+      ]
+    },
+    "Tp": {
+      "witnesses": [
+        "e1",
+        "e3"
+      ],
+      "rule": [
+        "shared",
+        "embodied"
+      ],
+      "claims": [
+        "c",
+        "d"
+      ]
+    }
+  }
+}

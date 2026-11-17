@@ -1,0 +1,58 @@
+{
+  "role": "positive",
+  "mechanism": "Cover reading: every E-distinct pair is separated by some role, the enacted role uniquely separates (1,2) and the embodied role uniquely separates (0,1).",
+  "reading": "cover",
+  "n": 3,
+  "E": [
+    0,
+    1,
+    2
+  ],
+  "L": {
+    "enacted": [
+      0,
+      0,
+      1
+    ],
+    "embodied": [
+      0,
+      1,
+      1
+    ],
+    "extended": [
+      0,
+      0,
+      0
+    ],
+    "embedded": [
+      0,
+      0,
+      0
+    ]
+  },
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "role_observations"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "role_observations"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

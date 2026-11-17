@@ -1,0 +1,72 @@
+{
+  "role": "negative",
+  "mechanism": "every input accepted via the embedded role is also accepted via the extended role, so dropping embedded preserves the predicate",
+  "expected_failure": "role_dropped_predicate_preserved",
+  "inputs": {
+    "t1": [
+      "enacted"
+    ],
+    "t2": [
+      "embodied"
+    ],
+    "t3": [
+      "extended"
+    ],
+    "t4": [
+      "extended",
+      "embedded"
+    ],
+    "t5": [
+      "enacted",
+      "embodied"
+    ],
+    "t6": [
+      "extended",
+      "embedded"
+    ],
+    "t7": [
+      "embodied"
+    ],
+    "t8": [
+      "enacted"
+    ],
+    "t9": [
+      "embedded",
+      "extended"
+    ]
+  },
+  "ledger": {
+    "claim": "adapter accepts theorem t4",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

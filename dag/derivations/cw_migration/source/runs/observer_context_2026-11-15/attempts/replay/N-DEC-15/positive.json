@@ -1,0 +1,31 @@
+{
+  "role": "positive",
+  "mechanism": "Full persistence keeps every step, correction, blocked attempt and reclassification, so replay equals the log and every checkpoint is a prefix.",
+  "steps": 50,
+  "persist": "full",
+  "probe": {
+    "assertion": "A",
+    "required": [
+      "replay_log"
+    ],
+    "views": [
+      {
+        "evidence": [],
+        "salience": 2,
+        "verdict": false
+      },
+      {
+        "evidence": [],
+        "salience": 9,
+        "verdict": false
+      },
+      {
+        "evidence": [
+          "replay_log"
+        ],
+        "salience": 2,
+        "verdict": true
+      }
+    ]
+  }
+}

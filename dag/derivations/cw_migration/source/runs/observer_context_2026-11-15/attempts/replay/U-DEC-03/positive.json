@@ -1,0 +1,45 @@
+{
+  "role": "positive",
+  "mechanism": "same admitted premises, only the salience order is permuted; rank-weighted verdict flips",
+  "premises": {
+    "a": {
+      "pol": 1,
+      "true": true
+    },
+    "b": {
+      "pol": -1,
+      "true": true
+    },
+    "c": {
+      "pol": -1,
+      "true": true
+    }
+  },
+  "weights": [
+    4,
+    2,
+    1
+  ],
+  "admitted_before": [
+    "a",
+    "b",
+    "c"
+  ],
+  "admitted_after": [
+    "a",
+    "b",
+    "c"
+  ],
+  "salience_before": [
+    "a",
+    "b",
+    "c"
+  ],
+  "salience_after": [
+    "b",
+    "c",
+    "a"
+  ],
+  "claimed_verdict_before": "accept",
+  "claimed_verdict_after": "reject"
+}

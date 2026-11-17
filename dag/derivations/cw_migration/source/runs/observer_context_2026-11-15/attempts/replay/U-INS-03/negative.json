@@ -1,0 +1,30 @@
+{
+  "role": "negative",
+  "mechanism": "suppression is display-only, so the dissent stays in the shared record",
+  "record": [
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5"
+  ],
+  "dissent_voice": "v5",
+  "dissent_truth": "true",
+  "suppression_scope": "display_only",
+  "scenarios": [
+    {
+      "name": "deliberate",
+      "decision": {
+        "true": true,
+        "false": false
+      }
+    },
+    {
+      "name": "indifferent",
+      "decision": {
+        "true": true,
+        "false": true
+      }
+    }
+  ]
+}
