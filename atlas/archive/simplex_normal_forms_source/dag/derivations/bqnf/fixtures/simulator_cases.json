@@ -1,0 +1,59 @@
+{
+  "schema": "simplex.bqnf.simulator_cases.v1",
+  "authority_effect": "None",
+  "scope": "One sales relation grouped by region, attributes region and amount, aggregate SUM(amount), no predicate. Amounts are integers carried as JSON numbers. This is not an exact cochain instance.",
+  "boundary": {
+    "relations": ["sales"],
+    "attributes": ["region", "amount"],
+    "predicates": [],
+    "groups": ["region"],
+    "aggregates": ["SUM(amount)"]
+  },
+  "cases": [
+    {
+      "id": "preserve_outside_relation",
+      "initial_sales": [{"region": "North", "amount": 10}],
+      "events": [
+        {"op": "INSERT", "relation": "other", "new": {"region": "North", "amount": 4}}
+      ]
+    },
+    {
+      "id": "insert_matches_recompute",
+      "initial_sales": [{"region": "North", "amount": 10}],
+      "events": [
+        {"op": "INSERT", "relation": "sales", "new": {"region": "North", "amount": 5}},
+        {"op": "INSERT", "relation": "sales", "new": {"region": "South", "amount": 7}}
+      ]
+    },
+    {
+      "id": "update_matches_recompute",
+      "initial_sales": [{"region": "North", "amount": 10}, {"region": "North", "amount": 3}],
+      "events": [
+        {
+          "op": "UPDATE",
+          "relation": "sales",
+          "old": {"region": "North", "amount": 10},
+          "new": {"region": "North", "amount": 15}
+        }
+      ]
+    },
+    {
+      "id": "missing_before_image_unmatched",
+      "initial_sales": [{"region": "North", "amount": 10}],
+      "events": [
+        {
+          "op": "DELETE",
+          "relation": "sales",
+          "old": {"region": "North", "amount": 99}
+        }
+      ]
+    },
+    {
+      "id": "missing_before_image_absent",
+      "initial_sales": [{"region": "North", "amount": 10}],
+      "events": [
+        {"op": "DELETE", "relation": "sales"}
+      ]
+    }
+  ]
+}

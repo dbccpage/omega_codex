@@ -4634,6 +4634,24 @@
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-3464": {
+      "soundness": "The historical obligation links to DER-11020 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-11020 to OWE-3464.",
+      "boundaries_assumptions": "Discharged by DER-11020. Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-3634": {
+      "soundness": "The historical obligation links to DER-11021 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634.",
+      "boundaries_assumptions": "Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     }
   },
   "ADV2_WDP_NODES": {
@@ -22959,6 +22977,62 @@
       },
       "missing_unit_tests": [
         "Finite checks are attached to DER-10012."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-3464": {
+      "id": "OWE-3464",
+      "code": "INTAKE-3464",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-11020."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-3634": {
+      "id": "OWE-3634",
+      "code": "INTAKE-3634",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-11021."
       ],
       "missing_integration_tests": [
         "Follow the discharge link to the result and its receipts."

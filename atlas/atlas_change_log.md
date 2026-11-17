@@ -1,5 +1,15 @@
 # Atlas change log
 
+## Cognitive warfare M16 to M35
+
+[DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
+
+Added the synthetic trial nodes, one node for each of M17 to M35, and one node for each further registered Lean module of the source tree. Milestones with no Lean receipt and no Rust check under code/rust stay owed. The five core-Rat Lean files, the Rust port of the three replays, and the Institution module stay owed.
+
+## Floor pieces and the L1/L2 joints
+
+An outside audit of the floor and of the four L1/L2 joints was checked against main `18386537`; the [receipt table](../dag/derivations/03_finite_obstruction/floor_and_joints/README.md) records, item by item, which pieces are already settled by checked negatives and which are new. Two nodes are new. [DER-11300](atlas_claim_ledger.md#der-11300) states the carrier translation owed by OWE-37: the least shift sum is twice $\Phi_1$ on the complete graph for antisymmetric tables, the loop and two-way parts bound it from below and no shift moves them, and it differs from $\Phi_1$ on the path $0-1-2$ already on three terms. [DER-11301](atlas_claim_ledger.md#der-11301) reads a curvature deficit as the order of a frame map around a cube corner, with the fold rule as receipt OWE-9300; its theorems use no axioms, and the vertex counts in its turn count are supplied. An adversarial review corrected the wording before submission (two corners of one face give inverse quarter turns, not the same one; the two-way part is a lower bound, not a closed form). A dangling `lean_inventory` row for `WitnessedDifference.OneWayReading` (no file, receipt or node on main) was removed. Nothing was deleted.
+
 ## Normal forms Rust port
 
 Added [DER-10051](atlas_claim_ledger.md#der-10051) through [DER-10055](atlas_claim_ledger.md#der-10055), one node for each module of the crate code/rust/checks/normal_forms: contracts, cochain, domain, composition and IR. The crate ports the simplex-normal-forms Python package at 17a9adf. Its 170 tests replay the Python test cases against outputs pinned from the Python, so each node is `RUST_VERIFIED` with no Lean module, and what is checked is agreement with those outputs, not the contract statements. The nodes take the Lean-core host admission from OWE-01 and sit on band B-GEO next to DER-10050, which derives the cochain node. Each node links by `motivates_bridge` to up to five source obligations whose contracts its module evaluates; none of them is discharged. The contracts are read from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose manifest hashes were checked. The module map, the parts left out and the behaviour differences are in [m13](../dag/derivations/10_snf_retirement/m13_rust_port.md).
@@ -44,6 +54,24 @@ Added the triangle census, the losing-mass prices, the separator packing numeral
 [DER-10545](atlas_claim_ledger.md#der-10545) through [DER-10548](atlas_claim_ledger.md#der-10548), with [OWE-8026](atlas_claim_ledger.md#owe-8026). [Derivation](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
 
 Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
+
+## What disjoint additivity and homogeneity give: the weighted L1 gauges
+
+[DER-11040](atlas_claim_ledger.md#der-11040), beside [TFQ-0357](atlas_claim_ledger.md#tfq-0357). [Derivation](../dag/derivations/09_information/der_11040_disjoint_additive_gauge.md).
+
+Registered `lean4/WitnessedDifference/DisjointAdditiveGauge.lean` (17 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/disjoint_additive_gauge.rs`. A gauge on integer sequences of finite support that is additive on disjoint supports and homogeneous on each axis is a weighted L1, with the weight of an axis equal to the gauge of its unit vector. It is the unweighted L1 only when the unit vectors all have gauge 1; the gauge |x 0| + 2 |x 1| has both properties and is not. TFQ-0357 says the two properties isolate L1 as the one such norm and its Lean file holds no uniqueness statement. TFQ-0357 is not edited; a wording change is proposed in the derivation note.
+
+## Linear pieces of the least L1 repair cost
+
+[DER-11030](atlas_claim_ledger.md#der-11030), with [OWE-9030](atlas_claim_ledger.md#owe-9030). [Derivation](../dag/derivations/09_information/der_11030_repair_pieces.md).
+
+Registered `lean4/WitnessedDifference/RepairPieces.lean` (18 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/repair_pieces.rs`. For every length k the sum of k absolute values is the maximum of 2^k sign pieces and each is needed. On five declared graphs the number of conserved labellings in {-1, 0, 1} with acyclic zero set is 2, 6, 6, 4 and 14. Rust finds the same counts without a cycle list, finds 12, 26, 28, 30 and 24 on five more graphs, and finds the least cost equal to the largest piece on every small load run. The counting rule on every graph, the cycle-disjointness criterion for the balanced residual and the spanning-forest lemma stay open as OWE-9030.
+
+## Two recovered claims discharged: balanced residual against least L1, and the observer census
+
+[DER-11020](atlas_claim_ledger.md#der-11020) discharges [OWE-3464](atlas_claim_ledger.md#owe-3464). [DER-11021](atlas_claim_ledger.md#der-11021) discharges [OWE-3634](atlas_claim_ledger.md#owe-3634). [Derivation 1](../dag/derivations/09_information/der_11020_harmonic_residual_l1.md). [Derivation 2](../dag/derivations/09_information/der_11021_observer_census.md).
+
+Registered `lean4/WitnessedDifference/HarmonicResidualL1.lean` (15 theorems, core only, no imports, axioms within propext and Quot.sound) with the Rust mirror `code/rust/src/spine/information/harmonic_residual_l1.rs`. On the 3-cycle the balanced residual reaches the least L1 cost. On two triangles that share an edge it costs 6|c| against a least cost of 4|c|, and no balanced residual reaches the least cost. The least-squares reading of the balanced residual stays with DER-199 and is not restated. Registered `lean4/WitnessedDifference/ObserverCensus.lean` (9 theorems, core only, closed by decide): the census numbers on carriers of size 2, 3 and 4, and on every listed pair a non-constant common invariant exactly when the join is not total. `code/rust/checks/checks_g07/tests/test_observer_census.rs` recomputes in Rust every field of the two recorded legacy outputs of the observer census, on carriers of size 2 to 4 and on the eight graphs on three labelled nodes, and every field agrees. The statement for every carrier is DER-158. The legacy Python is not carried. No reading of the supplied observers is made.
 
 ## Sequential retention: what a summary must keep when a later report will be read with it
 

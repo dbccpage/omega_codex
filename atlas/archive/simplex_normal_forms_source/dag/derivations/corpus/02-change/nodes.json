@@ -1,0 +1,411 @@
+{
+  "slice": "02-change",
+  "nodes": [
+    {
+      "id": "obl.gbqnf.stokes_nilpotence_identity",
+      "statement": "The contract declares obligation gbqnf.stokes_nilpotence_identity with status upstream_theorem and section lean4/Derivation/BoundaryCancellation.lean.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.coda.gbqnf as declared. upstream_theorem is the contract label for this obligation, not an elaborated proof in this repository.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "upstream_theorem",
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "normal_forms/nf.coda.gbqnf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.coda.gbqnf.yaml",
+          "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725"
+        }
+      ],
+      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is 19L57G1. That ref is not an edge. Contract verification_status executable does not close this row.",
+      "contract": {
+        "id": "nf.coda.gbqnf",
+        "path": "normal_forms/nf.coda.gbqnf.yaml",
+        "obligation_id": "gbqnf.stokes_nilpotence_identity",
+        "section": "lean4/Derivation/BoundaryCancellation.lean",
+        "declared_status": "upstream_theorem",
+        "theory_status": "established",
+        "contract_status": "draft",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "obl.gbqnf.coboundary_repair_soundness",
+      "statement": "The contract declares obligation gbqnf.coboundary_repair_soundness with status upstream_theorem. An exact defect (omega = d0 alpha) preserves target state invariants under incremental repair.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.coda.gbqnf as declared. The second sentence is the contract statement, whitespace collapsed. It is not a checked repair theorem in this repository.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "upstream_theorem",
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "normal_forms/nf.coda.gbqnf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.coda.gbqnf.yaml",
+          "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725"
+        }
+      ],
+      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract gives no section. The contract ref is coda_all_universe/mssn_sn_tower/lean/normal_forms_core.lean. That ref is not an edge. Contract verification_status executable does not close this row.",
+      "contract": {
+        "id": "nf.coda.gbqnf",
+        "path": "normal_forms/nf.coda.gbqnf.yaml",
+        "obligation_id": "gbqnf.coboundary_repair_soundness",
+        "section": null,
+        "declared_status": "upstream_theorem",
+        "theory_status": "established",
+        "contract_status": "draft",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "obl.mssn.bqnf.nilpotence",
+      "statement": "The contract declares obligation mssn.bqnf.nilpotence with status theorem_shaped and section 13.3 (the explicitly declared triangle face).",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.mssn.bqnf as declared. The pinned carrier in the contract is 4 vertices, 5 edges, and 1 face. This row does not adopt a nilpotence proof.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "normal_forms/nf.mssn.bqnf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
+        }
+      ],
+      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md. That ref is not an edge. The invariant writes d1 . d0 == 0 and a validation criterion writes d1 . d2 == 0. This row does not choose between those readings. Contract verification_status executable does not close this row.",
+      "contract": {
+        "id": "nf.mssn.bqnf",
+        "path": "normal_forms/nf.mssn.bqnf.yaml",
+        "obligation_id": "mssn.bqnf.nilpotence",
+        "section": "13.3 (the explicitly declared triangle face)",
+        "declared_status": "theorem_shaped",
+        "theory_status": "proposed",
+        "contract_status": "draft",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "obl.mssn.bqnf.exactness_solvability",
+      "statement": "The contract declares obligation mssn.bqnf.exactness_solvability with status theorem_shaped and section 13 (finite examples; general exact-solver obligations remain separate).",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.mssn.bqnf as declared. The section text keeps general exact-solver obligations separate from the finite examples. This row does not solve exactness.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "normal_forms/nf.mssn.bqnf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
+        }
+      ],
+      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md. That ref is not an edge. Contract verification_status executable does not close this row.",
+      "contract": {
+        "id": "nf.mssn.bqnf",
+        "path": "normal_forms/nf.mssn.bqnf.yaml",
+        "obligation_id": "mssn.bqnf.exactness_solvability",
+        "section": "13 (finite examples; general exact-solver obligations remain separate)",
+        "declared_status": "theorem_shaped",
+        "theory_status": "proposed",
+        "contract_status": "draft",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "obl.mssn.bqnf.receipt_unverified_firewall",
+      "statement": "The contract declares obligation mssn.bqnf.receipt_unverified_firewall with status theorem_shaped and section Source and wire boundaries.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.mssn.bqnf as declared. This row tracks the declared firewall obligation. It does not certify a receipt.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "theorem_shaped",
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "normal_forms/nf.mssn.bqnf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
+        }
+      ],
+      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is ow/omega_engine_pfp_v0.2/grammar/README.md. That ref is not an edge. Contract verification_status executable does not close this row.",
+      "contract": {
+        "id": "nf.mssn.bqnf",
+        "path": "normal_forms/nf.mssn.bqnf.yaml",
+        "obligation_id": "mssn.bqnf.receipt_unverified_firewall",
+        "section": "Source and wire boundaries",
+        "declared_status": "theorem_shaped",
+        "theory_status": "proposed",
+        "contract_status": "draft",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "src.change.wiki_nonclaim_wording",
+      "statement": "Wiki pages label an embedded block as the canonical YAML, but five sentences differ from the contract files. nf.change.bqnf says does not prove transport of compiled shapes and does not guarantee global multi-master replica consistency; the wiki says does not support transport and does not ensure under declared assumptions global multi-master replica consistency. nf.coda.gbqnf, nf.mssn.bqnf, and nf.evidence.cdc say does not guarantee where the wiki says does not ensure under declared assumptions. nf.change.bqnf_fermion_sign says exactness are proved; the wiki says exactness are supported. The embedded copies of nf.change.rational_quotient and nf.change.sign_switching match the contract files.",
+      "assumptions": [
+        "the compared sentences are the non_claims or withdrawal lines in the pinned contract files and in the wiki canonical YAML blocks"
+      ],
+      "scope": "Those sentences only. Not a proof dependency and not a discharge of any obligation.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "normal_forms/nf.change.bqnf.yaml",
+        "wiki/nf.change.bqnf.md",
+        "normal_forms/nf.coda.gbqnf.yaml",
+        "wiki/nf.coda.gbqnf.md",
+        "normal_forms/nf.mssn.bqnf.yaml",
+        "wiki/nf.mssn.bqnf.md",
+        "normal_forms/nf.evidence.cdc.yaml",
+        "wiki/nf.evidence.cdc.md",
+        "normal_forms/nf.change.bqnf_fermion_sign.yaml",
+        "wiki/nf.change.bqnf_fermion_sign.md",
+        "normal_forms/nf.change.rational_quotient.yaml",
+        "wiki/nf.change.rational_quotient.md",
+        "normal_forms/nf.change.sign_switching.yaml",
+        "wiki/nf.change.sign_switching.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.change.bqnf.yaml",
+          "sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.change.bqnf.md",
+          "sha256": "d89510ffeccfc99fa72a8d6cf45fb2f290ff974fde45192e30c7daaf886b4f83"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.coda.gbqnf.yaml",
+          "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.coda.gbqnf.md",
+          "sha256": "be863c741e039e1182d013f3059b042ff21328e3db7162b17274996986c2bbc5"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.mssn.bqnf.md",
+          "sha256": "1152af953aafedbebab551fc4228689ac98c66afd71315246c30a78e7a76c682"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.evidence.cdc.yaml",
+          "sha256": "908a93af16ff63b8027c52b6e169fc6b358939371f758768ed6c915a5c6b2bb7"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.evidence.cdc.md",
+          "sha256": "cbf73bf1b59f6798bc9b226e07bf71014fa40bdbb447231ad993ea4070aaa727"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.change.bqnf_fermion_sign.yaml",
+          "sha256": "7b02e391414833790bf544f5e111fea1a6b42198e7d3c66e4094f255e8d6d848"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.change.bqnf_fermion_sign.md",
+          "sha256": "564ad963403b50aca46153cf4df548109f47f3dfedebd3e3042aafbf4189614f"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.change.rational_quotient.yaml",
+          "sha256": "d6d86273e2156bd4db38e1f3b6a7e0e8125bf7df71c17096106228f5fe668191"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.change.rational_quotient.md",
+          "sha256": "e30fd7e092bf15b27cbd0f4bb22b7415560acb81bcbf0bd19135fae114e93ce7"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.change.sign_switching.yaml",
+          "sha256": "669306a959b8c0351e24998f515093fb53a715be7b011ee461e6c76961de969a"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.change.sign_switching.md",
+          "sha256": "fcb394d68455f3c51ca704cb392eea59adaa4192dcb910407ba62bfcef8aeafd"
+        }
+      ],
+      "notes": "Provenance only. This row is not an obligation. Mapped slice claims do not discharge the open obligations. A declared chain is not a depends_on edge. The word proved in the fermion-sign withdrawal is the contract wording under comparison. It is not an atlas status.",
+      "contract": null
+    },
+    {
+      "id": "src.change.bqnf_example_complexity",
+      "statement": "The worked example on wiki/nf.change.bqnf.md writes omega = d0(alpha) in Q1 = C1/im(d0) and calls the output an O(1) incremental cache repair with no table scan. The contract says the defect is exact when omega = d0 alpha, equivalently when its class in Q1 = C1 / im(d0) is zero, and it states neither an O(1) bound nor a scan-free repair. Atlas paper 03 says the cited simulator tests are not a general stream-complexity bound.",
+      "assumptions": [
+        "the worked-example table is the text on wiki/nf.change.bqnf.md",
+        "the exactness sentence is definition.formal_statement in normal_forms/nf.change.bqnf.yaml",
+        "atlas paper 03 says the cited simulator tests are not a general stream-complexity bound"
+      ],
+      "scope": "The worked-example table only. The contract definition is not changed by that table.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "wiki/nf.change.bqnf.md",
+        "normal_forms/nf.change.bqnf.yaml",
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.change.bqnf.md",
+          "sha256": "d89510ffeccfc99fa72a8d6cf45fb2f290ff974fde45192e30c7daaf886b4f83"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.change.bqnf.yaml",
+          "sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "atlas/archive/03-change-boundary-quotient-and-evidence.md",
+          "sha256": "57016b8af4daacd7f95b5949f36df5d1923b5f4512d27d1de07da99ef5effb0a"
+        }
+      ],
+      "notes": "Not a proof dependency. This row is not an obligation. Mapped slice claims do not discharge the open obligations. A declared chain is not a depends_on edge.",
+      "contract": null
+    },
+    {
+      "id": "src.change.mssn_treatise_subject",
+      "statement": "The deep-dive on wiki/nf.mssn.bqnf.md describes CDC incremental view maintenance, a Quarantine route, SQL Server and PostgreSQL certificate tables, evidential grade NATIVE IMPLEMENTED, and tests test_bqnf_cdc_property.py and test_chase_algebra_and_bqnf_streaming.py. The contract nf.mssn.bqnf is a pinned K0 cycle-repair form with 4 vertices, 5 edges, and 1 face, theory_status proposed, contract_status draft, and verification_status executable. Its terminal routes do not include Quarantine. Those test paths are not in this repository. Atlas paper 03 records the homology contract, not the treatise.",
+      "assumptions": [
+        "the deep-dive and the contract identity, definition, and terminal_routes are the pinned texts",
+        "a repository search finds those test paths only in the wiki pages"
+      ],
+      "scope": "The deep-dive treatise on wiki/nf.mssn.bqnf.md. The page metadata and the embedded YAML otherwise follow the homology contract, apart from the non-claim wording recorded separately.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "wiki/nf.mssn.bqnf.md",
+        "normal_forms/nf.mssn.bqnf.yaml",
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.mssn.bqnf.md",
+          "sha256": "1152af953aafedbebab551fc4228689ac98c66afd71315246c30a78e7a76c682"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "atlas/archive/03-change-boundary-quotient-and-evidence.md",
+          "sha256": "57016b8af4daacd7f95b5949f36df5d1923b5f4512d27d1de07da99ef5effb0a"
+        }
+      ],
+      "notes": "Not a proof dependency. This row is not an obligation. Mapped slice claims do not discharge the open obligations. A declared chain is not a depends_on edge. verification_status executable does not close the MSSN obligations.",
+      "contract": null
+    },
+    {
+      "id": "src.change.cdc_treatise_subject",
+      "statement": "The deep-dive on wiki/nf.evidence.cdc.md names the form CDC-NF, sets data posture In Motion, marks evidential grade NATIVE IMPLEMENTED, and describes LSN monotonicity, tombstones, compaction, and routes Reject and Repair. The contract nf.evidence.cdc is CDCEF, data_posture at_rest, verification_status absent, with an empty proof_obligations list and routes EvidenceComplete, EvidenceMissing, and Refuse. The same page metadata table matches the contract on posture and routes. The cited test file is not in this repository. Atlas paper 03 records the evidence form, not stream compaction.",
+      "assumptions": [
+        "the deep-dive and the contract identity, data_posture, and terminal_routes are the pinned texts",
+        "a repository search finds the cited test path only in the wiki pages"
+      ],
+      "scope": "The deep-dive treatise on wiki/nf.evidence.cdc.md. No obligation node is invented from it. proof_obligations is empty.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "sources": [
+        "wiki/nf.evidence.cdc.md",
+        "normal_forms/nf.evidence.cdc.yaml",
+        "atlas/archive/03-change-boundary-quotient-and-evidence.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.evidence.cdc.md",
+          "sha256": "cbf73bf1b59f6798bc9b226e07bf71014fa40bdbb447231ad993ea4070aaa727"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.evidence.cdc.yaml",
+          "sha256": "908a93af16ff63b8027c52b6e169fc6b358939371f758768ed6c915a5c6b2bb7"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "atlas/archive/03-change-boundary-quotient-and-evidence.md",
+          "sha256": "57016b8af4daacd7f95b5949f36df5d1923b5f4512d27d1de07da99ef5effb0a"
+        }
+      ],
+      "notes": "Not a proof dependency. This row is not an obligation. Mapped slice claims do not discharge the open obligations. A declared chain is not a depends_on edge. An empty obligation list stays empty.",
+      "contract": null
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "slice": "09-docs",
+  "nodes": [
+    {
+      "id": "src.docs.catalog_counts",
+      "statement": "docs/PROJECT_STATUS.md, dated 2026-11-02, records that all 112 contracts pass the catalog structural checks. Reading their identity metadata, it lists status as 24 active, 87 draft, 1 deprecated; verification_status as 35 executable, 75 absent, 2 missing; and theory_status as 48 established, 42 proposed, 11 experimental, 9 admitted, 2 missing. It says these counts describe declarations, not independent audits of every verifier. It says the index separately lists 25 active and 87 draft entries plus a deprecated ACNF entry, that ACNF occurs in both draft and deprecated lists, and that index membership and per-contract status are different fields and have not been silently aligned.",
+      "assumptions": [
+        "The counts are the declarations printed in docs/PROJECT_STATUS.md on 2026-11-02."
+      ],
+      "scope": "Declared identity metadata for the 112 contracts, plus the index membership note in that file. Not an audit that every executable label has a passing test.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/PROJECT_STATUS.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/PROJECT_STATUS.md",
+          "sha256": "aabb06480444af1d42e5d3a1b666875037c41de3df3e9bc5b7895956bcc66103"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.wiki_diagrams_not_receipts",
+      "statement": "docs/PROJECT_STATUS.md says wiki diagrams and generic phrases such as Certified Output describe intended contract behavior and are not receipts for a successful execution. It says a contract marked verification_status absent supplies no executable verification by that declaration. It says proposed and admitted physics contracts and research-forum scenarios remain subject to their stated assumptions. It says regex claim-word checks do not establish mathematical correctness, originality, or the absence of plagiarism. It says certification does not confer authority.",
+      "assumptions": [
+        "The sentences are the reading rule in the 2026-11-02 project status note."
+      ],
+      "scope": "How to read the wiki and catalog declarations. Not a claim that any diagram was executed.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/PROJECT_STATUS.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/PROJECT_STATUS.md",
+          "sha256": "aabb06480444af1d42e5d3a1b666875037c41de3df3e9bc5b7895956bcc66103"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.correctness_scope",
+      "statement": "docs/CORRECTNESS_SCOPE.md says POST /api/bqnf/simulate models one declared sales relation, grouped by region, with finite numeric amount values, SUM, MIN, and MAX of amount, and an optional status equals value predicate. Unsupported boundary shapes return HTTP 400. It says applied repair region_deltas replay grouped totals and counts and are not an extremum or quantile reconstruction certificate. Quantile membership uses exact half-open comparisons on stored float bounds, lower_bound <= amount < upper_bound, with no tolerance-based assignment. An amount and width combination without a representable nondegenerate base interval is refused. It names tests/test_streaming_correctness.py and tests/test_quantile_boundaries.py. For Python and SQLite lowering it says numeric 1 and text 1 remain distinct, while numeric 1, 1.0, and True compare equally. Arbitrary Python objects, custom SQLite adapters and collations, and non-finite values are outside this equivalence evidence. Emitted row triggers do not enforce batch cardinality or policy authorization. It names tests/test_lowering_scalar_semantics.py and says passing these tests is scoped executable evidence, not a general compiler correctness proof.",
+      "assumptions": [
+        "The bounds are the ones written in docs/CORRECTNESS_SCOPE.md."
+      ],
+      "scope": "The sales-stream simulator and the Python versus SQLite scalar lowering checks named in that file. Not a general compiler proof and not an extremum certificate.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/CORRECTNESS_SCOPE.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/CORRECTNESS_SCOPE.md",
+          "sha256": "89132fd9cfe791eda75ca03ca2b17fcfa651bd5a34cff0e1b064486f3a979fef"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.deploy_https_2026_11_02",
+      "statement": "The receipt docs/verification/2026-11-02-public-live-http.json records checked_at_utc 2026-11-02T22:54:43.678713+00:00, base_url https://smplxnf.anomalon.com, workers 2, repeats 2, tls_certificate_validation enabled, and passed true. Its scope line says HTTP and semantic smoke only; deployment commit and browser UX require separate verification. All 15 checks have HTTP status 200 and passed true. Elapsed times in that receipt run from 113.68 ms to 452.34 ms. docs/PROJECT_STATUS.md, dated 2026-11-02, calls the canonical-domain result HTTPS and API verified and says full browser acceptance remains incomplete. The same file says the health response fixed version 0.1.0 does not identify a deployed Git commit. docs/verification/2026-11-02-deployment.md says the fixed health identifier smplxnf-studio and version 0.1.0 alone do not identify a deployed Git commit, names deployed commit f9c289cc33f91c2b653f65e6267fde0073c3cd6f from the service logs rather than from the health body, and says the canonical-domain durations from 113.68 to 452.34 ms do not establish sustained capacity, cold-start behavior, or a sub-200 ms SLA.",
+      "assumptions": [
+        "The pass count is the saved receipt.",
+        "Commit identity is taken from the deployment note, not from health version 0.1.0."
+      ],
+      "scope": "One bounded HTTPS and API smoke of https://smplxnf.anomalon.com on 2026-11-02. Not browser acceptance, not a commit id inside the health version, and not an SLA.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/verification/2026-11-02-public-live-http.json",
+        "docs/PROJECT_STATUS.md",
+        "docs/verification/2026-11-02-deployment.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-02-public-live-http.json",
+          "sha256": "cc2f76b4390dcf869909828e4a9b19639227d7926023de9d0ac869aa827a5a17"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/PROJECT_STATUS.md",
+          "sha256": "aabb06480444af1d42e5d3a1b666875037c41de3df3e9bc5b7895956bcc66103"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-02-deployment.md",
+          "sha256": "0b48287e6716acc5557d761f886e827149d97039acac21663a8b626015b94000"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.historical_domain_mismatch",
+      "statement": "The receipt docs/verification/2026-11-02-domain-service-mismatch.json records checked_at_utc 2026-11-02T22:25:34.3109598Z, base_url https://smplxnf.anomalon.com, tls_validation that default HTTPS certificate validation succeeded, dns_resolver 1.1.1.1, cname_target smplxnf-live.onrender.com, health_status 200, health service smplcache-live, api_version 1.0.0, app_commit 810fc7cf0d99, engine_commit 810fc7cf0d99, html title SmplCache Live — Certified SQL Cache Maintenance Demo, expected_service smplxnf-studio, passed false, and the reason that the custom domain serves SmplCache Live instead of Simplex-NF Studio with no Studio API POSTs attempted. docs/PROJECT_STATUS.md calls this the historical custom-domain check at 2026-11-02 22:25 UTC, says it was the wrong application at that time and was subsequently corrected, and says the earlier mismatch is retained as history.",
+      "assumptions": [
+        "The health body is the one saved in the mismatch receipt.",
+        "The status note keeps that result as history."
+      ],
+      "scope": "The 2026-11-02 22:25 UTC custom-domain health result. Not a later claim that the domain still served SmplCache.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/verification/2026-11-02-domain-service-mismatch.json",
+        "docs/PROJECT_STATUS.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-02-domain-service-mismatch.json",
+          "sha256": "ee1f20f7419bcbbc62f3f39ca7186252d4317f8af6f3be3c67296c763b8c434b"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/PROJECT_STATUS.md",
+          "sha256": "aabb06480444af1d42e5d3a1b666875037c41de3df3e9bc5b7895956bcc66103"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.ci_hosted_checks",
+      "statement": "docs/PROJECT_STATUS.md, dated 2026-11-02, records hosted checks on merged da498e5 as GitHub Actions run 41529136846, Windows and Linux by Python 3.10 and 3.14 plus an isolated distribution job, status Passed. It records 232 tests passed on Python 3.12 and 3.14 during premerge verification. It records that all five hosted CI jobs in run 41537312875 passed at head d2e331a and that the merge tree matched that head, with PR #21 merged at f9c289c. docs/verification/2026-11-02-deployment.md records the tested PR head as d2e331aea62c1c2eff3686ab03681c49e8107515 and says all five jobs passed in run 41537312875.",
+      "assumptions": [
+        "The run ids and pass words are the ones printed in those two notes."
+      ],
+      "scope": "Hosted CI results as recorded on 2026-11-02. The jobs were not rerun for this record.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/PROJECT_STATUS.md",
+        "docs/verification/2026-11-02-deployment.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/PROJECT_STATUS.md",
+          "sha256": "aabb06480444af1d42e5d3a1b666875037c41de3df3e9bc5b7895956bcc66103"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-02-deployment.md",
+          "sha256": "0b48287e6716acc5557d761f886e827149d97039acac21663a8b626015b94000"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.plans_are_plans",
+      "statement": "docs/plans/plan_of_plans.md titles itself a historical completion record. It says the four-plan implementation was completed at dffdb87 and that the 44-test receipt belongs to that milestone. It says all 11 pull requests, PR #5 through PR #15, are committed, verified (Ran 44 tests in 31.448s — OK), merged, and synced to origin/main. On 2026-11-02, plan_01_wdp_obnf_micro_kernel.md says current status implemented and merged in PR #12 (db4150f); plan_02_subsumption_lattice.md says implemented and merged in PR #13 (d0e834c); plan_03_operadic_wiring_compiler.md says implemented and merged in PR #14 (ce90d22); plan_04_multi_target_lowering.md says implemented and merged in PR #15 (dffdb87). Each says the approval gates below are retained as the original planning record, not pending authorization.",
+      "assumptions": [
+        "Each file's own status line is the status recorded here."
+      ],
+      "scope": "Five plan documents. Their merge notes are historical records, not theorems.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/plans/plan_of_plans.md",
+        "docs/plans/plan_01_wdp_obnf_micro_kernel.md",
+        "docs/plans/plan_02_subsumption_lattice.md",
+        "docs/plans/plan_03_operadic_wiring_compiler.md",
+        "docs/plans/plan_04_multi_target_lowering.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/plans/plan_of_plans.md",
+          "sha256": "318cf5f543eb97f5a11c0200063b71eaad3ab499f446a5a57e5b63f2d68c24a1"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/plans/plan_01_wdp_obnf_micro_kernel.md",
+          "sha256": "8221cb194d5a165b07318c6a166dc1c785fba27faaadce006bc42b36cd074dc2"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/plans/plan_02_subsumption_lattice.md",
+          "sha256": "9f198abc18a1e7969e347f4d6df9dfde67b06ff82148b686c4cfab2de2c1084e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/plans/plan_03_operadic_wiring_compiler.md",
+          "sha256": "ce58fee304ccdc031194cee06911bf1c12c4374051323a2702f89f6ce08cd227"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/plans/plan_04_multi_target_lowering.md",
+          "sha256": "1abe41316357cf8bc6d48deb5f17f01b00dabe994f87857d6d0b80e94a6979f7"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.research_forum_scope",
+      "statement": "docs/research_forum/README.md classifies the set as a Research Forum Master Index and Executive Briefing, sets AuthorityEffect to None and certified_implies_authorized to false, and says every certificate confirms conformance to declared rules and confers no external executive authority. It labels 01 an Executive Whitepaper, 02 a Competitive Systems Dossier, 03 the Five Commercial Upgrades specification, 04 Cross-Program Theoretical Foundations, and 05 proceedings. The index says 04 integrates formal proofs for Theorems 1 through 12. That sentence is the index description of the paper. 01_executive_whitepaper.md classifies itself as Commercial Strategy and Executive Technical Whitepaper, with AuthorityEffect None, and says it does not assert operational authority. 02_competitive_analysis.md classifies itself as a Research Forum Technical Deliverable. 03_commercial_upgrades.md sets Status to Canonical Enterprise Specification and AuthorityEffect to None. 04_cross_program_foundations.md states its own mathematical posture as exact finite simplicial cochains, rational arithmetic, and machine-checked normal-form contracts. 05_research_forum_proceedings.md, forum date October 2026, says it does not claim that forum deliberations constitute formal mathematical proofs or binding executive authorization, and sets AuthorityEffect to None.",
+      "assumptions": [
+        "Self-classification is taken from each paper's header and from the forum index."
+      ],
+      "scope": "What the forum documents call themselves. The index sentence about Theorems 1 through 12 is not a Lean dependency of this node. Proceedings say deliberations are not formal mathematical proofs.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/research_forum/README.md",
+        "docs/research_forum/01_executive_whitepaper.md",
+        "docs/research_forum/02_competitive_analysis.md",
+        "docs/research_forum/03_commercial_upgrades.md",
+        "docs/research_forum/04_cross_program_foundations.md",
+        "docs/research_forum/05_research_forum_proceedings.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/research_forum/README.md",
+          "sha256": "7532f02a8e28ce59a9235022c88b94dc7521a96631010d92879aceaf22f9fc4e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/research_forum/01_executive_whitepaper.md",
+          "sha256": "9bf11f4de7d40d4629a394d13106efc9e6f19ebbca454a0bad67aafdafa1eaaa"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/research_forum/02_competitive_analysis.md",
+          "sha256": "dd38b4ffefa1516c7bd0a20dcb1d5c6eb49b4832b4ef60e4d6ad85db583e4b18"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/research_forum/03_commercial_upgrades.md",
+          "sha256": "660f84b7a47a469100a375fb4f6b616c73301780645d149f2f4d273b0ae2401a"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/research_forum/04_cross_program_foundations.md",
+          "sha256": "2e1d474a40dc3f94fe5b87111faf442a30bb03969f74d047b19c426eec9d30cf"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/research_forum/05_research_forum_proceedings.md",
+          "sha256": "fec5c5d920ffc452d228eb41df4471cda4a49f55de0f9e56dcfcb729a50cfa92"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.browser_verification_records",
+      "statement": "docs/verification/2026-11-03-live-browser.md records live headless checks against https://smplxnf.anomalon.com at 00:50:31–00:50:39 UTC on 2026-11-03, using Playwright 1.58.0 and headless Chromium 145.0.7632.6. It says functional checks passed and full UI acceptance remains open because of three layout findings. It says the final report passed 14 of 19 checks and that all five narrow-layout checks failed. docs/verification/2026-11-03-headless-browser-final/report.json records started_at_utc 2026-11-03T00:50:31.746Z, completed_at_utc 2026-11-03T00:50:39.022Z, origin https://smplxnf.anomalon.com, checkout_commit 300f6d03fba0dd08a5746186c2291066bbab025b, identity_scope that rendered HTML, JS, and CSS comparison does not expose the backend deployment SHA, browser_version 145.0.7632.6, health service smplxnf-studio, health version 0.1.0, and passed false. Its five failing checks are 390px layout relational, bqnf, compiler, and quickstart, each with error Page width 446px exceeds 390px viewport, and 390px layout ai with error Page width 514px exceeds 390px viewport. docs/verification/2026-11-03-headless-browser-final/layout-details.json, checked_at_utc 2026-11-03T00:51:33.035Z, records passed false for the check Compiler fixture JSON remains accessible without clipping at a 1280 by 900 viewport. The live-browser note says the first and second runs are retained, that their extra functional failures came from the harness rather than application defects, and that mobile overflow reproduced in all three runs. docs/verification/2026-11-03-layout-fixes.md says the local record does not replace those historical failures with a production success claim. It says the final local receipt passed 29 of 29 checks against http://127.0.0.1:8765 and completed at 00:59:44 UTC. docs/verification/2026-11-03-layout-local-final/report.json has completed_at_utc 2026-11-03T00:59:44.335Z, checkout_commit 300f6d03fba0dd08a5746186c2291066bbab025b, and passed true, with 29 checks and 0 failures. The note says that checkout_commit identifies the base commit, that the edited working-tree frontend was also checked against served asset hashes, and that hosted CI and live verification must run before the change is considered deployed. It says the first local receipt passed 28 of 29, with only the 320px relational selector still overflowing. docs/verification/2026-11-03-layout-local/report.json has completed_at_utc 2026-11-03T00:58:26.246Z and passed false. Its failing check is 320px layout: relational, with error Page width 388px exceeds 320px viewport.",
+      "assumptions": [
+        "Pass and fail counts are the saved 2026-11-03 reports and the markdown that summarizes them.",
+        "A local 29 of 29 result is not a production acceptance claim."
+      ],
+      "scope": "Recorded headless browser results on 2026-11-03. The live run left UI acceptance open. The local final run is a predeployment regression on loopback, not a new live acceptance.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/verification/2026-11-03-live-browser.md",
+        "docs/verification/2026-11-03-layout-fixes.md",
+        "docs/verification/2026-11-03-headless-browser-final/report.json",
+        "docs/verification/2026-11-03-headless-browser-final/layout-details.json",
+        "docs/verification/2026-11-03-layout-local-final/report.json",
+        "docs/verification/2026-11-03-layout-local/report.json"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-03-live-browser.md",
+          "sha256": "e9d3e2578e9e00bbc9b901651286a1da91a43c2f44660db5ea1eaaf7415be4ce"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-03-layout-fixes.md",
+          "sha256": "5065997ba7e682547fb538d648a08cd3233555ff9cbc7a7a180d13e805936f23"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-03-headless-browser-final/report.json",
+          "sha256": "9db8deef7fd32cd6b03c6e01d7c63256a38e78a65d2f9bedf7c1dc5dda260ef5"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-03-headless-browser-final/layout-details.json",
+          "sha256": "4f3c3f9ae8aa99a2bf2de6702c8022b4c6735bcc3f5d3074c0d57b7a0580a41e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-03-layout-local-final/report.json",
+          "sha256": "3b88be89ebebdcc483cb81996c595ff91217d1135fe55014d9e9d3959c1a6e5f"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/verification/2026-11-03-layout-local/report.json",
+          "sha256": "fd831dec4a5a505a000939fd50f2f4b9208f16d098b1e1790d4938402b6c3395"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.distribution_bounds",
+      "statement": "docs/DISTRIBUTION.md says the installed smoke check validates all 112 contracts, loads JSON fixtures, installs the SQL schema, serves the HTML, JS, and CSS assets, and exercises the four API workbenches. It says .github/workflows/ci.yml runs the suite and catalog on Linux and Windows with Python 3.10 and 3.14, and runs the isolated distribution check on Linux. It says the workflow has read-only repository permissions and contains no deployment or publication step. It says build checks establish installation behavior and do not establish live service availability or general mathematical correctness. It says the original NF-IR plan documents record historical design intentions and that current implementation boundaries are documented in CORRECTNESS_SCOPE.md.",
+      "assumptions": [
+        "The bounds are the ones written in docs/DISTRIBUTION.md."
+      ],
+      "scope": "What the distribution note claims for the smoke check and for CI. Not a live availability result and not a mathematical correctness result.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/DISTRIBUTION.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/DISTRIBUTION.md",
+          "sha256": "fa96fbbd73c947d88439102f32df415d26545ee2ba36e2813941a9b44a75ac5f"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    },
+    {
+      "id": "src.docs.mvp_design_targets",
+      "statement": "docs/MVP_SELECTION.md, document version 1.0.0, selects Option E, Simplex-NF Studio, as the minimum viable product, with the interactive relational normalizer as the flagship and three further workbenches for streaming BQNF, the NF-IR compiler explorer, and the AI loss-ledger gateway. Its status reconciliation dated 2026-11-02 says the specification includes original design targets, not measured guarantees, that HTTPS and API smoke checks passed, and that full live browser acceptance remains incomplete. It says availability, latency, and broad compiler claims remain design targets where they exceed the current evidence. Section 7.3 says the original MVP handoff reported 136 pytest items and 89 unittest methods, that 232 tests passed in premerge verification, that PR #21 passed all five hosted CI jobs and was deployed at merge commit f9c289c, and that separate HTTPS and API smoke checks passed on both public origins on 2026-11-02. It says these are bounded implementation and deployment checks, not certification of every contract or full live browser acceptance. Section 7.4 says recorded request durations do not establish the original sub-200 ms target or sustained-load capacity. Section 7.2 says the specification does not confer operational authority, with AuthorityEffect None and certified_implies_authorized false.",
+      "assumptions": [
+        "The selection and the 2026-11-02 reconciliation are the text of docs/MVP_SELECTION.md."
+      ],
+      "scope": "Product selection and the file's own boundary between design targets and recorded checks. Not a measurement of the sub-200 ms target.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/07-studio-ir-and-recorded-evidence.md"
+      ],
+      "sources": [
+        "docs/MVP_SELECTION.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "docs/MVP_SELECTION.md",
+          "sha256": "c9aee4da637a5a6bc2660e5dd561c47c924418f8d683726e10e506f4d295b6c6"
+        }
+      ],
+      "notes": "Recorded in the file. Not replayed in this atlas pass. Not a depends_on edge."
+    }
+  ]
+}

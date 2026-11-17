@@ -5812,6 +5812,236 @@
       ]
     },
     {
+      "module": "CognitiveWarfare.SyntheticTrials",
+      "source": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+      "receipt": "dag/derivations/cw_migration/synthetic_trials_verification.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.AdaptiveQueries",
+      "source": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/adaptive_queries_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.BoundedLoss",
+      "source": "lean4/CognitiveWarfare/Source/BoundedLoss.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/bounded_loss_verification.json",
+      "theorems_checked": 135,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+      "source": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/pairwise_global_obstruction_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ContextGraphBoundary",
+      "source": "lean4/CognitiveWarfare/Source/ContextGraphBoundary.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/context_graph_boundary_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.JointReportStopping",
+      "source": "lean4/CognitiveWarfare/Source/JointReportStopping.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/joint_report_stopping_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.Divergence",
+      "source": "lean4/CognitiveWarfare/Source/Divergence.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/divergence_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.CapBoundedElimination",
+      "source": "lean4/CognitiveWarfare/Source/CapBoundedElimination.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/cap_bounded_elimination_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner",
+      "source": "lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/certified_guarded_transition_planner_verification.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.CheckedArchive",
+      "source": "lean4/CognitiveWarfare/Source/CheckedArchive.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/checked_archive_verification.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.FinitePrefixBudget",
+      "source": "lean4/CognitiveWarfare/Source/FinitePrefixBudget.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/finite_prefix_budget_verification.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.InterventionPlanning",
+      "source": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/intervention_planning_verification.json",
+      "theorems_checked": 43,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.MinimumRSI",
+      "source": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/minimum_rsi_verification.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.FiniteSupportGluing",
+      "source": "lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/finite_support_gluing_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.LatencyEndpoints",
+      "source": "lean4/CognitiveWarfare/Source/LatencyEndpoints.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/latency_endpoints_verification.json",
+      "theorems_checked": 62,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReportFibers",
+      "source": "lean4/CognitiveWarfare/Source/ReportFibers.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/report_fibers_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReportGroundedRanking",
+      "source": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/report_grounded_ranking_verification.json",
+      "theorems_checked": 33,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.SharedReportRanking",
+      "source": "lean4/CognitiveWarfare/Source/SharedReportRanking.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/shared_report_ranking_verification.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.WholeFiberAcceptance",
+      "source": "lean4/CognitiveWarfare/Source/WholeFiberAcceptance.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/whole_fiber_acceptance_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.FiberMinimax",
+      "source": "lean4/CognitiveWarfare/Source/FiberMinimax.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/fiber_minimax_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.InquiryBoundary",
+      "source": "lean4/CognitiveWarfare/Source/InquiryBoundary.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/inquiry_boundary_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.InstitutionsCore",
+      "source": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/institutions_core_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ProofKnowledgeObligations",
+      "source": "lean4/CognitiveWarfare/Source/ProofKnowledgeObligations.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/proof_knowledge_obligations_verification.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "Computation.PeelOneForm",
       "source": "lean4/Computation/PeelOneForm.lean",
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json",
@@ -5826,6 +6056,66 @@
       "source": "lean4/WitnessedDifference/SequentialRetention.lean",
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json",
       "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ShiftSumPhiOne",
+      "source": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CornerHolonomy",
+      "source": "lean4/WitnessedDifference/CornerHolonomy.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.HarmonicResidualL1",
+      "source": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ObserverCensus",
+      "source": "lean4/WitnessedDifference/ObserverCensus.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RepairPieces",
+      "source": "lean4/WitnessedDifference/RepairPieces.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DisjointAdditiveGauge",
+      "source": "lean4/WitnessedDifference/DisjointAdditiveGauge.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+      "theorems_checked": 17,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -15320,7 +15610,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Record Replica Extensivity As A Reason L1 Appears",
-      "statement": "Extensivity across disjoint replicas isolates L1 as the unique norm satisfying both disjoint additivity and degree-1 positive homogeneity. L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
+      "statement": "Extensivity across disjoint replicas gives the weighted L1 gauges: a gauge with disjoint additivity and degree-1 homogeneity on each axis is a weighted L1, and it is the unweighted L1 when every unit vector has gauge 1 (DER-11040). The text of this node before 2026-11-17 said the two properties isolate L1 as the one such norm; its Lean file does not state that. L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -32070,10 +32360,10 @@
       "id": "OWE-37",
       "code": "SHIFT-SUM-TO-PHI1-CARRIER-TRANSLATION",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Carrier Translation Between the Least Shift Sum Over Ordered Pairs and Phi_1 on Edge Cochains",
-      "statement": "OWED: A translation of the n^2 ordered pairs of a state (loops included, integer table e not required to be antisymmetric, unit weight, shift g in Int^Nat) into rows of a linear system K = e with (M gamma)(x, y) = gamma y - gamma x, together with a statement of the relation between the least shift sum min over g of shiftSum G g and Phi_1 = min over T of the weighted L1 norm of H - d_0 T on a declared finite complex; the factor two on unordered pairs is to be stated when the table is antisymmetric and loop-free. Task: least L1 distance of the table from the image of the coboundary; comparison class: all integer shifts g; cost measure: the unit-weight sum of absolute values. DER-97 carries n plus the least shift sum as the exact change minimum (cost3_iff_min) and DER-148 builds on it for filled marks; DER-114 carries the unit-weight Phi1 for a k-cycle (cycle_unit_minimum) without the ordered-pair carrier, and TFQ-0003 carries Phi_1 on triangle and unfilled 4-cycle data. Source: WAVE2_REPORT.md section 8 and WAVE3_REPORT.md section 8 (GaugeCostDistance, FilledMarkCost); the caveat in the GaugeCostDistance module. Admission: a chosen presentation of ordered pairs as edges with orientation and weights, since loops and two-way sums are not moved by any shift. Discharge: a core-only Lean theorem equating the least shift sum with Phi_1 for the stated class of tables, or a carried statement of the matching of weights and orientations together with the exact residual that no shift moves (the loop and two-way invariants Same3.loop and Same3.twoWay of DER-97 already carry part of this residual).",
+      "statement": "Discharged by DER-11300 (shiftSum_doubled, shiftSum_antisymmetric, cost3_antisymmetric_iff, shiftSum_ge_twoWay, tri_cost). For every table the shift sum is the loop sum plus Phi_1 on the complete graph K_n counted twice (cochains e(x,y) and -e(y,x)), an exact identity at every shift; for antisymmetric tables, the class named below for the factor two, it is exactly 2 * Phi_1 on K_n with the same minimisers. The loop part is an exact constant no shift moves; the two-way part is a lower bound, not a closed form, for other tables. The translation differs from Phi_1 on the path 0 - 1 - 2 already on three terms. Original request: OWED: A translation of the n^2 ordered pairs of a state (loops included, integer table e not required to be antisymmetric, unit weight, shift g in Int^Nat) into rows of a linear system K = e with (M gamma)(x, y) = gamma y - gamma x, together with a statement of the relation between the least shift sum min over g of shiftSum G g and Phi_1 = min over T of the weighted L1 norm of H - d_0 T on a declared finite complex; the factor two on unordered pairs is to be stated when the table is antisymmetric and loop-free. Task: least L1 distance of the table from the image of the coboundary; comparison class: all integer shifts g; cost measure: the unit-weight sum of absolute values. DER-97 carries n plus the least shift sum as the exact change minimum (cost3_iff_min) and DER-148 builds on it for filled marks; DER-114 carries the unit-weight Phi1 for a k-cycle (cycle_unit_minimum) without the ordered-pair carrier, and TFQ-0003 carries Phi_1 on triangle and unfilled 4-cycle data. Source: WAVE2_REPORT.md section 8 and WAVE3_REPORT.md section 8 (GaugeCostDistance, FilledMarkCost); the caveat in the GaugeCostDistance module. Admission: a chosen presentation of ordered pairs as edges with orientation and weights, since loops and two-way sums are not moved by any shift. Discharge: a core-only Lean theorem equating the least shift sum with Phi_1 for the stated class of tables, or a carried statement of the matching of weights and orientations together with the exact residual that no shift moves (the loop and two-way invariants Same3.loop and Same3.twoWay of DER-97 already carry part of this residual).",
       "research_map_refs": [
         "N27",
         "N28",
@@ -59253,10 +59543,10 @@
       "id": "OWE-3464",
       "code": "INTAKE-3464",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) …",
-      "statement": "Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11020. Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -63503,10 +63793,10 @@
       "id": "OWE-3634",
       "code": "INTAKE-3634",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists …",
-      "statement": "Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117258,6 +117548,1817 @@
       }
     },
     {
+      "id": "DER-10563",
+      "code": "CW-M16-CARD",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Card deletion runs on 511 bit inputs",
+      "statement": "For each length from 0 through 8 and each bit word of that length, the programs 1, 1, 0 and 1, 0 and 0 remove the first 1 of the input and spend the program length. The inputs checked number 1 + 2 + 4 + ... + 2^8 = 511. On the adopted trace, program 1, 1, 0 on input 1, 1, 0 returns 1, 0 at cost 3, program 1, 0 on 1, 0 returns 0 at cost 2, and program 0 on 0 returns 0 at cost 1. A program without 0 returns its input and spends its length: 1, 1 on 1, 0, 1 returns 1, 0, 1 at cost 2, and the empty program on the empty input costs 0. Program 0, 1 on 1, 1 returns 1 at cost 1. These are finite identities in CognitiveWarfare.SyntheticTrials. The relational no-go stays at DER-154.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+        "lean_module": "CognitiveWarfare.SyntheticTrials",
+        "receipt_json": "dag/derivations/cw_migration/synthetic_trials_verification.json",
+        "lean_theorems": [
+          "card_band",
+          "adopted_trace",
+          "delete_placement"
+        ],
+        "rust_checks": [
+          "code/rust/tests/cw_synthetic_trials.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10564",
+      "code": "CW-M16-FIBRE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Fibre action criterion on 585 small cases",
+      "statement": "For 0 through 3 states, each two-valued report labelling, and each table of allowed actions with two actions per state, every report fibre has a common allowed action exactly when some policy that reads only the report picks an allowed action in every state. The cases number 1 + 2 * 4 + 4 * 16 + 8 * 64 = 585. On two states with one report, the allowed table 9 has neither and the table 5 has both. With the reports split by labelling 2, the table 9 has both. These are finite identities in CognitiveWarfare.SyntheticTrials. The fibre criterion stays at DER-117.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+        "lean_module": "CognitiveWarfare.SyntheticTrials",
+        "receipt_json": "dag/derivations/cw_migration/synthetic_trials_verification.json",
+        "lean_theorems": [
+          "fiber_band",
+          "fiber_examples"
+        ],
+        "rust_checks": [
+          "code/rust/tests/cw_synthetic_trials.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10565",
+      "code": "CW-M16-QUERY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Query closure, clean capacity, and design rows",
+      "statement": "On three hidden bits with the seven parity queries of masks 4, 2, 1, 6, 5, 3, and 7, for each observed mask and each true world, a query is constant on the worlds that agree with the truth on the observed bits exactly when the query reads only observed bits. The known-query counts are 0, 1, 3, 7, and 3 for the observed masks 0, 4, 6, 7, and 3. In the clean schedule over rounds 0 through 9 the counts are 1, 3, and then 7. In the correspondence schedule, which drops the first bit in rounds 5 and 6, the counts are 3 in rounds 5 and 6, 7 in rounds 4 and 7, and 1 in round 0. The design numerals 8 * 5 * 3 * 3 = 360 and 5 * 3 = 15 are recorded. These are finite identities in CognitiveWarfare.SyntheticTrials. Contextual checks stay at DER-201.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+        "lean_module": "CognitiveWarfare.SyntheticTrials",
+        "receipt_json": "dag/derivations/cw_migration/synthetic_trials_verification.json",
+        "lean_theorems": [
+          "closure_band",
+          "known_counts",
+          "clean_caps",
+          "correspondence_rounds",
+          "design_rows"
+        ],
+        "rust_checks": [
+          "code/rust/tests/cw_synthetic_trials.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10566",
+      "code": "CW-M16-RESERVE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Reserve pairs, method rotation, and order balance",
+      "statement": "Over the 121 splits a + b = 100 with a from 0 through 120, the reserve b is nonnegative in 101 splits and negative in 20. Exactly one split has b = 20, at a = 80, and exactly one has b = -20, at a = 120. No split has both. The scan opens at a limit of 121 and not at 120. In each of the blocks 0 through 7, the methods at offsets 0, 1, and 2 are distinct, and blocks 0 and 1 start with methods 0 and 1. Over the six orders of three methods, each method stands at each position twice. The numerals 4 * 6 * 3 = 72, b = 100 at a = 0, b = 0 at a = 100, and b = -1 at a = 101 are recorded. These are finite identities in CognitiveWarfare.SyntheticTrials. Institutional reading stays at DER-209.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+        "lean_module": "CognitiveWarfare.SyntheticTrials",
+        "receipt_json": "dag/derivations/cw_migration/synthetic_trials_verification.json",
+        "lean_theorems": [
+          "method_rotation",
+          "reserve_counts",
+          "total_sum",
+          "budget_gate",
+          "econ_positions",
+          "econ_cells"
+        ],
+        "rust_checks": [
+          "code/rust/tests/cw_synthetic_trials.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10567",
+      "code": "CW-M16-GROWTH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Growth-word census and the ranking grid",
+      "statement": "Restricted growth words of lengths 2, 3, and 4 number 2, 5, and 15. For every pair of such words of one length, refinement agrees with the existence of a consistent label translation. The pairs number 4 + 25 + 225 = 254. Refinement is unchanged when both words are relabelled by any of the 2, 6, and 24 permutations of their positions. The words 0, 0, 1 and 0, 1, 1 fail refinement in that order and have no translation. In the ranking grid of budgets 0, 2, 4, 8, and 16 with three methods and three repetitions, which has 5 * 3 * 3 = 45 cells, each method takes 3 of the 9 rotation slots. These are finite identities in CognitiveWarfare.SyntheticTrials. The relational no-go stays at DER-154.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/SyntheticTrials.lean",
+        "lean_module": "CognitiveWarfare.SyntheticTrials",
+        "receipt_json": "dag/derivations/cw_migration/synthetic_trials_verification.json",
+        "lean_theorems": [
+          "partition_lengths",
+          "factor_band",
+          "relabel_band",
+          "join_example",
+          "rank_grid"
+        ],
+        "rust_checks": [
+          "code/rust/tests/cw_synthetic_trials.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8031",
+      "code": "CW-M16-PROSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Seeded labels, sealed hashes, and host clocks stay unformalized",
+      "statement": "Seeded labels, sealed hashes, frozen rows, host clocks, actor names, and topic prose of the synthetic trials and the repository audit are not finite Bool or Nat identities in CognitiveWarfare.SyntheticTrials. They stay owed. Card numerals are DER-10563. Fibre numerals are DER-10564. Query numerals are DER-10565. Reserve and order numerals are DER-10566. Growth-word and ranking numerals are DER-10567. The fibre criterion stays at DER-117.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10568",
+      "code": "CW-M17-CATALOGUE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Derivation-unit catalogue copied, no check binds it yet",
+      "statement": "The derivation-unit catalogue of the cognitive warfare repository is copied byte for byte to dag/derivations/cw_migration/source/derivation_unit_catalogue.json. No Lean module and no Rust test reads it, so none of its entries is checked here. It stays owed until a check binds it. The atlas spine numerals stay at DER-10535.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/derivation_unit_catalogue.json",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10569",
+      "code": "CW-M18-FIXTURES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Observer editions, Bell replay, and obligation fixtures copied",
+      "statement": "Copied to dag/derivations/cw_migration/source/: the Bell next-20 receipt, the declared-coverage README, the institution and institution-case fixtures, the observer-context change set, README, and four tickets, the presentation fixture, the proof-knowledge fixtures and README, and the research-restoration receipt. The crate test code/cognitive_warfare/tests/finite_decisions.rs, 13 tests, reads institution.json, presentations.json, and the frozen demo.json, and passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. No test reads the other files. The node stays owed. The Rust port of the Bell next-20 replay and of the papers 009 to 011 replay is OWE-8033. The fibre criterion stays at DER-117.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/finite_decisions.rs",
+          "code/cognitive_warfare/src/finite_decisions/canonical_json.rs",
+          "code/cognitive_warfare/src/finite_decisions/oracle.rs",
+          "code/cognitive_warfare/src/finite_decisions/replay.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json",
+          "dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json",
+          "dag/derivations/cw_migration/source/proof_knowledge_obligations/README.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10570",
+      "code": "CW-M19-READMES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Report memory, admission, and comparison-horizon notes copied",
+      "statement": "The 26 notes for report memory, admission, and comparison horizons are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests), code/cognitive_warfare/tests/checked_archive.rs (4 tests), code/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/cognitive_warfare/tests/future_equivalence_partition.rs (4 tests), code/cognitive_warfare/tests/future_memory.rs (3 tests), code/cognitive_warfare/tests/intervention_planning.rs (19 tests), code/cognitive_warfare/tests/joint_report_stopping.rs (3 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), code/cognitive_warfare/tests/memory_updates.rs (3 tests), code/cognitive_warfare/tests/minimum_rsi.rs (1 test), code/cognitive_warfare/tests/report_fibers.rs (2 tests), code/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests), code/cognitive_warfare/tests/shared_report_ranking.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/adaptive_queries.rs",
+          "code/cognitive_warfare/src/checked_archive.rs",
+          "code/cognitive_warfare/src/deficiency_lp/compression.rs",
+          "code/cognitive_warfare/src/intervention_planning.rs",
+          "code/cognitive_warfare/src/joint_report_stopping.rs",
+          "code/cognitive_warfare/src/latency_endpoints.rs",
+          "code/cognitive_warfare/src/memory_updates.rs",
+          "code/cognitive_warfare/src/minimum_rsi.rs",
+          "code/cognitive_warfare/src/report_fibers.rs",
+          "code/cognitive_warfare/src/report_grounded_ranking.rs",
+          "code/cognitive_warfare/src/shared_report_ranking.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/binary_comparison_parity/README.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10571",
+      "code": "CW-M20-READMES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Query and intervention planning notes copied",
+      "statement": "The 18 notes for query and intervention planning are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests), code/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests), code/cognitive_warfare/tests/guarded_updates.rs (3 tests), code/cognitive_warfare/tests/intervention_planning.rs (19 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), and code/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The query budget stays at DER-152.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/adaptive_queries.rs",
+          "code/cognitive_warfare/src/certified_guarded_transition_planner.rs",
+          "code/cognitive_warfare/src/guarded_updates.rs",
+          "code/cognitive_warfare/src/intervention_planning.rs",
+          "code/cognitive_warfare/src/latency_endpoints.rs",
+          "code/cognitive_warfare/src/prefix_budget.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/action_dependent_query_planning/README.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10572",
+      "code": "CW-M21-READMES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Deficiency and recovery certificate notes copied",
+      "statement": "The 35 notes for deficiency and recovery certificates are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/cognitive_warfare/tests/deficiency.rs (3 tests), code/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/cognitive_warfare/tests/deficiency_lp.rs (3 tests), code/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), code/cognitive_warfare/tests/least_favorable.rs (3 tests), code/cognitive_warfare/tests/primal_slacks.rs (3 tests), code/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10576. The core-Rat Lean that some notes name is OWE-8032.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/bounded_loss.rs",
+          "code/cognitive_warfare/src/deficiency_lp.rs",
+          "code/cognitive_warfare/src/deficiency_lp/compression.rs",
+          "code/cognitive_warfare/src/deficiency_lp/decision.rs",
+          "code/cognitive_warfare/src/deficiency_lp/least_favorable.rs",
+          "code/cognitive_warfare/src/deficiency_lp/simplex.rs",
+          "code/cognitive_warfare/src/deficiency_lp/support_erasure.rs",
+          "code/cognitive_warfare/src/latency_endpoints.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/balanced_erasure_recovery/README.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10573",
+      "code": "CW-M22-READMES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Gluing, cycle, and cochain repair notes copied",
+      "statement": "The 28 notes for gluing, cycles, and cochain repair are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10577, DER-10578, DER-10587, and DER-10593. The core-Rat Lean that some notes name is OWE-8032.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/archived_born_support.rs",
+          "code/cognitive_warfare/src/binary_cycle_feasibility.rs",
+          "code/cognitive_warfare/src/cochain_exactness.rs",
+          "code/cognitive_warfare/src/constraint_triangle.rs",
+          "code/cognitive_warfare/src/context_graph_boundary.rs",
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing.rs",
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/biased_cycle.rs",
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/common_separator.rs",
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/componentwise.rs",
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs",
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/forest_repair.rs",
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/running_intersection.rs",
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/separator_packing.rs",
+          "code/cognitive_warfare/src/finite_support_gluing.rs",
+          "code/cognitive_warfare/src/odd_cycle_repair.rs",
+          "code/cognitive_warfare/src/one_click_gluing.rs",
+          "code/cognitive_warfare/src/rational_chsh_gluing.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/archived_born_support/README.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10574",
+      "code": "CW-M23-PROGRAMME",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Programme claim ledger and experiment protocols copied, no check binds them yet",
+      "statement": "Twelve prose documents are copied to dag/derivations/cw_migration/source/documentation/: the economics, longitudinal, and ranking experiment notes and their three protocols, and the programme README, crosswalk, unit taxonomy, institution, perception-divergence, and sources notes. No Lean module or test checks their sentences. The crate sources economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs name the three protocols and the programme README as hashed inputs, and reading bytes is not a check of their prose. They stay owed. The atlas spine numerals stay at DER-10535.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/documentation/programme/README.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10575",
+      "code": "CW-M24-ADAPTIVE-QUERIES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Bounded binary query plans and the open-margin deadline",
+      "statement": "In CognitiveWarfare.Source.AdaptiveQueries, 16 theorems check the following. A state set is feasible at depth n exactly when some plan of depth at most n fits every state. On the four-world fixture the example plan has depth 2 and returns the world, no plan of depth at most 1 does, and a fixed panel that identifies the worlds selects every query. A timed budget is met exactly when a constant answer fits, or an allowed first query of duration within the budget leaves both answer branches feasible with the remaining budget. For positive growth and an initial value below the margin, initial + growth * tick < margin holds exactly when tick is at most (margin - initial - 1) / growth. A permitted plan gives equal answers on states that the allowed queries do not separate, so such a pair with a value gap above the tolerance blocks every budget. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/adaptive_queries.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests) and code/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+        "lean_module": "CognitiveWarfare.Source.AdaptiveQueries",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/adaptive_queries_verification.json",
+        "lean_theorems": [
+          "feasible_iff_plan",
+          "example_depth_two",
+          "example_no_depth_one",
+          "example_fixed_panel_requires_every_query",
+          "example_full_panel_identifies",
+          "timed_feasible_split",
+          "branch_elapsed_le",
+          "constant_query_can_be_skipped",
+          "strict_margin_deadline",
+          "correction_margin_at_earlier_tick",
+          "certified_plan_preserves_margin",
+          "permitted_plan_equal_on_indistinguishable",
+          "query_pair_obstructs_all_budgets",
+          "query_fiber_midpoint",
+          "panel_plan_replays",
+          "panel_fiber_bounds_give_plan"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/adaptive_queries.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10576",
+      "code": "CW-M25-BOUNDED-LOSS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Finite loss transfer, deficiency, and recovery bounds in integer units",
+      "statement": "In CognitiveWarfare.Source.BoundedLoss, 135 theorems check the following. For a balanced integer difference, twice its positive mass equals its absolute mass, and for any loss with values from 0 through scale the paired sum of difference and loss lies within plus or minus the positive mass times the scale, attained by a threshold loss. Integer simulation kernels keep nonnegativity and row mass, compose, and transfer risk. Scaled weak duality and a zero gap certify replayed linear-program candidates. The module also checks deficiency event, binary erasure, prior-weighted, and least-favourable bounds, report recovery and compression bounds, erasure overlap and refill bounds, priced recovery columns, and recovery segment and perturbation bounds, under the names in the receipt. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/bounded_loss.rs, code/cognitive_warfare/src/deficiency_lp.rs, code/cognitive_warfare/src/deficiency_lp/compression.rs, code/cognitive_warfare/src/deficiency_lp/decision.rs, code/cognitive_warfare/src/deficiency_lp/least_favorable.rs, code/cognitive_warfare/src/deficiency_lp/simplex.rs, and code/cognitive_warfare/src/deficiency_lp/support_erasure.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/cognitive_warfare/tests/deficiency.rs (3 tests), code/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/cognitive_warfare/tests/primal_slacks.rs (3 tests), code/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/cognitive_warfare/tests/deficiency_lp.rs (3 tests), code/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/cognitive_warfare/tests/least_favorable.rs (3 tests), code/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. The weighted profile defect Lean of the same milestone is OWE-8032.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/BoundedLoss.lean",
+        "lean_module": "CognitiveWarfare.Source.BoundedLoss",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/bounded_loss_verification.json",
+        "lean_theorems": [
+          "balanced_mass_is_half_l1",
+          "bounded_loss",
+          "attaining_loss",
+          "simulation_nonnegative",
+          "simulation_mass",
+          "simulation_risk_transfer",
+          "deficiency_event_lower",
+          "matching_deficiency_bound",
+          "binary_erasure_lower",
+          "binary_erasure_attainment",
+          "absolute_slack_le_iff",
+          "simulation_slack_sound",
+          "simulation_slack_complete",
+          "nonnegative_surplus_iff",
+          "standard_weak_duality_scaled",
+          "standard_zero_gap_optimal_scaled",
+          "replayed_candidate_optimal",
+          "pivot_budget_exact",
+          "simulation_error_le_mass",
+          "compose_kernel_stochastic",
+          "simulation_composes",
+          "simulation_contracts_positive_mass",
+          "composed_error_bound",
+          "dual_prices_bounded_payoff",
+          "common_mass_payoff_shift",
+          "decision_payoff_gap_le",
+          "decision_dual_lower",
+          "prior_slack_iff",
+          "prior_error_le_uniform",
+          "fixed_prior_payoff_range",
+          "binary_prior_mass_lower",
+          "binary_prior_mass_attains",
+          "least_favorable_dual_columns",
+          "least_favorable_primal_budget",
+          "least_favorable_zero_gap",
+          "report_task_recovers",
+          "compression_nonconstant_task",
+          "point_recovery_forces_injective",
+          "compression_reverse_lower",
+          "compression_recovery_stochastic",
+          "compression_reverse_attains",
+          "point_variation_eq_missing_mass",
+          "point_fiber_error_lower",
+          "uniform_fiber_point_error",
+          "smaller_fiber_error_le",
+          "largest_fiber_optimal",
+          "weighted_fiber_error_lower",
+          "weighted_fiber_error_attains",
+          "weighted_point_recovery_optimal",
+          "fiber_positive_mass_gap",
+          "balanced_fiber_cancels",
+          "recovery_excludes_fiber_loss",
+          "conditional_row_replays",
+          "recovery_forces_conditional_proportionality",
+          "exact_recovery_contracts_back",
+          "shared_recovery_forces_proportionality",
+          "signed_recovery_error_bound",
+          "recovery_gap_le_residual",
+          "report_pair_gap_lower",
+          "conditional_residual_scaled",
+          "conditional_fiber_upper",
+          "balanced_reverse_error",
+          "uniform_error_iff_fold_max",
+          "positive_part_segment_linear",
+          "report_gap_segment_bound",
+          "report_gap_endpoint_max",
+          "report_gap_sign_invariant",
+          "binary_testing_mixture_bound",
+          "binary_payoff_increment_budget",
+          "binary_envelope_prefix",
+          "binary_envelope_gap_le",
+          "classification_pooling_le",
+          "classification_gap_le_recovery",
+          "triangle_classification_gap_bound",
+          "triangle_recovery_error_lower",
+          "triangle_uniform_recovery_attains",
+          "erasure_omission_le_positive_part",
+          "balanced_support_incidence",
+          "balanced_erasure_weighted_lower",
+          "balanced_erasure_uniform_coordinate",
+          "balanced_erasure_uniform_attains",
+          "balanced_erasure_optimal_lower",
+          "erasure_residual_from_overlap",
+          "erasure_refill_coordinate",
+          "erasure_refill_total",
+          "capped_erasure_error",
+          "erasure_refill_support_overlap",
+          "prior_support_overlap_total",
+          "top_support_overlap_bound",
+          "top_support_overlap_attains",
+          "erasure_layer_overlap",
+          "erasure_layer_weighted_overlap",
+          "erasure_marginal_allocation_optimal",
+          "erasure_layer_repacking",
+          "erasure_refill_at_coordinate_max",
+          "erasure_error_from_overlap",
+          "erasure_dual_overlap_bound",
+          "erasure_row_prices_certify",
+          "fiber_conditional_error_scale",
+          "prior_fiber_error_decomposes",
+          "prior_fiber_optima_add",
+          "fiber_overlap_prices_bound",
+          "fiber_normalization_price_bound",
+          "fiber_overlap_allowance",
+          "cross_fiber_repaired_column",
+          "cross_fiber_column_repair_minimal",
+          "cross_fiber_recovery_price_bound",
+          "priced_zero_extension_row",
+          "priced_violated_column_is_missing",
+          "priced_full_dual_feasible",
+          "priced_master_optimal",
+          "recovery_payoff_clipping",
+          "recovery_clipped_score_le",
+          "recovery_payoff_identity_lower",
+          "recovery_decision_gap_le_weighted_error",
+          "recovery_prior_support_attains",
+          "recovery_prior_optimal_of_gap",
+          "recovery_report_slack_identity",
+          "recovery_optimal_output_score",
+          "recovery_residual_payoff_tight",
+          "recovery_variation_tight_at",
+          "recovery_optimality_squeeze",
+          "recovery_segment_residual",
+          "recovery_segment_crossing_up",
+          "recovery_segment_crossing_down",
+          "recovery_segment_piece_affine",
+          "recovery_segment_row_convex",
+          "recovery_segment_piece_bound",
+          "recovery_perturbation_row_bound",
+          "recovery_perturbation_weighted",
+          "recovery_perturbation_decision_gap",
+          "recovery_perturbation_bracket",
+          "recovery_payoff_oscillation",
+          "recovery_report_optimum_change",
+          "recovery_directional_gap_bound"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/bounded_loss.rs",
+          "code/cognitive_warfare/src/deficiency_lp.rs",
+          "code/cognitive_warfare/src/deficiency_lp/compression.rs",
+          "code/cognitive_warfare/src/deficiency_lp/decision.rs",
+          "code/cognitive_warfare/src/deficiency_lp/least_favorable.rs",
+          "code/cognitive_warfare/src/deficiency_lp/simplex.rs",
+          "code/cognitive_warfare/src/deficiency_lp/support_erasure.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10577",
+      "code": "CW-M26-PAIRWISE-OBSTRUCTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Three pairwise-satisfiable constraints with no common point",
+      "statement": "In CognitiveWarfare.Source.PairwiseGlobalObstruction, 3 theorems check the following. On points with three Bool coordinates and the constraints a = b, b = c, and c different from a, each pair of constraints has a common point, each constraint has points with every single-coordinate value, and no point meets all three. No theorem uses an axiom. The Rust port code/cognitive_warfare/src/constraint_triangle.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/constraint_triangle.rs (2 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. The binary cycle, CHSH gluing, and one-click Lean of the same milestone is OWE-8032.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+        "lean_module": "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/pairwise_global_obstruction_verification.json",
+        "lean_theorems": [
+          "pairs_satisfiable",
+          "singleton_projections_full",
+          "no_global_assignment"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/constraint_triangle.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10578",
+      "code": "CW-M27-CONTEXT-GRAPH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Context-graph boundaries, syndromes, and the archived nine-point graph",
+      "statement": "In CognitiveWarfare.Source.ContextGraphBoundary, 18 theorems check the following. The boundary of a walk marks its two ends. With a component root for each vertex, a Bool target is the boundary of a supported chain exactly when its syndrome is zero, exactly when it is orthogonal to the functions constant on components, and two targets have the same syndrome exactly when they differ by a boundary. A minimum boundary distance holds. On the archived graph of nine vertices, every vertex is reached from 0, a target is a boundary exactly when its parity is even, the all-ones target is not a boundary, differs from every boundary in at least one vertex and from some boundary in exactly one, and on a loopless graph a choice with one click at every vertex has the all-ones boundary, while the four-vertex star admits no such choice. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/context_graph_boundary.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. The cochain exactness Lean of the same milestone is OWE-8032.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/ContextGraphBoundary.lean",
+        "lean_module": "CognitiveWarfare.Source.ContextGraphBoundary",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/context_graph_boundary_verification.json",
+        "lean_theorems": [
+          "parity_counts_odd",
+          "walk_boundary",
+          "boundary_has_zero_syndrome",
+          "route_residual",
+          "boundary_iff_zero_syndrome",
+          "dual_null_iff_constant_on_components",
+          "boundary_iff_orthogonal_to_dual_null",
+          "same_syndrome_iff_boundary_difference",
+          "fixed_root_chain_realizes_its_syndrome",
+          "syndrome_zero_off_roots",
+          "minimum_boundary_distance",
+          "archived_context_connected",
+          "archived_boundary_iff_even",
+          "archived_ones_minimum_distance",
+          "archived_ones_not_a_boundary",
+          "even_star_ones_are_boundary",
+          "one_click_implies_boundary_ones",
+          "even_star_no_one_click"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/context_graph_boundary.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10579",
+      "code": "CW-M28-JOINT-STOP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Joint report stopping within the product of two carriers",
+      "statement": "In CognitiveWarfare.Source.JointReportStopping, 8 theorems check the following. A report sequence that stays in a finite carrier repeats within the carrier length. The joint carrier of two lists has the product length, so a joint report repeats within left length times right length. With a decidable refusal, a first trigger exists at or below that bound, no observed-trigger stop lies past it, and the mixed-radix report attains the bound for positive width and height. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/joint_report_stopping.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/joint_report_stopping.rs (3 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/JointReportStopping.lean",
+        "lean_module": "CognitiveWarfare.Source.JointReportStopping",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/joint_report_stopping_verification.json",
+        "lean_theorems": [
+          "carrier_forces_repeat",
+          "joint_carrier_length",
+          "joint_reports_repeat",
+          "earliest_trigger_bounded",
+          "joint_stopping_exists",
+          "no_continuation_past_joint_bound",
+          "joint_stopping_bound",
+          "joint_stopping_bound_attained"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/joint_report_stopping.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10580",
+      "code": "CW-M29-DIVERGENCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Institutional and pooled belief divergence, threshold drift, and the room cascade",
+      "statement": "In CognitiveWarfare.Source.Divergence, 16 theorems check the following. Given a preimage selector for reports, some aggregation of reports reproduces pooled belief on every state exactly when pooled belief is constant on report fibres, and two states with one report carry total residual at least their pooled gap. Normalization only raises the threshold: from 1 the flights 1, 2, 3 give thresholds 2, 3, and 4, the gap at the observed level 3 is 0 on each proper prefix and 3 after all flights, it is 0 at threshold 1, and it is never negative for thresholds below 6. Reclassification at 4 is idempotent and no aggregation of the top report reproduces pooled evidence. The room of thresholds 0, 0, 3, 3, 4 stalls at 2, one added actor of threshold 2 tips all 6, and the falsification gap is 3. The tables are stipulated assumptions, not measured quantities. Axioms used are within propext and Quot.sound. code/rust/tests/cw_divergence.rs replays the threshold drift, the gap, the reclassification, and the cascade numerals in Rust.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/Divergence.lean",
+        "lean_module": "CognitiveWarfare.Source.Divergence",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/divergence_verification.json",
+        "lean_theorems": [
+          "zero_residual_iff",
+          "collision_lower_bound",
+          "step_mono",
+          "theta_mono",
+          "drift",
+          "challenger_gap",
+          "gap_by_prefix",
+          "no_drift_no_gap",
+          "gap_nonneg",
+          "local_green",
+          "global_red",
+          "kstep_mono",
+          "kstep_le",
+          "room_stalls",
+          "room_tips",
+          "falsification_gap"
+        ],
+        "rust_checks": [
+          "code/rust/tests/cw_divergence.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10581",
+      "code": "CW-M30-REPLAY-OBS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Observer-context replay fixtures copied, no check binds them yet",
+      "statement": "The observer-context replay attempts N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/manuscript.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10582",
+      "code": "CW-M31-REPLAY-INS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Institution replay fixtures copied, no check binds them yet",
+      "statement": "The institution replay attempts N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10583",
+      "code": "CW-M32-REPLAY-DEC",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Deception-correction replay fixtures copied, no check binds them yet",
+      "statement": "The deception-correction replay attempts N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/manuscript.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10584",
+      "code": "CW-M33-REPLAY-SIT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Situated-practice replay fixtures copied, no check binds them yet",
+      "statement": "The situated-practice replay attempts N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/manuscript.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10585",
+      "code": "CW-M34-REPLAY-MAT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Finite-cover replay fixtures copied, no check binds them yet",
+      "statement": "The finite-cover replay attempts N-MAT-01 through N-MAT-15 and U-MAT-01 through U-MAT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10586",
+      "code": "CW-M35-ARCHIVE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Archive reading and owed-node census copied, no check binds it yet",
+      "statement": "The inventory coverage ledger, gaps, and summary, and the open-obligation list and summary of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/, 5 files. They record a reading of the source archive on another machine. No Lean module and no Rust test reads them, and their counts are not checked here. They stay owed. The archive index numerals stay at DER-10531.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/inventory/summary.json",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10587",
+      "code": "CW-M24-CAP-ELIMINATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Cap-bounded elimination search over permutations",
+      "statement": "In CognitiveWarfare.Source.CapBoundedElimination, 3 theorems check the following. The candidate orders of a vertex list are exactly its permutations. A found order is a permutation that fits, and the cap search returns none exactly when no permutation fits. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/CapBoundedElimination.lean",
+        "lean_module": "CognitiveWarfare.Source.CapBoundedElimination",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/cap_bounded_elimination_verification.json",
+        "lean_theorems": [
+          "mem_orders_iff_perm",
+          "capSearch_some",
+          "capSearch_none_iff"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10588",
+      "code": "CW-M24-GUARDED-PLANNER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Certified guarded transition planner",
+      "statement": "In CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner, 5 theorems check the following. A guarded run from a safe state stays safe. A budgeted word spends at most its budget. An accepted certificate records the initial state, a safe final state, the goal, and the budget. A refusal returns the initial state. Bellman rows with strictly positive charges reach the goal under guarded execution. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/certified_guarded_transition_planner.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
+        "lean_module": "CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/certified_guarded_transition_planner_verification.json",
+        "lean_theorems": [
+          "guardedRun_safe",
+          "spent_within_budget",
+          "accepted_contract",
+          "refusal_preserves_state",
+          "guarded_policy_reaches_goal"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/certified_guarded_transition_planner.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10589",
+      "code": "CW-M24-CHECKED-ARCHIVE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Checked archive append and recall",
+      "statement": "In CognitiveWarfare.Source.CheckedArchive, 2 theorems check the following. The checked append returns next exactly when next is the old rows followed by the fresh rows and is compatible. The checked recall returns a value exactly when the value is the candidate and the rows support recalling it at the label. The only axiom used is propext. The Rust port code/cognitive_warfare/src/checked_archive.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/checked_archive.rs (4 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/CheckedArchive.lean",
+        "lean_module": "CognitiveWarfare.Source.CheckedArchive",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/checked_archive_verification.json",
+        "lean_theorems": [
+          "append_checked_iff",
+          "recall_checked_iff"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/checked_archive.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10590",
+      "code": "CW-M24-PREFIX-BUDGET",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Finite prefix budget invariants",
+      "statement": "In CognitiveWarfare.Source.FinitePrefixBudget, 2 theorems check the following. If each charge fits the budget drop up to a horizon, the spent charge plus the remaining budget stays at most the initial budget at every tick up to the horizon. With a non-increasing budget that drops strictly at each lift, the lift count plus the final budget is at most the initial budget. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/prefix_budget.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/FinitePrefixBudget.lean",
+        "lean_module": "CognitiveWarfare.Source.FinitePrefixBudget",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/finite_prefix_budget_verification.json",
+        "lean_theorems": [
+          "spending_prefix_invariant",
+          "interleaved_lift_event_bound"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/prefix_budget.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10591",
+      "code": "CW-M24-INTERVENTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Bounded intervention planning with finite support",
+      "statement": "In CognitiveWarfare.Source.InterventionPlanning, 43 theorems check the following. Feasibility under state-changing interventions is equivalent to a bounded plan. An action with no outcome on a believed state is not permitted. Refusal sets closed under successors refuse every budget, and ranked cost labels bound and match feasibility. Feasibility transfers under support restriction, abstraction, and exact quotients, exact quotients refine every split round, and a value or outcome difference excludes an exact merge. The intervention window is equivalent to a deadline. Enclosure feasibility is equivalent to an enclosed plan and is monotone in time. For a monotone acceptance test accepted at the upper end and refused below the lower end, the bisection returns a first deadline no later than the upper end. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/intervention_planning.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
+        "lean_module": "CognitiveWarfare.Source.InterventionPlanning",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/intervention_planning_verification.json",
+        "lean_theorems": [
+          "feasible_iff_plan",
+          "successor_in_child",
+          "forbidden_in_belief",
+          "max_child_cost_fits",
+          "closed_refusal_all_budgets",
+          "stable_winning_complement_closed",
+          "ranked_belief_feasible",
+          "cost_label_bounds_feasible",
+          "ranked_cost_label_exact",
+          "deterministic_support_membership",
+          "feasible_under_support_restriction",
+          "closed_refusal_under_support_expansion",
+          "abstract_child_covers_successor",
+          "abstraction_transfers_feasibility",
+          "abstraction_value_allowance",
+          "exact_quotient_child",
+          "exact_quotient_permission",
+          "exact_quotient_feasibility",
+          "exact_quotient_refines_split",
+          "stable_partition_realizes_quotient",
+          "intervention_refinement_round_limit",
+          "exact_quotient_refines_every_round",
+          "value_difference_excludes_exact_merge",
+          "outcome_difference_excludes_exact_merge",
+          "first_split_has_outcome",
+          "round_outcome_excludes_exact_merge",
+          "intervention_window_iff_deadline",
+          "intervention_prefix_cost_le_budget",
+          "intervention_prefix_preserves_margin",
+          "action_enclosure_safe_before_reset",
+          "updated_error_monotone",
+          "enclosed_plan_monotone",
+          "enclosure_feasible_iff_plan",
+          "lt_trim_error_limit",
+          "lt_action_error_limit",
+          "lt_max_error_limit",
+          "lt_error_limit_iff_feasible",
+          "maximum_integral_error",
+          "enclosure_feasible_mono_time",
+          "first_deadline_iff_adjacent",
+          "deadline_ceiling_refuses",
+          "bisect_deadline_correct",
+          "earliest_enclosed_plan"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/intervention_planning.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10592",
+      "code": "CW-M24-MINIMUM-RSI",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Tap and delete card programs",
+      "statement": "In CognitiveWarfare.Source.MinimumRSI, 5 theorems check the following. A card is a list of tap and delete instructions, and program n is n taps followed by delete. Program n on any input returns the input with its first tap removed, at cost n + 1, so all programs give the same output. One step turns program n + 1 into program n at strictly lower cost, and program 0 is fixed by the step. The only axiom used is propext. The Rust port code/cognitive_warfare/src/minimum_rsi.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/minimum_rsi.rs (1 test) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+        "lean_module": "CognitiveWarfare.Source.MinimumRSI",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/minimum_rsi_verification.json",
+        "lean_theorems": [
+          "program_result_and_cost",
+          "all_programs_same_output",
+          "successor_removes_one_tap",
+          "strict_step_cost",
+          "delete_card_fixed"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/minimum_rsi.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10593",
+      "code": "CW-M27-SUPPORT-GLUING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Finite-support gluing, the minimum-defect solver, and running intersection",
+      "statement": "In CognitiveWarfare.Source.FiniteSupportGluing, 18 theorems check the following. The overlap cost of two sections is zero exactly when they agree, the defect of a selection is zero exactly when it agrees pairwise, and a pairwise-agreeing selection assembles to a common extension, unique on its cover. A global function is supported exactly when some family of local supports extends to it. The solver returns none exactly when some context has empty support, and otherwise attains the minimum defect, which is zero exactly when a global supported function exists. Two overlapping pair contexts with full support have a zero-defect solution and also a selection of positive defect. On a running-intersection order, a row appended to supported earlier contexts keeps support, and join-ready contexts have a global support and a zero minimum. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/finite_support_gluing.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean",
+        "lean_module": "CognitiveWarfare.Source.FiniteSupportGluing",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/finite_support_gluing_verification.json",
+        "lean_theorems": [
+          "overlap_zero_iff",
+          "defect_zero_iff_pairwise",
+          "pairwise_assembles",
+          "common_extension_has_zero_defect",
+          "extension_unique_on_cover",
+          "local_projection_iff_partial_support",
+          "partial_support_on_cover_iff_global",
+          "support_product_nonempty_iff",
+          "supported_iff_family_extension",
+          "solver_none_iff",
+          "solver_attains_minimum",
+          "minimum_zero_iff_global_support",
+          "positive_minimum_iff_no_global",
+          "full_support_can_disagree",
+          "append_row",
+          "extend_child",
+          "join_supported",
+          "join_minimum_zero"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/finite_support_gluing.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10594",
+      "code": "CW-M28-LATENCY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Latency endpoints, comparison evidence, and finite stream seeds",
+      "statement": "In CognitiveWarfare.Source.LatencyEndpoints, 62 theorems check the following. Endpoint windows at a positive lag that all agree force a constant report, and full windows agree exactly when the report is periodic. Probe defects are zero exactly when no probe is bad, and forced agreement between ticks is equivalent to connection under the comparisons. When every stream repeats an earlier value from a seed tick on, the distinct joint states up to the last tick number at most the product of the seed palette sizes. A zero defect on the live probes forces a zero defect on the declared probes for every bad set exactly when the declared probes are among the live ones. The first covered change is detected and blocks admission. Binary comparison walks have a unique parity, and binary comparison evidence has a model exactly when no closed walk has odd parity. Finite comparison models are colourings: with three colours, two values that both differ from two distinct values are equal, and with four colours they need not be. A colouring within a mismatch budget on the required pairs exists exactly when waiving at most that many required pairs leaves the rest satisfiable as agreements. On the required pairs 0, 1 and 1, 2, each pair alone can agree under a Bool report with different values at 0 and 2, and every such report has exactly one mismatch. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/latency_endpoints.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/latency_endpoints.rs (28 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/LatencyEndpoints.lean",
+        "lean_module": "CognitiveWarfare.Source.LatencyEndpoints",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/latency_endpoints_verification.json",
+        "lean_theorems": [
+          "constant_window_agrees",
+          "full_windows_iff_periodic",
+          "clipped_windows_force_constant",
+          "alternating_lag_two_agrees",
+          "zero_probe_defect_iff",
+          "positive_probe_defect_iff",
+          "endpoint_defect_zero_iff",
+          "comparison_connectivity_iff",
+          "disconnected_ticks_can_differ",
+          "forced_agreement_iff_connected",
+          "earlier_comparison_connects_prefix",
+          "changing_lags_can_hide_changes",
+          "copies_trace_to_seed",
+          "seed_product_bounds_distinct",
+          "common_source_forces_repeat",
+          "lag_three_admits_three_steps",
+          "seed_palette_mem_iff",
+          "seed_palette_capacity",
+          "palette_tuple_count",
+          "finite_stream_seed_product_bound",
+          "finite_stream_seed_carrier_bound",
+          "bounded_staleness_supplies_seed_copies",
+          "probe_defect_live_partition",
+          "live_zero_transfer_iff_declared_covered",
+          "declared_gluing_iff_no_issues",
+          "declared_gluing_iff_live_and_omitted",
+          "nonempty_live_can_hide_mismatch",
+          "older_view_can_restore_agreement",
+          "all_eligible_views_mismatch_iff_no_return",
+          "first_covered_change_detected",
+          "first_covered_change_is_first_mismatch",
+          "first_covered_change_blocks_admission",
+          "local_return_can_pass_joint_comparison",
+          "finite_stream_joint_collision",
+          "declared_comparisons_forced_iff",
+          "comparison_component_labels_exact",
+          "redundant_comparisons_preserve_components",
+          "entailed_gluing_iff_delivered",
+          "joint_endpoint_entailment_iff",
+          "comparison_evidence_satisfiable_iff",
+          "covered_mismatch_sound",
+          "forced_agreement_with_mismatches_iff",
+          "no_mismatch_witness_has_agreeing_model",
+          "forced_mismatch_iff_witness",
+          "inferred_mismatch_makes_defect_positive",
+          "binary_model_iff_comparison_evidence",
+          "binary_walk_sound",
+          "binary_walk_parity_unique",
+          "binary_comparisons_consistent_iff",
+          "disconnected_binary_pair_can_flip",
+          "binary_comparison_forced_iff",
+          "two_binary_mismatches_force_agreement",
+          "finite_comparison_model_iff_coloring",
+          "finite_agreement_forcing_iff",
+          "finite_mismatch_forcing_iff",
+          "three_colors_force_diamond_agreement",
+          "four_colors_allow_diamond_mismatch",
+          "retained_agreement_bounds_defect",
+          "waive_exactly_mismatching_probes",
+          "finite_joint_defect_budget_iff",
+          "finite_joint_zero_iff",
+          "pairwise_zero_can_force_joint_defect"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/latency_endpoints.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10595",
+      "code": "CW-M28-REPORT-FIBRES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Report fibres under update words and memory encodings",
+      "statement": "In CognitiveWarfare.Source.ReportFibers, 19 theorems check the following. If every update preserves report fibres, equal reports stay equal after any word, and the converse holds. Equality at depth n is equality after every word of length at most n, and a depth that does not grow at the next step gives equality after all words. Given a complete action list and decidable reports, two states first split at depth n exactly when some distinguishing word has length n and none is shorter, and a shortest distinguishing word has no loop shared by both runs. Guarded steps accept safe moves, keep the state otherwise, and keep safety along a run. A memory encoding that commutes with the updates and decodes the report predicts every future report, so equal memories give equal futures. The reversed pair commutes with the pair step, the first bit alone fails after a swap, a commuting memory with c values needs c at least the number of states that some future word separates pairwise, and an encoding with a section whose fibres carry equal reports and are kept by every update decodes the report through its representatives. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/report_fibers.rs, code/cognitive_warfare/src/memory_updates.rs, and code/cognitive_warfare/src/guarded_updates.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/report_fibers.rs (2 tests), code/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/cognitive_warfare/tests/future_equivalence_partition.rs (4 tests), code/cognitive_warfare/tests/future_memory.rs (3 tests), code/cognitive_warfare/tests/memory_updates.rs (3 tests), and code/cognitive_warfare/tests/guarded_updates.rs (3 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/ReportFibers.lean",
+        "lean_module": "CognitiveWarfare.Source.ReportFibers",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/report_fibers_verification.json",
+        "lean_theorems": [
+          "report_eq_after_word",
+          "fibers_preserved_from_all_words",
+          "sameAtDepth_iff_bounded_words",
+          "fixed_depth_iff_all_words",
+          "first_split_iff_shortest_word",
+          "shortest_word_has_no_pair_loop",
+          "guarded_step_accepts",
+          "guarded_step_retains",
+          "guarded_run_preserves",
+          "guarded_overwrite_refuses",
+          "guarded_overwrites_preserve",
+          "encoded_run_commutes",
+          "decoded_run_agrees",
+          "equal_memory_preserves_future",
+          "reversed_pair_commutes",
+          "reversed_pair_reads_after_word",
+          "first_bit_fails_after_swap",
+          "future_classes_require_memory",
+          "stable_partition_realizes_memory"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/report_fibers.rs",
+          "code/cognitive_warfare/src/memory_updates.rs",
+          "code/cognitive_warfare/src/guarded_updates.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10596",
+      "code": "CW-M28-GROUNDED-RANKING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Report-grounded ranking, admission budgets, and sync horizons",
+      "statement": "In CognitiveWarfare.Source.ReportGroundedRanking, 33 theorems check the following. A report collision excludes dominance, adjacent improvement gives pairwise improvement under transitivity, and a grounded trace has distinct reports, so a rank on reports exists exactly when the trace reports are distinct and the trace length is bounded by the carrier. Grounding is equivalent to factoring through an order on reports, unique on the image. Admission under a strictly charged budget fails within the initial budget, and with uncharged steps the combined bound of budget and carrier holds and is attained. Decision ticks with a stride stay within (n + 1) times the stride. Hold-sync and uniform-sync refusals occur within their stated bounds, which are attained, and the refusal routes, a fresh hold-sync refusal, and a uniform-sync order that fails before the lag are recorded. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/report_grounded_ranking.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+        "lean_module": "CognitiveWarfare.Source.ReportGroundedRanking",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/report_grounded_ranking_verification.json",
+        "lean_theorems": [
+          "collision_excludes_dominance",
+          "adjacent_implies_pairwise",
+          "grounded_trace_distinct",
+          "distinct_reports_have_index_rank",
+          "trace_rank_iff_distinct",
+          "grounded_trace_carrier_bound",
+          "report_order_agrees",
+          "grounding_iff_report_factor",
+          "report_factor_unique_on_image",
+          "report_order_strict",
+          "failed_step_before_capacity",
+          "step_into_repeat_can_improve",
+          "admitted_prefix_budget",
+          "admission_fails_by_budget",
+          "admission_fails_by_combined_bound",
+          "combined_admission_bound_attained",
+          "mixed_prefix_budget",
+          "charged_count_within_budget",
+          "mixed_admission_fails_by_budget",
+          "mixed_admission_combined_bound",
+          "uncharged_chain_bypasses_budget",
+          "mixed_admission_bound_attained",
+          "decision_tick_bound",
+          "hold_sync_first_refusal_bound",
+          "hold_sync_bound_attained",
+          "hold_sync_refusal_can_be_fresh",
+          "untimed_admission_can_wait",
+          "covered_uniform_sync_repeats",
+          "uniform_sync_first_failure",
+          "uniform_sync_skip_bound_attained",
+          "uniform_sync_clipped_first_failure",
+          "uniform_sync_refusal_routes",
+          "uniform_sync_order_can_fail_before_lag"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/report_grounded_ranking.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10597",
+      "code": "CW-M28-SHARED-RANKING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Shared report ranking exists exactly for acyclic relations",
+      "statement": "In CognitiveWarfare.Source.SharedReportRanking, 6 theorems check the following. A ranking excludes cycles, an acyclic chain has distinct entries, and an acyclic relation on a finite covering carrier has a rank bounded by the carrier length, so a shared rank exists exactly when the relation is acyclic, also for the relation of a finite family of traces. On three reports, the three relations 0 to 1 with 1 to 2, 1 to 2 with 2 to 0, and 2 to 0 with 0 to 1 each have a rank, and their union has none. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/shared_report_ranking.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/shared_report_ranking.rs (3 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/SharedReportRanking.lean",
+        "lean_module": "CognitiveWarfare.Source.SharedReportRanking",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/shared_report_ranking_verification.json",
+        "lean_theorems": [
+          "ranking_excludes_cycles",
+          "acyclic_chain_distinct",
+          "acyclic_has_bounded_rank",
+          "shared_rank_iff_acyclic",
+          "trace_family_rank_iff_acyclic",
+          "pairwise_rankings_can_fail_jointly"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/shared_report_ranking.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10598",
+      "code": "CW-M28-WHOLE-FIBRE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Whole-fibre acceptance is the greatest sound report-only acceptor",
+      "statement": "In CognitiveWarfare.Source.WholeFiberAcceptance, 3 theorems check the following. Accepting a report when every state with that report is correct is sound, every sound report-only acceptor accepts only such reports, and a report that no state has is accepted. No theorem uses an axiom. The Rust port code/cognitive_warfare/src/whole_fiber.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/whole_fiber.rs (2 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/WholeFiberAcceptance.lean",
+        "lean_module": "CognitiveWarfare.Source.WholeFiberAcceptance",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/whole_fiber_acceptance_verification.json",
+        "lean_theorems": [
+          "whole_fiber_sound",
+          "whole_fiber_maximal",
+          "empty_fiber_accepted"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/whole_fiber.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10599",
+      "code": "CW-M29-FIBRE-MINIMAX",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Fibre minimax in integer units with half-integer centres",
+      "statement": "In CognitiveWarfare.Source.FiberMinimax, 3 theorems check the following. With twice a prediction and twice an error allowance, a value between lo and hi is within hi - lo of the centre lo + hi, two endpoints within a radius force hi - lo at most the radius, and when every fibre has width at most the radius and one fibre attains it, the midpoint decoder meets the radius and every decoder needs an allowance of at least the radius. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/fiber_minimax.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/fiber_minimax.rs (3 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/FiberMinimax.lean",
+        "lean_module": "CognitiveWarfare.Source.FiberMinimax",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/fiber_minimax_verification.json",
+        "lean_theorems": [
+          "midpoint_within",
+          "endpoints_force_radius",
+          "attained_minimax"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/fiber_minimax.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10600",
+      "code": "CW-M29-INQUIRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Inquiry boundary: an old grammar ignores the second bit",
+      "statement": "In CognitiveWarfare.Source.InquiryBoundary, 8 theorems check the following. Every question of the old grammar gives equal answers on records with the same first bit, so the second bit is not definable there, while the expanded grammar reads it. The first bit recovers the current question and not the future one, and no deterministic postprocessing repairs a supplied collision. Calibration on one context does not force transfer to the other. Without a mandate there is no authorization, and a present field can hold invalid evidence. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/lib.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/inquiry_boundary.rs (15 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/InquiryBoundary.lean",
+        "lean_module": "CognitiveWarfare.Source.InquiryBoundary",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/inquiry_boundary_verification.json",
+        "lean_theorems": [
+          "old_questions_ignore_second",
+          "second_not_old_definable",
+          "expanded_second",
+          "current_recoverable_future_not",
+          "postprocess_cannot_repair_collision",
+          "calibration_does_not_force_transfer",
+          "no_mandate_no_authorization",
+          "present_can_be_invalid"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/lib.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10601",
+      "code": "CW-M29-INSTITUTIONS-CORE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Institutions core: relative non-identification and image recovery",
+      "statement": "In CognitiveWarfare.Source.InstitutionsCore, 8 theorems check the following. An admitted relation that preserves an invariant cannot relate states that the invariant separates. A question is recoverable from a summary exactly when it is constant on the summary fibres of the actual image, for one question and for a profile of questions. A side record recovers a question exactly when the question is constant on states with equal summary and equal side value, so distinct answers on one summary need distinct side codes. The equalities a = b and b = c with c different from a are contradictory, and a jointly acceptable action is acceptable to each party. This is the Paper 002 core with the image as a quotient, and InquiryBoundary imports it. Axioms used are within propext and Quot.sound.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+        "lean_module": "CognitiveWarfare.Source.InstitutionsCore",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/institutions_core_verification.json",
+        "lean_theorems": [
+          "relative_non_identification",
+          "recoverable_iff_fiber_constant",
+          "profile_fiber_constant_iff",
+          "profile_recoverable_iff",
+          "side_recovery_iff",
+          "distinct_answers_require_distinct_side_codes",
+          "joint_constraint_obstruction",
+          "joint_action_respects_each_constraint"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10602",
+      "code": "CW-M29-PROOF-KNOWLEDGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Proof-knowledge obligations on the reserve split",
+      "statement": "In CognitiveWarfare.Source.ProofKnowledgeObligations, 5 theorems check the following. A reserve a from 0 through 120 is compatible with observations of b when each observed b equals 100 - a, and the target asks 0 at most a and 0 at most 100 - a. An empty compatible set is never supported, the observation 20 supports the target, the observation -20 leaves compatible values that all miss the target, the observations 20 and -20 together leave none, and release without a mandate is refused. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/proof_obligations.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/proof_obligations.rs (2 tests) passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Source/ProofKnowledgeObligations.lean",
+        "lean_module": "CognitiveWarfare.Source.ProofKnowledgeObligations",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/proof_knowledge_obligations_verification.json",
+        "lean_theorems": [
+          "empty_never_supported",
+          "matched_positive_supported",
+          "matched_negative_refutes",
+          "conflicting_observations_empty",
+          "release_requires_mandate"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/proof_obligations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8032",
+      "code": "CW-RAT-LEAN-OWED",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Five core-Rat Lean files of the source are not carried",
+      "statement": "WeightedProfileDefect, RationalChshGluing, BinaryCycleFeasibility, OneClickGluing, and CochainExactness of the source repository use core Rat and grind, which bring in Classical.choice, so they are not in lean4/CognitiveWarfare/Source and none of their theorems is checked here. Porting them to the repository's Q rationals is owed. Bounded loss of the same milestones is DER-10576, the pairwise obstruction is DER-10577, and the context-graph boundary is DER-10578.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/weighted_profile_defect/README.md",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8033",
+      "code": "CW-PY-REPLAY-PORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Rust port of three Python replays of the source is owed",
+      "statement": "The source replays bell_neg_mass_next20/replay_next20.py and papers_009_011/replay_papers_009_011.py, with its test test_papers_009_011.py, are Python and are not carried, since omega_codex runs no Python. Porting them to Rust is owed. The fixtures they read are copied with DER-10569, and the Bell next-20 receipt is not replayed here.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8034",
+      "code": "CW-M29-INSTITUTION-RECEIPT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Institution Lean module builds but has no receipt",
+      "statement": "CognitiveWarfare.Source.Institution builds in the CognitiveWarfareSource library, but it imports Std.Tactic, whose source the receipt checker cannot hash, and its bytes are pinned by code/cognitive_warfare/src/proof_obligations.rs, so the import is not dropped here. It has no receipt, and its 8 theorems are not in the Lean inventory. They stay owed. The proof-knowledge theorems are DER-10602.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "lean4/CognitiveWarfare/Source/Institution.lean",
+          "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
       "id": "DER-11000",
       "code": "PEEL-ONE-FORM",
       "title": "Peel one form: a null set cut by k additive forms is reached by peeling k rows of a symmetric trilinear Bool form",
@@ -117454,6 +119555,361 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
           "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11300",
+      "code": "SHIFT-SUM-PHI1-TRANSLATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Least shift sum and Phi_1: twice Phi_1 on the complete graph for antisymmetric tables, with the loop and two-way residue no shift moves",
+      "statement": "In lean4/WitnessedDifference/ShiftSumPhiOne.lean (new core-only derivation on WitnessedDifference.GaugeCostDistance of DER-97; axioms within propext and Quot.sound; operational specification). The shift sum of DER-97 sums |e(x,y) + g x - g y| with unit weight over all n^2 ordered pairs of present terms, loops included. (1) For every table, the shift sum at g equals the loop sum plus the unit-weight objective phi1 on the complete graph K_n with links x -> y (x < y) counted twice, once with the 1-cochain e(x,y) and once with -e(y,x), both against the potential g (shiftSum_doubled): each ordered pair is one row of the linear system with (M gamma)(x,y) = gamma y - gamma x. (2) For a table antisymmetric on the present terms, the loops vanish (loopSum_antisymmetric) and the shift sum at g is exactly 2 * phi1 n e g (shiftSum_antisymmetric); the change cost of a well-formed such state is n + 2 * min_T phi1 n e T (cost3_antisymmetric_iff; a cost exists by cost3_exists of DER-97), and the two objectives have the same minimisers (minimisers_agree). (3) For every table and every shift, the shift sum is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay): the loop sum is an exact constant no shift moves, the two-way sum a lower bound attained pair by pair (pair_floor_attained) but in general not by one potential for all pairs; neither has a 1-cochain counterpart. (4) The translation is to K_n and differs from Phi_1 on the path 0 - 1 - 2 already on three terms: the antisymmetric table with e(0,1) = 1 is repaired at zero on the path, while phi1 on K_3 is at least 1 for every potential and equals 1 at T = 0 (phi1_K3_least, path_vs_complete); the state with one r(0,1) and one s(1,0) has this table and change cost 3 + 2 * 1 (tri_cost). Task, class and cost of the minima are those of Cost3 in DER-97 (change sequences, counted) and, for phi1, all potentials T : Nat -> Int with the unit-weight sum over the declared oriented pairs. Receipts: S0_lean_core_host and the receipts of DER-97 (additive cost target, carrier multiplicity, step histories). The presentation of ordered pairs as oriented links of K_n, with the reverse pair read with the cochain negated, is a definition here (phi1, shiftSum_doubled): it is the presentation OWE-37 asked to have stated. Not claimed: an identity with Phi_1 on a declared complex sparser than K_n beyond the three-term fixture, a closed form of the least shift sum for tables that are not antisymmetric, or a weighted Phi_1 whose weights are not those of K_n. Seven statement mutations fail to compile. This node discharges OWE-37.",
+      "research_map_refs": [
+        "N24",
+        "RT-11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M1_carrier_multiplicity",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
+        "lean_module": "WitnessedDifference.ShiftSumPhiOne",
+        "receipt_json": "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json",
+        "lean_theorems": [
+          "rowSum_mono",
+          "upper_congr",
+          "upper_mono",
+          "upper_add",
+          "gridSum_succ",
+          "gridSum_split",
+          "shiftSum_doubled",
+          "loopSum_antisymmetric",
+          "shiftSum_antisymmetric",
+          "cost3_antisymmetric_iff",
+          "minimisers_agree",
+          "shiftSum_ge_twoWay",
+          "pair_floor_attained",
+          "phi1_K3_unfold",
+          "phi1_K3_least",
+          "path_vs_complete",
+          "triState_table_fin",
+          "triState_table",
+          "triState_antisymmetric_fin",
+          "tri_cost"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/shift_sum_phi_one.rs",
+          "code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs",
+          "code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md",
+          "dag/derivations/03_finite_obstruction/floor_and_joints/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11301",
+      "code": "CORNER-FRAME-HOLONOMY",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges",
+      "statement": "In lean4/WitnessedDifference/CornerHolonomy.lean (new core-only derivation; no imports; every theorem uses no axioms; structural obstruction on a declared finite frame transport, no physical reading). Frames are integer 3 x 3 matrices; inside a face of a cube nothing turns the frame, and crossing the fold between two faces turns it by the quarter turn about the fold line taking one face normal to the next (fold_transports). (1) Around the corner where x = 1, y = 1, z = 1 meet, the holonomy fixes the normal of the starting face and turns its tangent plane by a quarter turn; it is not 1, its square is not 1, its fourth power is 1 (corner_holonomy_turns). Three squares meet there, one short of the four of a flat vertex: the deficit is read as the order of a map. (2) Around a point of a fold line away from the corners the loop crosses one fold out and back and the holonomy is 1 (fold_holonomy_trivial): bending without a corner leaves no trace. (3) The loops around two corners of the face x = 1 give quarter turns about that face's normal, one the inverse of the other since the loops run in opposite senses, and they commute (corners_agree_on_face): on a surface the holonomy stays abelian. (4) Two quarter-turn hinges along different lines do not commute (hinges_do_not_commute), and their loop is a turn of order three about the diagonal (1,-1,1), fixing no coordinate axis (two_hinge_loop_axis): holonomies compose, where the cochain curvature d1 omega of DER-53 adds. (5) With the supplied counts (V,E,F) = (8,12,6) for the cube and (26,48,24) for its 2 x 2 subdivision, the quarter-turn deficits 4 - k_v sum to 4 chi (cube_turn_count, arithmetic on those counts); fold points have holonomy 1 (fold_holonomy_trivial), and a loop around a face centre crosses no fold (not stated as a theorem). Reading, no theorem: no transport reads a length, so the holonomy is of degree zero in scale, against the linear scaling of d1 omega. Receipts: S0_lean_core_host and the fold transport rule (OWE-9300). Not claimed: a Regge action, dynamical lengths (IMG-08, OWE-46), a non-abelian gauge sector (IMG-07), or that hinges along different lines occur in a declared three-dimensional complex here; (4) is stated for the two hinge turns only. Seven statement mutations fail to compile.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "fold_transport_receipt"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CornerHolonomy.lean",
+        "lean_module": "WitnessedDifference.CornerHolonomy",
+        "receipt_json": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json",
+        "lean_theorems": [
+          "fold_transports",
+          "corner_holonomy_turns",
+          "fold_holonomy_trivial",
+          "corners_agree_on_face",
+          "hinges_do_not_commute",
+          "two_hinge_loop_axis",
+          "cube_turn_count",
+          "deficit_matches_holonomy"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/corner_holonomy.rs",
+          "code/rust/checks/checks_g02/tests/test_corner_holonomy.rs",
+          "code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md",
+          "dag/derivations/03_finite_obstruction/floor_and_joints/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9300",
+      "code": "FOLD-TRANSPORT-RULE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Fold transport rule: crossing a fold turns a frame by the quarter turn about the fold line",
+      "statement": "OWED: DER-11301 takes as its receipt that a frame carried across the fold between two faces of a cube is turned by the quarter turn about the shared line that takes one face normal to the next, and is not turned inside a face. It is the transport of the flattened strip of two squares read back in space. Owed: derive the rule from a declared developing map of two adjacent squares (each face a copy of the unit square, glued along one side), or from shift isometries of DER-9163, so that the turn is computed rather than supplied.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [
+        "fold_transport_receipt"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11020",
+      "code": "HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM",
+      "title": "Balanced residual against the least L1 residual: equal on the 3-cycle, 6|c| against 4|c| on two triangles sharing an edge",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N26",
+        "N27"
+      ],
+      "statement": "In lean4/WitnessedDifference/HarmonicResidualL1.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the claim is the row phi1_d_sel.rs of dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md, registered as OWE-3464, and no legacy code is copied; layer structural obstruction on two declared graphs, a finite-sum inequality only, no reading of any physical system). An integer claim on the edges of a directed graph is repaired by a vertex potential; the residual on an edge a to b is the claim minus (u b - u a); a residual is balanced when at every vertex the residual in equals the residual out; the cost is the sum of absolute residuals with unit weights. For every integer c: on the 3-cycle with claim (3c, 0, 0) the potential (0, 2c, c) leaves the balanced residual (c, c, c) (tri_harmonic_residual, tri_harmonic_balanced), every balanced residual of that claim equals it (tri_balanced_unique), every potential costs at least 3|c| (tri_lower_bound) and the balanced residual costs exactly 3|c| (tri_harmonic_cost, tri_harmonic_is_l1_minimal). On two triangles that share the edge 0 to 1, with claim 4c on that edge, the potential (0, 2c, c, c) leaves the balanced residual (2c, c, c, c, c) (two_harmonic_residual, two_harmonic_balanced), every balanced residual of that claim equals it (two_balanced_unique) and it costs 6|c| (two_harmonic_cost), while every potential costs at least 4|c| (two_lower_bound) and the zero potential costs exactly 4|c| (two_attained); so for c nonzero the balanced residual costs strictly more than the least cost (two_harmonic_not_l1_minimal) and no balanced residual reaches the least cost (two_no_balanced_minimiser). The legacy numbers are 3 on the 3-cycle and 6 against 4 on the two triangles (legacy_fixture_values). Minimum: task, repair the claim by a vertex potential; comparison class, every Int potential; cost measure, the sum of absolute residuals with unit weights; the values are 3|c| and 4|c| on these two fixtures and nothing is stated for other graphs, claims or weights. That the balanced residual is the least-squares one is the energy identity of DER-199 and is not restated. The legacy network-simplex solver and the legacy load formulas are not carried.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+        "lean_module": "WitnessedDifference.HarmonicResidualL1",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json",
+        "lean_theorems": [
+          "tri_harmonic_residual",
+          "tri_harmonic_balanced",
+          "tri_balanced_unique",
+          "tri_harmonic_cost",
+          "tri_lower_bound",
+          "tri_harmonic_is_l1_minimal",
+          "two_harmonic_residual",
+          "two_harmonic_balanced",
+          "two_balanced_unique",
+          "two_harmonic_cost",
+          "two_lower_bound",
+          "two_attained",
+          "two_harmonic_not_l1_minimal",
+          "two_no_balanced_minimiser",
+          "legacy_fixture_values"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_harmonic_residual_l1.rs",
+          "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11020_harmonic_residual_l1.md"
+        ],
+        "rust_correspondence": "The Rust module stores a graph as an edge list and mirrors the residual, the balance condition and the cost. The test compares, for every scale from -3 to 3, the least cost found by search over a box of potentials with the Lean values, the cost of the balanced residual with the Lean values, and the set of balanced residuals in the box with the single residual named in Lean.",
+        "rust_modules": [
+          "code/rust/src/spine/information/harmonic_residual_l1.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11021",
+      "code": "OBSERVER-CENSUS-SMALL-CARRIERS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Observer census on carriers of size 2 to 4 and six supplied observers on three-node graphs, recomputed against the recorded outputs",
+      "research_map_refs": [
+        "N14"
+      ],
+      "statement": "In lean4/WitnessedDifference/ObserverCensus.lean (new core-only finite census; axioms within propext and Quot.sound; no imports; every theorem is closed by decide; layer formal distinction on listed finite tables, no reading of any other system) and in code/rust/checks/checks_g07/tests/test_observer_census.rs. The statement for every carrier is DER-158 (nonconstant_common_iff_join_not_total); this node is a census on carriers of size 2, 3 and 4 and a comparison with two recorded legacy outputs, obs_factor_output.json and architectures_output.json under dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/ (legacy scripts obs_factor.py and architectures.py of CW at eb1089653539, Python, not carried). Lean, over the set partitions of the carrier listed as restricted growth strings: the fifteen listed partitions of four points have fifteen different kernels (parts4_distinct_kernels); for sizes 2, 3, 4 the numbers (partitions; ordered pairs with both members non-constant; of those with a total join; with neither member determining the other; of the last with the pair read together injective) are (2, 1, 0, 0, 0), (5, 16, 6, 6, 6) and (15, 196, 90, 120, 84) (census2, census3, census4); on every listed pair a non-constant common invariant is listed exactly when the join is not total (iff2, iff3, iff4); the recorded example on three points, classes {0,1}|{2} and {0,2}|{1}, has a total join, no non-constant common invariant, and is injective when read together (example_no_common, example_joint_injective). Rust recomputes every field of both recorded outputs with the kernel-join functions of code/rust/src/presentation/observers/kernels.rs and every field agrees; beyond the Lean numbers this covers kernel inclusion against the existence of a map between images, and the least number of extra two-valued readouts that, read with the first member, determine the second: on size 3, zero for 7 pairs and one for 9; on size 4, zero for 45, one for 135 and two for 16 (task, determine the second observer; comparison class, every family of two-valued readouts on the carrier; cost measure, the number of readouts; values found by search in Rust only, no lower bound beyond these sizes). Rust only, supplied observers on the 8 graphs on three labelled nodes: edge count (4 blocks) and the unlabelled graph (4 blocks) have the same kernel and each determines the coarse class (2 blocks) and the edge parity (2 blocks); the labelled-edge readout (2 blocks) is determined by none of the other four, determines none of them and shares only constant invariants with each; the coarse class and the parity share only constant invariants; all 20 ordered pairs match the recorded kernel order and join class counts. The supplied change observer, the number of edges on which two different graphs differ, takes 3 values on the 56 changes, determines the parity of the change in edge count and does not determine its sign. The observers are supplied tables; the legacy word for them is not carried as a claim.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ObserverCensus.lean",
+        "lean_module": "WitnessedDifference.ObserverCensus",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json",
+        "lean_theorems": [
+          "parts4_distinct_kernels",
+          "census2",
+          "census3",
+          "census4",
+          "iff2",
+          "iff3",
+          "iff4",
+          "example_no_common",
+          "example_joint_injective"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_observer_census.rs",
+          "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11021_observer_census.md",
+          "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/obs_factor_output.json",
+          "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/architectures_output.json"
+        ],
+        "rust_correspondence": "The Rust test enumerates the same restricted growth strings and recomputes the five census numbers of the Lean module for sizes 2, 3 and 4 with the kernel-join functions that mirror DER-158, then compares them, and every other field, with the two recorded outputs.",
+        "rust_modules": [
+          "code/rust/src/presentation/observers/kernels.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11030",
+      "code": "REPAIR-COST-LINEAR-PIECES",
+      "title": "Linear pieces of the least L1 repair cost: 2^k sign pieces for a sum of k absolute values, each needed, and piece counts on five graphs",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N26",
+        "N27"
+      ],
+      "statement": "In lean4/WitnessedDifference/RepairPieces.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 4.2, and nothing is copied from a legacy repository; layer formal distinction on integer lists and on five declared graphs, a finite-sum statement only, no reading of any physical system). Part 1, for every length k: there are 2^k sign lists (signs_length), and they are exactly the lists of that length with entries 1 or -1 (mem_signs, signs_sound); for every integer list h each sign piece s.h is at most the sum of absolute values of h (dot_le_sumAbs) and the piece that follows the signs of h reaches it (dot_signOf), so the sum of absolute values is the maximum of the listed sign pieces (sumAbs_is_max_of_sign_pieces); on the load s the piece s takes the value k and every other sign piece of that length is strictly below (dot_self, dot_le_length, piece_strict), so no listed piece can be left out (sign_piece_needed). Part 2, by decide: the number of edge labellings with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain none of the listed cycles is 2 on the 3-cycle, namely (1,1,1) and (-1,-1,-1) (tri_pieces), 6 on three parallel edges (theta_pieces), 6 on two triangles sharing an edge (diamond_pieces), 4 on two triangles sharing a vertex (eight_pieces) and 14 on the complete graph on four vertices (k4_pieces); 6 and 4 occur at the same number of independent cycles (count_not_a_function_of_cycle_rank). Minimum: task, write the sum of absolute values of h as a maximum of linear forms; comparison class, families of sign lists of length k; cost measure, the number of forms; value 2^k, and only that each sign list is needed within that family is carried. Read with DER-114 (least cost |h| on one cycle) Part 1 is the piece count 2^k for k cycles that meet only at vertices; the additivity of the least cost over such cycles is checked in Rust on one graph and is not a Lean statement. That the labellings of Part 2 are exactly the linear pieces of the least cost on every graph is OWE-9030.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RepairPieces.lean",
+        "lean_module": "WitnessedDifference.RepairPieces",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json",
+        "lean_theorems": [
+          "signs_length",
+          "mem_signs",
+          "signs_sound",
+          "dot_le_sumAbs",
+          "signOf_length",
+          "signOf_isSign",
+          "dot_signOf",
+          "dot_self",
+          "dot_le_length",
+          "piece_strict",
+          "sumAbs_is_max_of_sign_pieces",
+          "sign_piece_needed",
+          "tri_pieces",
+          "theta_pieces",
+          "diamond_pieces",
+          "eight_pieces",
+          "k4_pieces",
+          "count_not_a_function_of_cycle_rank"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_repair_pieces.rs",
+          "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11030_repair_pieces.md"
+        ],
+        "rust_correspondence": "The Rust module enumerates the conserved labellings with acyclic zero set for any edge list, deciding the cycle condition by merging endpoints where Lean uses a listed set of cycles. The test compares its counts with the five Lean counts, compares the least cost found by search over potentials with the largest piece value on small loads, checks that each piece is alone at the top on its own load, and compares the sum of absolute values with the largest sign piece for lengths up to 6.",
+        "rust_modules": [
+          "code/rust/src/spine/information/repair_pieces.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9030",
+      "code": "REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced residual, and the spanning-forest lemma",
+      "statement": "Three statements of the Omega Engine synthesis of 2026-11-16 (document 02, sections 3 and 4) are written by hand there and are carried here only on fixtures. Setting: a finite directed multigraph, an integer edge load, repair by a vertex potential, cost the sum of absolute residuals with unit weights. (a) Counting rule: the least cost is the largest value y.w over the edge labellings y with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain no cycle, and no such labelling can be left out. DER-11030 carries the counts on five graphs and the case of sign lists; Rust agrees on ten graphs and on small loads. (b) Cycle-disjointness criterion: the balanced residual has least cost for every load exactly when every edge lies on at most one cycle. DER-11020 carries one graph on each side. (c) Spanning-forest lemma: some least-cost potential has zero residual on a spanning forest, so an integer load has an integer least-cost potential. Owed: state each in Lean or Rust for every finite graph and register it, or record why it is not needed. Finite checks on 771 simple graphs and 236 multigraphs exist outside this repository.",
+      "research_map_refs": [
+        "N26"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11030_repair_pieces.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11040",
+      "code": "DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1",
+      "title": "A gauge additive on disjoint supports and homogeneous on each axis is a weighted L1; the unweighted L1 needs equal unit gauges of value 1",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 3, written against TFQ-0357, and nothing is copied from a legacy repository; layer formal distinction on integer sequences of finite support, no reading of any physical system). A gauge f sends such a sequence to an integer. DisjointAdditive: f (x + y) = f x + f y whenever at every index one of x, y is zero. AxisHomogeneous: f (c e_k) = |c| f (e_k) for every axis k and integer c. A disjoint-additive gauge is zero at zero (add_zero_zero, gauge_zero); the cut of x at index k + 1 is the cut at k plus the single entry x k on axis k, with disjoint supports (trunc_zero, trunc_succ, trunc_disjoint_single); so a gauge with both properties is a weighted L1 whose weight on axis i is f (e_i) (disjoint_additive_is_weighted_l1). If every unit vector below n has the same gauge w, then f x = w times the unweighted L1 of x (symmetric_is_multiple_of_l1, with sumTo_scale and sumTo_congr), and f is the unweighted L1 when w = 1 (normalised_symmetric_is_l1). The gauge |x 0| + 2 |x 1| has both properties (single_at_ne, single_at_self, weighted_disjoint_additive, weighted_axis_homogeneous, weighted_has_both_properties) and gives 2 on the unit vector of axis 1 where the unweighted L1 gives 1 (weighted_is_not_l1), so the two properties do not single out the unweighted L1 (two_properties_do_not_force_l1). Positivity and the triangle inequality are not used. No minimum is claimed. TFQ-0357 states that the two properties isolate L1 as the one such norm; its Lean file holds no uniqueness statement, and this node gives the form that holds: the weighted L1 gauges, and the unweighted one only with equal unit gauges of value 1. TFQ-0357 is not edited.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DisjointAdditiveGauge.lean",
+        "lean_module": "WitnessedDifference.DisjointAdditiveGauge",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+        "lean_theorems": [
+          "add_zero_zero",
+          "gauge_zero",
+          "trunc_zero",
+          "trunc_succ",
+          "trunc_disjoint_single",
+          "disjoint_additive_is_weighted_l1",
+          "sumTo_scale",
+          "sumTo_congr",
+          "symmetric_is_multiple_of_l1",
+          "normalised_symmetric_is_l1",
+          "weighted_disjoint_additive",
+          "single_at_ne",
+          "single_at_self",
+          "weighted_axis_homogeneous",
+          "weighted_has_both_properties",
+          "weighted_is_not_l1",
+          "two_properties_do_not_force_l1"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs",
+          "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11040_disjoint_additive_gauge.md"
+        ],
+        "rust_correspondence": "The Rust module decides the two properties on every vector of a box and reads the weights off the unit vectors. The test runs five gauges on vectors of length 2 and 3 with entries from -3 to 3 and compares, for each, the two properties with equality to its own weighted L1.",
+        "rust_modules": [
+          "code/rust/src/spine/information/disjoint_additive_gauge.rs"
         ]
       }
     }
@@ -161771,6 +164227,534 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-10563",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the card deletion runs on 511 bit inputs."
+    },
+    {
+      "from": "DER-154",
+      "to": "DER-10563",
+      "kind": "extends_to",
+      "note": "Records the card-deletion numerals beside the relational no-go at DER-154."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10564",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the fibre action criterion on 585 small cases."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10564",
+      "kind": "extends_to",
+      "note": "Records the fibre-action numerals beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10565",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the query closure, clean capacity, and design rows."
+    },
+    {
+      "from": "DER-201",
+      "to": "DER-10565",
+      "kind": "extends_to",
+      "note": "Records the query-closure numerals beside the contextual checks at DER-201."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10566",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the reserve pairs, method rotation, and order balance."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-10566",
+      "kind": "extends_to",
+      "note": "Records the reserve-pair numerals beside the institutional reading at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10567",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the growth-word census and the ranking grid."
+    },
+    {
+      "from": "DER-154",
+      "to": "DER-10567",
+      "kind": "extends_to",
+      "note": "Records the growth-word census beside the relational no-go at DER-154."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8031",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-117",
+      "to": "OWE-8031",
+      "kind": "motivates_bridge",
+      "note": "The trial labels and host records stay owed beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10568",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10535",
+      "to": "DER-10568",
+      "kind": "motivates_bridge",
+      "note": "The copied catalogue stays owed beside the atlas spine numerals at DER-10535."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10569",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10569",
+      "kind": "motivates_bridge",
+      "note": "The copied fixtures stay owed beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10570",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10559",
+      "to": "DER-10570",
+      "kind": "motivates_bridge",
+      "note": "The copied notes stay owed beside the checked-archive numerals at DER-10559."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10571",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10556",
+      "to": "DER-10571",
+      "kind": "motivates_bridge",
+      "note": "The copied notes stay owed beside the prefix-budget numerals at DER-10556."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10572",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10545",
+      "to": "DER-10572",
+      "kind": "motivates_bridge",
+      "note": "The copied notes stay owed beside the deficiency numerals at DER-10545."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10573",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10549",
+      "to": "DER-10573",
+      "kind": "motivates_bridge",
+      "note": "The copied notes stay owed beside the gluing numerals at DER-10549."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10574",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10535",
+      "to": "DER-10574",
+      "kind": "motivates_bridge",
+      "note": "The copied programme notes stay owed beside the atlas spine numerals at DER-10535."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10575",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the bounded binary query plans and the open-margin deadline."
+    },
+    {
+      "from": "DER-152",
+      "to": "DER-10575",
+      "kind": "extends_to",
+      "note": "Records the adaptive query theorems beside the query budget at DER-152."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10576",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the finite loss transfer, deficiency, and recovery bounds in integer units."
+    },
+    {
+      "from": "DER-10545",
+      "to": "DER-10576",
+      "kind": "extends_to",
+      "note": "Records the bounded-loss theorems beside the deficiency numerals at DER-10545."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10577",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the three pairwise-satisfiable constraints with no common point."
+    },
+    {
+      "from": "DER-200",
+      "to": "DER-10577",
+      "kind": "extends_to",
+      "note": "Records the pairwise obstruction beside the CHSH repair floor at DER-200."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10578",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the context-graph boundaries, syndromes, and the archived nine-point graph."
+    },
+    {
+      "from": "DER-10553",
+      "to": "DER-10578",
+      "kind": "extends_to",
+      "note": "Records the context-graph theorems beside the coboundary numerals at DER-10553."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10579",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the joint report stopping within the product of two carriers."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10579",
+      "kind": "extends_to",
+      "note": "Records the joint stopping theorems beside report-only acceptance at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10580",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the institutional and pooled belief divergence, threshold drift, and the room cascade."
+    },
+    {
+      "from": "DER-10542",
+      "to": "DER-10580",
+      "kind": "extends_to",
+      "note": "Records the source divergence module beside the drift numerals at DER-10542."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10581",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10525",
+      "to": "DER-10581",
+      "kind": "motivates_bridge",
+      "note": "The copied replay fixtures stay owed beside the warrant numerals at DER-10525."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10582",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10525",
+      "to": "DER-10582",
+      "kind": "motivates_bridge",
+      "note": "The copied replay fixtures stay owed beside the warrant numerals at DER-10525."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10583",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10525",
+      "to": "DER-10583",
+      "kind": "motivates_bridge",
+      "note": "The copied replay fixtures stay owed beside the warrant numerals at DER-10525."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10584",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10525",
+      "to": "DER-10584",
+      "kind": "motivates_bridge",
+      "note": "The copied replay fixtures stay owed beside the warrant numerals at DER-10525."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10585",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10525",
+      "to": "DER-10585",
+      "kind": "motivates_bridge",
+      "note": "The copied replay fixtures stay owed beside the warrant numerals at DER-10525."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10586",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10531",
+      "to": "DER-10586",
+      "kind": "motivates_bridge",
+      "note": "The copied census stays owed beside the archive index numerals at DER-10531."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10587",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the cap-bounded elimination search over permutations."
+    },
+    {
+      "from": "DER-10549",
+      "to": "DER-10587",
+      "kind": "extends_to",
+      "note": "Records the elimination search beside the gluing numerals at DER-10549."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10588",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the certified guarded transition planner."
+    },
+    {
+      "from": "DER-10556",
+      "to": "DER-10588",
+      "kind": "extends_to",
+      "note": "Records the planner theorems beside the prefix-budget numerals at DER-10556."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10589",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the checked archive append and recall."
+    },
+    {
+      "from": "DER-10559",
+      "to": "DER-10589",
+      "kind": "extends_to",
+      "note": "Records the archive theorems beside the checked-archive numerals at DER-10559."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10590",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the finite prefix budget invariants."
+    },
+    {
+      "from": "DER-10556",
+      "to": "DER-10590",
+      "kind": "extends_to",
+      "note": "Records the prefix invariants beside the prefix-budget numerals at DER-10556."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10591",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the bounded intervention planning with finite support."
+    },
+    {
+      "from": "DER-152",
+      "to": "DER-10591",
+      "kind": "extends_to",
+      "note": "Records the intervention planning theorems beside the query budget at DER-152."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10592",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the tap and delete card programs."
+    },
+    {
+      "from": "DER-154",
+      "to": "DER-10592",
+      "kind": "extends_to",
+      "note": "Records the card programs beside the relational no-go at DER-154."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10593",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the finite-support gluing, the minimum-defect solver, and running intersection."
+    },
+    {
+      "from": "DER-10553",
+      "to": "DER-10593",
+      "kind": "extends_to",
+      "note": "Records the support gluing theorems beside the coboundary numerals at DER-10553."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10594",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the latency endpoints, comparison evidence, and finite stream seeds."
+    },
+    {
+      "from": "DER-10556",
+      "to": "DER-10594",
+      "kind": "extends_to",
+      "note": "Records the latency theorems beside the prefix-budget numerals at DER-10556."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10595",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the report fibres under update words and memory encodings."
+    },
+    {
+      "from": "DER-10561",
+      "to": "DER-10595",
+      "kind": "extends_to",
+      "note": "Records the report fibre theorems beside the stop and memory numerals at DER-10561."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10596",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the report-grounded ranking, admission budgets, and sync horizons."
+    },
+    {
+      "from": "DER-154",
+      "to": "DER-10596",
+      "kind": "extends_to",
+      "note": "Records the grounded ranking theorems beside report-grounded improvement at DER-154."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10597",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the shared report ranking exists exactly for acyclic relations."
+    },
+    {
+      "from": "DER-10562",
+      "to": "DER-10597",
+      "kind": "extends_to",
+      "note": "Records the shared ranking theorems beside the ranking numerals at DER-10562."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10598",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the whole-fibre acceptance is the greatest sound report-only acceptor."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10598",
+      "kind": "extends_to",
+      "note": "Records the whole-fibre theorems beside report-only acceptance at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10599",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the fibre minimax in integer units with half-integer centres."
+    },
+    {
+      "from": "DER-219",
+      "to": "DER-10599",
+      "kind": "extends_to",
+      "note": "Records the integer-unit minimax beside the decoder minimax at DER-219."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10600",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the inquiry boundary: an old grammar ignores the second bit."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-10600",
+      "kind": "extends_to",
+      "note": "Records the inquiry boundary beside the side-record minimum at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10601",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the institutions core: relative non-identification and image recovery."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-10601",
+      "kind": "extends_to",
+      "note": "Records the institutions core beside the side-record minimum at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10602",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the proof-knowledge obligations on the reserve split."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-10602",
+      "kind": "extends_to",
+      "note": "Records the proof-knowledge theorems beside the side-record minimum at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8032",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10576",
+      "to": "OWE-8032",
+      "kind": "motivates_bridge",
+      "note": "The core-Rat files stay owed beside the bounded-loss theorems at DER-10576."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8033",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-10517",
+      "to": "OWE-8033",
+      "kind": "motivates_bridge",
+      "note": "The Bell replay port stays owed beside the paper 003 Bell numerals at DER-10517."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8034",
+      "kind": "requires_admission",
+      "note": "Lean core host admission stays required while this node is owed."
+    },
+    {
+      "from": "DER-209",
+      "to": "OWE-8034",
+      "kind": "motivates_bridge",
+      "note": "The institution receipt stays owed beside the side-record minimum at DER-209."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-11000",
       "kind": "requires_admission",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
@@ -161822,6 +164806,150 @@
       "to": "OWE-9010",
       "kind": "motivates_bridge",
       "note": "The count against every later report and the chromatic-number statement stay owed beside the checked equivalence."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11300",
+      "kind": "requires_admission",
+      "note": "Node DER-11300 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-11300",
+      "kind": "requires_admission",
+      "note": "The cost statement goes through Cost3 of DER-97, booked against the additive cost target."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-11300",
+      "kind": "requires_admission",
+      "note": "The cost statement goes through Cost3 of DER-97, booked against carrier multiplicity and step histories."
+    },
+    {
+      "from": "DER-97",
+      "to": "DER-11300",
+      "kind": "derives",
+      "note": "DER-11300 rewrites shiftSum and cost3_iff_min of DER-97 as Phi_1 on the complete graph."
+    },
+    {
+      "from": "DER-11300",
+      "to": "OWE-37",
+      "kind": "extends_to",
+      "note": "DER-11300 discharges the carrier translation between the least shift sum and Phi_1."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11301",
+      "kind": "requires_admission",
+      "note": "Node DER-11301 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "OWE-9300",
+      "to": "DER-11301",
+      "kind": "requires_admission",
+      "note": "DER-11301 is booked against the fold transport rule."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9300",
+      "kind": "requires_admission",
+      "note": "Node OWE-9300 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-53",
+      "to": "DER-11301",
+      "kind": "derives",
+      "note": "DER-11301 answers the cochain-versus-deficit split of DER-53 with a deficit read as the order of a frame map."
+    },
+    {
+      "from": "DER-11301",
+      "to": "IMG-08",
+      "kind": "extends_to",
+      "note": "Scale-free deficits as frame holonomy are the first step toward the simplicial gravity stage; dynamical lengths stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11020",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-11020",
+      "kind": "extends_to",
+      "note": "cycle_unit_minimum gives the least cost on one cycle; this node compares it with the balanced residual and adds a graph with two cycles through one edge; cited, not imported."
+    },
+    {
+      "from": "DER-199",
+      "to": "DER-11020",
+      "kind": "extends_to",
+      "note": "The split of DER-199 names the balanced part and its energy identity; here its L1 cost is compared with the least L1 cost; cited, not imported."
+    },
+    {
+      "from": "DER-11020",
+      "to": "OWE-3464",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11021",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-158",
+      "to": "DER-11021",
+      "kind": "extends_to",
+      "note": "The census runs the Rust mirror of DER-158 over every pair of partitions of carriers of size 2 to 4 and over the supplied observers on three-node graphs."
+    },
+    {
+      "from": "DER-11021",
+      "to": "OWE-3634",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation; the statement for every carrier is DER-158."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11030",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-11030",
+      "kind": "extends_to",
+      "note": "cycle_unit_minimum gives least cost |h| on one cycle; this node counts the linear pieces of a sum of such costs and of the least cost on four further graphs; cited, not imported."
+    },
+    {
+      "from": "DER-11020",
+      "to": "DER-11030",
+      "kind": "extends_to",
+      "note": "The two graphs of DER-11020 are the 3-cycle and the two triangles on a shared edge; here their piece counts are 2 and 6; cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9030",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the three statements on every finite graph."
+    },
+    {
+      "from": "DER-11030",
+      "to": "OWE-9030",
+      "kind": "motivates_bridge",
+      "note": "The counting rule on every graph, the cycle-disjointness criterion and the spanning-forest lemma stay owed beside the checked fixtures."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11040",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "TFQ-0357",
+      "to": "DER-11040",
+      "kind": "extends_to",
+      "note": "TFQ-0357 checks that L1 has disjoint additivity and degree-1 homogeneity and that two other gauges lack one each; this node states what the two properties give, the weighted L1 gauges; cited, not imported, and TFQ-0357 is not edited."
     }
   ],
   "admissions_catalog": {
@@ -161920,15 +165048,16 @@
     "f3_mean_value_witness_admission": "OWE-204",
     "f4_real_gibbs_weight_admission": "OWE-205",
     "recovered_claim_intake_2026_11_16": "OWE-3000",
-    "snf_retirement_intake_2026_11_17": "OWE-7999"
+    "snf_retirement_intake_2026_11_17": "OWE-7999",
+    "fold_transport_receipt": "OWE-9300"
   },
   "buckets": {
     "DERIVED": {
-      "count": 733,
+      "count": 766,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2612,
+      "count": 2631,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -161937,9 +165066,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 733 derived results (checked by 13787 constructive Lean 4.33.0 theorems across 540 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2590 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3355-node derivation DAG is explicitly typed as DERIVED (733), OWED (2612), or IMAGINED (10), all 13787 theorems across 540 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 766 derived results (checked by 14316 constructive Lean 4.33.0 theorems across 569 modules with 100% theorem coverage and Rust check programs), 2631 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2606 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3407-node derivation DAG is explicitly typed as DERIVED (766), OWED (2631), or IMAGINED (10), all 14316 theorems across 569 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

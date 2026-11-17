@@ -22,23 +22,23 @@ A milestone is done only when this file says done. The lowest milestone that is 
 - M13 cochain and context boundaries: done
 - M14 guarded query and latency planning: done
 - M15 report fibers, memory, and ranking: done
-- M16 synthetic trials and repository audit: not done
-- M17 claim graph, catalogue, and axiom census: not done
-- M18 observer editions, Bell replay, and obligation fixtures: not done
-- M19 report memory, admission, and comparison horizons: not done
-- M20 query and intervention planning: not done
-- M21 deficiency and recovery certificates: not done
-- M22 gluing, cycles, and cochain repair: not done
-- M23 programme claim ledger and experiments: not done
-- M24 plans, budgets, and self-step: not done
-- M25 integer loss and rational profile defect: not done
-- M26 cycle, CHSH, click, and pairwise obstruction: not done
-- M27 cochain exactness and section gluing: not done
-- M28 report words, ranking, stopping, and latency: not done
-- M29 institution, inquiry, and perception divergence: not done
-- M30 observer-context replay fixtures: not done
-- M31 institution replay fixtures: not done
-- M32 deception-correction replay fixtures: not done
-- M33 situated-practice replay fixtures: not done
-- M34 finite-cover replay fixtures: not done
-- M35 archive reading and owed-node census: not done
+- M16 synthetic trials and repository audit: registered as DER-10563..DER-10567 (LEAN4_AND_RUST_VERIFIED) and OWE-8031 (owed)
+- M17 claim graph, catalogue, and axiom census: registered as DER-10568 (owed)
+- M18 observer editions, Bell replay, and obligation fixtures: registered as DER-10569 (owed)
+- M19 report memory, admission, and comparison horizons: registered as DER-10570 (owed)
+- M20 query and intervention planning: registered as DER-10571 (owed)
+- M21 deficiency and recovery certificates: registered as DER-10572 (owed)
+- M22 gluing, cycles, and cochain repair: registered as DER-10573 (owed)
+- M23 programme claim ledger and experiments: registered as DER-10574 (owed)
+- M24 plans, budgets, and self-step: registered as DER-10575 (LEAN4_VERIFIED)
+- M25 integer loss and rational profile defect: registered as DER-10576 (LEAN4_VERIFIED)
+- M26 cycle, CHSH, click, and pairwise obstruction: registered as DER-10577 (LEAN4_VERIFIED)
+- M27 cochain exactness and section gluing: registered as DER-10578 (LEAN4_VERIFIED)
+- M28 report words, ranking, stopping, and latency: registered as DER-10579 (LEAN4_VERIFIED)
+- M29 institution, inquiry, and perception divergence: registered as DER-10580 (LEAN4_AND_RUST_VERIFIED)
+- M30 observer-context replay fixtures: registered as DER-10581 (owed)
+- M31 institution replay fixtures: registered as DER-10582 (owed)
+- M32 deception-correction replay fixtures: registered as DER-10583 (owed)
+- M33 situated-practice replay fixtures: registered as DER-10584 (owed)
+- M34 finite-cover replay fixtures: registered as DER-10585 (owed)
+- M35 archive reading and owed-node census: registered as DER-10586 (owed)

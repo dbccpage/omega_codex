@@ -1,0 +1,85 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ContextGraphBoundary.lean",
+  "source_sha256": "a442c8d076d36b519447d522bcccd401ac173301e33a313dd34972d9de12745b",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "parity_counts_odd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_boundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_has_zero_syndrome": [
+      "propext",
+      "Quot.sound"
+    ],
+    "route_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_iff_zero_syndrome": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dual_null_iff_constant_on_components": [],
+    "boundary_iff_orthogonal_to_dual_null": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_syndrome_iff_boundary_difference": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixed_root_chain_realizes_its_syndrome": [
+      "propext",
+      "Quot.sound"
+    ],
+    "syndrome_zero_off_roots": [
+      "propext"
+    ],
+    "minimum_boundary_distance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "archived_context_connected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "archived_boundary_iff_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "archived_ones_minimum_distance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "archived_ones_not_a_boundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "even_star_ones_are_boundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_click_implies_boundary_ones": [
+      "propext",
+      "Quot.sound"
+    ],
+    "even_star_no_one_click": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "45dec9850bc8d710a7d83ec4b93eb37e89b13e1c",
+  "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "rustc_version": "1.99.0",
-  "platform": "windows-x86_64",
-  "recorded_at": "2026-11-13T04:04:44+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-17T07:43:06+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -32,7 +32,7 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs": "e3982eeec2262f6288a76bdd30f29a836460b2e5b0f4b9e6d0cae501017f559a",
-    "docs/wdp_located_cell_prices_verification.json": "80496ca542e16846114fb70733eb4a96d455fb2f6aaac181f23084cf4dbcbb02",
+    "dag/derivations/06_wdp/lean_receipts/wdp_located_cell_prices_verification.json": "80496ca542e16846114fb70733eb4a96d455fb2f6aaac181f23084cf4dbcbb02",
     "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
     "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
     "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
