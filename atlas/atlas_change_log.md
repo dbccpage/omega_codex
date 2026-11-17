@@ -6,6 +6,24 @@
 
 Registered `lean4/Computation/PeelOneForm.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust search `code/rust/src/spine/information/peel_one_form.rs`. Lean checks that a null set cut out by at most k additive forms is reached by peeling k rows of the trilinear form, and conversely. The Rust search decides, for a cubic Boolean polynomial on up to 64 variables and a fixed k, whether a linear map of rank at most k makes every fibre quadratic, and returns the map or none; it agrees with exhaustive search on 6 to 8 variables and each answer is checked by evaluation. The count that bounds the search (9, 945, 893025 branches for k = 1, 2, 3) is written by hand and stays owed. The third-difference criterion of DER-9808 is the starting point; the one-form and two-form examples agree with DER-9807 and DER-9809. No search of the literature has been made.
 
+## Perception divergence cascades
+
+[DER-10542](atlas_claim_ledger.md#der-10542) through [DER-10544](atlas_claim_ledger.md#der-10544), with [OWE-8025](atlas_claim_ledger.md#owe-8025). [Derivation](../dag/derivations/cw_migration/der_10542_perception_divergence.md).
+
+Added the threshold drift, the residual and collision numerals, and the threshold-count cascade. Actor names, flight labels, and the assumption essay stay owed. The fibre criterion remains at DER-117.
+
+
+## Code manipulation arena
+
+[DER-10539](atlas_claim_ledger.md#der-10539) through [DER-10541](atlas_claim_ledger.md#der-10541), with [OWE-8024](atlas_claim_ledger.md#owe-8024). [Derivation](../dag/derivations/cw_migration/der_10539_code_arena.md).
+
+Added the Cramer residual identities, the vacuous counter and audit rungs, and the mixed-batch routing numerals. Seat names, transcript prose, and rumor text stay owed. The fibre criterion remains at DER-117.
+## Atlas spine manuscript and claim ledger
+
+[DER-10535](atlas_claim_ledger.md#der-10535) through [DER-10538](atlas_claim_ledger.md#der-10538), with [OWE-8021](atlas_claim_ledger.md#owe-8021), [OWE-8022](atlas_claim_ledger.md#owe-8022), and [OWE-8023](atlas_claim_ledger.md#owe-8023). [Derivation](../dag/derivations/cw_migration/der_10535_atlas_spine.md).
+
+Added the report-fibre fixtures, the CHSH and click numerals, the ranking and cochain numerals, and the ledger status sum. Manuscript prose, individual ledger rows, and change-log notes stay owed. The fibre criterion remains at DER-117.
+
 ## Research dossiers, curriculum, and archive indexes
 
 [DER-10531](atlas_claim_ledger.md#der-10531) through [DER-10534](atlas_claim_ledger.md#der-10534), with [OWE-8018](atlas_claim_ledger.md#owe-8018), [OWE-8019](atlas_claim_ledger.md#owe-8019), and [OWE-8020](atlas_claim_ledger.md#owe-8020). [Derivation](../dag/derivations/cw_migration/der_10531_research_dossiers.md).

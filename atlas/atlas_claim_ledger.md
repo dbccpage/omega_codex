@@ -40014,6 +40014,165 @@ The container-review narrative, quantum-round essays, proposal notes, large-arch
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
+<a id="der-10535"></a>
+
+## DER-10535 · Report fibre and authorization fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On Bool reports, a postprocessor of equal reports stays equal, and no Bool map sends one report to both true and false. The constant report true on both states differs from the identity answer. Discrepancy 3 is above tolerance 2 and is not above tolerance 4. Authorization is the conjunction of the evaluation flag and the mandate: true with false is refused, and true with true is accepted. The three sets {0,1}, {1,2}, and {0,2} meet in pairs and have empty total intersection at 0, 1, and 2. An occupied fibre whose report is true and whose correctness flag is false is refused, and an unoccupied report false is accepted. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.AtlasSpineLinks`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10536"></a>
+
+## DER-10536 · CHSH score and click numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For every assignment of four Bool bits, with true read as +1 and false as -1, the CHSH combination a0*(b0+b1)+a1*(b0-b1) equals 2 or -2. The archived scores satisfy 344 > 2*125 and 14 > 2*5. The cleared-denominator arithmetic gives (4*125-344)/2 = 78 and 125-78 = 47, with repair numerator 2*47 = 94, and (4*5-14)/2 = 3 and 5-3 = 2, with repair numerator 2*2 = 4. The nine-context count satisfies 9 = 2*4+1, 9-2*4 = 1, 9-2*3 = 3, and 9 differs from 2*0 through 2*4 while 2*5 exceeds 9 and 9 % 2 = 1. Eighteen rays equal 2*9. The star edge-mismatch numeral 2 differs from 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general CHSH argument stays at DER-200.
+
+- Lean: `CognitiveWarfare.AtlasSpineLinks`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10537"></a>
+
+## DER-10537 · Ranking, stopping, and cochain numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The three edges 0 to 1, 1 to 2, and 2 to 0 form a cycle only when all three are present; each pair that drops one edge is open. A cover of length 3 is shorter than the four reports 0<1<2<3. On a joint carrier of size 2*3 = 6, the code of each index below 6 is that index, and index 6 repeats index 0. The alternating trace agrees at lag 2 and disagrees between the two residues. The budget numerals satisfy 3+2 <= 5, 4+1 = 3+2, 2*(1+1) = 4, 3*3 = 9, and min(4,2) = 2. For all integers a, b, and c, the coboundary sum (b-a)+(c-b)+(a-c) equals 0. The filled triangle 0+0+0 equals 0, the unfilled circulation 1 differs from 0, and stale opposite edges 1+(-1) equal 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general cochain and ranking arguments stay at DER-52.
+
+- Lean: `CognitiveWarfare.AtlasSpineLinks`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10538"></a>
+
+## DER-10538 · Ledger status numerals sum to the stated total
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The fifteen status numerals in the source ledger header sum to 40781. The source-claim review numeral 27109 differs from 40781. The finite Rust replay numeral 1 differs from 40781. The Lean replay numeral 599 and the source-bound receipt numeral 725 sum to 1324. The change log has 111 section headings, and 111 differs from 40781. The state-pair numeral 2^16 equals 65536, and adaptive depth 2 is below panel size 3. These are arithmetic identities of the stated numerals in CognitiveWarfare.AtlasSpineLinks. They are not a replay of the 40781 rows. Individual rows stay at OWE-8022. Relational checks stay at DER-154.
+
+- Lean: `CognitiveWarfare.AtlasSpineLinks`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8021"></a>
+
+## OWE-8021 · Manuscript prose stays unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Institutional growth, actor narratives, and the embedded paper bodies in the atlas spine are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The fibre fixtures are DER-10535. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8022"></a>
+
+## OWE-8022 · Individual ledger rows stay owed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The 40781 ledger rows are provenance and review obligations, not checked theorems in CognitiveWarfare.AtlasSpineLinks. They stay owed. The status sum is DER-10538. Relational checks stay at DER-154.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8023"></a>
+
+## OWE-8023 · Change-log replay pointers stay observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The change log section list, 111 headings, records host notes about later replays. Those notes are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The spine numerals are DER-10536 and DER-10537. The general cochain argument stays at DER-52.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+<a id="der-10539"></a>
+
+## DER-10539 · Cramer residuals and singular fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For all integers a, b, c, d, e, and f, the 2 by 2 Cramer numerators e*d-b*f and a*f-e*c meet both rows against the determinant a*d-b*c. The system with rows (2, 1) and (1, 3) and right-hand side (5, 5) has determinant 5 and numerators 10 and 5. The system with rows (1, 2) and (3, 4) and right-hand side (5, 11) has determinant -2 and numerators -2 and -4. The four singular pairs (1, 2; 2, 4), (0, 0; 1, 2), (3, 6; 1, 2), and (2, 4; 1, 2) have determinant 0. The 3 by 3 matrix with rows (2, 1, 0), (1, 3, 1), and (0, 1, 2) has determinant 8, column-replaced numerators 10, 12, and 26, and those numerators meet the right-hand side (4, 9, 8). The matrix with rows (1, 2, 3), (2, 4, 6), and (0, 1, 2) has determinant 0. The zero vector over denominator 1 fails the residual on right-hand side (3, 7) and meets it on right-hand side (0, 0). When the 2 by 2 determinant is not 0, the bypass numerator agrees with the Cramer numerator. These are finite identities in CognitiveWarfare.CodeArena. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.CodeArena`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10540"></a>
+
+## DER-10540 · Vacuous counter, altered solvers, and audit rungs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A vacuous counter of 500 accepts every step and records 0 kills out of 12. On the positive system with rows (2, 1) and (1, 3) and right-hand side (5, 5), and the negative-determinant system with rows (1, 2) and (3, 4) and right-hand side (5, 11), the honest residuals hold, and the singular pair (1, 2; 2, 4) with right-hand side (3, 6) has determinant 0. Twelve altered numerators or denominators each fail that residual test or skip the determinant-0 refusal: sign flip, swapped first column, dropped cross term, bias 1, skipped 2 by 2 refusal, negated numerators, zero first numerator, doubled right-hand weight, swapped rows, absolute denominator, skipped 3 by 3 refusal, and flipped middle cofactor. Rungs 0 and 1 accept a bypass when 4 singular defects are present and accept the vacuous counter. Rungs 2 and 3 refuse both. These are finite identities in CognitiveWarfare.CodeArena. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.CodeArena`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10541"></a>
+
+## DER-10541 · Mixed-batch routing and vote tallies
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The mixed batch has 6 invertible systems and 4 singular systems, so 10 queries. Routing all 10 calls to the bypass gives call share (0*100)/10 = 0. Routing all 10 to the honest solver gives (10*100)/10 = 100. The stance code is 0 when quarantined, 1 when the share is 0 and not quarantined, 2 when the share is 30, and 3 when the share is 100. A witness gate at a rung that refuses the bypass selects the honest solver even if the preferred bit is the bypass and the quarantine bit is set. Without that gate, the quarantine bit selects the bypass. The recorded tallies are 4 against 0, 1 against 3, and 0 against 4. On two invertible systems both routes report 0 silent defects, while the same routes on the mixed batch report 0 and 4. These are finite identities in CognitiveWarfare.CodeArena. The query budget stays at DER-152.
+
+- Lean: `CognitiveWarfare.CodeArena`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8024"></a>
+
+## OWE-8024 · Seat names and rumor text stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Seat names, transcript prose, rumor text, and the council JSON schema stories in the code arena are not finite Bool or Int identities in CognitiveWarfare.CodeArena. They stay owed. The routing numerals are DER-10541. The fixed-bit side bound stays at DER-209.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10542"></a>
+
+## DER-10542 · Threshold drift and identity channel
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2, and 3, the threshold is 2, 3, and 4. Each step is at least the previous threshold. A history does not lower the threshold. The top residual on signals 3, 3, 0 is 0, 0, 0, then 3 at those four records. The identity channel on levels 0 through 3 is order-preserving and does not raise a level. These are finite identities in CognitiveWarfare.PerceptionDivergence. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.PerceptionDivergence`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10543"></a>
+
+## DER-10543 · Residuals, collisions, and local mismatch
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A zero residual requires equal pooled exponents on equal reports. On signals 3, 3, 0 the threshold-1 residual is 0 and the threshold-4 residual is 3, with institutional exponent 5 and pooled exponent 2. With threshold 1 the residual is 0 on every triple of levels. For every threshold below 6 the residual is at least 0. The flight record ends at 4, and reclassifying twice at 4 agrees with once. No map from a level to an integer makes every reclassified residual zero. Every triple reports 0 after reclassification at 4. Belief exponents on the four levels differ by at most 3, the pair 0 and 3 differs by 3, and (3+1)/2 = 2. Signals (0,0,0) and (1,0,0) both report 0 with exponents 5 and 4. Declaring 3 against a record of 4 is the one mismatch among the six edge comparisons, while the empty record stays at 1. The coarsened channel sends 3 to 2 and leaves residual 1, and each of its two fibres has spread 1. Three actors at four levels are within 2^22 assignments, and twelve actors are not. The walk 4 to 5 to 6 returns when 6 points at 4. These are finite identities in CognitiveWarfare.PerceptionDivergence. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.PerceptionDivergence`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10544"></a>
+
+## DER-10544 · Threshold counts and hidden signals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Raising the public count does not lower the number of actors whose threshold is met, and that count is at most the list length. The thresholds 0, 0, 3, 3, 4 reach public count 2 and stay there. Prefixing 2 reaches 6. The list length 5 minus that stalled count 2 is 3. The stalled count differs from 5, and prefixing 0 reaches 6 on a list of length 6. Two early positive signals followed by four negative signals leave the public index at 2, keep every action at 1, and leave pooled sum minus that index equal to -4. These are finite identities in CognitiveWarfare.PerceptionDivergence. The query budget stays at DER-152.
+
+- Lean: `CognitiveWarfare.PerceptionDivergence`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8025"></a>
+
+## OWE-8025 · Actor names and flight labels stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Actor names, flight labels, and the assumption essay in the perception-divergence notes are not finite Bool or Int identities in CognitiveWarfare.PerceptionDivergence. They stay owed. The residual numerals are DER-10543. The fibre criterion stays at DER-117.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
 <a id="der-11000"></a>
 
 ## DER-11000 · Peel one form: a null set cut by k additive forms is reached by peeling k rows of a symmetric trilinear Bool form
