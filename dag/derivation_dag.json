@@ -6090,7 +6090,7 @@
       "module": "CognitiveWarfare.TestCiv.WitnessIndependence",
       "source": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
       "receipt": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json",
-      "theorems_checked": 28,
+      "theorems_checked": 36,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -119465,7 +119465,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Test civ slice 1: repeaters add no witnesses",
-      "statement": "In CognitiveWarfare.TestCiv.WitnessIndependence, 28 theorems check the following for a civ of numbered actors, each of which may have observed a claim, may have heard it from listed actors, and may wear an authority mark. The origins of a belief are the observers reached by walking back along heard within a stated step budget, and its witness count is their number. A relay that did not observe and heard from one actor has that actor's origins one step later. An actor that neither observed nor heard has no origins. If nobody observed, every belief has zero origins however the actors cite each other, so a ring of n+1 citing voices has none. The count does not read the authority mark. With one observer and n repeaters each repeater has exactly 1 witness at budget 2, for every n. With k observers, one outlet that heard from all of them, and n repeaters of the outlet, each repeater has exactly k witnesses at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 witnesses. No function of the number of voices returns the witness count. The step budget is a term of the slice: it is not shown sufficient in general in Lean. Axioms used are within propext and Quot.sound. The Rust twin code/cognitive_warfare/src/witness_independence.rs is listed under rust_modules; its crate tests code/cognitive_warfare/tests/witness_independence.rs (7 tests, including all 65,536 civs on 4 actors, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree) passed on 2026-11-17 and are this node's Rust checks.",
+      "statement": "In CognitiveWarfare.TestCiv.WitnessIndependence, 36 theorems check the following for a civ whose actors are the elements of Fin size, so that every hearing link and every query names an actor of the civ; each actor may have observed a claim, may have heard it from listed actors, and may wear an authority mark. The origins of a belief are the observing actors reached by walking back along heard within a stated step budget, and the count is their number: the distinct declared observing actors reachable through the supplied hearing graph. A relay that did not observe and heard from one actor has that actor's origins one step later. An actor that neither observed nor heard has no origins. If nobody observed, every belief has zero origins however the actors cite each other, so a ring of n+1 citing voices has none. Reach does not read the authority mark, so changing the marks of a civ leaves its origins unchanged. With one observer and n repeaters each repeater has exactly 1 origin at budget 2, for every n. With k observers, one outlet that heard from all of them, and n repeaters of the outlet, each repeater has exactly k origins at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 origins. No function of the number of voices returns the count. That budget size always suffices is owed as OWE-8035. The count is provenance deduplication; it does not by itself make two signals independent. Axioms used are within propext and Quot.sound. The Rust twin code/cognitive_warfare/src/witness_independence.rs is listed under rust_modules: its checked constructor refuses unequal tables and dangling hearing endpoints, and queries for unknown actors are refused. Its crate tests code/cognitive_warfare/tests/witness_independence.rs (9 tests, including all 1,048,576 civs on 4 actors with self-links, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree, and counterexamples showing that the size of a union of origin sets is not a two-signal criterion) passed on 2026-11-17 and are this node's Rust checks; the local gate cw_witness_independence runs them.",
       "research_map_refs": [
         "N15"
       ],
@@ -119488,18 +119488,26 @@
           "filter_upto_zero",
           "filter_upto_all",
           "length_filter_upto_lt",
+          "map_map_own",
+          "allFin_val",
+          "any_map_own",
+          "length_filter_map_own",
+          "count_allFin",
+          "decide_fin_eq",
           "relay_inherits",
           "unsourced_has_no_origin",
           "no_observer_no_origin",
           "no_observer_count_zero",
           "ring_voices_without_witness",
           "authority_not_counted",
+          "authority_same_origins",
           "star_source",
           "star_repeater",
           "star_one_witness",
           "fan_source",
           "fan_outlet",
           "fan_repeater",
+          "fan_count",
           "fan_k_witnesses",
           "fan_outlet_k_witnesses",
           "six_sources_thousand_repeaters",
@@ -119513,6 +119521,33 @@
         "rust_modules": [
           "code/cognitive_warfare/src/witness_independence.rs"
         ],
+        "doc_refs": [
+          "dag/derivations/test_civ/der_10603_witness_independence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8035",
+      "code": "CIV-01-FUEL-BOUND",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Test civ: a step budget of size always suffices",
+      "statement": "On a civ of size n in CognitiveWarfare.TestCiv.WitnessIndependence, every observer that reach finds at some budget is found at budget n: every reachable origin has a path within n steps of this evaluator. DER-10603 states each count at the budget it uses (2 or 3); no Lean theorem checks this bound. The Rust crate test code/cognitive_warfare/tests/witness_independence.rs checks it on all civs of 4 actors only, which leaves larger civs open.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/test_civ/der_10603_witness_independence.md",
           "atlas/atlas_claim_ledger.md"
@@ -165455,6 +165490,18 @@
     },
     {
       "from": "OWE-01",
+      "to": "OWE-8035",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms stay required while this node is owed."
+    },
+    {
+      "from": "DER-10603",
+      "to": "OWE-8035",
+      "kind": "motivates_bridge",
+      "note": "The witness counts are stated at fixed budgets; the general budget bound is owed."
+    },
+    {
+      "from": "OWE-01",
       "to": "OWE-8032",
       "kind": "supplies_terms",
       "note": "Lean core host admission stays required while this node is owed."
@@ -165805,7 +165852,7 @@
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2632,
+      "count": 2633,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -165814,9 +165861,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14465 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3414-node derivation DAG is explicitly typed as DERIVED (772), OWED (2632), or IMAGINED (10), all 14465 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14473 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2633 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2583 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3415-node derivation DAG is explicitly typed as DERIVED (772), OWED (2633), or IMAGINED (10), all 14473 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

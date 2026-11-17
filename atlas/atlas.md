@@ -84,7 +84,7 @@ The synthetic trials are DER-10563 through DER-10567 in `CognitiveWarfare.Synthe
 
 ## Test civilization
 
-The test civ builds the cognitive warfare actors and institutions up into a civilization of actors, institutions, claims and channels. Slice 1 is DER-10603 in `CognitiveWarfare.TestCiv.WitnessIndependence`: the independent witnesses behind a belief are the observers upstream of it, so a thousand repeaters of one outlet that heard six sources stand on six witnesses. Design note and proposed taxonomy: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
+The test civ builds the cognitive warfare actors and institutions up into a civilization of actors, institutions, claims and channels. Slice 1 is DER-10603 in `CognitiveWarfare.TestCiv.WitnessIndependence`: it counts the distinct declared observers upstream of a belief, so a thousand repeaters of one outlet that heard six sources go back to six observers. The count is provenance deduplication, not by itself signal independence; the general step budget is OWE-8035. Design note and proposed taxonomy: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
 
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
