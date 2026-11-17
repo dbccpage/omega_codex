@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d8032a4625c66c4ad8ef0de63928cf547ae01579",
+  "commit": "9bbdf173a6a1e8e71e83628652d3df1a13390170",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.99.0",
   "platform": "windows-x86_64",
-  "recorded_at": "2026-11-17T23:14:35+00:00",
+  "recorded_at": "2026-11-17T23:50:15+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -32,9 +32,9 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs": "89c7f2149c94cd984e1ab3bfaded53cb37d35cf795a0db5eea0f1cb325d7e4d4",
-    "dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json": "74cc41c5f1e3baf633f5bc800e11ef9d9783a64e8c42fcdcf07dacced2040f38",
+    "dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json": "0a7fa91bb98db3af002c3d1e67ec36cc2c1082f8658b89545616011ccdfee775",
     "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
-    "lean4/WitnessedDifference/NineReadings.lean": "cb855e22bb795d6b3f544f094bfeb6e98f25a4fddcef8f5504df6bd6688e9bc0"
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }
