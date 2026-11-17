@@ -5478,7 +5478,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 804.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 848.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -9396,7 +9396,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9407,7 +9406,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9418,7 +9416,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9429,7 +9426,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9440,7 +9436,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9584,7 +9579,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_divergence.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9827,13 +9821,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-8033` — CW-PY-REPLAY-PORT: Rust port of three Python replays of the source is owed
+#### `OWE-8033` — CW-PY-REPLAY-PORT: Rust port of three Python replays of the source, checked only by crate tests
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**

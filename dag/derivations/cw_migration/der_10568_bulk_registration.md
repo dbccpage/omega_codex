@@ -42,7 +42,7 @@ A node is derived only when a check that the DAG validator admits binds it: a Le
 | DER-10601 | M29 | DERIVED | LEAN4_VERIFIED | `CognitiveWarfare.Source.InstitutionsCore`, 8 theorems |
 | DER-10602 | M29 | DERIVED | LEAN4_VERIFIED | `CognitiveWarfare.Source.ProofKnowledgeObligations`, 5 theorems |
 | OWE-8032 | M25..M27 | OWED | OPEN_PROOF_OBLIGATION | nothing yet |
-| OWE-8033 | M18 | OWED | OPEN_PROOF_OBLIGATION | nothing yet |
+| OWE-8033 | M18 | OWED | OPEN_PROOF_OBLIGATION | Rust port in code/cognitive_warfare, crate tests only |
 | OWE-8034 | M29 | OWED | OPEN_PROOF_OBLIGATION | nothing yet |
 
 ## Notes copied for M19 to M22
@@ -55,7 +55,7 @@ A node is derived only when a check that the DAG validator admits binds it: a Le
 ## Not carried
 
 - OWE-8032: WeightedProfileDefect, RationalChshGluing, BinaryCycleFeasibility, OneClickGluing, and CochainExactness use core Rat and grind, which bring in Classical.choice.
-- OWE-8033: the Python replays of the Bell next-20 receipt and of papers 009 to 011.
+- OWE-8033: the Python replays of the Bell next-20 receipt and of papers 009 to 011. They are ported to Rust in code/cognitive_warfare (2026-11-17); the port is checked by crate tests and the two replay bins, which the validator does not admit, so the node stays open.
 - OWE-8034: CognitiveWarfare.Source.Institution builds, but it imports Std.Tactic, whose source the receipt checker cannot hash, and its bytes are pinned by the crate. The import was dropped from MinimumRSI, PairwiseGlobalObstruction, and ProofKnowledgeObligations, which build without it.
 
 No new axiom is declared. Lean receipts are in dag/derivations/cw_migration/lean_receipts/.

@@ -117780,7 +117780,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Observer editions, Bell replay, and obligation fixtures copied",
-      "statement": "Copied to dag/derivations/cw_migration/source/: the Bell next-20 receipt, the declared-coverage README, the institution and institution-case fixtures, the observer-context change set, README, and four tickets, the presentation fixture, the proof-knowledge fixtures and README, and the research-restoration receipt. The crate test code/cognitive_warfare/tests/finite_decisions.rs, 13 tests, reads institution.json, presentations.json, and the frozen demo.json, and passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. No test reads the other files. The node stays owed. The Rust port of the Bell next-20 replay and of the papers 009 to 011 replay is OWE-8033. The fibre criterion stays at DER-117.",
+      "statement": "Copied to dag/derivations/cw_migration/source/: the Bell next-20 receipt, the declared-coverage README, the institution and institution-case fixtures, the observer-context change set, README, and four tickets, the presentation fixture, the proof-knowledge fixtures and README, and the research-restoration receipt. The crate test code/cognitive_warfare/tests/finite_decisions.rs, 13 tests, reads institution.json, presentations.json, and the frozen demo.json, and passed on 2026-11-17. These crate tests lie outside code/rust, so the DAG validator does not admit them as Rust checks. The crate bin replay_bell_neg_mass_next20 reproduced the Bell next-20 receipt on 2026-11-17, and is not admitted as a Rust check either. No check reads the other files. The node stays owed. The Rust port of the Bell next-20 replay and of the papers 009 to 011 replay is recorded at OWE-8033. The fibre criterion stays at DER-117.",
       "research_map_refs": [
         "N15"
       ],
@@ -117795,10 +117795,22 @@
         "lean_theorems": [],
         "rust_checks": [],
         "rust_modules": [
+          "code/cognitive_warfare/src/archived_lean.rs",
+          "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+          "code/cognitive_warfare/src/bin/replay_observer_context.rs",
+          "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
           "code/cognitive_warfare/src/finite_decisions.rs",
           "code/cognitive_warfare/src/finite_decisions/canonical_json.rs",
           "code/cognitive_warfare/src/finite_decisions/oracle.rs",
-          "code/cognitive_warfare/src/finite_decisions/replay.rs"
+          "code/cognitive_warfare/src/finite_decisions/replay.rs",
+          "code/cognitive_warfare/src/papers_009_011.rs",
+          "code/cognitive_warfare/src/papers_009_011/assertion_audit.rs",
+          "code/cognitive_warfare/src/papers_009_011/blind_source.rs",
+          "code/cognitive_warfare/src/papers_009_011/epistemic_witnesses.rs",
+          "code/cognitive_warfare/src/papers_009_011/institution.rs",
+          "code/cognitive_warfare/src/papers_009_011/institutional_correction.rs",
+          "code/cognitive_warfare/src/papers_009_011/py.rs",
+          "code/cognitive_warfare/src/papers_009_011/situated_inquiry.rs"
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json",
@@ -119308,8 +119320,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Rust port of three Python replays of the source is owed",
-      "statement": "The source replays bell_neg_mass_next20/replay_next20.py and papers_009_011/replay_papers_009_011.py, with its test test_papers_009_011.py, are Python and are not carried, since omega_codex runs no Python. Porting them to Rust is owed. The fixtures they read are copied with DER-10569, and the Bell next-20 receipt is not replayed here.",
+      "title": "Rust port of three Python replays of the source, checked only by crate tests",
+      "statement": "The source replays bell_neg_mass_next20/replay_next20.py and papers_009_011/replay_papers_009_011.py, with its test test_papers_009_011.py, are ported to Rust in code/cognitive_warfare: src/archived_lean.rs, src/papers_009_011.rs with its seven submodules, and the bins replay_bell_neg_mass_next20 and replay_papers_009_011; the bin replay_observer_context was changed to share src/archived_lean.rs. On 2026-11-17 the crate test code/cognitive_warfare/tests/papers_009_011.rs passed its 23 tests and both bins exited 0. The Bell bin elaborates the archived BellNegMass.lean with Lean 4.35.0, and its fresh receipt equalled dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json. The papers bin's fresh Lean axiom output equalled the three committed axiom receipts, and its four suites equalled their committed JSON receipts. With no Python here, the source's Python-to-Rust cross-checks are replaced by these comparisons with committed receipts. The crate lies outside code/rust, so the DAG validator admits none of these as Rust checks, and it records a discharge only through a DERIVED node with Lean theorems. No such node checks the port, so the node stays open.",
       "research_map_refs": [
         "N15"
       ],
@@ -119323,6 +119335,20 @@
         "receipt_json": null,
         "lean_theorems": [],
         "rust_checks": [],
+        "rust_modules": [
+          "code/cognitive_warfare/src/archived_lean.rs",
+          "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+          "code/cognitive_warfare/src/bin/replay_observer_context.rs",
+          "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
+          "code/cognitive_warfare/src/papers_009_011.rs",
+          "code/cognitive_warfare/src/papers_009_011/assertion_audit.rs",
+          "code/cognitive_warfare/src/papers_009_011/blind_source.rs",
+          "code/cognitive_warfare/src/papers_009_011/epistemic_witnesses.rs",
+          "code/cognitive_warfare/src/papers_009_011/institution.rs",
+          "code/cognitive_warfare/src/papers_009_011/institutional_correction.rs",
+          "code/cognitive_warfare/src/papers_009_011/py.rs",
+          "code/cognitive_warfare/src/papers_009_011/situated_inquiry.rs"
+        ],
         "doc_refs": [
           "dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",

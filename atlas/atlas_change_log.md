@@ -4,7 +4,7 @@
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
 
-Added the synthetic trial nodes, one node for each of M17 to M35, and one node for each further registered Lean module of the source tree. Milestones with no Lean receipt and no Rust check under code/rust stay owed. The five core-Rat Lean files, the Rust port of the three replays, and the Institution module stay owed.
+Added the synthetic trial nodes, one node for each of M17 to M35, and one node for each further registered Lean module of the source tree. Milestones with no Lean receipt and no Rust check under code/rust stay owed. The five core-Rat Lean files and the Institution module stay owed. The three Python replays are ported to Rust in code/cognitive_warfare and checked by the crate test papers_009_011.rs and two replay bins; [OWE-8033](atlas_claim_ledger.md#owe-8033) records the port and stays open, because crate tests are not admitted as Rust checks.
 
 ## Floor pieces and the L1/L2 joints
 

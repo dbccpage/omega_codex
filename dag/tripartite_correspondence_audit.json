@@ -4,7 +4,7 @@
   "claim_hygiene_scope": {
     "supports": "A strict, deterministic audit of all 3407 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 670 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2728 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 670 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 308 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 670 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2606 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -39,7 +39,7 @@
       "gated_nodes": 244,
       "gated_execution_verified": 98,
       "gated_recorded_under_python": 143,
-      "rust_mechanized": 308,
+      "rust_mechanized": 309,
       "prose_documented": 3407,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 758
@@ -50,7 +50,7 @@
     "nodes_with_rust_checks_count": 773,
     "rust_verified": true,
     "rust_files_present": 1160,
-    "rust_mechanized_nodes_count": 308
+    "rust_mechanized_nodes_count": 309
   },
   "perfected_nodes": [
     "DER-52",
@@ -255005,10 +255005,22 @@
           "ungated_execution_evidence": null,
           "rust_mechanization": {
             "rust_modules": [
+              "code/cognitive_warfare/src/archived_lean.rs",
+              "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+              "code/cognitive_warfare/src/bin/replay_observer_context.rs",
+              "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
               "code/cognitive_warfare/src/finite_decisions.rs",
               "code/cognitive_warfare/src/finite_decisions/canonical_json.rs",
               "code/cognitive_warfare/src/finite_decisions/oracle.rs",
-              "code/cognitive_warfare/src/finite_decisions/replay.rs"
+              "code/cognitive_warfare/src/finite_decisions/replay.rs",
+              "code/cognitive_warfare/src/papers_009_011.rs",
+              "code/cognitive_warfare/src/papers_009_011/assertion_audit.rs",
+              "code/cognitive_warfare/src/papers_009_011/blind_source.rs",
+              "code/cognitive_warfare/src/papers_009_011/epistemic_witnesses.rs",
+              "code/cognitive_warfare/src/papers_009_011/institution.rs",
+              "code/cognitive_warfare/src/papers_009_011/institutional_correction.rs",
+              "code/cognitive_warfare/src/papers_009_011/py.rs",
+              "code/cognitive_warfare/src/papers_009_011/situated_inquiry.rs"
             ]
           }
         },
@@ -257906,7 +257918,7 @@
       "code": "CW-PY-REPLAY-PORT",
       "bucket": "OWED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Rust port of three Python replays of the source is owed",
+      "title": "Rust port of three Python replays of the source, checked only by crate tests",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -257933,7 +257945,7 @@
         },
         "mechanization": {
           "status": "MISSING",
-          "language": null,
+          "language": "rust",
           "scripts_count": 0,
           "scripts": [],
           "all_scripts_exist": false,
@@ -257944,7 +257956,22 @@
           "gated_checks": [],
           "ungated_checks": [],
           "ungated_execution_evidence": null,
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/cognitive_warfare/src/archived_lean.rs",
+              "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+              "code/cognitive_warfare/src/bin/replay_observer_context.rs",
+              "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
+              "code/cognitive_warfare/src/papers_009_011.rs",
+              "code/cognitive_warfare/src/papers_009_011/assertion_audit.rs",
+              "code/cognitive_warfare/src/papers_009_011/blind_source.rs",
+              "code/cognitive_warfare/src/papers_009_011/epistemic_witnesses.rs",
+              "code/cognitive_warfare/src/papers_009_011/institution.rs",
+              "code/cognitive_warfare/src/papers_009_011/institutional_correction.rs",
+              "code/cognitive_warfare/src/papers_009_011/py.rs",
+              "code/cognitive_warfare/src/papers_009_011/situated_inquiry.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
