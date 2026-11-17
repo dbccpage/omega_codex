@@ -1,0 +1,71 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+  "source_sha256": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "tri_harmonic_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_harmonic_balanced": [],
+    "tri_balanced_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_harmonic_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_harmonic_is_l1_minimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_harmonic_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_harmonic_balanced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_balanced_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_harmonic_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_harmonic_not_l1_minimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_no_balanced_minimiser": [
+      "propext",
+      "Quot.sound"
+    ],
+    "legacy_fixture_values": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

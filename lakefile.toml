@@ -519,6 +519,8 @@ roots = [
   "WitnessedDifference.DiscreteHodgeSplit",
   # Sequential retention (DER-11010): a summary read with a later report; core only.
   "WitnessedDifference.SequentialRetention",
+  # Harmonic residual against the least L1 residual (DER-11020, discharges OWE-3464); core only.
+  "WitnessedDifference.HarmonicResidualL1",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",

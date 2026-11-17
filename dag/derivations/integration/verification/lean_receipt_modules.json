@@ -5274,6 +5274,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.HarmonicResidualL1",
+      "namespace": "WitnessedDifference.HarmonicResidualL1.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/lean_receipts/wdp_harmonic_residual_l1_verification.json"
     }
   ]
 }

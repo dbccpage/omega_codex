@@ -80,3 +80,4 @@ pub mod f2_score_bounds;
 pub mod peel_one_form;
 
 pub mod sequential_retention;
+pub mod harmonic_residual_l1;

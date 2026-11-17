@@ -37,6 +37,12 @@ Added the triangle census, the losing-mass prices, the separator packing numeral
 
 Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
 
+## Two recovered claims discharged: balanced residual against least L1, and the observer census
+
+[DER-11020](atlas_claim_ledger.md#der-11020) discharges [OWE-3464](atlas_claim_ledger.md#owe-3464). [DER-11021](atlas_claim_ledger.md#der-11021), with [DER-158](atlas_claim_ledger.md#der-158), discharges [OWE-3634](atlas_claim_ledger.md#owe-3634). [Derivation 1](../dag/derivations/03_finite_obstruction/der_11020_harmonic_residual_l1.md). [Derivation 2](../dag/derivations/06_wdp_presentation/der_11021_observer_census.md).
+
+Registered `lean4/WitnessedDifference/HarmonicResidualL1.lean` (15 theorems, core only, no imports, axioms within propext and Quot.sound) with the Rust mirror `code/rust/src/spine/information/harmonic_residual_l1.rs`. On the 3-cycle the balanced residual reaches the least L1 cost. On two triangles that share an edge it costs 6|c| against a least cost of 4|c|, and no balanced residual reaches the least cost. The least-squares reading of the balanced residual stays with DER-199 and is not restated. `code/rust/checks/checks_g07/tests/test_observer_census.rs` recomputes in Rust every field of the two recorded legacy outputs of the observer census, on carriers of size 2 to 4 and on the eight graphs on three labelled nodes, and every field agrees. The statement for every carrier is DER-158; the intake link from DER-158 to OWE-3634 became its discharge link. The legacy Python is not carried. No reading of the supplied observers is made.
+
 ## Sequential retention: what a summary must keep when a later report will be read with it
 
 [DER-11010](atlas_claim_ledger.md#der-11010), with [OWE-9010](atlas_claim_ledger.md#owe-9010). [Derivation](../dag/derivations/09_information/der_11010_sequential_retention.md).
