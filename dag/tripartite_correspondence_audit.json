@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3354 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 662 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2684 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3355 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 663 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2684 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 662 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 277 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 663 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 278 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2589 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3354,
-    "perfected_count": 662,
+    "total_nodes": 3355,
+    "perfected_count": 663,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 2684,
     "bucket_counts": {
-      "DERIVED": 731,
+      "DERIVED": 732,
       "OWED": 2613,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 726,
+      "lean_verified": 727,
       "lean_partial": 3,
       "lean_missing": 2625,
-      "checks_present": 759,
+      "checks_present": 760,
       "checks_missing": 2595,
-      "gated_nodes": 241,
-      "gated_execution_verified": 95,
+      "gated_nodes": 242,
+      "gated_execution_verified": 96,
       "gated_recorded_under_python": 143,
-      "rust_mechanized": 277,
-      "prose_documented": 3354,
+      "rust_mechanized": 278,
+      "prose_documented": 3355,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 744
+      "nodes_with_ungated_checks": 745
     },
-    "lean_formalized_total_theorems": 13829,
-    "lean_formalized_total_modules": 543,
-    "unique_rust_checks": 443,
-    "nodes_with_rust_checks_count": 759,
+    "lean_formalized_total_theorems": 13846,
+    "lean_formalized_total_modules": 544,
+    "unique_rust_checks": 445,
+    "nodes_with_rust_checks_count": 760,
     "rust_verified": true,
-    "rust_files_present": 1056,
-    "rust_mechanized_nodes_count": 277
+    "rust_files_present": 1059,
+    "rust_mechanized_nodes_count": 278
   },
   "perfected_nodes": [
     "DER-52",
@@ -714,7 +714,8 @@
     "DER-704",
     "DER-11020",
     "DER-11021",
-    "DER-11030"
+    "DER-11030",
+    "DER-11040"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -254741,6 +254742,114 @@
           ],
           "research_map_refs": [
             "N26"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11040",
+      "code": "DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "A gauge additive on disjoint supports and homogeneous on each axis is a weighted L1; the unweighted L1 needs equal unit gauges of value 1",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.DisjointAdditiveGauge",
+          "source_file": "lean4/WitnessedDifference/DisjointAdditiveGauge.lean",
+          "receipt_file": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "add_zero_zero",
+            "gauge_zero",
+            "trunc_zero",
+            "trunc_succ",
+            "trunc_disjoint_single",
+            "disjoint_additive_is_weighted_l1",
+            "sumTo_scale",
+            "sumTo_congr",
+            "symmetric_is_multiple_of_l1",
+            "normalised_symmetric_is_l1",
+            "weighted_disjoint_additive",
+            "single_at_ne",
+            "single_at_self",
+            "weighted_axis_homogeneous",
+            "weighted_has_both_properties",
+            "weighted_is_not_l1",
+            "two_properties_do_not_force_l1"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs",
+            "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs",
+              "commit": "ce7c31cd923c459d3b1aab02f58afe3a892e4a55",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_disjoint_additive_gauge_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/disjoint_additive_gauge.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/09_information/der_11040_disjoint_additive_gauge.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
           ],
           "all_docs_exist": true
         }
