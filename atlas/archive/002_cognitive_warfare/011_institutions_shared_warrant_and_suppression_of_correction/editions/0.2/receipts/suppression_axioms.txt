@@ -1,0 +1,10 @@
+'SuppressionEdition.five_voices_are_listed' does not depend on any axioms
+'SuppressionEdition.logged_block_is_recoverable' does not depend on any axioms
+'SuppressionEdition.dropped_block_is_not_recoverable' does not depend on any axioms
+'SuppressionEdition.later_observer_payload_is_none_when_dropped' does not depend on any axioms
+'SuppressionEdition.missing_write_access_is_not_suppression' does not depend on any axioms
+'SuppressionEdition.unblocked_writer_is_not_suppression' does not depend on any axioms
+'SuppressionEdition.outsider_is_not_suppression' does not depend on any axioms
+'SuppressionEdition.suppression_is_distinct_from_other_failure_names' does not depend on any axioms
+'SuppressionEdition.payload_does_not_change_suppression_class' does not depend on any axioms
+'SuppressionEdition.frankfurt_block_needs_no_false_content' does not depend on any axioms

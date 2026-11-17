@@ -1,0 +1,22 @@
+'SameAssertion.case_a_same_claim_same_worlds' does not depend on any axioms
+'SameAssertion.case_a_salience_changes' does not depend on any axioms
+'SameAssertion.case_b_same_claim_worlds_differ' does not depend on any axioms
+'SameAssertion.case_b_drops_only_unwelcome_consenting_world' does not depend on any axioms
+'SameAssertion.hope_changes_salience_not_worlds' depends on axioms: [propext]
+'SameAssertion.prayer_changes_salience_not_worlds' depends on axioms: [propext]
+'SameAssertion.prayer_leaves_welcome_unsettled' does not depend on any axioms
+'SameAssertion.dreaming_does_not_admit_its_world' depends on axioms: [propext]
+'SameAssertion.reasoning_reweights_salience_on_fixed_mask' depends on axioms: [propext]
+'SameAssertion.inference_does_not_shrink_mask' depends on axioms: [propext]
+'SameAssertion.learning_admits_consensual_welcome' does not depend on any axioms
+'SameAssertion.learning_rejects_nonconsensual_welcome' does not depend on any axioms
+'SameAssertion.religion_admits_testimony_only_under_rule' does not depend on any axioms
+'SameAssertion.religion_without_rule_adds_no_worlds' does not depend on any axioms
+'SameAssertion.case_a_has_global_section' does not depend on any axioms
+'SameAssertion.specified_cover_overlap_has_no_global_section' does not depend on any axioms
+'SameAssertion.gf2_kiss_cover_has_a_solution' does not depend on any axioms
+'SameAssertion.gf2_conflict_has_no_solution' does not depend on any axioms
+'SameAssertion.agreeing_overlap_is_a_coboundary' does not depend on any axioms
+'SameAssertion.two_point_overlap_is_always_a_coboundary' does not depend on any axioms
+'SameAssertion.triangle_agreement_is_exact' does not depend on any axioms
+'SameAssertion.triangle_conflict_is_not_a_coboundary' does not depend on any axioms

@@ -1,0 +1,14 @@
+'SituatedInquiry.enacted_coupling_breaks_static_readout' does not depend on any axioms
+'SituatedInquiry.no_static_decoder_recovers_enacted_step' does not depend on any axioms
+'SituatedInquiry.budget_exhaustion_not_refuted' depends on axioms: [propext]
+'SituatedInquiry.budget_exhaustion_not_supported' depends on axioms: [propext]
+'SituatedInquiry.uncalibrated_record_rejected_even_if_true_bit' does not depend on any axioms
+'SituatedInquiry.unlinked_record_rejected_even_if_true_bit' does not depend on any axioms
+'SituatedInquiry.intuition_accurate_in_training_fails_under_shift' does not depend on any axioms
+'SituatedInquiry.matched_cadence_opposite_task_value' does not depend on any axioms
+'SituatedInquiry.proxy_positive_while_objective_declines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SituatedInquiry.persistent_proxy_loop_after_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SituatedInquiry.proxy_loop_internal_exit_blind' does not depend on any axioms
+'SituatedInquiry.rehearsal_succeeds_locally_fails_transfer' does not depend on any axioms
+'SituatedInquiry.manufactured_urgency_distinguished_from_genuine_limit' does not depend on any axioms
+'SituatedInquiry.zero_friction_forced_not_geodesic' depends on axioms: [propext]
