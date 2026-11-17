@@ -167,6 +167,8 @@ Registered `lean4/WitnessedDifference/TallyLadder.lean` (36 theorems, core only,
 
 Same day, second pass: the module now has 85 theorems. Three-run tallies glue exactly when c³+3c ≤ 2, by two explicit symmetric joints at eight times the table scale (13 and 9 orbits), and at every number of runs gluing forces 2p² < d², so every gluing rational c stays below 1/√2. Sixteen statement mutations fail to compile. The exact rung for N ≥ 4 and the limit of the ladder stay open.
 
+Same day, review fixes: the module now has 97 theorems. At zero runs every report glues, so the every-N cap needs N ≥ 1. The N-run tables are 0 on wrong-parity cells, and with the hypothesis of the every-N cap read at (4d, 4p) for two runs and at (2d, 2p) for three, the tallies glue exactly under the two- and three-run caps. Eighteen statement mutations fail to compile. The Rust replay now also evaluates the square on every assignment, pairs it with the n-run tables rebuilt from run lists, and extends the two- and three-run joints by zero.
+
 ## Finite reconstruction certificate soundness
 
 [DER-9163](atlas_claim_ledger.md#der-9163) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).

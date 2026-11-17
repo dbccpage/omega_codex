@@ -21,8 +21,15 @@ four tallies reproduces the four observed pair tables exactly, where each pair t
   gluing forces `2p² < d²`, i.e. `|c| < 1/√2` (`all_runs_cap`). The proof pairs the sum of
   two squares `(d A0 - p(B0+B1))² + (d A1 - p(B0-B1))²` with the tables, which gives
   `2R(d² - 2p²)` with `R > 0` the second moment of a tally, and uses that `d² = 2p²` has
-  no integer solution with `d ≠ 0` (`sq_two_zero`). `tabN_two` and `tabN_three` identify
-  `tabN` with the two- and three-run tables above.
+  no integer solution with `d ≠ 0` (`sq_two_zero`). `N ≥ 1` is needed: at zero runs every
+  report glues (`zero_runs_glue`).
+* The two rungs in the form of `all_runs_cap`. `tabN_two` and `tabN_three` identify `tabN`
+  with the two- and three-run tables on the right-parity cells (`vals2`, `vals3`);
+  `tabN_parity` shows that every other cell of `tabN` is `0`. So a nonnegative joint on
+  `{-N, …, N}⁴` with these tables vanishes off the right-parity grid, and a joint on that grid
+  extends by zero (`glue_parity`). `two_run_iff_tabN` and `three_run_iff_tabN` restate both
+  iffs with the hypothesis of `all_runs_cap`, read at `(4d, 4p)` and `(2d, 2p)`: the same
+  report `c = p/d` at the scales of `tab2` and of `8·tab3` (`tabN_scale`).
 
 Receipts. Independent repetition inside each context (the convolution tables), one positive
 joint of the four tallies, integer scaling. No Gaussian, no limit, no reals, no inner
@@ -31,15 +38,16 @@ product. `√7 - 2`, the cubic root and `1/√2` appear only through integer ine
 Scale. A table entry at scale `s` is the probability times `s`. Two-run tables use atoms
 `X = d², Y = p², Z = pd` and scale `256 X`; three-run tables use atoms
 `U = d³, V = d²p, W = dp², Q = p³` and scale `64 U` (the three-run joints are stated at
-eight times that scale); `tabN` has scale `(4d)^N`. The two- and three-run tables are stated
-by their coefficient vectors (`tab2C`, `tab3C`); `tab2_conv` and `tab3_conv` prove they are
-the `N`-fold convolutions of the single-run table `d + s a b p` (scale `4d`).
+eight times that scale); `tabN` has scale `(4d)^N`, and
+`tabN N (m d) (m p) = m^N · tabN N d p` (`tabN_scale`). The two- and three-run tables are
+stated by their coefficient vectors (`tab2C`, `tab3C`); `tab2_conv` and `tab3_conv` prove
+they are the `N`-fold convolutions of the single-run table `d + s a b p` (scale `4d`).
 
 Not claimed here: that the supremum of gluing `c` at a given `N ≥ 4` is strictly below
-`1/√2` (`all_runs_cap` bounds each rational `c`), the exact value of the ladder for `N ≥ 4`, that the maximum over real `c`
-is attained (`all_runs_cap` is about rational `c = p/d`), or the limit of the ladder as
-`N` grows, which is open. Sources: the c-cap tournament and referee reports of 2026-11-17
-(project Library `c_cap_tournament/`).
+`1/√2` (`all_runs_cap` bounds each rational `c`), the exact value of the ladder for
+`N ≥ 4`, that the maximum over real `c` is attained (`all_runs_cap` is about rational
+`c = p/d`), or the limit of the ladder as `N` grows, which is open. Sources: the c-cap
+tournament and referee reports of 2026-11-17 (project Library `c_cap_tournament/`).
 -/
 
 namespace WitnessedDifference.TallyLadder
@@ -1083,7 +1091,7 @@ theorem all_runs_cap (n : Nat) (hn : 0 < n) (d p : Int) (hd : 0 < d) (w : Z4 →
   have hP1 := pp_ra n d p 1
   have hP2 := pp_ra n d p (-1)
   rw [ra1] at hP2
-  have hR := ra_pos n d p 1 hd hn
+  have hR := ra_pos n d p 1 hd (by omega)
   generalize RA n d p 1 = R at *
   generalize PP n d p 1 = P1 at *
   generalize PP n d p (-1) = P2 at *
@@ -1110,6 +1118,14 @@ theorem all_runs_cap (n : Nat) (hn : 0 < n) (d p : Int) (hd : 0 < d) (w : Z4 →
     omega
   omega
 
+/-- `N ≥ 1` is needed in `all_runs_cap`: at zero runs the only assignment is `(0, 0, 0, 0)`,
+    every table is `1` there, and the tallies glue at every `c = p/d`, `c = 1` included. -/
+theorem zero_runs_glue (d p : Int) : ∃ w : Z4 → Int, (∀ z ∈ grid (vsN 0), 0 ≤ w z) ∧
+    ∀ k ∈ ctxs, ∀ a ∈ vsN 0, ∀ b ∈ vsN 0, cell (grid (vsN 0)) w k a b = tabN 0 d p k a b := by
+  have h : ∀ k ∈ ctxs, ∀ a ∈ vsN 0, ∀ b ∈ vsN 0,
+      cell (grid (vsN 0)) (fun _ => 1) k a b = tabN 0 0 0 k a b := by decide
+  exact ⟨fun _ => 1, by decide, fun k hk a ha b hb => (h k hk a ha b hb).trans rfl⟩
+
 theorem tabN_two (d p : Int) : ∀ k ∈ ctxs, ∀ A ∈ vals2, ∀ B ∈ vals2,
     16 * tabN 2 d p k A B = tab2 (d*d) (p*p) (p*d) k A B := by
   intro k hk A hA B hB
@@ -1128,5 +1144,248 @@ theorem tabN_three (d p : Int) : ∀ k ∈ ctxs, ∀ A ∈ vals3, ∀ B ∈ vals
     rcases hB with rfl | rfl | rfl | rfl <;>
     simp [tabN, seqs, pairs, wt, ta, tb, conv3, run1] <;>
     simp only [Int.add_mul, Int.mul_add, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm] <;> omega
+
+/-! ## The two- and three-run rungs in the form of `all_runs_cap`
+
+A tally of `n` outcomes `±1` has the parity of `n`, so `tabN n` is `0` on every cell with a
+wrong-parity value (`tabN_parity`). A nonnegative joint whose cells are `0` there puts no
+weight on an assignment with a wrong-parity coordinate, so it lives on the right-parity grid;
+conversely a joint on that grid extends by zero (`glue_parity`). With `tabN_two`,
+`tabN_three` and `tabN_scale` this turns both iffs into statements about the hypothesis of
+`all_runs_cap`. -/
+
+theorem seqs_parity (n : Nat) : ∀ q ∈ seqs n,
+    (ta q + n) % 2 = 0 ∧ (tb q + n) % 2 = 0 := by
+  induction n with
+  | zero => intro q hq; simp [seqs] at hq; subst hq; simp [ta, tb]
+  | succ n ih =>
+    intro q hq
+    simp only [seqs, List.mem_flatMap, List.mem_map] at hq
+    obtain ⟨ab, hab, q', hq', rfl⟩ := hq
+    obtain ⟨h1, h2⟩ := ih q' hq'
+    simp only [pairs, List.mem_cons, List.not_mem_nil, or_false] at hab
+    rcases hab with rfl | rfl | rfl | rfl <;> simp only [ta, tb] <;>
+      exact ⟨by omega, by omega⟩
+
+/-- The `n`-run table is `0` on every cell with a value of the wrong parity. -/
+theorem tabN_parity (n : Nat) (d p : Int) (k : Nat × Nat × Int) (A B : Int)
+    (h : (A + n) % 2 ≠ 0 ∨ (B + n) % 2 ≠ 0) : tabN n d p k A B = 0 := by
+  unfold tabN
+  refine (sum_congr (seqs n) _ (fun _ => 0) ?_).trans (sum_map_zero _)
+  intro q hq
+  obtain ⟨h1, h2⟩ := seqs_parity n q hq
+  have hne : ¬ (ta q = A ∧ tb q = B) := by
+    intro ⟨e1, e2⟩
+    subst e1; subst e2
+    omega
+  rw [if_neg hne, Int.mul_zero]
+
+theorem seqs_length (n : Nat) : ∀ q ∈ seqs n, q.length = n := by
+  induction n with
+  | zero => intro q hq; simp [seqs] at hq; subst hq; rfl
+  | succ n ih =>
+    intro q hq
+    simp only [seqs, List.mem_flatMap, List.mem_map] at hq
+    obtain ⟨ab, _, q', hq', rfl⟩ := hq
+    simp [ih q' hq']
+
+theorem wt_scale (m d p s : Int) (q : List (Int × Int)) :
+    wt (m * d) (m * p) s q = m ^ q.length * wt d p s q := by
+  induction q with
+  | nil => simp [wt]
+  | cons ab q ih =>
+    simp only [wt, run1, ih, List.length_cons, Int.pow_succ]
+    generalize m ^ q.length = M
+    generalize wt d p s q = W
+    simp only [Int.mul_add, Int.mul_comm, Int.mul_left_comm]
+
+/-- The `n`-run table is homogeneous of degree `n` in `(d, p)`. -/
+theorem tabN_scale (n : Nat) (m d p : Int) (k : Nat × Nat × Int) (A B : Int) :
+    tabN n (m * d) (m * p) k A B = m ^ n * tabN n d p k A B := by
+  unfold tabN
+  rw [← sum_map_mul_left]
+  apply sum_congr
+  intro q hq
+  rw [wt_scale, seqs_length n q hq, Int.mul_assoc]
+
+theorem term_le_sum {α : Type} (l : List α) (f : α → Int) (h : ∀ x ∈ l, 0 ≤ f x) :
+    ∀ y ∈ l, f y ≤ (l.map f).sum := by
+  induction l with
+  | nil => intro y hy; simp at hy
+  | cons x xs ih =>
+    intro y hy
+    simp only [List.map_cons, List.sum_cons]
+    have hx := h x List.mem_cons_self
+    have hr := sum_nonneg xs f (fun z hz => h z (List.mem_cons_of_mem _ hz))
+    rcases List.mem_cons.1 hy with rfl | hy
+    · omega
+    · have := ih (fun z hz => h z (List.mem_cons_of_mem _ hz)) y hy; omega
+
+theorem sum_filter {α : Type} (l : List α) (P : α → Bool) (f : α → Int) :
+    (l.map fun x => if P x = true then f x else 0).sum = ((l.filter P).map f).sum := by
+  induction l with
+  | nil => rfl
+  | cons x xs ih =>
+    rw [List.filter_cons]
+    cases hP : P x <;> simp [hP, ih]
+
+/-- All four coordinates of `z` lie in `vs`. -/
+def onGrid (vs : List Int) (z : Z4) : Bool :=
+  decide (coord 0 z ∈ vs) && decide (coord 1 z ∈ vs) && decide (coord 2 z ∈ vs) &&
+    decide (coord 3 z ∈ vs)
+
+/-- A nonnegative joint on `grid vb` whose tables vanish on the cells with a value outside
+    `vs` puts no weight on an assignment with a coordinate outside `vs`. -/
+theorem off_grid_zero (vb vs : List Int) (T : Nat × Nat × Int → Int → Int → Int)
+    (hT : ∀ k ∈ ctxs, ∀ a ∈ vb, ∀ b ∈ vb, (a ∉ vs ∨ b ∉ vs) → T k a b = 0)
+    (w : Z4 → Int) (hw : ∀ z ∈ grid vb, 0 ≤ w z)
+    (hc : ∀ k ∈ ctxs, ∀ a ∈ vb, ∀ b ∈ vb, cell (grid vb) w k a b = T k a b)
+    (z : Z4) (hz : z ∈ grid vb) (hoff : onGrid vs z = false) : w z = 0 := by
+  have hle : ∀ k ∈ ctxs, w z ≤ T k (coord k.1 z) (coord k.2.1 z) := by
+    intro k hk
+    have hi : ∀ a b y, 0 ≤ ind k a b y := by
+      intro a b y; unfold ind; split <;> decide
+    have h1 := term_le_sum (grid vb) (fun y => w y * ind k (coord k.1 z) (coord k.2.1 z) y)
+      (fun y hy => Int.mul_nonneg (hw y hy) (hi _ _ _)) z hz
+    have h2 : ind k (coord k.1 z) (coord k.2.1 z) z = 1 := if_pos ⟨rfl, rfl⟩
+    rw [h2, Int.mul_one] at h1
+    rw [← hc k hk _ (grid_coord vb z hz _) _ (grid_coord vb z hz _)]
+    exact h1
+  have hz0 := hw z hz
+  have T0 : ∀ k ∈ ctxs, (coord k.1 z ∉ vs ∨ coord k.2.1 z ∉ vs) → w z ≤ 0 := by
+    intro k hk h
+    have := hle k hk
+    rw [hT k hk _ (grid_coord vb z hz _) _ (grid_coord vb z hz _) h] at this
+    exact this
+  have m02 : ((0 : Nat), (2 : Nat), (1 : Int)) ∈ ctxs := by decide
+  have m03 : ((0 : Nat), (3 : Nat), (1 : Int)) ∈ ctxs := by decide
+  have m12 : ((1 : Nat), (2 : Nat), (1 : Int)) ∈ ctxs := by decide
+  by_cases c0 : coord 0 z ∈ vs
+  · by_cases c1 : coord 1 z ∈ vs
+    · by_cases c2 : coord 2 z ∈ vs
+      · by_cases c3 : coord 3 z ∈ vs
+        · simp [onGrid, c0, c1, c2, c3] at hoff
+        · have := T0 _ m03 (Or.inr c3); omega
+      · have := T0 _ m02 (Or.inr c2); omega
+    · have := T0 _ m12 (Or.inl c1); omega
+  · have := T0 _ m02 (Or.inl c0); omega
+
+/-- If the tables `T` vanish on the cells with a value outside `vs`, gluing on `grid vb` is
+    the same as gluing on `grid vs`: restrict one way, extend by zero the other. -/
+theorem glue_parity (vb vs : List Int) (T : Nat × Nat × Int → Int → Int → Int)
+    (hv : ∀ a ∈ vs, a ∈ vb)
+    (hT : ∀ k ∈ ctxs, ∀ a ∈ vb, ∀ b ∈ vb, (a ∉ vs ∨ b ∉ vs) → T k a b = 0)
+    (hf : (grid vb).filter (onGrid vs) = grid vs) :
+    (∃ w : Z4 → Int, (∀ z ∈ grid vb, 0 ≤ w z) ∧
+      ∀ k ∈ ctxs, ∀ a ∈ vb, ∀ b ∈ vb, cell (grid vb) w k a b = T k a b) ↔
+    (∃ w : Z4 → Int, (∀ z ∈ grid vs, 0 ≤ w z) ∧
+      ∀ k ∈ ctxs, ∀ a ∈ vs, ∀ b ∈ vs, cell (grid vs) w k a b = T k a b) := by
+  have hsub : ∀ z ∈ grid vs, z ∈ grid vb := by
+    intro z hz; rw [← hf] at hz; exact (List.mem_filter.1 hz).1
+  have hon : ∀ z ∈ grid vs, onGrid vs z = true := by
+    intro z hz; rw [← hf] at hz; exact (List.mem_filter.1 hz).2
+  have hcell : ∀ (w : Z4 → Int), (∀ z ∈ grid vb, onGrid vs z = false → w z = 0) →
+      ∀ k a b, cell (grid vb) w k a b = cell (grid vs) w k a b := by
+    intro w h0 k a b
+    unfold cell
+    rw [← hf, ← sum_filter]
+    apply sum_congr
+    intro z hz
+    cases hz' : onGrid vs z
+    · rw [h0 z hz hz', Int.zero_mul]; rfl
+    · rfl
+  constructor
+  · rintro ⟨w, hw, hc⟩
+    refine ⟨w, fun z hz => hw z (hsub z hz), ?_⟩
+    intro k hk a ha b hb
+    rw [← hcell w (fun z hz h => off_grid_zero vb vs T hT w hw hc z hz h) k a b]
+    exact hc k hk a (hv a ha) b (hv b hb)
+  · rintro ⟨w, hw, hc⟩
+    refine ⟨fun z => if onGrid vs z = true then w z else 0, ?_, ?_⟩
+    · intro z hz
+      show 0 ≤ (if onGrid vs z = true then w z else 0)
+      cases h : onGrid vs z
+      · exact Int.le_refl 0
+      · have : z ∈ grid vs := by rw [← hf]; exact List.mem_filter.2 ⟨hz, h⟩
+        exact hw z this
+    · intro k hk a ha b hb
+      rw [hcell _ (fun z _ h => by simp [h])]
+      have e : cell (grid vs) (fun z => if onGrid vs z = true then w z else 0) k a b =
+          cell (grid vs) w k a b := by
+        unfold cell; apply sum_congr; intro z hz
+        show (if onGrid vs z = true then w z else 0) * ind k a b z = w z * ind k a b z
+        rw [if_pos (hon z hz)]
+      rw [e]
+      by_cases ha' : a ∈ vs
+      · by_cases hb' : b ∈ vs
+        · exact hc k hk a ha' b hb'
+        · rw [hT k hk a ha b hb (Or.inr hb')]
+          unfold cell
+          refine (sum_congr _ _ (fun _ => 0) ?_).trans (sum_map_zero _)
+          intro z hz
+          have hne : ¬ (coord k.1 z = a ∧ coord k.2.1 z = b) := by
+            intro ⟨_, e2⟩; exact hb' (e2 ▸ grid_coord vs z hz _)
+          simp only [ind, if_neg hne, Int.mul_zero]
+      · rw [hT k hk a ha b hb (Or.inl ha')]
+        unfold cell
+        refine (sum_congr _ _ (fun _ => 0) ?_).trans (sum_map_zero _)
+        intro z hz
+        have hne : ¬ (coord k.1 z = a ∧ coord k.2.1 z = b) := by
+          intro ⟨e1, _⟩; exact ha' (e1 ▸ grid_coord vs z hz _)
+        simp only [ind, if_neg hne, Int.mul_zero]
+
+/-- The two-run rung in the form of `all_runs_cap`: for `0 ≤ p`, `0 < d`, one nonnegative
+    joint on `{-2, …, 2}⁴` with the two-run tables `tabN 2` at `(4d, 4p)` (the report
+    `c = p/d` at the scale `256 d²` of `tab2`) exists iff `p² + 4pd ≤ 3d²`. -/
+theorem two_run_iff_tabN (d p : Int) (hd : 0 < d) (hp : 0 ≤ p) :
+    (∃ w : Z4 → Int, (∀ z ∈ grid (vsN 2), 0 ≤ w z) ∧
+      ∀ k ∈ ctxs, ∀ a ∈ vsN 2, ∀ b ∈ vsN 2,
+        cell (grid (vsN 2)) w k a b = tabN 2 (4 * d) (4 * p) k a b)
+      ↔ p*p + 4*(p*d) ≤ 3*(d*d) := by
+  have hodd : ∀ x ∈ vsN 2, x ∉ vals2 → (x + ((2 : Nat) : Int)) % 2 ≠ 0 := by decide
+  refine (glue_parity (vsN 2) vals2 (tabN 2 (4 * d) (4 * p)) (by decide) ?_
+    (by decide +kernel)).trans ?_
+  · intro k _ a ha b hb h
+    apply tabN_parity
+    rcases h with h | h
+    · exact Or.inl (hodd a ha h)
+    · exact Or.inr (hodd b hb h)
+  · have e : ∀ k ∈ ctxs, ∀ a ∈ vals2, ∀ b ∈ vals2,
+        tabN 2 (4 * d) (4 * p) k a b = tab2 (d*d) (p*p) (p*d) k a b := by
+      intro k hk a ha b hb
+      rw [tabN_scale, ← tabN_two d p k hk a ha b hb]; rfl
+    refine Iff.trans ?_ (two_run_iff d p hd hp)
+    constructor
+    · rintro ⟨w, hw, hc⟩
+      exact ⟨w, hw, fun k hk a ha b hb => (hc k hk a ha b hb).trans (e k hk a ha b hb)⟩
+    · rintro ⟨w, hw, hc⟩
+      exact ⟨w, hw, fun k hk a ha b hb => (hc k hk a ha b hb).trans (e k hk a ha b hb).symm⟩
+
+/-- The three-run rung in the form of `all_runs_cap`: for `0 ≤ p`, `0 < d`, one nonnegative
+    joint on `{-3, …, 3}⁴` with the three-run tables `tabN 3` at `(2d, 2p)` (the report
+    `c = p/d` at the scale `8·64 d³` of `8·tab3`) exists iff `p³ + 3pd² ≤ 2d³`. -/
+theorem three_run_iff_tabN (d p : Int) (hd : 0 < d) (hp : 0 ≤ p) :
+    (∃ w : Z4 → Int, (∀ z ∈ grid (vsN 3), 0 ≤ w z) ∧
+      ∀ k ∈ ctxs, ∀ a ∈ vsN 3, ∀ b ∈ vsN 3,
+        cell (grid (vsN 3)) w k a b = tabN 3 (2 * d) (2 * p) k a b)
+      ↔ p*p*p + 3*(d*d*p) ≤ 2*(d*d*d) := by
+  have hodd : ∀ x ∈ vsN 3, x ∉ vals3 → (x + ((3 : Nat) : Int)) % 2 ≠ 0 := by decide
+  refine (glue_parity (vsN 3) vals3 (tabN 3 (2 * d) (2 * p)) (by decide) ?_
+    (by decide +kernel)).trans ?_
+  · intro k _ a ha b hb h
+    apply tabN_parity
+    rcases h with h | h
+    · exact Or.inl (hodd a ha h)
+    · exact Or.inr (hodd b hb h)
+  · have e : ∀ k ∈ ctxs, ∀ a ∈ vals3, ∀ b ∈ vals3,
+        tabN 3 (2 * d) (2 * p) k a b = 8 * tab3 (d*d*d) (d*d*p) (d*p*p) (p*p*p) k a b := by
+      intro k hk a ha b hb
+      rw [tabN_scale, tabN_three d p k hk a ha b hb]; rfl
+    refine Iff.trans ?_ (three_run_iff d p hd hp)
+    constructor
+    · rintro ⟨w, hw, hc⟩
+      exact ⟨w, hw, fun k hk a ha b hb => (hc k hk a ha b hb).trans (e k hk a ha b hb)⟩
+    · rintro ⟨w, hw, hc⟩
+      exact ⟨w, hw, fun k hk a ha b hb => (hc k hk a ha b hb).trans (e k hk a ha b hb).symm⟩
 
 end WitnessedDifference.TallyLadder

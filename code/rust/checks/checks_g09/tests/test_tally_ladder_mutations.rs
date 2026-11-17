@@ -14,8 +14,8 @@ use checks_g09::lean_mutation::{Harness, Mutation};
 const TABLE: &[Mutation] = &[
     (
         "M01_two_run_cap_at_the_quantum_value",
-        "      ↔ p*p + 4*(p*d) ≤ 3*(d*d) := by",
-        "      ↔ 2*(p*p) ≤ d*d := by",
+        "      ↔ p*p + 4*(p*d) ≤ 3*(d*d) := by\n  constructor",
+        "      ↔ 2*(p*p) ≤ d*d := by\n  constructor",
     ),
     (
         "M02_two_run_cap_atoms_tightened",
@@ -54,8 +54,8 @@ const TABLE: &[Mutation] = &[
     ),
     (
         "M09_three_run_iff_loosened",
-        "      ↔ p*p*p + 3*(d*d*p) ≤ 2*(d*d*d) := by",
-        "      ↔ p*p*p + 2*(d*d*p) ≤ 2*(d*d*d) := by",
+        "      ↔ p*p*p + 3*(d*d*p) ≤ 2*(d*d*d) := by\n  constructor",
+        "      ↔ p*p*p + 2*(d*d*p) ≤ 2*(d*d*d) := by\n  constructor",
     ),
     (
         "M10_low_family_wrong_weight",
@@ -80,7 +80,7 @@ const TABLE: &[Mutation] = &[
     (
         "M14_all_runs_cap_at_zero_runs",
         "theorem all_runs_cap (n : Nat) (hn : 0 < n) (d p : Int)",
-        "theorem all_runs_cap (n : Nat) (d p : Int)",
+        "theorem all_runs_cap (n : Nat) (hn : 0 ≤ n) (d p : Int)",
     ),
     (
         "M15_cross_moment_ignores_the_sign",
@@ -89,8 +89,18 @@ const TABLE: &[Mutation] = &[
     ),
     (
         "M16_n_run_table_off_by_scale",
-        "    tabN 3 d p k A B = tab3 (d*d*d) (d*d*p) (d*p*p) (p*p*p) k A B := by",
-        "    tabN 3 d p k A B = 8 * tab3 (d*d*d) (d*d*p) (d*p*p) (p*p*p) k A B := by",
+        "    16 * tabN 2 d p k A B = tab2 (d*d) (p*p) (p*d) k A B := by",
+        "    8 * tabN 2 d p k A B = tab2 (d*d) (p*p) (p*d) k A B := by",
+    ),
+    (
+        "M17_two_run_iff_in_the_n_run_form_at_the_quantum_value",
+        "      ↔ p*p + 4*(p*d) ≤ 3*(d*d) := by\n  have hodd",
+        "      ↔ 2*(p*p) ≤ d*d := by\n  have hodd",
+    ),
+    (
+        "M18_wrong_parity_read_as_residue_mod_three",
+        "    (h : (A + n) % 2 ≠ 0 ∨ (B + n) % 2 ≠ 0) : tabN n d p k A B = 0 := by",
+        "    (h : (A + n) % 3 ≠ 0 ∨ (B + n) % 3 ≠ 0) : tabN n d p k A B = 0 := by",
     ),
 ];
 
@@ -100,7 +110,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 16);
+    assert_eq!(TABLE.len(), 18);
     harness().assert_table_well_formed(TABLE);
 }
 
