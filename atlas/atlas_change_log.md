@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Peel one form: correction to one line of the check table
+
+The check table in the [DER-11000 note](../dag/derivations/07_computation/der_11000_peel_one_form.md) said the elementary symmetric cubic on 4 variables has 7 one-form maps, none of them a factor. One of the seven, the sum of the four variables, divides the cubic (over F2 the cubic is that sum times the elementary symmetric quadratic); the other six do not. The line and the name of the test in `checks_g07/tests/test_peel_one_form.rs` now say so. The test body already asserted this. No statement in the DAG, the ledger or Lean changes. Found while porting the search to the Omega Engine solver crate.
+
 ## Simplex normal forms retirement
 
 The intake receipts cover all 511 files tracked at simplex-normal-forms 17a9adf ([receipts](../dag/derivations/10_snf_retirement/source_file_receipts.md)). Added [DER-10000](atlas_claim_ledger.md#der-10000) through [DER-10012](atlas_claim_ledger.md#der-10012) in two core Lean modules, SnfRetirement.BqnfSlice and SnfRetirement.ExternalBqnf (28 theorems, axioms inside propext and Quot.sound), with the Rust twin code/rust/checks/checks_g03/src/bqnf_slice.rs; [DER-10050](atlas_claim_ledger.md#der-10050), the finite exactness checker code/rust/checks/checks_g03/src/bqnf_exactness.rs; the intake hub [OWE-7999](atlas_claim_ledger.md#owe-7999); and 71 open contract obligations OWE-7000 through OWE-7608. DER-10002 and DER-10007 through DER-10012 discharge the historical obligations OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547 and OWE-4548. After this merge the graph has 3346 nodes: 725 derived, 2611 owed and 10 imagined, with 7349 links and a Lean inventory of 537 modules and 13725 theorems.
