@@ -926,6 +926,8 @@ These inventory paths are not given a new node.
 
 ### generated or binary .mp4; no formal sentence to register (402)
 
+Deleted at owner request 2026-11-17 in cognitive_warfare PR #153 (last held at 75e7487a), with the 23 partial_movie_file_list.txt files beside them.
+
 - documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/DOFConcept.mp4
 - documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/LawOfCosinesPractice.mp4
 - documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/LessonIntro.mp4
