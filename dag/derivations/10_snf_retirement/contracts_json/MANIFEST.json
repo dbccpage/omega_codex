@@ -1,0 +1,975 @@
+{
+  "source_repo": "dbccpage/simplex-normal-forms",
+  "source_commit": "17a9adf",
+  "converter": "PyYAML 6.0.3 SafeLoader without timestamp resolution, run once outside the repo",
+  "files": [
+    {
+      "source": "normal_forms/_golden_nfs/naming_rule.yaml",
+      "source_blob": "ecd508f90eb7326ea72206a1e4c147e9f9fdcef2",
+      "source_sha256": "dd45b8e42bd16cf464e510b8f23b5caad5b4b51be3f7878327dc145c65a4ae74",
+      "json": "_golden_nfs/naming_rule.json",
+      "json_sha256": "9aaef8edc9ef1642b8cc93a5f2c477ba225601ca61c2ba20c97b86ffe97c9de2",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/_golden_nfs/normal_form_contract_schema.yaml",
+      "source_blob": "dac4723f429354a726e661fcb2a6d2a9cb44e1f9",
+      "source_sha256": "dd2f8960257c6c452e9167c67d9312bcba7c816305d65d570b2b4e33ecd71885",
+      "json": "_golden_nfs/normal_form_contract_schema.json",
+      "json_sha256": "0149497a526a0338b905a54e78facfac0fb30afe6f0eb9f493e1d4985a9dad84",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/_golden_nfs/normal_form_definitions.yaml",
+      "source_blob": "c013ee7c7e2bb5ca4f99642891d56f558b5bb41c",
+      "source_sha256": "3629133a30e58b1781e513f4c354ad27ffbd4d781477934731413db09603bf4b",
+      "json": "_golden_nfs/normal_form_definitions.json",
+      "json_sha256": "d64b0269b4655547314d6dbef5e51ad9d039edf5b257e01c6c239917ab4c9412",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/_golden_nfs/standard.yaml",
+      "source_blob": "835885e930116cafb39c9d177fd2f24ee56e2fb2",
+      "source_sha256": "dcd43a1d80aee16e6cc607112fd095d355cccad715e33f5e4f2111a32d72a3b8",
+      "json": "_golden_nfs/standard.json",
+      "json_sha256": "3cafdfd532321b06d0881c158df2106c93bd1a65024cc0d9b2251c7844d09c9e",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/bqnf/bqnf_fsign_contract.yaml",
+      "source_blob": "ceda8bf56b8e2246272acc5922c85435e8992f53",
+      "source_sha256": "6209ef38e6c853b8303c756bf93eea2e8006f916545a373ef0c2aba2e5286974",
+      "json": "bqnf/bqnf_fsign_contract.json",
+      "json_sha256": "c6beac4dd262fe92d494162f4e60852e0b13b96cec62391b7f59d914ab1b3941",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/domain/nf_domain_index.yaml",
+      "source_blob": "755a03875b04c9dfca409b0119020702d170d700",
+      "source_sha256": "9cfcd40455d85fdd0c0a2c28594ac4afda98fe4e63a4bf41d484b597abae402b",
+      "json": "domain/nf_domain_index.json",
+      "json_sha256": "4b5bb3e557d09b3a6121278527ca208b66dad86733a3d08c29baacac6aa28bed",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/index.yaml",
+      "source_blob": "e997bb150346605ab9d86768b23cb5476043b530",
+      "source_sha256": "4f7662c6fac56632fb0215b7ea0863b31fca82356ea4a2f82841d382e4e265d2",
+      "json": "index.json",
+      "json_sha256": "0787b5eb1df453f419ea810038c23798151633c6b02dd9ecc85d4fb113029087",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ai.ascnf.yaml",
+      "source_blob": "a7e7ac588c8e0f0f0a2d463f761f1727699f2bc1",
+      "source_sha256": "1b2bcddd8f82d8888c3e2da2bc7cbe8538df2190a0798d3b4d20dc7bdbbf3450",
+      "json": "nf.ai.ascnf.json",
+      "json_sha256": "c97e3b89edd8b539e6ee3f66470f97d73f82ca2c9fa80e00497a79f14d45ddbe",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.bridge.wir_relvar.yaml",
+      "source_blob": "7202d11ba434efe7ad592c5635e0af7e23634b1a",
+      "source_sha256": "5a965bb129a81abec44f1f653a7dbf549e9242d5ff007c4ebb9b8abfb67eb53b",
+      "json": "nf.bridge.wir_relvar.json",
+      "json_sha256": "98a30e7375efa9cde425fbe284a9874001d21c33f7c51a96fbada16bf086d165",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.change.bqnf.yaml",
+      "source_blob": "46029a152076bed019d1cb55c7369736384d06f3",
+      "source_sha256": "6f84bf0b44ca7e0a4f104ed9a0ab9f0bde39d78b1adce8133ffc6eb84236caf6",
+      "json": "nf.change.bqnf.json",
+      "json_sha256": "0ad0a9af7b46619e969205072b19c73be603bbf9326a7b093e2e56f2369db9f5",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.change.bqnf_fermion_sign.yaml",
+      "source_blob": "c1989f58e76de6e35fe8b41d8b5cd706dbe2ee23",
+      "source_sha256": "03500cd7f4690faf0d519156dff4976c83e71f14088c1551ce254a023dc5173e",
+      "json": "nf.change.bqnf_fermion_sign.json",
+      "json_sha256": "76b51ce2aceb1d45a360589234df4c0f9a82997efd2b5dc4dcc7da7df33284ff",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.change.rational_quotient.yaml",
+      "source_blob": "05465e39a457e9eefa8aaa0d150703ddfa9b06ad",
+      "source_sha256": "6620e3e0be17640bafe1c4d85932eb0fd82b0451c4e972be80ade20c6c796b1e",
+      "json": "nf.change.rational_quotient.json",
+      "json_sha256": "ff4637cb090cd42705d39969af0a74c0e99cfc49fc3c5032b8ca305ce1b97930",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.change.sign_switching.yaml",
+      "source_blob": "8aee1b25258a482adb9b477550234a757e23a89d",
+      "source_sha256": "b080076de880172cf4999f634452735b570cfa4e045bad31e8c72492d03c68d1",
+      "json": "nf.change.sign_switching.json",
+      "json_sha256": "47fd9ee85dd3b24eb200e446c435d2827105960471ac4d70bdaff09e157760e0",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.0nf.yaml",
+      "source_blob": "62bebca8ea938f7e56ded2ce45712813b0d7589a",
+      "source_sha256": "2f4dea7215f09b2f9c5b29c557bf0b745abd550f47856facf1242632a1f7755f",
+      "json": "nf.classical.0nf.json",
+      "json_sha256": "34fd547358985def8ee39b6fef73f1c8b7b7f3ee7b3a5adce6f39590d9e13837",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.1nf.yaml",
+      "source_blob": "31bd5102b369bc9f78a82f5e4db51f553f14503c",
+      "source_sha256": "6d0feecede7ffb049032230be0e0d2cfe927b6c4da5dd7101b94c3c4267a5e36",
+      "json": "nf.classical.1nf.json",
+      "json_sha256": "37bebda2b6e5f6edba7b46001ee0593017839d11e577b6ed67c50ef89989e5b9",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.2nf.yaml",
+      "source_blob": "ca1001de4f65f3b18930ae443894ff2e79d7ccfc",
+      "source_sha256": "54751620c7fed0d8e50472229642e14711d89e37a49482171e941646bf9026d3",
+      "json": "nf.classical.2nf.json",
+      "json_sha256": "a9073d36dc4ef9403d9ced43c5fa7ccd57cec7a238f2acf9b5714fae4cc7850d",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.3nf.yaml",
+      "source_blob": "986ad9b2315e83400d3818a1c076d2191163d77d",
+      "source_sha256": "874566ac1ebcb28481bc703e886b3e02900e1c4f2e2b0328c08972f7f37b25e3",
+      "json": "nf.classical.3nf.json",
+      "json_sha256": "adb2ed440cb9b6f901ff97f21d6c669451a3a54fe78b6d1406f1cf5535eec14f",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.4nf.yaml",
+      "source_blob": "34869b3a3f38c459d0eac2dc5248a68ffbecf2fb",
+      "source_sha256": "a18c766383f3e1cbc1e961149fb8c4b9cbe3ac0ce55a02a2981e06dabdece8d2",
+      "json": "nf.classical.4nf.json",
+      "json_sha256": "716134ec7d44ccfbadcdb0866a5636e04848aa29087956326f825740a41278b1",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.5nf.yaml",
+      "source_blob": "a8a29077b2f0bf3742ee4cfac9f7edc07ee78b72",
+      "source_sha256": "3de1fa73bb83837922d37a6ec17147da25d971c35942c1e4c701d88c16233bfd",
+      "json": "nf.classical.5nf.json",
+      "json_sha256": "4c8ce3ee1cb009565ef4fb6b75d00ad5b54476144554a24ac780f4f2735d3d97",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.6nf.yaml",
+      "source_blob": "f94baa9c48b1cc014ebd6f586060e645f777c20a",
+      "source_sha256": "29b7e4392c2f2200e323a1eddcdf5adae1ce826d4bdf79c513914f50bef90c02",
+      "json": "nf.classical.6nf.json",
+      "json_sha256": "e84752997646c408a518a2f081c979c7b74f5560f61e7ba8127fd117ac698ff8",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.bcnf.yaml",
+      "source_blob": "77686aad2558e475e1d2148e96bc696f515141d1",
+      "source_sha256": "a536b18b03a7a84a814ad5df4e8af23ca21233c57b06a3d0aa8a842b40d67b0a",
+      "json": "nf.classical.bcnf.json",
+      "json_sha256": "ab7d0f9c331770323e3e04b603ba4325df56aacc8a9560ca46db9e2d25a30100",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.dknf.yaml",
+      "source_blob": "b2a2eca0e6d5311d7f2f3935305f48e0847b061e",
+      "source_sha256": "1de3412ebd0d43e9be394a1315f9086efd521a68bbf7d47bf0f867165306adb1",
+      "json": "nf.classical.dknf.json",
+      "json_sha256": "7d90df2c039840ebab118f4b65b41200b0115ff0742bdf4594d544815a3a9efc",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.eknf.yaml",
+      "source_blob": "e80e05f7aafc1939f686e8a99569ebfea13fca1b",
+      "source_sha256": "9f532b3e1b9673c31e6d4498b415a9f86020e4fa131f6b7bcdb28c34a9c96ae5",
+      "json": "nf.classical.eknf.json",
+      "json_sha256": "094810c0807d6da3f1ce44f56198923b0b5f6bce4e2515c4fc87cbcd70d636d0",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.etnf.yaml",
+      "source_blob": "14a4059da218d4ca6fe9f3c547b78006cbf5d398",
+      "source_sha256": "25317635edd41e182c4437384e9523f865c8ac88e8d25bd204b89dc351d95cea",
+      "json": "nf.classical.etnf.json",
+      "json_sha256": "d3db448903f3ef059bd6458c236a0cfb86dc388c32f22af5343ec56e49b498bc",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.nf2.yaml",
+      "source_blob": "dc089448a9f6ac1f3d877f3839e79427d4c21362",
+      "source_sha256": "1fc5172c03c0daf50e2c91a062a007df4658a9143bf1890f456207ddf634fce8",
+      "json": "nf.classical.nf2.json",
+      "json_sha256": "f190f9d65be970cd1ea5d7f1d7c1d9a7833cb50f7e24446ddfd52397b171c965",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.rfnf.yaml",
+      "source_blob": "b90d31a261a899ee7d9b427d874188ffc3aa6239",
+      "source_sha256": "aca241b23825ce977f60f2e033c155900a0ad3db9fa34c8c203a7656d595dfbe",
+      "json": "nf.classical.rfnf.json",
+      "json_sha256": "f6fb4507aee7f8d69565ccc563bf4c33c4b4e6d9d0b05b5e19b62c55f3636b7c",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.classical.sknf.yaml",
+      "source_blob": "098fb22d2ab0aefa13ca600032795092976d308a",
+      "source_sha256": "feea45d4006d7af620ca4f384ca37fc5a9873cc503b4b6623345f4a1bc2d020d",
+      "json": "nf.classical.sknf.json",
+      "json_sha256": "18626a1064504e96d7c91720f3e8887b26efb58d23d2e47e9c4647b7b0a7cefc",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.cochain.dhnf.yaml",
+      "source_blob": "66fdb2c67410ecd24fdf03015fc02c8d65e8be2c",
+      "source_sha256": "618d7e3704087043938fd15857c3a9b42e86038838f0c49921d443b333c12e3a",
+      "json": "nf.cochain.dhnf.json",
+      "json_sha256": "42c3e872f53254706fe57ea2cfd2251f97492bc49a6c3ddaa1efe32d407371b9",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.coda.eqnf.yaml",
+      "source_blob": "8a206fb29825fee179d183e14bdbcfc4fc165a0d",
+      "source_sha256": "3c3ba1059effab0b4ec861bfe088700ad5af6107e7d82f2212155682e614aed2",
+      "json": "nf.coda.eqnf.json",
+      "json_sha256": "f4f517a3bef6d871e5b1185bfc5ee71f88a6dd3bc73f649c745713f18339b3b2",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.coda.gbqnf.yaml",
+      "source_blob": "b8052a7a9815e9352b5ffee280ff277be4399287",
+      "source_sha256": "dc4e8afbbce38a9ed7b520b161f7dd34a50fca5cc24d85514d96ed0a903b7ad3",
+      "json": "nf.coda.gbqnf.json",
+      "json_sha256": "e6c03f16d36ea5d4e0e14c0df41ac784514f2b0f4f6768f9d5ea41e58167e989",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.coda.mur_transport.yaml",
+      "source_blob": "f1c17e0d01cc907ff7ecc502056918690e8847e5",
+      "source_sha256": "09c7213b5179586a29ac33b04d83ed7e18a3d9422b82383b1744771602a8340f",
+      "json": "nf.coda.mur_transport.json",
+      "json_sha256": "548dd78ed19ec6135861d615fdc3a566edd22dc5e691973a915a2e150b9890dc",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.coda.tsnf.yaml",
+      "source_blob": "d472eadb9798b29bc48223f9e39a24c3086e072d",
+      "source_sha256": "d446bf4136f2e8b48662da2207597c3673acb076fdd69b96272e2c194c33fdde",
+      "json": "nf.coda.tsnf.json",
+      "json_sha256": "5a25699e5c65e6615d130d8703d8310b4ef7682f9b6afdac5e865836a00d85c2",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.cohomology.acnf.yaml",
+      "source_blob": "cdf4117ff4754393824d090f95ff859576c1964d",
+      "source_sha256": "2fd6f18d071526b236bdb2ddcc7be505da39d3d2f6bf4db826bc22597efa0083",
+      "json": "nf.cohomology.acnf.json",
+      "json_sha256": "d90e7bd3785549445ed6797b7c3b97b39abf07fd92448a6071fc57ee742e9145",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.compilation.cpnf.yaml",
+      "source_blob": "797de2be2ecc13f384ac5a3f31048264a78f41f9",
+      "source_sha256": "9e3ae8309648e45778e856a4b1fb9be804a8ea9e59a6110e740800f8ab4c3086",
+      "json": "nf.compilation.cpnf.json",
+      "json_sha256": "3e2e2e1a389f0d052e0f507b3704fae16da1b7fbb5343b088d730d65817ecee7",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ddc.context_boundary.yaml",
+      "source_blob": "4d6d7f202033eacd00196a8b1a7a96e54493d6bd",
+      "source_sha256": "745706d4031ef5051f314f58163ded5834466b5f70b5457e16d38e7ca291d02c",
+      "json": "nf.ddc.context_boundary.json",
+      "json_sha256": "d71f7e5a380ce51c981aa16d56cf8cb92a9400a870f844718f463f96abfb5cbf",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ddc.dual_witness.yaml",
+      "source_blob": "1a680efa0a39993b03ce1105650b2cb52e78376f",
+      "source_sha256": "92540197b294db377e0da49d594326666e6753914ef6d4d884dc0284141aa9ab",
+      "json": "nf.ddc.dual_witness.json",
+      "json_sha256": "62303f8bbf823a95913e31148bc7f82e7e3a84a2b9dcf3bceaeffd20585490fa",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ddc.hodge_canonical.yaml",
+      "source_blob": "ea6f55b63cdfd88886f2c3d97373292270f8950f",
+      "source_sha256": "90e1b57d4305da93693c0a7517fe9ca297f45e2e16aa408862979b2686ed5fc2",
+      "json": "nf.ddc.hodge_canonical.json",
+      "json_sha256": "e1ccf80ad446161441cbd2a6617736a95aa0572b49805fbea6f1d255251449fd",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ddc.lift_ledger.yaml",
+      "source_blob": "c2adeafdb08e4124561518ab159a2f378b9df480",
+      "source_sha256": "9e267a0e63cf1dc600431ad7bc7b336c323ea2706dc4316794c7f6a5b59a538d",
+      "json": "nf.ddc.lift_ledger.json",
+      "json_sha256": "61faa2653c35170ae3ed4bef9418a625d05987377744738afdc6ab81ab896082",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ddc.loss_ledger.yaml",
+      "source_blob": "6934d69495ea51a8efb50731e9a92c9ce9eb2b0b",
+      "source_sha256": "0c07158e5f25dffa20732a19b01bcc9832e1f8d68a9103ab8a4259a71343e766",
+      "json": "nf.ddc.loss_ledger.json",
+      "json_sha256": "2d2ef5aa3482989f330efcb66f2f7bc967b658e71d57797fca10bf49d2651c1f",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ddc.refusal_receipt.yaml",
+      "source_blob": "60c2a2419c0f52ab9100d0c481d42021b0db6b77",
+      "source_sha256": "0c0af8060d3a6bf0eae990bade8511a5762c24ecf081386baa8ba3056676761f",
+      "json": "nf.ddc.refusal_receipt.json",
+      "json_sha256": "e512f682604ace6219e5b1680ed841bc6818683a4b031436e5e663d67bd0bb22",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ddc.terminal_partition.yaml",
+      "source_blob": "1b1afb1be492124c1c99f013ca317d7b6340537e",
+      "source_sha256": "72c4a617eacc1aac6734fee32ab9327b400500e55f58ae6c9141afe402ce5b17",
+      "json": "nf.ddc.terminal_partition.json",
+      "json_sha256": "bec95dad068e4aa69444a705998fd8724959852639d5169b3bf965f5981e6f1f",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ddc.trace_merkle.yaml",
+      "source_blob": "87ab57963e00876af706698d6b98af299c84a9ef",
+      "source_sha256": "d3b2908b352ff8cb63477d7627b327e50be5c282f88d8e32905fcc0644f52da0",
+      "json": "nf.ddc.trace_merkle.json",
+      "json_sha256": "4496972532fd084ec418a6000065f4f324a6fdda03098095608798a80cb1c682",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.aonf.yaml",
+      "source_blob": "0933746cb97b5f3c38cd5d6c63467206e546abc1",
+      "source_sha256": "a8dd6067742c6e1a4677190eca5dce76ec32626c586eaa703a312abba71a570b",
+      "json": "nf.derivation.aonf.json",
+      "json_sha256": "ae0244164442c104b7944dafa1fcb50f837348a7f8a9bb03342b7b94cf1592e3",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.apnf.yaml",
+      "source_blob": "58df97396e73a9ef9702535ee2cb62f1c76b055a",
+      "source_sha256": "31fd2df48bff5e7b1088b3aee5f295c146dd1d6ab4ab54f0ee2f72514c7e98c7",
+      "json": "nf.derivation.apnf.json",
+      "json_sha256": "736dd91f49a0b76ff22d4f6bfb9c0f71760003f911cb83e13d91550954bd45f8",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.ignf.yaml",
+      "source_blob": "0ec793672c24880b4b7dd9a042dc715a2dee9461",
+      "source_sha256": "e235a7513e3a6b47c34ffe7a5f732a83ce32ea7a7190288048994bb8ce4efcc9",
+      "json": "nf.derivation.ignf.json",
+      "json_sha256": "61b6ebecf3c59ba4e618f7c3eabb43ef04ebeeeaaffd81a1c2ffebe77c921e4a",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.irnf.yaml",
+      "source_blob": "f28bd4384fe5af49cf17648d07a200807d6fa4da",
+      "source_sha256": "9a7001813e0d5c6af04f994984c669d421a5662c6c893231d6d80819d27a7ff3",
+      "json": "nf.derivation.irnf.json",
+      "json_sha256": "2333a69bdcd0192bf867406d01908a7d48066703e4144742a7c47613390e5f39",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.lsnf.yaml",
+      "source_blob": "aaed2ce37c1a80cefa31cdcf5cb3fb6dcc64f383",
+      "source_sha256": "417c81f0f01bdd89640f8a63abe96642190b70d24a8678b5916bf40e4936c472",
+      "json": "nf.derivation.lsnf.json",
+      "json_sha256": "5358104048ba5e5dae199652f3a44503c4b41aa830fed4ebb49a8d9d7d2858ac",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.obnf.yaml",
+      "source_blob": "16f6a80a9d6bf1a41741723c82b0655d3711888d",
+      "source_sha256": "d2cf91f9077c03b4846b465abf4b94a18edeeca241d5453adfc0d07b52e51da4",
+      "json": "nf.derivation.obnf.json",
+      "json_sha256": "ca8c86f96f56417ba3caedf8081f827d71eb23797965e16f8836af4b77f1d26a",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.pdnf.yaml",
+      "source_blob": "58010edf258afae90f989225ac1c9d9ece7916ec",
+      "source_sha256": "282523816c22c7c4cdf9be3d2dc4961e02cb9b06edce9dc3495735bbb4c885a2",
+      "json": "nf.derivation.pdnf.json",
+      "json_sha256": "65718c8b06e77017c4784b00e176b98f486fa361b07adbb63906a591b219da0e",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.rpnf.yaml",
+      "source_blob": "bd6ca0df23b2e1aeca180b9c2d4e20b4ecce8e63",
+      "source_sha256": "6e4495178b280680aa29396b4a8f1886cc2e7eb0c5ee7035249a3c978248f2da",
+      "json": "nf.derivation.rpnf.json",
+      "json_sha256": "36ddc60785f31e38550f3a86eb4b9431209d7843a27e57876a88e8812a6dde03",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.scnf.yaml",
+      "source_blob": "dac598b860fdbc3fe31a98657e36be0f5815fb52",
+      "source_sha256": "2d862119edd6c7c6e70369f0afbf91191362463c27c8796868feaf890cdb682d",
+      "json": "nf.derivation.scnf.json",
+      "json_sha256": "1f9e33bb9a4897da9f37b951fde04aa319c27f683da9c21418623f3783c16bfc",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.derivation.sernf.yaml",
+      "source_blob": "51f597744b4f55f87af039e0c985a3b2b1dfca5c",
+      "source_sha256": "ca5c174db1ec9e19a7917398050336dd9b8ceb73cad00d6542aad8e0b71c0a1a",
+      "json": "nf.derivation.sernf.json",
+      "json_sha256": "bdb569051d961c8f4f182fa4b418df55a33e84b7dfc5c639e9aec65a3690c1fb",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.authority.yaml",
+      "source_blob": "bf39d3e50cdc8cae39f69373c2fdc79654d28895",
+      "source_sha256": "f280021e79d8dcd2ccc8bb7894b23a4084f64180766e372ebebc3630fc8b8678",
+      "json": "nf.epistemic.authority.json",
+      "json_sha256": "45b7ba203310ba042d6c48b44a291556bdb0d8cae33a9280b4a8a24549030759",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.cnf.yaml",
+      "source_blob": "1c89a3ec104d1a309d091a9391993a3ebd40c78e",
+      "source_sha256": "483e3ed78dc5d89ffe23b117237fd8e45800123a739068d50c34371c4929b3f0",
+      "json": "nf.epistemic.cnf.json",
+      "json_sha256": "d459c58af39282e14f2cba14c13e7d9755b1593ee0a66d82a846f2b3c80b551a",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.efnf.yaml",
+      "source_blob": "f1d4a27605552de9364659af26fcbbd8fc8ac63d",
+      "source_sha256": "0f3bce49b543661a50930d9e181d83dab873c65ff177a8c44921eafb0cbbe17c",
+      "json": "nf.epistemic.efnf.json",
+      "json_sha256": "d70615a01788bc05ad0ae96c1cad415ad5e59535ebb9641c53abdf538f2dd638",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.enf.yaml",
+      "source_blob": "43b2f71c522327363aef7dea2144c28c141b8130",
+      "source_sha256": "d9d67749c5d6ef1aa837f9f3578311a384b397230746657e0a9411e0cdf598ef",
+      "json": "nf.epistemic.enf.json",
+      "json_sha256": "76c0281968c8e98ab67030a39f51abd31ca092cea86b261f65e5ab507392195a",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.freshness.yaml",
+      "source_blob": "6eb7aac1ed0ef4f84f975f3bf4eae0df215119d5",
+      "source_sha256": "a326e088545beb4a924146649a5a50effc3584df3d9fd4bfb76d170ebb1506de",
+      "json": "nf.epistemic.freshness.json",
+      "json_sha256": "2f6afe4b40cbdb758f8020dfd9d5d6cf8a74555eb9daf6ec1e94d0a22ad44db1",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.location.yaml",
+      "source_blob": "56e2ccf4f804424665febc953522eaf55772c7b3",
+      "source_sha256": "92a03403415b2fb06c911c66629f3f4596657e3cc37772a415d27c55a3009735",
+      "json": "nf.epistemic.location.json",
+      "json_sha256": "b265e0a56e9e3136c9d4eaa3a5c3c7c203ea968c984b43acce9c703411b24bbc",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.nar_nf.yaml",
+      "source_blob": "010f6b23b505f822019318d7c91d3b723c2573ba",
+      "source_sha256": "29e04aea0ca44ac605f688649aae5d7224528c46360387016b7b351ffe22c819",
+      "json": "nf.epistemic.nar_nf.json",
+      "json_sha256": "04e714ff10f5e0284ca063fa66c5f0cefa8ebe27ad47f408b99afaf7d43f41ea",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.observer.yaml",
+      "source_blob": "d6b3a34e1eeee4d366f0fe3bc98b9922f1a24962",
+      "source_sha256": "a0aa1a453c0c69dd67d056717ef9768750586128d9f8884f59bd24611bbd5df4",
+      "json": "nf.epistemic.observer.json",
+      "json_sha256": "7287032e4a8143718cb09130a37ea89a9dbd29c253eab2c4795958e1889f1a2c",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.odnf.yaml",
+      "source_blob": "f0314a71c800dcc4a6f85b7b063a14f1b5d8c632",
+      "source_sha256": "0621ac61c1808fc16d59f6843c3f3c897bb1ebd3cdab80e80eede64650f56d94",
+      "json": "nf.epistemic.odnf.json",
+      "json_sha256": "054f3d39b4cdc91fb51e7f6065806fa8e7c91b2b6928dc90ac3229b4195b6755",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.onf.yaml",
+      "source_blob": "f01d28a3a3628e482e04721c4fc9eff2be83b063",
+      "source_sha256": "2dc0b51e5225397289e295d0d171c9976bda3bd24af443cd4c8a2e434729f4a4",
+      "json": "nf.epistemic.onf.json",
+      "json_sha256": "b7ae03888e2a8eabbaaf1d386d4f8b8c8f7b24414e0585d88afec98e2f6302ac",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.pvnf.yaml",
+      "source_blob": "b51c333a13ad92c25a63e86723c4be4bfa92f0dc",
+      "source_sha256": "bfa8ac2fb6fffdd5e714b854b0a391eb947b8b59ae2c3d64fdc0b661dc4290c8",
+      "json": "nf.epistemic.pvnf.json",
+      "json_sha256": "43297b4c85690471b9bea9e7e3a409e21f2c8f451d60d296c82aa3066884d5d6",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.replica.yaml",
+      "source_blob": "82923ad56ad2d563bd840f179722b980430661ef",
+      "source_sha256": "03a3d5255477105ba5f5f83fe510b427b1841b7dd72678245aa7f2da2e1e2b2c",
+      "json": "nf.epistemic.replica.json",
+      "json_sha256": "26bc8f96aebd358d04430b6b1b3fa137226bb75bc3a76eb71498969f71c6a911",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.snnf.yaml",
+      "source_blob": "f7b32e8eb6c952927d5bdf36a7437415b806b78f",
+      "source_sha256": "5945dfb51f6b697a43682c8e887d0e7998abd83115a42acadf89a2c6eadd0e0d",
+      "json": "nf.epistemic.snnf.json",
+      "json_sha256": "753828085b416f98c1e3d83672245cb3c217f1371b016758a57bb7e033a2931e",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.epistemic.state.yaml",
+      "source_blob": "488b57ef2111f988bb8885cd064b75dc1469044f",
+      "source_sha256": "50337425c7bb8f7d0fe9c106b828fe97fb2a9906e637bb3df61966658218afa6",
+      "json": "nf.epistemic.state.json",
+      "json_sha256": "0ff7e0d1b282c9a7c55a3fbc30f5ff45434dad38be8ab0445fa5e2676bd70fe2",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.evidence.cdc.yaml",
+      "source_blob": "85d7fa0851813cfce5d12d0b2e2e4d9989db9a49",
+      "source_sha256": "6568c6bb4c7b25785a3e8d1b66b847a872357311c82758df71917601807bdf8d",
+      "json": "nf.evidence.cdc.json",
+      "json_sha256": "92c3718b256e329f30e20cc921b1a3ba8c61c4edb9f37346ef3a76d01b644c6c",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.evidence.certificate.yaml",
+      "source_blob": "3d355007afe3f87bd66e11417f4847f46cff2167",
+      "source_sha256": "0954264ec3755b89445ea0f63a3fbdd60e252e5e590027f22ed054ad637f2fc6",
+      "json": "nf.evidence.certificate.json",
+      "json_sha256": "6f080ade0a2bd89596631dabed06fe884958ba21b7eeaeb107ce03876219432b",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.evidence.ddanf.yaml",
+      "source_blob": "9a2654bb9f0eb0c22041a968c03d0235996697e5",
+      "source_sha256": "6c7c1e5380a3a975dc6d9e7efe6eb238f8550708b1c24f8907f66236c995ced8",
+      "json": "nf.evidence.ddanf.json",
+      "json_sha256": "20a318bceb46fb5ea9445d04fdf06fee0387ebe842c84124f0e72cf74a8f5425",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.evidence.loss_ledger.yaml",
+      "source_blob": "2ff0e83ec949464b04da28298a06f0013055ec65",
+      "source_sha256": "d79d488499eb03b605e583ab0401f58903451985257e9d565e4f54e1ad54d48f",
+      "json": "nf.evidence.loss_ledger.json",
+      "json_sha256": "311f36af52894dc8f41606e84de6b388e03a9e15c5e9aaa8f506667c04037b8d",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.evidence.provenance.yaml",
+      "source_blob": "c51e92849f6193ccc739854ca6380a502ebbf91c",
+      "source_sha256": "f596b3c71fbc642db9fcd4eba6f7619a6bb39a030b4426d3e1491172f53c8a86",
+      "json": "nf.evidence.provenance.json",
+      "json_sha256": "dfce7f1785ec4f39d55713fb31ecb774d3b6a7c7b7515fcf77c47b34e2e04c10",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.experimental.7nf.yaml",
+      "source_blob": "8490e8ba51ceae221947e3d4957ca6a912fdde0d",
+      "source_sha256": "9998d1ee18fcd0f43dac1bce17286cda09e89f53881013e38d3b8207858f19fc",
+      "json": "nf.experimental.7nf.json",
+      "json_sha256": "edb63e8a5a9358a165d3f4d13df8bc0539338fc5f05f19fef970e1c951574c5b",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.experimental.bell_contextuality.yaml",
+      "source_blob": "eb062095f98773ba8fa9afb51105c23e138886ce",
+      "source_sha256": "9c0f9e32bbb305d66b6da3a5514d9993d2969738b897217095e9ff737503036d",
+      "json": "nf.experimental.bell_contextuality.json",
+      "json_sha256": "8edb2a9b9b0aa786120cf33a9cc4a7054f722d063bf3794818ae38bad64717f5",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.experimental.gauge.yaml",
+      "source_blob": "c35f25161a344c0c90068c005b7ec0409a6af432",
+      "source_sha256": "92c57651b31462438934052795926843dec42f285358d167b4ccf7ee526c1758",
+      "json": "nf.experimental.gauge.json",
+      "json_sha256": "f50bf975bbf4f6eb3a2959d8773f2026a9b50f7345456103965abfc49e72511b",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.experimental.qm_classical.yaml",
+      "source_blob": "b0fcda60dc5f9c16ca738cfb63cab1ab2aa590b7",
+      "source_sha256": "3d822725a6040965480b16e4da05399c3f58c0f7b506fa2e704fe9c8d93cf380",
+      "json": "nf.experimental.qm_classical.json",
+      "json_sha256": "a124fadfde3a3e8e0a682f945ce42dde0aad450b5234258e4e1b4757bd04a8ec",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.experimental.quantum_observer_ontology.yaml",
+      "source_blob": "40704853400f728449185e6bc1bf76af54c3f048",
+      "source_sha256": "2f998474570e601fc7f258ed56cc0ef7194ce6f3ddd920041757be900c11b5c9",
+      "json": "nf.experimental.quantum_observer_ontology.json",
+      "json_sha256": "a99e30c7fb5bfb568711ba52db4c272d1c50a5eddddc864b795faf291ce7f59c",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.fsp.bssnf.yaml",
+      "source_blob": "79de65ebe59f9297449108533b8a15419d5f9b3c",
+      "source_sha256": "a4a7aae87b59207bbe3e1a77b68067aa4e5e94801edcd65b267aeb28994927a5",
+      "json": "nf.fsp.bssnf.json",
+      "json_sha256": "977771b7abaf76a75e1f50d1441557f6946e3bed324d2b8a13ad11a9aeb20a51",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.fsp.micnf.yaml",
+      "source_blob": "8634d011c22abdc822596baef78e55715d424a6f",
+      "source_sha256": "a4dc2755b57e32ad687f64df9ddef388ba662dea599b9394e4c0792445cf5935",
+      "json": "nf.fsp.micnf.json",
+      "json_sha256": "0d6bcf5dad4e714d8e548d68256d484d7189831e757fcad2c9b0870cdb7d58d0",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.logic.qanf.yaml",
+      "source_blob": "fc29247cffa85dbd16a715c7e8e5872aee66375a",
+      "source_sha256": "73e009714dbafcd6a94f2961a767a3dfa2ef6040b3a557b65304be7236f41be0",
+      "json": "nf.logic.qanf.json",
+      "json_sha256": "c5b3ffb74b65b54a393ebdd12de23ba3008f5cf61dc0c494ac349478f9db5e85",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.motion.flow_control.yaml",
+      "source_blob": "b513c475cf5a508e9479b9ea2ddca356370818ed",
+      "source_sha256": "0556059da4b868c1db089e3ca2e82f40b316a2d24461decda5111b926c5f558b",
+      "json": "nf.motion.flow_control.json",
+      "json_sha256": "1f28e27f76b19ad38ddb644b3fc32e674897b6cfe1b933976686cd52cae4fbf0",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.motion.horizon_emission.yaml",
+      "source_blob": "0872adea748f61f994bd4fd9a37f88f42179569e",
+      "source_sha256": "9ef00bdc25bfd128a53721734bb9606e4814fb87895a3864cb8c272b248ffb18",
+      "json": "nf.motion.horizon_emission.json",
+      "json_sha256": "b9df597aebcc71e0649f798183863032c955b030a78d024e4527e9fefab14f86",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.motion.locality_lrb.yaml",
+      "source_blob": "aa217a33506d61b0416a217714a0225dc155d0c2",
+      "source_sha256": "ea412bb580e653f12ad53d21fd64a29c5c2dd924ea5db764eec45415b24fe831",
+      "json": "nf.motion.locality_lrb.json",
+      "json_sha256": "beb0a79d70c09111271630c02af73cacd415058a5a77ccf97e8c43171288abcb",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.mssn.bqnf.yaml",
+      "source_blob": "d285bc299d28d549ab10c388ec1ac41f118b15d3",
+      "source_sha256": "56456461706e233c6626cf0b0effb2979df47e2110f6086e04f0141c85a67eee",
+      "json": "nf.mssn.bqnf.json",
+      "json_sha256": "1f4b2632961511efa2aeecf4a4ad2d7c0d120774e710b19df9dc738571bce318",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.mssn.mssnf.yaml",
+      "source_blob": "e5640c4dc4cb30c657c71fa9145d8d3bb9773296",
+      "source_sha256": "ff2b35892b16f6c080793825f0fbd4a2fb7b03c8cb17c9ff8bb0b6a370a98ed1",
+      "json": "nf.mssn.mssnf.json",
+      "json_sha256": "adf11005d53e3630cfeb6f577eba1dc72cf0208719f57979d9635cf9bc0cdc98",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.ontology.ainf.yaml",
+      "source_blob": "945247c19f3c9cb6461ffa8513fd92e211d8738a",
+      "source_sha256": "44cb62af5321b6897922f8f35a2b499caa3c844b0eff7271631dac2826a36176",
+      "json": "nf.ontology.ainf.json",
+      "json_sha256": "d00eda682c4c2bfb7d0f495e25735b7758eb6f71ba8588d054139c8ca791d384",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.operational.schema-totality.yaml",
+      "source_blob": "0d2df93adfbb02dd42281edad0ffc00031b570bf",
+      "source_sha256": "4709ba95bd6f4758b9edea3068489211a8aafde0ce74023a04872ae503335d6f",
+      "json": "nf.operational.schema-totality.json",
+      "json_sha256": "439e116b64e2962f4e54ffb73e098faf8ab040be07856da2f0501f8e5c712eac",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.pfp.pfnf.yaml",
+      "source_blob": "f2ac2e95fc3c4bf49afcf9417d7dfae7f5f63af9",
+      "source_sha256": "7f9d0f0ee8b8831ff0943143f193c25c143c01c217c55cc60f50e12b06d343e8",
+      "json": "nf.pfp.pfnf.json",
+      "json_sha256": "d130224f1498f8b1a853c2e59af4295f24bbd0fca63179d980f4cec99b4fb287",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.bianchi_regge.yaml",
+      "source_blob": "c9b80c8321a96226640c5b9c1bbc1df4b52a3047",
+      "source_sha256": "6c9691a3564466b3ab9ef18f46ae00c9ba77bbc474f2bb76b861ddcb29ba7046",
+      "json": "nf.physics.bianchi_regge.json",
+      "json_sha256": "828d62fb35a5345dd7888c2509bc5fda8fe9066019df2ab173e67ab8ba5169c2",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.bqnf_fsign.yaml",
+      "source_blob": "ceda8bf56b8e2246272acc5922c85435e8992f53",
+      "source_sha256": "6209ef38e6c853b8303c756bf93eea2e8006f916545a373ef0c2aba2e5286974",
+      "json": "nf.physics.bqnf_fsign.json",
+      "json_sha256": "c6beac4dd262fe92d494162f4e60852e0b13b96cec62391b7f59d914ab1b3941",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.bqnf_regge.yaml",
+      "source_blob": "34fcde5b06a4f80ff0a269eac306c078183a7cc5",
+      "source_sha256": "6e3d0a7d8345a37a0fc97baf2360dedddf027af0b7dfadc4a5caf9714d75a283",
+      "json": "nf.physics.bqnf_regge.json",
+      "json_sha256": "ee9f5823be09aff562313713507c8cd0a85ca6a4f6c2fe95e6e61f871c825ad1",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_fermion_sign.yaml",
+      "source_blob": "4609296d0a1dc38ec34e9ba802eebd1946552a22",
+      "source_sha256": "febaebfcb83b6e2a00629c3c4f50ba4bf07e2091daeee021bf37dbfc55d82be6",
+      "json": "nf.physics.cdt_fermion_sign.json",
+      "json_sha256": "3a731df078b5f09399a1f700e8ade9e9dd3099fd921a65aac66b87ca93381b24",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_kd_doubling.yaml",
+      "source_blob": "7a0d4462252b2bf28649d3c9903750b7c5a52239",
+      "source_sha256": "b1a923de91edf12717b4ac54656366a56eac59a6da74c64b9baca0136890626c",
+      "json": "nf.physics.cdt_kd_doubling.json",
+      "json_sha256": "8ae7feefff75a44900b57580911b529d35cc4d47bd89beeca2a93f2aaa7c1cf0",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_matter_coupling.yaml",
+      "source_blob": "bbfecb2e7e4c136bcaf0caeeb2cd3b10a6b1cbea",
+      "source_sha256": "d6dc8e20d61b1b80cb3fbc53de78d3a694fb86ffa2e97f19b0b1b9a1c353993e",
+      "json": "nf.physics.cdt_matter_coupling.json",
+      "json_sha256": "59fc472f13f8c10d9dcc54b48a87a2aef5ca57f5bd3eb6168c0dace8572bf130",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_overlap_fermions.yaml",
+      "source_blob": "c6ae4e5adbe3b77492d5d839137c3ebd95ebe004",
+      "source_sha256": "ba233dbabd7b64cb6022fa7f9ed21ae54d4979cc744cae030a978ce54d026257",
+      "json": "nf.physics.cdt_overlap_fermions.json",
+      "json_sha256": "5abeb9b813fffe2ee42fc2a9edcd003814be8ac31c202f0febf05fa5e0f6fcc3",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_spectral_dimension.yaml",
+      "source_blob": "09fd1d918f36352221a01208dab4de2f91c89321",
+      "source_sha256": "b2e28821e984fe1e224d584fac92e2a3cff8deeb2ca658419ff1a178ea99bb17",
+      "json": "nf.physics.cdt_spectral_dimension.json",
+      "json_sha256": "77e7f8cbdd91ea3c93e0a1eb7db7a5283d355805479f73bf9f698a2d3bc67a0b",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_susy_witten.yaml",
+      "source_blob": "848652be57b991ec95a6e9fd2b57c4358b6503fd",
+      "source_sha256": "a4d0adc4ddd9f29c365aae9d02f4ef88516e982a7896b7841eb840bcc82a71e9",
+      "json": "nf.physics.cdt_susy_witten.json",
+      "json_sha256": "e33016d1c4a0893585ce0d720eb6355623f61e62abfd089c14b98c5444d6eb57",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_topological_charge.yaml",
+      "source_blob": "e82c4d6372ca8026fff8ba4fd1626a853ac955de",
+      "source_sha256": "3feb05e7bd8607f8a474db7492f9ba3beafd9d58e59e35d2eb922eb623576fad",
+      "json": "nf.physics.cdt_topological_charge.json",
+      "json_sha256": "2d9c75cb95d9690a97ae5e002b8dd86b6d51bb5ce71f129d1c3d2e1bc77d9b09",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_wick_mc.yaml",
+      "source_blob": "63b7c76948ec28d63acd55bb00627a79ca6e6445",
+      "source_sha256": "9051871387133a86767a1a5a98c247c487bacb71df5f9ef48559eb044659dfca",
+      "json": "nf.physics.cdt_wick_mc.json",
+      "json_sha256": "0b3aa16a98ca347bfe6fb7e6fd234703b9e2030e14f3f7e20707a26defc1c1b8",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.cdt_zolotarev_overlap.yaml",
+      "source_blob": "5606b0c4292030f1068083d631c8be583d556506",
+      "source_sha256": "691ccb2869679d2e896cf192fcdaab39b5147a158b43a3239596f33cbfc07ae0",
+      "json": "nf.physics.cdt_zolotarev_overlap.json",
+      "json_sha256": "e1f0487ee9a1aa779c712879bf6cd61c6fc3319f8601f998734b7ad96baa5ccd",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.dfnf.yaml",
+      "source_blob": "f097441493ca21bd4c0b75e31914bc1a2673a21c",
+      "source_sha256": "ad0cb7e3cf9c253d050d41d86f71744621ec4c564fd98d825de4a0ab287f23c3",
+      "json": "nf.physics.dfnf.json",
+      "json_sha256": "6fcbe5137995b56e81827aaef15983989564f94ae2f2a967105307b696459eb3",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.l1_constraint_closure.yaml",
+      "source_blob": "e95d3eb9f0685115d860fec29cb4a18ea8563bbc",
+      "source_sha256": "a40706cf8051eb6988b568cebdf14a7127644778643d6876accba2ab754a339d",
+      "json": "nf.physics.l1_constraint_closure.json",
+      "json_sha256": "72a8e91076ae6f0e6ca8d7411bf657ea744896472a1bdd8670518ae2b5e5e9d2",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.lorentzian_cdt.yaml",
+      "source_blob": "270c689b70c6f669038c53f0422669466ce3fa80",
+      "source_sha256": "b866e9dd2212996505c2d31bf5a847abf2122ff6de3c98e235d2728b6d278941",
+      "json": "nf.physics.lorentzian_cdt.json",
+      "json_sha256": "b475178b2c0b7e8800ed6b5622e82d552210683fc2b6ebe12ac195589465763e",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.pachner_lp_scaling.yaml",
+      "source_blob": "2159cd8deb89a2ea7037299786beafce40e11c03",
+      "source_sha256": "ed4af87a0246426c20b1a2351cb2237cef2736a4da8ef24c92f18af5dd3b59bc",
+      "json": "nf.physics.pachner_lp_scaling.json",
+      "json_sha256": "b247bff3835be14981fef9305309d609e8a3548f7552e55879f9d55554cb4d97",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.pwnf.yaml",
+      "source_blob": "5464cfdd8b3769c9e32081e7753246ad81e2366a",
+      "source_sha256": "b7b6c1526fffbb89a64858833b174e0b41ac5a7642b39306c72101bbb65ece99",
+      "json": "nf.physics.pwnf.json",
+      "json_sha256": "28f33d272d32c57539bd4d3c2d96d1f0ed50fc134afc51a4675dcf965daa0944",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.rcnf.yaml",
+      "source_blob": "045cc373acca32bec52c5293084ca6aaf291bc43",
+      "source_sha256": "3a186472bb033537ec6c089a7ef037a5e5dcc27712ecf3b9beb36b282075eaf8",
+      "json": "nf.physics.rcnf.json",
+      "json_sha256": "fc983ec8a5753770498832da4fb164d115e5eced3c0a57e93d27c592470cd856",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.rpcnf.yaml",
+      "source_blob": "488b8f62f6901ab8046b43e4c758588957830ddc",
+      "source_sha256": "c1a37ccb3b487857757c659f0f0c55f6e6d72b375cde980eabaaea87443e86e5",
+      "json": "nf.physics.rpcnf.json",
+      "json_sha256": "dd4dfde8762d68cf0ee5080e6c643c02d74e88d7c31ec5a5e28d0cc2027c5e4f",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.schlafli_nf.yaml",
+      "source_blob": "33f1d43ada809bfa655c2cd90aece44b66bd1a26",
+      "source_sha256": "0a661ef2e9bb64a8a4dab46cbf387f02aeee7f79eacc29731069fe07d2775826",
+      "json": "nf.physics.schlafli_nf.json",
+      "json_sha256": "185cfb628febf1c642189f404142fbcb39575727766513be0779a31622ea34ed",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.physics.wdwnf.yaml",
+      "source_blob": "d203fc777556816baffdc431be8c4f77ee9a5058",
+      "source_sha256": "e57072adba4beb32fb793955ace1b1e70b1e42c21ecfb69c381953ad4cd5b6a1",
+      "json": "nf.physics.wdwnf.json",
+      "json_sha256": "a411bebb2f1c4029bb23e3d5312d7ff805b2788837cdec4f799de8c904b2fe38",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.query.spja.yaml",
+      "source_blob": "7f9b6c9a88c6679bb49416d320841ed659d9d963",
+      "source_sha256": "d809f09efe9fddfca501777c6849f32ab1737e9533e63c89ac5c25567f06dd53",
+      "json": "nf.query.spja.json",
+      "json_sha256": "7acf8f5a0d62fe5d494828e600d9d3066d47573196c4e013721641660b504c23",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.recursion.asrf.yaml",
+      "source_blob": "5fa6af9504d17fac71164d45253ff4bb0a1ceb19",
+      "source_sha256": "f0f7cc6f5f9b6f57b7e77f5d6e8d101e92392ffc338dec60c2b7e06311a8c326",
+      "json": "nf.recursion.asrf.json",
+      "json_sha256": "cda4131fdc73d9eace9983e54a83191c29413102ce5165ef35ad848915005e8e",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.relativistic.lightcone.yaml",
+      "source_blob": "4bf2bf235771831fb84bd2bc59614a722dbc1104",
+      "source_sha256": "1887190e61adc135cda44737a399cc6ecf53e55e828fe1faa76c6e2cee550701",
+      "json": "nf.relativistic.lightcone.json",
+      "json_sha256": "6c616dfee82849a458818c6ac3372af093051ca44a1cccd3a81c7ff22099b4b2",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.relativistic.time_sync.yaml",
+      "source_blob": "b036881360d4287ead83f05ac8b00c2ca22be4ec",
+      "source_sha256": "428a3fe70443bd206597aafc040bcba78cffced7a584578030db5d3ec1a3951f",
+      "json": "nf.relativistic.time_sync.json",
+      "json_sha256": "fd3579677ff8f93f971bc16b8547ca685d95d89a7db8c4d97195ea15e5445f82",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.representation.dbcnf.yaml",
+      "source_blob": "6544aa38f06984af0e10b169207f8c22a019653d",
+      "source_sha256": "127220de8b51c510b9497de87232ed792e926872ca5225301cb2e6a5c8c9a9c1",
+      "json": "nf.representation.dbcnf.json",
+      "json_sha256": "c321e9c890bdbc78627dac93ec89a58123431e819cb037f7ae45eec0a007c774",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.representation.gnf.yaml",
+      "source_blob": "6986d73a2e3a43b357cc52a78cedb99d66047409",
+      "source_sha256": "78b9ec65b2bcfcaeda5c13a51b2b0e733cac02e7f9762e516845bf1ba7d59414",
+      "json": "nf.representation.gnf.json",
+      "json_sha256": "e2e5364abd850ee755d06cb6ffe4bfcbbdcb8451688bbc88d82162b21f3d2d68",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.representation.tbnf.yaml",
+      "source_blob": "52179c4e87211416639040672d18778ce184456d",
+      "source_sha256": "8b76e635af53b32a450b8809a976800fb2f521f62c9c2c759f747fba727958b7",
+      "json": "nf.representation.tbnf.json",
+      "json_sha256": "ef813d28f186d4b96b9961b61835a6d5470a1c79e0d889c7bc8b177b44eb52ef",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.runtime.mtnf.yaml",
+      "source_blob": "1a2ccf3d4ca744b1b8ba16faea8c49aaec193f31",
+      "source_sha256": "b1f0ab5e83a74b4dd44007ceacc1a454c974a2432e9526df165a59ab3e0930f3",
+      "json": "nf.runtime.mtnf.json",
+      "json_sha256": "85061bea0f586a710fac7e8e8a371ab70aaf401956ed148af3e16e7f9a40161c",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.runtime.zfnf.yaml",
+      "source_blob": "67aeec4764bd7c3f7a235cc1181091c0fc958b08",
+      "source_sha256": "f393a9fe496816e064d0720f8cb5f6dbcbbe02ae21041829b3ffb53dd28d832f",
+      "json": "nf.runtime.zfnf.json",
+      "json_sha256": "4dc99aa2387cee3c3c790e31a299c2652a329a621c6ad850a44115934ad0b20e",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.security.efnf.yaml",
+      "source_blob": "c9667d98bf39b9cc169e6671b151c53d3b45794a",
+      "source_sha256": "6b58601f96ee69934c491de9797cbf326a0deb2b57b617671aedbcc4d1cd7ab6",
+      "json": "nf.security.efnf.json",
+      "json_sha256": "c82ce906a7b086726f29bd02cd4a40d197bd74e2fa4dba86be2b70bbac5445cd",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf.wdp.wdnf.yaml",
+      "source_blob": "8cebda0432d36371cd234c1de8123add87a8a8ea",
+      "source_sha256": "531a167699438d4c456416ecac91b86137d6bc0a0a6b8164a166597a2b70b1a5",
+      "json": "nf.wdp.wdnf.json",
+      "json_sha256": "9d3fd81b9fd3c8bb6f2648fb9425cd09d63a98b367a018a9a8d30c5cb18859c5",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/nf_domain_index.yaml",
+      "source_blob": "2e8e8e91c74c30e081019a8bfdb17ea3af2ba32b",
+      "source_sha256": "137ef5beb006db8fd171c2269c923814a6a4e937f491b2cb277014781dac81fa",
+      "json": "nf_domain_index.json",
+      "json_sha256": "6b03cc6f4f00818dbe241b995353a8f63af2614ede8621461f8669efcb8a1110",
+      "documents": 1
+    },
+    {
+      "source": "normal_forms/packaged_demo_catalog.yaml",
+      "source_blob": "33edd42a2c3fd39ae0802ec2f18cab714eb5387f",
+      "source_sha256": "6c86723fe1df070e73555b636aa3c01712ca1d4331d1ab582891913c902fd5aa",
+      "json": "packaged_demo_catalog.json",
+      "json_sha256": "92bee273b4c1a73b335dd6ea7c3697e1df2b293db2e543f53cfd4b942d8bae53",
+      "documents": 1
+    }
+  ]
+}

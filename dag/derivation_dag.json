@@ -115601,6 +115601,244 @@
       }
     },
     {
+      "id": "DER-10051",
+      "code": "SNF-M13-RUST-CONTRACTS",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms contract layer matches pinned Python outputs",
+      "statement": "The Rust module code/rust/checks/normal_forms/src/contracts ports the contract model and parser, the golden schemas, the v0 and v1 contract validators, the schema totality fences, the relational and incremental evaluator of nf_evaluator.py, and the contract catalog from the simplex-normal-forms Python package at source commit 17a9adf. It reads the 121 contracts from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose MANIFEST.json records the SHA-256 of each source YAML file and of its JSON copy. Its 34 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/normal_forms/tests/contracts_catalog.rs",
+          "code/rust/checks/normal_forms/tests/contracts_evaluator.rs",
+          "code/rust/checks/normal_forms/tests/contracts_model.rs",
+          "code/rust/checks/normal_forms/tests/contracts_mutations.rs",
+          "code/rust/checks/normal_forms/tests/contracts_totality.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m13_rust_port.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/normal_forms/src/lib.rs",
+          "code/rust/checks/normal_forms/src/contracts/catalog.rs",
+          "code/rust/checks/normal_forms/src/contracts/evaluator.rs",
+          "code/rust/checks/normal_forms/src/contracts/golden/contract_schema.rs",
+          "code/rust/checks/normal_forms/src/contracts/golden/definitions.rs",
+          "code/rust/checks/normal_forms/src/contracts/golden/lax.rs",
+          "code/rust/checks/normal_forms/src/contracts/golden/mod.rs",
+          "code/rust/checks/normal_forms/src/contracts/golden/standard_schema.rs",
+          "code/rust/checks/normal_forms/src/contracts/json.rs",
+          "code/rust/checks/normal_forms/src/contracts/mod.rs",
+          "code/rust/checks/normal_forms/src/contracts/model.rs",
+          "code/rust/checks/normal_forms/src/contracts/parser.rs",
+          "code/rust/checks/normal_forms/src/contracts/paths.rs",
+          "code/rust/checks/normal_forms/src/contracts/pyvalue.rs",
+          "code/rust/checks/normal_forms/src/contracts/schema_totality.rs",
+          "code/rust/checks/normal_forms/src/contracts/validate_v0.rs",
+          "code/rust/checks/normal_forms/src/contracts/validate_v1.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10052",
+      "code": "SNF-M13-RUST-COCHAIN",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms cochain and BQNF layer matches pinned Python outputs",
+      "statement": "The Rust module code/rust/checks/normal_forms/src/cochain ports the ROP layer, the sales cochain, BQNF repair, extrema, validation and f-sign checks, the SN forms and their dispatch, and the evaluator, whose SQLite tables are replaced by an in-memory store from the simplex-normal-forms Python package at source commit 17a9adf. Its 44 tests in 10 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/normal_forms/tests/cochain_bqnf_fsign.rs",
+          "code/rust/checks/normal_forms/tests/cochain_bqnf_validator.rs",
+          "code/rust/checks/normal_forms/tests/cochain_fixtures.rs",
+          "code/rust/checks/normal_forms/tests/cochain_normal_forms.rs",
+          "code/rust/checks/normal_forms/tests/cochain_pyval.rs",
+          "code/rust/checks/normal_forms/tests/cochain_quantile_boundaries.rs",
+          "code/rust/checks/normal_forms/tests/cochain_rop.rs",
+          "code/rust/checks/normal_forms/tests/cochain_sn_forms.rs",
+          "code/rust/checks/normal_forms/tests/cochain_store.rs",
+          "code/rust/checks/normal_forms/tests/cochain_streams.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m13_rust_port.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/normal_forms/src/cochain/bqnf_extrema.rs",
+          "code/rust/checks/normal_forms/src/cochain/bqnf_fsign.rs",
+          "code/rust/checks/normal_forms/src/cochain/bqnf_repair.rs",
+          "code/rust/checks/normal_forms/src/cochain/bqnf_validator.rs",
+          "code/rust/checks/normal_forms/src/cochain/evaluator.rs",
+          "code/rust/checks/normal_forms/src/cochain/fixture_ports.rs",
+          "code/rust/checks/normal_forms/src/cochain/mod.rs",
+          "code/rust/checks/normal_forms/src/cochain/pyval.rs",
+          "code/rust/checks/normal_forms/src/cochain/relational_eval.rs",
+          "code/rust/checks/normal_forms/src/cochain/rop.rs",
+          "code/rust/checks/normal_forms/src/cochain/sales_cochain.rs",
+          "code/rust/checks/normal_forms/src/cochain/sn_dispatch.rs",
+          "code/rust/checks/normal_forms/src/cochain/sn_forms.rs",
+          "code/rust/checks/normal_forms/src/cochain/store.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10053",
+      "code": "SNF-M13-RUST-DOMAIN",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms domain layer matches pinned Python outputs",
+      "statement": "The Rust module code/rust/checks/normal_forms/src/domain ports the tower grammar and parser, the relational forms (attribute closure, candidate keys, minimal cover, chase and decomposition), the topology and quantum forms, reconciliation, ASRF, contract validation and the domain index from the simplex-normal-forms Python package at source commit 17a9adf. Its 25 tests in 6 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/normal_forms/tests/domain_contracts.rs",
+          "code/rust/checks/normal_forms/tests/domain_forms_reference.rs",
+          "code/rust/checks/normal_forms/tests/domain_relational_properties.rs",
+          "code/rust/checks/normal_forms/tests/domain_relational_reference.rs",
+          "code/rust/checks/normal_forms/tests/domain_research_forum.rs",
+          "code/rust/checks/normal_forms/tests/domain_tower_golden.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m13_rust_port.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/normal_forms/src/domain/asrf.rs",
+          "code/rust/checks/normal_forms/src/domain/contract_validation.rs",
+          "code/rust/checks/normal_forms/src/domain/contracts.rs",
+          "code/rust/checks/normal_forms/src/domain/error.rs",
+          "code/rust/checks/normal_forms/src/domain/examples.rs",
+          "code/rust/checks/normal_forms/src/domain/mod.rs",
+          "code/rust/checks/normal_forms/src/domain/nf_domain_index.rs",
+          "code/rust/checks/normal_forms/src/domain/pyfmt.rs",
+          "code/rust/checks/normal_forms/src/domain/quantum_forms.rs",
+          "code/rust/checks/normal_forms/src/domain/reconciliation.rs",
+          "code/rust/checks/normal_forms/src/domain/relational.rs",
+          "code/rust/checks/normal_forms/src/domain/relational_advanced.rs",
+          "code/rust/checks/normal_forms/src/domain/relational_extensions.rs",
+          "code/rust/checks/normal_forms/src/domain/scalar.rs",
+          "code/rust/checks/normal_forms/src/domain/topology.rs",
+          "code/rust/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+          "code/rust/checks/normal_forms/src/domain/tower/grammar.rs",
+          "code/rust/checks/normal_forms/src/domain/tower/mod.rs",
+          "code/rust/checks/normal_forms/src/domain/tower/parser.rs",
+          "code/rust/checks/normal_forms/src/domain/tower_forms.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10054",
+      "code": "SNF-M13-RUST-COMPOSITION",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms multi-hop composition matches pinned Python outputs",
+      "statement": "The Rust module code/rust/checks/normal_forms/src/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/normal_forms/tests/composition_examples.rs",
+          "code/rust/checks/normal_forms/tests/composition_multi_hop.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m13_rust_port.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/normal_forms/src/composition/examples.rs",
+          "code/rust/checks/normal_forms/src/composition/ledger.rs",
+          "code/rust/checks/normal_forms/src/composition/mod.rs",
+          "code/rust/checks/normal_forms/src/composition/pyhelp.rs",
+          "code/rust/checks/normal_forms/src/composition/relational_hop.rs",
+          "code/rust/checks/normal_forms/src/composition/stream_hops.rs",
+          "code/rust/checks/normal_forms/src/composition/transport_hops.rs",
+          "code/rust/checks/normal_forms/src/composition/watermark.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-10055",
+      "code": "SNF-M13-RUST-IR",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rust port of the normal forms IR layer matches pinned Python outputs",
+      "statement": "The Rust module code/rust/checks/normal_forms/src/ir ports the IR kernel, subsumption, pipeline wiring and the lowering to SQL text from the simplex-normal-forms Python package at source commit 17a9adf. Its 31 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/normal_forms/tests/ir_kernel.rs",
+          "code/rust/checks/normal_forms/tests/ir_lowering.rs",
+          "code/rust/checks/normal_forms/tests/ir_pyrandom.rs",
+          "code/rust/checks/normal_forms/tests/ir_subsumption.rs",
+          "code/rust/checks/normal_forms/tests/ir_wiring.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m13_rust_port.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/normal_forms/src/ir/kernel.rs",
+          "code/rust/checks/normal_forms/src/ir/lowering.rs",
+          "code/rust/checks/normal_forms/src/ir/mod.rs",
+          "code/rust/checks/normal_forms/src/ir/pyrandom.rs",
+          "code/rust/checks/normal_forms/src/ir/subsumption.rs",
+          "code/rust/checks/normal_forms/src/ir/wiring.rs"
+        ]
+      }
+    },
+    {
       "id": "DER-10535",
       "code": "CW-M08-FIBRE",
       "bucket": "DERIVED",
@@ -160800,6 +161038,198 @@
       "note": "The finite checker refuses the obstruction stated by DER-10002."
     },
     {
+      "from": "OWE-01",
+      "to": "DER-10051",
+      "kind": "requires_admission",
+      "note": "DER-10051 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10052",
+      "kind": "requires_admission",
+      "note": "DER-10052 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10053",
+      "kind": "requires_admission",
+      "note": "DER-10053 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10054",
+      "kind": "requires_admission",
+      "note": "DER-10054 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10055",
+      "kind": "requires_admission",
+      "note": "DER-10055 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "DER-10050",
+      "to": "DER-10052",
+      "kind": "derives",
+      "note": "The BQNF repair in the cochain port applies coboundary deltas to defects; DER-10050 is the finite checker that refuses a defect with nonzero circulation, which no such delta makes exact."
+    },
+    {
+      "from": "DER-10051",
+      "to": "DER-10052",
+      "kind": "derives",
+      "note": "The SN dispatch of the cochain port reads the contract JSON copies that the contract layer of DER-10051 loads and validates."
+    },
+    {
+      "from": "DER-10053",
+      "to": "DER-10054",
+      "kind": "derives",
+      "note": "The multi-hop composition reuses the reconciliation, freshness and loss-ledger checks of the domain port DER-10053."
+    },
+    {
+      "from": "DER-10052",
+      "to": "DER-10054",
+      "kind": "derives",
+      "note": "The composition hops use the Python value helpers of the cochain port DER-10052, and the paid revenue example calls its BQNF validator."
+    },
+    {
+      "from": "DER-10054",
+      "to": "DER-10055",
+      "kind": "derives",
+      "note": "The IR kernel builds and verifies CODA_MUR loss ledgers with the sealed-ledger functions of the composition port DER-10054."
+    },
+    {
+      "from": "DER-10053",
+      "to": "DER-10055",
+      "kind": "derives",
+      "note": "The IR kernel states its functional dependencies with the relational types of the domain port DER-10053."
+    },
+    {
+      "from": "DER-10051",
+      "to": "OWE-7000",
+      "kind": "motivates_bridge",
+      "note": "The contract evaluator replays the 0NF to 1NF normalization of nf.classical.1nf against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10051",
+      "to": "OWE-7004",
+      "kind": "motivates_bridge",
+      "note": "The contract evaluator replays the 5NF project-join integrity check of nf.classical.5nf against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10051",
+      "to": "OWE-7308",
+      "kind": "motivates_bridge",
+      "note": "The schema totality port replays the null-totality fences of nf.operational.schema-totality against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10051",
+      "to": "OWE-7326",
+      "kind": "motivates_bridge",
+      "note": "The contract evaluator replays the BQNF incremental repair of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10052",
+      "to": "OWE-7325",
+      "kind": "motivates_bridge",
+      "note": "The BQNF validator port replays the boundary exactness verdicts of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10052",
+      "to": "OWE-7326",
+      "kind": "motivates_bridge",
+      "note": "The BQNF repair port replays the boundary repair cases of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10052",
+      "to": "OWE-7109",
+      "kind": "motivates_bridge",
+      "note": "The SN forms port replays the nf.derivation.pdnf fixtures against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10052",
+      "to": "OWE-7115",
+      "kind": "motivates_bridge",
+      "note": "The SN forms port replays the nf.derivation.rpnf fixtures against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10052",
+      "to": "OWE-7118",
+      "kind": "motivates_bridge",
+      "note": "The SN forms port replays the nf.derivation.scnf fixtures against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10053",
+      "to": "OWE-7003",
+      "kind": "motivates_bridge",
+      "note": "The relational port replays the 4NF checks and the multivalued dependency chase against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10053",
+      "to": "OWE-7006",
+      "kind": "motivates_bridge",
+      "note": "The relational port replays the BCNF superkey checks against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10053",
+      "to": "OWE-7010",
+      "kind": "motivates_bridge",
+      "note": "The relational port replays the nest and unnest cases of partitioned normal form against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10053",
+      "to": "OWE-7600",
+      "kind": "motivates_bridge",
+      "note": "The tower parser port replays the golden corpus round trip of parse and serialize against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10053",
+      "to": "OWE-7601",
+      "kind": "motivates_bridge",
+      "note": "The tower parser port replays the refusal of trailing content after one outer packet against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10054",
+      "to": "OWE-7304",
+      "kind": "motivates_bridge",
+      "note": "The composition port replays the unverified certificate example, where a stored verified outcome creates no authority, against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10054",
+      "to": "OWE-7325",
+      "kind": "motivates_bridge",
+      "note": "The composition port replays the paid revenue BQNF example against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10055",
+      "to": "OWE-7604",
+      "kind": "motivates_bridge",
+      "note": "The IR wiring port replays the sequential associativity cases against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10055",
+      "to": "OWE-7605",
+      "kind": "motivates_bridge",
+      "note": "The IR wiring port replays the parallel severity join cases against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10055",
+      "to": "OWE-7606",
+      "kind": "motivates_bridge",
+      "note": "The IR wiring port replays the loss-chain accumulation across lossy hops against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10055",
+      "to": "OWE-7607",
+      "kind": "motivates_bridge",
+      "note": "The IR wiring port replays the fail-closed short-circuit of sequential passes against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
+      "from": "DER-10055",
+      "to": "OWE-7608",
+      "kind": "motivates_bridge",
+      "note": "The IR wiring port replays the guard pass authorization cases against pinned Python outputs; this does not discharge the obligation."
+    },
+    {
       "from": "DER-10000",
       "to": "DER-10007",
       "kind": "derives",
@@ -161494,7 +161924,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 728,
+      "count": 733,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -161507,9 +161937,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 728 derived results (checked by 13787 constructive Lean 4.33.0 theorems across 540 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 733 derived results (checked by 13787 constructive Lean 4.33.0 theorems across 540 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2590 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3350-node derivation DAG is explicitly typed as DERIVED (728), OWED (2612), or IMAGINED (10), all 13787 theorems across 540 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3355-node derivation DAG is explicitly typed as DERIVED (733), OWED (2612), or IMAGINED (10), all 13787 theorems across 540 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

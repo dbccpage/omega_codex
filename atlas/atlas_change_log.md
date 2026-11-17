@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Normal forms Rust port
+
+Added [DER-10051](atlas_claim_ledger.md#der-10051) through [DER-10055](atlas_claim_ledger.md#der-10055), one node for each module of the crate code/rust/checks/normal_forms: contracts, cochain, domain, composition and IR. The crate ports the simplex-normal-forms Python package at 17a9adf. Its 170 tests replay the Python test cases against outputs pinned from the Python, so each node is `RUST_VERIFIED` with no Lean module, and what is checked is agreement with those outputs, not the contract statements. The nodes take the Lean-core host admission from OWE-01 and sit on band B-GEO next to DER-10050, which derives the cochain node. Each node links by `motivates_bridge` to up to five source obligations whose contracts its module evaluates; none of them is discharged. The contracts are read from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose manifest hashes were checked. The module map, the parts left out and the behaviour differences are in [m13](../dag/derivations/10_snf_retirement/m13_rust_port.md).
+
 ## Unordered pointings
 
 [DER-704](atlas_claim_ledger.md#der-704) takes section E of the involution handoff into `lean4/WitnessedDifference/UnorderedPointing.lean`. In a class of pointed witnessed relations that contains `s2`, no object is initial for morphisms that keep the pointing only as an unordered pair. When the target's designated edge has no reverse, such a morphism is ordered, and `d2` is initial among those targets. Axioms in the receipt are `propext` and `Quot.sound`. The finite census is `unordered_endo_census`. The node discharges OWE-3010, OWE-3011 and OWE-3200. OWE-202 and the one-way reading matrix of section B stay open. Nothing was deleted: the handoff, the referee answer, and `GEMINI_PROMPT_round3.md` remain cited records.

@@ -9,7 +9,7 @@ use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, atlas_section, blob_at, inventory, parsed, read, receipt_rows, source_repo, worktree_git_lines as git_lines,
-    ReceiptRow as Row, PLAN, RECEIPT, UPSTREAM,
+    ReceiptRow as Row, PLAN, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 
 const NOTE: &str = "dag/derivations/10_snf_retirement/m8_source_corpus.md";
@@ -388,8 +388,8 @@ fn test_m8_source_corpus_adds_no_owned_id() {
         assert_eq!(fr_json.g("cases").g("total").as_i64(), Some(249));
         assert_eq!(fr_row.node, "none");
     }
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file was added under the worktree: {untracked:?}");
     let mut new_ids: Vec<&str> = dag.g("nodes").items().iter().filter_map(|n| n.g("id").as_str()).filter(|id| in_m8_block(id)).collect();

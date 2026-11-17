@@ -8,7 +8,7 @@ use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, assert_clean_prose, atlas_section, blob_at, inventory, parsed, read, receipt_rows, source_repo, strings, worktree_git_lines as git_lines,
-    ReceiptRow, PLAN, RECEIPT, UPSTREAM,
+    ReceiptRow, PLAN, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 use checks_g03::source::Source;
 use std::collections::{BTreeMap, BTreeSet};
@@ -27,7 +27,11 @@ const MUST_ABSENT: [&str; 6] = [
     "scripts/installed_smoke.py",
 ];
 
-const KEPT: [&str; 4] = [".gitattributes", ".gitignore", "LICENSE", "README.md"];
+/// Root files the worktree keeps byte for byte. README.md is checked separately: it
+/// gained a normal-form contracts section in #273 and on the port branch.
+const KEPT: [&str; 3] = [".gitattributes", ".gitignore", "LICENSE"];
+/// Links the root README.md must carry to the moved contract tree and the Python archive.
+const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/checks/normal_forms)", "](atlas/archive/simplex_normal_forms_python)"];
 
 struct Expect {
     path: &'static str,
@@ -228,8 +232,20 @@ fn test_m12_root_files_add_no_node() {
         assert_eq!(on_disk, upstream, "{path} worktree bytes differ from UPSTREAM");
         assert!(rows.iter().any(|r| r.path == path), "{path} has no receipt row");
     }
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
+    // README.md is the worktree's own file. It may gain lines, but it keeps every
+    // UPSTREAM line and links the contract tree, the Rust port and the Python archive.
+    let readme = read("README.md");
+    let upstream_readme = String::from_utf8(checks_g03::snf_retirement::git_out(Source::repo().root(), &["show", &format!("{UPSTREAM}:README.md")])).expect("UPSTREAM README.md is utf-8");
+    let now: BTreeSet<&str> = readme.lines().collect();
+    for line in upstream_readme.lines() {
+        assert!(now.contains(line), "README.md lost an UPSTREAM line: {line}");
+    }
+    for link in README_LINKS {
+        assert!(readme.contains(link), "README.md misses the link {link}");
+    }
+    assert!(rows.iter().any(|r| r.path == "README.md"), "README.md has no receipt row");
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked_py = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked_py.is_empty(), "an untracked Python file is present: {untracked_py:?}");
     let untracked_lean = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.lean"]);
@@ -238,7 +254,7 @@ fn test_m12_root_files_add_no_node() {
     // m12 note, no node is pinned to a root or script path, and the ledger does
     // not cite the note.
     let dag = parsed("dag/derivation_dag.json");
-    assert_eq!(ids_of(&dag).len(), 3348, "node count");
+    assert_eq!(ids_of(&dag).len(), 3355, "node count");
     for n in dag.g("nodes").items() {
         let id = n.g("id").as_str().unwrap_or("");
         assert!(!strings(n.g("artifacts").g("rust_checks")).iter().any(|c| c == CHECK), "{id} cites the m12 check");

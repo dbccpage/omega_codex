@@ -1,0 +1,35 @@
+{
+  "rule_id": "smplx.nf.naming.v1",
+  "authority_effect": "None",
+  "summary": "A normal form, its contract, and its diagram share one stem and sit in normal_forms/. The stem has three parts. The file extension is the fourth.\n",
+  "pattern": "nf.<domain>.<form>.<ext>",
+  "stem_part_count": 3,
+  "parts": [
+    {
+      "index": 1,
+      "name": "kind",
+      "value": "nf"
+    },
+    {
+      "index": 2,
+      "name": "domain",
+      "role": "The subject family already used as the second token, such as classical, physics, ddc, coda, epistemic, or derivation.\n"
+    },
+    {
+      "index": 3,
+      "name": "form",
+      "role": "The specific normal form, such as 3nf, bcnf, or mur_transport. A qualifier stays in this part and is joined with an underscore. A fifth part is not used.\n"
+    },
+    {
+      "index": 4,
+      "name": "extension",
+      "role": "The file type. It is not part of the stem."
+    }
+  ],
+  "triple_extensions": {
+    "yaml": "contract",
+    "md": "page",
+    "svg": "diagram"
+  },
+  "scope": "This rule names the triple for each normal form. Index files, golden schemas, SQL, JSON fixtures, and overview drawings are not required to match the pattern.\n"
+}

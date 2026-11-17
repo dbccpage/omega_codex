@@ -12,7 +12,7 @@ use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, assert_clean_doc_quoting, assert_clean_prose, atlas_section, blob_at, git_out, in_block, ledger_section, node,
-    parsed, read, receipt_rows, source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, UPSTREAM,
+    parsed, read, receipt_rows, source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 use checks_g03::source::Source;
 use std::collections::{BTreeMap, BTreeSet, HashSet};
@@ -101,6 +101,10 @@ const DISCHARGED: [(&str, &str, &str); 6] = [
     ("OWE-4547", "Discharged by DER-10011. ", "zero_potential_does_not_cancel_balanced_defect"),
     ("OWE-4548", "Discharged by DER-10012. ", "unextended_obstruction_retains_remainder"),
 ];
+
+/// Frozen obligations discharged after UPSTREAM by a node that later merged from main,
+/// with that node: DER-704 (unordered pointings, #276) discharges these three.
+const LATER_DISCHARGED: [(&str, &str); 3] = [("OWE-3010", "DER-704"), ("OWE-3011", "DER-704"), ("OWE-3200", "DER-704")];
 
 /// Every link with an end in DER-10000 through DER-10012, besides the OWE-01 admissions.
 const LINKS: [(&str, &str, &str); 13] = [
@@ -227,6 +231,15 @@ fn check_global(w: &World) {
             assert_eq!(n.g("statement").as_str().map(str::to_string), Some(format!("{prefix}{}", old.g("statement").as_str().unwrap())), "{id} statement");
             assert!(n.g("statement").as_str().unwrap().contains(phrase), "{id} statement lost {phrase}");
             assert!(n.g("artifacts").g("lean_file").is_null(), "{id} gained a lean file");
+        } else if let Some((_, by)) = LATER_DISCHARGED.iter().find(|d| d.0 == id) {
+            assert_eq!(old.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{id} on main");
+            assert_eq!(n.g("status_detail").as_str(), Some("DISCHARGED_PROOF_OBLIGATION"), "{id}");
+            assert!(n.g("statement").as_str().unwrap_or("").starts_with(&format!("Discharged by {by}. ")), "{id} statement");
+            assert!(
+                dag.g("edges").items().iter().any(|e| e.g("from").as_str() == Some(*by) && e.g("to").as_str() == Some(id) && e.g("kind").as_str() == Some("extends_to")),
+                "{id} has no extends_to arrow from {by}"
+            );
+            assert_eq!(node(dag, by).g("bucket").as_str(), Some("DERIVED"), "{by}");
         } else {
             assert_eq!(n.g("statement").as_str(), old.g("statement").as_str(), "{id} statement changed");
             assert_eq!(n.g("status_detail").as_str(), old.g("status_detail").as_str(), "{id} status changed");
@@ -302,8 +315,8 @@ fn check_global(w: &World) {
     assert!(slice.contains("structure Arrow (V : Type) where"));
     assert!(ext.contains("import SnfRetirement.BqnfSlice"));
 
-    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added: {added:?}");
+    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked = worktree_git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file is present: {untracked:?}");
 
