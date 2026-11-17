@@ -5719,6 +5719,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.SequentialRetention",
+      "source": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -116012,6 +116022,87 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-11010",
+      "code": "SEQUENTIAL-RETENTION-CONFLICT-GRAPH",
+      "title": "Sequential retention: a summary read with a later report is adequate exactly when it properly colours the conflict graph",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "research_map_refs": [
+        "N22",
+        "OQ-06"
+      ],
+      "statement": "In lean4/WitnessedDifference/SequentialRetention.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16 and nothing is copied from a legacy repository; layer formal distinction with an operational specification of the lookup decoder, no reading of any ledger, institution or model). On a supplied list carrier X with a record O1 held now, a report O2 that arrives later, a query q and a summary tau of the record: Adequate says that listed states with equal summary and equal later report have equal query values; Conflict b b' says that two listed states with records b and b' have equal later reports and different query values; Proper says that tau separates the two ends of every conflict. A summary is adequate exactly when it is proper (adequate_iff_proper), with no hypothesis on O1, O2 or q. Joint determination of q by the record and the later report holds exactly when no record value conflicts with itself (jointlyDetermined_iff_no_loop); it is what keeping the whole record achieves (identity_adequate_iff), and an adequate summary exists only then (adequate_jointlyDetermined). A finer summary of an adequate one is adequate (adequate_of_factor). Adequacy is the existence of a decoder from the summary and the later report, given by a search of the carrier (lookup_decodes, adequate_of_decoder, adequate_iff_decoder). With a constant later report adequacy is factoring through the summary (one_shot), the setting of DER-209. Fixtures, by decide: parity of two bits needs the first bit kept and is not determined by it alone (parity_keep_bit, parity_constant_fails, parity_needs_two_values, parity_not_one_shot); when the later report repeats the record the constant summary is adequate (repeat_constant_adequate); on the pentagon, x in Fin 5 with later report x or x + 1, a three-valued summary is adequate and no two-valued one is, while the query alone takes five values (penta_three_adequate, penta_two_fails, tau2_eta, penta_needs_three, penta_one_shot_needs_identity). Minimum: task, answer q on every listed state from the summary and the later report; comparison class, every summary of the record with an unrestricted decoder; cost measure, the number of summary values; the fixture values are 2, 1 and 3. The identification of the least count with the chromatic number of the conflict graph is the definition of that number and is not a Lean statement; the count against every later report at once is OWE-9010. Known area: zero-error coding with side information at the decoder; no novelty is claimed and no search of the literature has been made.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SequentialRetention.lean",
+        "lean_module": "WitnessedDifference.SequentialRetention",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json",
+        "lean_theorems": [
+          "adequate_iff_proper",
+          "jointlyDetermined_iff_no_loop",
+          "identity_adequate_iff",
+          "adequate_jointlyDetermined",
+          "adequate_of_factor",
+          "lookup_decodes",
+          "adequate_of_decoder",
+          "adequate_iff_decoder",
+          "one_shot",
+          "parity_keep_bit",
+          "parity_constant_fails",
+          "parity_needs_two_values",
+          "parity_not_one_shot",
+          "repeat_constant_adequate",
+          "penta_three_adequate",
+          "penta_two_fails",
+          "tau2_eta",
+          "penta_needs_three",
+          "penta_one_shot_needs_identity"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_sequential_retention.rs",
+          "code/rust/checks/checks_g09/tests/test_sequential_retention_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11010_sequential_retention.md"
+        ],
+        "rust_correspondence": "The Rust module stores a carrier as a list of states (record, later, query) and mirrors Adequate, Conflict, Proper and the lookup decoder. The test compares adequacy with properness for every summary into at most three values, joint determination with the absence of a self-conflict, and the least adequate summary size found by search over every summary with the chromatic number of the conflict graph found by search over every colouring.",
+        "rust_modules": [
+          "code/rust/src/spine/information/sequential_retention.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9010",
+      "code": "SEQUENTIAL-RETENTION-EVERY-LATER-REPORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Retention against every later report: mixed fibres plus pure query values, and the chromatic-number statement",
+      "statement": "A count used by the Omega Engine synthesis of 2026-11-16 beside DER-11010 is written by hand and is not checked in Lean or Rust here. Let the family of later reports be every report that determines the query jointly with the record. Call a fibre of the record pure when the query is constant on it and mixed otherwise. Stated: a summary of the record is adequate for every report of the family exactly when it gives a separate value to each mixed fibre and separates two pure fibres whenever their query values differ, so the least number of summary values is m + v, with m the number of mixed fibres and v the number of distinct query values on pure fibres. The written argument builds, for two fibres holding different query values, a later report that identifies exactly one pair of states. A finite check on 200 generated carriers exists outside this repository. Owed: state it in Lean or Rust and register it, or record why it is not needed. Also owed beside it: a Lean statement that the least count for one later report is the chromatic number of the conflict graph of DER-11010, which there is carried only as fixture values.",
+      "research_map_refs": [
+        "N22"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11010_sequential_retention.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -160108,6 +160199,36 @@
       "to": "OWE-9000",
       "kind": "motivates_bridge",
       "note": "The candidate count of the Rust search stays owed beside the checked peel recursion."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11010",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-11010",
+      "kind": "extends_to",
+      "note": "code_count_minimum is the case of a summary that answers the query alone; this node carries a summary read with a later report, where the count can be lower or the query undetermined by the record alone; cited, not imported."
+    },
+    {
+      "from": "DER-101",
+      "to": "DER-11010",
+      "kind": "extends_to",
+      "note": "Knows states determination by a joint signature; here one member of the pair is replaced by a summary of it and the adequate summaries are characterised; cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9010",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the count against every later report."
+    },
+    {
+      "from": "DER-11010",
+      "to": "OWE-9010",
+      "kind": "motivates_bridge",
+      "note": "The count against every later report and the chromatic-number statement stay owed beside the checked equivalence."
     }
   ],
   "admissions_catalog": {
@@ -160210,11 +160331,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 725,
+      "count": 726,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2611,
+      "count": 2612,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -160223,9 +160344,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 725 derived results (checked by 13725 constructive Lean 4.33.0 theorems across 537 modules with 100% theorem coverage and Rust check programs), 2611 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2592 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3346-node derivation DAG is explicitly typed as DERIVED (725), OWED (2611), or IMAGINED (10), all 13725 theorems across 537 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 726 derived results (checked by 13744 constructive Lean 4.33.0 theorems across 538 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2593 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3348-node derivation DAG is explicitly typed as DERIVED (726), OWED (2612), or IMAGINED (10), all 13744 theorems across 538 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

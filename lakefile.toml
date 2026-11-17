@@ -517,6 +517,8 @@ roots = [
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "WitnessedDifference.WalkTransportCovariance",
   "WitnessedDifference.DiscreteHodgeSplit",
+  # Sequential retention (DER-11010): a summary read with a later report; core only.
+  "WitnessedDifference.SequentialRetention",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",

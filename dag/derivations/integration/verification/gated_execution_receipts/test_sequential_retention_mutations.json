@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_sequential_retention_mutations.rs",
+  "nodes": [
+    "DER-11010"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_sequential_retention_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "e5d74ea53fcb313e5aac3c573884f7cca60c7274",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-17T05:42:23+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_sequential_retention_mutations.rs": "a3e1246c6439daf43727136573b6a23b0a7751311c419b44a8c8f4874e2369ed",
+    "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json": "b7cbbb79ba4ccb56b932c4a95f9e0a8890061f3156af56fab4aaae58051e874a",
+    "lean4/WitnessedDifference/SequentialRetention.lean": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
