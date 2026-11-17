@@ -21,7 +21,7 @@ Fixtures: c = 3/5 glues at two runs and is refused at three; c = 13/20 is refuse
 
 **Two-run necessity.** On every one of the 81 assignments of tallies, 2·#{contexts with (a,b) ≠ (0,0)} − S ≥ 0, where S is the CHSH sum of the tallies (`two_run_form`, `two_run_pointwise`, by kernel decision). Written on the pair tables and paired with the convolution tables it becomes Y + 4Z ≤ 3X (`two_run_cap`).
 
-**Two-run sufficiency.** Two joints constant on the orbits of the sixteen relabelings that keep S: family A (zero tally, three-equal, mixed and pair orbits) for X ≥ 3Y, family B (zero, full, three-equal, mixed) for X ≤ 3Y. `famA_tables` and `famB_tables` check, coefficient by coefficient, that each reproduces every pair table; their weights are nonnegative exactly under the cap and (d − p)² ≥ 0, (d − p)(d + 3p) ≥ 0 (`two_run_joint`, `two_run_iff`).
+**Two-run sufficiency.** Two joints constant on the orbits of the sixteen relabelings that keep S: family A (the zero tally and the orbits `orbThree`, `orbMixed`, `orbPair`) for X ≥ 3Y, family B (the zero tally and `orbFull`, `orbThree`, `orbMixed`) for X ≤ 3Y. `famA_tables` and `famB_tables` check, coefficient by coefficient, that each reproduces every pair table; their weights are nonnegative exactly under the cap and (d − p)² ≥ 0, (d − p)(d + 3p) ≥ 0 (`two_run_joint`, `two_run_iff`).
 
 **Three-run necessity.** On every one of the 256 assignments, 4 − 2·S(sign) ≥ 0, since the signs of odd tallies are four values ±1 (`three_run_form`, `three_run_pointwise`). This is CHSH on majority votes. Paired with the three-run tables it gives 3V + Q ≤ 2U, that is p³ + 3pd² ≤ 2d³ (`three_run_cap`).
 

@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "7324268b5f835c0210cb0abf52aa4809870ccdbf",
+  "commit": "d4890ba3686d04d041d843c8d97dba677755735e",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.97.0",
   "platform": "linux-x86_64",
-  "recorded_at": "2026-11-17T07:35:05+00:00",
+  "recorded_at": "2026-11-17T19:34:12+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -31,9 +31,9 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs": "dcddc5434425c71c1dd691b25348062f521fe5773169ae5be801517f6c51c272",
-    "dag/derivations/03_finite_obstruction/tally_ladder/lean.json": "b3e56b31947d0933b6c0fb6f2da417a2eb16828ac7f7104e74920184f754412f",
-    "lean4/WitnessedDifference/TallyLadder.lean": "b1487b672b0c36f0909578bffcd9e1a339d5749b1972d975ddb347608f82898d"
+    "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs": "44294c2b826abb5d1653132bc5501c031e45474d1ef5c9bb39ebf8c8e8354061",
+    "dag/derivations/03_finite_obstruction/tally_ladder/lean.json": "a330d79db8c51f5f02a0aa45dcf0a55c13c3375700ab6b403246b5c9a7b9b9e7",
+    "lean4/WitnessedDifference/TallyLadder.lean": "0625e28bbe20a1f852668deb06c6ff1863c5c0df8bfa66ebcb2c85dd5e699450"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }
