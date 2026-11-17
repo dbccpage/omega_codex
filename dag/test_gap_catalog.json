@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3413 Derivation DAG Nodes",
-  "generated_at": "2026-11-17T21:46:05.008149+00:00",
+  "generated_at": "2026-11-17T23:16:06.007797+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -3636,7 +3636,7 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal...",
+        "Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal dis...",
         "Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition']."
       ],
@@ -13275,8 +13275,8 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admiss...",
-        "Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor a...",
+        "Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission ...",
+        "Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and e...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [

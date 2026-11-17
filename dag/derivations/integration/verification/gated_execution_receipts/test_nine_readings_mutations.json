@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "9589b424130ad9925afa5153162a08eab3816cfb",
-  "worktree_clean_for_bound_files": false,
+  "commit": "d8032a4625c66c4ad8ef0de63928cf547ae01579",
+  "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.99.0",
   "platform": "windows-x86_64",
-  "recorded_at": "2026-11-17T23:12:30+00:00",
+  "recorded_at": "2026-11-17T23:14:35+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
