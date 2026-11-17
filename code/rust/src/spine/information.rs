@@ -82,3 +82,4 @@ pub mod peel_one_form;
 pub mod sequential_retention;
 pub mod harmonic_residual_l1;
 pub mod repair_pieces;
+pub mod disjoint_additive_gauge;

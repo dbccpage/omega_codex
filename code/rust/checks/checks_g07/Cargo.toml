@@ -336,3 +336,8 @@ required-features = ["grp_c"]
 name = "test_repair_pieces"
 path = "tests/test_repair_pieces.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_disjoint_additive_gauge"
+path = "tests/test_disjoint_additive_gauge.rs"
+required-features = ["grp_c"]

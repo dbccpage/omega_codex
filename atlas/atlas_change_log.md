@@ -41,6 +41,12 @@ Added the triangle census, the losing-mass prices, the separator packing numeral
 
 Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
 
+## What disjoint additivity and homogeneity give: the weighted L1 gauges
+
+[DER-11040](atlas_claim_ledger.md#der-11040), beside [TFQ-0357](atlas_claim_ledger.md#tfq-0357). [Derivation](../dag/derivations/09_information/der_11040_disjoint_additive_gauge.md).
+
+Registered `lean4/WitnessedDifference/DisjointAdditiveGauge.lean` (17 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/disjoint_additive_gauge.rs`. A gauge on integer sequences of finite support that is additive on disjoint supports and homogeneous on each axis is a weighted L1, with the weight of an axis equal to the gauge of its unit vector. It is the unweighted L1 only when the unit vectors all have gauge 1; the gauge |x 0| + 2 |x 1| has both properties and is not. TFQ-0357 says the two properties isolate L1 as the one such norm and its Lean file holds no uniqueness statement. TFQ-0357 is not edited; a wording change is proposed in the derivation note.
+
 ## Linear pieces of the least L1 repair cost
 
 [DER-11030](atlas_claim_ledger.md#der-11030), with [OWE-9030](atlas_claim_ledger.md#owe-9030). [Derivation](../dag/derivations/09_information/der_11030_repair_pieces.md).

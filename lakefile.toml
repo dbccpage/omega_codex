@@ -529,6 +529,8 @@ roots = [
   "WitnessedDifference.ObserverCensus",
   # Linear pieces of the least L1 repair cost (DER-11030); core only.
   "WitnessedDifference.RepairPieces",
+  # Gauges additive on disjoint supports are weighted L1 (DER-11040); core only.
+  "WitnessedDifference.DisjointAdditiveGauge",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",

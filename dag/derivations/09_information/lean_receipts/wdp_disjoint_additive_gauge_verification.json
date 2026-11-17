@@ -1,0 +1,73 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DisjointAdditiveGauge.lean",
+  "source_sha256": "9daa28b6e61454624d8097f7ec33253c424e65c5b9cdc30b1f2a8521b9b9a6fa",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "add_zero_zero": [
+      "Quot.sound"
+    ],
+    "gauge_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trunc_zero": [
+      "Quot.sound"
+    ],
+    "trunc_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trunc_disjoint_single": [
+      "propext",
+      "Quot.sound"
+    ],
+    "disjoint_additive_is_weighted_l1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumTo_scale": [
+      "propext"
+    ],
+    "sumTo_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "symmetric_is_multiple_of_l1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalised_symmetric_is_l1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_disjoint_additive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "single_at_ne": [],
+    "single_at_self": [],
+    "weighted_axis_homogeneous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_has_both_properties": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_is_not_l1": [],
+    "two_properties_do_not_force_l1": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

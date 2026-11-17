@@ -5860,6 +5860,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.DisjointAdditiveGauge",
+      "source": "lean4/WitnessedDifference/DisjointAdditiveGauge.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -117423,6 +117433,58 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-11040",
+      "code": "DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1",
+      "title": "A gauge additive on disjoint supports and homogeneous on each axis is a weighted L1; the unweighted L1 needs equal unit gauges of value 1",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 3, written against TFQ-0357, and nothing is copied from a legacy repository; layer formal distinction on integer sequences of finite support, no reading of any physical system). A gauge f sends such a sequence to an integer. DisjointAdditive: f (x + y) = f x + f y whenever at every index one of x, y is zero. AxisHomogeneous: f (c e_k) = |c| f (e_k) for every axis k and integer c. A disjoint-additive gauge is zero at zero (add_zero_zero, gauge_zero); the cut of x at index k + 1 is the cut at k plus the single entry x k on axis k, with disjoint supports (trunc_zero, trunc_succ, trunc_disjoint_single); so a gauge with both properties is a weighted L1 whose weight on axis i is f (e_i) (disjoint_additive_is_weighted_l1). If every unit vector below n has the same gauge w, then f x = w times the unweighted L1 of x (symmetric_is_multiple_of_l1, with sumTo_scale and sumTo_congr), and f is the unweighted L1 when w = 1 (normalised_symmetric_is_l1). The gauge |x 0| + 2 |x 1| has both properties (single_at_ne, single_at_self, weighted_disjoint_additive, weighted_axis_homogeneous, weighted_has_both_properties) and gives 2 on the unit vector of axis 1 where the unweighted L1 gives 1 (weighted_is_not_l1), so the two properties do not single out the unweighted L1 (two_properties_do_not_force_l1). Positivity and the triangle inequality are not used. No minimum is claimed. TFQ-0357 states that the two properties isolate L1 as the one such norm; its Lean file holds no uniqueness statement, and this node gives the form that holds: the weighted L1 gauges, and the unweighted one only with equal unit gauges of value 1. TFQ-0357 is not edited.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DisjointAdditiveGauge.lean",
+        "lean_module": "WitnessedDifference.DisjointAdditiveGauge",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json",
+        "lean_theorems": [
+          "add_zero_zero",
+          "gauge_zero",
+          "trunc_zero",
+          "trunc_succ",
+          "trunc_disjoint_single",
+          "disjoint_additive_is_weighted_l1",
+          "sumTo_scale",
+          "sumTo_congr",
+          "symmetric_is_multiple_of_l1",
+          "normalised_symmetric_is_l1",
+          "weighted_disjoint_additive",
+          "single_at_ne",
+          "single_at_self",
+          "weighted_axis_homogeneous",
+          "weighted_has_both_properties",
+          "weighted_is_not_l1",
+          "two_properties_do_not_force_l1"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs",
+          "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_11040_disjoint_additive_gauge.md"
+        ],
+        "rust_correspondence": "The Rust module decides the two properties on every vector of a box and reads the weights off the unit vectors. The test runs five gauges on vectors of length 2 and 3 with entries from -3 to 3 and compares, for each, the two properties with equality to its own weighted L1.",
+        "rust_modules": [
+          "code/rust/src/spine/information/disjoint_additive_gauge.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -161669,6 +161731,18 @@
       "to": "OWE-9030",
       "kind": "motivates_bridge",
       "note": "The counting rule on every graph, the cycle-disjointness criterion and the spanning-forest lemma stay owed beside the checked fixtures."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11040",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "TFQ-0357",
+      "to": "DER-11040",
+      "kind": "extends_to",
+      "note": "TFQ-0357 checks that L1 has disjoint additivity and degree-1 homogeneity and that two other gauges lack one each; this node states what the two properties give, the weighted L1 gauges; cited, not imported, and TFQ-0357 is not edited."
     }
   ],
   "admissions_catalog": {
@@ -161771,7 +161845,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 731,
+      "count": 732,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -161784,9 +161858,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 731 derived results (checked by 13829 constructive Lean 4.33.0 theorems across 543 modules with 100% theorem coverage and Rust check programs), 2613 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 732 derived results (checked by 13846 constructive Lean 4.33.0 theorems across 544 modules with 100% theorem coverage and Rust check programs), 2613 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2589 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3354-node derivation DAG is explicitly typed as DERIVED (731), OWED (2613), or IMAGINED (10), all 13829 theorems across 543 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3355-node derivation DAG is explicitly typed as DERIVED (732), OWED (2613), or IMAGINED (10), all 13846 theorems across 544 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

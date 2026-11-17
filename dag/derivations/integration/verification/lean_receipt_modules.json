@@ -5822,6 +5822,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.DisjointAdditiveGauge",
+      "namespace": "WitnessedDifference.DisjointAdditiveGauge.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json"
     }
   ]
 }
