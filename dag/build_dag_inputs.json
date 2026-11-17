@@ -2162,8 +2162,8 @@
       "lean_mod": "WitnessedDifference.WdpBatch6",
       "py_mod": "code/python/src/wdp/genesis_and_sn.py",
       "title": "wdp-bridge-o01-carrier-cut-genesis",
-      "ctx": "Creating an admissible distinction from the inert collapsed base requires a minimal energetic or informational cost floor.",
-      "narrowest": "Irreflexive cuts require cost at least 2; inert seeds require external supply to generate distinctions.",
+      "ctx": "For a carrier V with observers obs : I -> V -> B, an irreflexive SeedCut whose related pairs are all separated by some observer exists iff some observer separates two points (carrier_cut_challenge_floor_iff), so an inert observer family admits no such cut (inert_seed_cannot_generate_irreflexive_cut); round 1 of the unary seed tells 0 from 1 and 1 from 2 while 0 and 2 keep one profile (seed_round1_cut_and_residual_collapse). The other theorems recorded with this node are separate WdpBatch6 results (thickened affine cells, meron and toric syndrome adapters, the guarded 3-cube, punctured 2-face holonomy, one asymmetric step cost, receipt verification).",
+      "narrowest": "Not established here: any energetic or informational cost of a cut, or a cost floor of 2 for irreflexive cuts.",
       "code": "PGW-WDP-BRIDGE-O01-CARRIER-CUT-GENESIS",
       "uuid": "57ed3eef-8c04-5a49-a5ad-ce6be15537be",
       "status": "PROVED_LEAN"
@@ -2587,7 +2587,7 @@
       "children": [],
       "uuid": "f8f7316f-0d52-5b34-a5a7-61e5a9b97d9e",
       "status": "CONDITIONAL",
-      "statement": "Under operator space Holder duality and contractive dual propagators, the cumulative observable error is bounded by B_O(K) = ||O||_infinity * sum ||R_k||_1.",
+      "statement": "In an abstract OperatorSpace (natural-number scaled norms, integer trace pairing), the NormZero conjunction gives op_norm 0 = 0 and trace_norm 0 = 0 (op_norm_zero_of_normZero, trace_norm_zero_of_normZero). Not established here: the cumulative observable error bound B_O(K) = ||O||_infinity * sum ||R_k||_1. Its nearest Lean form is duhamel_observable_bound in ProjectionObstruction.CAQD.Duhamel (TFQ-0610), which bounds the defined sum stepPairing; identifying that sum with the error of an actual trajectory is not stated in Lean.",
       "python_oracle": "code/python/src/po/caqd.py"
     },
     {
@@ -2643,7 +2643,7 @@
       "children": [],
       "uuid": "c91cd301-ea92-5dcd-8a34-fd305688c8df",
       "status": "PROVED_LEAN",
-      "statement": "Observable error under TDVP projection decomposes across cut edges with Pythagorean rate law nu_{global}^2 = sum nu_e^2.",
+      "statement": "For a DiscreteTrajectory over an abstract OperatorSpace whose pairing satisfies the Holder property and whose adjoint propagators are contractive, |stepPairing K| <= op_norm(O) * sum_k trace_norm(R_k) (duhamel_observable_bound, from abs_stepPairing_le_sumAbs, single_step_holder_bound and sumAbsPairing_le_bound), where stepPairing is the defined sum of Tr(T_adj(O) R_k). Not established here: the Pythagorean rate law nu_global^2 = sum nu_e^2, any decomposition across cuts, or the identification of stepPairing with a TDVP projection error.",
       "python_oracle": "code/python/src/po/core.py"
     },
     {
@@ -2657,7 +2657,7 @@
       "children": [],
       "uuid": "ba87bc4e-f2e3-5f5a-8b3c-953429f7b752",
       "status": "PROVED_LEAN",
-      "statement": "At optimal cluster time t_*, all 2-site reduced states are unentangled (Local Green D_e=0), while the global state possesses a non-zero obstruction distance r_2 > 0.",
+      "statement": "Integer CHSH facts: the two marginal sums of a four-entry table agree (presheaf_marginalization_commutes); every deterministic +-1 assignment has -2 <= S <= 2 (bell_chsh_deterministic_bound); the PR-box correlator table has S = 4 (pr_box_chsh_parameter), so no deterministic +-1 assignment reproduces it (pr_box_violates_classical_bound, pr_box_non_lhv). Not established here: any graph state, cluster time, two-site reduced state, entanglement or obstruction distance r_2.",
       "python_oracle": "code/python/src/po/core.py"
     },
     {
@@ -2671,7 +2671,7 @@
       "children": [],
       "uuid": "7bf275bd-6645-55e9-a6a6-86612b1d88d3",
       "status": "PROVED_LEAN",
-      "statement": "The space A_1 carries a symmetric Jordan product A o B = (AB + BA)/2 and Lie bracket [A, B] = -i(AB - BA), with tangent space T_rho consisting of traceless operators.",
+      "statement": "In a two-Boolean-field state model, the retraction that clears the leftover bit is idempotent and lands on the slice, the ambient step leaves the slice while its retraction is the identity there (retract_idempotent, retract_lands_on_slice, orbit_leaves, projected_identity, leftover_with_still_picture); an engine can see a positive residual without authorizing, and reading the residual as authorization disagrees with that engine (residual_does_not_entail_authorization, collapse_disagrees_with_legal_engine); a residual is not a coboundary without an adapter (residual_not_coboundary_without_adapter). Not established here: any Hermitian operator, Jordan product, Lie bracket or trace geometry. In the written derivation those products act on the ambient Hermitian space, not on the trace-one slice A_1, which is not closed under them.",
       "python_oracle": "code/python/src/po/core.py"
     },
     {

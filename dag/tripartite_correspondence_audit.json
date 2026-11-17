@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3413 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2715 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3413 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 687 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2717 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 689 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 687 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2582 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -22,9 +22,9 @@
   },
   "summary": {
     "total_nodes": 3413,
-    "perfected_count": 689,
+    "perfected_count": 687,
     "conditionally_perfected_count": 9,
-    "non_perfected_count": 2715,
+    "non_perfected_count": 2717,
     "bucket_counts": {
       "DERIVED": 771,
       "OWED": 2632,
@@ -49,7 +49,7 @@
     "unique_rust_checks": 525,
     "nodes_with_rust_checks_count": 799,
     "rust_verified": true,
-    "rust_files_present": 1172,
+    "rust_files_present": 1173,
     "rust_mechanized_nodes_count": 309
   },
   "perfected_nodes": [
@@ -61,7 +61,6 @@
     "DER-01",
     "DER-02",
     "DER-03",
-    "DER-04",
     "DER-05",
     "DER-06",
     "DER-09",
@@ -185,7 +184,6 @@
     "TFQ-0353",
     "TFQ-1027",
     "TFQ-0449",
-    "TFQ-0003",
     "TFQ-0319",
     "TFQ-0320",
     "TFQ-0321",
@@ -759,6 +757,7 @@
     "OWE-02",
     "OWE-03",
     "OWE-04",
+    "DER-04",
     "DER-07",
     "DER-08",
     "DER-10",
@@ -791,6 +790,7 @@
     "OWE-14",
     "OWE-15",
     "OWE-16",
+    "TFQ-0003",
     "DER-114",
     "DER-115",
     "OWE-18",
@@ -4643,10 +4643,12 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Mirror Non-Identification and Internal-vs-External Asymmetry",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Claim alignment MISMATCH: the statement says more than, or other than, the recorded evidence. The statement says internal observation-only procedures give identical outputs on both slots. The recorded theorems compare two supplied models of one presentation pair, one referent or two (atlas, Gaps in the evidence). Not restated in this pass."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -4734,6 +4736,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MISMATCH",
+        "reviewed": "2026-11-17",
+        "note": "The statement says internal observation-only procedures give identical outputs on both slots. The recorded theorems compare two supplied models of one presentation pair, one referent or two (atlas, Gaps in the evidence). Not restated in this pass."
       }
     },
     {
@@ -5360,6 +5367,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: 1024 = 2^10 truth tables for (x', m') = F(x, m, e). The Lean census is of 16 x 4 x 16 packets; restated to name that class."
       }
     },
     {
@@ -7607,6 +7619,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: separation retention across composed histories. history_keeps_separation assumes separation at the final state; restated to endpoint readout, with the recollapse counterexample named. A guarded persistence theorem is not stated in Lean."
       }
     },
     {
@@ -11906,6 +11923,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: extension fibres 2k and 2k+1. restriction_fiber gives the fibre a, a + N; restated to that fibre."
       }
     },
     {
@@ -18663,6 +18685,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: a cost floor of 2 for irreflexive cuts and external supply for inert seeds. No recorded theorem has a cost in it; restated to the carrier-cut and inert-seed theorems, with the cost floor named as not established."
       }
     },
     {
@@ -19822,10 +19849,12 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "Finite Obstruction Calculus On A Declared Carrier",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Claim alignment MISMATCH: the statement says more than, or other than, the recorded evidence. The statement gives Phi_1 = 2 on the triangle with H = (1,1,0). The recorded module ZeroGap works the unit defect (1,0,0) on the cyclically oriented triangle with circulation 1 (atlas, Gaps in the evidence). Not restated in this pass."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -19901,6 +19930,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MISMATCH",
+        "reviewed": "2026-11-17",
+        "note": "The statement gives Phi_1 = 2 on the triangle with H = (1,1,0). The recorded module ZeroGap works the unit defect (1,0,0) on the cyclically oriented triangle with circulation 1 (atlas, Gaps in the evidence). Not restated in this pass."
       }
     },
     {
@@ -21193,6 +21227,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: a Holder bound on cumulative observable error. The two recorded theorems are the components of a supplied zero-norm conjunction; restated to them, with the error bound named as not established here."
       }
     },
     {
@@ -21590,6 +21629,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: observable error under TDVP projection with a Pythagorean rate law. The recorded theorems bound an explicitly defined sum of pairings; restated to that bound."
       }
     },
     {
@@ -21672,6 +21716,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: a graph-state local/global visibility gap at optimal cluster time. The recorded theorems are deterministic CHSH and PR-box facts; restated to them."
       }
     },
     {
@@ -21763,6 +21812,11 @@
         ],
         "defines_terms": [],
         "open_bridge_dependencies": []
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: A_1 (trace-one Hermitian operators) carries the Jordan product and Lie bracket. That is false as written (A = B = I/2 gives trace 1/2 and 0), and the recorded theorems concern a Boolean retraction model; restated to them and the derivation corrected."
       }
     },
     {
@@ -44177,11 +44231,12 @@
             "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/bqnf_exactness.rs": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "1994e969ba84777ff9c3b4e2741dc5da2d2ec652d31ca8d92ced14f4e7212d0f",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "a9899489e68774f316bdebbf5a8a64c8390df13be7680edcb864bcf768fb0bcb",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
+            "code/rust/checks/checks_g03/src/claim_alignment.rs": "0e3ab1ecd219038fddc5dadf8c39fbf89981009b6730f3332b8d66df480d4881",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
+            "code/rust/checks/checks_g03/src/lib.rs": "773cc481f4e26822007c69be09ff1e755270f7393aa21bb256d9003dd48d9cfb",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44189,7 +44244,7 @@
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "4b87dd98abe6773cbd0bc42399038b6a99fae0aacb86479c4374f5b5c2c2233e",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "b8c8fe33698eb0964585df6b853f977caa7dba4993d53c07580280f41391d63d",
+            "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44309,11 +44364,12 @@
             "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/bqnf_exactness.rs": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "1994e969ba84777ff9c3b4e2741dc5da2d2ec652d31ca8d92ced14f4e7212d0f",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "a9899489e68774f316bdebbf5a8a64c8390df13be7680edcb864bcf768fb0bcb",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
+            "code/rust/checks/checks_g03/src/claim_alignment.rs": "0e3ab1ecd219038fddc5dadf8c39fbf89981009b6730f3332b8d66df480d4881",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
+            "code/rust/checks/checks_g03/src/lib.rs": "773cc481f4e26822007c69be09ff1e755270f7393aa21bb256d9003dd48d9cfb",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44321,7 +44377,7 @@
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "4b87dd98abe6773cbd0bc42399038b6a99fae0aacb86479c4374f5b5c2c2233e",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "b8c8fe33698eb0964585df6b853f977caa7dba4993d53c07580280f41391d63d",
+            "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44337,11 +44393,12 @@
             "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/bqnf_exactness.rs": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "1994e969ba84777ff9c3b4e2741dc5da2d2ec652d31ca8d92ced14f4e7212d0f",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "a9899489e68774f316bdebbf5a8a64c8390df13be7680edcb864bcf768fb0bcb",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
+            "code/rust/checks/checks_g03/src/claim_alignment.rs": "0e3ab1ecd219038fddc5dadf8c39fbf89981009b6730f3332b8d66df480d4881",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
+            "code/rust/checks/checks_g03/src/lib.rs": "773cc481f4e26822007c69be09ff1e755270f7393aa21bb256d9003dd48d9cfb",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44349,7 +44406,7 @@
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "4b87dd98abe6773cbd0bc42399038b6a99fae0aacb86479c4374f5b5c2c2233e",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "b8c8fe33698eb0964585df6b853f977caa7dba4993d53c07580280f41391d63d",
+            "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44501,11 +44558,12 @@
             "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/bqnf_exactness.rs": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
-            "code/rust/checks/checks_g03/src/build_dag.rs": "1994e969ba84777ff9c3b4e2741dc5da2d2ec652d31ca8d92ced14f4e7212d0f",
+            "code/rust/checks/checks_g03/src/build_dag.rs": "a9899489e68774f316bdebbf5a8a64c8390df13be7680edcb864bcf768fb0bcb",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
+            "code/rust/checks/checks_g03/src/claim_alignment.rs": "0e3ab1ecd219038fddc5dadf8c39fbf89981009b6730f3332b8d66df480d4881",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
+            "code/rust/checks/checks_g03/src/lib.rs": "773cc481f4e26822007c69be09ff1e755270f7393aa21bb256d9003dd48d9cfb",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44513,7 +44571,7 @@
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "4b87dd98abe6773cbd0bc42399038b6a99fae0aacb86479c4374f5b5c2c2233e",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "b8c8fe33698eb0964585df6b853f977caa7dba4993d53c07580280f41391d63d",
+            "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",

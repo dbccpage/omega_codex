@@ -634,6 +634,16 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
         .iter()
         .filter_map(|n| Some((node_id(n).to_string(), n.g("artifacts").get("rust_modules")?.clone())))
         .collect();
+    // claim_alignment is a review record, not a rebuilt field: keep it on rebuilt nodes
+    let alignments: HashMap<String, J> = old_nodes
+        .iter()
+        .filter_map(|n| Some((node_id(n).to_string(), n.get("claim_alignment")?.clone())))
+        .collect();
+    for node in new_nodes.iter_mut() {
+        if let Some(a) = alignments.get(node_id(node)) {
+            node.set("claim_alignment", a.clone());
+        }
+    }
     for node in new_nodes.iter_mut() {
         if let Some(mods) = rust_modules.get(node_id(node)) {
             if node.get("artifacts").is_none() {
