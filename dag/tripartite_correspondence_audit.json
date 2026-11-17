@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3350 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 658 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2684 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3350 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 659 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2683 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 658 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 276 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 659 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 276 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2591 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -22,34 +22,34 @@
   },
   "summary": {
     "total_nodes": 3350,
-    "perfected_count": 658,
+    "perfected_count": 659,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 2684,
+    "non_perfected_count": 2683,
     "bucket_counts": {
       "DERIVED": 728,
       "OWED": 2612,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 722,
+      "lean_verified": 723,
       "lean_partial": 3,
-      "lean_missing": 2625,
+      "lean_missing": 2624,
       "checks_present": 756,
       "checks_missing": 2594,
-      "gated_nodes": 238,
-      "gated_execution_verified": 92,
+      "gated_nodes": 239,
+      "gated_execution_verified": 93,
       "gated_recorded_under_python": 143,
       "rust_mechanized": 276,
       "prose_documented": 3350,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 741
     },
-    "lean_formalized_total_theorems": 13759,
-    "lean_formalized_total_modules": 539,
-    "unique_rust_checks": 436,
+    "lean_formalized_total_theorems": 13768,
+    "lean_formalized_total_modules": 540,
+    "unique_rust_checks": 437,
     "nodes_with_rust_checks_count": 756,
     "rust_verified": true,
-    "rust_files_present": 1047,
+    "rust_files_present": 1048,
     "rust_mechanized_nodes_count": 276
   },
   "perfected_nodes": [
@@ -710,7 +710,8 @@
     "DER-10562",
     "DER-11000",
     "DER-11010",
-    "DER-11020"
+    "DER-11020",
+    "DER-11021"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3405,8 +3406,7 @@
     "OWE-8029",
     "OWE-8030",
     "OWE-9000",
-    "OWE-9010",
-    "DER-11021"
+    "OWE-9010"
   ],
   "nodes": [
     {
@@ -115173,7 +115173,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-158, DER-11021."
+        "Historical proof obligation. Checked discharge: DER-11021."
       ],
       "facets": {
         "lean_4": {
@@ -254184,7 +254184,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.HarmonicResidualL1",
           "source_file": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
-          "receipt_file": "dag/derivations/03_finite_obstruction/lean_receipts/wdp_harmonic_residual_l1_verification.json",
+          "receipt_file": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json",
           "receipt_verified": true,
           "theorems_count": 15,
           "theorems": [
@@ -254230,7 +254230,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs",
-              "commit": "0330bf86926de4961f85042a1418e601dd02066f",
+              "commit": "7c771307cd97ff5df5543d62b71f4dbc981083fb",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -254257,7 +254257,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/03_finite_obstruction/der_11020_harmonic_residual_l1.md"
+            "dag/derivations/09_information/der_11020_harmonic_residual_l1.md"
           ],
           "research_map_refs": [
             "N26",
@@ -254280,42 +254280,69 @@
       "bucket": "DERIVED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Observer census on carriers of size 2 to 4 and six supplied observers on three-node graphs, recomputed against the recorded outputs",
-      "status_detail": "RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Rust-only evidence (DER-11021); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
-        "Lacks Lean 4 formalization."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
-          "status": "MISSING",
-          "module": null,
-          "source_file": null,
-          "receipt_file": null,
-          "receipt_verified": false,
-          "theorems_count": 0,
-          "theorems": [],
-          "allowed_axioms": [],
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ObserverCensus",
+          "source_file": "lean4/WitnessedDifference/ObserverCensus.lean",
+          "receipt_file": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "parts4_distinct_kernels",
+            "census2",
+            "census3",
+            "census4",
+            "iff2",
+            "iff3",
+            "iff4",
+            "example_no_common",
+            "example_joint_injective"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
-          "source_file_exists": false,
-          "receipt_file_exists": false
+          "source_file_exists": true,
+          "receipt_file_exists": true
         },
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 1,
+          "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g07/tests/test_observer_census.rs"
+            "code/rust/checks/checks_g07/tests/test_observer_census.rs",
+            "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "NO_GATED_CHECKS",
-          "gated_execution_status": "NONE",
-          "gated_checks": [],
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs",
+              "commit": "7c771307cd97ff5df5543d62b71f4dbc981083fb",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_observer_census_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
           "ungated_checks": [
             "code/rust/checks/checks_g07/tests/test_observer_census.rs"
           ],
@@ -254330,7 +254357,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 3,
           "doc_files": [
-            "dag/derivations/06_wdp_presentation/der_11021_observer_census.md",
+            "dag/derivations/09_information/der_11021_observer_census.md",
             "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/obs_factor_output.json",
             "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/architectures_output.json"
           ],

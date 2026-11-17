@@ -1006,7 +1006,7 @@ fn tier1_f11_allowed_axioms_within_propext_and_quot_sound() {
 
 #[test]
 fn tier1_f11_theorem_census_exact_enumeration() {
-    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 13759);
+    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 13768);
 }
 
 #[test]
@@ -1025,7 +1025,7 @@ fn tier1_f12_dag_and_audit_hold_the_same_nodes() {
 
 #[test]
 fn tier1_f12_perfected_nodes_exact_count() {
-    assert_eq!(summary("perfected_count"), Some(658));
+    assert_eq!(summary("perfected_count"), Some(659));
 }
 
 #[test]
@@ -1036,7 +1036,7 @@ fn tier1_f12_conditional_nodes_exact_enumeration() {
 
 #[test]
 fn tier1_f12_non_perfected_nodes_exact_count() {
-    assert_eq!(summary("non_perfected_count"), Some(2684));
+    assert_eq!(summary("non_perfected_count"), Some(2683));
 }
 
 #[test]
@@ -1125,12 +1125,12 @@ fn tier1_f12_intake_bridge_census() {
 // F13: receipts and axiom dependencies
 #[test]
 fn tier1_f13_module_receipt_census() {
-    assert_eq!(inventory().len(), 539);
+    assert_eq!(inventory().len(), 540);
 }
 
 #[test]
 fn tier1_f13_audit_theorem_total() {
-    assert_eq!(summary("lean_formalized_total_theorems"), Some(13759));
+    assert_eq!(summary("lean_formalized_total_theorems"), Some(13768));
 }
 
 #[test]
@@ -1619,9 +1619,9 @@ fn tier4_scenario01_dag_and_tripartite_audit_census() {
     assert_eq!(bucket_counts(), (728, 2612, 10));
     assert_eq!(admission_edges(), 3489);
     assert_eq!(dag().g("edges").items().len(), 7361);
-    assert_eq!(summary("perfected_count"), Some(658));
+    assert_eq!(summary("perfected_count"), Some(659));
     assert_eq!(summary("conditionally_perfected_count"), Some(8));
-    assert_eq!(summary("non_perfected_count"), Some(2684));
+    assert_eq!(summary("non_perfected_count"), Some(2683));
 }
 
 #[test]
@@ -1682,7 +1682,7 @@ fn tier4_scenario05_claim_hygiene_and_receipt_gate() {
             assert!(!axioms.items().iter().any(|a| matches!(a.as_str(), Some("sorryAx") | Some("Classical.choice"))));
         }
     }
-    assert_eq!((inventory().len(), total), (539, 13759));
+    assert_eq!((inventory().len(), total), (540, 13768));
     // 3. open bridge obligations are not perfected
     for id in ["OWE-05", "OWE-06", "OWE-07", "OWE-08", "OWE-09", "OWE-10", "OWE-12", "OWE-13", "OWE-14", "OWE-15", "OWE-16", "OWE-17"] {
         assert_ne!(classification(id), "PERFECTED", "{id}");
@@ -1695,7 +1695,7 @@ fn tier4_scenario06_wdp_lean_files_and_education_levels() {
     // 1. every registered lean4/WitnessedDifference file exists and is bound to a DAG node
     let wdp_files: BTreeSet<&str> =
         inventory().iter().map(|e| text(e.g("source"))).filter(|f| f.starts_with("lean4/WitnessedDifference/")).collect();
-    assert_eq!(wdp_files.len(), 401);
+    assert_eq!(wdp_files.len(), 402);
     let mut bound: BTreeSet<&str> = BTreeSet::new();
     for n in dag().g("nodes").items() {
         let artifacts = n.g("artifacts");

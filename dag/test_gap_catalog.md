@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 3350 | 100.0% |
-| Unconditionally Perfected Nodes | 658 | 19.6% |
+| Unconditionally Perfected Nodes | 659 | 19.7% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2684 | 80.1% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2683 | 80.1% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 195 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 196 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 157 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -5360,8 +5360,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-11021` — OBSERVER-CENSUS-SMALL-CARRIERS: Observer census on carriers of size 2 to 4 and six supplied observers on three-node graphs, recomputed against the recorded outputs
 
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_observer_census.rs']`
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_observer_census.rs', 'code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -5387,7 +5387,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 789.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 791.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -19823,13 +19823,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: The historical obligation links to DER-158 and DER-11021 and the corresponding Lean receipt....
-- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-158 and DER-11021 to OWE-3634....
+- Formal limitation: The historical obligation links to DER-11021 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634....
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: The historical obligation links to DER-158 and DER-11021 and the corresponding Lean receipt.
-- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-158 and DER-11021 to OWE-3634.
-- *Boundaries & Assumptions*: Discharged by DER-158 and DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- *Soundness*: The historical obligation links to DER-11021 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634.
+- *Boundaries & Assumptions*: Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -19838,7 +19838,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
-- [Adversary 2 - Mechanization] Finite checks are attached to DER-158 and DER-11021.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-11021.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
@@ -60535,7 +60535,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-11010` | `SEQUENTIAL-RETENTION-CONFLICT-GRAPH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9010` | `SEQUENTIAL-RETENTION-EVERY-LATER-REPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11020` | `HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-11021` | `OBSERVER-CENSUS-SMALL-CARRIERS` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11021` | `OBSERVER-CENSUS-SMALL-CARRIERS` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
