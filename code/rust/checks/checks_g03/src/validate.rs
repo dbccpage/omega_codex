@@ -537,8 +537,10 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
 
         let checks = str_list(artifacts.g("rust_checks")).unwrap_or_default();
         for check_rel in &checks {
-            if !(check_rel.starts_with("code/rust/") && check_rel.ends_with(".rs")) {
-                return Err(format!("Node {nid} lists a rust_check that is not a Rust source under code/rust: {check_rel}"));
+            if !((check_rel.starts_with("code/rust/") || is_cw_crate_test(check_rel)) && check_rel.ends_with(".rs")) {
+                return Err(format!(
+                    "Node {nid} lists a rust_check that is not a Rust source under code/rust or code/cognitive_warfare/tests: {check_rel}"
+                ));
             }
             if !memo.is_file(check_rel) {
                 return Err(format!("Node {nid} references missing rust_check: {check_rel}"));
@@ -897,6 +899,20 @@ pub enum Runner {
     Bin { package: String, name: String },
     /// `cargo test --offline -p <package> --test <name> -- --nocapture` in `code/rust`.
     Test { package: String, name: String },
+    /// `cargo test --offline --test <name> -- --nocapture` in the standalone crate `code/cognitive_warfare`.
+    CwCrateTest { name: String },
+}
+
+/// The one directory outside `code/rust` whose files count as rust_checks: the test files
+/// `code/cognitive_warfare/tests/<name>.rs` of the standalone cognitive-warfare crate
+/// (no subdirectories).
+pub const CW_CRATE_TESTS: &str = "code/cognitive_warfare/tests/";
+
+/// Whether `check_rel` is a test file directly under `code/cognitive_warfare/tests/`.
+pub fn is_cw_crate_test(check_rel: &str) -> bool {
+    check_rel
+        .strip_prefix(CW_CRATE_TESTS)
+        .is_some_and(|name| name.ends_with(".rs") && !name.contains(['/', '\\']))
 }
 
 /// The Rust target that carries a listed check, or `None` when there is none.
@@ -911,6 +927,9 @@ pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
     let stem = |file: &str| file.rsplit_once('.').map(|(s, _)| s.to_string()).unwrap_or_else(|| file.to_string());
     if !check_rel.ends_with(".rs") {
         return None;
+    }
+    if is_cw_crate_test(check_rel) {
+        return Some(Runner::CwCrateTest { name: stem(parts[parts.len() - 1]) });
     }
     if parts.len() >= 6 && parts[..3] == ["code", "rust", "checks"] {
         let package = parts[3].to_string();
@@ -1009,16 +1028,18 @@ fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
         Runner::Test { package, name } => {
             cmd.args(["test", "--offline", "-p", package, "--test", name, "--", "--nocapture"])
         }
+        Runner::CwCrateTest { name } => cmd.args(["test", "--offline", "--test", name, "--", "--nocapture"]),
     };
+    let dir = if matches!(runner, Runner::CwCrateTest { .. }) { "code/cognitive_warfare" } else { "code/rust" };
     let out = cmd
-        .current_dir(root.join("code/rust"))
+        .current_dir(root.join(dir))
         .env("OMEGA_CODEX_ROOT", root)
         .output()
         .map_err(|e| format!("Check {check_rel}: cannot start cargo: {e}"))?;
     let stdout = String::from_utf8_lossy(&out.stdout).into_owned();
     let stderr = String::from_utf8_lossy(&out.stderr).into_owned();
     let skipped = match runner {
-        Runner::Test { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
+        Runner::Test { .. } | Runner::CwCrateTest { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
         Runner::Bin { .. } => 0,
     };
     Ok(CheckRun { exit_code: out.status.code().unwrap_or(-1), stdout, stderr, skipped })
@@ -1047,6 +1068,12 @@ mod tests {
             Some(Runner::Test { package: "checks_g03".into(), name: "test_cf_negative_mass".into() })
         );
         assert_eq!(resolve_runner(root, "audit/x.py"), None);
+        assert_eq!(
+            resolve_runner(root, "code/cognitive_warfare/tests/bounded_loss.rs"),
+            Some(Runner::CwCrateTest { name: "bounded_loss".into() })
+        );
+        assert_eq!(resolve_runner(root, "code/cognitive_warfare/tests/sub/x.rs"), None);
+        assert_eq!(resolve_runner(root, "code/cognitive_warfare/src/lib.rs"), None);
     }
 
     #[test]

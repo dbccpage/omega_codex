@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3413 Derivation DAG Nodes",
-  "generated_at": "2026-11-17T21:24:23.524560+00:00",
+  "generated_at": "2026-11-17T21:46:05.008149+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 3413,
-    "perfected_nodes": 669,
+    "perfected_nodes": 689,
     "conditionally_perfected_nodes": 9,
-    "non_perfected_nodes": 2735,
+    "non_perfected_nodes": 2715,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -146471,12 +146471,15 @@
       "code": "CW-M24-ADAPTIVE-QUERIES",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Bounded binary query plans and the open-margin deadline",
       "current_coverage": {
         "lean_theorems_count": 16,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/adaptive_queries.rs",
+          "code/cognitive_warfare/tests/intervention_planning.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146509,12 +146512,23 @@
       "code": "CW-M25-BOUNDED-LOSS",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite loss transfer, deficiency, and recovery bounds in integer units",
       "current_coverage": {
         "lean_theorems_count": 135,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/bounded_loss.rs",
+          "code/cognitive_warfare/tests/deficiency.rs",
+          "code/cognitive_warfare/tests/deficiency_composition.rs",
+          "code/cognitive_warfare/tests/deficiency_decision.rs",
+          "code/cognitive_warfare/tests/deficiency_lp.rs",
+          "code/cognitive_warfare/tests/deficiency_simplex.rs",
+          "code/cognitive_warfare/tests/least_favorable.rs",
+          "code/cognitive_warfare/tests/primal_slacks.rs",
+          "code/cognitive_warfare/tests/prior_deficiency.rs",
+          "code/cognitive_warfare/tests/task_compression.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146547,12 +146561,14 @@
       "code": "CW-M26-PAIRWISE-OBSTRUCTION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Three pairwise-satisfiable constraints with no common point",
       "current_coverage": {
         "lean_theorems_count": 3,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/constraint_triangle.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146585,12 +146601,14 @@
       "code": "CW-M27-CONTEXT-GRAPH",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Context-graph boundaries, syndromes, and the archived nine-point graph",
       "current_coverage": {
         "lean_theorems_count": 18,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/context_graph_boundary.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146623,12 +146641,14 @@
       "code": "CW-M28-JOINT-STOP",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Joint report stopping within the product of two carriers",
       "current_coverage": {
         "lean_theorems_count": 8,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/joint_report_stopping.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146935,12 +146955,14 @@
       "code": "CW-M24-CAP-ELIMINATION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Cap-bounded elimination search over permutations",
       "current_coverage": {
         "lean_theorems_count": 3,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/probabilistic_gluing.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146973,12 +146995,14 @@
       "code": "CW-M24-GUARDED-PLANNER",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Certified guarded transition planner",
       "current_coverage": {
         "lean_theorems_count": 5,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/certified_guarded_transition_planner.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147011,12 +147035,14 @@
       "code": "CW-M24-CHECKED-ARCHIVE",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Checked archive append and recall",
       "current_coverage": {
         "lean_theorems_count": 2,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/checked_archive.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147049,12 +147075,14 @@
       "code": "CW-M24-PREFIX-BUDGET",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite prefix budget invariants",
       "current_coverage": {
         "lean_theorems_count": 2,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/prefix_budget.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147087,12 +147115,14 @@
       "code": "CW-M24-INTERVENTION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Bounded intervention planning with finite support",
       "current_coverage": {
         "lean_theorems_count": 43,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/intervention_planning.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147125,12 +147155,14 @@
       "code": "CW-M24-MINIMUM-RSI",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Tap and delete card programs",
       "current_coverage": {
         "lean_theorems_count": 5,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/minimum_rsi.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147163,12 +147195,14 @@
       "code": "CW-M27-SUPPORT-GLUING",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite-support gluing, the minimum-defect solver, and running intersection",
       "current_coverage": {
         "lean_theorems_count": 18,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/finite_support_gluing.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147201,12 +147235,14 @@
       "code": "CW-M28-LATENCY",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Latency endpoints, comparison evidence, and finite stream seeds",
       "current_coverage": {
         "lean_theorems_count": 62,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/latency_endpoints.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147239,12 +147275,19 @@
       "code": "CW-M28-REPORT-FIBRES",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Report fibres under update words and memory encodings",
       "current_coverage": {
         "lean_theorems_count": 19,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/distinguishing_update_words.rs",
+          "code/cognitive_warfare/tests/future_equivalence_partition.rs",
+          "code/cognitive_warfare/tests/future_memory.rs",
+          "code/cognitive_warfare/tests/guarded_updates.rs",
+          "code/cognitive_warfare/tests/memory_updates.rs",
+          "code/cognitive_warfare/tests/report_fibers.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147277,12 +147320,14 @@
       "code": "CW-M28-GROUNDED-RANKING",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Report-grounded ranking, admission budgets, and sync horizons",
       "current_coverage": {
         "lean_theorems_count": 33,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/report_grounded_ranking.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147315,12 +147360,14 @@
       "code": "CW-M28-SHARED-RANKING",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Shared report ranking exists exactly for acyclic relations",
       "current_coverage": {
         "lean_theorems_count": 6,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/shared_report_ranking.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147353,12 +147400,14 @@
       "code": "CW-M28-WHOLE-FIBRE",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Whole-fibre acceptance is the greatest sound report-only acceptor",
       "current_coverage": {
         "lean_theorems_count": 3,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/whole_fiber.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147391,12 +147440,14 @@
       "code": "CW-M29-FIBRE-MINIMAX",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Fibre minimax in integer units with half-integer centres",
       "current_coverage": {
         "lean_theorems_count": 3,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/fiber_minimax.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147429,12 +147480,14 @@
       "code": "CW-M29-INQUIRY",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Inquiry boundary: an old grammar ignores the second bit",
       "current_coverage": {
         "lean_theorems_count": 8,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/inquiry_boundary.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147506,12 +147559,14 @@
       "code": "CW-M29-PROOF-KNOWLEDGE",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "LEAN4_VERIFIED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Proof-knowledge obligations on the reserve split",
       "current_coverage": {
         "lean_theorems_count": 5,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/proof_obligations.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -147585,10 +147640,12 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Rust port of three Python replays of the source, checked only by crate tests",
+      "title": "Rust port of three Python replays of the source, checked by crate tests",
       "current_coverage": {
         "lean_theorems_count": 0,
-        "rust_checks": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/papers_009_011.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,

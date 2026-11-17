@@ -80,7 +80,7 @@ The checked-archive numerals, the shifted fibre midpoint, the joint-stop and mem
 
 ## Cognitive warfare M16 to M35
 
-The synthetic trials are DER-10563 through DER-10567 in `CognitiveWarfare.SyntheticTrials`, with OWE-8031 for the parts not checked. M17 to M35 are DER-10568 through DER-10586, one node each. Source Lean modules that no milestone node carries are DER-10587 through DER-10602. Each node has host admission from OWE-01. Milestones with no Lean receipt and no Rust check under code/rust stay owed. OWE-8032 keeps the five core-Rat Lean files, OWE-8033 the Rust port of the three replays (done in code/cognitive_warfare, checked by crate tests only), and OWE-8034 the Institution module. The note is [der_10568_bulk_registration.md](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
+The synthetic trials are DER-10563 through DER-10567 in `CognitiveWarfare.SyntheticTrials`, with OWE-8031 for the parts not checked. M17 to M35 are DER-10568 through DER-10586, one node each. Source Lean modules that no milestone node carries are DER-10587 through DER-10602. Each node has host admission from OWE-01. Milestones with no Lean receipt and no admitted Rust check stay owed. OWE-8032 keeps the five core-Rat Lean files, OWE-8033 the Rust port of the three replays (done in code/cognitive_warfare and checked by its crate test, with no Lean node to discharge it), and OWE-8034 the Institution module. The note is [der_10568_bulk_registration.md](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
 
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 

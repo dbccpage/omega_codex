@@ -1,6 +1,6 @@
 # Cognitive warfare migration progress
 
-M01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported to 4.33 and made choice-free). They are registered as DER-10563 through DER-10602 and OWE-8031 through OWE-8034; see der_10568_bulk_registration.md. Milestones with no Lean receipt and no Rust check under code/rust are owed nodes. See the bulk move section below.
+M01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported to 4.33 and made choice-free). They are registered as DER-10563 through DER-10602 and OWE-8031 through OWE-8034; see der_10568_bulk_registration.md. Milestones with no Lean receipt and no admitted Rust check are owed nodes. See the bulk move section below.
 
 | id | theme | status |
 |---|---|---|
@@ -27,11 +27,11 @@ M01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 202
 | M21 | deficiency and recovery certificates | registered as DER-10572 (owed) |
 | M22 | gluing, cycles, and cochain repair | registered as DER-10573 (owed) |
 | M23 | programme claim ledger and experiments | registered as DER-10574 (owed) |
-| M24 | plans, budgets, and self-step | registered as DER-10575 (LEAN4_VERIFIED) |
-| M25 | integer loss and rational profile defect | registered as DER-10576 (LEAN4_VERIFIED); Rat Lean owed at OWE-8032 |
-| M26 | cycle, CHSH, click, and pairwise obstruction | registered as DER-10577 (LEAN4_VERIFIED); Rat Lean owed at OWE-8032 |
-| M27 | cochain exactness and section gluing | registered as DER-10578 (LEAN4_VERIFIED); Rat Lean owed at OWE-8032 |
-| M28 | report words, ranking, stopping, and latency | registered as DER-10579 (LEAN4_VERIFIED) |
+| M24 | plans, budgets, and self-step | registered as DER-10575 (LEAN4_AND_RUST_VERIFIED) |
+| M25 | integer loss and rational profile defect | registered as DER-10576 (LEAN4_AND_RUST_VERIFIED); Rat Lean owed at OWE-8032 |
+| M26 | cycle, CHSH, click, and pairwise obstruction | registered as DER-10577 (LEAN4_AND_RUST_VERIFIED); Rat Lean owed at OWE-8032 |
+| M27 | cochain exactness and section gluing | registered as DER-10578 (LEAN4_AND_RUST_VERIFIED); Rat Lean owed at OWE-8032 |
+| M28 | report words, ranking, stopping, and latency | registered as DER-10579 (LEAN4_AND_RUST_VERIFIED) |
 | M29 | institution, inquiry, and perception divergence | registered as DER-10580 (LEAN4_AND_RUST_VERIFIED) |
 | M30 | observer-context replay fixtures | registered as DER-10581 (owed) |
 | M31 | institution replay fixtures | registered as DER-10582 (owed) |
@@ -50,5 +50,5 @@ Source: cognitive_warfare@75e7487a. Every M16..M35 row in source_receipts.md now
 - Lean owed: WeightedProfileDefect, RationalChshGluing, BinaryCycleFeasibility, OneClickGluing and CochainExactness use core Rat and grind, which bring in Classical.choice. Their port to the Q rationals is owed at OWE-8032.
 - Rust: the source crate is in code/cognitive_warfare (standalone, own Cargo.lock), and all 325 of its tests pass. Data paths point at dag/derivations/cw_migration/source. Four self-audit binaries of the old repository layout were not carried, and neither was tests/ranking_public_features.rs, which needs 13 MB of frozen publication evidence. Ten files use f64 (ranking, economics, canonical JSON, recorded_random). They are flagged for float review and are not solvers.
 - Data: 618 fixtures, READMEs, programme docs and run records are in dag/derivations/cw_migration/source/, at their source paths without the leading dag/derivations/.
-- Python: 6 files not carried. replay_observer_context.py has a Rust twin. The Bell next-20 replay and the papers 009-011 replay and test are ported to Rust (src/archived_lean.rs, src/papers_009_011/, bins replay_bell_neg_mass_next20 and replay_papers_009_011, tests/papers_009_011.rs, 23 tests). The bins reproduce the committed receipts and Lean axiom reports, which replace the old Python-to-Rust cross-checks. OWE-8033 records the port; it stays open in the DAG, because the validator records a discharge only through a DERIVED node with Lean theorems and does not admit crate tests as Rust checks.
+- Python: 6 files not carried. replay_observer_context.py has a Rust twin. The Bell next-20 replay and the papers 009-011 replay and test are ported to Rust (src/archived_lean.rs, src/papers_009_011/, bins replay_bell_neg_mass_next20 and replay_papers_009_011, tests/papers_009_011.rs, 23 tests). The bins reproduce the committed receipts and Lean axiom reports, which replace the old Python-to-Rust cross-checks. OWE-8033 records the port; tests/papers_009_011.rs is its Rust check, and it stays open in the DAG, because the validator records a discharge only through a DERIVED node with Lean theorems and none checks the port.
 - Registration: the unused Std.Tactic import was dropped from MinimumRSI.lean, PairwiseGlobalObstruction.lean and ProofKnowledgeObligations.lean, so their receipts hash only Init imports. Institution.lean is not registered, because the crate pins its hash; it is owed at OWE-8034.
