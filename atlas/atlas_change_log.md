@@ -2,6 +2,8 @@
 
 ## Link census on one, two and three incidences
 
+[DER-709](atlas_claim_ledger.md#der-709) records two tagged carriers. Each tag has one point per bit and both tags share the frame numeral 7. The points differ. The readout-preserving map from tag false to tag true is `sect true` composed with `read false`, and every other such map agrees with it on every point. The seven theorems in the receipt use no axioms. The distinction is not a minimum: no comparison class and no cost measure are fixed. The node discharges OWE-3980. OWE-44 stays open. Nothing was deleted: the sol-adversary note remains a cited record.
+
 [DER-708](atlas_claim_ledger.md#der-708) records the finite link census. One incidence is `(2, 1, 1)` and two incidences are `(64, 7, 2)`. Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop returns `(32768, 243, 64)` for three incidences. Axioms in the receipt are `propext` and `Quot.sound`; `edges_k3` uses none. The count is not a minimum: no comparison class and no cost measure are fixed. The node discharges OWE-3979. OWE-44 stays open. Nothing was deleted: the route-foundation note remains a cited record.
 
 ## End labels are a coordinate choice

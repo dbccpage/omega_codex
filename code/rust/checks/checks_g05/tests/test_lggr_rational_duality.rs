@@ -51,7 +51,7 @@ pub fn q(i: i64) -> Q {
     Q::from_integer(num_bigint::BigInt::from(i))
 }
 const DIR: &str = "dag/derivations/09_information/lggr_rational_duality";
-const INPUTS_SHA: &str = "b66cf2d6785ea3f6e87376224f997bc2a76a29201441e330425bf3f9b0ba1e1c";
+const INPUTS_SHA: &str = "a142f06c5ccf0c3f26357dc205f25e9c2cc73f4b1237a39153165d6a7bb68255";
 fn verify_inputs() {
     let root = repo_root();
     let raw = fs::read_to_string(root.join(DIR).join("inputs_u0_relocation.json"))

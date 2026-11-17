@@ -11738,6 +11738,18 @@ In lean4/LinkCensus.lean (section 9 of dag/derivations/01_pregenesis/owe_05/evid
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Derivation: [dag/derivations/01_pregenesis/der_708_link_census.md](../dag/derivations/01_pregenesis/der_708_link_census.md)
 
+<a id="der-709"></a>
+
+## DER-709 · Two tagged carriers share a frame and a readout map
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In lean4/TaggedCarrier.lean (section 1 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md; a finite distinction, not an operational specification). A carrier tagged by k : Bool is the pair (k, b). section_law says read k (sect k b) = b. onePerBit_read says each tag has one point for each bit. scopes_agree says the frame numeral is 7 on both tags. carriers_distinct says the two points with the same bit differ. iso is sect true composed with read false. iso_is_sb_ra records that composition. iso_preserves says the map keeps the bit. unique_readout_map says every other map that keeps the bit agrees with iso on every point. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3980.
+
+- Discharges: [OWE-3980](#owe-3980)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Derivation: [dag/derivations/01_pregenesis/der_709_tagged_carrier.md](../dag/derivations/01_pregenesis/der_709_tagged_carrier.md)
+
 <a id="der-706"></a>
 
 ## DER-706 · The one-way rebuild is the pointing-floor rebuild
@@ -22961,9 +22973,9 @@ Discharged by DER-708. One incidence is (2, 1, 1) and two incidences are (64, 7,
 
 ## OWE-3980 · Two tagged carriers with identical frame/scopes both satisfy the carrier premises; unique up to unique …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Two tagged carriers with identical frame/scopes both satisfy the carrier premises; unique up to unique readout-preserving iso s_B o r_A. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 1. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-709. Each tag has one point per bit and both tags share the frame numeral 7. The points differ. The readout-preserving map from tag false to tag true is sect true composed with read false, and every other such map agrees with it on every point. Source: dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), section 1.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9150](#der-9150)

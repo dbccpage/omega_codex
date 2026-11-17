@@ -4314,6 +4314,13 @@
       ]
     },
     {
+      "module": "TaggedCarrier",
+      "source": "lean4/TaggedCarrier.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": []
+    },
+    {
       "module": "WitnessedDifference.EnergySlopeExperiment",
       "source": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
       "receipt": "dag/derivations/09_information/lean_receipts/energy_slope_recovery_verification.json",
@@ -72193,10 +72200,10 @@
       "id": "OWE-3980",
       "code": "INTAKE-3980",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Two tagged carriers with identical frame/scopes both satisfy the carrier premises; unique up to unique …",
-      "statement": "Recovered claim (low value): Two tagged carriers with identical frame/scopes both satisfy the carrier premises; unique up to unique readout-preserving iso s_B o r_A. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 1. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-709. Each tag has one point per bit and both tags share the frame numeral 7. The points differ. The readout-preserving map from tag false to tag true is sect true composed with read false, and every other such map agrees with it on every point. Source: dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), section 1.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117432,6 +117439,46 @@
           "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
         ]
       }
+    },
+    {
+      "id": "DER-709",
+      "code": "TAGGED-CARRIER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Two tagged carriers share a frame and a readout map",
+      "statement": "In lean4/TaggedCarrier.lean (section 1 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md; a finite distinction, not an operational specification). A carrier tagged by k : Bool is the pair (k, b). section_law says read k (sect k b) = b. onePerBit_read says each tag has one point for each bit. scopes_agree says the frame numeral is 7 on both tags. carriers_distinct says the two points with the same bit differ. iso is sect true composed with read false. iso_is_sb_ra records that composition. iso_preserves says the map keeps the bit. unique_readout_map says every other map that keeps the bit agrees with iso on every point. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3980.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/TaggedCarrier.lean",
+        "lean_module": "TaggedCarrier",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json",
+        "lean_theorems": [
+          "section_law",
+          "onePerBit_read",
+          "scopes_agree",
+          "carriers_distinct",
+          "iso_is_sb_ra",
+          "iso_preserves",
+          "unique_readout_map"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/tagged_carrier.rs",
+          "code/rust/checks/checks_g02/tests/test_tagged_carrier.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_709_tagged_carrier.md",
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -117662,6 +117709,18 @@
       "to": "OWE-3979",
       "kind": "extends_to",
       "note": "DER-708 discharges the link census on one, two and three incidences."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-709",
+      "kind": "requires_admission",
+      "note": "Node DER-709 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-709",
+      "to": "OWE-3980",
+      "kind": "extends_to",
+      "note": "DER-709 discharges the two tagged carriers and the readout-preserving map."
     },
     {
       "from": "OWE-01",
@@ -161906,7 +161965,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 732,
+      "count": 733,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -161919,9 +161978,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 732 derived results (checked by 13828 constructive Lean 4.33.0 theorems across 544 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2566 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3354-node derivation DAG is explicitly typed as DERIVED (732), OWED (2612), or IMAGINED (10), all 13828 theorems across 544 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 733 derived results (checked by 13835 constructive Lean 4.33.0 theorems across 545 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2565 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3355-node derivation DAG is explicitly typed as DERIVED (733), OWED (2612), or IMAGINED (10), all 13835 theorems across 545 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

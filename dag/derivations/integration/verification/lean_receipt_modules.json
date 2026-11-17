@@ -2012,6 +2012,13 @@
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json"
     },
     {
+      "module": "TaggedCarrier",
+      "namespace": "OmegaCodex.TaggedCarrier.",
+      "allowed_axioms": [],
+      "imports": [],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json"
+    },
+    {
       "module": "WitnessedDifference.NineReadings",
       "namespace": "WitnessedDifference.NineReadings.",
       "allowed_axioms": [
