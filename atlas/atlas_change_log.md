@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Peel one form: maps that make every fibre of a cubic quadratic
+
+[DER-11000](atlas_claim_ledger.md#der-11000), with [OWE-9000](atlas_claim_ledger.md#owe-9000). [Derivation](../dag/derivations/07_computation/der_11000_peel_one_form.md).
+
+Registered `lean4/Computation/PeelOneForm.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust search `code/rust/src/spine/information/peel_one_form.rs`. Lean checks that a null set cut out by at most k additive forms is reached by peeling k rows of the trilinear form, and conversely. The Rust search decides, for a cubic Boolean polynomial on up to 64 variables and a fixed k, whether a linear map of rank at most k makes every fibre quadratic, and returns the map or none; it agrees with exhaustive search on 6 to 8 variables and each answer is checked by evaluation. The count that bounds the search (9, 945, 893025 branches for k = 1, 2, 3) is written by hand and stays owed. The third-difference criterion of DER-9808 is the starting point; the one-form and two-form examples agree with DER-9807 and DER-9809. No search of the literature has been made.
+
 ## Research dossiers, curriculum, and archive indexes
 
 [DER-10531](atlas_claim_ledger.md#der-10531) through [DER-10534](atlas_claim_ledger.md#der-10534), with [OWE-8018](atlas_claim_ledger.md#owe-8018), [OWE-8019](atlas_claim_ledger.md#owe-8019), and [OWE-8020](atlas_claim_ledger.md#owe-8020). [Derivation](../dag/derivations/cw_migration/der_10531_research_dossiers.md).
