@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2589. Ready now: 2240. Second wave: 79. Still blocked: 270.
+Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -21,7 +21,7 @@ Open obligations: 2589. Ready now: 2240. Second wave: 79. Still blocked: 270.
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
 | B-PHYS | 4 | 0 |
-| B-GEO | 3 | 0 |
+| B-GEO | 4 | 0 |
 | B-GOV | 1 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
@@ -135,6 +135,7 @@ Open obligations: 2589. Ready now: 2240. Second wave: 79. Still blocked: 270.
 | OWE-09 | 5 | 5 | Cross-Orbit Positive Cochain Weight Ratio Selection on Non-Transitive Quotients (OQ-07 / RT-11) |
 | OWE-58 | 0 | 1 | Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes |
 | OWE-9030 | 0 | 1 | On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced … |
+| OWE-9301 | 0 | 1 | Least shift sum against Phi_1 for tables that are not antisymmetric |
 
 ## B-GOV
 
