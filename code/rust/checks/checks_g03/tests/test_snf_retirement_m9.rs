@@ -171,7 +171,7 @@ fn check_global(dag: &J, spine: &J, rows: &[Row]) {
         assert!(n.g("statement").as_str().unwrap_or("").contains(phrase), "{id} statement lost {phrase}");
         assert_eq!(n.g("statement").as_str(), node(&base, id).g("statement").as_str(), "{id} statement changed");
     }
-    let added = git_text(&["diff", "--name-only", "--diff-filter=A", BASE, "--", "*.py"]);
+    let added = git_text(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
     assert!(added.trim().is_empty(), "a Python file was added: {added}");
     let untracked = git_text(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.trim().is_empty(), "an untracked Python file is present: {untracked}");

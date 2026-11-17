@@ -16,6 +16,7 @@ const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md
 const NOTE: &str = "dag/derivations/10_snf_retirement/m8_source_corpus.md";
 const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/dag.tsv";
 const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
+const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
 const SENTENCE: &str = "does not pin an open obligation that m1 through m7 left unrecorded";
 
 const LATER_OWNED: [&str; 14] = [
@@ -448,7 +449,7 @@ fn test_m8_source_corpus_adds_no_owned_id() {
     assert_eq!(fr_json.g("result").as_str(), Some("not_replayed"));
     assert_eq!(fr_json.g("cases").g("total").as_i64(), Some(249));
     assert_eq!(fr_row.node, "none");
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", BASE, "--", "*.py"]);
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
     assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
     let untracked = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file was added under the worktree: {untracked:?}");

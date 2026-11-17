@@ -15,8 +15,9 @@ use std::process::Command;
 const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md";
 const NOTE: &str = "dag/derivations/10_snf_retirement/m12_root_files.md";
 const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
-const PRIOR: &str = "d454f2cd9625c536be563e5efb97fb5555717aee";
-const MILESTONE: &str = "e198ca0d3e74795d8cf1bd2c208118b83c36b57f";
+const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
+const PRIOR: &str = "4ca024b04e32288334a7b4fc3894ecd1927950af";
+const MILESTONE: &str = "92417219433ec6a6fc80e210bc2842f5f2028705";
 
 const ALLOWED: [&str; 4] = [
     "atlas/atlas.md",
@@ -296,7 +297,7 @@ fn test_m12_root_files_add_no_node() {
         let row = rows.iter().find(|r| r.path == path).unwrap();
         assert_ne!(on_disk, row.sha, "{path} worktree bytes match the source blob");
     }
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", BASE, "--", "*.py"]);
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
     assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
     let untracked_py = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked_py.is_empty(), "an untracked Python file is present: {untracked_py:?}");

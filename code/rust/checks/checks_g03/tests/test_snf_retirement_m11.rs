@@ -16,8 +16,9 @@ const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md
 const NOTE: &str = "dag/derivations/10_snf_retirement/m11_test_suite.md";
 const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/tests.tsv";
 const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
-const PRIOR: &str = "5d37cb633da8f68b59d038a87b0ee49b950a261f";
-const MILESTONE: &str = "d454f2cd9625c536be563e5efb97fb5555717aee";
+const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
+const PRIOR: &str = "6916e66e12e029e524365770b7ebcbac94d1949c";
+const MILESTONE: &str = "4ca024b04e32288334a7b4fc3894ecd1927950af";
 
 const ALLOWED: [&str; 4] = [
     "atlas/atlas.md",
@@ -299,7 +300,7 @@ fn test_m11_source_tests_allocate_no_id() {
             }
         }
     }
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", BASE, "--", "*.py"]);
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
     assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
     let untracked_py = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked_py.is_empty(), "an untracked Python file is present: {untracked_py:?}");

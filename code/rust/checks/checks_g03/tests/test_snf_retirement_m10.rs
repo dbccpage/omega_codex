@@ -409,7 +409,7 @@ fn check_global(dag: &J, spine: &J, rows: &[Row]) {
     assert!(cited.g("statement").as_str().unwrap_or("").contains("nonzero_circulation_rules_out_potential"));
     assert_eq!(cited.g("bucket").as_str(), Some("DERIVED"));
     assert_eq!(cited.g("status_detail").as_str(), Some("LEAN4_AND_RUST_VERIFIED"));
-    let added = git_text(&["diff", "--name-only", "--diff-filter=A", BASE, "--", "*.py"]);
+    let added = git_text(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
     assert!(added.trim().is_empty(), "a Python file was added: {added}");
     let untracked = git_text(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.trim().is_empty(), "an untracked Python file is present: {untracked}");

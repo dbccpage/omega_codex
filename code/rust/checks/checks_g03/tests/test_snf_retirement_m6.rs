@@ -15,6 +15,7 @@ const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md
 const NOTE: &str = "dag/derivations/10_snf_retirement/m6_package_tooling.md";
 const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/normal_forms.tsv";
 const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
+const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
 
 const BRANCH_SENTENCE: &str = "A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.";
 
@@ -385,7 +386,7 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     let expect: std::collections::BTreeSet<String> = paths.iter().cloned().collect();
     assert_eq!(got, expect, "m6 receipt paths");
 
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", BASE, "--", "*.py"]);
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
     assert!(added.is_empty(), "a Python file was added under the worktree: {added:?}");
     let untracked = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file was added under the worktree: {untracked:?}");
