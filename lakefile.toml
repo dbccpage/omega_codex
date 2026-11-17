@@ -316,6 +316,63 @@ roots = [
   "WitnessedDifference.GaugeCostDistance",
   "WitnessedDifference.TriangleBlindness",
   "WitnessedDifference.TwoRelationChangeCost",
+  "WitnessedDifference.H3SeedEleventhThirteenth",
+  "WitnessedDifference.H3SeedFourteenFifteenNineteen",
+  "WitnessedDifference.H3SeedTwentyfourthFifth",
+  "WitnessedDifference.H3DischargeBase",
+  "WitnessedDifference.H3DischargeSecond",
+  "WitnessedDifference.H3DischargeThird",
+  "WitnessedDifference.H3DischargeFourth",
+  "WitnessedDifference.H3DischargeFifth",
+  "WitnessedDifference.H3DischargeSixth",
+  "WitnessedDifference.H3DischargeSeventh",
+  "WitnessedDifference.H3DischargeEighth",
+  "WitnessedDifference.H3DischargeNinth",
+  "WitnessedDifference.H3DischargeTenth",
+  "WitnessedDifference.H3DischargeEleventh",
+  "WitnessedDifference.H3DischargeTwelfth",
+  "WitnessedDifference.H3DischargeThirteenth",
+  "WitnessedDifference.H3DischargeFourteenth",
+  "WitnessedDifference.H3DischargeFifteenth",
+  "WitnessedDifference.H3DischargeSixteenth",
+  "WitnessedDifference.H3DischargeEighteenth",
+  "WitnessedDifference.H3DischargeNineteenth",
+  "WitnessedDifference.H3DischargeTwentieth",
+  "WitnessedDifference.H3DischargeTwentyfirst",
+  "WitnessedDifference.H3DischargeTwentysecond",
+  "WitnessedDifference.H3DischargeTwentythird",
+  "WitnessedDifference.H3DischargeTwentyfourth",
+  "WitnessedDifference.H3DischargeTwentyfifth",
+  "WitnessedDifference.H3AccountBase",
+  "WitnessedDifference.H3AccountEighteenth",
+  "WitnessedDifference.H3AccountEleventh",
+  "WitnessedDifference.H3AccountFifteenth",
+  "WitnessedDifference.H3AccountFourteenth",
+  "WitnessedDifference.H3AccountFourth",
+  "WitnessedDifference.H3AccountNineteenth",
+  "WitnessedDifference.H3AccountNinth",
+  "WitnessedDifference.H3AccountSecond",
+  "WitnessedDifference.H3AccountSeventh",
+  "WitnessedDifference.H3AccountSixteenth",
+  "WitnessedDifference.H3AccountThird",
+  "WitnessedDifference.H3AccountThirteenth",
+  "WitnessedDifference.H3AccountTwelfth",
+  "WitnessedDifference.H3AccountTwentieth",
+  "WitnessedDifference.H3AccountTwentyfifth",
+  "WitnessedDifference.H3AccountTwentyfirst",
+  "WitnessedDifference.H3AccountTwentyfourth",
+  "WitnessedDifference.H3SeedBaseSecond",
+  "WitnessedDifference.H3SeedFifth",
+  "WitnessedDifference.H3SeedNinthTenth",
+  "WitnessedDifference.H3SeedSeventeenFamily",
+  "WitnessedDifference.H3SeedSeventeenth",
+  "WitnessedDifference.H3SeedSeventhEighth",
+  "WitnessedDifference.H3SeedSixteenth",
+  "WitnessedDifference.H3SeedSixth",
+  "WitnessedDifference.H3SeedTenth",
+  "WitnessedDifference.H3SeedThirdFourth",
+  "WitnessedDifference.H3SeedTwentysecond",
+  "WitnessedDifference.H3SeedTwentythird",
   "WitnessedDifference.FamilyKnowledge",
   "WitnessedDifference.PointedInitiality",
   "WitnessedDifference.NineReadings",
@@ -704,4 +761,42 @@ name = "CognitiveWarfare"
 srcDir = "lean4"
 roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.ResearchDossiers"]
 
+# Booked-phase intake: namespaced copies of dag/derivations/10_quantum_intake/booked_phase/lean
+# (booked_phase_round0@87784a4). Known results; core only, axioms within propext and Quot.sound.
+[[lean_lib]]
+name = "BookedPhase"
+srcDir = "lean4"
+roots = [
+  "BookedPhase.Kernel",
+  "BookedPhase.AQEval",
+  "BookedPhase.Clifford",
+  "BookedPhase.Compare",
+  "BookedPhase.AffineBook",
+  "BookedPhase.CCZCompiler",
+  "BookedPhase.SupportAware",
+  "BookedPhase.Round6",
+  "BookedPhase.LowerBound",
+  "BookedPhase.MinTwoCCZ",
+  "BookedPhase.Invariance",
+  "BookedPhase.Equiv",
+  "BookedPhase.CircEquiv",
+  "BookedPhase.Choi",
+  "BookedPhase.ProjEquiv",
+  "BookedPhase.Normalised",
+  "BookedPhase.ChoiCCZ",
+  "BookedPhase.Unitarity",
+  "BookedPhase.Checked"
+]
 
+# Cheap phases (attack plan M1..M5): which booked phases keep a presentation cheap to simulate.
+# Known results recovered from the ledger; core only.
+[[lean_lib]]
+name = "CheapPhases"
+srcDir = "lean4"
+roots = [
+  "CheapPhases.CliffordFromBookedPhases",
+  "CheapPhases.SymplecticPresentation",
+  "CheapPhases.WeightsFromTable",
+  "CheapPhases.EighthTurnBoundary",
+  "CheapPhases.QutritWigner"
+]

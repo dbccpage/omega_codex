@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeTenth.lean",
+  "source_sha256": "5cfbbe0e58b05d3143f3e1c27a8b3f9ccb84229e8b2af990289f789545858c8b",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "Reach.zero_eq": [],
+    "tagged_one_nothing": [],
+    "tagged_clearable_route": [],
+    "tagged_extra": [],
+    "c_l2_tags_the_result": [],
+    "clearable_not_sooner": [
+      "propext"
+    ],
+    "clearable_minimum": [
+      "propext"
+    ],
+    "clearable_costs_three_against_size": [],
+    "one_step_bare": [],
+    "cross_not_bare": [],
+    "swapRel_invol": [],
+    "relation_swap_one_state": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

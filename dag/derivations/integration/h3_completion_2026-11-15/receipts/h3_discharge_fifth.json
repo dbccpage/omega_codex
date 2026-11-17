@@ -1,0 +1,91 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeFifth.lean",
+  "source_sha256": "d050fe8d9592df5dbaebea560435ce288c1fc5d0e40f375cb0241cdd7598e07f",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 58,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "names_apart_given": [],
+    "names_apart_if_arb": [],
+    "cost_given": [],
+    "cost_cleared": [],
+    "cost_gap": [],
+    "remove_arb": [],
+    "perform_remove": [],
+    "identify_bare": [],
+    "perform_identify": [],
+    "identify_given_blocked": [
+      "propext"
+    ],
+    "add_term_given": [],
+    "add_loop_refused": [],
+    "add_loop_refused_on_given": [],
+    "reach_bare": [],
+    "reach_cleared": [],
+    "not_in_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cleared_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_given": [],
+    "rename_preserves_cost": [],
+    "add_bra_step": [],
+    "perform_add_bra": [],
+    "remove_bra_step": [],
+    "perform_remove_bra": [],
+    "removing_bra_is_a_step": [],
+    "reach_bra": [],
+    "reach_back": [],
+    "no_return_fails": [],
+    "cycle2_given": [],
+    "length_not_unique": [],
+    "size_can_fall": [],
+    "step_names_stay_merged": [],
+    "reach_names_stay_merged": [],
+    "merged_never_given": [],
+    "passes_on_given": [],
+    "passes_on_fails_on_bra": [],
+    "begun_bra_both_directions": [],
+    "reach_two_plus": [],
+    "step_bra_on_two_plus": [],
+    "perform_bra_on_two_plus": [],
+    "reach_three_from_term": [],
+    "reach_three_from_bra": [],
+    "two_plus_ne_bra": [],
+    "three_bra_cost_gap": [],
+    "not_three_bra_one": [
+      "propext"
+    ],
+    "three_bra_minimum": [
+      "propext"
+    ],
+    "routes_to_three_bra": [],
+    "remove_on_two_plus": [],
+    "perform_remove_on_two_plus": [],
+    "reach_three_bare_from_term": [],
+    "reach_three_bare_from_bare": [],
+    "three_bare_cost_gap": [],
+    "bare_ne_two_plus": [],
+    "not_three_bare_one": [
+      "propext"
+    ],
+    "three_bare_minimum": [
+      "propext"
+    ],
+    "routes_to_three_bare": [],
+    "readings_differ_on_one_bra": [],
+    "same_cost_fails_on_one_bra": [],
+    "bare_readings_agree": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

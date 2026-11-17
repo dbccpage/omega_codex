@@ -1,0 +1,68 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+  "source_sha256": "5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "ordered_index": [
+      "propext"
+    ],
+    "closed_form_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bra_once_shift": [],
+    "bra_once_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bra_once_bijection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bra_once_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumSucc_double": [
+      "propext"
+    ],
+    "ordered_sum_through_100": [
+      "propext",
+      "Quot.sound"
+    ],
+    "given_state_size": [],
+    "add_bra_raises_size": [],
+    "answers_diag_blocks": [
+      "propext"
+    ],
+    "swap_preserves_size_and_legal": [],
+    "choose_step": [],
+    "choose_zero": [],
+    "choose_gt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "choose_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "paths_eq_choose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "per_round": [],
+    "sumPow_closed": [],
+    "through_round_100": [],
+    "bra_commutes_index": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 3060 nodes: 378 on the seven rungs, 2677 in bands off the ladder, 5 unsorted.
+The DAG has 3220 nodes: 385 on the seven rungs, 2694 in bands off the ladder, 141 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -15,13 +15,13 @@ The DAG has 3060 nodes: 378 on the seven rungs, 2677 in bands off the ladder, 5 
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 62 | 16 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 78 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 45 | 4 |
-| 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 48 | 15 |
+| 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 55 | 15 |
 | 7 | Own language | The Omega engine builds from the Codex alone. | not met | 21 | 15 |
 
 | Band off the ladder | What it holds | Derived | Owed | Imagined |
 | --- | --- | --- | --- | --- |
 | Obstruction geometry | Cochains, coboundaries, l1 repair minima and duality certificates. | 88 | 3 | 1 |
-| Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 72 | 3 | 8 |
+| Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 89 | 3 | 8 |
 | Authority and receipts | Authorization boundaries, evaluators, policies. | 32 | 1 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
 | Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 37 | 3 | 0 |
@@ -97,7 +97,7 @@ Isomorphism, transport, natural sections, holonomy and gluing.
 - Forced, given the admissions: A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701). Heterogeneous closures preserve naturality and free closure preserves loop actions (DER-360). With component data, loop-fixed values extend uniquely (DER-361). Incidence budgets encode graph colouring (DER-362).
 - Admitted: Per-arrow isomorphisms and parallel equations, with equality of interpretations for descent (DER-360). Component index, representatives and routes for unique gluing (DER-361).
 - Missing: The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Unrestricted holonomy gluing remains open and implies weak excluded middle (OWE-28, DER-361). Deciding finite presentation isomorphism is checked in two Rust censuses.
-- Derived nodes (48): DER-12, DER-15, DER-22, DER-25, DER-28, DER-42, DER-43, DER-57, DER-64, TFQ-0540, TFQ-0588, TFQ-0593, TFQ-0572, TFQ-0568, TFQ-0601, TFQ-0633, TFQ-0639, TFQ-0640, TFQ-0641, TFQ-0660, TFQ-0678, TFQ-0699, DER-105, DER-106, DER-121, DER-128, DER-130, DER-131, DER-132, DER-133, DER-135, DER-141, DER-162, DER-169, DER-170, DER-173, DER-195, DER-197, DER-198, DER-206, DER-256, DER-332, DER-700, DER-701, DER-346, DER-360, DER-361, DER-362
+- Derived nodes (55): DER-12, DER-15, DER-22, DER-25, DER-28, DER-42, DER-43, DER-57, DER-64, TFQ-0540, TFQ-0588, TFQ-0593, TFQ-0572, TFQ-0568, TFQ-0601, TFQ-0633, TFQ-0639, TFQ-0640, TFQ-0641, TFQ-0660, TFQ-0678, TFQ-0699, DER-105, DER-106, DER-121, DER-128, DER-130, DER-131, DER-132, DER-133, DER-135, DER-141, DER-162, DER-169, DER-170, DER-173, DER-195, DER-197, DER-198, DER-206, DER-256, DER-332, DER-700, DER-701, DER-346, DER-360, DER-361, DER-362, DER-9811, DER-9812, DER-9813, DER-9814, DER-9815, DER-9816, DER-9818
 - Owed nodes (15): OWE-08, OWE-23, OWE-28, OWE-29, OWE-30, OWE-31, OWE-32, OWE-33, OWE-39, OWE-111, OWE-112, OWE-113, OWE-114, OWE-115, OWE-350
 
 ## Rung 7. Own language
@@ -121,11 +121,11 @@ Cochains, coboundaries, l1 repair minima and duality certificates. The largest g
 
 DER-53, DER-54, DER-55, DER-13, DER-14, DER-27, DER-30, DER-38, DER-47, DER-48, DER-49, DER-50, DER-51, OWE-09, IMG-01, DER-71, TFQ-0542, TFQ-0545, TFQ-0546, TFQ-0548, TFQ-0547, TFQ-0549, TFQ-0544, TFQ-0543, TFQ-0558, TFQ-0357, TFQ-0581, TFQ-0516, TFQ-0520, TFQ-0353, TFQ-0003, TFQ-0326, TFQ-0600, TFQ-0602, TFQ-0603, TFQ-0604, TFQ-0607, TFQ-0614, TFQ-0632, TFQ-0659, TFQ-0665, TFQ-0667, TFQ-0671, TFQ-0672, TFQ-0673, TFQ-0685, TFQ-0692, DER-91, DER-114, DER-115, DER-120, DER-150, DER-155, DER-159, DER-161, OWE-37, DER-178, OWE-58, DER-199, DER-202, DER-203, DER-204, DER-212, DER-214, DER-215, DER-216, DER-217, DER-218, DER-253, DER-254, DER-255, DER-9137, DER-9138, DER-9139, DER-9152, DER-9155, DER-9156, DER-9157, DER-9158, DER-9159, DER-9160, DER-9161, DER-9162, DER-9163, DER-9164, DER-9165, DER-9166, DER-9707, DER-9711, DER-9712, DER-9714, DER-9716
 
-### Physics and quantum comparisons (83)
+### Physics and quantum comparisons (100)
 
 Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. Comparisons with known theories. Under the direction of 2026-11-12 these are targets to recover later, not foundations.
 
-IMG-02, IMG-03, IMG-04, IMG-05, IMG-06, IMG-07, IMG-08, IMG-09, DER-61, DER-62, DER-63, DER-65, TFQ-0595, TFQ-0596, TFQ-0579, TFQ-0580, TFQ-1026, TFQ-0293, TFQ-0585, TFQ-0586, TFQ-1027, TFQ-0605, TFQ-0606, TFQ-0608, TFQ-0609, TFQ-0610, TFQ-0611, TFQ-0612, TFQ-0613, TFQ-0615, TFQ-0616, TFQ-0617, TFQ-0618, TFQ-0619, TFQ-0620, TFQ-0621, TFQ-0622, TFQ-0623, TFQ-0624, TFQ-0625, TFQ-0649, TFQ-0651, TFQ-0661, TFQ-0670, TFQ-0675, TFQ-0676, TFQ-0679, TFQ-0680, TFQ-0681, TFQ-0682, TFQ-0683, TFQ-0686, TFQ-0687, TFQ-0688, TFQ-0690, TFQ-0694, TFQ-0695, DER-94, DER-107, DER-113, DER-116, DER-164, OWE-46, OWE-60, OWE-61, DER-200, DER-201, DER-205, DER-257, DER-258, DER-259, DER-260, DER-261, DER-262, DER-263, DER-807, DER-808, DER-809, DER-810, DER-9700, DER-9701, DER-9708, DER-9713
+IMG-02, IMG-03, IMG-04, IMG-05, IMG-06, IMG-07, IMG-08, IMG-09, DER-61, DER-62, DER-63, DER-65, TFQ-0595, TFQ-0596, TFQ-0579, TFQ-0580, TFQ-1026, TFQ-0293, TFQ-0585, TFQ-0586, TFQ-1027, TFQ-0605, TFQ-0606, TFQ-0608, TFQ-0609, TFQ-0610, TFQ-0611, TFQ-0612, TFQ-0613, TFQ-0615, TFQ-0616, TFQ-0617, TFQ-0618, TFQ-0619, TFQ-0620, TFQ-0621, TFQ-0622, TFQ-0623, TFQ-0624, TFQ-0625, TFQ-0649, TFQ-0651, TFQ-0661, TFQ-0670, TFQ-0675, TFQ-0676, TFQ-0679, TFQ-0680, TFQ-0681, TFQ-0682, TFQ-0683, TFQ-0686, TFQ-0687, TFQ-0688, TFQ-0690, TFQ-0694, TFQ-0695, DER-94, DER-107, DER-113, DER-116, DER-164, OWE-46, OWE-60, OWE-61, DER-200, DER-201, DER-205, DER-257, DER-258, DER-259, DER-260, DER-261, DER-262, DER-263, DER-807, DER-808, DER-809, DER-810, DER-9700, DER-9701, DER-9708, DER-9713, DER-9800, DER-9801, DER-9802, DER-9803, DER-9804, DER-9805, DER-9806, DER-9807, DER-9808, DER-9809, DER-9810, DER-9817, DER-9820, DER-9821, DER-9822, DER-9823, DER-9824
 
 ### Authority and receipts (33)
 
@@ -159,4 +159,4 @@ OWE-3000, OWE-3001, OWE-3002, OWE-3003, OWE-3004, OWE-3005, OWE-3006, OWE-3007, 
 
 ## Unsorted
 
-DER-338, DER-339, DER-340, DER-341, DER-342
+DER-338, DER-339, DER-340, DER-341, DER-342, DER-9300, DER-9301, DER-9302, DER-9303, DER-9304, DER-9305, DER-9306, DER-9307, DER-9308, DER-9309, DER-9310, DER-9311, DER-9312, DER-9313, DER-9314, DER-9315, DER-9316, DER-9317, DER-9318, DER-9319, DER-9320, DER-9321, DER-9322, DER-9323, DER-9324, DER-9325, DER-9326, DER-9327, DER-9328, DER-9329, DER-9330, DER-9331, DER-9332, DER-9333, DER-9334, DER-9335, DER-9336, DER-9337, DER-9338, DER-9339, DER-9340, DER-9341, DER-9342, DER-9343, DER-9344, DER-9345, DER-9346, DER-9347, DER-9348, DER-9349, DER-9350, DER-9351, DER-9352, DER-9353, DER-9354, DER-9355, DER-9356, OWE-5000, OWE-5001, OWE-5002, OWE-5003, OWE-5004, OWE-5005, OWE-5006, OWE-5007, OWE-5008, OWE-5009, OWE-5010, OWE-5011, OWE-5012, OWE-5013, OWE-5014, OWE-5015, OWE-5016, OWE-5017, OWE-5018, OWE-5019, OWE-5020, OWE-5021, OWE-5022, DER-10500, DER-10501, DER-10502, DER-10503, DER-10504, DER-10505, DER-10506, DER-10507, DER-10508, OWE-8000, OWE-8001, OWE-8002, DER-10509, DER-10510, DER-10511, DER-10512, OWE-8003, OWE-8004, OWE-8005, DER-10513, DER-10514, DER-10515, DER-10516, OWE-8006, OWE-8007, OWE-8008, DER-10517, DER-10518, DER-10519, DER-10520, OWE-8009, OWE-8010, OWE-8011, DER-10521, DER-10522, DER-10523, DER-10524, OWE-8012, OWE-8013, OWE-8014, DER-10525, DER-10526, DER-10527, DER-10528, DER-10529, DER-10530, OWE-8015, OWE-8016, OWE-8017, DER-10531, DER-10532, DER-10533, DER-10534, OWE-8018, OWE-8019, OWE-8020

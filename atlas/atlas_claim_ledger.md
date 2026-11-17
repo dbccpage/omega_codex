@@ -8278,6 +8278,8 @@ OWED: DER-500 carries the correspondence with Nat (Corr) and the composition law
 
 In lean4/WitnessedDifference/Owe41Counterexample.lean (review of PR #77, item 77-C, 2026-11-13; the counterexample text was compiled by the reviewer against c4247148381623c7006717dd558b4b81ae74f9e1 and is reconstructed unchanged apart from naming; layer structural obstruction): the fixture clearedRev of WitnessedDifference.ObstructionReadings (DER-95) is well formed (clearedRev_wf), loop-free (clearedRev_loopFree), has a = 0 and b = 0 or 1 (clearedRev_hyps) and costA clearedRev = 4 (clearedRev_cost); no n has Reach17 givenA clearedRev n with n + 3 = costA clearedRev (owe41_counterexample), since that would force n = 1 and fewest_depends_on_listing excludes a one-change run through Reach17.toReachAll; hence the givenA half of OWE-41 as stated on St listings is false (owe41_as_worded_false). Not claimed: anything about the givenB half with costB, and any replacement statement; a candidate replacement (a listing hypothesis, or a conclusion up to permutation of listings) is open under OWE-41.
 
+The seventeenth seed in the H3 archive gate takes this refutation as its account. The registered theorem is `WitnessedDifference.Owe41Counterexample.owe41_as_worded_false`. Task: the claimed attainment for every loop-free well-formed target with `a = 0` and `b` in `{0, 1}`. Comparison class: those targets under `Reach17`. Cost measure: the number of changes `n`. The fixture `clearedRev` has cost 4, and no run of length 1 reaches it. Sources: `paper/seventeenth/paper.md`, `lean4/Seventeenth/Answers.lean`, `lean4/Seventeenth/Rename.lean`, pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. The false attainment statement is not a theorem.
+
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md](../dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md)
 - Lean: [lean4/WitnessedDifference/Owe41Counterexample.lean](../lean4/WitnessedDifference/Owe41Counterexample.lean) · `WitnessedDifference.Owe41Counterexample`
@@ -10300,6 +10302,805 @@ An accepted finite rational certificate supplies a symmetric nondegenerate bilin
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md) · [Lean](../lean4/WitnessedDifference/ReconstructionCertificate.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json) · [Rust kernel](../code/rust/src/reconstruction_certificate.rs) · [Rust checks](../code/rust/tests/port/reconstruction_certificate.rs).
 
+<a id="der-9300"></a>
+
+## DER-9300 · Finite readings on the eleventh, twelfth, and thirteenth carriers
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the eleventh, twelfth, and thirteenth pin carriers, an injective reading determines the source record, a relation collision is not the second relation, and a tagged step costs more than a one-element carrier. Source paths are the eleventh, twelfth, and thirteenth Lean and code files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. Rename files and the ninth-state quotient stay on OWE-5010, OWE-5011, and OWE-5012.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md) · [Lean](../lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_eleventh_thirteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs)
+
+<a id="der-9301"></a>
+
+## DER-9301 · Finite minima on the fourteenth, fifteenth, and nineteenth carriers
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fourteenth, fifteenth, and nineteenth pin carriers, a tagged removal reaches a one-term leftover in three changes at size 1, an admitted tag reaches its one-term result in two acts, and the one-term state is unreachable from the given start. Source paths are the fourteenth, fifteenth, and nineteenth files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. The two-relation census, Rename, and a closed form for the bounded walks stay on OWE-5013, OWE-5014, and OWE-5016.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md) · [Lean](../lean4/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fourteen_fifteen_nineteen.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs)
+
+<a id="der-9302"></a>
+
+## DER-9302 · Reading C-I3 and the zero-loop rank
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged term unfilled and keeps a bystander mark, and a family of triple sums decides a zero-loop antisymmetric excess exactly when its rank equals C(n-1, 2). Task: decide whether such an excess is an exact gradient. Comparison class: families of ordered triples of distinct terms below n. Cost: the rank of the around-sums on the quotient by gradients. Map, Record, Rename, and Swap stay on OWE-5021 and OWE-5022. Equality with Phi_1 stays OWE-37.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md) · [Lean](../lean4/WitnessedDifference/H3SeedTwentyfourthFifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs)
+
+<a id="der-9303"></a>
+
+## DER-9303 · Answer tables and explored cost on the base carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the base pin carrier, the answer table at round 0 lists the two given states and the answer table at round 1 lists the looped state, and the explored cost of that loop equals the round count. Legal forbids a loop on Bool. given_distinct follows from Legal and one asserted pair. Image, merge, and identification_obstructed_iff are stated on Bool. costA of givenA is 3 and costB of givenB is 4. On the append-only Reach, fewest_changes_lower_A bounds costA by n plus 3 and fewest_changes_lower_B bounds costB by n plus 4. Task: bound the cost of an append-only walk from the two anchors. Comparison class: states reached by appending a fresh atom. Cost: size plus two for each destroyed given. Historical remove and identify steps are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md) · [Lean](../lean4/WitnessedDifference/H3DischargeBase.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_base.rs)
+
+<a id="der-9304"></a>
+
+## DER-9304 · Carrying converse and one rename on the second carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the second pin carrier, one rename does not return the start and two renames do, and the size is unchanged under the swap. On the concrete step, terms plus assertions minus the size of what is given equals 1, destroyed is 0, and the class count does not fall. The swap keeps that difference. Task: compare that one step with the size of what is given. Comparison class: the concrete state and its one added assertion. Cost: the size difference. Historical helper declarations are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_second.rs)
+
+<a id="der-9305"></a>
+
+## DER-9305 · Containment, unique length, and no return
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the third pin carrier, a later writing contains the earlier one, a reached writing has one length, and a nonempty extension does not return. A name swap preserves length. Adding one term raises the term-plus-assert count by 1 and does not lower the term count. Destroyed is 0 on that result. Task: compare the anchor with one added term. Comparison class: the record g0 and its one-term extension, plus one swap of names 0 and 1. Cost: the change in term-plus-assert count. Historical helper declarations are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md) · [Lean](../lean4/WitnessedDifference/H3DischargeThird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_third.rs)
+
+<a id="der-9306"></a>
+
+## DER-9306 · Two-term closed form and the bra-once bijection
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fourth pin carrier, the free count plus the bra count equals r plus 2, and the bra-once shift is a bijection on indices up to r. Lattice paths to (i, j) equal the binomial count choose(i+j, i). The sum of 2^k from 0 through 100 equals 2^101 minus 1, by the closed recurrence. Task: count sequences by the recurrence. Comparison class: lattice paths and the powers of two through round 100. Cost: the path count and the summed powers. Historical helper declarations are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs)
+
+<a id="der-9307"></a>
+
+## DER-9307 · Cleared minimum on the fifth carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fifth pin carrier, the cleared state is reached in two changes and is not reached in one, and that gap equals the cost difference. On one identification with both off-diagonal multiplicities equal to 1, the sum reading and the larger-of-the-two reading assign different costs. Without that second multiplicity the two readings agree. Task: compare the two readings on this one state. Comparison class: one bra-given identification and the same state with the second multiplicity absent. Cost: one remaining term plus the loop multiplicity. This comparison does not assign row D19 to another seed. The fifth potential is recorded here and is not the sixth one-change bound.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs)
+
+<a id="der-9308"></a>
+
+## DER-9308 · One change reaches the merged loop
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the sixth pin carrier, one change reaches loopState 1 from the given start, and the fifth potential on that loop is 6 while the sixth cost is 4, so the fifth potential is not the one-change bound. With both off-diagonal multiplicities equal to 1, the sum reading and the larger reading assign loop multiplicities 2 and 1, and the name count of both results is 1. Without the second multiplicity the two readings agree. Task: compare those two readings on this one state. Comparison class: that one identification, with and without the second multiplicity. Cost: one remaining term plus the loop multiplicity. A formula for every unchosen identification is not stated.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSixth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs)
+
+<a id="der-9309"></a>
+
+## DER-9309 · Fewest changes equal the counted size
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the seventh pin carrier restricted to changes that add (the pin also removes and identifies), the fewest changes from the empty state to a state of n terms and m assertions, when m is 0 or n is positive, equal n plus m, and one rename leaves that size. Task: reach a counted state from the empty state, or add n terms and m assertions from a state that already has a term. Comparison class: adding a term, and adding an assertion only when a term is already present. Cost: the number of those changes. Historical helper declarations are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSeventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs)
+
+<a id="der-9310"></a>
+
+## DER-9310 · One step changes the eighth size by one
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the eighth pin carrier, adding a term, adding either relation, removing, and identifying each change the size by one on the concrete states named in the module, and one rename preserves the size. costA8 on this carrier is the r-part cost plus the s-atom count, and one s-addition from the given state to both relations keeps the r-part. Task: compare the size before and after one concrete step, and compare that cost on this one state. Comparison class: those five steps on the given state and the one-term state, plus this one carrier. Cost: the absolute change in size, which is 1 on each of those steps, and the r-part cost plus the s-atom count on this state. The two-name statement for every well-formed state stays OWE-42.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeEighth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs)
+
+<a id="der-9311"></a>
+
+## DER-9311 · Fewest changes on one term, and the two-term count
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the ninth pin carrier, the fewest changes from the empty state to the one-term state equal that state size, the two-term count at 7 is 1716 and at 8 is 3235, and the series of that count through total 5 is not the other recorded series. Task: count two-term writings past the bound used by the other series. Comparison class: the shipped relation-orbit count at bounds 2 and 8, and the closed two-term count. Cost: the size of the one-term state, which is the fewest changes. The count is not the twenty-fourth two-term orbits.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeNinth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_ninth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_ninth.rs)
+
+<a id="der-9312"></a>
+
+## DER-9312 · Tagged cost of the clearable result
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the tenth pin carrier, the clearable tagged result is reached in three changes and not in fewer, and that cost is 3 against a size of 1. One bare step is a step, and a cross step is not that bare step. Task: reach the clearable tagged result from the start. Comparison class: tagged walks and the one-step bare criterion. Cost: the number of changes, which is 3 for the clearable result. Reading C-L2 is the statement that a leftover tag is part of the result.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_tenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_tenth.rs)
+
+<a id="der-9313"></a>
+
+## DER-9313 · An r collision is not s
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the eleventh pin carrier, the collision writing determines r and does not determine s, and the two writings of the pair canonicalize to one writing. Task: separate the r collision from s. Comparison class: the two writings of one pair and their canonical images. Cost: the size, which the relation swap and the name swap both preserve.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md) · [Lean](../lean4/WitnessedDifference/H3DischargeEleventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eleventh.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_eleventh.rs)
+
+<a id="der-9314"></a>
+
+## DER-9314 · Two tagged fixtures keep their records
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twelfth pin carrier, each of two tagged fixtures stays tagged under every finite sequence of the four changes, and the two fixtures differ. A non-identify change keeps the tag and an identification sets it. Task: return from each tagged fixture to the untagged state with the same term count and the same marks. Comparison class: finite sequences of the four changes. Cost: the number of changes. No sequence in this class returns the untagged state. Reading C-M2 is the record on the ninth state: the most recent identification, kept through later non-identify changes.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwelfth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twelfth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twelfth.rs)
+
+<a id="der-9315"></a>
+
+## DER-9315 · The coarser sum does not separate r from s
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the thirteenth pin carrier, the r side and the s side are unequal as pairs, their coarser sums agree, and both canonicalize to the same ninth cell. Task: separate 0 r 1 from 0 s 1 after the coarser sum. Comparison class: the two pair writings and the ninth cell of each. Cost: the coarser sum, which agrees, against the pair, which does not.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9315_thirteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeThirteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_thirteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_thirteenth.rs)
+
+<a id="der-9316"></a>
+
+## DER-9316 · Three changes reach the one-term leftover
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fourteenth pin carrier, a route of three changes reaches the leftover and no shorter route does, and the leftover size is 1. Task: reach the one-term leftover from the origin. Comparison class: sequences of the fourteenth acts, and the shipped tagged census at bound 2 and 5 rounds. Cost: the number of changes, which is 3, against the leftover size 1.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFourteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fourteenth.rs)
+
+<a id="der-9317"></a>
+
+## DER-9317 · Two acts reach the admitted one-term tag
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fifteenth pin carrier, two acts reach the admitted one-term result and one act does not, and the admitted minimum is 2. Task: reach the admitted one-term tag from the empty unadmitted tag. Comparison class: the four changes, each of which lands unadmitted, and the separate record act. Cost: the number of acts, which is 1 for the unadmitted one-term tag and 2 for the admitted one-term tag. This admission bit is not the sixteenth aggregate.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFifteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs)
+
+<a id="der-9318"></a>
+
+## DER-9318 · Finite carrying census on one and three terms
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the sixteenth pin carrier, the one-term fragment has four states and sixteen pairs, and the shipped carrying census at bound 3 is the Rust check of this node. Task: count carrying results inside a finite bound. Comparison class: the one-term fragment and the shipped census at bounds (1, 2, 2) and (3, 5, 2). Cost: the potential of one state, which is at most 2 on that fragment. The finite search returned by that shipped census is this node's Rust check. The carrying criterion for every well-formed state stays OWE-26.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSixteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs)
+
+<a id="der-9319"></a>
+
+## DER-9319 · Letter supply, orbit times stabilizer, and the named round
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the eighteenth pin carrier, an injective letter supply exceeds every bound, the orbit size times the stabilizer size on two letters equals the factorial of that count, and the named removal round equals the anchored cost. Task: compare the orbit-stabilizer product with the factorial, and the named round with the anchored cost. Comparison class: injections from a finite letter supply, and the anchored walk that removes one pair. Cost: the anchored cost of that named round. The Rust check calls the shipped letter_supply at arguments 3, 1, and 25.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeEighteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs)
+
+<a id="der-9320"></a>
+
+## DER-9320 · One pair rewrite keeps three terms
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the nineteenth pin carrier, the side rewrite of pair (0, 2) keeps three terms, and the shipped one-pair census at bound 3 and 12 rounds is the live home of that census. Task: keep three terms under the one-pair rewrite. Comparison class: the anchored walks of that census. Cost: the term count, which stays 3. The length returned by that function is not a closed form outside this call.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeNineteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_nineteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs)
+
+<a id="der-9321"></a>
+
+## DER-9321 · Two orders meet, and additions diverge
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twentieth pin carrier, two orders of add-term 2, add-term 3, and add assertion 1 r 0 end at one state whose added count is 3, and a removal followed by an identification diverges from that added count. Task: compare the two orders and the removal-identification path. Comparison class: the six orders explored by the shipped breadth-first search, and the two-step removal path. Cost: the added count.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentieth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentieth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentieth.rs)
+
+<a id="der-9322"></a>
+
+## DER-9322 · A refused identification does not enter
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-first pin carrier, the image of an identification is not reached from the given state on this carrier, and the shipped exploration at bound 2 reports two reached states with that image absent. A separate carrier with a loop mark also keeps its image outside its own closure. The discharge reach is not that separate carrier. Task: keep the image out of each closure. Comparison class: the discharge state and the separate two-field state. Cost: whether a step enters the image. Historical helper declarations are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfirst.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs)
+
+<a id="der-9323"></a>
+
+## DER-9323 · Cost is the term count plus absolute excess
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On a finite excess list chosen for the twenty-second gap, not the pin's merge, undo, or record, the cost is the term count plus the sum of absolute excesses. On the example slots (2, 0) and (0, 1) at n = 2 the cost is 5, and the seventh count of positive slots is 4. Task: compute that cost on a finite excess list. Comparison class: the example and the merge of two parts that returns under undo. Cost: n plus the sum of absolute excesses.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentysecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs)
+
+<a id="der-9324"></a>
+
+## DER-9324 · Cost is the term count plus the least shift sum
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. The example cost is n plus the least shift sum. The zero gauge is at most the shift sum at gauge (1, 0). A term count reaches another exactly when the other count is positive or both counts are zero. Task: compare term counts on this three-term example. Comparison class: term counts on this example. Cost: n plus the least shift sum on the example. Equality with Phi_1 stays OWE-37.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentythird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs)
+
+<a id="der-9325"></a>
+
+## DER-9325 · Map, record, rename, and swap on the twenty-fourth carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-fourth pin carrier, one swap moves a single mark, a record of two filled marks is the pair of counts, a rename keeps the filled count, and swapping term names 0 and 1 twice returns the marks and keeps the balance bit at the image. The term-name swap is a renaming example, not the pin's relation exchange. Task: compare a mark list with its swap and its rename. Comparison class: Boolean mark lists and the filled-count record. Cost: the filled count, which the rename preserves. Reading C-I3 stays on DER-9302. The filled-mark cost and told-iff stay on DER-148. Historical helper declarations are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs)
+
+<a id="der-9326"></a>
+
+## DER-9326 · Map, record, and rename on the twenty-fifth carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. On this table nothing is filled, and the pinned cost, 3 plus the minimum over integer gauges of the shifted absolute sum of all nine entries, is 5: the gauge (0, 0, 1) attains 5, gauge zero gives 7, and two gauge-invariant pair sums give the lower bound 5. The value 6 is 3 plus the absolute record triple, a statistic of the record. A term count reaches another exactly when the other count is positive or both are zero. Task: the fewest changes to this table's result with nothing filled. Comparison class: every integer gauge on the three terms, and those six values of n. Cost: 3 plus the shifted absolute sum over all nine entries, and the cone rank on those n. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs)
+
+<a id="der-9327"></a>
+
+## DER-9327 · Base seed: two answers at cost zero, and one loop at cost one
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: separate the two given anchors from each other and from a single loop. Comparison class: the three orbits givenA, givenB, and looped on one term. Cost measure: explored rounds. The two anchors cost 0 and are not one orbit. The loop costs 1, equal to its round count. The full orbit census of the pin is not this three-orbit table. Lean module WitnessedDifference.H3AccountBase at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the base seed (DER-9303; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountBase.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_base.json)
+
+<a id="der-9328"></a>
+
+## DER-9328 · Eighteenth seed: a different writing is a different result
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: separate the written forms of what is given, and separate the next-index letter from an unbounded supply of letters. Comparison class: written states with the same two terms, and injections of those two name-places into Nat. Cost measure: distinctness of writings. The three written states below are three results. The exploration's new letter is the next index. For every bound N there is an injection whose second letter lies past N, so the letter-supply reading is not that exploration. The order-free census of 137 and 69 writings is not this theorem. Lean module WitnessedDifference.H3AccountEighteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the eighteenth seed (DER-9319; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountEighteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eighteenth.json)
+
+<a id="der-9329"></a>
+
+## DER-9329 · Eleventh seed: a writing can collide on one relation only
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: decide whether one writing of two terms determines each relation. Comparison class: writings of the two terms, against identification, which drops a term. Cost measure: the labeled size, which is the underlying size. The writing is not an extra assertion. A writing that sends both terms to one image collides on r when 0 r 1 is asserted and determines s when s asserts nothing. Lean module WitnessedDifference.H3AccountEleventh at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the eleventh seed (DER-9313; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountEleventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eleventh.json)
+
+<a id="der-9330"></a>
+
+## DER-9330 · Fifteenth seed: reaching leaves the result unadmitted
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Cost measure: the number of those acts. Recording admission is not one of them. Admission is one field of the result, so it does not name r or s. Lean module WitnessedDifference.H3AccountFifteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fifteenth seed (DER-9317; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountFifteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fifteenth.json)
+
+<a id="der-9331"></a>
+
+## DER-9331 · Fourteenth seed: a removal leftover is not the size
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: reach the one-term state whose leftover records the removal of the loop (0, 0). Comparison class: fourteenth tagged changes on a term count and a loop count. Adding a term or a loop tags the result as an addition. Removing a loop tags the removal. Cost measure: the number of changes. The addition-tagged one-term state is reached in 1 change, and its size is 1. The removal-tagged one-term state is reached in 3, and every such sequence has length at least 3. The two tags are different results. The removal cost is not the size. Lean module WitnessedDifference.H3AccountFourteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fourteenth seed (DER-9316; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountFourteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourteenth.json)
+
+<a id="der-9332"></a>
+
+## DER-9332 · Fourth seed: two-term closed form and the bra-once image
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: count the ordered two-term writings of round r, and the free writings after bra-once. Comparison class: indices i <= r, sent to (1 + i, r - i), and their canonical unordered pairs. Cost measure: the number of writings. Ordered count is r + 1. The two free counts sum to r + 2. Bra-once pairs both sit at least at 1. The sum of ordered counts through round 100 is 5151. Lean module WitnessedDifference.H3AccountFourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fourth seed (DER-9306; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountFourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourth.json)
+
+<a id="der-9333"></a>
+
+## DER-9333 · Nineteenth seed: one chosen assertion does not erase a term
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: reach a one-term state from a state of at least two terms. Comparison class: add a term, add an assertion, remove an assertion, and rewrite one chosen assertion. None of them lowers the number of terms. Cost measure: the number of changes. No length attains the one-term state. On three terms and the assertion 0 r 2, writing 1 for 0 in that pair yields 1 r 2 and still three terms. Lean module WitnessedDifference.H3AccountNineteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the nineteenth seed (DER-9320; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountNineteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_nineteenth.json)
+
+<a id="der-9334"></a>
+
+## DER-9334 · Ninth seed: two-term counts past the shipped total bound
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: evaluate the two-term closed form at totals 7 and 8, past that bound. Comparison class: two-term orbits of total t, with the swap-fixed term present. Cost measure: (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. At total 8 the fixed term changes the count: 3217 without it, 3235 with it. Lean module WitnessedDifference.H3AccountNinth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountNinth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_ninth.json)
+
+<a id="der-9335"></a>
+
+## DER-9335 · Second seed: one rename moves the arb edge, and the second rename returns it
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: the converse direction on a single directed edge. One swap does not fix the edge. The same swap, applied again, returns it. Comparison class: the names 0 and 1, and the arb edge (0, 1). Cost measure: the number of renames. One rename is not a return. Two renames are. The bound-3 pair search is not this one-edge converse. Lean module WitnessedDifference.H3AccountSecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the second seed (DER-9304; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountSecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_second.json)
+
+<a id="der-9336"></a>
+
+## DER-9336 · Seventh seed: fewest changes from nothing is the size
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: reach a counted state of n terms and m assertions from the empty state. Comparison class: the four seventh changes (add a term, add an assertion, remove an assertion, identify two terms). Cost measure: the number of changes. On a state that is empty or already has a term, the minimum is n + m. This carrier is the seventh. It does not call the ninth's part_fewest_changes. Lean module WitnessedDifference.H3AccountSeventh at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventh seed (DER-9309; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountSeventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_seventh.json)
+
+<a id="der-9337"></a>
+
+## DER-9337 · Sixteenth seed: the totals map on the one-term fragment
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: send a one-term record to its r count, s count, and recorded pairs, and show that identification keeps those three and loses one term. Comparison class: the four one-term states whose potential is at most 2. Cost measure: recorded pairs, and the one term identification drops. This fragment has 4 results and 4 * 4 = 16 pairs. The search of 27889 pairs stays the Rust census carrying_census. Lean module WitnessedDifference.H3AccountSixteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixteenth seed (DER-9318; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountSixteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_sixteenth.json)
+
+<a id="der-9338"></a>
+
+## DER-9338 · Third seed: up to the writing
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: a later writing reaches an earlier one only when the earlier marks sit inside it. Comparison class: lists of marks. A step appends on the left. Cost measure: the number of appended marks. One appended mark has length one more than the writing. Lean module WitnessedDifference.H3AccountThird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the third seed (DER-9305; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountThird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_third.json)
+
+<a id="der-9339"></a>
+
+## DER-9339 · Thirteenth seed: under C-C2 the result is the coarser writing
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: tell 0 r 1 from 0 s 1 after forgetting which relation was written. Comparison class: finer two-relation writings of the same pairs, quotiented by the sum of multiplicities. Cost measure: term count plus the coarser multiplicity. That cost agrees on the two writings. The two finer results differ, their coarser writings agree, and a collision on one pair does not force a collision on another pair. Lean module WitnessedDifference.H3AccountThirteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the thirteenth seed (DER-9315; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountThirteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_thirteenth.json)
+
+<a id="der-9340"></a>
+
+## DER-9340 · Twelfth seed: under C-M2 a record is part of the result
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: return from a recorded one-term result to the same terms with an empty record. Comparison class: the four twelfth changes. Identification sets the record; the other three keep it. Cost measure: the number of changes. No length attains the return. The record is not an assertion, so the counted size stays the number of terms. The r record and the s record may differ. Lean module WitnessedDifference.H3AccountTwelfth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twelfth seed (DER-9314; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwelfth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twelfth.json)
+
+<a id="der-9341"></a>
+
+## DER-9341 · Twentieth seed: additions and the round diverge
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: compare the number of terms and assertions added, against the number of changes, for the state reached by deleting arb and for the one-term state reached after that. Comparison class: removal of (0, 1) and then identification of the two terms, starting from arb. Cost measure: the round, which counts changes. addedCount is a different measure. Deleting arb takes 1 change and adds -1. The one-term state takes 2 changes and adds -2. Fewer additions, and more changes. The order-invariance census is not this theorem. Lean module WitnessedDifference.H3AccountTwentieth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentieth seed (DER-9321; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwentieth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentieth.json)
+
+<a id="der-9342"></a>
+
+## DER-9342 · Twenty-fifth seed: the deciding around-sums number C(n - 1, 2)
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: decide whether an antisymmetric excess on n terms is an exact gradient, using around-sums of triples that contain the basepoint 0. Comparison class: triples (0, a, b) with 0 < a < b < n, one for each pair among the other n - 1 terms. Cost measure: the number of those triples. It equals C(n - 1, 2). A gradient has every around-sum equal to zero. The spike on the edge (a, b) has around-sum 1 on (0, a, b) and 0 on every other basepoint triple, so deleting that triple leaves the spike looking like a gradient. The full family is the least deciding set of this shape: its cost is the binomial count. Lean module WitnessedDifference.H3AccountTwentyfifth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfifth seed (DER-9326; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwentyfifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfifth.json)
+
+<a id="der-9343"></a>
+
+## DER-9343 · Twenty-first seed: an obstructed identification is refused
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: perform the identification of a with b in what is given (arb). Comparison class: addition of a term, removal of arb, and identification, the last only when the result is legal. Cost measure: the number of performed changes. The identification is not performed, so it has no cost. Adding a term and removing arb are performed, so refusal does not stop the other changes. The refusing closure against the base exploration is not this theorem. Lean module WitnessedDifference.H3AccountTwentyfirst at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfirst seed (DER-9322; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwentyfirst.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfirst.json)
+
+<a id="der-9344"></a>
+
+## DER-9344 · Twenty-fourth seed: reading C-I3, blind records, and the two-term series
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: keep a bystander under identification, clear a filled merge, and show two states can share a record while their excess differs. The two-term series is the L1 recurrence, not the reading-note list. Comparison class: three terms with a bystander at 2, and two-term norms through 5. Cost measure: whether identification still sees a filled mark, and the orbit count (ways(4, t) + ways(2, t / 2) when t is even) / 2. Lean module WitnessedDifference.H3AccountTwentyfourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfourth seed (DER-9325; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwentyfourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfourth.json)
+
+<a id="der-9345"></a>
+
+## DER-9345 · Base and second seeds: census, cost, answers, carrying maps
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Live modules cited and not edited: IdentificationObstruction (DER-87), ObstructionReadings, AdditiveReachContainment, CarryingMapObstruction (DER-147). Each theorem carries one layer in its docstring. A lower bound states its task, comparison class, and cost measure in the comment immediately above the theorem. The orbit census, the explored-round cost check, the answer totals, and the bound-3 pair search are performed witnessing in code/rust/checks/checks_g10/src/h3_close_base_second.rs, called from code/rust/checks/checks_g10/tests/h3_seed_base_second.rs. Lean module WitnessedDifference.H3SeedBaseSecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the base seed (DER-9303; row partial), the second seed (DER-9304; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedBaseSecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_base_second.json)
+
+<a id="der-9346"></a>
+
+## DER-9346 · Ninth and tenth seeds: orbit counts past the census bound, and tagged cost C-L2
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Ninth task: count two-relation renaming orbits at every total, including 7 and 8, with no n <= 3, total <= 6, or r <= 8 cap. Ninth comparison class: lex-least representatives of eight multiplicities under the swap of the two terms, and one-term states, which have a trivial renaming group. Ninth cost measure: this count is not a minimum. It is (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. Integer division is not linear: (C(15, 7) + C(7, 3)) / 2 = 3235 and C(15, 7) / 2 = 3217. The count at total 7 is 1716 and at total 8 is 3235. The twenty-fourth L1 4-tuple reversal is a different count (18 at total 2); this count at total 2 is 20. Tenth task: reach the one-term state tagged clearable from empty tagged nothing-left. Tenth comparison class: sequences of PairExcessCost.Step whose outgoing tag is Leftover.holds of that step (reading C-L2). The incoming tag is not an input. Lean module WitnessedDifference.H3SeedNinthTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial), the tenth seed (DER-9312; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedNinthTenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_ninth_tenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs)
+
+<a id="der-9347"></a>
+
+## DER-9347 · Seventeenth through twenty-first: refutation, letter supply, named round, listing, refusal
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Omega carrier: WitnessedDifference.ObstructionReadings (DER-95) and WitnessedDifference.Owe41Counterexample (DER-503). Lists, not the pin's index mask. Reach17 is the base exploration on this carrier. Each public theorem carries one layer, named in its docstring. Lean module WitnessedDifference.H3SeedSeventeenFamily at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventeenth seed (DER-503; row full), the eighteenth seed (DER-9319; row full), the nineteenth seed (DER-9320; row full), the twentieth seed (DER-9321; row full), the twentyfirst seed (DER-9322; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSeventeenFamily.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeen_family.json)
+
+<a id="der-9348"></a>
+
+## DER-9348 · Seventeenth seed: OWE-41 as worded stays refuted
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: for every loop-free well-formed target g with g.a = 0 and g.b in {0, 1}, reach g from givenA in n changes with n + 3 = costA g. Comparison class: those targets, under Reach17. Cost measure: the number of changes n. The claimed equality fails at clearedRev: costA is 4, so the only candidate length is 1, and no such run exists (owe41_counterexample). Layer: structural obstruction. Lean module WitnessedDifference.H3SeedSeventeenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventeenth seed (DER-503; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSeventeenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeenth.json)
+
+<a id="der-9349"></a>
+
+## DER-9349 · Seventh and eighth seeds, on counted carriers
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Seventh sources: lean4/Seventh/State.lean, lean4/Seventh/Step.lean, lean4/Seventh/Cost.lean, lean4/Seventh/Reach.lean, lean4/Seventh/Compare.lean, lean4/Seventh/Rename.lean. Eighth sources: lean4/Eighth/State.lean, lean4/Eighth/Step.lean, lean4/Eighth/Cost.lean, lean4/Eighth/Reach.lean, lean4/Eighth/Compare.lean, lean4/Eighth/Rename.lean. The eighth cost, which reads the name bit and the r-atom counts, is not this seventh. Seventh task: reach n terms and m assertions from the empty state. Seventh comparison class: add a term, add an assertion, remove an assertion, identify two terms. Seventh cost measure: the number of changes. On an empty state, or a state that already has a term, the minimum is n + m. Eighth task: factor the named cost through the r-part, and block a zero name from reaching a positive name. Lean module WitnessedDifference.H3SeedSeventhEighth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventh seed (DER-9309; row partial), the eighth seed (DER-9310; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSeventhEighth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventh_eighth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_seventh_eighth.rs)
+
+<a id="der-9350"></a>
+
+## DER-9350 · Sixteenth seed: aggregate totals of a feedback record, and a one-term carrying fragment
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Layer of every theorem in this file: operational specification. None is a formal distinction, a structural obstruction, or a performed witnessing. The performed check of the full carrying-criterion search is the Rust census carrying_census, not a theorem here. OWE-26, as worded, is sufficiency of the carrying criterion for every well-formed FeedbackRecordCost.RSt pair. The agreement on the one-term fragment is not that statement. The finite check carrying_census(3, 5, 2), with results 167 and ordered pairs 27889, is that bound's computed check, not the general statement. No theorem here says the general sufficiency holds. OWE-35, as worded, is a map from every leftover-record state to aggregate totals, compatible with every change step and with the potential. That wording is broader than a 4-state map. The four one-term states are only the carrying fragment. Lean module WitnessedDifference.H3SeedSixteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixteenth seed (DER-9318; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSixteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixteenth.json)
+
+<a id="der-9351"></a>
+
+## DER-9351 · Sixth seed: nothing forbidden, loops allowed, fifth cost fails on a merged loop
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Terms are written 0 ... n - 1. A new term is the next index. Identification is the ordered map of the pin (u < v, the survivor written u). An assertion list records multiplicity by repetition; cost reads the length and the counts, not the list order. Rewriting-sameness is not quotiented here. Each derived claim carries one layer, named in its docstring. The count and length equations are calculation steps. Lean module WitnessedDifference.H3SeedSixth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixth seed (DER-9308; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSixth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixth.json)
+
+<a id="der-9352"></a>
+
+## DER-9352 · Tenth seed: reading C-L2 on the one-term state
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+The pin route to the clearable tag is add a term, add a second term, then identify the two empty terms. An addition leaves nothing. Identifying two terms with nothing asserted leaves clearable. The nothing-left tag and the clearable tag of the same one-term state are different results. The comparison class is these tagged changes on at most two terms and at most one cross assertion. The 2-term 4-round census (42 against 36) is not this theorem. Lean module WitnessedDifference.H3SeedTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the tenth seed (DER-9312; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedTenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_tenth.json)
+
+<a id="der-9353"></a>
+
+## DER-9353 · Third and fourth seeds: up to writing, and the two-term closed form
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Carrier: WitnessedDifference.AdditiveReachContainment (DER-149), imported and not edited. A writing is a Bij with a supplied inverse, in place of Equiv.Perm. Size counts below the bound N. Step commutation, the every-writing cost, and result_iff_A / result_iff_B ask Preserves N. reach_iff_some_writing quantifies over every Bij, as the pin's two-line argument does. Task: reach a legal well-formed state from a bound-preserving writing of givenA or givenB, and count two-term rounds, binomial words, the bra-once image, and the free unordered pairs of the two multiplicities. Comparison class: chains of Step N from rename pi givenA or rename pi givenB for Preserves N pi, and the counted states twoA / twoB of round r. Cost measure: the number of steps, the size difference n + 3 or n + 4, and the number of states, words, and unordered pairs. Lean module WitnessedDifference.H3SeedThirdFourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the third seed (DER-9305; row partial), the fourth seed (DER-9306; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedThirdFourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_third_fourth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_third_fourth.rs)
+
+<a id="der-9354"></a>
+
+## DER-9354 · Twenty-second seed: merge, undo, record, and the seventh read-back
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Task: a state whose plain part is not a seventh state, and a partner pair that leaves the plain part. Comparison class: atom lists on which a partner pair cancels, including the spread of width c before one identification, and states whose atoms lie strictly below n. Cost measure: phi = n + plain length. On that class, a missing seventh read-back costs at least 2. The grid-sum identity is not this gap. Lean module WitnessedDifference.H3SeedTwentysecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentysecond seed (DER-9323; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedTwentysecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentysecond.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_twentysecond.rs)
+
+<a id="der-9355"></a>
+
+## DER-9355 · Twenty-third seed: ordered-window cost and the map-back readings
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Task: compare the ordered-window shift sum on the forward triangle with the cycle holonomy, and record the map-back costs of the two-term images. Comparison class: the triangle claims (1, -1, 0), the images arb-twice, bra, raised, and once, and the gauge g(0) = 0, g(1) = 1 on the raised pair. Cost measure: n + the least ordered shift sum. Equality with Phi_1 is not stated. Lean module WitnessedDifference.H3SeedTwentythird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentythird seed (DER-9324; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedTwentythird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentythird.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_twentythird.rs)
+
+<a id="der-9356"></a>
+
+## DER-9356 · Fifth seed: the cost returns on the path that clears arb
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+isStep5 and cost5 are the fifth rules already fixed in H3SeedSixth: no added loop, and no identification of a related pair. Destroyed givens are 2 once the names are one term (m0 = 1 at the beginning without bra). Lean module WitnessedDifference.H3SeedFifth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fifth seed (DER-9307; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedFifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fifth.json)
+
+<a id="owe-5000"></a>
+
+## OWE-5000 · Unrestated helpers of the base seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the base seed are not restated one by one. Basic.lean and Cost.lean stay open on DER-9303. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5001"></a>
+
+## OWE-5001 · Unrestated helpers of the second seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the second seed are not restated one by one. The only-if direction of the carrying map is not a theorem of DER-9304. Second/Cost.lean and Second/Rename.lean stay open on DER-9304. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5002"></a>
+
+## OWE-5002 · Unrestated helpers of the third seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the third seed are not restated one by one. Answers, Contain, and Step stay open beyond the witnessed headlines on DER-9305. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5003"></a>
+
+## OWE-5003 · Unrestated helpers of the fourth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the fourth seed are not restated one by one. D17, D18 on a general counted state, and the Answers, State, and Step declarations stay open on DER-9306. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5004"></a>
+
+## OWE-5004 · Unrestated helpers of the fifth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the fifth seed are not restated one by one. D3, D5, D6, D9, D10, and D14 stay open on DER-9307. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5005"></a>
+
+## OWE-5005 · Unrestated helpers of the sixth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the sixth seed are not restated one by one. D2 through D7, D9, and D10 stay open on DER-9308. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5006"></a>
+
+## OWE-5006 · Unrestated helpers of the seventh seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the seventh seed are not restated one by one. The pin's Step7 also removes and identifies; DER-9309 covers walks that only add. The lower bound over the pin's class (fewest_changes7_lower, shortest_are_additions), the removal and identification steps, and renaming for every permutation stay open. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5007"></a>
+
+## OWE-5007 · Unrestated helpers of the eighth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the eighth seed are not restated one by one. The named cost and reach stay open on DER-9310. The two-name statement for every well-formed state stays OWE-42. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5008"></a>
+
+## OWE-5008 · Unrestated helpers of the ninth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the ninth seed are not restated one by one. Fewest changes for every well-formed state and every writing, commutation of a general renaming with each change, the eighth-reach lower bound of 2 from the eighth given, and orbit counts for more than two terms past total 6 stay open. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5009"></a>
+
+## OWE-5009 · Unrestated helpers of the tenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the tenth seed are not restated one by one. The identification case of relation exchange in Tenth/Rename.lean, totality of the three-outcome classification as a function, the 2-term 4-round census, and the bare criterion for every state stay open. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5010"></a>
+
+## OWE-5010 · Unrestated helpers of the eleventh seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the eleventh seed are not restated one by one. The blocking sentences are on DER-9313. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5011"></a>
+
+## OWE-5011 · Unrestated helpers of the twelfth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the twelfth seed are not restated one by one. The blocking sentences are on DER-9314. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5012"></a>
+
+## OWE-5012 · Unrestated helpers of the thirteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the thirteenth seed are not restated one by one. The blocking sentences are on DER-9315. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5013"></a>
+
+## OWE-5013 · Unrestated helpers of the fourteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the fourteenth seed are not restated one by one. The blocking sentences are on DER-9316. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5014"></a>
+
+## OWE-5014 · Unrestated helpers of the fifteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the fifteenth seed are not restated one by one. The blocking sentences are on DER-9317. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5015"></a>
+
+## OWE-5015 · Unrestated helpers of the eighteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the eighteenth seed are not restated one by one. The blocking sentences are on DER-9319. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5016"></a>
+
+## OWE-5016 · Unrestated helpers of the nineteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the nineteenth seed are not restated one by one. The blocking sentences are on DER-9320. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5017"></a>
+
+## OWE-5017 · Unrestated helpers of the twentieth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the twentieth seed are not restated one by one. The blocking sentences are on DER-9321. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5018"></a>
+
+## OWE-5018 · Unrestated helpers of the twentyfirst seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the twentyfirst seed are not restated one by one. The blocking sentences are on DER-9322. This node adds no further blocking claim.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5019"></a>
+
+## OWE-5019 · Unrestated helpers of the twentysecond seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the twentysecond seed are not restated one by one. DER-9323 works on a chosen excess list, not on the pin's operations. merge_loses on ninth size, two_additions_return_iff for every atom, recorded as the pair (n, plain length), identify_takes for every even drop, and readBack_none_phi stay open. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5020"></a>
+
+## OWE-5020 · Unrestated helpers of the twentythird seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the twentythird seed are not restated one by one. Map.lean has no declaration-level home on DER-9324. Equality with Phi_1 stays OWE-37. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5021"></a>
+
+## OWE-5021 · Unrestated helpers of the twentyfourth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the twentyfourth seed are not restated one by one. The pin's FSt.swap exchanges relations r and s and keeps the filled terms; DER-9325 swaps term names 0 and 1, a renaming example. Relation exchange, its balance theorem at the same index, and the change, cost and reachability symmetries of Twentyfourth/Swap.lean stay open. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5022"></a>
+
+## OWE-5022 · Unrestated helpers of the twentyfifth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Historical helper declarations of the twentyfifth seed are not restated one by one. Equality with Phi_1 stays OWE-37, and the account keeps full_recovery_honest no. The zero-loop rank stays DER-9302. This node records that open remainder.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 <a id="der-9164"></a>
 
 ## DER-9164 · Rational form transport and the coordinate square criterion
@@ -10539,6 +11340,246 @@ In lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean (trial file 
 In lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean (post-merge review of the involution record; no imports). Boolean negation is an involution with no fixed point (not_not_bool, not_ne_bool); pointwise negation flip on Nat -> Bool is an involution (flip_invol) that exchanges the two constant sequences (flip_exchanges, const_ne) and has no fixed point (flip_fixed_point_free); so a non-identity involution exists on Nat -> Bool without any DecidableEq instance (involution_without_decidable_eq). This corrects the sentence of the earlier findings that the swap cannot be defined without decidable equality: decidable equality gives the transposition uniformly in the carrier, and is not needed for every carrier. That core Lean has no DecidableEq instance for Nat -> Bool is metatheory and is not stated.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/11_registered_modules/post_merge_review_checks/README.md) · [Lean](../lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean) · [Lean receipt](../dag/derivations/11_registered_modules/post_merge_review_checks/lean.json).
+
+<a id="der-9800"></a>
+
+## DER-9800 · Booked-phase branch kernel: booking a prefix of a Boolean phase presentation into 2^k AQ branches
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Kernel.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/BookedPhase.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound.) The exact signed phase sum amp of a Boolean phase presentation (affine support rows over F2, a Z4 multilinear phase, valued in Z[i]) splits over a booked prefix of k coordinates into 2^k restricted sums, infeasible branches kept as exact zeros (branch_decomposition). A single-pass syntactic certificate bookedAQ makes every branch affine-quadratic (bookedAQ_sound), so any evaluator exact on AQ presentations returns amp from exactly 2^k calls on presentations no larger than the input (kernel, kernel_wf), with CCZ, controlled-S, zero-support and cancellation fixtures. This is the standard branch-on-the-non-Clifford-variables decomposition of a sum over paths. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Kernel.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/kernel/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9801"></a>
+
+## DER-9801 · Exact evaluator for affine-quadratic phase sums with a polynomial step bound
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/AQEval.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/AQEval.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Kernel (DER-9800).) An elimination evaluator eval for affine-quadratic Z4 phase sums over affine support rows equals the exact amplitude aqAmp (eval_correct), runs within (n + 1) * (size + n + 1) elimination steps (steps_le), and with the conversion from presentations gives an evaluator exact on every AQ presentation, so the booked kernel holds unconditionally for it (booked_exact). Exact quadratic Gauss-sum evaluation over F2 is classical. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/AQEval.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/aq_eval/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9802"></a>
+
+## DER-9802 · Clifford circuits compile to affine-quadratic path sums (amplitude-level Gottesman-Knill)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Clifford.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Clifford.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AQEval (DER-9801).) Circuits of H, S and CX gates compile to path sums whose value is the brute-force run from the zero state (run_eq_psVal), and the evaluator returns every output amplitude exactly with no booked variable (clifford_amplitude). This is the amplitude form of the Gottesman-Knill theorem. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Clifford.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/clifford/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9803"></a>
+
+## DER-9803 · Coordinate booking on Clifford+CCZ phases is a cubic hitting set, with comparison fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Compare.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Compare.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AQEval (DER-9801).) On Clifford+CCZ phase presentations, coordinate booking of a prefix certifies AQ exactly when the prefix meets every cubic term (ccz_class_iff), a hitting set of the cubic monomials; fixtures show the stabilizer-type 2^k count is not tight, booking size and width are incomparable, and booking does not see support constraints. The hitting-set view of branching on non-Clifford variables is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Compare.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/compare/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9804"></a>
+
+## DER-9804 · Booking affine forms instead of coordinates
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/AffineBook.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/AffineBook.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Clifford (DER-9802).) Booking a list of affine forms over F2 (rows) in place of coordinates evaluates cubic-over-quadratic presentations exactly (bookedEvalCQ_correct), with hidden and shared CCZ fixtures. Booking by linear forms corresponds to the known linear-rank or strength measure. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/AffineBook.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/affine_book/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9805"></a>
+
+## DER-9805 · Clifford+CCZ circuits compile with one booked form per CCZ gate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/CCZCompiler.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/CCZCompiler.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AffineBook (DER-9804).) Clifford+CCZ circuits compile to path sums with cubic terms whose booked evaluation equals the brute-force run from the zero state (ccz_amplitude), and the booking has exactly one form per CCZ gate (ccz_book_count), so the cost is at most 2^#CCZ evaluator calls. Simulation cost exponential in the number of non-Clifford gates is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/CCZCompiler.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/ccz_compiler/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9806"></a>
+
+## DER-9806 · Support-aware reduction of booked cubic terms
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/SupportAware.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/SupportAware.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.CCZCompiler (DER-9805).) Rewriting booked cubic factors modulo the support rows with supplied hints preserves the amplitude (reduce_correct), and the controlled-equality fixture drops a booking that coordinate booking needs. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/SupportAware.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/support_aware/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9807"></a>
+
+## DER-9807 · Affine booking can be smaller than coordinate booking
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Round6.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Round6.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.SupportAware (DER-9806).) For the elementary symmetric cubic e3 on four variables, one affine booking suffices while coordinate booking needs two (e3_affine_k1, e3_coordinate_k2), with amp e3 = 8. The gap between linear-form and coordinate measures is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Round6.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/round6/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9808"></a>
+
+## DER-9808 · Third-difference lower bound for affine booking
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/LowerBound.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/LowerBound.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Round6 (DER-9807).) If a Z4 phase agrees with a booked cubic presentation, its third finite difference along directions fixed by the booking is divisible by 4 (lower_bound), and agreement with one AQ phase on the eight coset points suffices (local_aq_bound). These are slice-rank style criteria and are known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/LowerBound.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/lower_bound/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9809"></a>
+
+## DER-9809 · Two disjoint CCZ phases need two affine bookings
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/MinTwoCCZ.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/MinTwoCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.LowerBound (DER-9808).) The phase of two disjoint CCZ terms on six variables has a presentation with two booked forms and none with one or fewer (twoCCZ_min), by a finite witness table. Task: represent the phase mod 4 as a booked cubic presentation; comparison class: all booked cubic presentations; cost: the number of booked forms. It is not a minimum CCZ count over all circuits for the same operator. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/MinTwoCCZ.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/min_two_ccz/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9810"></a>
+
+## DER-9810 · Bookability is invariant under invertible affine changes of variables
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Invariance.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Invariance.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.MinTwoCCZ (DER-9809).) For an invertible affine substitution M with inverse M prime, a phase is bookable with k forms exactly when its pullback is (booking_invariant). Invariance of rank measures under change of basis is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Invariance.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/invariance/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9811"></a>
+
+## DER-9811 · Pointwise equivalence test for affine-quadratic presentations
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/Equiv.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Equiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Invariance (DER-9810).) An equivalence test built from one evaluated inner product decides whether two AQ presentations agree at every point (equivAQ_correct), with CZ and support fixtures. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Equiv.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/equiv/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9812"></a>
+
+## DER-9812 · Output-state equivalence of Clifford circuits from the zero state
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/CircEquiv.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/CircEquiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Equiv (DER-9811).) For Clifford circuits, equivCirc decides whether the two runs from the zero state agree at every output (equivCirc_correct), through an inner-product and distance identity over Z[i]. Stabilizer state comparison is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/CircEquiv.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/circ_equiv/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9813"></a>
+
+## DER-9813 · The Choi inner product of two Clifford circuits as one AQ evaluation
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/Choi.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Choi.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.CircEquiv (DER-9812).) The Choi-style inner product of two Clifford circuits, summed over all basis inputs, is one AQ evaluation (choiInner_correct). This is the stabilizer/Choi test, which is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Choi.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/choi/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9814"></a>
+
+## DER-9814 · Clifford map equivalence up to a nonzero scalar
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/ProjEquiv.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/ProjEquiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Choi (DER-9813).) The equality case of Cauchy-Schwarz over Z[i] (cs_equality) gives a decision procedure projEquiv for whether two Clifford circuits agree as maps up to a nonzero scalar (projEquiv_correct). Equivalence up to phase via the Choi state is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/ProjEquiv.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/proj_equiv/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9815"></a>
+
+## DER-9815 · Normalised Clifford map equivalence up to a global phase
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/Normalised.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Normalised.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.ProjEquiv (DER-9814).) Adding the norm condition on the two scalars to projEquiv decides exact Gaussian-integer proportionality with matching normalisation (projEquivU_correct), read as equality of the normalised maps up to a global phase under the usual complex-scalar interpretation, with HH = I, (SH)^3 = I up to phase and S different from I (hh_id_U, sh3_id_U, s_vs_id_U). Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Normalised.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/normalised/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9816"></a>
+
+## DER-9816 · Clifford+CCZ map equivalence up to a phase
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/ChoiCCZ.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/ChoiCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Normalised (DER-9815).) The Choi construction extends to Clifford+CCZ circuits as one booked cubic evaluation (choiSumCCZ, choiEvalCCZ), giving decision procedures for map equivalence up to a scalar and, normalised, up to a global phase under the complex-scalar interpretation (projEquivCCZ_correct, projEquivCCZU_correct). Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/ChoiCCZ.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/choi_ccz/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9817"></a>
+
+## DER-9817 · Scaled unitarity of unnormalised Clifford+CCZ runs and a one-evaluation equivalence test
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Unitarity.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Unitarity.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.ChoiCCZ (DER-9816).) Each unnormalised Hadamard doubles the squared norm, so a run scales it by 2^#H (run_norm) and the Choi matrix has norm 2^q * 2^#H (choi_norm); with this, one evaluation decides proportionality with matching normalisation (equivOne_correct). The procedures assume well-formed circuits; DER-9818 adds the checked wrappers. Unitarity of the gate set is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Unitarity.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/unitarity/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9818"></a>
+
+## DER-9818 · Checked equivalence procedures that refuse malformed circuits
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/Checked.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Checked.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Unitarity (DER-9817).) Wrappers checkedProjEquivU, checkedProjEquivCCZU and checkedEquivOne validate both circuits (gates in range, CX and CCZ on distinct wires) before deciding, and return a typed verdict: invalid exactly when a circuit is malformed, equivalent exactly when both are well formed and the specification of the underlying procedure holds, inequivalent exactly when both are well formed and it fails (checkedProjEquivU_invalid, checkedProjEquivU_equivalent, checkedProjEquivU_inequivalent and the CCZ and one-evaluation counterparts), with the malformed CCZ 0 0 0 fixture refused (malformed_ccz_invalid). New in this registration, after the external review of PR #257; it is an input check, not new mathematics. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Checked.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/checked/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9820"></a>
+
+## DER-9820 · The half swap and the quarter turn generate the single-qubit Clifford group (24 classes, 6 pointing rays)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/CliffordFromBookedPhases.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). Over the Gaussian integers at scale 2, the half swap V of DER-262 and the quarter turn P = diag(1, i) satisfy P V P = zeta8 H with no square root of 2 (pvp_eq_zeta8_hadamard). The classes they generate from I up to the units number exactly 24 (clifford_card), closed under both generators with a recorded word for each, unitary, and pairwise not proportional over Q(i); 96 = 24 x 4 without the quotient. The 24 permute the six pointing rays (1,0), (0,1), (1,+-1), (1,+-i) faithfully, and the orbit of (1,0) is all six. Replacing P by the half turn Z, or V by the swap, leaves 8 classes. This is the textbook single-qubit Clifford group, recovered from two booked half steps; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/CliffordFromBookedPhases.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/clifford_from_booked_phases/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
+<a id="der-9821"></a>
+
+## DER-9821 · Conjugation by the cheap gates is a symplectic F2 map plus signs (24 = 4 x 6; all 720 of Sp(4, F2))
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/SymplecticPresentation.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). Each of the 24 classes of DER-9820 conjugates X and Z to signed Paulis; the induced F2 map is one of the 6 symplectic 2x2 matrices, each hit by exactly 4 classes, the classes of I, X, Y, Z act trivially, and the map with signs is faithful (24 = 4 x 6). For two registers the dense 4x4 matrices of V and P on each register and the controlled sign conjugate the Pauli generators to the stated F2 columns; exactly 720 of the 65536 F2 4x4 matrices reproduce the form on every basis pair i &lt; j, and the form is alternating and symmetric on the 16 vectors, so these 720 are exactly the symplectic matrices (the count cuts a branch at the first failing pair), and the five images generate all 720 (36 without the controlled sign). Known results (the Clifford group mod Paulis is Sp(2n, F2)); no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/SymplecticPresentation.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/symplectic_presentation/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
+<a id="der-9822"></a>
+
+## DER-9822 · Stabilizer states have weights 0 or 1/2^k, with k read from the stabilizer table (one and two registers)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/WeightsFromTable.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). The states reached from the zero state by V, P and the controlled sign number 6 (one register) and 60 (two registers), closed under the generators with exact halving and pairwise not proportional; for two registers the 60 are written out and certified (each is reached from the zero state by a recorded gate word, and the list is closed), so the list is the orbit. Every such state has squared amplitudes 0 or N/s with support size s in {1, 2} or {1, 2, 4}; each two-register state is fixed up to sign by exactly 4 Pauli strings, and its support size equals the number of distinct x parts among them. This is the weight form of the Gottesman-Knill theorem for one and two registers; the all-register amplitude form is DER-9802 (clifford_amplitude). A Rust check extends the weight statement to three and four registers (1080 and 36720 states, affine supports). Known results; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/WeightsFromTable.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/weights_from_table/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
+<a id="der-9823"></a>
+
+## DER-9823 · The eighth turn T leaves the cheap set: T X T^H is no Pauli up to phase and H T has infinite order
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/EighthTurnBoundary.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). Over Z[zeta8] (the Z8 carrier of DER-262) the eighth turn T = diag(1, zeta8) squares to the quarter turn P, T X T^H is not proportional to I, X, Y or Z (while P X P^H = Y), and with M = sqrt2 H T = [[1, z], [1, -z]] no power M^(n+1) has a zero lower-left entry, so no power of H T is scalar (ht_never_scalar), for every n. The proof writes the lower-left entry as t^n g_n with t = 1 - z and g_n odd under the ring map z -> 1, using 2z = t^2 r and the injectivity of multiplication by t; by contrast (sqrt2 H P)^3 is scalar. Known results (T is outside the Clifford group; H T has infinite order); no novelty is claimed. The complexity reading past the boundary is conditional and only cited. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/EighthTurnBoundary.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/eighth_turn_boundary/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
+<a id="der-9824"></a>
+
+## DER-9824 · Qutrit stabilizer states have Wigner tables that glue; states past them carry negative mass
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/QutritWigner.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). Over the Eisenstein integers (DER-347) the Fourier step and the phase step diag(1, 1, w) generate exactly 12 states from |0> up to Q(w) scalars. With the phase-point operators A(a, b)|j> = w^(b (j - a)) |2a - j>, every Wigner numerator is a real Eisenstein integer, and each of the 12 tables is nonnegative, sums to 1 and is uniform on 3 of the 9 points. The state (0, 1, -1) has W(0, 0) = -1/3; the sign step diag(1, 1, -1), which is not cheap (R X R^H is proportional to no X^a Z^b), sends |+> to a table with two entries -1/9; total negative masses 1/3 and 2/9. Fixtures of Gross's theorem for odd N, not the theorem; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/QutritWigner.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
 
 <a id="owe-3000"></a>
 

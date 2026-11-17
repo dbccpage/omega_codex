@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeThird.lean",
+  "source_sha256": "ebc1344cacf87d1b497c55cdbdda6fffed46755e16b861da3b09c59b14e8ad2c",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 22,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "up_to_writing": [],
+    "missing_mark_blocks": [
+      "propext"
+    ],
+    "step_length": [],
+    "reach_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_eq_of_zero": [],
+    "length_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contain_of_reach": [],
+    "reach_append": [],
+    "up_to_writing_reach": [],
+    "later_only_when_inside": [],
+    "reach_antisymm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_return": [
+      "propext",
+      "Quot.sound"
+    ],
+    "append_length_zero_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "suffix_antisymm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contain_marks": [],
+    "answers_obstructed_mask": [
+      "propext"
+    ],
+    "step_two_kinds": [],
+    "permMarks_length": [],
+    "perm_g0": [],
+    "fewest_changes_add_term": [],
+    "destroyed_zero_on_result": [],
+    "split_mono_add_term": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

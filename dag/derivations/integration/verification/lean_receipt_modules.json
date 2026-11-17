@@ -4488,6 +4488,222 @@
       "receipt": "dag/derivations/06_wdp/interval_candidate_search/lean.json"
     },
     {
+      "module": "WitnessedDifference.H3SeedEleventhThirteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3SeedEleventhThirteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_eleventh_thirteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
+      "standalone": true,
+      "namespace": "H3SeedFourteenFifteenNineteen.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fourteen_fifteen_nineteen.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTwentyfourthFifth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3SeedTwentyfourthFifth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeBase",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeBase.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSecond",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeSecond.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeThird",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeThird.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFourth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeFourth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFifth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeFifth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSixth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeSixth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSeventh",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeSeventh.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEighth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeEighth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeNinth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeNinth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_ninth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_tenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEleventh",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeEleventh.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eleventh.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwelfth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwelfth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twelfth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeThirteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeThirteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_thirteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFourteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeFourteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFifteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeFifteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSixteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeSixteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEighteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeEighteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeNineteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeNineteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_nineteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentieth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentieth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentieth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfirst",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentyfirst.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentysecond",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentysecond.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentythird",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentythird.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfourth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentyfourth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfifth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentyfifth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json"
+    },
+    {
       "module": "WitnessedDifference.RationalFormTransport",
       "namespace": "WitnessedDifference.RationalFormTransport.",
       "allowed_axioms": ["propext", "Quot.sound"],
@@ -4507,6 +4723,465 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": ["WitnessedDifference.NoisyTriangleMarginals"],
       "receipt": "dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json"
+    },
+    {
+      "module": "BookedPhase.Kernel",
+      "namespace": "BookedPhase.Kernel.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/kernel/lean.json"
+    },
+    {
+      "module": "BookedPhase.AQEval",
+      "namespace": "BookedPhase.AQEval.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Kernel"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/aq_eval/lean.json"
+    },
+    {
+      "module": "BookedPhase.Clifford",
+      "namespace": "BookedPhase.Clifford.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.AQEval"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/clifford/lean.json"
+    },
+    {
+      "module": "BookedPhase.Compare",
+      "namespace": "BookedPhase.Compare.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.AQEval"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/compare/lean.json"
+    },
+    {
+      "module": "BookedPhase.AffineBook",
+      "namespace": "BookedPhase.AffineBook.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Clifford"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/affine_book/lean.json"
+    },
+    {
+      "module": "BookedPhase.CCZCompiler",
+      "namespace": "BookedPhase.CCZCompiler.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.AffineBook"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/ccz_compiler/lean.json"
+    },
+    {
+      "module": "BookedPhase.SupportAware",
+      "namespace": "BookedPhase.SupportAware.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.CCZCompiler"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/support_aware/lean.json"
+    },
+    {
+      "module": "BookedPhase.Round6",
+      "namespace": "BookedPhase.Round6.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.SupportAware"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/round6/lean.json"
+    },
+    {
+      "module": "BookedPhase.LowerBound",
+      "namespace": "BookedPhase.LowerBound.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Round6"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/lower_bound/lean.json"
+    },
+    {
+      "module": "BookedPhase.MinTwoCCZ",
+      "namespace": "BookedPhase.MinTwoCCZ.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.LowerBound"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/min_two_ccz/lean.json"
+    },
+    {
+      "module": "BookedPhase.Invariance",
+      "namespace": "BookedPhase.Invariance.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.MinTwoCCZ"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/invariance/lean.json"
+    },
+    {
+      "module": "BookedPhase.Equiv",
+      "namespace": "BookedPhase.Equiv.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Invariance"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/equiv/lean.json"
+    },
+    {
+      "module": "BookedPhase.CircEquiv",
+      "namespace": "BookedPhase.CircEquiv.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Equiv"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/circ_equiv/lean.json"
+    },
+    {
+      "module": "BookedPhase.Choi",
+      "namespace": "BookedPhase.Choi.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.CircEquiv"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/choi/lean.json"
+    },
+    {
+      "module": "BookedPhase.ProjEquiv",
+      "namespace": "BookedPhase.ProjEquiv.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Choi"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/proj_equiv/lean.json"
+    },
+    {
+      "module": "BookedPhase.Normalised",
+      "namespace": "BookedPhase.Normalised.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.ProjEquiv"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/normalised/lean.json"
+    },
+    {
+      "module": "BookedPhase.ChoiCCZ",
+      "namespace": "BookedPhase.ChoiCCZ.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Normalised"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/choi_ccz/lean.json"
+    },
+    {
+      "module": "BookedPhase.Unitarity",
+      "namespace": "BookedPhase.Unitarity.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.ChoiCCZ"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/unitarity/lean.json"
+    },
+    {
+      "module": "BookedPhase.Checked",
+      "namespace": "BookedPhase.Checked.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Unitarity"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/checked/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountBase",
+      "namespace": "WitnessedDifference.H3AccountBase.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_base.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountEighteenth",
+      "namespace": "WitnessedDifference.H3AccountEighteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eighteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountEleventh",
+      "namespace": "WitnessedDifference.H3AccountEleventh.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eleventh.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountFifteenth",
+      "namespace": "WitnessedDifference.H3AccountFifteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fifteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountFourteenth",
+      "namespace": "WitnessedDifference.H3AccountFourteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountFourth",
+      "namespace": "WitnessedDifference.H3AccountFourth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountNineteenth",
+      "namespace": "WitnessedDifference.H3AccountNineteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_nineteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountNinth",
+      "namespace": "WitnessedDifference.H3AccountNinth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_ninth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountSecond",
+      "namespace": "WitnessedDifference.H3AccountSecond.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_second.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountSeventh",
+      "namespace": "WitnessedDifference.H3AccountSeventh.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_seventh.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountSixteenth",
+      "namespace": "WitnessedDifference.H3AccountSixteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_sixteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountThird",
+      "namespace": "WitnessedDifference.H3AccountThird.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_third.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountThirteenth",
+      "namespace": "WitnessedDifference.H3AccountThirteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_thirteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwelfth",
+      "namespace": "WitnessedDifference.H3AccountTwelfth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twelfth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwentieth",
+      "namespace": "WitnessedDifference.H3AccountTwentieth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentieth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwentyfifth",
+      "namespace": "WitnessedDifference.H3AccountTwentyfifth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfifth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwentyfirst",
+      "namespace": "WitnessedDifference.H3AccountTwentyfirst.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfirst.json"
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwentyfourth",
+      "namespace": "WitnessedDifference.H3AccountTwentyfourth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfourth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedBaseSecond",
+      "namespace": "WitnessedDifference.H3SeedBaseSecond.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.AdditiveReachContainment", "WitnessedDifference.IdentificationObstruction", "WitnessedDifference.ObstructionReadings"],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_base_second.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedFifth",
+      "namespace": "WitnessedDifference.H3SeedFifth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.H3SeedSixth"],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fifth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedNinthTenth",
+      "namespace": "WitnessedDifference.H3SeedNinthTenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.IdentificationUndo"],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_ninth_tenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSeventeenFamily",
+      "namespace": "WitnessedDifference.H3SeedSeventeenFamily.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.Owe41Counterexample"],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeen_family.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSeventeenth",
+      "namespace": "WitnessedDifference.H3SeedSeventeenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.Owe41Counterexample"],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSeventhEighth",
+      "namespace": "WitnessedDifference.H3SeedSeventhEighth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventh_eighth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSixteenth",
+      "namespace": "WitnessedDifference.H3SeedSixteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FeedbackRecordCost", "WitnessedDifference.FeedbackRecordReach", "WitnessedDifference.AdmissionCount"],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSixth",
+      "namespace": "WitnessedDifference.H3SeedSixth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTenth",
+      "namespace": "WitnessedDifference.H3SeedTenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_tenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedThirdFourth",
+      "namespace": "WitnessedDifference.H3SeedThirdFourth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.AdditiveReachContainment"],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_third_fourth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTwentysecond",
+      "namespace": "WitnessedDifference.H3SeedTwentysecond.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentysecond.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTwentythird",
+      "namespace": "WitnessedDifference.H3SeedTwentythird.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentythird.json"
+    },
+    {
+      "module": "CheapPhases.CliffordFromBookedPhases",
+      "namespace": "CheapPhases.M1.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.DropOneImports"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/clifford_from_booked_phases/lean.json"
+    },
+    {
+      "module": "CheapPhases.SymplecticPresentation",
+      "namespace": "CheapPhases.M2.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "CheapPhases.CliffordFromBookedPhases"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/symplectic_presentation/lean.json"
+    },
+    {
+      "module": "CheapPhases.WeightsFromTable",
+      "namespace": "CheapPhases.M3.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "CheapPhases.SymplecticPresentation"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/weights_from_table/lean.json"
+    },
+    {
+      "module": "CheapPhases.EighthTurnBoundary",
+      "namespace": "CheapPhases.M4.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.DropOneImports"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/eighth_turn_boundary/lean.json"
+    },
+    {
+      "module": "CheapPhases.QutritWigner",
+      "namespace": "CheapPhases.M5.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.QuadraticPathSum"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json"
+    },
+    {
+      "module": "CognitiveWarfare.Paper000Relational",
+      "standalone": true,
+      "namespace": "Paper000Relational.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/paper000_relational_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Paper001Contextual",
+      "standalone": true,
+      "namespace": "Paper001Contextual.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/paper001_contextual_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Paper002Institutions",
+      "standalone": true,
+      "namespace": "Paper002Institutions.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/paper002_institutions_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Paper003Bell",
+      "standalone": true,
+      "namespace": "Paper003Bell.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/paper003_bell_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Papers004to008",
+      "standalone": true,
+      "namespace": "Papers004to008.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/papers004to008_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Papers009to014",
+      "standalone": true,
+      "namespace": "Papers009to014.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/papers009to014_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.ResearchDossiers",
+      "standalone": true,
+      "namespace": "ResearchDossiers.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/research_dossiers_verification.json"
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "verified": true,
+  "source": "lean4/CheapPhases/WeightsFromTable.lean",
+  "source_sha256": "afa6ee8419ed4f038e500652471540db3a07ca240a45f5ffab7c4d878c735ce3",
+  "direct_imports": {
+    "lean4/CheapPhases/SymplecticPresentation.lean": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5"
+  },
+  "import_closure": {
+    "lean4/CheapPhases/CliffordFromBookedPhases.lean": "9975bd36e3817faed160523a66fe90325ca58bf0c3eb49dff63d02fa6fb3fce3",
+    "lean4/CheapPhases/SymplecticPresentation.lean": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5",
+    "lean4/WitnessedDifference/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "lean4/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+    "lean4/WitnessedDifference/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+    "lean4/WitnessedDifference/DropOneImports.lean": "fdfde8948855484b8229376f98bca704d95f4428fa20f0b831bdb9b85a3e0476"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "two_reached": [
+      "propext"
+    ],
+    "one_states_card": [
+      "propext"
+    ],
+    "two_states_card": [],
+    "one_exact_closed": [
+      "propext"
+    ],
+    "two_exact_closed": [
+      "propext"
+    ],
+    "one_distinct": [
+      "propext"
+    ],
+    "two_distinct": [
+      "propext"
+    ],
+    "one_weights": [
+      "propext"
+    ],
+    "two_weights": [],
+    "two_stabilizer_four": [
+      "propext"
+    ],
+    "two_support_from_table": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeEleventh.lean",
+  "source_sha256": "f1a63c06871ced4e04e82a09781689a1d153995f59497238c1f9236954dc4c40",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "collision_r_not_s": [],
+    "swaps_keep_the_size": [],
+    "swap_rel_moves_the_assertion": [],
+    "swap_names_moves_the_assertion": [],
+    "canonical_left": [],
+    "canonical_right": [],
+    "writings_differ": [],
+    "quotient_two_writings": [],
+    "collision_is_coarser": [],
+    "canonical_apart_not_collision": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

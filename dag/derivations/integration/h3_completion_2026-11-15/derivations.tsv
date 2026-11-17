@@ -1,29 +1,29 @@
 derivation	kind	files	archive_match	pin_delta	recovery	omega_nodes	blocks_archive	gap
-base	seed	57	55	2	partial	DER-87	yes	Loop criterion only. The orbit census, the cost equality against explored rounds, and the answer tables have no witness. Basic.lean and Cost.lean are partial.
-second	seed	69	66	3	partial	DER-147	yes	Only-if carrying map and split monotonicity. The converse, the pair search, Second/Cost.lean, and Second/Rename.lean have no live home.
-third	seed	67	65	2	partial	DER-149	yes	Containment, unique length, and no return. Answers.lean, Contain.lean, and Step.lean have no live home. The up-to-writing clause is uncarried.
-fourth	seed	111	109	2	partial	DER-149	yes	Counted containment. Answers.lean, Rename.lean, State.lean, and Step.lean have no live home. The two-term closed form and the bra-once bijection are uncarried.
-fifth	seed	111	109	2	absent		yes	No live module and no Rust check.
-sixth	seed	110	108	2	absent		yes	No live module and no Rust check.
-seventh	seed	59	57	2	absent		yes	No live module. part_fewest_changes sits on the ninth carrier.
-eighth	seed	110	108	2	partial	DER-99; OWE-42	yes	Additivity shape only. The named cost and reach are OWE-42. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home.
-ninth	seed	59	56	3	partial	DER-99	yes	Fewest changes equals size. Compare.lean and Rename.lean have no live home. Counts past the bound in two_relation_counts.rs are unwitnessed.
-tenth	seed	47	45	2	partial	DER-146; DER-172	yes	One-step bare criterion. The tagged-cost reading C-L2 is unstated. Rename.lean has no live home.
-eleventh	seed	47	45	2	absent		yes	No live module. TFQ-0593 Descent.lean does not name this seed.
-twelfth	seed	47	45	2	partial	DER-146	yes	Two undo fixtures. C-M2 is unstated. Rename.lean and State.lean have no live home.
-thirteenth	seed	47	45	2	absent		yes	No live module. C-C2 is unstated.
-fourteenth	seed	47	45	2	absent		yes	No live module. Compare.lean is cited by the ledger only.
-fifteenth	seed	47	45	2	absent		yes	No live module. AdmissionCount is the sixteenth aggregate, not this admission bit.
-sixteenth	seed	57	55	2	partial	DER-144; DER-145; OWE-26; OWE-35	yes	Potential minimum and reach facts. The carrying-criterion search of 27889 pairs is OWE-26.
-seventeenth	seed	30	28	2	partial	DER-95; DER-165; OWE-41; DER-503	yes	M1/M2, refuse and perform, and the lower bounds. Answers.lean and Rename.lean are the only fully carried Lean files in the pin. Attainment for every target is OWE-41. DER-503 refutes that owed statement as worded.
-eighteenth	seed	21	19	2	partial	DER-95	yes	Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems.
-nineteenth	seed	21	19	2	absent		yes	No live module for the one-pair rewrite.
-twentieth	seed	20	18	2	partial	DER-95	yes	addedCount and additions_diverge. The order-invariance census is not carried.
-twentyfirst	seed	20	18	2	partial	DER-95	yes	refusal_does_not_enter on Reach17. Refusal.lean has no live home. The refusing closure against the base exploration is unwitnessed.
-twentysecond	seed	69	65	4	partial	DER-88	yes	Cost is n plus the sum of absolute excess. Merge.lean, Undo.lean, Record.lean, and Seventh.lean have no live home.
-twentythird	seed	63	59	4	partial	DER-97; OWE-37	yes	Cost is n plus the least shift sum. Map.lean has no live home. Equality with Phi_1 is not stated.
-twentyfourth	seed	67	63	4	partial	DER-148	yes	Filled-mark cost and told-iff. Map.lean, Record.lean, Rename.lean, and Swap.lean have no live home. Reading C-I3 is not carried.
-twentyfifth	seed	74	70	4	partial	DER-98; DER-148	yes	Blindness and cone deciding sets on integer tables, and the triple cost. Map.lean, Record.lean, and Rename.lean have no live home. The rank C(n-1, 2) is not a theorem.
+base	seed	57	55	2	partial	DER-87; OWE-5000; DER-9303	yes	Basic.lean and Cost.lean stay open on DER-9303. OWE-5000 records that open remainder.
+second	seed	69	66	3	partial	DER-147; OWE-5001; DER-9304	yes	The only-if direction of the carrying map is not a theorem of DER-9304. Second/Cost.lean and Second/Rename.lean stay open. OWE-5001 records that open remainder.
+third	seed	67	65	2	partial	DER-149; OWE-5002; DER-9305	yes	Answers, Contain, and Step stay open beyond the witnessed headlines on DER-9305. OWE-5002 records that open remainder.
+fourth	seed	111	109	2	partial	DER-149; OWE-5003; DER-9306	yes	D17, D18 on a general counted state, and the Answers, State, and Step declarations stay open on DER-9306. OWE-5003 records that open remainder.
+fifth	seed	111	109	2	partial	OWE-5004; DER-9307	yes	D3, D5, D6, D9, D10, and D14 stay open on DER-9307. OWE-5004 records that open remainder.
+sixth	seed	110	108	2	partial	OWE-5005; DER-9308	yes	D2 through D7, D9, and D10 stay open on DER-9308. OWE-5005 records that open remainder.
+seventh	seed	59	57	2	partial	OWE-5006; DER-9309	yes	The pin's Step7 also removes and identifies; DER-9309 covers walks that only add. The lower bound over the pin's class (fewest_changes7_lower, shortest_are_additions), the removal and identification steps, and renaming for every permutation stay open. OWE-5006 records that open remainder.
+eighth	seed	110	108	2	partial	DER-99; OWE-42; OWE-5007; DER-9310	yes	The named cost and reach stay open on DER-9310. The two-name statement for every well-formed state stays OWE-42. OWE-5007 records that open remainder.
+ninth	seed	59	56	3	partial	DER-99; OWE-5008; DER-9311	yes	Fewest changes for every well-formed state and every writing, commutation of a general renaming with each change, the eighth-reach lower bound of 2 from the eighth given, and orbit counts for more than two terms past total 6 stay open. OWE-5008 records that open remainder.
+tenth	seed	47	45	2	partial	DER-146; DER-172; OWE-5009; DER-9312	yes	The identification case of relation exchange in Tenth/Rename.lean, totality of the three-outcome classification as a function, the 2-term 4-round census, and the bare criterion for every state stay open. OWE-5009 records that open remainder.
+eleventh	seed	47	45	2	full	DER-9300; OWE-5010; DER-9313	yes	Historical helper declarations of the eleventh seed are not restated one by one. The blocking sentences are on DER-9313. This node adds no further blocking claim.
+twelfth	seed	47	45	2	full	DER-146; DER-9300; OWE-5011; DER-9314	yes	Historical helper declarations of the twelfth seed are not restated one by one. The blocking sentences are on DER-9314. This node adds no further blocking claim.
+thirteenth	seed	47	45	2	full	DER-9300; OWE-5012; DER-9315	yes	Historical helper declarations of the thirteenth seed are not restated one by one. The blocking sentences are on DER-9315. This node adds no further blocking claim.
+fourteenth	seed	47	45	2	full	DER-9301; OWE-5013; DER-9316	yes	Historical helper declarations of the fourteenth seed are not restated one by one. The blocking sentences are on DER-9316. This node adds no further blocking claim.
+fifteenth	seed	47	45	2	full	DER-9301; OWE-5014; DER-9317	yes	Historical helper declarations of the fifteenth seed are not restated one by one. The blocking sentences are on DER-9317. This node adds no further blocking claim.
+sixteenth	seed	57	55	2	partial	DER-144; DER-145; OWE-26; OWE-35; DER-9318	yes	The 27889-pair clause stays open with OWE-26. The carrying criterion for every well-formed state stays OWE-26.
+seventeenth	seed	30	28	2	full	DER-95; DER-165; DER-503	yes	Attainment for every listed target is the false statement OWE-41. DER-503 records the refutation owe41_as_worded_false. The registered theorem is Owe41Counterexample.owe41_as_worded_false. The false attainment statement is not a theorem. Answers.lean and Rename.lean stay the carried pin files.
+eighteenth	seed	21	19	2	full	DER-95; OWE-5015; DER-9319	yes	Historical helper declarations of the eighteenth seed are not restated one by one. The blocking sentences are on DER-9319. This node adds no further blocking claim.
+nineteenth	seed	21	19	2	full	DER-9301; OWE-5016; DER-9320	yes	Historical helper declarations of the nineteenth seed are not restated one by one. The blocking sentences are on DER-9320. This node adds no further blocking claim.
+twentieth	seed	20	18	2	full	DER-95; OWE-5017; DER-9321	yes	Historical helper declarations of the twentieth seed are not restated one by one. The blocking sentences are on DER-9321. This node adds no further blocking claim.
+twentyfirst	seed	20	18	2	full	DER-95; OWE-5018; DER-9322	yes	Historical helper declarations of the twentyfirst seed are not restated one by one. The blocking sentences are on DER-9322. This node adds no further blocking claim.
+twentysecond	seed	69	65	4	partial	DER-88; OWE-5019; DER-9323	yes	DER-9323 works on a chosen excess list, not on the pin's operations. merge_loses on ninth size, two_additions_return_iff for every atom, recorded as the pair (n, plain length), identify_takes for every even drop, and readBack_none_phi stay open. OWE-5019 records that open remainder.
+twentythird	seed	63	59	4	partial	DER-97; OWE-37; OWE-5020; DER-9324	yes	Map.lean has no declaration-level home on DER-9324. Equality with Phi_1 stays OWE-37. OWE-5020 records that open remainder.
+twentyfourth	seed	67	63	4	partial	DER-148; DER-9302; OWE-5021; DER-9325	yes	The pin's FSt.swap exchanges relations r and s and keeps the filled terms; DER-9325 swaps term names 0 and 1, a renaming example. Relation exchange, its balance theorem at the same index, and the change, cost and reachability symmetries of Twentyfourth/Swap.lean stay open. OWE-5021 records that open remainder.
+twentyfifth	seed	74	70	4	partial	DER-98; DER-148; DER-9302; OWE-5022; DER-9326	yes	Equality with Phi_1 stays OWE-37, and the account keeps full_recovery_honest no. OWE-5022 records that open remainder.
 next_ten	fenced	13	10	3	fenced		no	Toolkit around the ten packages. The pin fences meta. Bytes are held. Not an inherited derivation.
 next_ten/01-remove-bare-term	fenced	20	19	1	fenced		no	No live module. The pin fence says a claim here is not an inherited theorem. Bytes are held.
 next_ten/02-relation-cross-guard	fenced	21	11	10	partial	DER-96	no	Partial reconstruction on another carrier. The pin fence keeps it from being required as an inherited derivation. Bytes are held, including the pin-delta prose.

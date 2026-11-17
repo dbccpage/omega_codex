@@ -1,0 +1,39 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedFifth.lean",
+  "source_sha256": "be82950d91499846d7eb35f206ee68c1594dab24bceab29f96aa2c7c1a7d4a63",
+  "direct_imports": {
+    "lean4/WitnessedDifference/H3SeedSixth.lean": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/H3SeedSixth.lean": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "Reach5.zero_eq": [],
+    "remove_arb": [],
+    "perform_remove": [],
+    "identify_bare": [],
+    "perform_identify": [],
+    "reach_cleared": [],
+    "identify_given_blocked": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_in_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cleared_minimum": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
