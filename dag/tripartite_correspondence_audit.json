@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3220 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 616 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2596 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3222 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 616 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2598 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 616 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2515 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 616 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 259 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2516 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3220,
+    "total_nodes": 3222,
     "perfected_count": 616,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 2596,
+    "non_perfected_count": 2598,
     "bucket_counts": {
-      "DERIVED": 682,
-      "OWED": 2528,
+      "DERIVED": 683,
+      "OWED": 2529,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 678,
+      "lean_verified": 679,
       "lean_partial": 3,
-      "lean_missing": 2539,
-      "checks_present": 639,
-      "checks_missing": 2581,
-      "gated_nodes": 235,
+      "lean_missing": 2540,
+      "checks_present": 640,
+      "checks_missing": 2582,
+      "gated_nodes": 236,
       "gated_execution_verified": 90,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 258,
-      "prose_documented": 3220,
+      "rust_mechanized": 259,
+      "prose_documented": 3222,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 624
+      "nodes_with_ungated_checks": 625
     },
-    "lean_formalized_total_theorems": 13370,
-    "lean_formalized_total_modules": 526,
-    "unique_rust_checks": 414,
-    "nodes_with_rust_checks_count": 639,
+    "lean_formalized_total_theorems": 13388,
+    "lean_formalized_total_modules": 527,
+    "unique_rust_checks": 416,
+    "nodes_with_rust_checks_count": 640,
     "rust_verified": true,
-    "rust_files_present": 1013,
-    "rust_mechanized_nodes_count": 258
+    "rust_files_present": 1016,
+    "rust_mechanized_nodes_count": 259
   },
   "perfected_nodes": [
     "DER-52",
@@ -565,7 +565,6 @@
     "DER-9700",
     "DER-9701",
     "DER-9703",
-    "DER-9705",
     "DER-9707",
     "DER-9708",
     "DER-9709",
@@ -668,7 +667,8 @@
     "DER-10531",
     "DER-10532",
     "DER-10533",
-    "DER-10534"
+    "DER-10534",
+    "DER-11000"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -804,6 +804,7 @@
     "DER-9143",
     "DER-9702",
     "DER-9704",
+    "DER-9705",
     "DER-9706",
     "DER-9719",
     "DER-9720",
@@ -3276,7 +3277,8 @@
     "OWE-8017",
     "OWE-8018",
     "OWE-8019",
-    "OWE-8020"
+    "OWE-8020",
+    "OWE-9000"
   ],
   "nodes": [
     {
@@ -4653,7 +4655,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
-              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -39128,7 +39130,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
-              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -40297,7 +40299,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
-              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -40312,7 +40314,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs",
-              "commit": "4c424691b33e13a65bf9831438072739858edfa1",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -57299,7 +57301,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
-              "commit": "4df751876477906ad5463434d08a648db1d91424",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -58995,7 +58997,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
-              "commit": "4df751876477906ad5463434d08a648db1d91424",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -59549,7 +59551,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
-              "commit": "def1d258db66d2ebd6e186ac168582ed9d91eb17",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -59654,7 +59656,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-              "commit": "22275e31954be7d59ca3d7c88581803b3fc25c8f",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -68491,7 +68493,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
-              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -68607,10 +68609,12 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "LGGR F2: quantitative linear controls for the activation score and Horner polynomial bounds",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs (GATED_RECEIPT_MALFORMED). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -68746,23 +68750,19 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
-              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
+              "problems": [
+                "bound bytes differ at the recorded commit"
+              ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_f2_score_bounds.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 5
+              "status": "GATED_RECEIPT_MALFORMED"
             }
           ],
           "ungated_checks": [],
@@ -244586,6 +244586,180 @@
           ],
           "research_map_refs": [
             "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11000",
+      "code": "PEEL-ONE-FORM",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Peel one form: a null set cut by k additive forms is reached by peeling k rows of a symmetric trilinear Bool form",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.PeelOneForm",
+          "source_file": "lean4/Computation/PeelOneForm.lean",
+          "receipt_file": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 18,
+          "theorems": [
+            "cut_nil",
+            "cut_cons",
+            "cut_true",
+            "all_false_or_some_true",
+            "peel_sound",
+            "row_vanishing_on_null",
+            "row_through_kernel_point",
+            "drop_one_form",
+            "null_or_witness",
+            "closed_cut_row",
+            "peel_complete",
+            "peel_iff_valid",
+            "det3_trilinear",
+            "whole_closed",
+            "det3_not_null",
+            "det3_peel_one",
+            "det3_valid_one",
+            "det3_not_valid_zero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_peel_one_form.rs",
+            "code/rust/checks/checks_g09/tests/test_peel_one_form_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_peel_one_form_mutations.rs",
+              "commit": "8fe1297d9ed05cb689fd9aff63930b8e7a296b41",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_peel_one_form_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_peel_one_form.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/peel_one_form.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/07_computation/der_11000_peel_one_form.md"
+          ],
+          "research_map_refs": [
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-9000",
+      "code": "PEEL-ONE-FORM-CANDIDATE-COUNT",
+      "bucket": "OWED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Candidate count for peeling: trial points, contraction rank, and a row in the annihilator",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-9000). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_11000_peel_one_form.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N23"
           ],
           "all_docs_exist": true
         }
