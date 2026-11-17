@@ -45,10 +45,10 @@ Each node in the derivation DAG is evaluated under three criteria:
 
 1. **Tri-Partite Completeness**: Does the node have an associated constructive Lean 4 formalization, an executable Rust mechanization, and dedicated mathematical prose documentation?
 2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Are the Rust checks present, and does every environment-gated check (which an ungated run skips with exit code 0) have a current execution receipt with zero skipped, failed or errored tests?
-3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`requires_admission` edge from an `OWED` bridge node)?
+3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`supplies_terms` edge from an `OWED` bridge node)?
 
 - **`PERFECTED` ({n_perfected} nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
-- **`CONDITIONALLY_PERFECTED` ({n_cond} nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
+- **`CONDITIONALLY_PERFECTED` ({n_cond} nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `supplies_terms` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
 - **`NON_PERFECTED` ({n_non} nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 {@BLOCK1}

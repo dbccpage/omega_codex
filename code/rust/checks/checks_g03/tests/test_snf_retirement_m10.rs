@@ -228,8 +228,8 @@ fn require_node() {
     assert_eq!(n.g("title").as_str(), Some("Finite cochain checker refuses nonzero circulation"));
     assert_eq!(n.g("statement").as_str(), Some(STATEMENT));
     assert_eq!(strings(n.g("research_map_refs")), vec!["INTAKE-2026-11-16".to_string()]);
-    assert_eq!(strings(n.g("unpriced_inputs_or_admissions")), vec!["S0_lean_core_host".to_string()]);
-    assert!(n.g("defines_admissions").items().is_empty());
+    assert_eq!(strings(n.g("holds_on")), vec!["S0_lean_core_host".to_string()]);
+    assert!(n.g("defines_terms").items().is_empty());
     let art = n.g("artifacts");
     assert!(art.g("lean_file").is_null());
     assert!(art.g("lean_module").is_null());
@@ -261,7 +261,7 @@ fn require_node() {
         vec![
             ("DER-10002 -> DER-10050".to_string(), "derives".to_string()),
             ("DER-10050 -> DER-10052".to_string(), "derives".to_string()),
-            ("OWE-01 -> DER-10050".to_string(), "requires_admission".to_string()),
+            ("OWE-01 -> DER-10050".to_string(), "supplies_terms".to_string()),
         ],
         "DER-10050 links"
     );

@@ -50,7 +50,7 @@ fn append_builds_one_chain_and_is_not_repeated() {
     }
     let edges = list(&data, "edges");
     assert_eq!(edges.len(), 64 + 1 + 63);
-    assert!(edges[..64].iter().all(|e| s(e, "from") == "OWE-01" && s(e, "kind") == "requires_admission"));
+    assert!(edges[..64].iter().all(|e| s(e, "from") == "OWE-01" && s(e, "kind") == "supplies_terms"));
     assert!(edges[64..].iter().all(|e| s(e, "kind") == "derives"));
     assert_eq!((s(&edges[64], "from"), s(&edges[64], "to")), ("TFQ-0614", "TFQ-0615"));
     assert_eq!((s(&edges[127], "from"), s(&edges[127], "to")), ("TFQ-0677", "TFQ-0678"));

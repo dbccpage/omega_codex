@@ -1335,7 +1335,7 @@ fn simplex_min_vertices(k: i64) -> i64 {
 // ---- OWE-01 (S0-HOST-SUBSTRATE) ----
 
 /// Reads the DAG and every receipt named in its Lean inventory. Checks the OWE-01
-/// admission wiring, that every DERIVED node has a `requires_admission` edge from
+/// admission wiring, that every DERIVED node has a `supplies_terms` edge from
 /// OWE-01, and that every theorem's recorded axiom list is a subset of
 /// {propext, Quot.sound}. This reads recorded receipts; it does not run Lean.
 #[test]
@@ -1343,14 +1343,14 @@ fn test_host_substrate_receipt_axioms_and_dag_wiring() {
     let dag = read_json("dag/derivation_dag.json").expect("derivation DAG");
     let nodes = dag["nodes"].as_array().expect("nodes array");
     let owe01 = nodes.iter().find(|n| n["id"] == "OWE-01").expect("OWE-01 node");
-    assert_eq!(owe01["defines_admissions"], serde_json::json!(["S0_lean_core_host"]));
-    assert_eq!(dag["admissions_catalog"]["S0_lean_core_host"], "OWE-01");
+    assert_eq!(owe01["defines_terms"], serde_json::json!(["S0_lean_core_host"]));
+    assert_eq!(dag["terms_catalog"]["S0_lean_core_host"], "OWE-01");
 
     let adm_edges_from_owe01: BTreeSet<&str> = dag["edges"]
         .as_array()
         .expect("edges array")
         .iter()
-        .filter(|e| e["from"] == "OWE-01" && e["kind"] == "requires_admission")
+        .filter(|e| e["from"] == "OWE-01" && e["kind"] == "supplies_terms")
         .map(|e| e["to"].as_str().expect("edge target"))
         .collect();
     let derived_ids: BTreeSet<&str> = nodes
