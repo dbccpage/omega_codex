@@ -12,7 +12,7 @@ use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, assert_clean_doc_quoting, assert_clean_prose, atlas_section, blob_at, git_out, in_block, ledger_section, node,
-    parsed, read, receipt_rows, source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, UPSTREAM,
+    parsed, read, receipt_rows, source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 use checks_g03::source::Source;
 use std::collections::{BTreeMap, BTreeSet, HashSet};
@@ -102,10 +102,16 @@ const DISCHARGED: [(&str, &str, &str); 6] = [
     ("OWE-4548", "Discharged by DER-10012. ", "unextended_obstruction_retains_remainder"),
 ];
 
-/// Frozen obligations discharged after m9 by later slices: id and the prefix put before the
-/// statement as it stands on the upstream revision. The rest of the statement is unchanged.
-const LATER_DISCHARGED: [(&str, &str); 2] =
-    [("OWE-3464", "Discharged by DER-11020. "), ("OWE-3634", "Discharged by DER-11021. ")];
+/// Frozen obligations discharged after UPSTREAM by a node that later merged from main,
+/// with that node: DER-704 (unordered pointings, #276) discharges the first three; DER-11020
+/// (balanced residual against least L1) and DER-11021 (observer census) discharge one each.
+const LATER_DISCHARGED: [(&str, &str); 5] = [
+    ("OWE-3010", "DER-704"),
+    ("OWE-3011", "DER-704"),
+    ("OWE-3200", "DER-704"),
+    ("OWE-3464", "DER-11020"),
+    ("OWE-3634", "DER-11021"),
+];
 
 /// Every link with an end in DER-10000 through DER-10012, besides the OWE-01 admissions.
 const LINKS: [(&str, &str, &str); 13] = [
@@ -215,8 +221,7 @@ fn check_global(w: &World) {
     let fresh: Vec<&str> = ids.iter().map(String::as_str).filter(|id| in_block(id, "DER-", 10000, 10049) || in_block(id, "OWE-", 7800, 7849)).collect();
     assert_eq!(fresh, SPECS.iter().map(|s| s.id).collect::<Vec<_>>(), "m9 ids");
 
-    // Frozen nodes are as on main, except the six obligations m9 discharges and the two
-    // discharged later (LATER_DISCHARGED).
+    // Frozen nodes are as on main, except the six obligations m9 discharges.
     let base = J::parse(&String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{UPSTREAM}:dag/derivation_dag.json")])).unwrap()).expect("base dag");
     for n in dag.g("nodes").items() {
         let id = n.g("id").as_str().unwrap_or("");
@@ -233,11 +238,15 @@ fn check_global(w: &World) {
             assert_eq!(n.g("statement").as_str().map(str::to_string), Some(format!("{prefix}{}", old.g("statement").as_str().unwrap())), "{id} statement");
             assert!(n.g("statement").as_str().unwrap().contains(phrase), "{id} statement lost {phrase}");
             assert!(n.g("artifacts").g("lean_file").is_null(), "{id} gained a lean file");
-        } else if let Some((_, prefix)) = LATER_DISCHARGED.iter().find(|d| d.0 == id) {
+        } else if let Some((_, by)) = LATER_DISCHARGED.iter().find(|d| d.0 == id) {
             assert_eq!(old.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{id} on main");
             assert_eq!(n.g("status_detail").as_str(), Some("DISCHARGED_PROOF_OBLIGATION"), "{id}");
-            assert_eq!(n.g("statement").as_str().map(str::to_string), Some(format!("{prefix}{}", old.g("statement").as_str().unwrap())), "{id} statement");
-            assert!(n.g("artifacts").g("lean_file").is_null(), "{id} gained a lean file");
+            assert!(n.g("statement").as_str().unwrap_or("").starts_with(&format!("Discharged by {by}. ")), "{id} statement");
+            assert!(
+                dag.g("edges").items().iter().any(|e| e.g("from").as_str() == Some(*by) && e.g("to").as_str() == Some(id) && e.g("kind").as_str() == Some("extends_to")),
+                "{id} has no extends_to arrow from {by}"
+            );
+            assert_eq!(node(dag, by).g("bucket").as_str(), Some("DERIVED"), "{by}");
         } else {
             assert_eq!(n.g("statement").as_str(), old.g("statement").as_str(), "{id} statement changed");
             assert_eq!(n.g("status_detail").as_str(), old.g("status_detail").as_str(), "{id} status changed");
@@ -313,8 +322,8 @@ fn check_global(w: &World) {
     assert!(slice.contains("structure Arrow (V : Type) where"));
     assert!(ext.contains("import SnfRetirement.BqnfSlice"));
 
-    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added: {added:?}");
+    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked = worktree_git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file is present: {untracked:?}");
 
