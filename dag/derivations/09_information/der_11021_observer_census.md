@@ -1,6 +1,6 @@
 # DER-11021. Observer census on small carriers, and six observers on three-node graphs
 
-Discharges OWE-3634. Rust only; the statement for every carrier is DER-158.
+Discharges OWE-3634. A finite census in Lean and Rust; the statement for every carrier is DER-158.
 
 ## §1. What is checked
 
@@ -13,6 +13,21 @@ recorded outputs are in this repository:
 `code/rust/checks/checks_g07/tests/test_observer_census.rs` (5 tests) recomputes every number in
 both files with the kernel-join functions of `code/rust/src/presentation/observers/kernels.rs`,
 the Rust mirror of DER-158, and compares field by field. Every field agrees.
+
+`lean4/WitnessedDifference/ObserverCensus.lean` (core only, no imports, axioms within propext,
+9 theorems, each closed by `decide`) carries the census table of §2 and the equivalence on every
+listed pair:
+
+| Theorem | Content |
+| --- | --- |
+| `parts4_distinct_kernels` | the fifteen listed partitions of four points have fifteen different kernels |
+| `census2`, `census3`, `census4` | the five numbers of each row of the table in §2 |
+| `iff2`, `iff3`, `iff4` | on every listed pair, a non-constant common invariant is listed exactly when the join is not total |
+| `example_no_common`, `example_joint_injective` | the recorded example on three points, classes `{0,1}\|{2}` and `{0,2}\|{1}` |
+
+`code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs` holds seven statement
+mutations of the Lean module that fail to compile. The extra-readout counts and everything in §3
+are Rust only.
 
 ## §2. Census on carriers of size 2, 3 and 4
 

@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3348 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 657 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2683 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3350 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 658 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2684 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 657 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 274 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2593 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 658 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 276 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2591 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3348,
-    "perfected_count": 657,
+    "total_nodes": 3350,
+    "perfected_count": 658,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 2683,
+    "non_perfected_count": 2684,
     "bucket_counts": {
-      "DERIVED": 726,
+      "DERIVED": 728,
       "OWED": 2612,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 721,
+      "lean_verified": 722,
       "lean_partial": 3,
-      "lean_missing": 2624,
-      "checks_present": 754,
+      "lean_missing": 2625,
+      "checks_present": 756,
       "checks_missing": 2594,
-      "gated_nodes": 237,
-      "gated_execution_verified": 91,
+      "gated_nodes": 238,
+      "gated_execution_verified": 92,
       "gated_recorded_under_python": 143,
-      "rust_mechanized": 274,
-      "prose_documented": 3348,
+      "rust_mechanized": 276,
+      "prose_documented": 3350,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 739
+      "nodes_with_ungated_checks": 741
     },
-    "lean_formalized_total_theorems": 13744,
-    "lean_formalized_total_modules": 538,
-    "unique_rust_checks": 433,
-    "nodes_with_rust_checks_count": 754,
+    "lean_formalized_total_theorems": 13759,
+    "lean_formalized_total_modules": 539,
+    "unique_rust_checks": 436,
+    "nodes_with_rust_checks_count": 756,
     "rust_verified": true,
-    "rust_files_present": 1043,
-    "rust_mechanized_nodes_count": 274
+    "rust_files_present": 1047,
+    "rust_mechanized_nodes_count": 276
   },
   "perfected_nodes": [
     "DER-52",
@@ -709,7 +709,8 @@
     "DER-10561",
     "DER-10562",
     "DER-11000",
-    "DER-11010"
+    "DER-11010",
+    "DER-11020"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3404,7 +3405,8 @@
     "OWE-8029",
     "OWE-8030",
     "OWE-9000",
-    "OWE-9010"
+    "OWE-9010",
+    "DER-11021"
   ],
   "nodes": [
     {
@@ -103778,14 +103780,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3464). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-11020."
       ],
       "facets": {
         "lean_4": {
@@ -115168,14 +115168,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3634). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-158, DER-11021."
       ],
       "facets": {
         "lean_4": {
@@ -254158,6 +254156,186 @@
           ],
           "research_map_refs": [
             "N22"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11020",
+      "code": "HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Balanced residual against the least L1 residual: equal on the 3-cycle, 6|c| against 4|c| on two triangles sharing an edge",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.HarmonicResidualL1",
+          "source_file": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/lean_receipts/wdp_harmonic_residual_l1_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 15,
+          "theorems": [
+            "tri_harmonic_residual",
+            "tri_harmonic_balanced",
+            "tri_balanced_unique",
+            "tri_harmonic_cost",
+            "tri_lower_bound",
+            "tri_harmonic_is_l1_minimal",
+            "two_harmonic_residual",
+            "two_harmonic_balanced",
+            "two_balanced_unique",
+            "two_harmonic_cost",
+            "two_lower_bound",
+            "two_attained",
+            "two_harmonic_not_l1_minimal",
+            "two_no_balanced_minimiser",
+            "legacy_fixture_values"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_harmonic_residual_l1.rs",
+            "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs",
+              "commit": "0330bf86926de4961f85042a1418e601dd02066f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_harmonic_residual_l1_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_harmonic_residual_l1.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/harmonic_residual_l1.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/der_11020_harmonic_residual_l1.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "N27"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11021",
+      "code": "OBSERVER-CENSUS-SMALL-CARRIERS",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Observer census on carriers of size 2 to 4 and six supplied observers on three-node graphs, recomputed against the recorded outputs",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-11021); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_observer_census.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_observer_census.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/observers/kernels.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/06_wdp_presentation/der_11021_observer_census.md",
+            "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/obs_factor_output.json",
+            "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/architectures_output.json"
+          ],
+          "research_map_refs": [
+            "N14"
           ],
           "all_docs_exist": true
         }

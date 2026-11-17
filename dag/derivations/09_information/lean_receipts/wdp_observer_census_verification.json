@@ -1,0 +1,44 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ObserverCensus.lean",
+  "source_sha256": "2ee0e45a498ac042fda0a252fa6293e1be17d4b6e2ec3f706864c4675f648552",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "parts4_distinct_kernels": [
+      "propext"
+    ],
+    "census2": [
+      "propext"
+    ],
+    "census3": [
+      "propext"
+    ],
+    "census4": [
+      "propext"
+    ],
+    "iff2": [
+      "propext"
+    ],
+    "iff3": [
+      "propext"
+    ],
+    "iff4": [
+      "propext"
+    ],
+    "example_no_common": [
+      "propext"
+    ],
+    "example_joint_injective": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

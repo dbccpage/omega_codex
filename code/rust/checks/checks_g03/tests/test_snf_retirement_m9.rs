@@ -102,6 +102,11 @@ const DISCHARGED: [(&str, &str, &str); 6] = [
     ("OWE-4548", "Discharged by DER-10012. ", "unextended_obstruction_retains_remainder"),
 ];
 
+/// Frozen obligations discharged after m9 by later slices: id and the prefix put before the
+/// statement as it stands on the upstream revision. The rest of the statement is unchanged.
+const LATER_DISCHARGED: [(&str, &str); 2] =
+    [("OWE-3464", "Discharged by DER-11020. "), ("OWE-3634", "Discharged by DER-11021. ")];
+
 /// Every link with an end in DER-10000 through DER-10012, besides the OWE-01 admissions.
 const LINKS: [(&str, &str, &str); 13] = [
     ("DER-10000", "DER-10007", "derives"),
@@ -210,7 +215,8 @@ fn check_global(w: &World) {
     let fresh: Vec<&str> = ids.iter().map(String::as_str).filter(|id| in_block(id, "DER-", 10000, 10049) || in_block(id, "OWE-", 7800, 7849)).collect();
     assert_eq!(fresh, SPECS.iter().map(|s| s.id).collect::<Vec<_>>(), "m9 ids");
 
-    // Frozen nodes are as on main, except the six obligations m9 discharges.
+    // Frozen nodes are as on main, except the six obligations m9 discharges and the two
+    // discharged later (LATER_DISCHARGED).
     let base = J::parse(&String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{UPSTREAM}:dag/derivation_dag.json")])).unwrap()).expect("base dag");
     for n in dag.g("nodes").items() {
         let id = n.g("id").as_str().unwrap_or("");
@@ -226,6 +232,11 @@ fn check_global(w: &World) {
             assert_eq!(n.g("status_detail").as_str(), Some("DISCHARGED_PROOF_OBLIGATION"), "{id}");
             assert_eq!(n.g("statement").as_str().map(str::to_string), Some(format!("{prefix}{}", old.g("statement").as_str().unwrap())), "{id} statement");
             assert!(n.g("statement").as_str().unwrap().contains(phrase), "{id} statement lost {phrase}");
+            assert!(n.g("artifacts").g("lean_file").is_null(), "{id} gained a lean file");
+        } else if let Some((_, prefix)) = LATER_DISCHARGED.iter().find(|d| d.0 == id) {
+            assert_eq!(old.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{id} on main");
+            assert_eq!(n.g("status_detail").as_str(), Some("DISCHARGED_PROOF_OBLIGATION"), "{id}");
+            assert_eq!(n.g("statement").as_str().map(str::to_string), Some(format!("{prefix}{}", old.g("statement").as_str().unwrap())), "{id} statement");
             assert!(n.g("artifacts").g("lean_file").is_null(), "{id} gained a lean file");
         } else {
             assert_eq!(n.g("statement").as_str(), old.g("statement").as_str(), "{id} statement changed");

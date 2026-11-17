@@ -5733,8 +5733,18 @@
     {
       "module": "WitnessedDifference.HarmonicResidualL1",
       "source": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
-      "receipt": "dag/derivations/03_finite_obstruction/lean_receipts/wdp_harmonic_residual_l1_verification.json",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json",
       "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ObserverCensus",
+      "source": "lean4/WitnessedDifference/ObserverCensus.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json",
+      "theorems_checked": 9,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -63347,7 +63357,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists …",
-      "statement": "Discharged by DER-158 and DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -116133,7 +116143,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
         "lean_module": "WitnessedDifference.HarmonicResidualL1",
-        "receipt_json": "dag/derivations/03_finite_obstruction/lean_receipts/wdp_harmonic_residual_l1_verification.json",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json",
         "lean_theorems": [
           "tri_harmonic_residual",
           "tri_harmonic_balanced",
@@ -116156,7 +116166,7 @@
           "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/der_11020_harmonic_residual_l1.md"
+          "dag/derivations/09_information/der_11020_harmonic_residual_l1.md"
         ],
         "rust_correspondence": "The Rust module stores a graph as an edge list and mirrors the residual, the balance condition and the cost. The test compares, for every scale from -3 to 3, the least cost found by search over a box of potentials with the Lean values, the cost of the balanced residual with the Lean values, and the set of balanced residuals in the box with the single residual named in Lean.",
         "rust_modules": [
@@ -116168,30 +116178,42 @@
       "id": "DER-11021",
       "code": "OBSERVER-CENSUS-SMALL-CARRIERS",
       "bucket": "DERIVED",
-      "status_detail": "RUST_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Observer census on carriers of size 2 to 4 and six supplied observers on three-node graphs, recomputed against the recorded outputs",
       "research_map_refs": [
         "N14"
       ],
-      "statement": "Rust only; the statement for every carrier is DER-158 (nonconstant_common_iff_join_not_total) and this node is a finite census and a comparison with two recorded legacy outputs. code/rust/checks/checks_g07/tests/test_observer_census.rs recomputes, with the kernel-join functions of code/rust/src/presentation/observers/kernels.rs, every field of obs_factor_output.json and architectures_output.json under dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/ (legacy scripts obs_factor.py and architectures.py of CW at eb1089653539, Python, not carried), and every field agrees. Census: for every ordered pair of set partitions of a carrier of size 2, 3 or 4, kernel inclusion agrees with the existence of a map between the images, and a non-constant common invariant, searched over every partition, exists exactly when the join of the two kernels is not total. Counts for sizes 2, 3, 4: partitions 2, 5, 15; pairs with both members non-constant 1, 16, 196; of those with only constant common invariants 0, 6, 90; with neither member determining the other 0, 6, 120; of those with the pair read together injective 0, 6, 84. Least number of extra two-valued readouts that, read with the first member, determine the second: on size 3, zero for 7 pairs and one for 9; on size 4, zero for 45, one for 135 and two for 16 (task, determine the second observer; comparison class, every family of two-valued readouts on the carrier; cost measure, the number of readouts; values found by search, no lower bound beyond these sizes). Supplied observers on the 8 graphs on three labelled nodes: edge count (4 blocks) and the unlabelled graph (4 blocks) have the same kernel and each determines the coarse class (2 blocks) and the edge parity (2 blocks); the labelled-edge readout (2 blocks) is determined by none of the other four, determines none of them and shares only constant invariants with each; the coarse class and the parity share only constant invariants; all 20 ordered pairs match the recorded kernel order and join class counts. The supplied change observer, the number of edges on which two different graphs differ, takes 3 values on the 56 changes, determines the parity of the change in edge count and does not determine its sign. The observers are supplied tables; no reading of any other system is made, and the legacy word for them is not carried as a claim.",
+      "statement": "In lean4/WitnessedDifference/ObserverCensus.lean (new core-only finite census; axioms within propext and Quot.sound; no imports; every theorem is closed by decide; layer formal distinction on listed finite tables, no reading of any other system) and in code/rust/checks/checks_g07/tests/test_observer_census.rs. The statement for every carrier is DER-158 (nonconstant_common_iff_join_not_total); this node is a census on carriers of size 2, 3 and 4 and a comparison with two recorded legacy outputs, obs_factor_output.json and architectures_output.json under dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/ (legacy scripts obs_factor.py and architectures.py of CW at eb1089653539, Python, not carried). Lean, over the set partitions of the carrier listed as restricted growth strings: the fifteen listed partitions of four points have fifteen different kernels (parts4_distinct_kernels); for sizes 2, 3, 4 the numbers (partitions; ordered pairs with both members non-constant; of those with a total join; with neither member determining the other; of the last with the pair read together injective) are (2, 1, 0, 0, 0), (5, 16, 6, 6, 6) and (15, 196, 90, 120, 84) (census2, census3, census4); on every listed pair a non-constant common invariant is listed exactly when the join is not total (iff2, iff3, iff4); the recorded example on three points, classes {0,1}|{2} and {0,2}|{1}, has a total join, no non-constant common invariant, and is injective when read together (example_no_common, example_joint_injective). Rust recomputes every field of both recorded outputs with the kernel-join functions of code/rust/src/presentation/observers/kernels.rs and every field agrees; beyond the Lean numbers this covers kernel inclusion against the existence of a map between images, and the least number of extra two-valued readouts that, read with the first member, determine the second: on size 3, zero for 7 pairs and one for 9; on size 4, zero for 45, one for 135 and two for 16 (task, determine the second observer; comparison class, every family of two-valued readouts on the carrier; cost measure, the number of readouts; values found by search in Rust only, no lower bound beyond these sizes). Rust only, supplied observers on the 8 graphs on three labelled nodes: edge count (4 blocks) and the unlabelled graph (4 blocks) have the same kernel and each determines the coarse class (2 blocks) and the edge parity (2 blocks); the labelled-edge readout (2 blocks) is determined by none of the other four, determines none of them and shares only constant invariants with each; the coarse class and the parity share only constant invariants; all 20 ordered pairs match the recorded kernel order and join class counts. The supplied change observer, the number of edges on which two different graphs differ, takes 3 values on the 56 changes, determines the parity of the change in edge count and does not determine its sign. The observers are supplied tables; the legacy word for them is not carried as a claim.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
+        "lean_file": "lean4/WitnessedDifference/ObserverCensus.lean",
+        "lean_module": "WitnessedDifference.ObserverCensus",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json",
+        "lean_theorems": [
+          "parts4_distinct_kernels",
+          "census2",
+          "census3",
+          "census4",
+          "iff2",
+          "iff3",
+          "iff4",
+          "example_no_common",
+          "example_joint_injective"
+        ],
         "rust_checks": [
-          "code/rust/checks/checks_g07/tests/test_observer_census.rs"
+          "code/rust/checks/checks_g07/tests/test_observer_census.rs",
+          "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/06_wdp_presentation/der_11021_observer_census.md",
+          "dag/derivations/09_information/der_11021_observer_census.md",
           "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/obs_factor_output.json",
           "dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/architectures_output.json"
         ],
+        "rust_correspondence": "The Rust test enumerates the same restricted growth strings and recomputes the five census numbers of the Lean module for sizes 2, 3 and 4 with the kernel-join functions that mirror DER-158, then compares them, and every other field, with the two recorded outputs.",
         "rust_modules": [
           "code/rust/src/presentation/observers/kernels.rs"
         ]
@@ -136560,8 +136582,8 @@
     {
       "from": "DER-158",
       "to": "OWE-3634",
-      "kind": "extends_to",
-      "note": "The receipt on the derived result discharges this historical obligation, together with DER-11021: nonconstant_common_iff_join_not_total holds on every carrier, and DER-11021 reruns the census and the comparison of supplied observers. This link was the intake link that placed the recovered claim next to DER-158."
+      "kind": "motivates_bridge",
+      "note": "Recovered claim that belongs next to DER-158."
     },
     {
       "from": "OWE-3000",
@@ -160351,7 +160373,7 @@
       "from": "OWE-01",
       "to": "DER-11021",
       "kind": "requires_admission",
-      "note": "DER-11021 takes the Lean-core host admission from OWE-01 through DER-158, whose Rust mirror it runs. This admission does not place the node on rungs R1 through R7."
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
     },
     {
       "from": "DER-158",
@@ -160363,7 +160385,7 @@
       "from": "DER-11021",
       "to": "OWE-3634",
       "kind": "extends_to",
-      "note": "The Rust census on the derived result discharges this historical obligation; the statement for every carrier is DER-158."
+      "note": "The receipt on the derived result discharges this historical obligation; the statement for every carrier is DER-158."
     }
   ],
   "admissions_catalog": {
@@ -160479,9 +160501,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 728 derived results (checked by 13759 constructive Lean 4.33.0 theorems across 539 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 728 derived results (checked by 13768 constructive Lean 4.33.0 theorems across 540 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2591 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3350-node derivation DAG is explicitly typed as DERIVED (728), OWED (2612), or IMAGINED (10), all 13759 theorems across 539 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3350-node derivation DAG is explicitly typed as DERIVED (728), OWED (2612), or IMAGINED (10), all 13768 theorems across 540 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

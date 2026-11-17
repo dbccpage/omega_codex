@@ -5280,7 +5280,14 @@
       "namespace": "WitnessedDifference.HarmonicResidualL1.",
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
-      "receipt": "dag/derivations/03_finite_obstruction/lean_receipts/wdp_harmonic_residual_l1_verification.json"
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ObserverCensus",
+      "namespace": "WitnessedDifference.ObserverCensus.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json"
     }
   ]
 }
