@@ -42,7 +42,7 @@ pub fn diagnose(records: &[Record]) -> Result<Report, Refusal> {
     };
     for r in records {
         let w = r.weight;
-        if w.num < 0 || w.den <= 0 || ExactRat::new(w.num, w.den).ok() != Some(w) {
+        if w.num() < 0 || w.den() <= 0 || ExactRat::new(w.num(), w.den()).ok() != Some(w) {
             return Err(Refusal::InvalidWeight);
         }
         let d = delta(r.verdict);
@@ -132,8 +132,8 @@ pub fn comparison_text() -> String {
                         j,
                         wi,
                         wj,
-                        r.weighted_residual.num,
-                        r.weighted_residual.den,
+                        r.weighted_residual.num(),
+                        r.weighted_residual.den(),
                         r.signed_count,
                         r.nonzero_count,
                         r.negative_count,
@@ -234,10 +234,8 @@ mod tests {
     #[test]
     fn d4_malformed_and_overflow_are_refused() {
         for w in [
-            ExactRat { num: 1, den: 0 },
-            ExactRat { num: 1, den: -1 },
-            ExactRat { num: -1, den: 1 },
-            ExactRat { num: 2, den: 2 },
+            // Unreduced, zero- or negative-denominator values can no longer be built here: ExactRat fields are private since 2026-11-17.
+            ExactRat::from_int(-1),
         ] {
             let mut c = source_witness();
             c[0].weight = w;

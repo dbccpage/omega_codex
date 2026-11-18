@@ -16,7 +16,7 @@ Conditional diagnostic classification: under maximal bounded-linear local symmet
 ## Verify (production code)
 
 ```bash
-cd omega_engine/research/published/004_projection_obstruction/030_m_compatible_gauge_classification
+cd omega_engine/research/published/004_projection_obstruction/m_compatible_gauge_classification
 python -m pytest code/tests -q -p no:debugging
 ```
 
@@ -31,7 +31,7 @@ Production modules live under `code/gs001/` with facade `code/gs001_gauges.py`.
 | Reviewer notebook | `jupyter_notebooks/001_reviewer_m_compatible_gauges.ipynb` |
 | Refutation | `jupyter_notebooks/002_refutation_sandbox.ipynb` |
 | Launchers | `public_export/run_notebook.*` · `run_refutation.*` |
-| Lean mirror | `lean4/research_programs/004_projection_obstruction/030_m_compatible_gauge_classification/` |
+| Lean mirror | `lean4/research_programs/004_projection_obstruction/m_compatible_gauge_classification/` |
 
 ## Lean public inventory (anti-junk)
 

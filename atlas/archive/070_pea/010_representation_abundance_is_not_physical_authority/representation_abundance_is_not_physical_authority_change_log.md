@@ -7,7 +7,7 @@ Clarified rational-valued cochains versus algebraically exact cochains, finite c
 Revised mathematical scope and presentation; introduced the canonical Markdown math spine with persistent equation IDs and occurrence bindings; regenerated TeX, math-preserving text, and PDF through ordered formula checks. The build records file digests and does not assign mathematical truth. Existing public deposit identifiers are retained as prior-record references, not asserted as identifiers for this prepared edition.
 
 
-Paper Key: `001_finite_obstruction_calculus/090_representation_abundance_is_not_physical_authority`  
+Paper Key: `001_finite_obstruction_calculus/003_representation_abundance_is_not_physical_authority`  
 Current Version: 2.1.2 (2026-10-10)
 License: CC-BY-4.0  
 

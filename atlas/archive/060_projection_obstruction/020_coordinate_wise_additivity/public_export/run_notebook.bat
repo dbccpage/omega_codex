@@ -7,7 +7,7 @@ if not exist "%NB%" (
   exit /b 1
 )
 echo.
-echo  Reviewer notebook launcher — 020_coordinate_wise_additivity
+echo  Reviewer notebook launcher — coordinate_wise_additivity
 echo  Package root: %CD%
 echo  Opening:      %NB%
 echo  Deps: locked pyproject notebook extra via uv

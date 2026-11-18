@@ -459,7 +459,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/030_finite_to_continuum"
+    "ref": "atlas/archive/030_finite_to_continuum"
    },
    "verdict": "REFERENCE",
    "reason": "Illustrates finite-table vs chosen-shadow distinction already policed in 030_finite_to_continuum; cite."

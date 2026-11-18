@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-STEM = "040_so_k_invariant_gauge_classification"
+STEM = "so_k_invariant_gauge_classification"
 
 
 def latex_fragment(source: str) -> str:

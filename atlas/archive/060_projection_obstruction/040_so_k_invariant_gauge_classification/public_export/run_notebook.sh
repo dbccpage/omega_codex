@@ -18,7 +18,7 @@ if [[ -z "$NB" ]]; then
   fi
 fi
 echo
-echo " Visual notebook launcher — 040_so_k_invariant_gauge_classification"
+echo " Visual notebook launcher — so_k_invariant_gauge_classification"
 echo " Package root: $(pwd)"
 echo " Opening:      ${NB}"
 echo " Deps: locked pyproject notebook extra via uv"

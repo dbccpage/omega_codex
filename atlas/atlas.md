@@ -154,21 +154,22 @@ These statuses and counts follow the integrated spine after PRs #73–#77. The n
 
 ## Gaps in the evidence
 
-In each case below, a node's statement says more than, or something other than, what its own Lean file or the theorems recorded with it carry. Historical statements remain available in Git and in the recorded qualifications. The chapters report the actual evidence. The fixed-pair correction for rung 6 is now integrated; the other listed historical claim gaps remain explicitly qualified.
+In each case below, a node's statement says more than, or something other than, what its own Lean file or the theorems recorded with it carry. Historical statements remain available in Git and in the recorded qualifications. The chapters report the actual evidence. The fixed-pair correction for rung 6 is now integrated; the other listed historical claim gaps remain explicitly qualified. Each node in this table carries a `claim_alignment` record in the DAG: `MATCHED` where the statement was restated on 2026-11-17 after an external review, `MISMATCH` where it still says something other than its evidence ([TFQ-0003], [DER-04]); a `MISMATCH` node is not counted as perfected in the [audit](../dag/tripartite_correspondence_audit.md).
 
 | Node | What the statement says | What the recorded evidence carries | Chapter |
 | --- | --- | --- | --- |
 | [DER-132] (historical spine shorthand, now corrected) | Natural section iff trivial holonomy (earlier wording) | A pair fixed by every closed walk (constant roots) or the generator condition; trivial holonomy is not the criterion | [6](#chapter-6) |
 | [DER-51], [TFQ-0003] | Each describes the other's filled-triangle fixture | Defect $(1,1,0)$ gives 2; defect $(1,0,0)$ gives 1 | [8](#chapter-8) |
 | [DER-48] (historical wording, now corrected) | Earlier operator-norm claim | Natural-number recurrence, support and degree bounds | [8](#chapter-8) |
-| [DER-67] | Extensions $2k$ and $2k+1$ | Extensions $a$ and $a+N$ | [5](#chapter-5) |
-| [DER-10] | 1024 tables $F(x, m, e)$ | 1024 packets, $16 \cdot 4 \cdot 16$; no correspondence with arbitrary $F$ is stated | [3](#chapter-3) |
-| [TFQ-0566] | Cost floor 2 for irreflexive cuts | Theorems with no cost in them | [10](#chapter-10) |
-| [TFQ-0606] | Hölder bound on cumulative error | Two zero-norm lemmas | [9](#chapter-9) |
-| [TFQ-0610] | Pythagorean rate law | A Duhamel observable bound | [9](#chapter-9) |
-| [TFQ-0611] | Graph-state visibility gap | Presheaf and CHSH facts | [9](#chapter-9) |
-| [TFQ-0612] | Jordan product and Lie bracket | Retraction and residual facts | [9](#chapter-9) |
+| [DER-67] (restated 2026-11-17) | Extensions $2k$ and $2k+1$ | Extensions $a$ and $a+N$ | [5](#chapter-5) |
+| [DER-10] (restated 2026-11-17) | 1024 tables $F(x, m, e)$ | 1024 packets, $16 \cdot 4 \cdot 16$; no correspondence with arbitrary $F$ is stated | [3](#chapter-3) |
+| [TFQ-0566] (restated 2026-11-17) | Cost floor 2 for irreflexive cuts | Theorems with no cost in them | [10](#chapter-10) |
+| [TFQ-0606] (restated 2026-11-17) | Hölder bound on cumulative error | Two zero-norm lemmas | [9](#chapter-9) |
+| [TFQ-0610] (restated 2026-11-17) | Pythagorean rate law | A Duhamel observable bound | [9](#chapter-9) |
+| [TFQ-0611] (restated 2026-11-17) | Graph-state visibility gap | Presheaf and CHSH facts | [9](#chapter-9) |
+| [TFQ-0612] (restated 2026-11-17) | Jordan product and Lie bracket on the trace-one slice, which is not closed under them | Retraction and residual facts | [9](#chapter-9) |
 | [DER-04] | Identical outputs on both slots | Two supplied models compared, one referent or two | [2](#chapter-2) |
+| [DER-33] (restated 2026-11-17) | Separation retained across composed histories | Endpoint readout; separation at the final regime is a premise, and an accepted event can collapse a separated pair | [10](#chapter-10) |
 
 ## The bill
 

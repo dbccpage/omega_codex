@@ -2,7 +2,7 @@
 
 **Author:** Jeremy H. Carroll
 **Series:** 001_finite_obstruction_calculus
-**Paper Key:** 001_finite_obstruction_calculus/090_representation_abundance_is_not_physical_authority
+**Paper Key:** 001_finite_obstruction_calculus/003_representation_abundance_is_not_physical_authority
 **Version:** 2.2.0 (2026-10-16)
 **License:** CC-BY-4.0
 

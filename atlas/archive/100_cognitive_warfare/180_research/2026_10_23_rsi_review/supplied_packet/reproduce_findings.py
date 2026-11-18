@@ -1,6 +1,6 @@
 """Read-only negative controls for RSI review at e15a9d4 (2026-10-23).
 
-Usage: python reproduce_findings.py /path/to/010_relational_reasoning_and_rsi_impossibility
+Usage: python reproduce_findings.py /path/to/000_relational_reasoning_and_rsi_impossibility
 Requires the scientific dependencies already imported by the reviewed code,
 and rustc on PATH. A confirmed finding is a reproduced defect, not a code pass.
 """

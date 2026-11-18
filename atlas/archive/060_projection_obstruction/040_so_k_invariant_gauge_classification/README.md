@@ -1,7 +1,7 @@
 # SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks (GS-002)
 
 **Canonical Title:** *SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local $\ell^2$ Selection and Outer $\ell^1$ Aggregation*  
-**Package:** `040_so_k_invariant_gauge_classification`  
+**Package:** `so_k_invariant_gauge_classification`  
 **Release Version:** `2.0.0` (Date: 2026-09-21)  
 **Preprint:** Candidate for Zenodo Record [20683681](https://zenodo.org/records/20683681) (v2.0.0 upgrade)
 
@@ -107,7 +107,7 @@ for fresh results and outstanding release checks.
 ## 5. Directory Structure
 
 ```
-040_so_k_invariant_gauge_classification/
+so_k_invariant_gauge_classification/
 ├── code/
 │   ├── carrier.py              # GraphComplex and Cochain data structures
 │   ├── gauges.py               # Stalk gauges: Euclidean, CoordinateL1, Lp, Anisotropic

@@ -59,7 +59,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_five_trace.rs",
-      "sha256_lf": "d3345648f3d68fb4662d10c8bdcd344951b9dd490e91cb620dd9454c9b8272e4"
+      "sha256_lf": "860f2e2e7748bc84e01c9950f92666993ce3ff933e49db042d0aab537702b57b"
     },
     {
       "path": "dag/derivations/09_information/der_364/evidence/FiveTraceOracle.lean",

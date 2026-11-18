@@ -1,6 +1,6 @@
 """
 Integration tests for vector_and_quantum_observer_geometries.
-Paper: GS-003 (050_vector_and_quantum_observer_geometries)
+Paper: GS-003 (vector_and_quantum_observer_geometries)
 AuthorityEffect: None.
 """
 
@@ -17,7 +17,7 @@ from mod_006_vector_and_quantum_observer_geometries_core import PaperEvaluator
 def test_package_evaluator_passes() -> None:
     evaluator = PaperEvaluator()
     res = evaluator.evaluate()
-    assert res["paper_id"] == "050_vector_and_quantum_observer_geometries"
+    assert res["paper_id"] == "vector_and_quantum_observer_geometries"
     assert res["status"] == "EVALUATED_PASS"
     assert res["authority"] == "None"
     assert "demonstrations" in res

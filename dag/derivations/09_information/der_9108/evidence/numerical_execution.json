@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_e4_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e4_ -- --include-ignored",
   "exit_code": 0,
   "tests_passed": 4,
@@ -30,11 +30,11 @@
     "dag/derivations/09_information/der_9108/evidence/theorem_types.txt": "157ebea5d259e8cf7e446b821d94f779afd70f8285ed3fe0a5ce03951dbc5e7b",
     "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "code/rust/src/spine/distinction.rs": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830"
   },
-  "log_sha256": "206484703728c93ed6c4a3da9ca0b8db7749d7c181237e45c4422816d47ff115",
+  "log_sha256": "9719b6cc4bc15cec329d747093430613b57a016a75ddde9a8636bfd7b680101c",
   "scope": "Actual source and Omega quotient maps, class readouts, every relation pair and all Boolean/ternary readout functions on eight triples agree with fresh Rust. This does not establish empirical evaluator adequacy."
 }

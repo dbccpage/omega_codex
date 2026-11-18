@@ -10,7 +10,7 @@ PDF regeneration: `py -3.12 scripts/build_pdf.py`. This uses the canonical math-
 
 Author: Jeremy H. Carroll  
 Series: `001_finite_obstruction_calculus`  
-Paper Key: `001_finite_obstruction_calculus/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems`  
+Paper Key: `001_finite_obstruction_calculus/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems`  
 Version: 2.1.1 (2026-10-23)  
 License: Creative Commons Attribution 4.0 International (CC-BY-4.0) / PolyForm Noncommercial 1.0.0 (Code)  
 

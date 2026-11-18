@@ -1,8 +1,8 @@
 # Claim-to-Code and Claim-to-Proof Mapping: Paper 012
 # Anchor Tag: sealed-derivation-v1 (3100c4e)
 
-paper_id: "010_lggr_i_evaluated_path_kernels"
-series: "finite_obstruction_calculus / 012_local_green_global_red_foundational_series / parts / 010_lggr_i_evaluated_path_kernels"
+paper_id: "lggr_i_evaluated_path_kernels"
+series: "finite_obstruction_calculus / 012_local_green_global_red_foundational_series / parts / lggr_i_evaluated_path_kernels"
 version: "1.2.4"
 republication_date: "2026-10-15"
 historical_anchor: "sealed-derivation-v1 (3100c4e)"

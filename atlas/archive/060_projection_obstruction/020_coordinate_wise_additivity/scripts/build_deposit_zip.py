@@ -50,7 +50,7 @@ def main(argv: list[str]) -> int:
             destination,
             ROOT,
             entries,
-            prefix="020_coordinate_wise_additivity",
+            prefix="coordinate_wise_additivity",
             zip_date=ZIP_DATE,
         )
     except (OSError, ReleaseContractError) as error:

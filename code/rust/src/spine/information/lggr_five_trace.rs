@@ -81,7 +81,7 @@ pub fn comparison_text() -> String {
     let r = rates(&c).unwrap();
     out += &format!(
         "rates\t{}/{}\t{}/{}\t{}/{}\t{}/{}\n",
-        r[0].num, r[0].den, r[1].num, r[1].den, r[2].num, r[2].den, r[3].num, r[3].den
+        r[0].num(), r[0].den(), r[1].num(), r[1].den(), r[2].num(), r[2].den(), r[3].num(), r[3].den()
     );
     out
 }

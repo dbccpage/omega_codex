@@ -2,7 +2,7 @@
 
 **Research paper — recreated from the Zenodo deposit, version 0.1.0 (May 2026), with a 0.2.0 development section dated 2026-11-08 and revised 2026-11-09 after review.** Jeremy H. Carroll.
 
-Paper 008 in the [papers index](../README.md). Companion to [Paper 007: Mathematics without a human container](../080_mathematics_without_a_human_container/README.md), whose referee pass could not read this deposit and asked for it; §16 below records what the two papers now prove about each other.
+Paper 008 in the [papers index](../README.md). Companion to [Paper 007: Mathematics without a human container](../007_mathematics_without_a_human_container/README.md), whose referee pass could not read this deposit and asked for it; §16 below records what the two papers now prove about each other.
 
 **Provenance.** Sections 0 to 15 are the text of `carrier_relative_first_contact_v0.1.0.pdf` (Zenodo `10.5281/zenodo.20439167`), transcribed into Markdown with the mathematics kept as written. Nothing in those sections is new. The supplied files are preserved byte for byte in [`sources/`](sources/): the paper PDF, the two-page summary `first_contact_not_formula_transmission.pdf`, and `WTFATA.lean`. The short summary's text is §11 of the paper and is not duplicated.
 

@@ -1,6 +1,6 @@
 """
 Invasive Fault-Injection Test Suite for Paper 006 (FI-006-1 through FI-006-6).
-Paper: GS-003 (050_vector_and_quantum_observer_geometries)
+Paper: GS-003 (vector_and_quantum_observer_geometries)
 AuthorityEffect: None.
 """
 

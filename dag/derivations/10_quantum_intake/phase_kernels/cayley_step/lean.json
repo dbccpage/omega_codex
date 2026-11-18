@@ -1,0 +1,81 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/CayleyStep.lean",
+  "source_sha256": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 41,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "zero_add": [],
+    "add_left_cancel": [],
+    "neg_unique": [],
+    "mul_zero": [],
+    "zero_mul": [],
+    "mul_neg": [],
+    "neg_mul": [],
+    "neg_neg": [],
+    "neg_add": [],
+    "star_zero": [],
+    "star_neg": [],
+    "star_ih": [],
+    "ih_sq": [],
+    "one_add_mul_one_sub": [],
+    "one_sub_mul_one_add": [],
+    "euler_defect": [],
+    "euler_not_unitary": [],
+    "inv_comm": [
+      "propext"
+    ],
+    "pair_unitary": [
+      "propext"
+    ],
+    "sub_add_comm": [],
+    "cayley_unitary": [
+      "propext"
+    ],
+    "comm_add": [],
+    "ih_comm": [],
+    "cayley_conserves": [
+      "propext"
+    ],
+    "smatrix_unitary": [
+      "propext"
+    ],
+    "smatrix_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "j_central": [],
+    "star_j": [],
+    "smatrix_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "smatrix_from_K": [
+      "propext",
+      "Quot.sound"
+    ],
+    "euler_at_one": [
+      "propext"
+    ],
+    "cayley_at_one": [
+      "propext"
+    ],
+    "two_cancels": [],
+    "H2_self_adjoint": [],
+    "H2_sq": [],
+    "cayley_solves": [],
+    "cayley_mass": [],
+    "flip_weight": [],
+    "cayley_energy": [],
+    "quarter_turn": [],
+    "euler_defect_fixture": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -73,7 +73,7 @@
     "docs/precursor_change_log.md": "epistemic_no_go_change_log.md",
     "docs/precursor_legacy_float_kernel_listings.md": "docs/legacy_float_kernel_listings.md"
   },
-  "rsi_companion_package": "010_relational_reasoning_and_rsi_impossibility",
+  "rsi_companion_package": "000_relational_reasoning_and_rsi_impossibility",
   "rsi_companion_release": "000_relational_reasoning_and_rsi_impossibility_2026-10-21.zip",
   "rsi_companion_release_sha256": "630c84b11560b820bf922d2f4b403d25ab570b758a2e857d5bbda31db4f0a4f3",
   "scope": "Source lineage and byte identity only; no promotion of historical claims.",

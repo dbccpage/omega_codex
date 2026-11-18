@@ -1,7 +1,7 @@
 000c — The Anomalon Boundary — Claim Ledger
 ===========================================
 
-**Paper Key:** `001_finite_obstruction_calculus/180_the_anomalon_boundary`  
+**Paper Key:** `001_finite_obstruction_calculus/029_the_anomalon_boundary`  
 **Retired Paper Identity:** `FOC-002`  <!-- Retired 2026-08-18. Stamped from lean_identity_map.yaml, which describes the pre-rename tree, and restamped to the Paper Key above. Kept so an old citation to this code meets an explanation rather than nothing. -->
 
 Per-paper claim ledger (Part B/C of `paper_hygiene_standard.md`). Companion to

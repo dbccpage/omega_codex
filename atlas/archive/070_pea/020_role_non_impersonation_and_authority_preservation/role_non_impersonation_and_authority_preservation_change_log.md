@@ -7,7 +7,7 @@ Restricted universal-descent authorization to inhabited observation fibers; clar
 Revised mathematical scope and presentation; introduced the canonical Markdown math spine with persistent equation IDs and occurrence bindings; regenerated TeX, math-preserving text, and PDF through ordered formula checks. The build records file digests and does not assign mathematical truth. Existing public deposit identifiers are retained as prior-record references, not asserted as identifiers for this prepared edition.
 
 
-**Paper Key:** `001_finite_obstruction_calculus/100_role_non_impersonation_and_authority_preservation`  
+**Paper Key:** `001_finite_obstruction_calculus/004_role_non_impersonation_and_authority_preservation`  
 **DOI:** [10.5281/zenodo.20710065](https://doi.org/10.5281/zenodo.20710065)  
 
 ## 2026-10-09 — Proved rows checked in Lean 4 and Python

@@ -4,9 +4,9 @@
   "papers": [
     {
       "schema": "rsi.live-memory-release-audit.v1",
-      "paper": "010_relational_reasoning_and_rsi_impossibility",
+      "paper": "000_relational_reasoning_and_rsi_impossibility",
       "version": "1.2.0",
-      "archive": "010_relational_reasoning_and_rsi_impossibility/000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip",
+      "archive": "000_relational_reasoning_and_rsi_impossibility/000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip",
       "sha256": "f248d5f85299b429b7fffaa70dcf31f421e7f3e7d4a0a3c6811e576604ad6b66",
       "zip_members": 106,
       "payload_files": 104,
@@ -38,9 +38,9 @@
     },
     {
       "schema": "rsi.live-memory-release-audit.v1",
-      "paper": "020_contextual_prediction_and_self_certification",
+      "paper": "001_contextual_prediction_and_self_certification",
       "version": "1.8.0",
-      "archive": "020_contextual_prediction_and_self_certification/001_contextual_prediction_and_self_certification_2026-10-23.zip",
+      "archive": "001_contextual_prediction_and_self_certification/001_contextual_prediction_and_self_certification_2026-10-23.zip",
       "sha256": "22e39aff966e95a493f8668fab6c941a1690982914a04780feacf9772ebb5f83",
       "zip_members": 200,
       "payload_files": 198,

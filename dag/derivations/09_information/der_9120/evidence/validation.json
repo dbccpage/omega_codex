@@ -312,7 +312,7 @@
   ],
   "execution_log_sha256": {
     ".lake/e16-lake-full.log": "074c7d4a3571d2153bc6c9315090a7ffe7d9bdd698dc3364f834a9452b2962ec",
-    ".lake/e16-numeric.log": "e3fc29575cb094e6a35d9156fc300bd714dca5672a7c87a34804ab497f3efe7f",
+    ".lake/e16-numeric.log": "3f92755fcf0179fed37ea7972f056633c11491572209a46c044aa67e98012f8c",
     ".lake/e16-mutations-initial.log": "9d06650532b5dad83570e832accbcc4198b02e8afc34406fd3fdda9dd5437f31",
     ".lake/e16-gated-execution.log": "eb2646b9512ded5ff1ba9d8f0f7c575fd931a01340066a28899ef54ba15fbbf7",
     ".lake/e16-receipt-verified.log": "9cb6328e91c3c284549230ab24ec3ed7d0c327ed058f31fe2718e526283a7eec",

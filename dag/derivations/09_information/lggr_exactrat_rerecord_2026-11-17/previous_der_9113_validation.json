@@ -1,0 +1,209 @@
+{
+  "schema": "omega_codex.lggr_e9_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+  "status": "LOCAL_VALIDATED_PR_UNMERGED",
+  "scope": "Complete E9 two-rate witness: exact ordered clean/cancelling lists and all eight published conclusions. All five source leaf proofs and complete root delegation are reused unchanged after LF normalization; the entire source leaf is already axiom-free. Exact maps identify the same Omega sampleD/sampleC in reversed witness order, and a second derivation proves the common length directly and transports the other seven conjuncts of the current Omega theorem through E1/E2/E6 adapters. Nine active declarations are axiom-free. Rust independently combines Boolean class counts and signed occurrence counts, checking all eight actual profile values before all eight pair conclusions on 73 lists of lengths zero through two and their 5329 ordered pairs. The bounded census is separate from the published existential witness. Equal normalized rates are asserted only for the common positive length-two published fixture; empty-list checks concern counts only. No empirical evaluator adequacy, minimality or complete publication-migration claim.",
+  "results": {
+    "lean_census": {
+      "theorems": 9,
+      "axiom_free_theorems": 9,
+      "allowed_axioms": [],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 5,
+      "whole_leaf_definitions_and_proofs_retained": true,
+      "root_delegation_retained": true,
+      "active_proof_terms_replaced": 0
+    },
+    "numerical_comparison": {
+      "tests_passed": 4,
+      "ordered_lists": 73,
+      "ordered_pairs": 5329,
+      "complete_witness_pairs": 72,
+      "equal_dashboards": 729,
+      "min_length": 0,
+      "max_length": 2,
+      "corrupted_tables_rejected": 16,
+      "actual_lean_execution": true,
+      "recording_disabled": true,
+      "record": "dag/derivations/09_information/der_9113/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 18,
+      "original_compiles": true,
+      "receipt": "docs/gated_execution_receipts/test_lggr_two_rate_dashboard.json",
+      "commit": "53206406e20d96590b0874d9306242bba47985da"
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 418
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 550,
+      "edges": 1736,
+      "modules": 343,
+      "theorems": 9681
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 550,
+      "check_mode_passed": true
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    },
+    "required_gates": [
+      {
+        "name": "rust_workspace_build",
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "exit_code": 0
+      },
+      {
+        "name": "fisher_compile",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s1",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s2",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s3",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "exit_code": 0
+      },
+      {
+        "name": "atpu_s4",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "exit_code": 0
+      }
+    ],
+    "s3_final": {
+      "tests_passed": 3,
+      "recording_disabled": true
+    },
+    "s4_final": {
+      "tests_passed": 16,
+      "recording_disabled": true,
+      "physical_measurements": 0
+    },
+    "generated_audits": {
+      "tripartite_exit_code": 0,
+      "classification": "PERFECTED",
+      "classification_scope": "Artifact/receipt classification only; no empirical or migration closure.",
+      "gap_catalog_exit_code": 0
+    },
+    "graph_and_catalog_regressions": {
+      "dag_tests": 22,
+      "scope_count_tests": 5,
+      "tripartite_tests": 6,
+      "gap_catalog_tests": 13,
+      "failures": 0
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9113/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [
+    {
+      "check": "Receipt output directory",
+      "detail": "The initial receipt write failed because the new evidence directory did not exist. Created it and reran the census successfully.",
+      "log": "e9-census.log"
+    },
+    {
+      "check": "Actual Lean fixture comparison",
+      "detail": "The preserved source EvalTriple has no BEq instance. The first executable comparison failed to elaborate. Replaced the equality operation with comparison of the ordered list of full three-Boolean verdict tuples, preserving every field without altering the source type. Fresh execution with recording disabled passed all cases and corruptions.",
+      "log": "e9-numeric-record.log"
+    }
+  ],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence.",
+  "executed_commands": [
+    {
+      "name": "lake",
+      "command": "lake build",
+      "exit_code": 0
+    },
+    {
+      "name": "numerical",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e9_ -- --include-ignored",
+      "exit_code": 0
+    },
+    {
+      "name": "mutations",
+      "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
+      "exit_code": 0
+    },
+    {
+      "name": "lean_receipt",
+      "command": "code/rust/target/debug/check_primitive_difference.exe --module WitnessedDifference.LggrITwoRateDashboard --verify-receipt",
+      "exit_code": 0
+    },
+    {
+      "name": "dag",
+      "command": "code/rust/target/debug/validate_derivation_dag.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "tripartite",
+      "command": "code/rust/target/debug/generate_tripartite_correspondence_audit.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "gap_catalog",
+      "command": "code/rust/target/debug/generate_test_gap_catalog.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "graph_catalog_tests",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g07 -p checks_g09 --test test_derivation_dag --test test_dag_scope_counts --test test_tripartite_correspondence_audit --test test_test_gap_catalog",
+      "exit_code": 0
+    },
+    {
+      "name": "atlas",
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+      "exit_code": 0
+    }
+  ],
+  "execution_log_sha256": {
+    "e9-numeric.log": "758eeb90bb9761cd2c5951d4746c08227ed22b6ea6ecc4e5b176b7622020d0de",
+    "e9-mutations.log": "e19ab7c574e05516092eb3a3f94cef17832db4ee8ba824dfff9d2ba54b267ebb",
+    "e9-lake-full.log": "14ce758d33450e393682761932b3fe70e0775c1bd3439cd6f9c7cca72fa99c2c",
+    "e9-receipt-verify.log": "143431c7c7e5078d9dd4701fe878af7f5d38c303465da537c5558965b8d1fd5a",
+    "e9-gated-execution.log": "99c24a93a67191482e69b5dd6f3360ad7a0646950819c8a72b4084b65dd2cae3",
+    "e9-dag-validator.log": "22a59f5c5405564a8fa697aaee63a9b7710635049b07cce3297529f17372bcde",
+    "e9-audit.log": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+    "e9-gap-catalog.log": "83e62ca0996d1632ee282ccf9b757199c5b42d8a9d620a94d2be3c5c3df050a9",
+    "e9-final-regressions.log": "d69228addf0aa00c3e37231226ed55989dee75e35f14050210d9d31fc4c97b76",
+    "e9-atlas-check.log": "04133999f8cf07ff62c7e90c50aa10cff82a71b044f7308b7def3f3d9809cb4e",
+    "e9-gate-rust_workspace_build.log": "cfaf9c175cd6034cbd841fe6a272d7bb1f3ae4f811cff617e6da59edc95841e7",
+    "e9-gate-fisher_compile.log": "86235c4037509c29a7e572123bdf7f889d7368c040f94e4852bd7dba9488b0d5",
+    "e9-gate-autop_s1.log": "da0d54e60e467c695a9ed9b846fcacf147e891fc38091b475fa435ab859eb97e",
+    "e9-gate-autop_s2.log": "d0b0448e8b69ac645131a7c29cc01ee39c321d5171a65b103aabec53571b034e",
+    "e9-gate-autop_s3.log": "b467c05a55e072b4cb5f72eab40e3370e72f0189da9fb1297bcd6bd1e4199a26",
+    "e9-gate-atpu_s4.log": "92e9ade6003bcc599cee328f30775baff18765dfcbbc86ecfa11659839201463"
+  }
+}

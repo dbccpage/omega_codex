@@ -202,7 +202,7 @@ or operational authorization follows from this selected closure.
 
 The [native owner](../../../../../../omega_engine/crates_rs/omega_quantum_physics/src/meron_time_refinement.rs),
 [WDP adapter](../../../../../../omega_engine/crates_rs/omega_wdp/src/meron_time_adapter.rs)
-and [source companion](../../../../../../omega_engine_projects/030_finite_to_continuum/code/meron_time_refinement.py)
+and [source companion](../../../../../../omega_engine_projects/finite_to_continuum/code/meron_time_refinement.py)
 have distinct roles. Nineteen Python checks pass, including actual transfer
 samples at rational parameters and at enclosures of the canonical temperature,
 and independent finite-generator Taylor comparisons. Three native physics
@@ -212,7 +212,7 @@ checks pass. These counts refer to this source checkpoint; no earlier suite
 is relabeled as freshly replayed.
 
 ```sh
-py -3.12 -B -m pytest -q -o addopts= -p no:cacheprovider omega_engine_projects/030_finite_to_continuum/tests/time_refinement/test_meron_time_refinement.py
+py -3.12 -B -m pytest -q -o addopts= -p no:cacheprovider omega_engine_projects/finite_to_continuum/tests/time_refinement/test_meron_time_refinement.py
 cargo test --offline --locked -j1 --manifest-path omega_engine/crates_rs/Cargo.toml -p omega_quantum_physics --test meron_time_refinement
 cargo test --offline --locked -j1 --manifest-path omega_engine/crates_rs/Cargo.toml -p omega_wdp --test meron_time_adapter
 ```

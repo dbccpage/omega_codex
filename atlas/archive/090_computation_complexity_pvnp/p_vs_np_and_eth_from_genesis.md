@@ -44,14 +44,14 @@ status.
 |---|---|
 | *Lean* | Proved in this repository's Lean; the DAG node and declarations are named. |
 | *Mathlib* | A theorem of Mathlib, not exercised by this repository's Lean. |
-| *Prose* | Proved here in writing, not in Lean. Small cases are checked by `atlas/090_computation_complexity_pvnp/checks/complexity_checks.py`. |
+| *Prose* | Proved here in writing, not in Lean. Small cases are checked by `atlas/computation_complexity_pvnp/checks/complexity_checks.py`. |
 | *Imported* | A published theorem, cited and not proved here. |
 | *Reported* | A claim announced by others and not checked by us. |
 | *Conditional* | Follows from an imported or reported result by an argument given here. |
 | *Conjecture* | A precise statement we believe and have not proved. |
 | *Reading* | An interpretation. It is not a theorem and is not evidence. |
 
-The checks run with `python -I atlas/090_computation_complexity_pvnp/checks/complexity_checks.py` from the repository
+The checks run with `python -I atlas/computation_complexity_pvnp/checks/complexity_checks.py` from the repository
 root (standard library only, under a second).
 
 ## 1. From $\langle\rangle$ to a universal machine

@@ -3,7 +3,7 @@
 **Monograph Series:** Monograph 030 (Finite Obstruction Calculus Program)  
 **Author:** Jeremy H. Carroll  
 **Series:** `001_finite_obstruction_calculus`  
-**Paper Key:** `001_finite_obstruction_calculus/190_authority_firewall_and_verification_limits`  
+**Paper Key:** `001_finite_obstruction_calculus/030_authority_firewall_and_verification_limits`  
 **Date:** 2026-10-08  
 **Version:** 2.2.0  
 **License:** Creative Commons Attribution 4.0 International (CC-BY-4.0) / MIT (Code)  

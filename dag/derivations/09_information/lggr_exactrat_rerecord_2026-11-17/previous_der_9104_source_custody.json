@@ -1,0 +1,78 @@
+{
+  "schema": "omega_codex.lggr_d4_custody/1",
+  "source_repository": "dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "2d41937347b4deb12ae3d190caeaf161799f15ac",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "bytes": 3314
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "bytes": 24773
+    }
+  ],
+  "definition_source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+  "published_root_copy": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+  "earlier_omega_root": {
+    "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "unchanged": true
+  },
+  "source_reuse": "Source arithmetic definitions are imported from the byte-preserved B2 module, and the two cancellation definitions are copied unchanged. The exact D4 conclusion is obtained from the existing Omega cancellation_countermodel proof. The LGGR root edition is preserved as an additional source record because it differs from the earlier Omega archive; other declarations in this record are custody only.",
+  "omega_proof_reuse": [
+    "EvaluatorGluingDefect.cancellation_countermodel"
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "sha256_lf": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+      "sha256_lf": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
+      "sha256_lf": "047af8bb77de76e52e30995a8bcddc5a5ef8dc1ec5def97f7ea0fadb8262bade"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9104/evidence/D4Oracle.lean",
+      "sha256_lf": "fa746680120b44a620f7982b1a9ac6c733c418de218c37f4d326e049b2343787"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9104/evidence/comparison.tsv",
+      "sha256_lf": "68b9e7b44923ccf2272db684a4684be094691a5156213c9448d85cb09b45a032"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9104/evidence/theorem_types.txt",
+      "sha256_lf": "d3c829b81c04e208117d7a5b0b7356bb808cb2a9cdc5b536c887bf264665afec"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "scope": "Exact two-trace D4 counterexample: zero signed sum and two nonzero pointwise defects. Rust additionally retains pointwise observations for a bounded nonnegative rational-weight comparison; this is not an empirical adequacy criterion or complete publication migration."
+}
