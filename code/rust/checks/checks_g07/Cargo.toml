@@ -408,3 +408,8 @@ path = "tests/test_happy_mincut.rs"
 name = "test_diagonal_retraction"
 path = "tests/test_diagonal_retraction.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_power_chart_selector"
+path = "tests/test_power_chart_selector.rs"
+required-features = ["grp_c"]

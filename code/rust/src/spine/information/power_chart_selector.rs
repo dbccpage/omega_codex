@@ -1,0 +1,119 @@
+//! DER-12300. Which power chart keeps weight under two-sector mixing.
+//!
+//! Lean module mirrored: `WitnessedDifference.PowerChartSelector`
+//! (`lean4/WitnessedDifference/PowerChartSelector.lean`): `absPow`, `G`, `KeepsWeightAt`,
+//! `selector`, `keeping_forces_scale_two`, `zero_exponent_keeps`, `zero_weights_keep`,
+//! `swap_keeps`, `mix_not_onto`, `c4_parseval`, `c4_l1_not_scaled`.
+//!
+//! Legacy source: new, no legacy Rust source. Milestone 3, sub-derivation 3.6 of
+//! `dag/derivations/08_spine/milestones/top_ten_milestones.md`.
+//!
+//! Integers only. The functions decide weight keeping on every state with entries in
+//! `-bound..=bound`, which is a finite check and not the property on all integer states.
+//! A mechanised mirror on finite instances, not a proof.
+
+/// Lean `absPow`: `|x|^p`.
+pub fn abs_pow(x: i64, p: u32) -> i128 {
+    (x.unsigned_abs() as i128).pow(p)
+}
+
+/// Lean `G`: the weighted power gauge on two sectors.
+pub fn chart(w0: i64, w1: i64, p: u32, a: i64, b: i64) -> i128 {
+    (w0 as i128) * abs_pow(a, p) + (w1 as i128) * abs_pow(b, p)
+}
+
+/// The two-sector exchange `(a, b) -> (a + b, a - b)`.
+pub fn mix(a: i64, b: i64) -> (i64, i64) {
+    (a + b, a - b)
+}
+
+/// The swap `(a, b) -> (b, a)`.
+pub fn swap(a: i64, b: i64) -> (i64, i64) {
+    (b, a)
+}
+
+/// Lean `KeepsWeightAt` for the map `m`, on the box `-bound..=bound` squared.
+pub fn keeps_weight_at(m: fn(i64, i64) -> (i64, i64), w0: i64, w1: i64, p: u32, c: i64, bound: i64) -> bool {
+    (-bound..=bound).all(|a| {
+        (-bound..=bound).all(|b| {
+            let (x, y) = m(a, b);
+            chart(w0, w1, p, x, y) == (c as i128) * chart(w0, w1, p, a, b)
+        })
+    })
+}
+
+/// The scales in `-cmax..=cmax` at which the chart keeps weight under `m` on the box.
+pub fn keeping_scales(m: fn(i64, i64) -> (i64, i64), w0: i64, w1: i64, p: u32, cmax: i64, bound: i64) -> Vec<i64> {
+    (-cmax..=cmax).filter(|&c| keeps_weight_at(m, w0, w1, p, c, bound)).collect()
+}
+
+/// Lean `mix_not_onto`, on the box: no state maps to `(1, 0)`.
+pub fn unit_has_preimage(bound: i64) -> bool {
+    (-bound..=bound).any(|a| (-bound..=bound).any(|b| mix(a, b) == (1, 0)))
+}
+
+/// A Gaussian integer `(re, im)`.
+pub type Gi = (i64, i64);
+
+fn gi_add(x: Gi, y: Gi) -> Gi {
+    (x.0 + y.0, x.1 + y.1)
+}
+
+/// Multiplication by `i^k`.
+fn gi_rot(x: Gi, k: usize) -> Gi {
+    match k % 4 {
+        0 => x,
+        1 => (-x.1, x.0),
+        2 => (-x.0, -x.1),
+        _ => (x.1, -x.0),
+    }
+}
+
+/// Squared modulus.
+pub fn gi_norm(x: Gi) -> i128 {
+    (x.0 as i128) * (x.0 as i128) + (x.1 as i128) * (x.1 as i128)
+}
+
+/// The four-point character transform with phase `i`: `F k = sum_j i^(j k) x_j`
+/// (Lean `F0`..`F3`).
+pub fn c4_transform(x: [Gi; 4]) -> [Gi; 4] {
+    let mut out = [(0, 0); 4];
+    for (k, o) in out.iter_mut().enumerate() {
+        for (j, xj) in x.iter().enumerate() {
+            *o = gi_add(*o, gi_rot(*xj, j * k));
+        }
+    }
+    out
+}
+
+/// Every four-point Gaussian state with real and imaginary parts in `-bound..=bound`.
+pub fn c4_box(bound: i64) -> Vec<[Gi; 4]> {
+    let r: Vec<i64> = (-bound..=bound).collect();
+    let mut gis = Vec::new();
+    for &a in &r {
+        for &b in &r {
+            gis.push((a, b));
+        }
+    }
+    let mut out = Vec::new();
+    for &x0 in &gis {
+        for &x1 in &gis {
+            for &x2 in &gis {
+                for &x3 in &gis {
+                    out.push([x0, x1, x2, x3]);
+                }
+            }
+        }
+    }
+    out
+}
+
+/// Sum of squared moduli.
+pub fn c4_norm(x: [Gi; 4]) -> i128 {
+    x.iter().map(|g| gi_norm(*g)).sum()
+}
+
+/// L1 of the real parts.
+pub fn c4_re_l1(x: [Gi; 4]) -> i128 {
+    x.iter().map(|g| g.0.unsigned_abs() as i128).sum()
+}

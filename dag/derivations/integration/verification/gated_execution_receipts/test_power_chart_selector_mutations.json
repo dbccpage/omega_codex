@@ -1,0 +1,42 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs",
+  "nodes": [
+    "DER-12300"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_power_chart_selector_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "7df1348e3981e3fa841111e6bbdd5898925946c2",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:06:30+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs": "cbdf0c3b060e3da6401378e17ccd94849a6c142140f3c641786dbd14fb7b2ddc",
+    "dag/derivations/12_l1_to_l2/lean_receipts/wdp_power_chart_selector_verification.json": "b611b9ac02fda6e959a82e6f4de90b4dba79abc9b206e2b65835e086e0678443",
+    "lean4/WitnessedDifference/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+    "lean4/WitnessedDifference/CountingFailure.lean": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
+    "lean4/WitnessedDifference/PowerChartSelector.lean": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5",
+    "lean4/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
