@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3422 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 695 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2718 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3424 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 696 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2719 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 695 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 315 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2585 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 696 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 316 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2586 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3422,
-    "perfected_count": 695,
+    "total_nodes": 3424,
+    "perfected_count": 696,
     "conditionally_perfected_count": 9,
-    "non_perfected_count": 2718,
+    "non_perfected_count": 2719,
     "bucket_counts": {
-      "DERIVED": 777,
-      "OWED": 2635,
+      "DERIVED": 778,
+      "OWED": 2636,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 767,
+      "lean_verified": 768,
       "lean_partial": 3,
-      "lean_missing": 2652,
-      "checks_present": 805,
-      "checks_missing": 2617,
-      "gated_nodes": 250,
-      "gated_execution_verified": 102,
+      "lean_missing": 2653,
+      "checks_present": 806,
+      "checks_missing": 2618,
+      "gated_nodes": 251,
+      "gated_execution_verified": 103,
       "gated_recorded_under_python": 139,
-      "rust_mechanized": 315,
-      "prose_documented": 3422,
+      "rust_mechanized": 316,
+      "prose_documented": 3424,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 790
+      "nodes_with_ungated_checks": 791
     },
-    "lean_formalized_total_theorems": 14524,
-    "lean_formalized_total_modules": 580,
-    "unique_rust_checks": 537,
-    "nodes_with_rust_checks_count": 805,
+    "lean_formalized_total_theorems": 14538,
+    "lean_formalized_total_modules": 581,
+    "unique_rust_checks": 539,
+    "nodes_with_rust_checks_count": 806,
     "rust_verified": true,
-    "rust_files_present": 1192,
-    "rust_mechanized_nodes_count": 315
+    "rust_files_present": 1195,
+    "rust_mechanized_nodes_count": 316
   },
   "perfected_nodes": [
     "DER-52",
@@ -747,7 +747,8 @@
     "DER-11502",
     "DER-11503",
     "DER-11504",
-    "DER-11505"
+    "DER-11505",
+    "DER-11506"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3478,7 +3479,8 @@
     "OWE-9030",
     "OWE-9500",
     "OWE-9501",
-    "OWE-9502"
+    "OWE-9502",
+    "OWE-9503"
   ],
   "nodes": [
     {
@@ -260626,6 +260628,180 @@
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
         "Open bridge proof obligation (OWE-9502). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11506",
+      "code": "PHASE-KERNELS-SITE-COST",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Site-dependent step costs on Z/p: a site potential is free, the quadratic coefficient must be uniform, the drift may vary only by a permutation",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "PhaseKernels.SiteCost",
+          "source_file": "lean4/PhaseKernels/SiteCost.lean",
+          "receipt_file": "dag/derivations/10_quantum_intake/phase_kernels/site_cost/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "site_cost_diff",
+            "site_exp_diff",
+            "sum_const",
+            "one_ne_zero",
+            "zp_ne_zero",
+            "gauss_ne_zero",
+            "quad_sum_zero_iff",
+            "potential_free",
+            "row_self",
+            "row_pair_zero_iff",
+            "site_mass_keeping_iff",
+            "uniform_coefficient",
+            "recovers_shift_invariant",
+            "linear_site_cost"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_site_cost.rs",
+            "code/rust/checks/checks_g09/tests/test_site_cost_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_site_cost_mutations.rs",
+              "commit": "b77453c520b57ca802e7cdb759dda8135ffe3bde",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_site_cost_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_site_cost.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/phase_kernels/site_cost.rs",
+              "code/rust/src/spine/information/phase_kernels/ring.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+            "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-9503",
+      "code": "PHASE-KERNELS-DESTINATION-COEFFICIENT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-9503). Awaiting constructive discharge or minimal-premise reduction.",
         "Lacks Lean 4 formalization.",
         "Lacks Rust mechanization."
       ],
