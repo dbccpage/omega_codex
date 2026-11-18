@@ -6175,6 +6175,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.ConeDilation",
+      "source": "lean4/WitnessedDifference/ConeDilation.lean",
+      "receipt": "dag/derivations/09_information/cone_dilation/lean.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -107885,10 +107895,10 @@
       "id": "OWE-6393",
       "code": "INTAKE-6393",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; …",
-      "statement": "Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged in one spatial dimension by DER-12601 (interval_dilate, dilate_cone_iff, dilate_keeps_interval_iff, interval_not_function_of_cone, dilation_fixture); the two-dimensional fixture below and the Euclidean/Manhattan split are Rust checks there. Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -120455,6 +120465,53 @@
         "doc_refs": [
           "dag/derivations/09_information/rational_boost_group/README.md"
         ]
+      }
+    },
+    {
+      "id": "DER-12601",
+      "code": "CONE-DILATION-SCALE-NOT-KEPT",
+      "title": "Scale is not kept: positive dilation keeps the future cone exactly and multiplies the interval by L^2",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/ConeDilation.lean (imports RationalBoostGroup, DER-12600; rationals; c = 1; one spatial dimension; Milestone 6 sub-derivation 6). On the terms of OWE-10600, with dilate L (t, x) = (L t, L x) and the future cone 0 <= t and x^2 <= t^2: (1) dilation multiplies the interval by L^2 (interval_dilate); (2) for L > 0 it keeps and reflects the future cone, so an event is in the cone iff its image is (dilate_keeps_cone, dilate_reflects_cone, dilate_cone_iff); (3) it keeps the interval of every displacement exactly when L^2 = 1 (dilate_keeps_interval_iff); (4) for L^2 != 1 it is no normalized boost, differing at (1, 0), and it commutes with every boost (dilate_not_boost, dilate_comm_boost); (5) (1, 0) and (2, 0) are both in the future cone with intervals 1 and 4, so the interval is not a function of cone membership (cone_does_not_determine_interval, interval_not_function_of_cone); (6) the fixture L = 2: 1 -> 4, -3 -> -12, and (1, 1) stays on the cone (dilation_fixture). Maps reading: the cone readout descends along dilations and boosts; the interval descends along boosts and not along dilations with L^2 != 1. A Rust mirror checks in one and two spatial dimensions, with exact rationals, the OWE-6393 fixture t = 1, x = (1, 1), L = 2 (l1 radius 2, Euclidean radius^2 2, interval -1 -> -4), cone keeping for the Euclidean and Manhattan cones and L^2 scaling on grids of 49 and 343 events and six scales, that L = -1 keeps the interval but swaps future and past, and that the two dilation-invariant cones differ at (1, (3/5, 3/5)), so dilation invariance fixes neither scale nor isotropy. Not claimed: two-dimensional statements in Lean; which scale a walk picks (6.4). Seven statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host",
+        "lorentzian_interval_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ConeDilation.lean",
+        "lean_module": "WitnessedDifference.ConeDilation",
+        "receipt_json": "dag/derivations/09_information/cone_dilation/lean.json",
+        "lean_theorems": [
+          "interval_dilate",
+          "nonneg_of_pos",
+          "mul_le_mul_left_of_nonneg",
+          "dilate_keeps_cone",
+          "dilate_reflects_cone",
+          "dilate_cone_iff",
+          "dilate_keeps_interval_iff",
+          "dilate_not_boost",
+          "dilate_comm_boost",
+          "cone_does_not_determine_interval",
+          "interval_not_function_of_cone",
+          "dilation_fixture"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/tests/test_cone_dilation.rs",
+          "code/rust/checks/checks_g09/tests/test_cone_dilation_mutations.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g02/src/cone_dilation.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/cone_dilation/README.md"
+        ],
+        "rust_correspondence": "Exact rational checks of cone keeping and L^2 scaling in one and two spatial dimensions, the OWE-6393 fixture, the descent counterexample and the Euclidean/Manhattan split."
       }
     }
   ],
@@ -165746,6 +165803,30 @@
       "to": "IMG-02",
       "kind": "extends_to",
       "note": "A checked group of frame maps that keep the supplied cone; the observer functor and clock synchronization stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12601",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-10600",
+      "to": "DER-12601",
+      "kind": "supplies_terms",
+      "note": "The interval and its cone are supplied terms (lorentzian_interval_terms)."
+    },
+    {
+      "from": "DER-12600",
+      "to": "DER-12601",
+      "kind": "derives",
+      "note": "RationalBoostGroup (Normalized, boost) is imported for dilate_not_boost and dilate_comm_boost."
+    },
+    {
+      "from": "DER-12601",
+      "to": "OWE-6393",
+      "kind": "extends_to",
+      "note": "DER-12601 discharges the recovered dilation claim in one spatial dimension; the two-dimensional fixture is a Rust check."
     }
   ],
   "terms_catalog": {
@@ -165850,7 +165931,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 772,
+      "count": 773,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -165863,9 +165944,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14465 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2633 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2583 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3415-node derivation DAG is explicitly typed as DERIVED (772), OWED (2633), or IMAGINED (10), all 14465 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 773 derived results (checked by 14477 constructive Lean 4.33.0 theorems across 576 modules with 100% theorem coverage and Rust check programs), 2633 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3416-node derivation DAG is explicitly typed as DERIVED (773), OWED (2633), or IMAGINED (10), all 14477 theorems across 576 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

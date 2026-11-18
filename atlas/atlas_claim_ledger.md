@@ -11316,6 +11316,17 @@ In lean4/WitnessedDifference/RationalBoostGroup.lean (imports RationalLorentzBoo
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/rational_boost_group/README.md) · [Lean](../lean4/WitnessedDifference/RationalBoostGroup.lean) · [Lean receipt](../dag/derivations/09_information/rational_boost_group/lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/rational_boost_group.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_rational_boost_group.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `lorentzian_interval_terms` (from [OWE-10600](#owe-10600))
 
+<a id="der-12601"></a>
+
+## DER-12601 · Scale is not kept: positive dilation keeps the future cone exactly and multiplies the interval by L^2
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/ConeDilation.lean (imports RationalBoostGroup, DER-12600; rationals; c = 1; one spatial dimension; Milestone 6 sub-derivation 6). On the terms of OWE-10600, with dilate L (t, x) = (L t, L x) and the future cone 0 <= t and x^2 <= t^2: (1) dilation multiplies the interval by L^2 (interval_dilate); (2) for L > 0 it keeps and reflects the future cone, so an event is in the cone iff its image is (dilate_keeps_cone, dilate_reflects_cone, dilate_cone_iff); (3) it keeps the interval of every displacement exactly when L^2 = 1 (dilate_keeps_interval_iff); (4) for L^2 != 1 it is no normalized boost, differing at (1, 0), and it commutes with every boost (dilate_not_boost, dilate_comm_boost); (5) (1, 0) and (2, 0) are both in the future cone with intervals 1 and 4, so the interval is not a function of cone membership (cone_does_not_determine_interval, interval_not_function_of_cone); (6) the fixture L = 2: 1 -> 4, -3 -> -12, and (1, 1) stays on the cone (dilation_fixture). Maps reading: the cone readout descends along dilations and boosts; the interval descends along boosts and not along dilations with L^2 != 1. A Rust mirror checks in one and two spatial dimensions, with exact rationals, the OWE-6393 fixture t = 1, x = (1, 1), L = 2 (l1 radius 2, Euclidean radius^2 2, interval -1 -> -4), cone keeping for the Euclidean and Manhattan cones and L^2 scaling on grids of 49 and 343 events and six scales, that L = -1 keeps the interval but swaps future and past, and that the two dilation-invariant cones differ at (1, (3/5, 3/5)), so dilation invariance fixes neither scale nor isotropy. Not claimed: two-dimensional statements in Lean; which scale a walk picks (6.4). Seven statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/cone_dilation/README.md) · [Lean](../lean4/WitnessedDifference/ConeDilation.lean) · [Lean receipt](../dag/derivations/09_information/cone_dilation/lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/cone_dilation.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_cone_dilation.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_cone_dilation_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `lorentzian_interval_terms` (from [OWE-10600](#owe-10600))
+
 <a id="owe-10600"></a>
 
 ## OWE-10600 · Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied
@@ -39507,10 +39518,11 @@ Recovered claim (low value): Boundary matrices alone do not determine a cup prod
 
 ## OWE-6393 · Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged in one spatial dimension by DER-12601 (interval_dilate, dilate_cone_iff, dilate_keeps_interval_iff, interval_not_function_of_cone, dilation_fixture); the two-dimensional fixture below and the Euclidean/Manhattan split are Rust checks there. Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharged by [DER-12601](#der-12601)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [TFQ-0608](#tfq-0608)
 

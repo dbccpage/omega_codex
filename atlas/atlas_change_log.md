@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Milestone 6, slice 6: scale is not kept
+
+[DER-12601](atlas_claim_ledger.md#der-12601): a positive dilation keeps the future cone exactly and multiplies the interval by L squared; the cone readout does not determine the interval. It discharges [OWE-6393](atlas_claim_ledger.md#owe-6393) in one spatial dimension; the two-dimensional fixture is a Rust check. Axioms `propext` and `Quot.sound`; seven statement mutations fail to compile. Nothing was deleted.
+
 ## Milestone 6, slice 1: rational boosts as a group
 
 [DER-12600](atlas_claim_ledger.md#der-12600) takes the rational boosts of DER-9708 as the object: they compose to a commutative group, the Doppler factor k = a + b multiplies, and every nonzero rational k gives exactly one normalized pair, so the boosts are the nonzero rationals under multiplication. The interval, the boost form and the normalization stay supplied terms, booked as [OWE-10600](atlas_claim_ledger.md#owe-10600). Axioms `propext` and `Quot.sound`; eight statement mutations fail to compile. Nothing was deleted.

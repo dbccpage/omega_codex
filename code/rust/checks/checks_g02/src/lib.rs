@@ -9,6 +9,7 @@
 pub mod lean_checker;
 pub mod corner_holonomy;
 pub mod rational_boost_group;
+pub mod cone_dilation;
 pub mod shift_sum_phi_one;
 pub mod unordered_pointing;
 pub mod one_way_reading;
