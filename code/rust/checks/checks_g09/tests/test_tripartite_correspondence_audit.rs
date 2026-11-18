@@ -64,7 +64,7 @@ fn schema_and_summary_totals() {
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 1263);
+    assert_eq!(summary["rust_files_present"], 1266);
     assert_eq!(summary["rust_mechanized_nodes_count"], 344);
 }
 
