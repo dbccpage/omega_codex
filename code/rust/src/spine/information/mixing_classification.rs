@@ -13,21 +13,73 @@
 //! Legacy source: none. Milestone 3 (L1 to L2). Integers only, no floats. Rational forms are
 //! replayed after clearing denominators (weight keeping is homogeneous, so a form and its
 //! integer multiple keep weight together). Finite boxes are a mirror, not a proof.
+//!
+//! Range: every operation is exact or fails. `try_qf` and `try_keeps_at` return
+//! [`OutOfRange`] when an intermediate value leaves `i64` / `i128`; the other functions use
+//! checked arithmetic and panic with an explicit out-of-range message, in debug and release
+//! builds alike. An overflow is never turned into a mathematical verdict. `psd` is exact on all
+//! of `i64`.
 
 /// A Gaussian integer `m + n i` as `(m, n)`.
 pub type P = (i64, i64);
 
-/// Lean `qf`: `A m^2 + D m n + C n^2` (with `D = 2B`).
-pub fn qf(a: i64, d: i64, c: i64, z: P) -> i128 {
-    let (m, n) = (z.0 as i128, z.1 as i128);
-    (a as i128) * m * m + (d as i128) * m * n + (c as i128) * n * n
+/// An exact value did not fit the fixed-width integers. Not a verdict.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct OutOfRange;
+
+const OUT_OF_RANGE: &str = "mixing_classification: exact value out of the i64/i128 range (no verdict)";
+
+/// Unwrap a checked operation or stop with the explicit out-of-range message.
+fn ck<T>(x: Option<T>) -> T {
+    x.expect(OUT_OF_RANGE)
 }
 
-/// Lean `KeepsAt` at scale `p / q` for sector functions `u`, `v`.
+fn add64(a: i64, b: i64) -> i64 {
+    ck(a.checked_add(b))
+}
+
+fn sub64(a: i64, b: i64) -> i64 {
+    ck(a.checked_sub(b))
+}
+
+fn neg64(a: i64) -> i64 {
+    ck(a.checked_neg())
+}
+
+/// Lean `qf`: `A m^2 + D m n + C n^2` (with `D = 2B`).
+pub fn try_qf(a: i64, d: i64, c: i64, z: P) -> Result<i128, OutOfRange> {
+    let (m, n) = (z.0 as i128, z.1 as i128);
+    let t = |k: i64, x: i128, y: i128| (k as i128).checked_mul(x)?.checked_mul(y);
+    t(a, m, m)
+        .and_then(|x| x.checked_add(t(d, m, n)?))
+        .and_then(|x| x.checked_add(t(c, n, n)?))
+        .ok_or(OutOfRange)
+}
+
+/// [`try_qf`], stopping with the out-of-range message instead of a value.
+pub fn qf(a: i64, d: i64, c: i64, z: P) -> i128 {
+    ck(try_qf(a, d, c, z).ok())
+}
+
+/// Lean `KeepsAt` at scale `p / q` for sector functions `u`, `v`, exact or [`OutOfRange`].
+pub fn try_keeps_at(
+    u: &dyn Fn(P) -> i128,
+    v: &dyn Fn(P) -> i128,
+    p: i128,
+    q: i128,
+    a: P,
+    b: P,
+) -> Result<bool, OutOfRange> {
+    let s = (a.0.checked_add(b.0).ok_or(OutOfRange)?, a.1.checked_add(b.1).ok_or(OutOfRange)?);
+    let d = (a.0.checked_sub(b.0).ok_or(OutOfRange)?, a.1.checked_sub(b.1).ok_or(OutOfRange)?);
+    let lhs = u(s).checked_add(v(d)).and_then(|x| q.checked_mul(x)).ok_or(OutOfRange)?;
+    let rhs = u(a).checked_add(v(b)).and_then(|x| p.checked_mul(x)).ok_or(OutOfRange)?;
+    Ok(lhs == rhs)
+}
+
+/// [`try_keeps_at`], stopping with the out-of-range message instead of a verdict.
 pub fn keeps_at(u: &dyn Fn(P) -> i128, v: &dyn Fn(P) -> i128, p: i128, q: i128, a: P, b: P) -> bool {
-    let s = (a.0 + b.0, a.1 + b.1);
-    let d = (a.0 - b.0, a.1 - b.1);
-    q * (u(s) + v(d)) == p * (u(a) + v(b))
+    ck(try_keeps_at(u, v, p, q, a, b).ok())
 }
 
 /// All Gaussian integers with both parts in `-r..=r`.
@@ -67,7 +119,8 @@ pub fn six_form_checks(r: i64) -> (usize, usize) {
 
 /// Lean `nonneg_iff_psd`, right side.
 pub fn psd(a: i64, d: i64, c: i64) -> bool {
-    a >= 0 && c >= 0 && (d as i128) * (d as i128) <= 4 * (a as i128) * (c as i128)
+    // exact on all of i64: d² < 2^126 and 4ac < 2^128 fit u128 once a, c >= 0
+    a >= 0 && c >= 0 && (d.unsigned_abs() as u128).pow(2) <= 4 * (a as u128) * (c as u128)
 }
 
 /// Nonnegativity of the form on the box.
@@ -77,7 +130,7 @@ pub fn nonneg_on_box(a: i64, d: i64, c: i64, r: i64) -> bool {
 
 /// Lean `rot`: `z -> i z`.
 pub fn rot(z: P) -> P {
-    (-z.1, z.0)
+    (neg64(z.1), z.0)
 }
 
 /// Quarter-turn invariance of the form on the box.
@@ -87,7 +140,7 @@ pub fn quarter_turn_on_box(a: i64, d: i64, c: i64, r: i64) -> bool {
 
 /// Lean `axial`.
 pub fn axial(x: P) -> [(P, P); 4] {
-    [(x, (0, 0)), ((0, 0), x), ((-x.0, -x.1), (0, 0)), ((0, 0), (-x.0, -x.1))]
+    [(x, (0, 0)), ((0, 0), x), ((neg64(x.0), neg64(x.1)), (0, 0)), ((0, 0), (neg64(x.0), neg64(x.1)))]
 }
 
 /// Lean `S17`.
@@ -111,32 +164,33 @@ pub fn qloc(z: P) -> i128 {
 
 /// Lean `uPert` with `z* = (zs, 0)`: `|z|^2` plus one unit at `z*`.
 pub fn u_pert(zs: i64, z: P) -> i128 {
-    qf(1, 0, 1, z) + if z == (zs, 0) { 1 } else { 0 }
+    ck(qf(1, 0, 1, z).checked_add(if z == (zs, 0) { 1 } else { 0 }))
 }
 
 /// Lean `M` of `WeightKeepingNotForced`.
 pub fn mix(s: P) -> P {
-    (s.0 + s.1, s.0 - s.1)
+    (add64(s.0, s.1), sub64(s.0, s.1))
 }
 
 /// Lean `I`: the integer decoder (Euclidean division by 2; exact on the output alphabet).
 pub fn decode(t: P) -> P {
-    ((t.0 + t.1).div_euclid(2), (t.0 - t.1).div_euclid(2))
+    (add64(t.0, t.1).div_euclid(2), sub64(t.0, t.1).div_euclid(2))
 }
 
 /// Lean `InC`.
 pub fn in_c(n: i64, s: P) -> bool {
-    s.0.abs() <= n && s.1.abs() <= n
+    n >= 0 && s.0.unsigned_abs() <= n as u64 && s.1.unsigned_abs() <= n as u64
 }
 
 /// Lean `InD`.
 pub fn in_d(n: i64, t: P) -> bool {
-    (t.0 - t.1).rem_euclid(2) == 0 && (t.0 + t.1).abs() <= 2 * n && (t.0 - t.1).abs() <= 2 * n
+    let (u, v) = (t.0 as i128 + t.1 as i128, t.0 as i128 - t.1 as i128);
+    v.rem_euclid(2) == 0 && u.abs() <= 2 * n as i128 && v.abs() <= 2 * n as i128
 }
 
 /// Lean `R1`: `|a| + |b|`.
 pub fn r1(s: P) -> u64 {
-    s.0.unsigned_abs() + s.1.unsigned_abs()
+    ck(s.0.unsigned_abs().checked_add(s.1.unsigned_abs()))
 }
 
 /// The set of rational scales `R1(M s) / R1(s)` on `C n`, as reduced pairs `(num, den)`,
@@ -173,7 +227,9 @@ pub type Mat = Vec<Vec<i64>>;
 pub fn apply(t: &Mat, a: &[P]) -> Vec<P> {
     t.iter()
         .map(|row| {
-            row.iter().zip(a).fold((0i64, 0i64), |acc, (&c, &z)| (acc.0 + c * z.0, acc.1 + c * z.1))
+            row.iter().zip(a).fold((0i64, 0i64), |acc, (&c, &z)| {
+                    (ck(c.checked_mul(z.0).and_then(|x| x.checked_add(acc.0))), ck(c.checked_mul(z.1).and_then(|x| x.checked_add(acc.1))))
+                })
         })
         .collect()
 }
@@ -181,13 +237,13 @@ pub fn apply(t: &Mat, a: &[P]) -> Vec<P> {
 /// `Tᵀ T`.
 pub fn gram(t: &Mat) -> Mat {
     let n = t.len();
-    (0..n).map(|j| (0..n).map(|l| (0..n).map(|i| t[i][j] * t[i][l]).sum()).collect()).collect()
+    (0..n).map(|j| (0..n).map(|l| (0..n).fold(0i64, |acc, i| ck(t[i][j].checked_mul(t[i][l]).and_then(|x| x.checked_add(acc))))).collect()).collect()
 }
 
 /// `Tᵀ diag(w) T`.
 pub fn weighted_gram(t: &Mat, w: &[i64]) -> Mat {
     let n = t.len();
-    (0..n).map(|j| (0..n).map(|l| (0..n).map(|i| t[i][j] * w[i] * t[i][l]).sum()).collect()).collect()
+    (0..n).map(|j| (0..n).map(|l| (0..n).fold(0i64, |acc, i| ck(t[i][j].checked_mul(w[i]).and_then(|x| x.checked_mul(t[i][l])).and_then(|x| x.checked_add(acc))))).collect()).collect()
 }
 
 /// `k I`.
@@ -221,7 +277,7 @@ pub fn cyclic(n: usize) -> Mat {
 
 /// Separable readout with sector functions `u`.
 pub fn readout(u: &[&dyn Fn(P) -> i128], a: &[P]) -> i128 {
-    u.iter().zip(a).map(|(f, &z)| f(z)).sum()
+    u.iter().zip(a).fold(0i128, |acc, (f, &z)| ck(acc.checked_add(f(z))))
 }
 
 /// All states in `{0, 1, i}^n`.
@@ -336,17 +392,17 @@ pub fn cyclic_sampled_census(n: usize) -> (usize, usize) {
 
 /// `M (m, n) = (m + n, m - n)` on one pair.
 pub fn m_map(z: P) -> P {
-    (z.0 + z.1, z.0 - z.1)
+    (add64(z.0, z.1), sub64(z.0, z.1))
 }
 
 /// `M' (m, n) = (m - n, m + n)` on one pair.
 pub fn m_prime(z: P) -> P {
-    (z.0 - z.1, z.0 + z.1)
+    (sub64(z.0, z.1), add64(z.0, z.1))
 }
 
 /// Does the form keep weight at scale 2 under `map` on the box?
 pub fn form_law_on_box(a: i64, d: i64, c: i64, map: fn(P) -> P, r: i64) -> bool {
-    gaussian_box(r).into_iter().all(|z| qf(a, d, c, map(z)) == 2 * qf(a, d, c, z))
+    gaussian_box(r).into_iter().all(|z| qf(a, d, c, map(z)) == ck(qf(a, d, c, z).checked_mul(2)))
 }
 
 /// Lean `q3`: split readout by residues mod 3.
@@ -377,7 +433,7 @@ pub fn depth_block_keeps(k: u32) -> bool {
 /// The square readout of unit weight, `m² + n²`.
 pub fn e_norm(z: P) -> i128 {
     let (m, n) = (z.0 as i128, z.1 as i128);
-    m * m + n * n
+    ck((m * m).checked_add(n * n))
 }
 
 /// The mark count `|m| + |n|`.
@@ -391,7 +447,7 @@ fn gcd_i(a: i128, b: i128) -> i128 {
 
 /// The gcd of the values of `w · E` on the box of radius `r`.
 pub fn value_gcd_on_box(w: i128, r: i64) -> i128 {
-    gaussian_box(r).into_iter().fold(0, |g, z| gcd_i(g, w * e_norm(z)))
+    gaussian_box(r).into_iter().fold(0, |g, z| gcd_i(g, ck(w.checked_mul(e_norm(z)))))
 }
 
 /// The coprime weight `w = den / num` for the lattice `M^r ℤ²` (`r` in -1..=1), as a reduced

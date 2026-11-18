@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/InnerSeparability.lean",
-  "source_sha256": "f12a052d784db080bc96c211ad217d2c28748964b9462fe159977fc9314603f8",
+  "source_sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0",
   "direct_imports": {
     "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
   },
@@ -10,7 +10,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 9,
+  "theorems_checked": 10,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -49,6 +49,10 @@
       "Quot.sound"
     ],
     "mod3_certificate_without_background": [
+      "propext",
+      "Quot.sound"
+    ],
+    "outer_mixing_not_enough": [
       "propext",
       "Quot.sound"
     ]

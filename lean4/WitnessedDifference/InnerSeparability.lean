@@ -207,4 +207,23 @@ theorem mod3_certificate_without_background :
     rw [va] at a; rw [vb] at b
     omega
 
+/-- **Outer mixing and inner separability are not enough.** `m² + 2n²` is split, nonnegative and
+kept by the two-sector mixing of DER-12301 (`anisotropic_keeps`), is no multiple of `m² + n²`
+(`anisotropic_not_norm`), and satisfies the inner mixing law at no scale: at `(1,0)` it needs
+`p = 3k`, at `(0,1)` it needs `2p = 3k`. So the inner law is a separate application of the
+mixing term, to the two coordinates inside one sector. -/
+theorem outer_mixing_not_enough :
+    Split (qf 1 0 2) ∧ (∀ z, 0 ≤ qf 1 0 2 z) ∧ Keeps (qf 1 0 2) (qf 1 0 2) 2 1 ∧
+      (¬ ∃ w : Int, ∀ z, qf 1 0 2 z = w * norm z) ∧ ∀ p k : Int, 0 < k → ¬ MixLaw (qf 1 0 2) p k := by
+  refine ⟨fun m n => ?_, fun z => ?_, anisotropic_keeps, anisotropic_not_norm, fun p k hk h => ?_⟩
+  · simp only [qf]; int_ring
+  · simp only [qf]
+    have h1 := sq_nonneg_int z.1
+    have h2 := sq_nonneg_int z.2
+    omega
+  · have a := h 1 0
+    have b := h 0 1
+    simp only [qf] at a b
+    omega
+
 end WitnessedDifference.InnerSeparability

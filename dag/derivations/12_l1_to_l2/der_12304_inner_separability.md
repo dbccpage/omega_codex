@@ -4,20 +4,27 @@ Milestone 3 (L1 to L2), after [DER-12301](der_12301_mixing_classification.md). O
 and OWE-10305. Source: an external model run (ChatGPT GPT-6 Astra Pro, 2026-11-18) whose Lean was
 axioms only; the proofs here are new.
 
-- Lean: [`lean4/WitnessedDifference/InnerSeparability.lean`](../../../lean4/WitnessedDifference/InnerSeparability.lean), 9 theorems, core only, imports `WitnessedDifference.MixingClassification`, axioms within `propext` and `Quot.sound`.
+- Lean: [`lean4/WitnessedDifference/InnerSeparability.lean`](../../../lean4/WitnessedDifference/InnerSeparability.lean), 10 theorems, core only, imports `WitnessedDifference.MixingClassification`, axioms within `propext` and `Quot.sound`.
 - Receipt: [`lean_receipts/wdp_inner_separability_verification.json`](lean_receipts/wdp_inner_separability_verification.json).
 - Rust: [`mixing_classification.rs`](../../../code/rust/src/spine/information/mixing_classification.rs); checks in [`test_mixing_classification.rs`](../../../code/rust/checks/checks_g07/tests/test_mixing_classification.rs) (module `inner_separability`) and 6 statement mutations in [`test_inner_separability_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_inner_separability_mutations.rs).
 
 ## In plain words
 
-DER-12301 left a gap: mixing keeps every PSD form, and the square of the modulus needed the
-quarter turn. Here is a bookkeeping term that closes the gap instead: read the inner pair by the
-same additive rule as the outer pair, `q(m, n) = q(m, 0) + q(0, n)` (inner separability). With
-it, *any* nonnegative readout kept by `M(m, n) = (m + n, m − n)` is zero or `w(m² + n²)` at
-scale 2. No quadratic shape is assumed; the proof uses the four axial states and the
-second-difference recurrence of DER-12301 on one coordinate.
+DER-12301 concerns mixing two Gaussian sectors: `q(a + b) + q(a − b) = 2(q(a) + q(b))` keeps
+every PSD form, and the square of the modulus needed the quarter turn. A second route applies
+the mixing term a second time, to the two coordinates *inside* each sector,
+`k q(m + n, m − n) = p q(m, n)`, and additionally assumes inner separability: the inner pair is
+read by the same additive rule as the outer pair, `q(m, n) = q(m, 0) + q(0, n)`. These inner
+terms together force the squared modulus: *any* nonnegative split readout kept by the inner law
+is zero or `w(m² + n²)` at scale 2. No quadratic shape is assumed; the proof uses the four
+axial states and the second-difference recurrence of DER-12301 on one coordinate.
 
-The term is recorded as `inner_separability_terms` (OWE-10304). Reading `w` as a probability is
+Inner separability alone, with only the two-sector mixing of DER-12301, is not enough:
+`m² + 2n²` is split, nonnegative and kept by two-sector mixing, is not `w(m² + n²)`, and keeps
+the inner law at no scale (at `(1,0)` it needs `p = 3k`, at `(0,1)` it needs `2p = 3k`)
+(`outer_mixing_not_enough`).
+
+The term is recorded as `inner_separability_terms` (OWE-10304); it has force only with the inner mixing law beside it. Reading `w` as a probability is
 a separate, interpretive term (`weight_as_probability_terms`, OWE-10305), not checked here.
 
 ## Inside the quadratic family
@@ -44,7 +51,8 @@ to 3; not in Lean).
 ## Why it matters
 
 **Physics.** There are now two exact routes to `|z|²` from mixing: a symmetry term (quarter turn,
-OWE-10301) or a bookkeeping term (inner separability, OWE-10304). The second reads the phase pair
+OWE-10301) or bookkeeping terms (inner separability, OWE-10304, with the mixing term applied
+inside each sector as well as between sectors). The second reads the phase pair
 the same way as the sector pair, which is closer to "presentations all the way down".
 
 **Reasoning engine.** A two-number certificate is enough to tell the square from the rest, but

@@ -1,7 +1,7 @@
 import WitnessedDifference.MixingClassification
 
 /-!
-# More sectors: Hadamard mixing keeps the same quadratic family, cyclic mixing keeps nothing (DER-12303)
+# More sectors: Hadamard mixing keeps the same quadratic family, the cyclic sum map I + S keeps nothing (DER-12303)
 
 Milestone 3 (L1 to L2), the N-sector follow-up to DER-12301. A state is a tuple of Gaussian
 integers, a readout is separable `Σ u_j (a_j)` with nonnegative, zero-normalised integer sector
@@ -98,7 +98,7 @@ theorem h4_perturbation_witness :
       norm (h4o3 (5, 0) (0, 0) (0, 0) (0, 0)) + norm (h4o4 (5, 0) (0, 0) (0, 0) (0, 0)) = 101 := by
   decide
 
-/-! ## Cyclic mixing `a_j ↦ a_j + a_{j+1}` -/
+/-! ## The cyclic sum map `I + S`, `a_j ↦ a_j + a_{j+1}` (not the shift `S`) -/
 
 /-- Weight keeping under the cyclic map for `N = 3`. -/
 def KeepsCyc3 (u1 u2 u3 : P → Int) (p q : Int) : Prop :=

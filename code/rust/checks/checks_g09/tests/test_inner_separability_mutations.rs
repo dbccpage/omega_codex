@@ -42,6 +42,11 @@ const TABLE: &[Mutation] = &[
         "      ¬ ∃ w : Int, ∀ m n, q3 (m, n) = w * (m * m + n * n) := by",
         "      ∃ w : Int, ∀ m n, q3 (m, n) = w * (m * m + n * n) := by",
     ),
+    (
+        "M07_inner_law_without_positive_k",
+        "      (¬ ∃ w : Int, ∀ z, qf 1 0 2 z = w * norm z) ∧ ∀ p k : Int, 0 < k → ¬ MixLaw (qf 1 0 2) p k := by",
+        "      (¬ ∃ w : Int, ∀ z, qf 1 0 2 z = w * norm z) ∧ ∀ p k : Int, 0 ≤ k → ¬ MixLaw (qf 1 0 2) p k := by",
+    ),
 ];
 
 fn harness() -> Harness {
@@ -53,7 +58,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 6);
+    assert_eq!(TABLE.len(), 7);
     harness().assert_table_well_formed(TABLE);
 }
 

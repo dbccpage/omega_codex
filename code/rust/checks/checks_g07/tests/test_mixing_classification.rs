@@ -317,3 +317,60 @@ mod unit_calibration {
         }
     }
 }
+
+/// Review of 2026-11-18: values outside the fixed-width range give an explicit out-of-range
+/// result or stop, never a verdict. Run in debug and with `--release`.
+mod range_boundary {
+    use omega_codex_kernels::spine::information::mixing_classification::{
+        keeps_at, psd, qf, try_keeps_at, try_qf, OutOfRange,
+    };
+
+    fn norm(z: (i64, i64)) -> i128 {
+        qf(1, 0, 1, z)
+    }
+
+    #[test]
+    fn scale_eighteen_at_two_to_the_62_is_out_of_range() {
+        // exact sides 2^125 and 18 · 2^124 differ by 2^128; i128 cannot hold the right side
+        assert_eq!(try_keeps_at(&norm, &norm, 18, 1, (1i64 << 62, 0), (0, 0)), Err(OutOfRange));
+        // inside the range the same point gets its true verdict
+        assert_eq!(try_keeps_at(&norm, &norm, 2, 1, (1i64 << 62, 0), (0, 0)), Ok(true));
+    }
+
+    #[test]
+    #[should_panic(expected = "out of the i64/i128 range")]
+    fn keeps_at_stops_instead_of_answering() {
+        keeps_at(&norm, &norm, 18, 1, (1i64 << 62, 0), (0, 0));
+    }
+
+    #[test]
+    fn psd_is_exact_at_the_ends_of_i64() {
+        assert!(psd(i64::MAX, 0, i64::MAX));
+        assert!(psd(i64::MAX, i64::MIN + 1, i64::MAX));
+        assert!(!psd(1, i64::MIN, 1));
+        assert!(!psd(i64::MIN, 0, i64::MAX));
+    }
+
+    #[test]
+    fn qf_reports_out_of_range() {
+        assert_eq!(try_qf(i64::MAX, 0, 0, (i64::MAX, 0)), Err(OutOfRange));
+        assert_eq!(try_qf(1, 0, 1, (1i64 << 62, 0)), Ok(1i128 << 124));
+    }
+}
+
+/// Review of 2026-11-18: a non-orthogonal sign matrix can keep a signed additive summary.
+mod signed_summary {
+    use omega_codex_kernels::spine::information::mixing_classification::{apply, gaussian_box, gram, scalar, Mat};
+
+    #[test]
+    fn all_ones_keeps_the_real_part_sum() {
+        let t: Mat = vec![vec![1, 1], vec![1, 1]];
+        assert_ne!(gram(&t), scalar(2, 2));
+        let r = |a: &[(i64, i64)]| -> i64 { a.iter().map(|z| z.0).sum() };
+        for a in gaussian_box(3) {
+            for b in gaussian_box(3) {
+                assert_eq!(r(&apply(&t, &[a, b])), 2 * r(&[a, b]));
+            }
+        }
+    }
+}
