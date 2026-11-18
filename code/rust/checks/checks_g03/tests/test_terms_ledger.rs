@@ -96,19 +96,19 @@ fn stage_0_baseline_numbers_and_row_invariants() -> Result<(), String> {
         );
     }
 
-    // Pins updated from eade98c9 to b13b3b83 (PR 316) and 4586b22d (PR 317):
+    // Pins updated from eade98c9 to b13b3b83 (PR 316), 4586b22d (PR 317), and 3d32bae6 (PR 318):
     // main-line counts unchanged (396 nodes, 74 distinct terms, 74 OPEN, rungs 7/12/22/16/11/22/20);
     // catalog_terms moved from 104 to 112;
-    // s0_lean_core_host_holders moved from 905 to 911 to 917;
+    // s0_lean_core_host_holders moved from 905 to 911 to 917 to 919;
     // recovered_claim_intake_holders unchanged at 2401;
-    // next_owed obligations moved from 2599 open / 2244 ready to 2608 / 2252 to 2611 / 2255.
+    // next_owed obligations moved from 2599 open / 2244 ready to 2608 / 2252 to 2611 / 2255 to 2612 / 2256.
     assert_eq!(s.catalog_terms, 112);
     assert_eq!(s.catalog_open_terms, 112);
     assert_eq!(s.catalog_retired_terms, 0);
-    assert_eq!(s.s0_lean_core_host_holders, 917);
+    assert_eq!(s.s0_lean_core_host_holders, 919);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2611);
-    assert_eq!(s.ready_obligations, 2255);
+    assert_eq!(s.open_obligations, 2612);
+    assert_eq!(s.ready_obligations, 2256);
 
     assert_eq!(ledger.rows.len(), 112);
     let mut main_line_row_count: usize = 0;

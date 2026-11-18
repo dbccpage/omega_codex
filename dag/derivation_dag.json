@@ -6515,6 +6515,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.ReportClosure",
+      "source": "lean4/Reasoning/ReportClosure.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_closure_verification.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -124466,6 +124476,76 @@
           "dag/derivations/test_civ/der_10604_identity_across_presentations.md"
         ]
       }
+    },
+    {
+      "id": "DER-13004",
+      "code": "REPORT-CLOSURE",
+      "title": "Holonomy does not force a point of view: a readout is recoverable from shared reports exactly when no pair identified by all of them differs",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "Recorded negative, with its finite theorems, in lean4/Reasoning/ReportClosure.lean (core only, axioms within propext and Quot.sound; imports Reasoning.WalkHolonomy). Claim refused: a nonzero relative tally at a returning report (DER-13002, DER-13003) forces a point of view, an intrinsically private tally, or a report of an inner side ('to know it, be him'). That is not a theorem: the inference fails at the step from 'this report omits a distinction' to 'every report must omit it'. Replacements: for a finite family of jointly used reports, a readout is recoverable from the joint report exactly when no two records identified by every report differ in it (closure_iff, with the factor built by search, findJoint_spec); failure of closure is exactly such a residue pair (residue_iff), a residue relative to the declared family and not one that survives every enlargement of it. With indicator reports only, dropping any one leaves a residue (indicator_sharp). The Rust check shows that all n - 1 of them can be needed; two reports each insufficient can be jointly sufficient (combined_reports). A readout descends through a faithful copy of itself (faithful_report). At a reunion the arrangement returns and the relative count changes by 1 (tallies 2 and 1), and each self-tally is a function of itself (copy_protocol). The Rust replay also checks that each tally is recoverable from the arrangement together with the copy sent to the other. Tallies known only through differences along links are fixed up to one constant on everything a root reaches (relative_offset); a full state carrying its counter has every closed walk tally zero, so a returning coarse report is not a returning full state (counter_lift). Passages tagged by participant (the sigma type, a neutral catalogue) give an indexed decoder where the report alone fails (tagged_catalogue). The flag 'this report is ambiguous for this readout' is itself a function of the report (ambiguity_flag_descends). Terms that do not mention a fresh predicate are met by its empty and its full expansion (fresh_predicate_free). The Rust kernel code/rust/src/spine/information/report_closure.rs returns the joint decoder or the residue pair, refuses tables that do not share one record domain, and refines a start report q by adding reports that split a residue; its test checks on every start report, pair of available reports and readout on up to 3 records (160,434 cases) that refinement succeeds exactly when closure holds and adds at most n - |q(X)| reports, and that on indicators all n - 1 are needed for n up to 7. Verdict of the source (an external write-up, 'finite mind', 2026-11-18): passage bookkeeping removes the need for an extra container where the unmatched count happened; it leaves phenomenal experience untouched and does not derive the dynamics producing the count. Any phenomenal reading of a tally or predicate is owed as OWE-11004.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ReportClosure.lean",
+        "lean_module": "Reasoning.ReportClosure",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_closure_verification.json",
+        "lean_theorems": [
+          "findJoint_spec",
+          "closure_iff",
+          "residue_iff",
+          "indicator_sharp",
+          "combined_reports",
+          "faithful_report",
+          "copy_protocol",
+          "relative_offset",
+          "counter_lift",
+          "tagged_catalogue",
+          "ambiguity_flag_descends",
+          "fresh_predicate_free"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_report_closure.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13004_report_closure.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/report_closure.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-11004",
+      "code": "REPORT-CLOSURE-PHENOMENAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count",
+      "statement": "DER-13004 shows that a nonzero relative tally forces no private side: the tally is recoverable once suitable reports are shared, and a residue is relative to a declared family of reports. Owed: any reading of a tally, an ambiguity flag or a fresh predicate as experience, stated as terms both parties can check, with a test that distinguishes it from a residue that a further report removes. 'To know it, be him' is not a theorem and is not assumed.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13004_report_closure.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -170734,6 +170814,36 @@
       "to": "DER-13003",
       "kind": "extends_to",
       "note": "The integer additive case of the holonomy criterion, with explicit walks, transport and the reunion fixtures."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13004",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-11004",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the phenomenal remainder."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-13004",
+      "kind": "extends_to",
+      "note": "From one report to a family of jointly used reports: closure, its residue and the refinement bound."
+    },
+    {
+      "from": "DER-13003",
+      "to": "DER-13004",
+      "kind": "derives",
+      "note": "relative_offset and counter_lift use exact_tally and exact_closed_zero."
+    },
+    {
+      "from": "DER-13004",
+      "to": "OWE-11004",
+      "kind": "motivates_bridge",
+      "note": "No private side is forced; any phenomenal reading stays owed."
     }
   ],
   "terms_catalog": {
@@ -170852,11 +170962,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 808,
+      "count": 809,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2667,
+      "count": 2668,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -170865,9 +170975,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 808 derived results (checked by 15792 constructive Lean 4.33.0 theorems across 609 modules with 100% theorem coverage and Rust check programs), 2667 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2611 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3485-node derivation DAG is explicitly typed as DERIVED (808), OWED (2667), or IMAGINED (10), all 15792 theorems across 609 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 809 derived results (checked by 15804 constructive Lean 4.33.0 theorems across 610 modules with 100% theorem coverage and Rust check programs), 2668 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2612 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3487-node derivation DAG is explicitly typed as DERIVED (809), OWED (2668), or IMAGINED (10), all 15804 theorems across 610 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

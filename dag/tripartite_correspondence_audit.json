@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3485 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 644 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2828 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3487 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 645 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2829 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 644 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 343 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2611 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 645 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 344 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2612 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3485,
-    "perfected_count": 644,
+    "total_nodes": 3487,
+    "perfected_count": 645,
     "conditionally_perfected_count": 13,
-    "non_perfected_count": 2828,
+    "non_perfected_count": 2829,
     "bucket_counts": {
-      "DERIVED": 808,
-      "OWED": 2667,
+      "DERIVED": 809,
+      "OWED": 2668,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 797,
+      "lean_verified": 798,
       "lean_partial": 3,
-      "lean_missing": 2685,
-      "checks_present": 836,
-      "checks_missing": 2649,
+      "lean_missing": 2686,
+      "checks_present": 837,
+      "checks_missing": 2650,
       "gated_nodes": 276,
       "gated_execution_verified": 94,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 343,
-      "prose_documented": 3485,
+      "rust_mechanized": 344,
+      "prose_documented": 3487,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 821
+      "nodes_with_ungated_checks": 822
     },
-    "lean_formalized_total_theorems": 15792,
-    "lean_formalized_total_modules": 609,
-    "unique_rust_checks": 587,
-    "nodes_with_rust_checks_count": 836,
+    "lean_formalized_total_theorems": 15804,
+    "lean_formalized_total_modules": 610,
+    "unique_rust_checks": 588,
+    "nodes_with_rust_checks_count": 837,
     "rust_verified": true,
-    "rust_files_present": 1261,
-    "rust_mechanized_nodes_count": 343
+    "rust_files_present": 1266,
+    "rust_mechanized_nodes_count": 344
   },
   "perfected_nodes": [
     "DER-52",
@@ -696,7 +696,8 @@
     "DER-12305",
     "DER-13002",
     "DER-13003",
-    "DER-10604"
+    "DER-10604",
+    "DER-13004"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3541,7 +3542,8 @@
     "OWE-10309",
     "OWE-11002",
     "OWE-11003",
-    "OWE-8036"
+    "OWE-8036",
+    "OWE-11004"
   ],
   "nodes": [
     {
@@ -44264,13 +44266,14 @@
             "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "e76dc7010c278d62bc5b7937e8a43d81bddaa3f6aaf2cb406aa61d69d4655b9f",
+            "code/rust/checks/checks_g03/src/lib.rs": "8a410eeafb7526b70e50dec52796eb6da69fc5ea4a238d5a5fd326861b84e80a",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "94239dc2dbaaf72f09274daa0d4d1e3139bea31da1b8617d31326fb2984f7599",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44391,13 +44394,14 @@
             "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "e76dc7010c278d62bc5b7937e8a43d81bddaa3f6aaf2cb406aa61d69d4655b9f",
+            "code/rust/checks/checks_g03/src/lib.rs": "8a410eeafb7526b70e50dec52796eb6da69fc5ea4a238d5a5fd326861b84e80a",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "94239dc2dbaaf72f09274daa0d4d1e3139bea31da1b8617d31326fb2984f7599",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44421,13 +44425,14 @@
             "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "e76dc7010c278d62bc5b7937e8a43d81bddaa3f6aaf2cb406aa61d69d4655b9f",
+            "code/rust/checks/checks_g03/src/lib.rs": "8a410eeafb7526b70e50dec52796eb6da69fc5ea4a238d5a5fd326861b84e80a",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "94239dc2dbaaf72f09274daa0d4d1e3139bea31da1b8617d31326fb2984f7599",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44580,13 +44585,14 @@
             "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "e76dc7010c278d62bc5b7937e8a43d81bddaa3f6aaf2cb406aa61d69d4655b9f",
+            "code/rust/checks/checks_g03/src/lib.rs": "8a410eeafb7526b70e50dec52796eb6da69fc5ea4a238d5a5fd326861b84e80a",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "94239dc2dbaaf72f09274daa0d4d1e3139bea31da1b8617d31326fb2984f7599",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -266484,6 +266490,156 @@
           ],
           "research_map_refs": [
             "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-13004",
+      "code": "REPORT-CLOSURE",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Holonomy does not force a point of view: a readout is recoverable from shared reports exactly when no pair identified by all of them differs",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.ReportClosure",
+          "source_file": "lean4/Reasoning/ReportClosure.lean",
+          "receipt_file": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_closure_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "findJoint_spec",
+            "closure_iff",
+            "residue_iff",
+            "indicator_sharp",
+            "combined_reports",
+            "faithful_report",
+            "copy_protocol",
+            "relative_offset",
+            "counter_lift",
+            "tagged_catalogue",
+            "ambiguity_flag_descends",
+            "fresh_predicate_free"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g03/tests/test_report_closure.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g03/tests/test_report_closure.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/report_closure.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_reasoning/der_13004_report_closure.md"
+          ],
+          "research_map_refs": [
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-11004",
+      "code": "REPORT-CLOSURE-PHENOMENAL",
+      "bucket": "OWED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-11004). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_reasoning/der_13004_report_closure.md"
+          ],
+          "research_map_refs": [
+            "N28"
           ],
           "all_docs_exist": true
         }
