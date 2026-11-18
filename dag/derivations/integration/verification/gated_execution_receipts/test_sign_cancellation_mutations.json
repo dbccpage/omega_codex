@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_sign_cancellation_mutations.rs",
+  "nodes": [
+    "DER-12901"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_sign_cancellation_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "8fbe640adf8700c8f50d9dd4b861d2b05301e7c7",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:48:45+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_sign_cancellation_mutations.rs": "bb472c2e77f3953b86ca4894782636a85fed541b8f953d2a61489a592f700883",
+    "dag/derivations/07_computation/lean_receipts/computation_sign_cancellation_verification.json": "a5ca271f5f1d9faf996088a30efd2994e7defb9adacc6cf1b1b7d4d4ba578deb",
+    "lean4/Computation/SignCancellation.lean": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
