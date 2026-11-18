@@ -5,6 +5,18 @@
 [DER-12400](atlas_claim_ledger.md#der-12400), beside [DER-263](atlas_claim_ledger.md#der-263) and feeding [IMG-04](atlas_claim_ledger.md#img-04). [Derivation](../dag/derivations/10_quantum_intake/born_observer/der_12400_diagonal_retraction.md).
 
 Registered `lean4/BornObserver/DiagonalRetraction.lean` (27 theorems, core only, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/diagonal_retraction.rs`. Reading the diagonal after building a diagonal matrix gives the population back; the diagonal map is idempotent, additive, commutes with diagonal multiplication on both sides, is unchanged by diagonal unit phases and keeps positivity; the DER-263 phase sum equals its count |G|^n times the diagonal part, and determines it only for a nonempty phase list. Two fixtures mark the limits: the population report has no left inverse, and Hadamard conjugation descends to no map on populations. No Born reading is made; that is slice 4.2.
+## Milestone 6, slice 4: a one-component walk cannot mix
+
+[DER-12602](atlas_claim_ledger.md#der-12602): on one Gaussian-rational amplitude per site of Z/p with a nearest-neighbour update, propagation is finite for any taps, and for p >= 5 unitarity leaves only a phase times shift, stay or shift back; Z/3 and Z/4 mix, and two components spread. The walk is declared as terms in [OWE-10601](atlas_claim_ledger.md#owe-10601). Derivation: [scalar walk](../dag/derivations/09_information/scalar_walk_no_mixing/README.md).
+
+## Milestone 6, slice 6: scale is not kept
+
+[DER-12601](atlas_claim_ledger.md#der-12601): a positive dilation keeps the future cone exactly and multiplies the interval by L squared; the cone readout does not determine the interval. It discharges [OWE-6393](atlas_claim_ledger.md#owe-6393) in one spatial dimension; the two-dimensional fixture is a Rust check. Axioms `propext` and `Quot.sound`; seven statement mutations fail to compile. Nothing was deleted.
+
+## Milestone 6, slice 1: rational boosts as a group
+
+[DER-12600](atlas_claim_ledger.md#der-12600) takes the rational boosts of DER-9708 as the object: they compose to a commutative group, the Doppler factor k = a + b multiplies, and every nonzero rational k gives exactly one normalized pair, so the boosts are the nonzero rationals under multiplication. The interval, the boost form and the normalization stay supplied terms, booked as [OWE-10600](atlas_claim_ledger.md#owe-10600). Axioms `propext` and `Quot.sound`; eight statement mutations fail to compile. Nothing was deleted.
+
 ## Entropy versus min cut on one HaPPY patch (Milestone 8)
 
 [DER-12801](atlas_claim_ledger.md#der-12801). [Derivation](../dag/derivations/12_black_holes/der_12801_happy_mincut.md).
