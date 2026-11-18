@@ -1350,7 +1350,7 @@ Construct the functor from finite posets of local observer windows (causal diamo
 
 Bridge discrete L1 cochain transport defects and cyclic C2/C4 phase holonomies to L2 inner-product amplitudes via discrete Fourier/Parseval duality on finite groupoids. Remains IMAGINED: integer polarization uniqueness (DER-82) requires pricing reciprocity (OWE-14), capacity conservation (OWE-15), and a fixed real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois plurality boundary (DER-80). OmegaCodex carrier: the pairing exists under capacity conservation (DER-84, DER-85: pairing_from_law); capacity conservation is a priced admission (OWE-15) refuted by the counting capacity (DER-85: countCapacity_violates_law); this node stays IMAGINED.
 
-- Terms: `parseval_l2_pairing_terms`, `mixing_weight_keeping_terms` (from [OWE-10300](#owe-10300))
+- Terms: `parseval_l2_pairing_terms`
 - Defines admissions: `parseval_l2_pairing_terms`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
@@ -42230,4 +42230,4 @@ In lean4/WitnessedDifference/PowerChartSelector.lean (new core-only derivation; 
 OWED: DER-12300 checks in Lean that, among two-sector power charts with exponent p >= 1 and positive weights, keeping weight under the exchange (a, b) to (a + b, a - b) for every integer state selects equal weights and p = 2, and that the swap alone selects nothing. The selector uses one term that nothing upstream supplies: a readout must keep weight under the mixing map, for all states and with one scale. Owed: derive that term from an upstream node (for example from what a reversible re-presentation must preserve), or record it as a term IMG-03 holds on and say what is lost without it. Until then the step from the L1 gauges (DER-11040) to the equal-weight square (DER-12300) is conditional on this term, and IMG-03 stays IMAGINED.
 
 - [Derivation](../dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md) · raised by [DER-12300](#der-12300)
-- Defines terms: `mixing_weight_keeping_terms`, held by [IMG-03](#img-03)
+- Defines terms: `mixing_weight_keeping_terms` · bears on [IMG-03](#img-03)

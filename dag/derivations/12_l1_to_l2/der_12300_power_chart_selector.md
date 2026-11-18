@@ -34,7 +34,7 @@ term OWE-10300.
 | Allowed mixing map | the exchange `H(a, b) = (a + b, a − b)`; reversible over the rationals (`H H = 2`), not onto the integers |
 | Weight keeping | `G(H x) = c · G(x)` for **every** integer state `x`, one integer scale `c` |
 
-## What is proved
+## What is checked in Lean
 
 1. **Selector** (`selector`): for `p ≥ 1` and positive weights, `KeepsWeight w₀ w₁ p ↔ w₀ = w₁ ∧ p = 2`.
    The proof reads three states: `(1, 0)` and `(0, 1)` force equal weights and scale 2
@@ -93,6 +93,6 @@ a test an engine summary can be run against (Milestone 3.9 and Milestone 10).
 ## Open
 
 - **OWE-10300**: why a readout should keep weight under the mixing map for every state. IMG-03
-  now holds on this term (`mixing_weight_keeping_terms`).
+  waits on this term (`mixing_weight_keeping_terms`) besides OWE-14, OWE-15 and OWE-16.
 - Next slices of Milestone 3: more sectors and the full group of signed permutations with the
   exchange; rational exponents; the readout section and lost fibres (3.8).

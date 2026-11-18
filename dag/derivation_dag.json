@@ -9846,8 +9846,7 @@
         "rust_checks": []
       },
       "holds_on": [
-        "parseval_l2_pairing_terms",
-        "mixing_weight_keeping_terms"
+        "parseval_l2_pairing_terms"
       ],
       "defines_terms": [
         "parseval_l2_pairing_terms"
@@ -165750,8 +165749,8 @@
     {
       "from": "OWE-10300",
       "to": "IMG-03",
-      "kind": "supplies_terms",
-      "note": "IMG-03 holds on the term that a readout keeps weight under mixing (mixing_weight_keeping_terms)."
+      "kind": "motivates_bridge",
+      "note": "IMG-03 waits on the term that a readout keeps weight under mixing (mixing_weight_keeping_terms), besides OWE-14, OWE-15 and OWE-16."
     }
   ],
   "terms_catalog": {
