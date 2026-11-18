@@ -1,5 +1,12 @@
 # Atlas change log
 
+## A counted certificate check as an NP verifier (Milestone 9)
+
+[DER-12902](atlas_claim_ledger.md#der-12902), with [OWE-10900](atlas_claim_ledger.md#owe-10900). [Derivation](../dag/derivations/07_computation/der_12902_counted_np_verifier.md).
+
+Registered `lean4/Computation/CertificateVerifier.lean` (45 theorems, core only, dependencies within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/certificate_verifier.rs`. On one declared cost model the counted checker of DER-12900 is a polynomial verifier, and a language whose accepted instances have a witness inside that cubic budget is in NP of the model, by the definition in DER-191. The composition token `[true]` is accepted and is not a certificate encoding. The swap fixture checks at cost 29. A polynomial bound on certificate length for every reachable target is OWE-10900 and stays open, so unbounded reach is not placed in NP of this model. P versus NP (OWE-51), Cook-Levin (OWE-52), agreement with the standard classes (OWE-62) and a Turing-machine model (OWE-54) are not answered. Nothing was deleted.
+
+
 ## Mixing classification on Gaussian integers, weight keeping not forced, more sectors (Milestone 3)
 
 [DER-12301](atlas_claim_ledger.md#der-12301), [DER-12302](atlas_claim_ledger.md#der-12302) and [DER-12303](atlas_claim_ledger.md#der-12303), with [OWE-10301](atlas_claim_ledger.md#owe-10301), [OWE-10302](atlas_claim_ledger.md#owe-10302) and [OWE-10303](atlas_claim_ledger.md#owe-10303); updates [OWE-10300](atlas_claim_ledger.md#owe-10300) and the scope of [DER-12300](atlas_claim_ledger.md#der-12300). Derivations: [12301](../dag/derivations/12_l1_to_l2/der_12301_mixing_classification.md), [12302](../dag/derivations/12_l1_to_l2/der_12302_weight_keeping_not_forced.md), [12303](../dag/derivations/12_l1_to_l2/der_12303_sign_matrix_mixing.md).

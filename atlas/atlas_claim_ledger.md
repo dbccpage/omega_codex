@@ -42955,3 +42955,26 @@ OWED term: DER-12305 fixes w only relative to a chosen count. Calling the count 
 
 - [Derivation](../dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md) · raised by [DER-12305](#der-12305)
 - Defines terms: `physical_unit_identification_terms` · bears on [IMG-03](#img-03)
+
+<a id="der-12902"></a>
+
+## DER-12902 · A Counted Certificate Check Is a Polynomial Verifier, and Languages Cut by Its Cubic Witness Bound Are NP on This Cost Model
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Computation and complexity
+
+In lean4/Computation/CertificateVerifier.lean (Milestone 9, P versus NP: search against checking, sub-derivation 2; new core-only statements, dependencies within propext and Quot.sound; reuses the counted checker of DER-12900 and the class definitions of DER-191; layer operational specification): a reach instance (rules, start, target) and a certificate are written as one self-delimiting bit string (encInput, decInput_enc), and on every such string verifyCounted returns exactly checkC, answer and count (verify_encoded). The one program of certModel runs that verifier. Its step count is at most 5(|bits|+1)^3 (verify_cost_le, checker_poly), so the language it accepts is in P of this model (accepts_inP). A language of instances that have an accepted continuation inside that same cubic bound is in NP of this model (short_witness_np), by the definition in DER-191. The composition token [true] is accepted and is not an encoding of any certificate (token_is_not_a_certificate). An accepted encoding gives Reach (verify_sound). Fixture: the swap certificate (0,0),(0,1),(0,2) from 1 2 2 2 to 2 2 2 1 checks at cost 29 (swap3_verifier_cost), the wrong target 2 1 2 2 is refused (swap_wrong_refused), and that certificate is a short witness for the instance (swap3_has_short_witness). Scope: the polynomial is the checking budget of DER-12900, reused rather than a new measure; the witness bound is supplied for the languages placed in NP, and a polynomial bound on certificate length for every reachable target is not shown (OWE-10900), so unbounded reach is not placed in NP of this model. This is one declared cost model with one program. It is not a Turing-machine model (OWE-54). Cook-Levin is not imported (OWE-52). Agreement with the standard classes is not shown (OWE-62). P versus NP is not answered (OWE-51). Terms: Lean 4.33 core host; marks as bits; the unary encoding; the composition token [true]; the supplied cubic witness bound.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/07_computation/der_12902_counted_np_verifier.md) · [Lean](../lean4/Computation/CertificateVerifier.lean) · [Lean receipt](../dag/derivations/07_computation/lean_receipts/computation_certificate_verifier_verification.json) · [Rust module](../code/rust/src/spine/certificate_verifier.rs) · [Rust check 1](../code/rust/checks/checks_g08/tests/test_certificate_verifier.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_certificate_verifier_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-191](#der-191) (the definitions of the classes; its conditional status is not used) · Reuses: [DER-12900](#der-12900) · Bears on, does not answer: [OWE-51](#owe-51), [OWE-10900](#owe-10900)
+
+<a id="owe-10900"></a>
+
+## OWE-10900 · A polynomial bound on certificate bit length for every reachable target
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Owed bridges
+
+OWED: DER-12902 checks that, on one declared cost model, the counted certificate check of DER-12900 is a polynomial verifier, and that a language is in NP of that model when each accepted instance has a witness inside the cubic checking budget. What is not shown is a polynomial bound, in the length of the instance, on the bit length of some certificate for every reachable target. Owed: such a bound for the reach language of a declared rule list, or a recorded reason the bound does not hold for some rule lists. Until then unbounded reach is not placed in NP of this model. Whether P and NP agree stays open (OWE-51).
+
+- [Derivation](../dag/derivations/07_computation/der_12902_counted_np_verifier.md) · raised by [DER-12902](#der-12902)
+- Defines terms: `short_certificate_length_for_reach` · bears on [OWE-51](#owe-51)

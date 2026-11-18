@@ -6485,6 +6485,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Computation.CertificateVerifier",
+      "source": "lean4/Computation/CertificateVerifier.lean",
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_certificate_verifier_verification.json",
+      "theorems_checked": 45,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "nodes": [
@@ -124224,6 +124234,113 @@
           "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md"
         ]
       }
+    },
+    {
+      "id": "DER-12902",
+      "code": "M9-COUNTED-NP-VERIFIER",
+      "title": "A Counted Certificate Check Is a Polynomial Verifier, and Languages Cut by Its Cubic Witness Bound Are NP on This Cost Model",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "N12"
+      ],
+      "statement": "In lean4/Computation/CertificateVerifier.lean (Milestone 9, P versus NP: search against checking, sub-derivation 2; new core-only statements, dependencies within propext and Quot.sound; reuses the counted checker of DER-12900 and the class definitions of DER-191; layer operational specification): a reach instance (rules, start, target) and a certificate are written as one self-delimiting bit string (encInput, decInput_enc), and on every such string verifyCounted returns exactly checkC, answer and count (verify_encoded). The one program of certModel runs that verifier. Its step count is at most 5(|bits|+1)^3 (verify_cost_le, checker_poly), so the language it accepts is in P of this model (accepts_inP). A language of instances that have an accepted continuation inside that same cubic bound is in NP of this model (short_witness_np), by the definition in DER-191. The composition token [true] is accepted and is not an encoding of any certificate (token_is_not_a_certificate). An accepted encoding gives Reach (verify_sound). Fixture: the swap certificate (0,0),(0,1),(0,2) from 1 2 2 2 to 2 2 2 1 checks at cost 29 (swap3_verifier_cost), the wrong target 2 1 2 2 is refused (swap_wrong_refused), and that certificate is a short witness for the instance (swap3_has_short_witness). Scope: the polynomial is the checking budget of DER-12900, reused rather than a new measure; the witness bound is supplied for the languages placed in NP, and a polynomial bound on certificate length for every reachable target is not shown (OWE-10900), so unbounded reach is not placed in NP of this model. This is one declared cost model with one program. It is not a Turing-machine model (OWE-54). Cook-Levin is not imported (OWE-52). Agreement with the standard classes is not shown (OWE-62). P versus NP is not answered (OWE-51). Terms: Lean 4.33 core host; marks as bits; the unary encoding; the composition token [true]; the supplied cubic witness bound.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/CertificateVerifier.lean",
+        "lean_module": "Computation.CertificateVerifier",
+        "receipt_json": "dag/derivations/07_computation/lean_receipts/computation_certificate_verifier_verification.json",
+        "lean_theorems": [
+          "decNat_enc",
+          "encNat_length",
+          "decNat_len",
+          "decMarks_enc",
+          "decMarks_spec",
+          "decList_enc",
+          "decList_spec",
+          "decBodies_enc",
+          "decBodies_spec",
+          "decRules_enc",
+          "decRules_spec",
+          "decPairs_enc",
+          "decPairs_spec",
+          "decCert_enc",
+          "decCert_spec",
+          "decInput_enc",
+          "decInput_bounds",
+          "eqC_cost_pos",
+          "getC_cost_pos",
+          "applyMoveC_cost_pos",
+          "runC_none_pos",
+          "checkC_cost_pos",
+          "encPiece_pos",
+          "encInput_min",
+          "token_not_encoded",
+          "verify_encoded",
+          "verify_cost_pos",
+          "cube_mul",
+          "one_le_cubic",
+          "verify_cost_le",
+          "verify_nil",
+          "verify_token",
+          "certOut_idem",
+          "certOut_length",
+          "checker_poly",
+          "decides_accepts",
+          "accepts_inP",
+          "verifier_budget_poly",
+          "short_witness_np",
+          "verify_iff_check",
+          "verify_sound",
+          "swap3_verifier_cost",
+          "swap_wrong_refused",
+          "swap3_has_short_witness",
+          "token_is_not_a_certificate"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_certificate_verifier.rs",
+          "code/rust/checks/checks_g09/tests/test_certificate_verifier_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_12902_counted_np_verifier.md"
+        ],
+        "rust_correspondence": "The Rust kernel restates the unary encoding and the counted verifier and repeats the Lean swap fixture (accepted at cost 29, the wrong target refused). The independent check does not call the kernel. It runs every natural below 20, every word of length at most 2 over marks below 4, and every one-rule input with sides of length at most 1, words of length at most 2 and a certificate of length at most 2: the encoding round-trips, and every counted check stays within 5(|bits|+1)^3.",
+        "rust_modules": [
+          "code/rust/src/spine/certificate_verifier.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10900",
+      "code": "SHORT-CERTIFICATE-LENGTH-FOR-REACH",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "A polynomial bound on certificate bit length for every reachable target",
+      "statement": "OWED: DER-12902 checks that, on one declared cost model, the counted certificate check of DER-12900 is a polynomial verifier, and that a language is in NP of that model when each accepted instance has a witness inside the cubic checking budget. What is not shown is a polynomial bound, in the length of the instance, on the bit length of some certificate for every reachable target. Owed: such a bound for the reach language of a declared rule list, or a recorded reason the bound does not hold for some rule lists. Until then unbounded reach is not placed in NP of this model. Whether P and NP agree stays open (OWE-51).",
+      "research_map_refs": [
+        "N12"
+      ],
+      "holds_on": [
+        "short_certificate_length_for_reach"
+      ],
+      "defines_terms": [
+        "short_certificate_length_for_reach"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_12902_counted_np_verifier.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -170414,6 +170531,36 @@
       "to": "IMG-03",
       "kind": "motivates_bridge",
       "note": "A physical L2 reading holds on physical_unit_identification_terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12902",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-191",
+      "to": "DER-12902",
+      "kind": "derives",
+      "note": "The definitions of CostModel, PolyProg, InP and NP are used. The conditional status of DER-191 is not used, and none of its open obligations is discharged."
+    },
+    {
+      "from": "DER-12900",
+      "to": "DER-12902",
+      "kind": "extends_to",
+      "note": "The counted checker checkC is reused, and the cubic budget 5(N+1)^3 is the budget already checked there."
+    },
+    {
+      "from": "DER-12902",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "A language cut by the cubic witness bound is in NP of this model. Whether P and NP agree is not answered."
+    },
+    {
+      "from": "DER-12902",
+      "to": "OWE-10900",
+      "kind": "motivates_bridge",
+      "note": "The witness bound is supplied. A polynomial bound on certificate length for every reachable target stays open."
     }
   ],
   "terms_catalog": {
@@ -170528,15 +170675,16 @@
     "coprime_counting_terms": "OWE-10306",
     "atomic_shared_unit_terms": "OWE-10307",
     "ratio_only_observation_terms": "OWE-10308",
-    "physical_unit_identification_terms": "OWE-10309"
+    "physical_unit_identification_terms": "OWE-10309",
+    "short_certificate_length_for_reach": "OWE-10900"
   },
   "buckets": {
     "DERIVED": {
-      "count": 805,
+      "count": 806,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2664,
+      "count": 2665,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -170545,9 +170693,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 805 derived results (checked by 15754 constructive Lean 4.33.0 theorems across 606 modules with 100% theorem coverage and Rust check programs), 2664 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2608 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3479-node derivation DAG is explicitly typed as DERIVED (805), OWED (2664), or IMAGINED (10), all 15754 theorems across 606 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 806 derived results (checked by 15799 constructive Lean 4.33.0 theorems across 607 modules with 100% theorem coverage and Rust check programs), 2665 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2609 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3481-node derivation DAG is explicitly typed as DERIVED (806), OWED (2665), or IMAGINED (10), all 15799 theorems across 607 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
