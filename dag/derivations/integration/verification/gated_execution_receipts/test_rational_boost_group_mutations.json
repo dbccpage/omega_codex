@@ -1,0 +1,43 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs",
+  "nodes": [
+    "DER-12600"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_rational_boost_group_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "02c19c7f0a12683d2a0802ba5c732594a99a9e64",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:06:32+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs": "4c0b9945b511eec696eaf04a3c3e118a35a643ecd9af11283172ff7427051f2b",
+    "dag/derivations/09_information/rational_boost_group/lean.json": "0b17756bf5dcca914c468eecafa007ccba27231a4bba1f05807ed0565c6b2f3e",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/RationalBoostGroup.lean": "17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9",
+    "lean4/WitnessedDifference/RationalLorentzBoost.lean": "e9f5a0d7fac5cb42d046a2c1c58ad736b3ad173e8daf7aed27ab437c204a5521"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

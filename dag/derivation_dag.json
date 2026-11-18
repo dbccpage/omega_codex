@@ -120371,7 +120371,7 @@
       "code": "RATIONAL-BOOST-GROUP-DOPPLER",
       "title": "Rational boosts form a commutative group, labelled faithfully by the Doppler factor k = a + b",
       "bucket": "DERIVED",
-      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "status_detail": "DERIVED_CONDITIONALLY",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "research_map_refs": [
         "RT-07"
