@@ -1,6 +1,6 @@
 # Claim Ledger: Conditional Density Lift and Dual-Witness Xi Functional (Paper 009)
 
-**Package:** `110_conditional_density_lift_and_dual_witness_xi_functional`  
+**Package:** `009_conditional_density_lift_and_dual_witness_xi_functional`  
 **Monograph:** `conditional_density_lift_and_dual_witness_xi_functional_monograph.md`  
 **Version:** 2.0.3  
 **Date:** 2026-10-08  

@@ -36,7 +36,7 @@ Read them if supplied or available through authorized sources. They are working 
 
 Relevant source repositories verified against the authenticated GitHub repository API on November 15, 2026:
 - https://github.com/dbccpage/19L57G1 — Genesis; especially research/actor_institution if still present.
-- https://github.com/dbccpage/local_green_global_red_lggr — especially papers/012_rsi/030_institutions_that_can_know if still present.
+- https://github.com/dbccpage/local_green_global_red_lggr — especially papers/012_rsi/002_institutions_that_can_know if still present.
 - https://github.com/dbccpage/proposal_fidelity_protocol_pfp — public research and observation-cost contracts where present.
 - https://github.com/dbccpage/theory_of_finite_quantum_mechanics — WDP and projection-related sources where present.
 - https://github.com/dbccpage/anomalon — Project Anomalon and the integrated Omega Engine.

@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "040_so_k_invariant_gauge_classification"
+name = "so_k_invariant_gauge_classification"
 version = "2.0.0"
 description = "SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks (GS-002)"
 readme = "README.md"

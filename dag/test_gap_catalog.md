@@ -44016,7 +44016,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 27 Lean theorems in FiniteToContinuum.DyadicCharacterStabilization under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Soundness*: Verified across 27 Lean theorems in FiniteToContinuum.DyadicCharacterStabilization under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
 - *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
@@ -44066,7 +44066,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 12 Lean theorems in FiniteToContinuum.DyadicDualThreads under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Soundness*: Verified across 12 Lean theorems in FiniteToContinuum.DyadicDualThreads under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
 - *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
@@ -44116,7 +44116,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 6 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Soundness*: Verified across 6 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
 - *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
@@ -44166,7 +44166,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 5 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Soundness*: Verified across 5 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
 - *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
@@ -44216,7 +44216,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 2 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Soundness*: Verified across 2 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
 - *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
@@ -54113,7 +54113,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 27 Lean theorems in FiniteToContinuum.FiniteCyclicDuality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Soundness*: Verified across 27 Lean theorems in FiniteToContinuum.FiniteCyclicDuality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
 - *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
@@ -54163,7 +54163,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 17 Lean theorems in FiniteToContinuum.CharacterOrthogonality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Soundness*: Verified across 17 Lean theorems in FiniteToContinuum.CharacterOrthogonality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
 - *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 
@@ -54214,7 +54214,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 7 Lean theorems in FiniteToContinuum.CochainSymmetry under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Soundness*: Verified across 7 Lean theorems in FiniteToContinuum.CochainSymmetry under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.
 - *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
 

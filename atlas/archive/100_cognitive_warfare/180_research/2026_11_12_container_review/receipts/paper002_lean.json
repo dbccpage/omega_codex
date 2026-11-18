@@ -2,7 +2,7 @@
   "command": [
     "lean",
     "+leanprover/lean4:v4.35.0",
-    "papers/030_institutions_that_can_know/lean4/Core.lean"
+    "papers/002_institutions_that_can_know/lean4/Core.lean"
   ],
   "exit_code": 0,
   "stdout": "",

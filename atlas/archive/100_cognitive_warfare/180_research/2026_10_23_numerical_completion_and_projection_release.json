@@ -194,9 +194,9 @@
   "rsi": [
     {
       "schema": "rsi.numerical-completion-release-audit.v1",
-      "paper": "010_relational_reasoning_and_rsi_impossibility",
+      "paper": "000_relational_reasoning_and_rsi_impossibility",
       "version": "1.2.2",
-      "archive": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\012_rsi\\010_relational_reasoning_and_rsi_impossibility\\000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip",
+      "archive": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\012_rsi\\000_relational_reasoning_and_rsi_impossibility\\000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip",
       "sha256": "1698d7b0c72a8328dec46f3f334e4a2147e0de7de49fba26287813a7a66c83d8",
       "zip_members": 189,
       "payload_files": 187,
@@ -231,9 +231,9 @@
     },
     {
       "schema": "rsi.numerical-completion-release-audit.v1",
-      "paper": "020_contextual_prediction_and_self_certification",
+      "paper": "001_contextual_prediction_and_self_certification",
       "version": "1.8.2",
-      "archive": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\012_rsi\\020_contextual_prediction_and_self_certification\\001_contextual_prediction_and_self_certification_2026-10-23.zip",
+      "archive": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\012_rsi\\001_contextual_prediction_and_self_certification\\001_contextual_prediction_and_self_certification_2026-10-23.zip",
       "sha256": "5766c177f3cb489e2a8d011f29790ee637a5fa321b7d31337765d2fd2ec0906d",
       "zip_members": 281,
       "payload_files": 279,
@@ -271,7 +271,7 @@
     {
       "date": "2026-10-23",
       "version": "6.9.19",
-      "archive": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\002_projection_obstruction\\010_projection_obstruction\\dist\\projection_obstruction_v6.9.19.zip",
+      "archive": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\002_projection_obstruction\\000_projection_obstruction\\dist\\projection_obstruction_v6.9.19.zip",
       "sha256": "566a5580223fa1abc4ccff50ba101a739a753d89d70f81dfaed9ac72ae9be13a",
       "bytes": 2797062,
       "zip_members": 160,
@@ -287,7 +287,7 @@
           "--archive",
           "dist/projection_obstruction_v6.9.19.zip"
         ],
-        "cwd": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\002_projection_obstruction\\010_projection_obstruction",
+        "cwd": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\002_projection_obstruction\\000_projection_obstruction",
         "exit_code": 0,
         "seconds": 107.12530255317688
       },
@@ -303,7 +303,7 @@
           "--archive",
           "dist/projection_obstruction_v6.9.19.zip"
         ],
-        "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\21\\01a15f49-0b77-7152-8513-136fd3bd1071\\numerical_completion\\po000_extracted\\010_projection_obstruction",
+        "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\21\\01a15f49-0b77-7152-8513-136fd3bd1071\\numerical_completion\\po000_extracted\\000_projection_obstruction",
         "exit_code": 0,
         "seconds": 67.8312361240387
       },
@@ -323,7 +323,7 @@
             "--archive",
             "dist/projection_obstruction_v6.9.19.zip"
           ],
-          "cwd": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\002_projection_obstruction\\010_projection_obstruction",
+          "cwd": "C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\002_projection_obstruction\\000_projection_obstruction",
           "exit_code": 0,
           "seconds": 171.0744662284851
         },
@@ -367,7 +367,7 @@
           "verify_deposit.py",
           "--extracted"
         ],
-        "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\21\\01a15f49-0b77-7152-8513-136fd3bd1071\\numerical_completion\\po033_extracted\\080_certified_adaptive_quantum_dynamics",
+        "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\21\\01a15f49-0b77-7152-8513-136fd3bd1071\\numerical_completion\\po033_extracted\\certified_adaptive_quantum_dynamics",
         "exit_code": 0,
         "seconds": 37.94366812705994
       },

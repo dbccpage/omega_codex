@@ -3,12 +3,12 @@ RSI REVIEW REPRODUCTION PACKET — 2026-10-23
 Read rsi_review_2026-10-23.txt first.
 
 Reviewed commit: e15a9d4ac6298524ce370cae679314aa0fef7585
-Repository directory: omega_engine_atlas/coda_atlas/F004_papers/012_rsi/010_relational_reasoning_and_rsi_impossibility
+Repository directory: omega_engine_atlas/coda_atlas/F004_papers/012_rsi/000_relational_reasoning_and_rsi_impossibility
 
 The original repository was not changed. Source identities are recorded in source_receipt.json.
 
 Python negative controls:
-  python reproduce_findings.py "/path/to/010_relational_reasoning_and_rsi_impossibility"
+  python reproduce_findings.py "/path/to/000_relational_reasoning_and_rsi_impossibility"
 
 Requirements:
   Python 3.10+ (review used 3.12.14), NumPy, SciPy, and rustc on PATH.

@@ -3,7 +3,7 @@
 This deposit contains the complete research package for The Authority Firewall and Verification Limits: Structural Verification, Detector Adequacy, and Capability Non-Constructibility, authored by Jeremy H. Carroll.
 
 Series: 001_finite_obstruction_calculus  
-Paper ID: 001_finite_obstruction_calculus/190_authority_firewall_and_verification_limits  
+Paper ID: 001_finite_obstruction_calculus/030_authority_firewall_and_verification_limits  
 Version: 2.2.0 (2026-10-08)  
 Concept DOI: 10.5281/zenodo.pending  
 

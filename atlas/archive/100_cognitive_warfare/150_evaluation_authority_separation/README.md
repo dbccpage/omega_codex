@@ -3,7 +3,7 @@
 - **Status:** Active implementation paper (draft 0.1, 2026-11-15)
 - **Selection:** `N-OBS-10`
 - **Owed statement:** `SRC-e2197507111a929d` in Paper 004, status `SOURCE_CLAIM_OWED_REVIEW`. This paper checks the separation. It does not edit Paper 004 and it does not insert a DAG node.
-- **Companions:** [Paper 004](../050_institutional_knowledge_and_witnessed_difference/README.md) (cited, not modified), [Paper 011](../120_institutions_shared_warrant_and_suppression_of_correction/README.md), [Paper 013](../140_same_assertion_benchmark/README.md), [derivation record](../../../dag/derivations/observer_context_2026_11_15/README.md)
+- **Companions:** [Paper 004](../004_institutional_knowledge_and_witnessed_difference/README.md) (cited, not modified), [Paper 011](../011_institutions_shared_warrant_and_suppression_of_correction/README.md), [Paper 013](../013_same_assertion_benchmark/README.md), [derivation record](../../../dag/derivations/observer_context_2026_11_15/README.md)
 
 A reported evaluation needs a reporter and a content. A finding also needs a governing standard and admissible evidence. An authorization also needs an issuer, a mandate, and a scope. Salience and confidence are stored beside the packet. Neither function reads them.
 

@@ -28,13 +28,13 @@ pytest-asyncio warning about an unset default fixture-loop scope; it is not
 silently counted as an error-free warning census.
 
 ~~~powershell
-py -3.12 -m pytest -q -o addopts= omega_engine_projects/030_finite_to_continuum/tests/test_protected_quotient_examples.py omega_engine_projects/030_finite_to_continuum/tests/test_presentation_duality.py omega_engine_projects/030_finite_to_continuum/tests/test_presentation_closure_examples.py
+py -3.12 -m pytest -q -o addopts= omega_engine_projects/finite_to_continuum/tests/test_protected_quotient_examples.py omega_engine_projects/finite_to_continuum/tests/test_presentation_duality.py omega_engine_projects/finite_to_continuum/tests/test_presentation_closure_examples.py
 py -3.12 -m pytest -q -o addopts= omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/plans/test_goal_dag.py
-py -3.12 omega_engine_projects/030_finite_to_continuum/code/protected_quotient_examples.py
+py -3.12 omega_engine_projects/finite_to_continuum/code/protected_quotient_examples.py
 py -3.12 omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/plans/goal_dag.py validate
 py -3.12 omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/plans/goal_dag.py path PLAN-7D-CSQ-PONTRYAGIN
-py -3.12 -m ruff check --select F401,F841,I omega_engine_projects/030_finite_to_continuum/code/protected_quotient_examples.py omega_engine_projects/030_finite_to_continuum/tests/test_protected_quotient_examples.py
-py -3.12 -m ruff format --check omega_engine_projects/030_finite_to_continuum/code/protected_quotient_examples.py omega_engine_projects/030_finite_to_continuum/tests/test_protected_quotient_examples.py
+py -3.12 -m ruff check --select F401,F841,I omega_engine_projects/finite_to_continuum/code/protected_quotient_examples.py omega_engine_projects/finite_to_continuum/tests/test_protected_quotient_examples.py
+py -3.12 -m ruff format --check omega_engine_projects/finite_to_continuum/code/protected_quotient_examples.py omega_engine_projects/finite_to_continuum/tests/test_protected_quotient_examples.py
 py -3.12 .agents/skills/governance-wdp/scripts/check_coda.py
 py -3.12 .agents/skills/governance-lean4-estate/scripts/check_lean4_estate.py
 py -3.12 -m omega_engine_operations.use_cases.cicd.republication_checklist_gate

@@ -6,7 +6,7 @@ Selected scope for PLAN-QP-C7 is recorded in this note.
 
 ## Selected scope
 
-Source wording and 3-point Neville proxy check confirming absence of uncertified 'rigorously bounds' claims in 030_finite_to_continuum/README.md.
+Source wording and 3-point Neville proxy check confirming absence of uncertified 'rigorously bounds' claims in finite_to_continuum/README.md.
 
 ## Hypotheses
 

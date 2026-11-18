@@ -1540,8 +1540,8 @@ argument; neither that label nor finite replay asserts Lean formalization.
 | WDP-LE-04 | For compatible homomorphic finite presentations in a complete invariant metric group, PC is equivalent to unique continuous character extension to H = closure(p(G)); if H is locally compact, classical LCA duality and separation apply. **CONDITIONAL_PROSE_PROOF.** | LE-4 factors through G/ker p, names the imported Pontryagin-van Kampen theorem, and identifies the exact common kernel of PC characters. It does not infer local compactness from completeness or native finite checks. |
 | WDP-LE-05 | Relative Lipschitz control gives PC; PC characters extend uniquely as homomorphisms to the completion of the actual image; the real dyadic subtype is incomplete. **SELECTED_LEAN.** | [PresentationDuality](lean4/WitnessedDifference/PresentationDuality.lean) and its [eight-declaration axiom report](lean4/WitnessedDifference/PresentationDualityAxiomReport.lean). Circle uses the chordal metric. Real dyadics approach sqrt(2); this is separate from LE-2's circle-quotient argument. Compact-open classification and general LCA duality are not formalized here. |
 
-The [exact executable](../../030_finite_to_continuum/code/presentation_duality.py)
-and [35 focused tests](../../030_finite_to_continuum/tests/test_presentation_duality.py)
+The [exact executable](../../finite_to_continuum/code/presentation_duality.py)
+and [35 focused tests](../../finite_to_continuum/tests/test_presentation_duality.py)
 cover integer-character distances at levels 0–8, constructed -1/3 refusals,
 scaled-third Cauchy prefixes in supplied balls, Fourier aliases and exact
 triangle-wave quadrature. Infinite assertions retain the written arguments.

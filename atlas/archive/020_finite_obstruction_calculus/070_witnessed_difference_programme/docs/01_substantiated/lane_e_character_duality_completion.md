@@ -50,7 +50,7 @@ representative and the modular finite arithmetic:
 | `dual_pullback_from_next` | Restriction of q_(n+1) along the inclusion | A common, all-level continuity modulus |
 
 These are the methods in
-[`coda_inductive_presentation.py`](../../../../../../omega_engine_projects/030_finite_to_continuum/code/coda_inductive_presentation.py),
+[`coda_inductive_presentation.py`](../../../../../../omega_engine_projects/finite_to_continuum/code/coda_inductive_presentation.py),
 inspected at repository checkpoint `c33fb25be7f7bb340eb7345d90134dc116bac244`.
 Their colimit identification is derived in
 [the dyadic supplement, sections 1-4](dyadic_refinement_and_duality.md).
@@ -456,7 +456,7 @@ this finite image factor. The type stores arbitrary callables and does
 not enforce homomorphic p_n, circle topology, infinitely many levels,
 or a uniform all-level modulus. Those are the declared mathematical
 premises above. The existing
-[`profile_examples`](../../../../../../omega_engine_projects/030_finite_to_continuum/code/presentation_closure_examples.py)
+[`profile_examples`](../../../../../../omega_engine_projects/finite_to_continuum/code/presentation_closure_examples.py)
 also exercises a real sampling obstruction: the zero function and the
 distance-to-grid tent share their four samples but have different
 integrals. Character duality does not erase that query collision.
@@ -527,7 +527,7 @@ objects treated by LE-2. The written Z_2 classification, compact-open K
 argument, and general LCA reflexivity are not represented as new
 Lean-checked results.
 Finite checks in
-[`test_presentation_duality.py`](../../../../../../omega_engine_projects/030_finite_to_continuum/tests/test_presentation_duality.py)
+[`test_presentation_duality.py`](../../../../../../omega_engine_projects/finite_to_continuum/tests/test_presentation_duality.py)
 exercise exact character arithmetic and countermodel prefixes. The
 all-level steps are the mathematical arguments (1)-(10), not a conversion
 of finitely many successful cases into an infinite assertion.
@@ -545,10 +545,10 @@ command exited 0. The test counts concern their named files only.
 
 | Exact command | Observed result and scope |
 | --- | --- |
-| `py -3.12 -m pytest -v omega_engine_projects/030_finite_to_continuum/tests/test_presentation_duality.py` | 35 passed; finite character distances, PC counterexamples, Cauchy prefixes, Haar aliases and quadrature |
-| `py -3.12 -m pytest -q omega_engine_projects/030_finite_to_continuum/tests/test_presentation_closure_examples.py` | 28 passed; existing presentation-closure regressions |
+| `py -3.12 -m pytest -v omega_engine_projects/finite_to_continuum/tests/test_presentation_duality.py` | 35 passed; finite character distances, PC counterexamples, Cauchy prefixes, Haar aliases and quadrature |
+| `py -3.12 -m pytest -q omega_engine_projects/finite_to_continuum/tests/test_presentation_closure_examples.py` | 28 passed; existing presentation-closure regressions |
 | `py -3.12 -m pytest -q -o addopts= omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/plans/test_goal_dag.py` | 30 passed; DAG shape, anchors, canonical representation, and rejection of a missing anchor through both validation commands |
-| `py -3.12 omega_engine_projects/030_finite_to_continuum/code/presentation_duality.py` | Exact finite replay: 436,905 ordered dyadic pairs; four ball radii at 100 levels; seven Haar levels; constructed PC refusals. `infinite_theorems_mechanized` is false |
+| `py -3.12 omega_engine_projects/finite_to_continuum/code/presentation_duality.py` | Exact finite replay: 436,905 ordered dyadic pairs; four ball radii at 100 levels; seven Haar levels; constructed PC refusals. `infinite_theorems_mechanized` is false |
 | `py -3.12 omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/plans/goal_dag.py validate` | 241 nodes; 516 local anchors checked; 29 external anchors explicitly unverified in this checkout |
 | `py -3.12 omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/plans/goal_dag.py next` | Day 3 remains in progress because B/C native binding and runner preflight are still separate tasks |
 

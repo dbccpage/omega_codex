@@ -81,4 +81,4 @@ python verify_deposit.py --lean
 
 ---
 
-[Paper 001 reading guide](../020_contextual_prediction_and_self_certification/reading_guide.md) | [RSI and Bell reading overview](../rsi_and_bell_reading.md) | [Paper 003 reading guide](../040_bell_positive_extensions_and_projection_residuals/reading_guide.md)
+[Paper 001 reading guide](../001_contextual_prediction_and_self_certification/reading_guide.md) | [RSI and Bell reading overview](../rsi_and_bell_reading.md) | [Paper 003 reading guide](../003_bell_positive_extensions_and_projection_residuals/reading_guide.md)

@@ -1,7 +1,7 @@
 from pathlib import Path
 import json
 
-root=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\010_relational_reasoning_and_rsi_impossibility')
+root=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\000_relational_reasoning_and_rsi_impossibility')
 for name in ('README.md','pyproject.toml','zenodo_metadata.json','docs/descriptions.md',
              'lean4/lakefile.lean','relational_reasoning_and_rsi_impossibility_monograph.md'):
     p=root/name

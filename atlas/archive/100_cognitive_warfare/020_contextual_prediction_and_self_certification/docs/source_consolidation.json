@@ -2,7 +2,7 @@
   "schema": "rsi.precursor-consolidation.v1",
   "date": "2026-10-22",
   "retired_package": "001_finite_obstruction_calculus/002_asi_no_go_theorem_epistemic_contextuality",
-  "successor_package": "012_rsi/020_contextual_prediction_and_self_certification",
+  "successor_package": "012_rsi/001_contextual_prediction_and_self_certification",
   "successor_version": "1.6.1",
   "repository_head_at_capture": "28a98c069133de6165f4461b19af943d3e32e1f4",
   "source_files": [

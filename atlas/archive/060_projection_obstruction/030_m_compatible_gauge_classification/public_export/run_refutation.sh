@@ -7,7 +7,7 @@ if [[ ! -f "$NB" ]]; then
   exit 1
 fi
 echo
-echo " Refutation sandbox launcher — 030_m_compatible_gauge_classification"
+echo " Refutation sandbox launcher — m_compatible_gauge_classification"
 echo " Package root: $(pwd)"
 echo " Opening:      $NB"
 echo

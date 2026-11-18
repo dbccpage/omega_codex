@@ -2,9 +2,9 @@ from pathlib import Path
 import datetime, hashlib, importlib.util, json, shutil, subprocess, sys, zipfile
 
 work = Path(__file__).parent
-root = Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\010_relational_reasoning_and_rsi_impossibility')
+root = Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\000_relational_reasoning_and_rsi_impossibility')
 repo = Path(r'C:\Users\a343o\source\repos\the_symbol_game')
-dossier = root.parent/'180_research/2026_10_23_rsi_review'
+dossier = root.parent/'research/2026_10_23_rsi_review'
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 replay=json.loads((work/'clean_replay_result.json').read_text())
 if replay['status'] != 'PASS': raise RuntimeError('Clean replay did not pass')
@@ -61,7 +61,7 @@ report={
 md=f'''# RSI independent-review remediation and release
 
 Version **1.2.3**, verified 2026-10-23. All fourteen supplied findings have a
-[current response](../../010_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md).
+[current response](../../000_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md).
 Eight supplied negative controls reproduced their described behavior before
 repair. The earlier claim that the shipped cochain solver had been repaired was
 not supported by that fresh baseline. The actual deposited implementation now
@@ -86,7 +86,7 @@ reexports. Original theorem code in `RelationalRsiNoGo.lean` and
 preserved previous archive confirms this. No new custom axioms or unfinished
 proofs were introduced. The cold extraction started without a Lean build cache.
 
-[Standalone package](../../010_relational_reasoning_and_rsi_impossibility/{archive.name})
+[Standalone package](../../000_relational_reasoning_and_rsi_impossibility/{archive.name})
 contains the manuscript/PDF, proofs/censuses, tests, native source/resources and
 isolated wheel verifier. SHA-256:
 `{sha(archive)}` ({archive.stat().st_size:,} bytes).

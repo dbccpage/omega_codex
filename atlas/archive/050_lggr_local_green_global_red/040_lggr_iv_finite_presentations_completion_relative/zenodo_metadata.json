@@ -30,7 +30,7 @@
   "notes": "Zenodo preprint deposit. Manuscript text is CC-BY-4.0; companion code and Lean 4 sources are Apache-2.0.",
   "related_identifiers": [
     {
-      "identifier": "atlas/papers/finite_obstruction_calculus/local_green_global_red/040_lggr_iv_finite_presentations_completion_relative",
+      "identifier": "atlas/papers/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative",
       "relation": "isDerivedFrom",
       "resource_type": "software",
       "scheme": "url"
