@@ -6165,6 +6165,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "BlackHoles.ReportFibre",
+      "source": "lean4/BlackHoles/ReportFibre.lean",
+      "receipt": "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -120141,8 +120151,7 @@
           "code/rust/src/spine/information/disjoint_additive_gauge.rs"
         ]
       }
-    }
-,
+    },
     {
       "id": "DER-705",
       "code": "ONE-WAY-READING-AGAINST-NINE",
@@ -120353,6 +120362,86 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_709_tagged_carrier.md",
           "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-12800",
+      "code": "FINITE-HORIZON-REPORT-FIBRE",
+      "title": "Finite horizon: a reversible step moves report loss along unchanged, and mass keeping does not give injectivity",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "research_map_refs": [
+        "N11",
+        "N31"
+      ],
+      "statement": "In lean4/BlackHoles/ReportFibre.lean (new core-only derivation, Milestone 8 sub-derivations 8.1 and 8.5; no imports; axioms within propext and Quot.sound). Terms: a carrier of full states, a step with an explicitly supplied two-sided inverse (Reversible), and a report r, the part of the state the outside keeps. A read-back of r recovers every state from its report; a horizon here means only a report with no read-back. A read-back forces an injective report (readsBack_injective, no_readBack_of_merge), and for a reversible step the report after the step has a read-back exactly when the report before it has one (readBack_after_step_iff), so a reversible step neither creates nor removes report loss. Mass keeping does not give injectivity: the population map of [[1,1],[0,0]] keeps the total of every count vector and merges (1,0) and (0,1) (mass_keeping_not_injective). The integer map (a,b) to (a+b,a-b) is injective and applied twice is doubling, yet no integer linear map undoes it (hadamard_no_integer_inverse); an inverse needs the coefficients extended by 1/2, a term not supplied here. Fixture on (inside, outside) bits: (i,o) to (i, o xor i) is its own inverse, the outside bit after it has no read-back and fibres of 2, and adding the inside bit restores a read-back. Rust checks every bijection of 0..n for n at most 5 against every report into 0..m for m at most 3 (35722 pairs), every 2 x 2 and 3 x 3 count matrix with entries 0..2 (mass kept exactly when columns sum to 1; injective among those exactly for permutation matrices, 2 of 4 and 6 of 27), and the 8 integer matrices with entries in -3..3 and K^T K = 2I (none has an integer inverse). Seven statement mutations fail to compile. Finite only: no claim about astrophysical black holes, Hawking radiation or the information problem. General fibre-size invariance is owed (OWE-10800).",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/BlackHoles/ReportFibre.lean",
+        "lean_module": "BlackHoles.ReportFibre",
+        "receipt_json": "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json",
+        "lean_theorems": [
+          "readsBack_injective",
+          "no_readBack_of_merge",
+          "reversible_injective",
+          "readBack_after_step_iff",
+          "merge_keeps_mass",
+          "merge_merges",
+          "merge_not_injective",
+          "mass_keeping_not_injective",
+          "hadamard_twice",
+          "hadamard_injective",
+          "hadamard_no_integer_inverse",
+          "tangle_tangle",
+          "outside_after_tangle_merges",
+          "outside_after_tangle_no_readBack",
+          "outside_no_readBack",
+          "allStates_complete",
+          "fibres_after_tangle",
+          "full_report_readBack"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_report_fibre.rs",
+          "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_black_holes/der_12800_report_fibre.md"
+        ],
+        "rust_correspondence": "The Rust module codes maps on 0..n as image vectors and checks read-back by construction, fibre sizes by counting, mass keeping and injectivity of count matrices on a box of count vectors, and integer invertibility of 2 x 2 matrices by the determinant; the test compares these with independently computed counts (falling factorials, unit columns, permutation matrices).",
+        "rust_modules": [
+          "code/rust/src/spine/information/report_fibre.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10800",
+      "code": "FINITE-HORIZON-FIBRE-SIZES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Fibre sizes of a report are kept by a reversible step on every finite carrier",
+      "statement": "DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.",
+      "research_map_refs": [
+        "N31"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_black_holes/der_12800_report_fibre.md",
+          "atlas/atlas_claim_ledger.md"
         ]
       }
     }
@@ -165615,6 +165704,30 @@
       "to": "OWE-9301",
       "kind": "supplies_terms",
       "note": "Node OWE-9301 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12800",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10800",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the general fibre count."
+    },
+    {
+      "from": "DER-12800",
+      "to": "OWE-10800",
+      "kind": "motivates_bridge",
+      "note": "Fibre sizes are checked on the fixture and in Rust for n at most 5; the statement for every finite carrier stays owed."
+    },
+    {
+      "from": "DER-34",
+      "to": "DER-12800",
+      "kind": "extends_to",
+      "note": "DER-34 names finite distinction horizons; here a horizon is a report with no read-back. Related by the reading only; no Lean module is shared."
     }
   ],
   "terms_catalog": {
@@ -165718,11 +165831,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 771,
+      "count": 772,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2632,
+      "count": 2633,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -165731,9 +165844,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 771 derived results (checked by 14437 constructive Lean 4.33.0 theorems across 574 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3413-node derivation DAG is explicitly typed as DERIVED (771), OWED (2632), or IMAGINED (10), all 14437 theorems across 574 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14455 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2633 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2583 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3415-node derivation DAG is explicitly typed as DERIVED (772), OWED (2633), or IMAGINED (10), all 14455 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

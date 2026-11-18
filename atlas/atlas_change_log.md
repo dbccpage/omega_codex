@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Finite horizon: report loss under a reversible step (Milestone 8)
+
+[DER-12800](atlas_claim_ledger.md#der-12800), with [OWE-10800](atlas_claim_ledger.md#owe-10800). [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md).
+
+Registered `lean4/BlackHoles/ReportFibre.lean` (18 theorems, core only, axioms within propext and Quot.sound) and `code/rust/src/spine/information/report_fibre.rs`. A horizon here is only a report with no read-back. Lean checks that a reversible step neither creates nor removes report loss, that keeping total mass does not give injectivity (`[[1,1],[0,0]]`), and that an injective integer map with `K K = 2 I` has no integer inverse. Rust checks every bijection of up to 5 states against every report into up to 3 values, and every small count matrix. Fibre sizes for every finite carrier stay owed. Finite only; nothing is claimed about astrophysical black holes.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

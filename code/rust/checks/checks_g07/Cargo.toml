@@ -341,3 +341,7 @@ required-features = ["grp_c"]
 name = "test_disjoint_additive_gauge"
 path = "tests/test_disjoint_additive_gauge.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_report_fibre"
+path = "tests/test_report_fibre.rs"
