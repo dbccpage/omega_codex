@@ -31,12 +31,13 @@ use omega_codex_kernels::spine::information::higher_categories_stage4::{
     coboundary_of_table2, compact_assoc2, compact_hcomp2, compact_lunitor2, compact_refl2,
     compact_runitor2, compact_symm2, compact_trans2, compact_wpath2_between, enumerate_bounded_walks,
     iso_of_bit, monoidal_parity_readout_wpath, mut_table3, own_neg_table3,
-    rebracket_associator_wpath, related_closure_checked, replay_related_family_2groupoid,
-    run_diff_obs_2groupoid_coherence_census, run_eckmann_hilton_bigroupoid_census,
-    run_monoidal_associator_census, run_unary_presentation_2groupoid_coherence_census,
-    strict_zero_table3, verify_respects_equations, xyz_table3, BoolTable2, BoolTable3,
-    CarrierTypeTag, CompactBij, CompactWPath, DeclaredFamilyArrow, FiniteHFamily, FiniteWalk,
-    HeteroFamilyObj, ReadoutTypeTag, Refused, WalkEquation,
+    rebracket_associator_wpath, related_closure_checked, related_closure_with_bounds,
+    replay_related_family_2groupoid, run_diff_obs_2groupoid_coherence_census,
+    run_eckmann_hilton_bigroupoid_census, run_monoidal_associator_census,
+    run_unary_presentation_2groupoid_coherence_census, strict_zero_table3,
+    verify_respects_equations, xyz_table3, BoolTable2, BoolTable3, CarrierTypeTag, CompactBij,
+    CompactWPath, CompactWPath2, DeclaredFamilyArrow, FiniteHFamily, FiniteWalk, HeteroFamilyObj,
+    ReadoutTypeTag, Refused, WalkEquation,
 };
 use omega_codex_kernels::spine::information::witnessed_identity_stage3::{
     stage3_off_image_obs, stage3_xor_obs, FiniteWPath, Stage3DiffObs,
@@ -119,9 +120,12 @@ fn der14400_eckmann_hilton_zm_and_int_bigroupoids_with_s3_negative_control() {
 fn der14401_related_family_2groupoid_diamond_and_frustrated_refusals() {
     let rep = replay_related_family_2groupoid().expect("related family 2-groupoid replay");
 
-    // 1. Consistent 4-object Bool/Fin 2 diamond:
+    // 1. Consistent 4-object Bool/Fin 2 diamond (`ab ~ cd`, `4 x 4 = 16` certified classes):
+    assert_eq!(rep.diamond_audit.sample_max_len, 2);
+    assert_eq!(rep.diamond_audit.derivation_max_len, 4);
+    assert!(rep.diamond_audit.quotient_certified);
     assert_eq!(rep.diamond_audit.bounded_walks_count, 28);
-    assert_eq!(rep.diamond_audit.congruence_classes_count, 18);
+    assert_eq!(rep.diamond_audit.congruence_classes_count, 16);
     assert_eq!(rep.diamond_audit.equation_witnesses_count, 1);
     assert_eq!(rep.diamond_audit.natural_sections_declared, 2);
     assert_eq!(rep.diamond_audit.natural_sections_free_closure, 2);
@@ -130,6 +134,73 @@ fn der14401_related_family_2groupoid_diamond_and_frustrated_refusals() {
     assert!(rep.diamond_audit.loop_actions_match_across_all_three);
     assert_eq!(rep.diamond_audit.congruence_2groupoid_failures, 0);
     assert_eq!(rep.diamond_audit.walk_iso_descent_failures, 0);
+
+    // Regression: inserting redundant consequence `a^-1 c ~ b d^-1` leaves the certified
+    // 28-walk quotient and all 16 congruence classes unchanged, while truncating
+    // `derivation_max_len` to `2` refuses to certify the incomplete `18`-class search.
+    let xor = stage3_xor_obs();
+    let id_xor = FiniteWPath::id_path(&xor).expect("id_xor");
+    let neg_xor =
+        FiniteWPath::new_checked(xor.clone(), xor.clone(), vec![1, 0], vec![0, 1]).expect("neg");
+    let diamond = FiniteHFamily::new_checked(
+        vec![
+            HeteroFamilyObj {
+                car_tag: CarrierTypeTag::BoolType,
+                res_tag: ReadoutTypeTag::BoolReadout,
+                obs: xor.clone(),
+            },
+            HeteroFamilyObj {
+                car_tag: CarrierTypeTag::FinType,
+                res_tag: ReadoutTypeTag::FinReadout,
+                obs: xor.clone(),
+            },
+            HeteroFamilyObj {
+                car_tag: CarrierTypeTag::BoolType,
+                res_tag: ReadoutTypeTag::BoolReadout,
+                obs: xor.clone(),
+            },
+            HeteroFamilyObj {
+                car_tag: CarrierTypeTag::FinType,
+                res_tag: ReadoutTypeTag::FinReadout,
+                obs: xor,
+            },
+        ],
+        vec![
+            DeclaredFamilyArrow { src: 0, tgt: 1, iso: neg_xor.clone() },
+            DeclaredFamilyArrow { src: 1, tgt: 3, iso: neg_xor },
+            DeclaredFamilyArrow { src: 0, tgt: 2, iso: id_xor.clone() },
+            DeclaredFamilyArrow { src: 2, tgt: 3, iso: id_xor },
+        ],
+    )
+    .expect("diamond");
+    let a_fwd = FiniteWalk::one_fwd(&diamond, 0).expect("a");
+    let a_bwd = FiniteWalk::one_bwd(&diamond, 0).expect("a^-1");
+    let b_fwd = FiniteWalk::one_fwd(&diamond, 1).expect("b");
+    let c_fwd = FiniteWalk::one_fwd(&diamond, 2).expect("c");
+    let d_fwd = FiniteWalk::one_fwd(&diamond, 3).expect("d");
+    let d_bwd = FiniteWalk::one_bwd(&diamond, 3).expect("d^-1");
+    let eq_ab_cd = WalkEquation {
+        left: a_fwd.append(&b_fwd).expect("ab"),
+        right: c_fwd.append(&d_fwd).expect("cd"),
+    };
+    let eq_redundant = WalkEquation {
+        left: a_bwd.append(&c_fwd).expect("a^-1 c"),
+        right: b_fwd.append(&d_bwd).expect("b d^-1"),
+    };
+    assert_eq!(
+        related_closure_with_bounds(&diamond, std::slice::from_ref(&eq_ab_cd), 2, 2),
+        Err(Refused::IncompleteCongruenceSearch {
+            sample_max_len: 2,
+            derivation_max_len: 2,
+            upper_bound_classes: 18,
+        })
+    );
+    let with_redundant =
+        related_closure_with_bounds(&diamond, &[eq_ab_cd, eq_redundant], 2, 4)
+            .expect("diamond with redundant equation");
+    assert_eq!(with_redundant.bounded_walks_count, 28);
+    assert_eq!(with_redundant.congruence_classes_count, 16);
+    assert_eq!(with_redundant.sample_class_ids, rep.diamond_audit.sample_class_ids);
 
     // 2. Sound xor_obs double-flip loop equation (neg ; neg ~ nil):
     assert_eq!(rep.double_flip_loop_audit.bounded_walks_count, 15);
@@ -374,9 +445,45 @@ fn explicit_refusal_paths_overflow_domain_and_witness_mismatches() {
     assert!(compact_trans2(&compact_refl2(&c0), &compact_refl2(&c1)).is_err());
     assert!(compact_hcomp2(&compact_refl2(&c0), &compact_refl2(&c1)).is_err());
     assert!(compact_assoc2(&c0, &c1, &c0).is_err());
-    assert_eq!(compact_symm2(&compact_lunitor2(&c0).expect("lu")).right, c0);
-    assert_eq!(compact_symm2(&compact_runitor2(&c0).expect("ru")).right, c0);
+    assert_eq!(*compact_symm2(&compact_lunitor2(&c0).expect("lu")).right(), c0);
+    assert_eq!(*compact_symm2(&compact_runitor2(&c0).expect("ru")).right(), c0);
     assert_eq!(c0.inv_cell(), c0);
+
+    // Negative tests for non-bijective maps, inconsistent inverses, non-zero padding,
+    // non-homotopic 2-cells, nonparallel 2-cell endpoints, incomplete Aut(P) groups,
+    // and nonzero high-bit `ck_shl_u32`:
+    assert_eq!(
+        ck_shl_u32(0x8000_0000, 1, "review probe"),
+        Err(Refused::Overflow { op: "review probe" })
+    );
+    assert!(CompactBij::from_parts_checked(2, [0; 6], [0; 6]).is_err());
+    assert!(CompactBij::from_parts_checked(2, [1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0]).is_err());
+    assert!(CompactBij::from_parts_checked(2, [0, 1, 9, 0, 0, 0], [0, 1, 0, 0, 0, 0]).is_err());
+
+    let swap_c0 = CompactWPath::new_checked(
+        0,
+        0,
+        CompactBij::from_slice(&[1, 0]).expect("swap"),
+        CompactBij::refl(2).expect("refl2"),
+    )
+    .expect("swap_c0");
+    assert!(CompactWPath2::from_parts_checked(
+        c0,
+        swap_c0,
+        [0, 1, 0, 0, 0, 0],
+        [0, 1, 0, 0, 0, 0],
+    )
+    .is_err());
+    assert!(CompactWPath2::from_parts_checked(
+        c0,
+        c1,
+        [0, 1, 0, 0, 0, 0],
+        [0, 1, 0, 0, 0, 0],
+    )
+    .is_err());
+    // Group coherence rejects singleton non-identity `[swap_c0]` and duplicate `[c0, c0]`:
+    assert!(check_aut_group_coherence(&[swap_c0], 2, 2).is_err());
+    assert!(check_aut_group_coherence(&[c0, c0], 2, 2).is_err());
 
     let off = stage3_off_image_obs();
     let id_off = FiniteWPath::id_path(&off).expect("id_off");
@@ -439,59 +546,30 @@ fn explicit_refusal_paths_overflow_domain_and_witness_mismatches() {
         })
     );
 
-    // 4. Struct-literal CompactBij / CompactWPath / DeclaredFamilyArrow invariant refusals
-    let non_bij = CompactBij {
-        size: 2,
-        fwd: [0, 0, 0, 0, 0, 0],
-        bwd: [0, 0, 0, 0, 0, 0],
-    };
-    assert!(non_bij.validate().is_err());
-    let padded_bij = CompactBij {
-        size: 2,
-        fwd: [0, 1, 9, 0, 0, 0],
-        bwd: [0, 1, 0, 0, 0, 0],
-    };
-    assert!(padded_bij.validate().is_err());
-    assert!(padded_bij.trans(&CompactBij::refl(2).expect("refl2")).is_err());
-    let forged_compact = CompactWPath {
-        src_tag: 0,
-        tgt_tag: 0,
-        car: non_bij,
-        res: CompactBij::refl(2).expect("refl2"),
-    };
-    assert!(check_aut_group_coherence(&[forged_compact], 2, 2).is_err());
+    // 4. Unsorted / mismatched-tag `check_aut_group_coherence` and `FiniteHFamily` endpoint refusals
     assert!(check_aut_group_coherence(&[c1], 2, 2).is_err());
-    let swap_cell = CompactWPath {
-        src_tag: 0,
-        tgt_tag: 0,
-        car: CompactBij::from_slice(&[1, 0]).expect("swap"),
-        res: CompactBij::refl(2).expect("refl2"),
-    };
+    let swap_cell = CompactWPath::new_checked(
+        0,
+        0,
+        CompactBij::from_slice(&[1, 0]).expect("swap"),
+        CompactBij::refl(2).expect("refl2"),
+    )
+    .expect("swap_cell");
     assert!(check_aut_group_coherence(&[swap_cell, c0], 2, 2).is_err());
 
     let xor2 = stage3_xor_obs();
-    let forged_arrow_iso = FiniteWPath {
-        src: xor2.clone(),
-        tgt: xor2.clone(),
-        car: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
-            vec![0, 1],
-        )
-        .expect("bij"),
-        res: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
-            vec![1, 0],
-        )
-        .expect("flip"),
-    };
+    let off2 = stage3_off_image_obs();
+    let id_xor2 = FiniteWPath::id_path(&xor2).expect("id_xor2");
     assert!(FiniteHFamily::new_checked(
         vec![HeteroFamilyObj {
             car_tag: CarrierTypeTag::BoolType,
             res_tag: ReadoutTypeTag::BoolReadout,
-            obs: xor2,
+            obs: off2,
         }],
         vec![DeclaredFamilyArrow {
             src: 0,
             tgt: 0,
-            iso: forged_arrow_iso,
+            iso: id_xor2,
         }],
     )
     .is_err());

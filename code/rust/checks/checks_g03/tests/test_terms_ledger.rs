@@ -68,7 +68,7 @@ fn banned_phrases() -> [&'static str; 37] {
 
 #[test]
 fn stage_5_numbers_retirements_and_row_invariants() -> Result<(), String> {
-    assert_eq!(RETIRED_TERMS.len(), 13);
+    assert_eq!(RETIRED_TERMS.len(), 12);
 
     let src = Source::repo();
     for rec in RETIRED_TERMS {
@@ -115,8 +115,8 @@ fn stage_5_numbers_retirements_and_row_invariants() -> Result<(), String> {
 
     assert_eq!(s.main_line_nodes, 413);
     assert_eq!(s.main_line_distinct_terms, 75);
-    assert_eq!(s.main_line_open_terms, 62);
-    assert_eq!(s.main_line_retired_terms, 13);
+    assert_eq!(s.main_line_open_terms, 63);
+    assert_eq!(s.main_line_retired_terms, 12);
 
     let expected_rungs = [
         ("R1", 7usize),
@@ -138,7 +138,7 @@ fn stage_5_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let expected_open_rungs = [
         ("R1", 5usize),
         ("R2", 10usize),
-        ("R3", 18usize),
+        ("R3", 19usize),
         ("R4", 16usize),
         ("R5", 11usize),
         ("R6", 15usize),
@@ -173,8 +173,8 @@ fn stage_5_numbers_retirements_and_row_invariants() -> Result<(), String> {
     );
 
     assert_eq!(s.catalog_terms, 114);
-    assert_eq!(s.catalog_open_terms, 101);
-    assert_eq!(s.catalog_retired_terms, 13);
+    assert_eq!(s.catalog_open_terms, 102);
+    assert_eq!(s.catalog_retired_terms, 12);
     assert_eq!(s.s0_lean_core_host_holders, 961);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2596);
@@ -212,7 +212,7 @@ fn stage_5_numbers_retirements_and_row_invariants() -> Result<(), String> {
         }
     }
     assert_eq!(main_line_row_count, 75);
-    assert_eq!(retired_row_count, 13);
+    assert_eq!(retired_row_count, 12);
     Ok(())
 }
 

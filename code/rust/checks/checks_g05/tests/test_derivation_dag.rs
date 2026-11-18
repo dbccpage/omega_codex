@@ -55,12 +55,12 @@ fn canonical_dag_validates() {
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
     assert_eq!(summary.total_nodes, 3531);
-    assert_eq!(summary.total_edges, 7897);
+    assert_eq!(summary.total_edges, 7896);
     assert_eq!(summary.supplies_terms_edges, 3675);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
     assert_eq!(counts, vec![("DERIVED", 851), ("IMAGINED", 10), ("OWED", 2670)]);
     assert_eq!(summary.lean_modules_verified, 648);
-    assert_eq!(summary.total_lean_theorems, 17128);
+    assert_eq!(summary.total_lean_theorems, 17129);
 }
 
 #[test]

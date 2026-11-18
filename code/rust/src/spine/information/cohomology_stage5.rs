@@ -108,6 +108,11 @@ impl From<higher_categories_stage4::Refused> for Refused {
                     reason: "readout witness mismatch in Stage 4 family helper",
                 }
             }
+            higher_categories_stage4::Refused::IncompleteCongruenceSearch { .. } => {
+                Refused::InvalidModel {
+                    reason: "incomplete congruence search in Stage 4 family helper",
+                }
+            }
         }
     }
 }
@@ -1806,10 +1811,10 @@ pub fn audit_gauge_holonomy_instance(
         }
     }
     for arr in &fam.arrows {
-        arr.iso.validate()?;
+        arr.iso.validate_checked()?;
         let src_obj = slice_ref(&fam.objects, arr.src, "holonomy validate arrow src")?;
         let tgt_obj = slice_ref(&fam.objects, arr.tgt, "holonomy validate arrow tgt")?;
-        if arr.iso.src != src_obj.obs || arr.iso.tgt != tgt_obj.obs {
+        if *arr.iso.src() != src_obj.obs || *arr.iso.tgt() != tgt_obj.obs {
             return Err(Refused::InvalidModel {
                 reason: "audit_gauge_holonomy_instance arrow endpoints do not match objects",
             });
@@ -1841,8 +1846,8 @@ pub fn audit_gauge_holonomy_instance(
             let tgt_idx = slice_copy(&indices, arr.tgt, "holonomy tgt_idx")?;
             let (u, v) = slice_copy(src_pairs, src_idx, "holonomy src pair")?;
             let (tu, tv) = slice_copy(tgt_pairs, tgt_idx, "holonomy tgt pair")?;
-            let mu = slice_copy(&arr.iso.car.fwd, u, "holonomy car fwd u")?;
-            let mv = slice_copy(&arr.iso.car.fwd, v, "holonomy car fwd v")?;
+            let mu = slice_copy(arr.iso.car().fwd(), u, "holonomy car fwd u")?;
+            let mv = slice_copy(arr.iso.car().fwd(), v, "holonomy car fwd v")?;
             if mu != tu || mv != tv {
                 is_nat = false;
                 break;
@@ -1880,8 +1885,8 @@ pub fn audit_gauge_holonomy_instance(
         for w in &walks {
             if w.src == 0 && w.tgt == 0 {
                 let iso = w.walk_iso(fam)?;
-                let mu = slice_copy(&iso.car.fwd, u, "holonomy walk fwd u")?;
-                let mv = slice_copy(&iso.car.fwd, v, "holonomy walk fwd v")?;
+                let mu = slice_copy(iso.car().fwd(), u, "holonomy walk fwd u")?;
+                let mv = slice_copy(iso.car().fwd(), v, "holonomy walk fwd v")?;
                 if mu != u || mv != v {
                     moved = true;
                     break;
@@ -2180,8 +2185,8 @@ pub fn replay_local_global_obstruction_schema() -> Result<LocalGlobalSchemaSumma
         let iso = w.walk_iso(&klein4_fam)?;
         let mut has_fixed = false;
         for &(u, v) in &klein4_pairs {
-            let mu = slice_copy(&iso.car.fwd, u, "klein4 u")?;
-            let mv = slice_copy(&iso.car.fwd, v, "klein4 v")?;
+            let mu = slice_copy(iso.car().fwd(), u, "klein4 u")?;
+            let mv = slice_copy(iso.car().fwd(), v, "klein4 v")?;
             if mu == u && mv == v {
                 has_fixed = true;
                 break;

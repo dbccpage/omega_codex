@@ -742,35 +742,45 @@ fn stage5_checked_arithmetic_and_model_refusal_paths() {
         Err(Refused::InvalidModel { .. })
     ));
 
-    // Struct-literal FiniteHFamily with non-homomorphism arrow must be refused by holonomy audit.
+    // Non-homomorphism FiniteWPath is refused at construction, and struct-literal
+    // FiniteHFamily with mismatched arrow endpoints is refused by holonomy audit.
     let xor = omega_codex_kernels::spine::information::witnessed_identity_stage3::stage3_xor_obs();
-    let forged_iso =
-        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath {
-            src: xor.clone(),
-            tgt: xor.clone(),
-            car: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+    let off =
+        omega_codex_kernels::spine::information::witnessed_identity_stage3::stage3_off_image_obs();
+    assert!(
+        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath::from_parts_checked(
+            xor.clone(),
+            xor.clone(),
+            omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
                 vec![0, 1],
             )
             .expect("bij"),
-            res: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+            omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
                 vec![1, 0],
             )
             .expect("flip"),
-        };
+        )
+        .is_err()
+    );
+    let mismatched_iso =
+        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath::id_path(
+            &xor,
+        )
+        .expect("id_xor");
     let forged_fam =
         omega_codex_kernels::spine::information::higher_categories_stage4::FiniteHFamily {
             objects: vec![
                 omega_codex_kernels::spine::information::higher_categories_stage4::HeteroFamilyObj {
                     car_tag: omega_codex_kernels::spine::information::higher_categories_stage4::CarrierTypeTag::BoolType,
                     res_tag: omega_codex_kernels::spine::information::higher_categories_stage4::ReadoutTypeTag::BoolReadout,
-                    obs: xor,
+                    obs: off,
                 },
             ],
             arrows: vec![
                 omega_codex_kernels::spine::information::higher_categories_stage4::DeclaredFamilyArrow {
                     src: 0,
                     tgt: 0,
-                    iso: forged_iso,
+                    iso: mismatched_iso,
                 },
             ],
         };

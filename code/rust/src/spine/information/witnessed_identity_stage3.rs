@@ -77,8 +77,12 @@ pub fn ck_i64_from_usize(val: usize, op: &'static str) -> Result<i64, Refused> {
     i64::try_from(val).map_err(|_| Refused::Overflow { op })
 }
 
-/// Checked `u32` left shift with explicit refusal tag.
+/// Checked `u32` left shift with explicit refusal tag (rejecting both shift-width
+/// overflow and nonzero high-bit truncation).
 pub fn ck_shl_u32(val: u32, shift: u32, op: &'static str) -> Result<u32, Refused> {
+    if shift >= u32::BITS || (val != 0 && shift > val.leading_zeros()) {
+        return Err(Refused::Overflow { op });
+    }
     val.checked_shl(shift).ok_or(Refused::Overflow { op })
 }
 
@@ -1199,23 +1203,56 @@ pub fn run_stage3_unary_presentation_suite() -> Result<UnaryPresentationSuiteSum
 // ============================================================================
 
 /// Explicit two-sided finite bijection on `0..size` (`Bij` in Lean).
+/// Fields are private so callers cannot construct inconsistent `(fwd, bwd)` pairs.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct FiniteBij {
-    pub size: usize,
-    pub fwd: Vec<usize>,
-    pub bwd: Vec<usize>,
+    size: usize,
+    fwd: Vec<usize>,
+    bwd: Vec<usize>,
 }
 
 impl FiniteBij {
+    /// Carrier cardinality `size`.
+    pub fn size(&self) -> usize {
+        self.size
+    }
+
+    /// Forward permutation `0..size -> 0..size`.
+    pub fn fwd(&self) -> &[usize] {
+        &self.fwd
+    }
+
+    /// Two-sided inverse permutation `0..size -> 0..size`.
+    pub fn bwd(&self) -> &[usize] {
+        &self.bwd
+    }
+
+    /// Construct a verified two-sided bijection from explicit `(size, fwd, bwd)` parts.
+    pub fn from_parts_checked(
+        size: usize,
+        fwd: Vec<usize>,
+        bwd: Vec<usize>,
+    ) -> Result<FiniteBij, Refused> {
+        let bij = FiniteBij { size, fwd, bwd };
+        bij.validate_checked()?;
+        Ok(bij)
+    }
+
     /// Construct a verified two-sided bijection from a forward permutation `fwd`.
     pub fn from_fwd(fwd: Vec<usize>) -> Result<FiniteBij, Refused> {
         let size = fwd.len();
         let bwd = invert_perm(&fwd)?;
-        let bij = FiniteBij { size, fwd, bwd };
-        if !bij.is_valid()? {
-            return Err(Refused::InvalidModel { reason: "FiniteBij failed round-trip check" });
+        FiniteBij::from_parts_checked(size, fwd, bwd)
+    }
+
+    /// Validate all representation and two-sided inverse laws, returning `Err` if violated.
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        if !self.is_valid()? {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteBij failed two-sided bijection invariants",
+            });
         }
-        Ok(bij)
+        Ok(())
     }
 
     /// Check `bwd[fwd[x]] == x` and `fwd[bwd[y]] == y` across `0..size`.
@@ -1249,19 +1286,13 @@ impl FiniteBij {
     /// Identity bijection `Bij.rfl'`.
     pub fn refl(size: usize) -> Result<FiniteBij, Refused> {
         let id = identity_perm(size)?;
-        Ok(FiniteBij { size, fwd: id.clone(), bwd: id })
+        FiniteBij::from_parts_checked(size, id.clone(), id)
     }
 
     /// Inverse bijection `Bij.symm`.
     pub fn symm(&self) -> Result<FiniteBij, Refused> {
-        if !self.is_valid()? {
-            return Err(Refused::InvalidModel { reason: "FiniteBij::symm on invalid bijection" });
-        }
-        Ok(FiniteBij {
-            size: self.size,
-            fwd: self.bwd.clone(),
-            bwd: self.fwd.clone(),
-        })
+        self.validate_checked()?;
+        FiniteBij::from_parts_checked(self.size, self.bwd.clone(), self.fwd.clone())
     }
 
     /// Composition `Bij.trans` (first `self`, then `other`).
@@ -1273,26 +1304,44 @@ impl FiniteBij {
         }
         let fwd = compose_perm(&self.fwd, &other.fwd)?;
         let bwd = compose_perm(&other.bwd, &self.bwd)?;
-        Ok(FiniteBij {
-            size: self.size,
-            fwd,
-            bwd,
-        })
+        FiniteBij::from_parts_checked(self.size, fwd, bwd)
     }
 }
 
 /// Witnessed 1-path `WPath A B := PresIso A.obs B.obs` between finite `DiffObs` presentations.
+/// Fields are private so callers cannot forge invalid bijections or non-transporting paths.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct FiniteWPath {
-    pub src: Stage3DiffObs,
-    pub tgt: Stage3DiffObs,
-    pub car: FiniteBij,
-    pub res: FiniteBij,
+    src: Stage3DiffObs,
+    tgt: Stage3DiffObs,
+    car: FiniteBij,
+    res: FiniteBij,
 }
 
 impl FiniteWPath {
-    /// Validate that `self` is a lawful `PresIso` between lawful `DiffObs` endpoints.
-    pub fn validate(&self) -> Result<(), Refused> {
+    /// Source `DiffObs` presentation.
+    pub fn src(&self) -> &Stage3DiffObs {
+        &self.src
+    }
+
+    /// Target `DiffObs` presentation.
+    pub fn tgt(&self) -> &Stage3DiffObs {
+        &self.tgt
+    }
+
+    /// Two-sided carrier bijection `car`.
+    pub fn car(&self) -> &FiniteBij {
+        &self.car
+    }
+
+    /// Two-sided readout bijection `res`.
+    pub fn res(&self) -> &FiniteBij {
+        &self.res
+    }
+
+    /// Validate complete `FiniteWPath` invariants: lawful endpoints, two-sided bijections
+    /// `car` and `res`, matching dimensions, and presentation transport `delta`/`zero`.
+    pub fn validate_checked(&self) -> Result<(), Refused> {
         if !self.src.is_lawful()? || !self.tgt.is_lawful()? {
             return Err(Refused::InvalidModel {
                 reason: "FiniteWPath endpoints must be lawful DiffObs presentations",
@@ -1303,11 +1352,8 @@ impl FiniteWPath {
                 reason: "FiniteWPath endpoints must have matching finite cardinalities",
             });
         }
-        if !self.car.is_valid()? || !self.res.is_valid()? {
-            return Err(Refused::InvalidModel {
-                reason: "FiniteWPath carrier and readout maps must be valid bijections",
-            });
-        }
+        self.car.validate_checked()?;
+        self.res.validate_checked()?;
         if self.car.size != self.src.n || self.res.size != self.src.m {
             return Err(Refused::InvalidModel {
                 reason: "FiniteWPath bijection dimensions do not match src",
@@ -1322,6 +1368,18 @@ impl FiniteWPath {
         Ok(())
     }
 
+    /// Checked constructor from explicit `(src, tgt, car, res)` parts.
+    pub fn from_parts_checked(
+        src: Stage3DiffObs,
+        tgt: Stage3DiffObs,
+        car: FiniteBij,
+        res: FiniteBij,
+    ) -> Result<FiniteWPath, Refused> {
+        let path = FiniteWPath { src, tgt, car, res };
+        path.validate_checked()?;
+        Ok(path)
+    }
+
     /// Checked constructor verifying `src` and `tgt` lawfulness, bijection validity,
     /// `delta_transport`, and `zero_transport`.
     pub fn new_checked(
@@ -1332,9 +1390,7 @@ impl FiniteWPath {
     ) -> Result<FiniteWPath, Refused> {
         let car = FiniteBij::from_fwd(car_fwd)?;
         let res = FiniteBij::from_fwd(res_fwd)?;
-        let path = FiniteWPath { src, tgt, car, res };
-        path.validate()?;
-        Ok(path)
+        FiniteWPath::from_parts_checked(src, tgt, car, res)
     }
 
     /// Identity 1-path `idPath`.
@@ -1342,45 +1398,45 @@ impl FiniteWPath {
         if !p.is_lawful()? {
             return Err(Refused::InvalidModel { reason: "id_path requires lawful DiffObs" });
         }
-        Ok(FiniteWPath {
-            src: p.clone(),
-            tgt: p.clone(),
-            car: FiniteBij::refl(p.n)?,
-            res: FiniteBij::refl(p.m)?,
-        })
+        FiniteWPath::from_parts_checked(
+            p.clone(),
+            p.clone(),
+            FiniteBij::refl(p.n)?,
+            FiniteBij::refl(p.m)?,
+        )
     }
 
     /// Inverse 1-path `invPath` (`PresIso.symm`).
     pub fn inv_path(&self) -> Result<FiniteWPath, Refused> {
-        self.validate()?;
-        Ok(FiniteWPath {
-            src: self.tgt.clone(),
-            tgt: self.src.clone(),
-            car: self.car.symm()?,
-            res: self.res.symm()?,
-        })
+        self.validate_checked()?;
+        FiniteWPath::from_parts_checked(
+            self.tgt.clone(),
+            self.src.clone(),
+            self.car.symm()?,
+            self.res.symm()?,
+        )
     }
 
     /// Composed 1-path `compPath` (`PresIso.trans`: first `self`, then `other`).
     pub fn comp_path(&self, other: &FiniteWPath) -> Result<FiniteWPath, Refused> {
-        self.validate()?;
-        other.validate()?;
+        self.validate_checked()?;
+        other.validate_checked()?;
         if self.tgt != other.src {
             return Err(Refused::InvalidModel {
                 reason: "comp_path requires self.tgt == other.src",
             });
         }
-        Ok(FiniteWPath {
-            src: self.src.clone(),
-            tgt: other.tgt.clone(),
-            car: self.car.trans(&other.car)?,
-            res: self.res.trans(&other.res)?,
-        })
+        FiniteWPath::from_parts_checked(
+            self.src.clone(),
+            other.tgt.clone(),
+            self.car.trans(&other.car)?,
+            self.res.trans(&other.res)?,
+        )
     }
 
     /// Transport every `NonZeroPair` `(t, k)` (`!ZeroRel(t, k)`) of `src` to `tgt`.
     pub fn map_nonzero_pairs(&self) -> Result<Vec<((usize, usize), (usize, usize))>, Refused> {
-        self.validate()?;
+        self.validate_checked()?;
         let mut pairs = Vec::new();
         for t in 0..self.src.n {
             for k in 0..self.src.n {
@@ -1402,58 +1458,102 @@ impl FiniteWPath {
 
 /// Witnessed 2-path `WPath2 K L` between parallel 1-paths `K, L : WPath A B`,
 /// recording componentwise forward homotopies `K.car.fwd == L.car.fwd` and
-/// `K.res.fwd == L.res.fwd`.
+/// `K.res.fwd == L.res.fwd`. Fields are private so 2-paths cannot be forged.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct FiniteWPath2 {
-    pub left: FiniteWPath,
-    pub right: FiniteWPath,
-    pub car_htpy_values: Vec<usize>,
-    pub res_htpy_values: Vec<usize>,
+    left: FiniteWPath,
+    right: FiniteWPath,
+    car_htpy_values: Vec<usize>,
+    res_htpy_values: Vec<usize>,
 }
 
 impl FiniteWPath2 {
-    /// Validate that `left` and `right` are parallel lawful 1-paths with matching homotopies.
-    pub fn validate(&self) -> Result<(), Refused> {
-        self.left.validate()?;
-        self.right.validate()?;
+    /// Left 1-path endpoint `K`.
+    pub fn left(&self) -> &FiniteWPath {
+        &self.left
+    }
+
+    /// Right 1-path endpoint `L`.
+    pub fn right(&self) -> &FiniteWPath {
+        &self.right
+    }
+
+    /// Witnessed carrier homotopy values `K.car.fwd == L.car.fwd`.
+    pub fn car_htpy_values(&self) -> &[usize] {
+        &self.car_htpy_values
+    }
+
+    /// Witnessed readout homotopy values `K.res.fwd == L.res.fwd`.
+    pub fn res_htpy_values(&self) -> &[usize] {
+        &self.res_htpy_values
+    }
+
+    /// Validate complete `FiniteWPath2` invariants: valid parallel 1-paths, forward and
+    /// backward bijection agreement, and homotopy vector consistency.
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        self.left.validate_checked()?;
+        self.right.validate_checked()?;
         if self.left.src != self.right.src || self.left.tgt != self.right.tgt {
             return Err(Refused::InvalidModel {
-                reason: "FiniteWPath2 endpoints are not parallel",
+                reason: "FiniteWPath2 requires parallel 1-paths sharing src and tgt",
             });
         }
         if self.left.car.fwd != self.right.car.fwd
-            || self.left.car.fwd != self.car_htpy_values
             || self.left.res.fwd != self.right.res.fwd
-            || self.left.res.fwd != self.res_htpy_values
+            || self.left.car.bwd != self.right.car.bwd
+            || self.left.res.bwd != self.right.res.bwd
         {
             return Err(Refused::InvalidModel {
-                reason: "FiniteWPath2 homotopy values do not match endpoint forward maps",
+                reason: "FiniteWPath2 endpoints are not homotopic",
+            });
+        }
+        if self.car_htpy_values != self.left.car.fwd || self.res_htpy_values != self.left.res.fwd {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteWPath2 homotopy values do not match endpoint bijections",
             });
         }
         Ok(())
     }
+
+    /// Checked constructor from explicit `(left, right, car_htpy_values, res_htpy_values)`.
+    pub fn from_parts_checked(
+        left: FiniteWPath,
+        right: FiniteWPath,
+        car_htpy_values: Vec<usize>,
+        res_htpy_values: Vec<usize>,
+    ) -> Result<FiniteWPath2, Refused> {
+        let cell = FiniteWPath2 {
+            left,
+            right,
+            car_htpy_values,
+            res_htpy_values,
+        };
+        cell.validate_checked()?;
+        Ok(cell)
+    }
 }
 
 /// Construct the unique `FiniteWPath2` between parallel 1-paths `left` and `right`
-/// if and only if their forward carrier and readout maps agree pointwise (`None` otherwise).
+/// if and only if both 1-paths are valid, parallel, and their forward/backward maps agree.
 pub fn wpath2_between(
     left: &FiniteWPath,
     right: &FiniteWPath,
 ) -> Result<Option<FiniteWPath2>, Refused> {
-    left.validate()?;
-    right.validate()?;
+    left.validate_checked()?;
+    right.validate_checked()?;
     if left.src != right.src || left.tgt != right.tgt {
         return Err(Refused::InvalidModel {
             reason: "wpath2_between requires parallel 1-paths sharing src and tgt",
         });
     }
     if left.car.fwd == right.car.fwd && left.res.fwd == right.res.fwd {
-        Ok(Some(FiniteWPath2 {
-            left: left.clone(),
-            right: right.clone(),
-            car_htpy_values: left.car.fwd.clone(),
-            res_htpy_values: left.res.fwd.clone(),
-        }))
+        let cell = FiniteWPath2::from_parts_checked(
+            left.clone(),
+            right.clone(),
+            left.car.fwd.clone(),
+            left.res.fwd.clone(),
+        )?;
+        Ok(Some(cell))
     } else {
         Ok(None)
     }
@@ -1462,7 +1562,7 @@ pub fn wpath2_between(
 /// Derive backward-map pointwise agreement (`bwd_car_htpy`, `bwd_res_htpy`) from
 /// a `FiniteWPath2` witness without storing backward homotopies in the record.
 pub fn derive_bwd_homotopies(alpha: &FiniteWPath2) -> Result<(Vec<usize>, Vec<usize>), Refused> {
-    alpha.validate()?;
+    alpha.validate_checked()?;
     if alpha.left.car.bwd != alpha.right.car.bwd || alpha.left.res.bwd != alpha.right.res.bwd {
         return Err(Refused::InvalidModel {
             reason: "backward homotopies failed to follow from forward homotopies",
@@ -1493,25 +1593,25 @@ pub fn symm2(alpha: &FiniteWPath2) -> FiniteWPath2 {
 
 /// Vertical composition `trans2 : WPath2 K L -> WPath2 L M -> WPath2 K M`.
 pub fn trans2(alpha: &FiniteWPath2, beta: &FiniteWPath2) -> Result<FiniteWPath2, Refused> {
-    alpha.validate()?;
-    beta.validate()?;
+    alpha.validate_checked()?;
+    beta.validate_checked()?;
     if alpha.right != beta.left {
         return Err(Refused::InvalidModel {
             reason: "trans2 requires alpha.right == beta.left",
         });
     }
-    Ok(FiniteWPath2 {
-        left: alpha.left.clone(),
-        right: beta.right.clone(),
-        car_htpy_values: alpha.car_htpy_values.clone(),
-        res_htpy_values: alpha.res_htpy_values.clone(),
-    })
+    FiniteWPath2::from_parts_checked(
+        alpha.left.clone(),
+        beta.right.clone(),
+        alpha.car_htpy_values.clone(),
+        alpha.res_htpy_values.clone(),
+    )
 }
 
 /// Horizontal composition `hcomp2 : WPath2 K1 L1 -> WPath2 K2 L2 -> WPath2 (K1.comp K2) (L1.comp L2)`.
 pub fn hcomp2(alpha: &FiniteWPath2, beta: &FiniteWPath2) -> Result<FiniteWPath2, Refused> {
-    alpha.validate()?;
-    beta.validate()?;
+    alpha.validate_checked()?;
+    beta.validate_checked()?;
     let comp_left = alpha.left.comp_path(&beta.left)?;
     let comp_right = alpha.right.comp_path(&beta.right)?;
     let car_htpy_values = compose_perm(&alpha.car_htpy_values, &beta.car_htpy_values)?;
@@ -1522,21 +1622,20 @@ pub fn hcomp2(alpha: &FiniteWPath2, beta: &FiniteWPath2) -> Result<FiniteWPath2,
     if comp_left.res.fwd != res_htpy_values || comp_right.res.fwd != res_htpy_values {
         return Err(Refused::InvalidModel { reason: "hcomp2 readout homotopy mismatch" });
     }
-    Ok(FiniteWPath2 {
-        left: comp_left,
-        right: comp_right,
-        car_htpy_values,
-        res_htpy_values,
-    })
+    FiniteWPath2::from_parts_checked(comp_left, comp_right, car_htpy_values, res_htpy_values)
 }
 
 /// Left whiskering `whiskerL K beta := hcomp2 (refl2 K) beta`.
 pub fn whisker_left(k: &FiniteWPath, beta: &FiniteWPath2) -> Result<FiniteWPath2, Refused> {
+    k.validate_checked()?;
+    beta.validate_checked()?;
     hcomp2(&refl2(k), beta)
 }
 
 /// Right whiskering `whiskerR alpha L := hcomp2 alpha (refl2 L)`.
 pub fn whisker_right(alpha: &FiniteWPath2, l: &FiniteWPath) -> Result<FiniteWPath2, Refused> {
+    alpha.validate_checked()?;
+    l.validate_checked()?;
     hcomp2(alpha, &refl2(l))
 }
 
@@ -1854,7 +1953,7 @@ pub fn transport_typed_res_readout<'a, R1: Copy, R2: Copy, V>(
 /// Push a finite carrier readout `a : 0..n -> i64` forward along `k : FiniteWPath`:
 /// `b[y] = a[k.car.bwd[y]]`.
 pub fn transport_carrier_readout(k: &FiniteWPath, a: &[i64]) -> Result<Vec<i64>, Refused> {
-    k.validate()?;
+    k.validate_checked()?;
     if a.len() != k.src.n {
         return Err(Refused::InvalidModel {
             reason: "transport_carrier_readout length must match src.n",
@@ -1872,7 +1971,7 @@ pub fn transport_carrier_readout(k: &FiniteWPath, a: &[i64]) -> Result<Vec<i64>,
 /// Push a finite difference-symbol readout `f : 0..m -> i64` forward along `k : FiniteWPath`:
 /// `g[s] = f[k.res.bwd[s]]`.
 pub fn transport_res_readout(k: &FiniteWPath, f: &[i64]) -> Result<Vec<i64>, Refused> {
-    k.validate()?;
+    k.validate_checked()?;
     if f.len() != k.src.m {
         return Err(Refused::InvalidModel {
             reason: "transport_res_readout length must match src.m",
@@ -1893,6 +1992,7 @@ pub fn transport_pair_readout(
     k: &FiniteWPath,
     g: &BTreeMap<(usize, usize), i64>,
 ) -> Result<BTreeMap<(usize, usize), i64>, Refused> {
+    k.validate_checked()?;
     let inv = k.inv_path()?;
     let mut out = BTreeMap::new();
     for ((y1, y2), (x1, x2)) in inv.map_nonzero_pairs()? {
@@ -2243,4 +2343,41 @@ pub fn replay_readout_descent_and_crossing() -> Result<ReadoutDescentReplaySumma
         hetero_crossing_failures,
         pres_class_factorization_verified,
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn internal_defense_in_depth_rejects_corrupted_bwd_and_nontransporting_paths() {
+        let xor = stage3_xor_obs();
+        let k = FiniteWPath::id_path(&xor).expect("valid id_path");
+        let mut bad = k.clone();
+        bad.car.bwd = vec![0, 0];
+
+        assert!(bad.validate_checked().is_err());
+        assert!(wpath2_between(&k, &bad).is_err());
+        assert!(wpath2_between(&bad, &bad).is_err());
+        assert!(transport_carrier_readout(&bad, &[7, 11]).is_err());
+        assert!(bad.inv_path().is_err());
+        assert!(bad.comp_path(&k).is_err());
+
+        let mut bad_res = k.clone();
+        bad_res.res.bwd = vec![0, 0];
+        assert!(wpath2_between(&k, &bad_res).is_err());
+        assert!(wpath2_between(&bad_res, &bad_res).is_err());
+        assert!(transport_res_readout(&bad_res, &[7, 11]).is_err());
+
+        let flat = Stage3DiffObs::new_checked(2, 2, vec![0, 0, 0, 0], 0b01).expect("flat");
+        let non_transport = FiniteWPath {
+            src: xor,
+            tgt: flat,
+            car: FiniteBij::refl(2).expect("refl2"),
+            res: FiniteBij::refl(2).expect("refl2"),
+        };
+        assert!(non_transport.validate_checked().is_err());
+        assert!(wpath2_between(&non_transport, &non_transport).is_err());
+        assert!(transport_carrier_readout(&non_transport, &[7, 11]).is_err());
+    }
 }
