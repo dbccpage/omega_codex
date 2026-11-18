@@ -5,8 +5,8 @@
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 6,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -28,7 +28,31 @@
       "propext",
       "Quot.sound"
     ],
+    "single_sector_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "single_sector_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "single_sector_int": [
+      "propext",
+      "Quot.sound"
+    ],
     "counting_cost_forced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_sector_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_sector_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_sector_int": [
       "propext",
       "Quot.sound"
     ],

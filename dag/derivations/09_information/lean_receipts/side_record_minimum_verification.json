@@ -4,11 +4,11 @@
   "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
   "direct_imports": {
     "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
-    "lean4/Computation/BinaryCoding.lean": "ab1bf8e6870f33f3b2bddbbac47bcbc85fa98f71bf7631c947c6444a02bac34e",
+    "lean4/Computation/BinaryCoding.lean": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
     "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc"
   },
   "import_closure": {
-    "lean4/Computation/BinaryCoding.lean": "ab1bf8e6870f33f3b2bddbbac47bcbc85fa98f71bf7631c947c6444a02bac34e",
+    "lean4/Computation/BinaryCoding.lean": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
     "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
     "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",

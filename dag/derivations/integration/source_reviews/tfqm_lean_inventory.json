@@ -32611,7 +32611,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
    "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
    "lines": 82,
    "imports": [],
@@ -32691,7 +32691,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
    "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
    "lines": 103,
    "imports": [
@@ -32793,7 +32793,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
    "sha256": "aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6",
    "lines": 129,
    "imports": [
@@ -32855,7 +32855,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean",
    "sha256": "3142e58a5a550a60cec4a6ddafe59b5ab9e7e3be7958f8d5d7daf33f160ee465",
    "lines": 184,
    "imports": [
@@ -32922,7 +32922,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
    "sha256": "330d286aefd956358a0a059d3781f9f80815440f62216d9b91ec0af561bc9aa5",
    "lines": 186,
    "imports": [
@@ -32980,7 +32980,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
    "sha256": "0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db",
    "lines": 100,
    "imports": [
@@ -33037,7 +33037,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean",
    "sha256": "d6b20aa4594ff27c596eb1df431e944f624740bef794e56ad5a6f6bf84dbdeda",
    "lines": 125,
    "imports": [
@@ -33075,7 +33075,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
    "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
    "lines": 74,
    "imports": [
@@ -33132,7 +33132,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
    "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
    "lines": 119,
    "imports": [
@@ -33214,7 +33214,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
    "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
    "lines": 110,
    "imports": [
@@ -33277,7 +33277,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
    "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
    "lines": 46,
    "imports": [
@@ -33314,7 +33314,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
    "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
    "lines": 91,
    "imports": [
@@ -33372,7 +33372,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
    "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
    "lines": 86,
    "imports": [
@@ -33404,7 +33404,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
    "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
    "lines": 151,
    "imports": [
@@ -33466,7 +33466,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
    "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
    "lines": 87,
    "imports": [
@@ -33513,7 +33513,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
    "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
    "lines": 61,
    "imports": [
@@ -33545,7 +33545,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
    "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
    "lines": 81,
    "imports": [
@@ -33592,7 +33592,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
    "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
    "lines": 161,
    "imports": [
@@ -33650,7 +33650,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
    "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811",
    "lines": 76,
    "imports": [
@@ -33692,7 +33692,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
    "sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
    "lines": 137,
    "imports": [
@@ -33744,7 +33744,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
    "sha256": "8f8a34fbbdc404a8e51d247aeba8ac6466bb8ca1840ad36ca928482594790bc3",
    "lines": 167,
    "imports": [
@@ -33811,7 +33811,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
    "sha256": "4b740cfdeccd91913f9cda2789c930b15902c5f196276340562fa79840adeca9",
    "lines": 104,
    "imports": [
@@ -33838,7 +33838,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
    "sha256": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e",
    "lines": 584,
    "imports": [
@@ -34106,7 +34106,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
    "sha256": "a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4",
    "lines": 195,
    "imports": [
@@ -34213,7 +34213,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/core.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/core.lean",
    "sha256": "fe1c94f1910b0dfe6fbcb4a5410183d7d9d5d0f42aa20d3e60195f5c15dc5b4e",
    "lines": 25,
    "imports": [
@@ -34247,7 +34247,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lakefile.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lakefile.lean",
    "sha256": "7d127372b0ef527c441f350fa7e048286ece5a3b4319e914ed63f063c4b47aeb",
    "lines": 40,
    "imports": [
@@ -34258,7 +34258,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
    "lines": 466,
    "imports": [
@@ -34490,7 +34490,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+   "path": "local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
    "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
    "lines": 986,
    "imports": [],
@@ -35020,7 +35020,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/01_certified_closure.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/01_certified_closure.lean",
    "sha256": "8e1734dc981aa612915380f975c26b6033f225075b701a04f13727fb95f6e1f4",
    "lines": 51,
    "imports": [],
@@ -35080,7 +35080,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean",
    "sha256": "aa2e308719c668fd9a6dc75e042ac4e3f53ed36826479197655dce597e1e09ef",
    "lines": 49,
    "imports": [],
@@ -35120,7 +35120,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/03_non_additivity.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/03_non_additivity.lean",
    "sha256": "f16ca80f8cd378eb366e7eb92012d9a3fa68b38df7cd46dca794dee5737efcbc",
    "lines": 56,
    "imports": [],
@@ -35175,7 +35175,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean",
    "sha256": "d4835f736995ec5a1abbda52d660e7fb870cf49dfb788b5923ab171eecaeb356",
    "lines": 101,
    "imports": [
@@ -35228,7 +35228,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/05_detector_adequacy.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/05_detector_adequacy.lean",
    "sha256": "ca280e1365e19189e922dad79bde61c0c7fe9a4b335b7e294f45f27c6ead65fc",
    "lines": 37,
    "imports": [
@@ -35275,18 +35275,18 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/check_axioms.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/check_axioms.lean",
    "sha256": "7e91550a295c56618e4aec3a3f5a960da33d323bdda60b7790f8d3e8904c6acd",
    "lines": 24,
    "imports": [
-    "lggr_ii_organizational_gluing"
+    "020_lggr_ii_organizational_gluing"
    ],
    "declarations": [],
    "candidate_placeholder_tokens": []
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/core.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/core.lean",
    "sha256": "a8dcac59dbde06c2646d9f16de15aa0478c585fea5ecc7e4f4700031ae214a7a",
    "lines": 11,
    "imports": [
@@ -35302,7 +35302,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/lakefile.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/lakefile.lean",
    "sha256": "33b2e4835e377d59fe7c305126985aba672f154f1d029bfbee443790b1a44670",
    "lines": 26,
    "imports": [
@@ -35313,7 +35313,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/lggr_ii_organizational_gluing.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/lggr_ii_organizational_gluing.lean",
    "sha256": "b7210e3cfe2d86c7a57b06cb1354bb47572980ac78eabaa689b343b47e1755ef",
    "lines": 52,
    "imports": [
@@ -35365,7 +35365,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
+   "path": "local_green_global_red/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
    "sha256": "1048d2704aec003d3ce17f4b35d0ac3ffd24c8a9ef4696b8fae42b3f3c0ce42d",
    "lines": 50,
    "imports": [],
@@ -35410,7 +35410,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_iii_epk_gtla_overlay/lean4/check_axioms.lean",
+   "path": "local_green_global_red/030_lggr_iii_epk_gtla_overlay/lean4/check_axioms.lean",
    "sha256": "d54b8887ce723be11a169a803668c38c15d23a3abd635db87231c95bb04558ad",
    "lines": 15,
    "imports": [
@@ -35421,7 +35421,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_iii_epk_gtla_overlay/lean4/Core.lean",
+   "path": "local_green_global_red/030_lggr_iii_epk_gtla_overlay/lean4/Core.lean",
    "sha256": "d6029a1e8406a085a4b5c0214b53ce1252888c9de853137f4140e11a747c60a1",
    "lines": 212,
    "imports": [],
@@ -35586,7 +35586,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_iii_epk_gtla_overlay/lean4/lakefile.lean",
+   "path": "local_green_global_red/030_lggr_iii_epk_gtla_overlay/lean4/lakefile.lean",
    "sha256": "75f16497feb0bf3337538e394a7bbf2de675a9d25d4e61262d10782f03156427",
    "lines": 12,
    "imports": [
@@ -35597,7 +35597,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_iv_finite_presentations_completion_relative/lean4/check_axioms.lean",
+   "path": "local_green_global_red/040_lggr_iv_finite_presentations_completion_relative/lean4/check_axioms.lean",
    "sha256": "f9fdf41ad3a60bf47f572ff212a84afdfdd93a6bd29ba55f3277f9367f2ac7ef",
    "lines": 15,
    "imports": [
@@ -35608,7 +35608,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_iv_finite_presentations_completion_relative/lean4/core.lean",
+   "path": "local_green_global_red/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean",
    "sha256": "64e83ba478cfcb283e9c5195da26af4b346a95f562f7a2f5bce5355a8d406f7e",
    "lines": 502,
    "imports": [],
@@ -35838,7 +35838,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_iv_finite_presentations_completion_relative/lean4/lakefile.lean",
+   "path": "local_green_global_red/040_lggr_iv_finite_presentations_completion_relative/lean4/lakefile.lean",
    "sha256": "297768e3f015d23a3b1998675f073cbc0bb656717f1b99d1811066d0d8a29ec1",
    "lines": 15,
    "imports": [
@@ -35849,7 +35849,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_v_local_green_global_red/lean4/Census.lean",
+   "path": "local_green_global_red/050_lggr_v_local_green_global_red/lean4/Census.lean",
    "sha256": "1b5abb10c51293cfdcd3c2d976a62e365cc16fb98e249b679812e2f123953227",
    "lines": 91,
    "imports": [
@@ -35861,7 +35861,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_v_local_green_global_red/lean4/lakefile.lean",
+   "path": "local_green_global_red/050_lggr_v_local_green_global_red/lean4/lakefile.lean",
    "sha256": "3ae9c9c7ef63de38380cd96238b63db0deee38e06cd5d1c9cb3780fab79a17e9",
    "lines": 14,
    "imports": [
@@ -35872,7 +35872,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_v_local_green_global_red/lean4/minkowski_repair.lean",
+   "path": "local_green_global_red/050_lggr_v_local_green_global_red/lean4/minkowski_repair.lean",
    "sha256": "911b88b30f2938ccc85f08e26da85793c341666b8a7b9028aa538f10bd54c091",
    "lines": 923,
    "imports": [
@@ -36200,7 +36200,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+   "path": "local_green_global_red/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
    "sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
    "lines": 1407,
    "imports": [
@@ -36822,7 +36822,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean",
+   "path": "local_green_global_red/050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean",
    "sha256": "aa34acc95bf399ac085ee4fcc379f6490e691e4bcb557d4ebe24200b6230f295",
    "lines": 427,
    "imports": [
@@ -37044,7 +37044,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/check_axioms.lean",
+   "path": "local_green_global_red/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/check_axioms.lean",
    "sha256": "2220f5d5f39e079d0440c054bfa81a01d42d26260cacd7785f0250258ac6c53f",
    "lines": 11,
    "imports": [
@@ -37055,7 +37055,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+   "path": "local_green_global_red/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
    "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
    "lines": 678,
    "imports": [
@@ -37378,7 +37378,7 @@
   },
   {
    "root": "atlas",
-   "path": "local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/lakefile.lean",
+   "path": "local_green_global_red/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/lakefile.lean",
    "sha256": "153d3b53aacf4f0201daa4f6d60d58ff4bcb47f0675da5e9c8c9efd10481ebfa",
    "lines": 11,
    "imports": [

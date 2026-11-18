@@ -1,37 +1,41 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_pair_excess_cost_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs",
   "nodes": [
     "DER-88"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_pair_excess_cost_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g10/Cargo.toml",
+    "--test",
+    "test_pair_excess_cost_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "7b0506928e79235a43569bff29b6ca0442ad73b3",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:57:27+00:00",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-17T23:24:22+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_pair_excess_cost_verification.json": "305d0dad5997a8cf93e0bf858958783a920040214fc44498864eab813a06aee4",
+    "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs": "ec3f61274c29e5e3ccc488f9882b89b7703c3abc48507c88096c4d18ff496d07",
+    "dag/derivations/09_information/lean_receipts/wdp_pair_excess_cost_verification.json": "7816479264e5d372e95337c013ee76feb12a3dd254e8e3bcd47cab36028d2209",
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
-    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
-    "tests/test_pair_excess_cost_mutations.py": "60b4f898825f2e2a141cf9e7fe3f4866f141f826968c9f8dc09ed5e90b5e1995"
+    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

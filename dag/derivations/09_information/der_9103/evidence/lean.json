@@ -7,7 +7,7 @@
   },
   "import_closure": {
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
     "lean4/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
     "lean4/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",

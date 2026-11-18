@@ -51,7 +51,7 @@ pub struct Report {
     pub factored: ExactRat,
 }
 fn valid(q: ExactRat) -> Result<(), Refusal> {
-    if q.num < 0 || q.den <= 0 || ExactRat::new(q.num, q.den).ok() != Some(q) {
+    if q.num() < 0 || q.den() <= 0 || ExactRat::new(q.num(), q.den()).ok() != Some(q) {
         Err(Refusal::InvalidWeight)
     } else {
         Ok(())
@@ -235,10 +235,10 @@ pub fn comparison_text() -> String {
                 if rational { "Q" } else { "Z" },
                 mask,
                 r.pairs,
-                r.global.num,
-                r.global.den,
-                r.factored.num,
-                r.factored.den
+                r.global.num(),
+                r.global.den(),
+                r.factored.num(),
+                r.factored.den()
             );
         }
     }
@@ -369,9 +369,8 @@ mod tests {
     #[test]
     fn c1_invalid_weights_and_overflow_are_explicit_refusals() {
         for w in [
-            ExactRat { num: 1, den: 0 },
-            ExactRat { num: -1, den: 1 },
-            ExactRat { num: 2, den: 2 },
+            // Unreduced, zero- or negative-denominator values can no longer be built here: ExactRat fields are private since 2026-11-17.
+            ExactRat::from_int(-1),
         ] {
             let mut c = example(127, false);
             c.global[0].weight = w;

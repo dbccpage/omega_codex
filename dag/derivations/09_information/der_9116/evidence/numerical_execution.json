@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_e12_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e12_ -- --include-ignored",
   "environment": {},
   "exit_code": 0,
@@ -56,7 +56,7 @@
     "dag/derivations/09_information/der_9116/evidence/legacy_proof_audit.txt": "dd9e0c56d08a567fe624ce70e416665996ab3b88ac1204b3d80860540a0d5c0f",
     "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
     "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
     "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
     "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
@@ -65,15 +65,15 @@
     "code/rust/src/spine/information/lggr_signed_balance.rs": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
     "lean4/WitnessedDifference/LggrITwoRateDashboard.lean": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119",
     "lean4/WitnessedDifference/LggrIDefectMoments.lean": "18036948506bf014241a0d436514bbcf66550406d4abf11d39b116633ec51d4e",
-    "code/rust/src/spine/information/lggr_metric_definitions.rs": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872",
+    "code/rust/src/spine/information/lggr_metric_definitions.rs": "946177a45005f389d6528dad7ed71f8c9e6019ca2e84c453b7745a98db68444d",
     "lean4/WitnessedDifference/LggrINgdExposure.lean": "7fcc1552e4e8b855364e3e5c6493cdfb3adbd45f6fdfb9085443c797699a6c67",
     "lean4/WitnessedDifference/LggrILocalQuotient.lean": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "code/rust/src/spine/distinction.rs": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
     "code/rust/src/spine/information/lggr_local_quotient.rs": "9f88dbaed2cc11cd256f823275e1fcc6a64eb8fe742c6bcdafc8d6ccfeccf63a",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
-  "log_sha256": "bd93262369208b9d95bdad561a86b77ebf1981c0ad40cc0b6d70254cf544cbb3",
+  "log_sha256": "de5270bbc1a279dd426dde05f42448ce1853c0b43eef07fe73561f7b92beb4cf",
   "log_path": "dag/derivations/09_information/der_9116/evidence/numerical_execution.txt",
   "scope": "Complete E12 diagnostic quotient sufficiency for the full five-field packet: signed delta, NGD, PGD, ZDR and EGD. All source definitions, the original existential proof and root delegation are retained unchanged after LF normalization. Four finite source proof terms are replaced constructively without changing their statements; the complete original leaf and its quotient prerequisites remain preserved and replayed historically. The active generic criterion reuses current Omega unary_descends_iff on the exact E4 source setoid. Explicit source/Omega packet and relation maps, inverse quotient maps, factor computations and uniqueness connect the full claim to current Omega delta_determined_by_diag_class and unaryFactor machinery. Twenty-one active declarations are checked: seven axiom-free and fourteen using only propext and Quot.sound. Independent Rust uses all five packet fields and the existing finite factor constructor, with deliberately reversed target enumeration. Actual Lean replay checks eight packets, all 64 ordered pairs and 256 Boolean readouts; exactly 16 descend through the diagnostic quotient. The four diagnostic classes can carry a three-valued packet; packet equality need not recover the dashboard. Factorability alone does not establish truth on the traces. No empirical evaluator adequacy, arbitrary evaluator input or complete publication-migration claim."
 }

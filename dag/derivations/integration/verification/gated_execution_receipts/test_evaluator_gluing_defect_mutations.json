@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_evaluator_gluing_defect_verification.json": "8a38387aff33ac2197fa85fdd259481b4bee6ce1ee87d1312ff45be34a62829e",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "tests/test_evaluator_gluing_defect_mutations.py": "ce68e97b98385f3c87d0b28f333dcd5ac6d62e8c3c91d0dd6f6d83e348f73096"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

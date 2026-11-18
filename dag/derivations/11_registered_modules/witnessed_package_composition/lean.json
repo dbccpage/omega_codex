@@ -6,18 +6,18 @@
     "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
     "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
     "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
-    "lean4/Computation/CircuitCounting.lean": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d",
+    "lean4/Computation/CircuitCounting.lean": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
     "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
-    "lean4/Computation/TuringRewriting.lean": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
-    "lean4/Computation/PolyTimeClasses.lean": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
+    "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
     "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
   },
   "import_closure": {
-    "lean4/Computation/CircuitCounting.lean": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d",
-    "lean4/Computation/PolyTimeClasses.lean": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
+    "lean4/Computation/CircuitCounting.lean": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
+    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
     "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
-    "lean4/Computation/TuringRewriting.lean": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+    "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
     "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
     "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
     "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
@@ -30,7 +30,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 156,
+  "theorems_checked": 354,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -167,10 +167,25 @@
     "crossClassUpdate_splits_and_merges": [
       "propext"
     ],
+    "readBits_encodeRight": [
+      "propext"
+    ],
     "decodeCfg_initCfg": [
       "propext"
     ],
     "readBits_length_le_countSome": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decodeCfg_length_le_countSome": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countSomeList_encodeRight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countSomeCfg_initCfg": [
       "propext",
       "Quot.sound"
     ],
@@ -179,10 +194,45 @@
       "Quot.sound"
     ],
     "runClocked_steps_le": [],
+    "runClocked_countSome_le": [
+      "propext",
+      "Quot.sound"
+    ],
     "runClocked_size_law": [
       "propext",
       "Quot.sound"
     ],
+    "step_eq_none_iff": [],
+    "runClocked_halt_mono": [],
+    "step_seqMachine_liftR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runClocked_seqMachine_liftR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_seqMachine_liftL_some": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_seqMachine_liftL_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runClocked_seqMachine_liftL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cfg_with_q_eq_init": [],
+    "liftL_initCfg": [],
+    "liftR_initCfg": [],
+    "cleanTM0_handoff": [],
+    "seqCleanTM0_run_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clean_liftR": [],
     "seqCleanTM0_out": [
       "propext",
       "Quot.sound"
@@ -191,10 +241,38 @@
       "propext",
       "Quot.sound"
     ],
+    "allTrueBool_eq_true_iff": [
+      "propext"
+    ],
     "fnModel_allTrue_const_budget": [
       "propext",
       "Quot.sound"
     ],
+    "list_take_pred": [],
+    "cfgPrefixAgree_mono_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_take_append_left": [
+      "propext"
+    ],
+    "encodeRight_append": [
+      "propext"
+    ],
+    "encodeRight_length": [
+      "propext"
+    ],
+    "step_prefix_agree": [],
+    "runClocked_prefix_agree_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runClocked_prefix_agree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTrue_replicate": [],
+    "not_allTrue_append_false": [],
     "tm0_no_const_budget_decides_allTrue": [
       "propext",
       "Quot.sound"
@@ -211,10 +289,21 @@
       "propext",
       "Quot.sound"
     ],
+    "readBits_append_replicate_none": [],
+    "readBits_blankEq": [],
     "decodeCfg_congr": [],
     "runClocked_congr": [
       "propext"
     ],
+    "withQ_cfgEq": [],
+    "cfg_with_q_cfgEq_init": [],
+    "liftR_cfgEq": [],
+    "blankCleanTM0_handoff": [],
+    "seqBlankCleanTM0_run_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clean_liftR_cfgEq": [],
     "seqBlankCleanTM0_out": [
       "propext",
       "Quot.sound"
@@ -227,6 +316,24 @@
       "propext",
       "Quot.sound"
     ],
+    "crumbHead_cons_crumbLeft": [],
+    "allTrueMach_rewind": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTrueMach_scan": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTrueMach_run_nil": [],
+    "allTrueMach_run_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blankEq_replicate_none_nil": [
+      "propext"
+    ],
+    "decodeCfg_replicate_none": [],
     "allTrueBlankCleanTM0_steps_nil": [
       "propext",
       "Quot.sound"
@@ -263,11 +370,28 @@
     "batchedWithinClass_behavioralEq_iff": [],
     "batchedOutsideCone_run_eq": [],
     "batchedOutsideCone_behavioralEq_iff": [],
+    "decodeCfg_initWorkTape": [
+      "propext"
+    ],
+    "countSomeCfg_initWorkTape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_singleTapeMach_some": [],
+    "applyTapeOp_countSome_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "applyTapeOp_congr": [
+      "propext"
+    ],
+    "applyTapeOp_prefix_agree": [],
     "MultiCfgEq.rfl_of": [],
     "MultiCfgEq.symm_of": [],
     "MultiCfgEq.trans_of": [
       "propext"
     ],
+    "stepMulti_eq_none_iff": [],
     "stepMulti_congr_none": [
       "Quot.sound"
     ],
@@ -280,7 +404,45 @@
       "Quot.sound"
     ],
     "runMultiClocked_steps_le": [],
+    "stepMulti_io_countSome_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_io_countSome_le": [
+      "propext",
+      "Quot.sound"
+    ],
     "runMultiClocked_size_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_halt_mono": [],
+    "liftMultiL_init": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stepMulti_seqMultiMach_liftR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_seqMultiMach_liftR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stepMulti_seqMultiMach_liftL_some": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stepMulti_seqMultiMach_liftL_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_seqMultiMach_liftL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiTapeTM0_handoff": [],
+    "seqMultiTapeTM0_run_eq": [
       "propext",
       "Quot.sound"
     ],
@@ -292,6 +454,21 @@
       "propext",
       "Quot.sound"
     ],
+    "multiCfgPrefixAgree_mono_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stepMulti_prefix_agree": [
+      "Quot.sound"
+    ],
+    "runMultiClocked_prefix_agree_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_prefix_agree": [
+      "propext",
+      "Quot.sound"
+    ],
     "multiTape_no_const_budget_decides_allTrue": [
       "propext",
       "Quot.sound"
@@ -300,8 +477,36 @@
       "propext",
       "Quot.sound"
     ],
+    "liftMultiCfg0_init": [
+      "Quot.sound"
+    ],
+    "stepMulti_blankCleanToMulti": [
+      "Quot.sound"
+    ],
+    "runMultiClocked_blankCleanToMulti": [
+      "propext",
+      "Quot.sound"
+    ],
     "allTrue_inP_multiTape": [
       "propext",
+      "Quot.sound"
+    ],
+    "replicate_none_headD": [],
+    "replicate_none_tail": [],
+    "encodeRight_headD_tail": [],
+    "fstMultiMach_copyBack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fstMultiMach_eraseTail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fstMultiMach_scan": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fstMultiMach_init_eq": [
       "Quot.sound"
     ],
     "fstMultiTapeTM0_out": [
@@ -329,6 +534,121 @@
     "closedCarrier_behavioralEq_iff": [],
     "sumLeftClosed_behavioralEq_iff": [],
     "freshState_merges_into_existing_class": [],
+    "replicate_default_add": [
+      "propext"
+    ],
+    "blankEq_refl_list": [],
+    "blankEq_trans_list": [
+      "propext"
+    ],
+    "cfgEq_trans": [
+      "propext"
+    ],
+    "cfgEq_refl_work": [],
+    "cfgEq_symm_work": [],
+    "allNone_blankEq": [],
+    "blankEq_nil_allNone": [
+      "propext"
+    ],
+    "runMultiClocked_step_eq": [],
+    "runMultiClocked_chain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_halted_const": [],
+    "runMultiClocked_finish": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encodeRight_cons": [],
+    "encodeRight_nil": [],
+    "encodeRight_append_list": [
+      "propext"
+    ],
+    "readBits_encodeRight_append_blank": [],
+    "blankEq_encodeRight_decomp": [
+      "propext"
+    ],
+    "dbl_append_list": [
+      "propext"
+    ],
+    "applyTapeOp_wrapWorks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wrapWorks_all_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wrapWorks_readHeads": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wrapWorks_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wrapWorks_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wrapWorks_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_succ": [],
+    "runMultiClocked_step": [],
+    "allNone_cons_none": [
+      "propext"
+    ],
+    "allNone_tail": [],
+    "allNone_eq_replicate": [],
+    "moveLeft_map_some": [],
+    "moveLeft_w0Active_cons": [],
+    "moveLeft_ioWritten": [],
+    "moveRight_ioBlank": [
+      "propext"
+    ],
+    "moveRight_ioBlank_cons": [],
+    "moveRight_ioBlank_tail": [],
+    "initWorkTape_eq_ioReading": [
+      "propext"
+    ],
+    "pmap_phase1_copyY": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pmap_phase1_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pmap_phase2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ioBefore_moveRight_cfgEq": [
+      "propext"
+    ],
+    "pmap_lift_h": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pmap_phase3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pmap_phase4_copyY": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pmap_phase4_dblZ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pmapMultiTapeTM0_trace": [
+      "propext",
+      "Quot.sound"
+    ],
     "pmapMultiTapeTM0_out": [
       "propext",
       "Quot.sound"
@@ -338,6 +658,21 @@
       "Quot.sound"
     ],
     "pmapMultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allNone_nil_list": [],
+    "moveRight_map_some_end": [],
+    "applyTapeOp_work1": [],
+    "prependBit_phase1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prependBit_phase2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prependBit_trace": [
       "propext",
       "Quot.sound"
     ],
@@ -353,11 +688,94 @@
       "propext",
       "Quot.sound"
     ],
+    "repeatPrependTrue_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repeatPrependTrue_poly": [
+      "propext",
+      "Quot.sound"
+    ],
     "initGuard1MultiTapeTM0_out": [
       "propext",
       "Quot.sound"
     ],
     "initGuard1MultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "work3_all_empty": [
+      "Quot.sound"
+    ],
+    "applyTapeOp_work3": [
+      "Quot.sound"
+    ],
+    "work3_zero": [],
+    "work3_one": [],
+    "work3_two": [],
+    "work3_zero_head": [],
+    "work3_one_head": [],
+    "work3_two_head": [],
+    "splitLeadingTrues_encGuard1": [],
+    "splitLeadingTrues_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splitLeadingTrues_some_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unaryWorkTape_empty": [
+      "propext"
+    ],
+    "moveLeft_unaryWorkTape": [],
+    "moveRight_map_some_unary": [],
+    "moveLeft_w0InnerLeft": [],
+    "moveRight_w0Rewind": [],
+    "moveRight_w0InnerLeft_zero": [],
+    "replicate_true_append_cons": [],
+    "replicate_true_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSucc_readM": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSucc_copyTail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSucc_readRest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSucc_emitRest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSucc_innerLeftLoop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSucc_rewindW0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSucc_innerW0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "moveLeft_w2Pre": [],
+    "mulByXSucc_outerW2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSuccSteps_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSucc_trace": [
       "propext",
       "Quot.sound"
     ],
@@ -377,11 +795,61 @@
       "propext",
       "Quot.sound"
     ],
+    "moveLeft_unaryWorkTape_to_cmp": [
+      "propext"
+    ],
+    "moveLeft_unaryCmpTape": [],
+    "unaryCmpTape_head_succ": [],
+    "cmpGuard1_readM": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1_copyInY": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1_stepPairEq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1_stepPairNeq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1_readRest_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1_emitRest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1_cmpLoop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1Steps_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1_trace": [
+      "propext",
+      "Quot.sound"
+    ],
     "cmpGuard1MultiTapeTM0_out": [
       "propext",
       "Quot.sound"
     ],
     "cmpGuard1MultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runIfTrue_eraseFalse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runIfTrue_lift_e": [],
+    "runIfTrue_trace_true": [
       "propext",
       "Quot.sound"
     ],
@@ -414,6 +882,35 @@
       "Quot.sound"
     ],
     "multiTape_np_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replicate_false_append_cons": [],
+    "replicate_reverse_false": [
+      "propext"
+    ],
+    "expClock_phase1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "moveLeft_someFalse_w0": [],
+    "expClock_carry_trues": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expClock_rewind": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odomOnesSteps_pow_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expClock_sweep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expClock_trace": [
       "propext",
       "Quot.sound"
     ],
@@ -460,6 +957,9 @@
       "propext",
       "Quot.sound"
     ],
+    "decide_eq_comm_bool": [
+      "propext"
+    ],
     "findAns_consistent": [
       "propext"
     ],
@@ -484,6 +984,10 @@
       "propext",
       "Quot.sound"
     ],
+    "unaskedCount_append_mono": [
+      "propext",
+      "Quot.sound"
+    ],
     "unaskedCount_append_step": [
       "propext",
       "Quot.sound"
@@ -499,7 +1003,23 @@
     "trState_reps_length_le": [
       "propext"
     ],
+    "trState_cands_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trState_runP_none_preserved": [
+      "propext",
+      "Quot.sound"
+    ],
+    "resolve_stage_within": [
+      "propext",
+      "Quot.sound"
+    ],
     "runP_promisedProto_resolved": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_mul_stageBudget_le": [
       "propext",
       "Quot.sound"
     ],
@@ -507,11 +1027,37 @@
       "propext",
       "Quot.sound"
     ],
+    "nodup_map_inj_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "drop_headD_mem_of_length_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "validStage_step": [
+      "propext",
+      "Quot.sound"
+    ],
     "promisedProto_acquires_atMostN": [
       "propext",
       "Quot.sound"
     ],
+    "nodup_del_self": [
+      "propext"
+    ],
+    "del_not_mem_of_nodup": [
+      "propext"
+    ],
     "information_mergeClasses_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dd_of_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_map_of_inj": [
       "propext",
       "Quot.sound"
     ],
@@ -520,6 +1066,14 @@
       "Quot.sound"
     ],
     "information_freeActor_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "atMostTwo_const_or_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "atMostTwo_const": [
       "propext",
       "Quot.sound"
     ],

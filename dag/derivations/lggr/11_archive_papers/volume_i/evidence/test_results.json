@@ -21,7 +21,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-      "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+      "sha256_lf": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
     },
     {
       "path": "lean-toolchain",

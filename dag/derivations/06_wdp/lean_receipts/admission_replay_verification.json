@@ -16,8 +16,8 @@
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 41,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 51,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -102,6 +102,21 @@
       "propext",
       "Quot.sound"
     ],
+    "mul_div_cancel_pos": [
+      "propext"
+    ],
+    "le_mul_iff_pos_right": [
+      "propext"
+    ],
+    "mul_pred_eq_mul_sub": [
+      "propext"
+    ],
+    "mul_sub_div_pos": [
+      "propext"
+    ],
+    "decide_le_mul_eq_decide_pos": [
+      "propext"
+    ],
     "multi_ledger_scaled_budget_arithmetic": [
       "propext"
     ],
@@ -133,7 +148,15 @@
       "propext",
       "Quot.sound"
     ],
+    "mem_decide_eq_of_all_singleton_sepB_false": [
+      "propext",
+      "Quot.sound"
+    ],
     "sepB_multi_locus_false_of_all_singletons_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepB_cons_of_ne": [
       "propext",
       "Quot.sound"
     ],
@@ -150,6 +173,18 @@
       "Quot.sound"
     ],
     "proj_replenish_aux_pools_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_admitTok_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_require_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_refuse_budget": [
       "propext",
       "Quot.sound"
     ],

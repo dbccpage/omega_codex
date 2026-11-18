@@ -6,44 +6,44 @@
   "omega_parent_pr_commit": "97d1972a3500726e42081ae4c3d46008596dd8f2",
   "preserved_files": [
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
       "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
       "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
       "bytes": 3314
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
       "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
       "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
       "bytes": 24773
     }
   ],
   "earlier_omega_root": {
-    "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
     "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
     "unchanged": true
   },
   "source_excerpts": [
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
       "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "destination": "dag/derivations/09_information/der_9105/evidence/source/metric_definitions.py.txt",
       "start_line": 376,
@@ -54,7 +54,7 @@
       "scope": "Exact LF-preserved source excerpt for custody; not an executable Python dependency."
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
       "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "destination": "dag/derivations/09_information/der_9105/evidence/source/kernel_error.py.txt",
       "start_line": 756,
@@ -65,7 +65,7 @@
       "scope": "Exact LF-preserved source excerpt for custody; not an executable Python dependency."
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
       "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "destination": "dag/derivations/09_information/der_9105/evidence/source/kernel_modes_and_weights.py.txt",
       "start_line": 640,
@@ -78,12 +78,12 @@
   ],
   "source_definition_ranges": [
     {
-      "source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "source": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
       "start": "def isNGD",
       "end": "theorem exactly_one_defect_class"
     },
     {
-      "source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "source": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
       "start": "structure EvalTriple",
       "end": "theorem defect_class_count_partition"
     }
@@ -97,7 +97,7 @@
   "remote_source_matches": [
     {
       "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-      "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "sha256_lf": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
       "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
-      "sha256_lf": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872"
+      "sha256_lf": "946177a45005f389d6528dad7ed71f8c9e6019ca2e84c453b7745a98db68444d"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",

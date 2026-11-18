@@ -12,7 +12,7 @@
    "evidence": "SparseLanding.lean:52-105: nsp_e0_asymmetric hard-codes 2|w1|+2|w2|; landing_* use 1|r0|+2|r1|+2|r2| on r0+r1+r2=1."},
   {"id": "PFP-23/weighted-cycle-min-rho-h", "field": "status", "old": "prose_only", "new": "python_checked",
    "evidence": "Proof is prose (completion_supplement.md) but test_weighted_cycle_supplement.py checks three closed-form rows and first-row uniqueness; 5 tests pass. Ledger P4-12 cites them."},
-  {"id": "PFP-23/weighted-cycle-min-rho-h", "field": "omega_counterpart", "old": "WdpBatch9:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg only)", "new": "add atlas/projection_obstruction/so_k_invariant_gauge_classification/lean4/gs002_l003_03_weighted_cycle_quotient.lean (Mathlib, value only, archival)",
+  {"id": "PFP-23/weighted-cycle-min-rho-h", "field": "omega_counterpart", "old": "WdpBatch9:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg only)", "new": "add atlas/projection_obstruction/040_so_k_invariant_gauge_classification/lean4/gs002_l003_03_weighted_cycle_quotient.lean (Mathlib, value only, archival)",
    "evidence": "Same correction as PFP-17 verify; verdict INTEGRATE_LEAN stands (core-only port plus uniqueness are new). Statement also needs h != 0 for uniqueness."},
   {"id": "PFP-23/mirror-of-papers-003-006", "field": "statement", "old": "code/lean4/demos/docs byte-identical; only paper.md/tex and claim ledgers differ", "new": "code/lean4/demos/docs identical; paper.md/tex/pdf, README.md, MANIFEST.sha256, SHA256SUMS differ; claim_ledger*, source.md, build_receipt.json exist only in mirror",
    "evidence": "diff -rq for 003-006: README/MANIFEST/SHA256SUMS differ in every folder; canonical folders have no claim_ledger.md (only-in mirror), and hold the 2026-10-02 zip."},

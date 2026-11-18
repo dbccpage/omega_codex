@@ -1,6 +1,6 @@
 # Finite to continuum integration, 2026-11-11
 
-Source: `atlas/finite_to_continuum` (11 sources, each with a `.contract.score.yaml`).
+Source: `atlas/archive/030_finite_to_continuum` (11 sources, each with a `.contract.score.yaml`).
 Result: 8 DERIVED nodes (F1 to F8), 4 OWED nodes (G1 to G4), 23 edges, 6 core-only Lean modules
 (103 theorems, 49 statement mutants), 3 stdlib Python checks (16 tests). Ids as assigned against main c63603b with DER-173
 reserved for PR #40: see `ids.json`.

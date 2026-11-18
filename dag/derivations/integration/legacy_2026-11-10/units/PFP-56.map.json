@@ -475,7 +475,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean"
+    "ref": "atlas/finite_obstruction_calculus/local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Same as PFP-14/zero-ngd-iff-as-soundness; atlas copy only, not integrated."

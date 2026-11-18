@@ -89,7 +89,7 @@ LGGR asks when passing every local check still fails to establish a declared glo
 | Path | Contents |
 |---|---|
 | [`atlas/lggr/`](lggr/README.md) | LGGR atlas, claim ledger, change log and custody files |
-| [`atlas/archive/lggr/`](archive/lggr/papers/) | The 19 published paper packages and the original source (941 files, byte-locked) |
+| [`atlas/archive/040_lggr/`](archive/040_lggr/papers/) | The 19 published paper packages and the original source (941 files, byte-locked) |
 | [`dag/derivations/lggr/`](../dag/derivations/lggr/derivation_dag.json) | The LGGR DAG and its layer fixtures, receipts and Volume I review evidence |
 | [`lean4/LGGR/`](../lean4/LGGR/README.md) | Standalone Lake package: 235 theorems under Lean core |
 | [`code/rust/lggr/`](../code/rust/lggr/README.md) | Standalone crate `lggr_derivations`: 93 exact tests plus a path-map test |
@@ -150,21 +150,22 @@ These statuses and counts follow the integrated spine after PRs #73–#77. The n
 
 ## Gaps in the evidence
 
-In each case below, a node's statement says more than, or something other than, what its own Lean file or the theorems recorded with it carry. Historical statements remain available in Git and in the recorded qualifications. The chapters report the actual evidence. The fixed-pair correction for rung 6 is now integrated; the other listed historical claim gaps remain explicitly qualified.
+In each case below, a node's statement says more than, or something other than, what its own Lean file or the theorems recorded with it carry. Historical statements remain available in Git and in the recorded qualifications. The chapters report the actual evidence. The fixed-pair correction for rung 6 is now integrated; the other listed historical claim gaps remain explicitly qualified. Each node in this table carries a `claim_alignment` record in the DAG: `MATCHED` where the statement was restated on 2026-11-17 after an external review, `MISMATCH` where it still says something other than its evidence ([TFQ-0003], [DER-04]); a `MISMATCH` node is not counted as perfected in the [audit](../dag/tripartite_correspondence_audit.md).
 
 | Node | What the statement says | What the recorded evidence carries | Chapter |
 | --- | --- | --- | --- |
 | [DER-132] (historical spine shorthand, now corrected) | Natural section iff trivial holonomy (earlier wording) | A pair fixed by every closed walk (constant roots) or the generator condition; trivial holonomy is not the criterion | [6](#chapter-6) |
 | [DER-51], [TFQ-0003] | Each describes the other's filled-triangle fixture | Defect $(1,1,0)$ gives 2; defect $(1,0,0)$ gives 1 | [8](#chapter-8) |
 | [DER-48] (historical wording, now corrected) | Earlier operator-norm claim | Natural-number recurrence, support and degree bounds | [8](#chapter-8) |
-| [DER-67] | Extensions $2k$ and $2k+1$ | Extensions $a$ and $a+N$ | [5](#chapter-5) |
-| [DER-10] | 1024 tables $F(x, m, e)$ | 1024 packets, $16 \cdot 4 \cdot 16$; no correspondence with arbitrary $F$ is stated | [3](#chapter-3) |
-| [TFQ-0566] | Cost floor 2 for irreflexive cuts | Theorems with no cost in them | [10](#chapter-10) |
-| [TFQ-0606] | Hölder bound on cumulative error | Two zero-norm lemmas | [9](#chapter-9) |
-| [TFQ-0610] | Pythagorean rate law | A Duhamel observable bound | [9](#chapter-9) |
-| [TFQ-0611] | Graph-state visibility gap | Presheaf and CHSH facts | [9](#chapter-9) |
-| [TFQ-0612] | Jordan product and Lie bracket | Retraction and residual facts | [9](#chapter-9) |
+| [DER-67] (restated 2026-11-17) | Extensions $2k$ and $2k+1$ | Extensions $a$ and $a+N$ | [5](#chapter-5) |
+| [DER-10] (restated 2026-11-17) | 1024 tables $F(x, m, e)$ | 1024 packets, $16 \cdot 4 \cdot 16$; no correspondence with arbitrary $F$ is stated | [3](#chapter-3) |
+| [TFQ-0566] (restated 2026-11-17) | Cost floor 2 for irreflexive cuts | Theorems with no cost in them | [10](#chapter-10) |
+| [TFQ-0606] (restated 2026-11-17) | Hölder bound on cumulative error | Two zero-norm lemmas | [9](#chapter-9) |
+| [TFQ-0610] (restated 2026-11-17) | Pythagorean rate law | A Duhamel observable bound | [9](#chapter-9) |
+| [TFQ-0611] (restated 2026-11-17) | Graph-state visibility gap | Presheaf and CHSH facts | [9](#chapter-9) |
+| [TFQ-0612] (restated 2026-11-17) | Jordan product and Lie bracket on the trace-one slice, which is not closed under them | Retraction and residual facts | [9](#chapter-9) |
 | [DER-04] | Identical outputs on both slots | Two supplied models compared, one referent or two | [2](#chapter-2) |
+| [DER-33] (restated 2026-11-17) | Separation retained across composed histories | Endpoint readout; separation at the final regime is a premise, and an accepted event can collapse a separated pair | [10](#chapter-10) |
 
 ## The bill
 
@@ -2723,9 +2724,9 @@ The C19/C20 [recovery package](../dag/derivations/06_wdp/lggr_transport_recovery
 
 ## Projection Obstruction v6.9.26 archive
 
-Current Rust reproduction instructions: [corrected source digest and library-path resolution](archive/001_projection_obstruction/REPRODUCTION.md). The archived release bytes and historical verification receipts are unchanged.
+Current Rust reproduction instructions: [corrected source digest and library-path resolution](archive/060_projection_obstruction/REPRODUCTION.md). The archived release bytes and historical verification receipts are unchanged.
 
-The archived paper package [projection_obstruction_paper](archive/001_projection_obstruction/000_projection_obstruction/README.md) (`release_version: 6.9.26`, `code_version: 6.9.7`) is reconstructed from `theory_of_finite_quantum_mechanics/main@8a8c0e14e` together with the unique unexecuted 117-circuit IBM Open Plan QPU pilot from the former `projection_obstruction_taylor_review` folder ([protocol](archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/qpu_protocol.md), [runner](archive/001_projection_obstruction/000_projection_obstruction/code/republication/qpu_experiment.py)), with Rust numerical sweeps organized under [code/rust/](archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md) (`entropy_taylor.rs`, `graph_state_timing.rs`) and republication/PRA Python scripts consolidated under `code/republication/`. The standalone archive passes `verify_deposit.py` (`1,157` passed, `11` native tests deselected, `20` Mathlib theorems compiled under Lean `4.35.0`), `SignedCutCycle.lean` compiles under Lean `4.35.0` with `[propext]`, exact rational evidence scripts pass in standard and `-O` modes, both TeX manuscripts (`Pandoc 3.7.0.2`) and PDFs (`projection_obstruction.pdf` 84 pages and `docs/physical_review_a/manuscript.pdf` 6 pages via local `Tectonic 0.17.0`, `--only-cached`) build with clean log audits (`cycle_comparison.pdf` retains the upstream `8a8c0e14e` ReportLab plot while `cycle_comparison.csv` is tested), exact NumPy and Qiskit `2.6.2` `prepare` replay check all `117` QPU plan circuits, and the Rust sweeps match the archived CSVs after offline compilation against `anomalon`. Within the Atlas taxonomy, these archive artifacts sit beside the core `Lean 4.33.0` DAG nodes [TFQ-0325, TFQ-0600, TFQ-0609, TFQ-0611, TFQ-0613] without altering the core node buckets or module bindings. See [PO000-V6.9.26-ARCHIVE-SYNC](atlas_claim_ledger.md#po000-v6926-archive-sync) and [the reconstruction change log](atlas_change_log.md#2026-11-15--projection-obstruction-paper-reconstruction-v6926).
+The archived paper package [projection_obstruction_paper](archive/060_projection_obstruction/010_projection_obstruction/README.md) (`release_version: 6.9.26`, `code_version: 6.9.7`) is reconstructed from `theory_of_finite_quantum_mechanics/main@8a8c0e14e` together with the unique unexecuted 117-circuit IBM Open Plan QPU pilot from the former `projection_obstruction_taylor_review` folder ([protocol](archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md), [runner](archive/060_projection_obstruction/010_projection_obstruction/code/republication/qpu_experiment.py)), with Rust numerical sweeps organized under [code/rust/](archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md) (`entropy_taylor.rs`, `graph_state_timing.rs`) and republication/PRA Python scripts consolidated under `code/republication/`. The standalone archive passes `verify_deposit.py` (`1,157` passed, `11` native tests deselected, `20` Mathlib theorems compiled under Lean `4.35.0`), `SignedCutCycle.lean` compiles under Lean `4.35.0` with `[propext]`, exact rational evidence scripts pass in standard and `-O` modes, both TeX manuscripts (`Pandoc 3.7.0.2`) and PDFs (`projection_obstruction.pdf` 84 pages and `docs/physical_review_a/manuscript.pdf` 6 pages via local `Tectonic 0.17.0`, `--only-cached`) build with clean log audits (`cycle_comparison.pdf` retains the upstream `8a8c0e14e` ReportLab plot while `cycle_comparison.csv` is tested), exact NumPy and Qiskit `2.6.2` `prepare` replay check all `117` QPU plan circuits, and the Rust sweeps match the archived CSVs after offline compilation against `anomalon`. Within the Atlas taxonomy, these archive artifacts sit beside the core `Lean 4.33.0` DAG nodes [TFQ-0325, TFQ-0600, TFQ-0609, TFQ-0611, TFQ-0613] without altering the core node buckets or module bindings. See [PO000-V6.9.26-ARCHIVE-SYNC](atlas_claim_ledger.md#po000-v6926-archive-sync) and [the reconstruction change log](atlas_change_log.md#2026-11-15--projection-obstruction-paper-reconstruction-v6926).
 
 ## Simplex normal forms retirement
 

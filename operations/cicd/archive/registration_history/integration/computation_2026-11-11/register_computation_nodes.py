@@ -1,4 +1,4 @@
-"""Register the computation wave (atlas/computation_complexity_pvnp) in the omega_codex DAG.
+"""Register the computation wave (atlas/archive/090_computation_complexity_pvnp) in the omega_codex DAG.
 
 Append-only: run once on a tree where none of the wave's ids, modules or files exist yet.
 Inputs: manifest.json next to this script (node texts, edges, admissions) and the slice
@@ -118,8 +118,8 @@ def main():
     text = lake.read_text(encoding="utf-8")
     roots = ",\n".join(f'  "{n["module"]}"' for n in derived)
     text = text.replace('  "ReportGroundedImprovement"\n]',
-                        '  "ReportGroundedImprovement",\n  # Computation wave (atlas/computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.\n  "Computation"\n]', 1)
-    text = text.rstrip("\n") + ("\n\n# Computation wave (atlas/computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.\n"
+                        '  "ReportGroundedImprovement",\n  # Computation wave (atlas/archive/090_computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.\n  "Computation"\n]', 1)
+    text = text.rstrip("\n") + ("\n\n# Computation wave (atlas/archive/090_computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.\n"
                                 "[[lean_lib]]\nname = \"Computation\"\nsrcDir = \"lean4\"\nroots = [\n" + roots + "\n]\n")
     lake.write_text(text, encoding="utf-8")
 
@@ -290,7 +290,7 @@ def main():
             check_text(json.dumps(v, ensure_ascii=False), f"critique {nid}")
     crit = repo / "scripts/wdp_adversarial_critiques.py"
     text = crit.read_text(encoding="utf-8")
-    text = text.rstrip("\n") + "\n\n# Computation wave (atlas/computation_complexity_pvnp), appended by " + WAVE + "/register_computation_nodes.py.\n"
+    text = text.rstrip("\n") + "\n\n# Computation wave (atlas/archive/090_computation_complexity_pvnp), appended by " + WAVE + "/register_computation_nodes.py.\n"
     text += "_COMPUTATION_WAVE_ADV1 = " + json.dumps(adv1, indent=4, ensure_ascii=False) + "\n"
     text += "_COMPUTATION_WAVE_ADV2 = " + json.dumps(adv2, indent=4, ensure_ascii=False).replace(": true", ": True").replace(": false", ": False") + "\n"
     text += "ADV1_WDP_CRITIQUES.update(_COMPUTATION_WAVE_ADV1)\nADV2_WDP_NODES.update(_COMPUTATION_WAVE_ADV2)\n"
