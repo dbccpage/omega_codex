@@ -1291,6 +1291,37 @@ pub struct FiniteWPath {
 }
 
 impl FiniteWPath {
+    /// Validate that `self` is a lawful `PresIso` between lawful `DiffObs` endpoints.
+    pub fn validate(&self) -> Result<(), Refused> {
+        if !self.src.is_lawful()? || !self.tgt.is_lawful()? {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteWPath endpoints must be lawful DiffObs presentations",
+            });
+        }
+        if self.src.n != self.tgt.n || self.src.m != self.tgt.m {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteWPath endpoints must have matching finite cardinalities",
+            });
+        }
+        if !self.car.is_valid()? || !self.res.is_valid()? {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteWPath carrier and readout maps must be valid bijections",
+            });
+        }
+        if self.car.size != self.src.n || self.res.size != self.src.m {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteWPath bijection dimensions do not match src",
+            });
+        }
+        let pushed = self.src.image_checked(&self.car.fwd, &self.res.fwd)?;
+        if pushed != self.tgt {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteWPath failed delta_transport or zero_transport",
+            });
+        }
+        Ok(())
+    }
+
     /// Checked constructor verifying `src` and `tgt` lawfulness, bijection validity,
     /// `delta_transport`, and `zero_transport`.
     pub fn new_checked(
@@ -1299,30 +1330,11 @@ impl FiniteWPath {
         car_fwd: Vec<usize>,
         res_fwd: Vec<usize>,
     ) -> Result<FiniteWPath, Refused> {
-        if !src.is_lawful()? || !tgt.is_lawful()? {
-            return Err(Refused::InvalidModel {
-                reason: "FiniteWPath endpoints must be lawful DiffObs presentations",
-            });
-        }
-        if src.n != tgt.n || src.m != tgt.m {
-            return Err(Refused::InvalidModel {
-                reason: "FiniteWPath endpoints must have matching finite cardinalities",
-            });
-        }
         let car = FiniteBij::from_fwd(car_fwd)?;
         let res = FiniteBij::from_fwd(res_fwd)?;
-        if car.size != src.n || res.size != src.m {
-            return Err(Refused::InvalidModel {
-                reason: "FiniteWPath bijection dimensions do not match src",
-            });
-        }
-        let pushed = src.image_checked(&car.fwd, &res.fwd)?;
-        if pushed != tgt {
-            return Err(Refused::InvalidModel {
-                reason: "FiniteWPath failed delta_transport or zero_transport",
-            });
-        }
-        Ok(FiniteWPath { src, tgt, car, res })
+        let path = FiniteWPath { src, tgt, car, res };
+        path.validate()?;
+        Ok(path)
     }
 
     /// Identity 1-path `idPath`.
@@ -1340,6 +1352,7 @@ impl FiniteWPath {
 
     /// Inverse 1-path `invPath` (`PresIso.symm`).
     pub fn inv_path(&self) -> Result<FiniteWPath, Refused> {
+        self.validate()?;
         Ok(FiniteWPath {
             src: self.tgt.clone(),
             tgt: self.src.clone(),
@@ -1350,6 +1363,8 @@ impl FiniteWPath {
 
     /// Composed 1-path `compPath` (`PresIso.trans`: first `self`, then `other`).
     pub fn comp_path(&self, other: &FiniteWPath) -> Result<FiniteWPath, Refused> {
+        self.validate()?;
+        other.validate()?;
         if self.tgt != other.src {
             return Err(Refused::InvalidModel {
                 reason: "comp_path requires self.tgt == other.src",
@@ -1365,6 +1380,7 @@ impl FiniteWPath {
 
     /// Transport every `NonZeroPair` `(t, k)` (`!ZeroRel(t, k)`) of `src` to `tgt`.
     pub fn map_nonzero_pairs(&self) -> Result<Vec<((usize, usize), (usize, usize))>, Refused> {
+        self.validate()?;
         let mut pairs = Vec::new();
         for t in 0..self.src.n {
             for k in 0..self.src.n {
@@ -1395,12 +1411,37 @@ pub struct FiniteWPath2 {
     pub res_htpy_values: Vec<usize>,
 }
 
+impl FiniteWPath2 {
+    /// Validate that `left` and `right` are parallel lawful 1-paths with matching homotopies.
+    pub fn validate(&self) -> Result<(), Refused> {
+        self.left.validate()?;
+        self.right.validate()?;
+        if self.left.src != self.right.src || self.left.tgt != self.right.tgt {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteWPath2 endpoints are not parallel",
+            });
+        }
+        if self.left.car.fwd != self.right.car.fwd
+            || self.left.car.fwd != self.car_htpy_values
+            || self.left.res.fwd != self.right.res.fwd
+            || self.left.res.fwd != self.res_htpy_values
+        {
+            return Err(Refused::InvalidModel {
+                reason: "FiniteWPath2 homotopy values do not match endpoint forward maps",
+            });
+        }
+        Ok(())
+    }
+}
+
 /// Construct the unique `FiniteWPath2` between parallel 1-paths `left` and `right`
 /// if and only if their forward carrier and readout maps agree pointwise (`None` otherwise).
 pub fn wpath2_between(
     left: &FiniteWPath,
     right: &FiniteWPath,
 ) -> Result<Option<FiniteWPath2>, Refused> {
+    left.validate()?;
+    right.validate()?;
     if left.src != right.src || left.tgt != right.tgt {
         return Err(Refused::InvalidModel {
             reason: "wpath2_between requires parallel 1-paths sharing src and tgt",
@@ -1421,6 +1462,7 @@ pub fn wpath2_between(
 /// Derive backward-map pointwise agreement (`bwd_car_htpy`, `bwd_res_htpy`) from
 /// a `FiniteWPath2` witness without storing backward homotopies in the record.
 pub fn derive_bwd_homotopies(alpha: &FiniteWPath2) -> Result<(Vec<usize>, Vec<usize>), Refused> {
+    alpha.validate()?;
     if alpha.left.car.bwd != alpha.right.car.bwd || alpha.left.res.bwd != alpha.right.res.bwd {
         return Err(Refused::InvalidModel {
             reason: "backward homotopies failed to follow from forward homotopies",
@@ -1451,6 +1493,8 @@ pub fn symm2(alpha: &FiniteWPath2) -> FiniteWPath2 {
 
 /// Vertical composition `trans2 : WPath2 K L -> WPath2 L M -> WPath2 K M`.
 pub fn trans2(alpha: &FiniteWPath2, beta: &FiniteWPath2) -> Result<FiniteWPath2, Refused> {
+    alpha.validate()?;
+    beta.validate()?;
     if alpha.right != beta.left {
         return Err(Refused::InvalidModel {
             reason: "trans2 requires alpha.right == beta.left",
@@ -1466,6 +1510,8 @@ pub fn trans2(alpha: &FiniteWPath2, beta: &FiniteWPath2) -> Result<FiniteWPath2,
 
 /// Horizontal composition `hcomp2 : WPath2 K1 L1 -> WPath2 K2 L2 -> WPath2 (K1.comp K2) (L1.comp L2)`.
 pub fn hcomp2(alpha: &FiniteWPath2, beta: &FiniteWPath2) -> Result<FiniteWPath2, Refused> {
+    alpha.validate()?;
+    beta.validate()?;
     let comp_left = alpha.left.comp_path(&beta.left)?;
     let comp_right = alpha.right.comp_path(&beta.right)?;
     let car_htpy_values = compose_perm(&alpha.car_htpy_values, &beta.car_htpy_values)?;
@@ -1808,6 +1854,7 @@ pub fn transport_typed_res_readout<'a, R1: Copy, R2: Copy, V>(
 /// Push a finite carrier readout `a : 0..n -> i64` forward along `k : FiniteWPath`:
 /// `b[y] = a[k.car.bwd[y]]`.
 pub fn transport_carrier_readout(k: &FiniteWPath, a: &[i64]) -> Result<Vec<i64>, Refused> {
+    k.validate()?;
     if a.len() != k.src.n {
         return Err(Refused::InvalidModel {
             reason: "transport_carrier_readout length must match src.n",
@@ -1825,6 +1872,7 @@ pub fn transport_carrier_readout(k: &FiniteWPath, a: &[i64]) -> Result<Vec<i64>,
 /// Push a finite difference-symbol readout `f : 0..m -> i64` forward along `k : FiniteWPath`:
 /// `g[s] = f[k.res.bwd[s]]`.
 pub fn transport_res_readout(k: &FiniteWPath, f: &[i64]) -> Result<Vec<i64>, Refused> {
+    k.validate()?;
     if f.len() != k.src.m {
         return Err(Refused::InvalidModel {
             reason: "transport_res_readout length must match src.m",
@@ -1852,6 +1900,11 @@ pub fn transport_pair_readout(
             reason: "transport_pair_readout missing source NonZeroPair key",
         })?;
         out.insert((y1, y2), val);
+    }
+    if g.len() != out.len() {
+        return Err(Refused::InvalidModel {
+            reason: "transport_pair_readout source map contains non-admissible pair keys",
+        });
     }
     Ok(out)
 }

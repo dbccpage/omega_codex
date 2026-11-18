@@ -438,4 +438,61 @@ fn explicit_refusal_paths_overflow_domain_and_witness_mismatches() {
             right_img: 0,
         })
     );
+
+    // 4. Struct-literal CompactBij / CompactWPath / DeclaredFamilyArrow invariant refusals
+    let non_bij = CompactBij {
+        size: 2,
+        fwd: [0, 0, 0, 0, 0, 0],
+        bwd: [0, 0, 0, 0, 0, 0],
+    };
+    assert!(non_bij.validate().is_err());
+    let padded_bij = CompactBij {
+        size: 2,
+        fwd: [0, 1, 9, 0, 0, 0],
+        bwd: [0, 1, 0, 0, 0, 0],
+    };
+    assert!(padded_bij.validate().is_err());
+    assert!(padded_bij.trans(&CompactBij::refl(2).expect("refl2")).is_err());
+    let forged_compact = CompactWPath {
+        src_tag: 0,
+        tgt_tag: 0,
+        car: non_bij,
+        res: CompactBij::refl(2).expect("refl2"),
+    };
+    assert!(check_aut_group_coherence(&[forged_compact], 2, 2).is_err());
+    assert!(check_aut_group_coherence(&[c1], 2, 2).is_err());
+    let swap_cell = CompactWPath {
+        src_tag: 0,
+        tgt_tag: 0,
+        car: CompactBij::from_slice(&[1, 0]).expect("swap"),
+        res: CompactBij::refl(2).expect("refl2"),
+    };
+    assert!(check_aut_group_coherence(&[swap_cell, c0], 2, 2).is_err());
+
+    let xor2 = stage3_xor_obs();
+    let forged_arrow_iso = FiniteWPath {
+        src: xor2.clone(),
+        tgt: xor2.clone(),
+        car: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+            vec![0, 1],
+        )
+        .expect("bij"),
+        res: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+            vec![1, 0],
+        )
+        .expect("flip"),
+    };
+    assert!(FiniteHFamily::new_checked(
+        vec![HeteroFamilyObj {
+            car_tag: CarrierTypeTag::BoolType,
+            res_tag: ReadoutTypeTag::BoolReadout,
+            obs: xor2,
+        }],
+        vec![DeclaredFamilyArrow {
+            src: 0,
+            tgt: 0,
+            iso: forged_arrow_iso,
+        }],
+    )
+    .is_err());
 }
