@@ -6280,7 +6280,7 @@
       "module": "OmegaCodex.ReadoutDescent",
       "source": "lean4/OmegaCodex/ReadoutDescent.lean",
       "receipt": "dag/derivations/06_wdp_presentation/maps_test/lean.json",
-      "theorems_checked": 16,
+      "theorems_checked": 20,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -122223,7 +122223,7 @@
         "N15",
         "N16"
       ],
-      "statement": "In lean4/OmegaCodex/ReadoutDescent.lean, on DER-600's vocabulary: a readout r descends along a report q when q x = q y forces r x = r y (Descends). A factor through q gives descent, one pair with equal report and unequal readout refutes it, and with a section s of q given as data a descended readout has the explicit factor r o s (factor_of_descends, descends_iff_factor); a DER-600 compression is exactly an action-commuting map with a section along which the observer descends (Compression.observe_descends, compression_of_descends). On Fin N with report x mod m and readout x mod d: with the terms m | N and d | N, descent holds iff d | m, refuted by the pair (0, m) (mod_descends_iff); with no divisibility terms, descent holds iff d | m or N <= m (mod_descends_iff_general); the control N = m = 4, d = 3 shows mod_descends_iff needs d | N or m < N. For the cyclic presentation (Z/N, step, mod d) and the same terms, some compression onto (Z/m, step, mod d) exists iff d | m, and when d does not divide m no carrier map at all is a compression (compression_exists_iff, no_compression). The Rust checker code/rust/src/presentation/maps_test.rs validates a typed packet (presentations, maps, readouts, terms, a lookup budget, a Lean binding per claim, at least one negative control), decides each claim from the tables (descent with r_bar built on the report image and r = r_bar o q re-checked; compression squares; exhaustive existence search, budget exhaustion unresolved), and compares the packet's expectations with the outcomes. First execution, n <= 24 (existence n <= 12): run 001, 5146 claims, 0 disagreements, 259 retained counterexamples; off the terms 216 descents with d not dividing m, all at m = n, which led to the general theorem; run 002, 5673 claims, 0 disagreements, 43 off-terms compressions found, all the identity at m = n. Not claimed: other number families (OWE-10200), the general existence statement off the terms (OWE-10201), or any verdict on the working hypothesis that the world is nothing but maps.",
+      "statement": "In lean4/OmegaCodex/ReadoutDescent.lean, on DER-600's vocabulary: a readout r descends along a report q when q x = q y forces r x = r y (Descends). A factor through q gives descent, one pair with equal report and unequal readout refutes it, and with a section s of q given as data a descended readout has the explicit factor r o s (factor_of_descends, descends_iff_factor); a DER-600 compression is exactly an action-commuting map with a section along which the observer descends (Compression.observe_descends, compression_of_descends). On Fin N with report x mod m and readout x mod d: with the terms m | N and d | N, descent holds iff d | m, refuted by the pair (0, m) (mod_descends_iff); with no divisibility terms, descent holds iff d | m or N <= m (mod_descends_iff_general); the control N = m = 4, d = 3 shows mod_descends_iff needs d | N or m < N. For the cyclic presentation (Z/N, step, mod d) and the same terms, some compression onto (Z/m, step, mod d) exists iff d | m, and when d does not divide m no carrier map at all is a compression (compression_exists_iff, no_compression). The Rust checker code/rust/src/presentation/maps_test.rs validates a typed packet (presentations, maps, readouts, terms, a lookup budget, a Lean binding per claim, at least one negative control), decides each claim from the tables (descent with r_bar built on the report image and r = r_bar o q re-checked; compression squares; exhaustive existence search, budget exhaustion unresolved), and compares the packet's expectations with the outcomes. First execution, n <= 24 (existence n <= 12): run 001, 5146 claims, 0 disagreements, 259 retained counterexamples; off the terms 216 descents with d not dividing m, all at m = n, which led to the general theorem; run 002, 5673 claims, 0 disagreements, 43 off-terms compressions found, all the identity at m = n. The general existence statement off the terms is DER-12202, which discharges OWE-10201. Not claimed: other number families (OWE-10200), or any verdict on the working hypothesis that the world is nothing but maps.",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -122263,7 +122263,7 @@
           "dag/derivations/06_wdp_presentation/maps_test/zmod_run_001.json",
           "dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json"
         ],
-        "rust_correspondence": "The Rust checker decides every descent claim for n <= 24 and all 1 <= m, d <= n from the tables, builds r_bar on the report image and re-checks r = r_bar o q, checks the reduction against DER-600's compression squares and searches all carrier maps for a compression for n <= 12; the test re-derives each descent by an all-pairs scan against mod_descends_iff_general, each existence by enumerating the step-commuting maps x -> x + c mod m against compression_exists_iff, verifies every refuting pair on the tables, checks refusal of packets without a negative control, terms or Lean binding, that a flipped expectation is a disagreement and a tiny budget is unresolved, and that both receipts match a fresh run byte for byte. Nine statement mutations of the Lean module fail to compile."
+        "rust_correspondence": "The Rust checker decides every descent claim for n <= 24 and all 1 <= m, d <= n from the tables, builds r_bar on the report image and re-checks r = r_bar o q, checks the reduction against DER-600's compression squares and searches all carrier maps for a compression for n <= 12; the test re-derives each descent by an all-pairs scan against mod_descends_iff_general, each existence by enumerating the step-commuting maps x -> x + c mod m against compression_exists_iff, verifies every refuting pair on the tables, checks refusal of packets without a negative control, terms or Lean binding, that a flipped expectation is a disagreement and a tiny budget is unresolved, and that both receipts match a fresh run byte for byte. Thirteen statement mutations of the Lean module fail to compile."
       }
     },
     {
@@ -122297,10 +122297,10 @@
       "id": "OWE-10201",
       "code": "MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Existence of a compression of the cyclic presentation without the divisibility terms",
-      "statement": "compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n <= 12 and all 1 <= m, d <= n off those terms and found a compression (Z/N, step, mod d) -> (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). Owed: a Lean statement for all N, m, d, conjectured from that finite run as: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.",
+      "statement": "Discharged by DER-12202. compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n <= 12 and all 1 <= m, d <= n off those terms and found a compression (Z/N, step, mod d) -> (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). DER-12202 checks, for all N, m, d, the statement conjectured from that finite run: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.",
       "research_map_refs": [
         "N14"
       ],
@@ -122366,6 +122366,48 @@
           "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs"
         ],
         "rust_correspondence": "The Rust checker builds every histogram for (p, k) = (3, 4), (5, 3), (7, 2), the normal-form report, and ev_z mod l for every prime l < 50 and z in 2..l, and decides each descent claim from the tables; the test re-derives every claim by direct all-pairs evaluation without the packet's tables, checks ev_factors_iff_root against Phi_p(z) mod l on every (p, l, z), verifies every refuting pair, checks PR #293's pair directly, binds each claim to a theorem of the module and compares the receipt with a fresh run byte for byte. Eight statement mutations of the Lean module fail to compile."
+      }
+    },
+    {
+      "id": "DER-12202",
+      "code": "MAPS-TEST-ZMOD-COMPRESSION-EXISTS-IFF",
+      "title": "A compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N)",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "research_map_refs": [
+        "N14",
+        "N15",
+        "N16"
+      ],
+      "statement": "In lean4/OmegaCodex/ReadoutDescent.lean, with no divisibility terms: for 0 < N and 0 < m, some compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N). dvd_of_compression: N steps return every point of Z/N to itself, so a compression onto Z/m forces m | N. compression_exists_iff_general is that biconditional. fixture_six_four_none: Z/6 onto Z/4 has no compression for any readout, since 4 does not divide 6. fixture_four_four_three: Z/4 onto Z/4 with readout mod 3 has the identity compression, although 3 does not divide 4. The Rust checker code/rust/src/presentation/maps_test.rs ran the existence search with no divisibility terms as run 004 (zmod_run_004.json), n <= 24 and existence n <= 12: 4900 claims, 0 disagreements; 216 compressions where m = n and d does not divide m, each the identity; 3704 refuted where m does not divide n; 777 refuted where m divides n, m < n and d does not divide m; 203 where m | n and d | m. Three tests in test_maps_test.rs re-check the packet against a fresh run. Thirteen statement mutations of the Lean module fail to compile, four of them on these four statements. This discharges OWE-10201. Not claimed: other number families (OWE-10200), or any verdict on the working hypothesis that the world is nothing but maps. Finite runs are evidence for the cases run only.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/OmegaCodex/ReadoutDescent.lean",
+        "lean_module": "OmegaCodex.ReadoutDescent",
+        "receipt_json": "dag/derivations/06_wdp_presentation/maps_test/lean.json",
+        "lean_theorems": [
+          "dvd_of_compression",
+          "compression_exists_iff_general",
+          "fixture_six_four_none",
+          "fixture_four_four_three"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+          "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/maps_test.rs",
+          "code/rust/checks/checks_g07/src/run_maps_test.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp_presentation/maps_test/README.md",
+          "dag/derivations/06_wdp_presentation/maps_test/zmod_run_004.json"
+        ],
+        "rust_correspondence": "The Rust checker searches every carrier map for a compression of (Z/n, step, mod d) onto (Z/m, step, mod d) for n <= 12 and all 1 <= m, d <= n, with no divisibility terms; run 004 records 4900 claims and 0 disagreements, and every compression it finds with d not dividing m is the identity at m = n. The test compares that receipt with a fresh run byte for byte. Four of the thirteen statement mutations of the Lean module, on dvd_of_compression, compression_exists_iff_general, fixture_six_four_none and fixture_four_four_three, fail to compile."
       }
     },
     {
@@ -168915,7 +168957,7 @@
       "from": "DER-12200",
       "to": "OWE-10201",
       "kind": "motivates_bridge",
-      "note": "Run 002 found only identity compressions off the terms; the general statement stays owed."
+      "note": "Run 002 found only identity compressions off the terms; DER-12202 discharges the general statement."
     },
     {
       "from": "OWE-01",
@@ -168934,6 +168976,24 @@
       "to": "OWE-10200",
       "kind": "motivates_bridge",
       "note": "Settles the cyclotomic against finite-field piece for histograms; Galois maps, Z[sqrt2], Q and the dyadic tower stay owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12202",
+      "kind": "supplies_terms",
+      "note": "Uses the constructive host and the supplied finite carriers, step and readout, with no divisibility terms."
+    },
+    {
+      "from": "DER-12200",
+      "to": "DER-12202",
+      "kind": "derives",
+      "note": "Same cyclic presentation and the same compression squares; this node drops the divisibility terms m | N and d | N."
+    },
+    {
+      "from": "DER-12202",
+      "to": "OWE-10201",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this obligation."
     },
     {
       "from": "OWE-01",
@@ -169379,7 +169439,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 796,
+      "count": 797,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -169392,9 +169452,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 796 derived results (checked by 15571 constructive Lean 4.33.0 theorems across 598 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2599 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3460-node derivation DAG is explicitly typed as DERIVED (796), OWED (2654), or IMAGINED (10), all 15571 theorems across 598 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 797 derived results (checked by 15575 constructive Lean 4.33.0 theorems across 598 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2598 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3461-node derivation DAG is explicitly typed as DERIVED (797), OWED (2654), or IMAGINED (10), all 15575 theorems across 598 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

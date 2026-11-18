@@ -46,7 +46,7 @@ descent needs (`mod_descends_without_dvd_N` keeps the control `n = m = 4, d = 3`
 Run 002 (`zmod_run_002.json`): every descent predicted by the general theorem: 5,673 claims,
 1,120 descents hold, 3,780 refuted, 0 disagreements. Existence searched off the terms
 (`n <= 12`): 43 compressions found, all the identity at `m = n`; 484 refuted. The general
-existence statement is OWE-10201.
+existence statement is DER-12202, which discharges OWE-10201.
 
 `tests/test_maps_test.rs` re-derives every descent by an all-pairs scan, every existence by
 offset enumeration, and compares both receipts byte for byte with a fresh run.
@@ -89,3 +89,33 @@ to collide, which says nothing beyond that bound.
 
 Not claimed: Galois maps, `Z[√2]`, `Q` and the dyadic tower (still OWE-10200), any statement
 for all `l`, or a verdict on the working hypothesis.
+
+# DER-12202: a compression exists with no divisibility terms (run 004)
+
+OWE-10201 asked for the existence statement with no divisibility terms. Run 002 had found a
+compression off those terms only for the identity at `m = n`.
+
+## Lean
+
+- `dvd_of_compression`: `N` steps return every point of `Z/N` to itself, so a compression onto
+  `Z/m` forces `m | N`.
+- `compression_exists_iff_general`: for `0 < N` and `0 < m`, some compression
+  `(Z/N, step, mod d) -> (Z/m, step, mod d)` exists iff `m | N` and (`d | m` or `m = N`).
+- `fixture_six_four_none`: `Z/6` onto `Z/4` has no compression for any readout, since `4` does
+  not divide `6`.
+- `fixture_four_four_three`: `Z/4` onto `Z/4` with readout `mod 3` has the identity, although
+  `3` does not divide `4`.
+
+Source: `lean4/OmegaCodex/ReadoutDescent.lean` (core only, `propext` only). The module receipt
+now counts 20 theorems.
+
+## What run 004 found
+
+`zmod_run_004.json`: 4,900 claims, 0 disagreements, for `n <= 24` with existence searched at
+`n <= 12`. 216 compressions where `m = n` and `d` does not divide `m`, each the identity;
+3,704 refuted where `m` does not divide `n`; 777 refuted where `m` divides `n`, `m < n` and
+`d` does not divide `m`; 203 where `m | n` and `d | m`.
+
+`tests/test_maps_test.rs` compares that receipt with a fresh run. Thirteen statement mutations
+of the module fail to compile, four of them on these statements. Finite runs are evidence for
+the cases run only. Other number families stay OWE-10200.
