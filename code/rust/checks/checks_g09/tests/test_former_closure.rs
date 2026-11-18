@@ -28,7 +28,7 @@ enum Val {
     Class(Vec<Val>),
     /// a well-founded tree: shape and children in arity order
     Tree(Box<Val>, Vec<Val>),
-    Tag(u8, Box<Val>),
+    Tag(usize, Box<Val>),
 }
 
 type Carrier = Vec<Val>;
@@ -162,7 +162,7 @@ fn wtype(shapes: &Carrier, arity: &[usize], depth: usize) -> Carrier {
 /// Image of an onto map from `a` given by the index table `f` (target size = max + 1).
 fn onto(a: &Carrier, f: &[usize]) -> Carrier {
     assert_eq!(a.len(), f.len());
-    dedup(f.iter().map(|&k| Val::Tag(k as u8, Box::new(Val::Unit))).collect())
+    dedup(f.iter().map(|&k| Val::Tag(k, Box::new(Val::Unit))).collect())
 }
 
 /// All formed carriers of depth at most `d` over a supplied sort of size `x`.
@@ -274,4 +274,13 @@ fn quotients_and_subtypes_count_classes() {
     assert_eq!(subtype(&three, 0b101).len(), 2);
     assert_eq!(onto(&three, &[0, 1, 1]).len(), 2);
     assert_eq!(arrow(2, &three).len(), 9);
+}
+
+#[test]
+fn onto_image_labels_do_not_wrap_at_u8_boundary() {
+    // Distinct targets must not become equal when a target index exceeds 255.
+    let source = atom(2);
+    let image = onto(&source, &[0, 256]);
+    assert_eq!(image.len(), 2);
+    assert_ne!(image[0], image[1]);
 }
