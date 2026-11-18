@@ -6430,6 +6430,15 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": ["WitnessedDifference.ShadowPhaseBlindDescent"],
       "receipt": "dag/derivations/10_quantum_intake/born_observer/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.PowerChartSelector",
+      "namespace": "WitnessedDifference.PowerChartSelector.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.TwoMoves"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_power_chart_selector_verification.json"
     }
   ]
 }

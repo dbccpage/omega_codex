@@ -1,0 +1,109 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PowerChartSelector.lean",
+  "source_sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5",
+  "direct_imports": {
+    "lean4/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+    "lean4/WitnessedDifference/CountingFailure.lean": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
+    "lean4/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mix_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mix_not_onto": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absPow_zero_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absPow_one": [],
+    "absPow_neg_one": [],
+    "absPow_two": [],
+    "absPow_sq": [
+      "propext"
+    ],
+    "absPow_exp_zero": [],
+    "square_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equal_squares_keep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keeping_forces_scale_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_eq_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keeping_forces_exponent_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "selector": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_does_not_keep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unequal_squares_do_not_keep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_exponent_keeps": [],
+    "zero_weights_keep": [
+      "propext"
+    ],
+    "swap_keeps": [
+      "propext"
+    ],
+    "swap_selects_no_exponent": [
+      "propext"
+    ],
+    "no_unit_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "keeps_iff_parallelogram": [],
+    "squareComparison_N": [
+      "propext",
+      "Quot.sound"
+    ],
+    "square_capacity_conservation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "square_reciprocity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "c4_parseval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "c4_l1_not_scaled": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2599. Ready now: 2244. Second wave: 80. Still blocked: 275.
+Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Open obligations: 2599. Ready now: 2244. Second wave: 80. Still blocked: 275.
 | R5 | 4 | 2 |
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
-| B-PHYS | 9 | 1 |
+| B-PHYS | 10 | 1 |
 | B-GEO | 9 | 0 |
 | B-GOV | 3 | 0 |
 | B-AUDIT | 1 | 0 |
@@ -126,6 +126,7 @@ Open obligations: 2599. Ready now: 2244. Second wave: 80. Still blocked: 275.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-61 | 5 | 1 | Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices |
+| OWE-10300 | 4 | 1 | Why a readout should keep weight, up to one scale, under the two-sector mixing map for every state |
 | OWE-60 | 2 | 1 | Uniform quantum circuits and BQP as a conditional branch |
 | OWE-9000 | 0 | 1 | Candidate count for peeling: trial points, contraction rank, and a row in the annihilator |
 | OWE-9500 | 0 | 1 | Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500) |

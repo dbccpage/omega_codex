@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Which power chart keeps weight under two-sector mixing (Milestone 3.6)
+
+[DER-12300](atlas_claim_ledger.md#der-12300), with [OWE-10300](atlas_claim_ledger.md#owe-10300); bears on [IMG-03](atlas_claim_ledger.md#img-03). [Derivation](../dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md).
+
+Registered `lean4/WitnessedDifference/PowerChartSelector.lean` (27 theorems, core only, imports WitnessedDifference.TwoMoves, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/power_chart_selector.rs`. For exponent p >= 1 and positive weights, the chart w0 |a|^p + w1 |b|^p keeps weight under (a, b) to (a + b, a - b) exactly when the weights are equal and p = 2, at scale 2. L1, unequal weights, exponent 0, zero weights and the swap are recorded as countermodels. Inside this class the laws OWE-15 and OWE-14 name hold; OWE-16 does not follow. Four-point Parseval on Gaussian integers is checked. The term the selector rests on, `mixing_weight_keeping_terms`, is owed by OWE-10300, which bears on IMG-03. No obligation is discharged.
+
 ## A ruler that varies, or only a coordinate change (Milestone 7.4)
 
 [DER-12703](atlas_claim_ledger.md#der-12703) reads the transport class of a step cost from its plaquettes. At p = 5 every self-composer of PR #293 is only a coordinate change. Terms [OWE-10707](atlas_claim_ledger.md#owe-10707); a loop over several steps is owed [OWE-10708](atlas_claim_ledger.md#owe-10708). Nothing was deleted.
