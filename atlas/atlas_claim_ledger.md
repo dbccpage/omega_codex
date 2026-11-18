@@ -42307,3 +42307,25 @@ OWED (milestone 5.3): classify the place-dependent kernels K(x, y) = z^(W(x, y))
 
 - [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · raised by [DER-11505](#der-11505)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11506"></a>
+
+## DER-11506 · Site-dependent step costs on Z/p: a site potential is free, the quadratic coefficient must be uniform, the drift may vary only by a permutation
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/SiteCost.lean (new, milestone 5.4; core only, axioms within propext and Quot.sound; imports PhaseKernels.GaussNorm, DER-11501). On the terms of DER-11500, plus p ones not zero (the scalars do not have characteristic p; kept here as a term), row y carries its own cost c_y(d) = alpha(y) d^2 + beta(y) d + gamma(y) and site x a potential phase z^(-V(x)), so K(y, x) = z^(c_y(x - y) - V(x)). A quadratic phase sum over x < p of z^(A x^2 + L x + C) is zero iff p divides A and p does not divide L (quad_sum_zero_iff; the nonzero side is gauss_norm of DER-11501 with p ones not zero, gauss_ne_zero). The potential V drops out of every row pair (potential_free) and every row pairs with itself to p ones (row_self). Rows y and y' pair to zero iff p divides alpha(y) - alpha(y') and p does not divide pi(y) - pi(y'), with the shifted drift pi(y) = beta(y) - 2 alpha(y) y (row_pair_zero_iff). So all distinct rows on 0..p-1 pair to zero iff alpha is constant mod p there and pi is a bijection of Z/p (site_mass_keeping_iff); mass keeping forces one quadratic coefficient at every site (uniform_coefficient), while gamma and V are free. Constant alpha not divisible by p with constant beta is the shift-invariant case of DER-11500 (recovers_shift_invariant); alpha = 0 with beta(y) = y gives K(y, x) = z^(y(x - y)), which keeps mass with no quadratic cost and is not shift invariant (linear_site_cost). Reading the row pairs as K K-dagger = p I uses conj z = z^(-1), a further term (IMG-03). At one step the potential is a diagonal end factor in the sense of DER-345; a potential between two steps and the continuum reading are not claimed. Rust: the criterion matches the kernel on all 729 (alpha, beta) tables at p = 3 (two choices of gamma and V; 18 keep mass) and at p = 5 on every alpha with five drifts and every drift with each constant alpha; every V at p = 3 and 5 leaves each pairing unchanged; row-indexed alpha keeps mass only when constant and nonzero (p - 1 of p^p at p = 3, 5, 7); with alpha constant p! drifts keep mass (p = 3, 5); the destination-indexed alpha(x)(x - y)^2 also gives p - 1 at p = 3, 5, 7 (Rust only, OWE-9503). Five statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/SiteCost.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/site_cost/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/site_cost.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_site_cost.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_site_cost_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-9503"></a>
+
+## OWE-9503 · A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.
+
+- [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · raised by [DER-11506](#der-11506)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))

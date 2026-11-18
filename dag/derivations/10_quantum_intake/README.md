@@ -39,10 +39,12 @@ family of Theorem 7.
   the four obstructions mapped to nodes and owed items, a finite example of a functional,
   and a scratch census on Z/p (p = 3, 5, 7) where mass keeping forces a quadratic step
   cost. Registers no node; names the next obligation.
-- `phase_kernels/`: DER-11500 to DER-11505 (milestone 5.1 and 5.2), the registration of
-  the phase-kernel results of that write-up's §6 and §7 (mass keeping for every odd prime,
-  the cycle period, the root order, the reduced phase denominator, the p = 5 place cost)
-  and the new Gauss-sum norm `G · G⁻ = p`. Lean in `lean4/PhaseKernels/`, Rust in
-  `code/rust/src/spine/information/phase_kernels/`; owed OWE-9500 to OWE-9502. The swarm
+- `phase_kernels/`: DER-11500 to DER-11506 (milestone 5.1, 5.2 and 5.4), the registration
+  of the phase-kernel results of that write-up's §6 and §7 (mass keeping for every odd prime,
+  the cycle period, the root order, the reduced phase denominator, the p = 5 place cost),
+  the new Gauss-sum norm `G · G⁻ = p`, and site-dependent costs with a potential (the
+  potential is free at one step; the quadratic coefficient must be uniform). Lean in
+  `lean4/PhaseKernels/`, Rust in `code/rust/src/spine/information/phase_kernels/`; owed
+  OWE-9500 to OWE-9503. The swarm
   files of PR #293 were moved there (their replay is recorded in
   `experiments/swarm3/review_293.md`).

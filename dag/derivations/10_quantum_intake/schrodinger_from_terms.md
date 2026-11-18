@@ -62,7 +62,7 @@ appendix), not on main; **imagined** / **owed** = no Lean; **none** = no node.
 | 10 Mass keeping | which step costs give a kernel K with K K† = N·I (scaled; read in Z[ζ_p] with ζ* = ζ⁻¹) | DER-11500, DER-11501 | L+R for the quadratic cost; the converse is a census at p = 3, 5, 7 (OWE-9500); the prime Gauss-sum norm is DER-11501, the rest of OWE-3123 owed |
 | 11 Plane waves | characters of Z/N | DER-174 | L |
 | 12 Quadratic in momentum | K e_k = G(a) z^(−k²/(4a)) e_k on Z/p, i.e. (K e_k)(x) = G(a) z^(kx − k²/(4a)) | this note | scratch (p = 3, 5, 7, 11) |
-| 13 Potential | a site phase z^(−V(x)) inside the sum | DER-345 gauge covariance covers end factors only | none |
+| 13 Potential | a site phase z^(−V(x)) inside the sum | DER-11506: at one step V drops out of every row pair, so mass keeping does not select it; a site-dependent quadratic coefficient breaks mass keeping, the drift may vary only by a permutation; DER-345 covers end factors | L+R for one step; a potential between steps not claimed |
 | 14 Limit | finite path sum → integral, difference → derivative, i ħ ∂ψ/∂t = … | OWE-120 (items 1–4), OWE-46 | owed |
 | 15 ħ, m | units per turn and the cost coefficient as physical constants | none | none |
 | 16 Born rule | weights = squared amplitudes in general | IMG-04 | imagined |
@@ -154,8 +154,9 @@ common Gauss phase and need not give period p. The L2 form
 
 Free part: within the census, given translation invariance and mass keeping on Z/p,
 the step cost is forced up to a, b, e (p ≤ 7 checked). The potential V is not forced:
-nothing on main puts a site-dependent phase inside the sum (Step 13). The chatbot's
-claim holds for V, and is sharper than it said for the kinetic part.
+at one step it drops out of every row pair (DER-11506, Step 13), while a quadratic
+coefficient that changes from site to site breaks mass keeping. The chatbot's claim holds
+for V, and is sharper than it said for the kinetic part.
 
 ## 4. What a functional is
 
@@ -194,7 +195,7 @@ evolution with a dispersion quadratic in momentum: the finite shape of W4, which
 whiteboard had to put in by hand.
 
 **Not yet:** the differential equation (OWE-120), ħ and m (none), the potential
-(none), the conjugate pairing (IMG-03), the Born rule (IMG-04). Superposition (W5) and
+between steps (DER-11506 covers one step), the conjugate pairing (IMG-03), the Born rule (IMG-04). Superposition (W5) and
 mass keeping are terms we hold, not results.
 
 **Shortest next obligation.** Register one node, "Mass-keeping shift-invariant phase

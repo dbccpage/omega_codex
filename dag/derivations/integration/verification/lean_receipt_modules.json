@@ -5733,6 +5733,18 @@
       "receipt": "dag/derivations/10_quantum_intake/phase_kernels/place_cost_p5/lean.json"
     },
     {
+      "module": "PhaseKernels.SiteCost",
+      "namespace": "MassKeeping.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.GaussNorm"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/site_cost/lean.json"
+    },
+    {
       "module": "CognitiveWarfare.Paper000Relational",
       "standalone": true,
       "namespace": "Paper000Relational.",

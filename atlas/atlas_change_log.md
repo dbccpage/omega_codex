@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Milestone 5.4: a potential and site-dependent costs
+
+[DER-11506](atlas_claim_ledger.md#der-11506), with [OWE-9503](atlas_claim_ledger.md#owe-9503). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+
+Registered `lean4/PhaseKernels/SiteCost.lean` (14 core theorems, axioms within propext and Quot.sound) with the Rust module `code/rust/src/spine/information/phase_kernels/site_cost.rs`, 8 checks and 5 statement mutations. When each row carries its own quadratic cost and each site a potential phase, distinct rows pair to zero exactly when the quadratic coefficient is the same mod p at every site and the shifted drift is a bijection of Z/p; the potential and the constant term drop out, so mass keeping does not select a potential. The destination-indexed coefficient is checked by census to p = 7 and stays owed. Known results; no novelty is claimed.
+
 ## Milestone 5: phase kernels and the Gauss-sum norm
 
 [DER-11500](atlas_claim_ledger.md#der-11500) through [DER-11505](atlas_claim_ledger.md#der-11505), with [OWE-9500](atlas_claim_ledger.md#owe-9500) through [OWE-9502](atlas_claim_ledger.md#owe-9502). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
