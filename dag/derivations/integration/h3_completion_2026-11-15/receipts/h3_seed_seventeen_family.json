@@ -11,8 +11,8 @@
     "lean4/WitnessedDifference/Owe41Counterexample.lean": "e4aa1beed1fbad2a1e36cb0285a68cef635f384954b142d627e8f4bd7ca0638b"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 25,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 57,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -25,6 +25,21 @@
     "given_ne_bra": [],
     "swapped_ne_given": [],
     "swapped_ne_bra": [],
+    "falling_succ_le": [],
+    "falling_next_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_ne_zero_pos": [
+      "propext"
+    ],
+    "falling_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "div_eq_witness": [
+      "propext"
+    ],
     "letter_supply_one": [
       "propext"
     ],
@@ -32,6 +47,8 @@
       "propext",
       "Quot.sound"
     ],
+    "pos_of_mul_pos_left": [],
+    "lt_of_mul_lt_mul_right": [],
     "letter_supply_grows": [
       "propext",
       "Quot.sound"
@@ -53,11 +70,83 @@
       "propext",
       "Quot.sound"
     ],
+    "not_of_decide_false": [],
+    "decide_eq_false_of_not": [],
+    "mem_erase1_of_ne": [
+      "propext"
+    ],
+    "mem_of_mem_erase1": [
+      "propext"
+    ],
+    "not_mem_erase1_self": [
+      "propext"
+    ],
+    "length_erase1_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_erase1": [
+      "propext"
+    ],
+    "length_eq_of_mutual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_oneCopy": [
+      "propext"
+    ],
+    "oneCopy_nodup": [
+      "propext"
+    ],
+    "nodup_filter": [
+      "propext"
+    ],
+    "nodup_map_injOn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_filter_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_inj": [],
+    "fiber_length_eq_stab": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_by_fibers": [
+      "propext",
+      "Quot.sound"
+    ],
     "orbit_mul_stabilizer": [
       "propext",
       "Quot.sound"
     ],
+    "swap01_invol": [],
+    "map_id_list": [],
+    "map_id_pairs": [],
+    "rename_pointwise": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_id": [],
+    "rename_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_swap_invol": [
+      "propext",
+      "Quot.sound"
+    ],
+    "actS2_mul": [
+      "propext",
+      "Quot.sound"
+    ],
     "given_orbit_mul_stab_fact_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_expand": [
       "propext",
       "Quot.sound"
     ],

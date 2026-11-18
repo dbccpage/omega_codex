@@ -83,4 +83,4 @@ The five folders at a glance.
 
 **Folder 999, external publications.** Two sub-folders, each answering one public paper or post: one about a claimed proof of the Aaronson-Ambainis conjecture, one about a holographic brain paper and a social-media post. Each has a README, a plan graph, a plain-language dissection and checking scripts. They show the project's habit of checking a claim on its record. See the [Aaronson-Ambainis README](../../999_external_publications_general_media/aaronson_ambainis_proof_claim/1_README.md) and the [holographic brain README](../../999_external_publications_general_media/threads_simulation_and_consciousness/1_README.md).
 
-Also: the [education README](../../README.md) for the import limits, and the [archival copy of Genesis](../../../atlas/archive/000_finite_obstruction_calculus/002_genesis/README.md) (read-only).
+Also: the [education README](../../README.md) for the import limits, and the [archival copy of Genesis](../../../atlas/archive/020_finite_obstruction_calculus/030_genesis/README.md) (read-only).

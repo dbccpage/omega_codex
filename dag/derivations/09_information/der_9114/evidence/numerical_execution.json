@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_e10_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e10_ -- --include-ignored",
   "environment": {},
   "exit_code": 0,
@@ -53,7 +53,7 @@
     "dag/derivations/09_information/der_9114/evidence/legacy_proof_audit.txt": "46ca42df7eaf10559f392009cb65e9bf56a074834a4712f4b00bdbe2a5c39b97",
     "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
     "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
     "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
     "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
@@ -61,9 +61,9 @@
     "lean4/WitnessedDifference/LggrISignedBalance.lean": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
     "code/rust/src/spine/information/lggr_signed_balance.rs": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
     "lean4/WitnessedDifference/LggrITwoRateDashboard.lean": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
-  "log_sha256": "4663fee686f49529af8df2de24594c457e8f9c11c6988252965fcb0384163172",
+  "log_sha256": "2fc5d40d9eff87faa0ae29ea4ab37c2da64fe01fefd978c9e0c25f21aaef2cb3",
   "log_path": "dag/derivations/09_information/der_9114/evidence/numerical_execution.txt",
   "scope": "Complete E10 moment reconstruction for arbitrary finite occurrence lists: EGD plus signed sum equals twice PGD, and EGD minus signed sum equals twice NGD. The four original leaf proof terms and complete root delegation are reused unchanged after LF normalization with constructive E7/E8 dependencies; original proofs with their historical dependencies are preserved and replayed separately. A second bridge reuses both current Omega moment identities through exact E1/E2/E6 adapters. Half recovery, source bounds/parity and guarded partition reconstruction are explicit. All nine active declarations use only propext and Quot.sound. Rust rejects length, signed-range and parity violations, handles signed and machine-boundary values, and independently checks 822 integer packets against partition enumeration. Actual Lean source/Omega replay reuses the exact E6 occurrence table on all 37449 lists through length five, preserving multiplicity and both uniqueness conclusions. The bounded census and machine implementation remain separate from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim."
 }

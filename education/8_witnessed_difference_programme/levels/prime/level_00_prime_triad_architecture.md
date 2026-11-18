@@ -36,7 +36,7 @@ $$\boxed{\begin{aligned}
 1. **Protocol Stages are Verifiers & State Machines:** Stages (Prime -1, Prime 000, Prime 001, Prime 002) are state-machine checkpoints, compilers, and behavioral runners. They live under runtime crates:
    - [`omega_prime_algos`](../../../../../omega_engine/crates_rs/omega_wdp/src/prime_algos/) (dedicated sovereign crate)
    - [`omega_discrete_deformation_calculus`](../../../../../omega_engine/crates_rs/omega_wdp/src/ddc/) (bridge & alphabet)
-   - [`omega_symbol_game::prime`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/)
+   - [`omega_symbol_game::prime`](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/)
 2. **Domain Types are Immutable Nouns:** Data structures (`CandidatePacket`, `DeclarationPacket`, `AdmissionDecision`, `LossEntry`, `LossLedger`, `CanContinueInput`, `ScopeBinding`) represent mathematical evidence and propositions. They live under domain crates:
    - [`omega_types::prime`](../../../../../omega_engine/crates_rs/omega_types/src/prime.rs)
    - [`omega_types::causal_trace`](../../../../../omega_engine/crates_rs/omega_types/src/causal_trace.rs)

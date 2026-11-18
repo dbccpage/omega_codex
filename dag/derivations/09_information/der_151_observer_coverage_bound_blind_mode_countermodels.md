@@ -101,7 +101,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node and the module header: a core-only reconstruction of LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, folder `papers/019_observer_robust_control_of_obstruction_diagnostics`: `lean4/ObserverRobustControlCore.lean`, `lean4/JointDetectorAdequacy.lean` and `code/tests/test_coordinate_scope.py`. The PFP mirror at `8050c66900899771766f33e8f5fdd200b7dd9120`, `papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics`, has identical Lean files (the header records a recursive `diff`).
+Recorded in the node and the module header: a core-only reconstruction of LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, folder `papers/140_observer_robust_control_of_obstruction_diagnostics`: `lean4/ObserverRobustControlCore.lean`, `lean4/JointDetectorAdequacy.lean` and `code/tests/test_coordinate_scope.py`. The PFP mirror at `8050c66900899771766f33e8f5fdd200b7dd9120`, `papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics`, has identical Lean files (the header records a recursive `diff`).
 
 Differences from the source, as recorded:
 

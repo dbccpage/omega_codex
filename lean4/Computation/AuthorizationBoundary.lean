@@ -8,7 +8,7 @@ Core-only Lean 4.33 reconstruction of TFQM revision
 `lean4/AuthIncompleteness/Core.lean`, `lean4/AuthIncompleteness/Terminal.lean`,
 `lean4/AuthIncompleteness/Externality.lean`, `lean4/AuthIncompleteness/PDModels.lean`,
 `lean4/AuthIncompleteness/PDBridge.lean` (legacy: Lean 4.35 with Mathlib, although these
-five files use no Mathlib lemma), and of `atlas/computation_complexity_pvnp/computation_proofs.md`
+five files use no Mathlib lemma), and of `atlas/090_computation_complexity_pvnp/computation_proofs.md`
 sections 3.0, 3.2, 3.3 items 1 and 2, and 3.4 item 2.
 
 Layer: structural obstruction (report factorization barrier, terminal consequence of a

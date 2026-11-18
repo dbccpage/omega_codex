@@ -9,8 +9,8 @@
     "lean4/WitnessedDifference/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 3,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 4,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -21,6 +21,10 @@
       "Quot.sound"
     ],
     "nonneg_splits_with_zero_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iabs_add_eq_one": [
       "propext",
       "Quot.sound"
     ],

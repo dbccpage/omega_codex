@@ -4,23 +4,26 @@
   "source_sha256": "5a7abb17d1547fe062f4338ff79b6cd0f505044fee3843fc82ecc3263915b46d",
   "direct_imports": {
     "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
-    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc"
+    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c"
   },
   "import_closure": {
-    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc",
+    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c",
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "lean4/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
     "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
     "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 7,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 14,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "sum_perm": [
+      "propext"
+    ],
     "amp_perm": [
       "propext"
     ],
@@ -28,10 +31,33 @@
     "amp_gauge_covariant": [
       "propext"
     ],
+    "sum_filter_zero": [
+      "propext"
+    ],
     "amp_prune_zero_incoming": [
       "propext"
     ],
     "odd_midpoint_exists_unique_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "completed_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residueSum_shift_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residueSum_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gauss_periodic": [
       "propext",
       "Quot.sound"
     ],

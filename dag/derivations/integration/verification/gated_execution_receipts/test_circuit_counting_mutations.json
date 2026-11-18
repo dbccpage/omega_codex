@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/computation_circuit_counting_verification.json": "ebd51c429ee787208f1fa89f06bbff1e95c9d8d8fcb3858853dec4c40eb0e51f",
-    "lean4/Computation/CircuitCounting.lean": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d",
+    "lean4/Computation/CircuitCounting.lean": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
     "tests/test_circuit_counting_mutations.py": "04880594dde3deb8e8d179d294d8b641969ea57e630a190b274d2c8e6cf50f35"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

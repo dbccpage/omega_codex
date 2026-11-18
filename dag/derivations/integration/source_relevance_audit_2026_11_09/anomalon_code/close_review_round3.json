@@ -297,7 +297,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -404,7 +404,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -507,7 +507,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -774,7 +774,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -863,7 +863,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -965,7 +965,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -1136,7 +1136,7 @@
       "preservation": "Existing archived sources left unchanged; no import, execution or build."
     },
     {
-      "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+      "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
       "role": "Existing numerical complex Hodge implementation",
       "finding": "hodge_decomposition uses numpy.linalg.lstsq with relative SVD cutoff to project onto exact/coexact images and forms the harmonic residual. This numerical operation is distinct from exact rational certificate replay.",
       "sha256": "161dc0d0a69e627be7344aab9f518435c7396c8a52fad55c01ae39bb325fc556",

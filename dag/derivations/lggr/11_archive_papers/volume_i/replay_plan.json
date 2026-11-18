@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "omega_commit": "53b5e882f67eac35121c11d5d64a1ed52d9f3694",
-  "source_directory": "atlas/archive/papers/lggr_i_evaluated_path_kernels",
+  "source_directory": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels",
   "source_toolchain": "leanprover/lean4:v4.35.0",
   "omega_toolchain": "leanprover/lean4:v4.33.0",
   "scope": "Volume I current source and five candidate Omega nodes. Replay proof types and axioms; compare finite executable outputs. No destination import or deletion is certified.",
@@ -10,7 +10,7 @@
     {
       "module": "WitnessedDifference.EvaluatorGluingDefect",
       "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-      "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+      "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
     },
     {
       "module": "PrimitiveDifference",

@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs",
+  "nodes": [
+    "DER-12801"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_happy_mincut_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "19ec2125b9bde1d1872130cbf320888b8f09c8d4",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T02:06:37+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs": "b336c2d1402ce0e283769a11c12dbd8db25ecc8a4c048bd29993e3af626470f4",
+    "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json": "e847d403666337f130fb9e0631fb6194bdad3d3e854e3e9bd06552e4c1e03240",
+    "lean4/BlackHoles/HappyMincut.lean": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

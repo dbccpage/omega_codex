@@ -12,10 +12,10 @@ children:
 ledger_rows:
   - "GEN-WDP-01"
   - "WDP-CH01-P01"
-lean_module: "WitnessedDifference.PrimitiveAdmissionFloor"
+lean_module: "WitnessedDifference.PrimitiveTermsFloor"
 lean_theorems:
-  - "WitnessedDifference.PrimitiveAdmissionFloor.endpoints_apart"
-  - "WitnessedDifference.PrimitiveAdmissionFloor.no_cut_on_subsingleton"
+  - "WitnessedDifference.PrimitiveTermsFloor.endpoints_apart"
+  - "WitnessedDifference.PrimitiveTermsFloor.no_cut_on_subsingleton"
 rust_oracle: "code/rust/src/wdp_genesis_bridges/primitive_floor.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `ce19cd5f-918a-5517-9ceb-cecd6c62179d`  
 > **Parent Derivation(s)**: TFQ-0629  
-> **Lean 4 Correspondence**: `WitnessedDifference.PrimitiveAdmissionFloor` (`lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.PrimitiveTermsFloor` (`lean4/WitnessedDifference/PrimitiveTermsFloor.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/genesis_bridges/primitive_floor.py`  
 
 ---
@@ -60,15 +60,15 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 ## §2. Formal Proof Correspondence
 
 ### 2.1 Lean 4 Module
-- **Module**: `WitnessedDifference.PrimitiveAdmissionFloor`
-- **Source File**: `lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean`
+- **Module**: `WitnessedDifference.PrimitiveTermsFloor`
+- **Source File**: `lean4/WitnessedDifference/PrimitiveTermsFloor.lean`
 
 ### 2.2 Primary Declarations & Theorems
-- `WitnessedDifference.PrimitiveAdmissionFloor.endpoints_apart`
-- `WitnessedDifference.PrimitiveAdmissionFloor.no_cut_on_subsingleton`
+- `WitnessedDifference.PrimitiveTermsFloor.endpoints_apart`
+- `WitnessedDifference.PrimitiveTermsFloor.no_cut_on_subsingleton`
 
 ### 2.3 Axiom Audit & Proof Tactics
-All theorems in `WitnessedDifference.PrimitiveAdmissionFloor` compile cleanly under constructive foundations without unverified placeholders. Tactics rely on exact rational arithmetic, structural induction, and decidable logic.
+All theorems in `WitnessedDifference.PrimitiveTermsFloor` compile cleanly under constructive foundations without unverified placeholders. Tactics rely on exact rational arithmetic, structural induction, and decidable logic.
 
 ---
 

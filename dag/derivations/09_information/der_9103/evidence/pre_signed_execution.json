@@ -34,7 +34,7 @@
     "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs": "4b44bd88d965ac867b6f0b64994899ee3f6540115dafbb84e3e6549da9ebcec9",
     "dag/derivations/09_information/der_9103/evidence/lean.json": "1b56d05cc76cdb04068112836e225091a027b0a309b29cebdc292d39c20aacc8",
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
     "lean4/WitnessedDifference/LggrIFullResidual.lean": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820",
     "lean4/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",

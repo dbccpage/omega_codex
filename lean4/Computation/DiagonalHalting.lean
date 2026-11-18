@@ -13,7 +13,7 @@ Core-only reconstruction of TFQM (revision `fdf9bbd6e793378f2fb11b0fc715c0a7fa3e
 `lean4/AuthIncompleteness/MathlibBridge.lean` (`halting_has_no_computable_decider`,
 `computable_closed_under_computable_reduction`,
 `no_computable_authorizer_of_computable_reduction`); atlas
-`atlas/computation_complexity_pvnp/computation_proofs.md` sections 1.7, 1.8 and 3.1.
+`atlas/090_computation_complexity_pvnp/computation_proofs.md` sections 1.7, 1.8 and 3.1.
 
 Layer: structural obstruction. CONDITIONAL result: no theorem here says that any concrete
 machine model has an undecidable halting problem. Every statement is relative to a declared

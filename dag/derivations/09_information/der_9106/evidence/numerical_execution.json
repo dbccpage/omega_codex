@@ -20,7 +20,7 @@
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
     "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
-    "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs": "77f3adf8ceb5002f3380a2672c8f93d0c8d233ba10996b0d905a30b4a2ee9b14",
+    "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs": "7c3491390107210eb644ecb2429c257bc89e3cd675cb3b6f8596dce802886680",
     "dag/derivations/09_information/der_9106/evidence/E2Oracle.lean": "13dce0eefc79c194173b84223caeaff8ee393a659a6c896265b5d2bfb8143610",
     "dag/derivations/09_information/der_9106/evidence/comparison.tsv": "3ec13c1e643ec1c550d95fa849c0b2984d0655033d48661117f50590a273dbe4",
     "dag/derivations/09_information/der_9106/evidence/theorem_types.txt": "7ddae974a31dca400ad6aaa8f79cd9385996418b1c5d630f8c33641d5a446599"

@@ -252,7 +252,7 @@
             "file": "lean4/Computation/AuthorizationBoundary.lean",
             "mod": "Computation/AuthorizationBoundary",
             "blob": "30ed0378d7287fb6e01adbcbca5dcfb96e878dcb",
-            "sha256": "45dc8ba72558dcf09be396d390ab15e83d4e9d7cb287bd9b85e20a0291973516",
+            "sha256": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
             "imports": [
               "ZeroEquivalence"
             ],

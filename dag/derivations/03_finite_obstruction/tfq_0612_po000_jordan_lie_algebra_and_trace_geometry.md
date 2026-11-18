@@ -37,10 +37,12 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-Jordan-Lie operator algebra on the affine space A_1 of trace-one Hermitian operators.
+Jordan-Lie operator algebra on the real vector space Herm(H) of Hermitian operators, and the affine slice A_1 of trace-one Hermitian operators inside it.
 
 ### 1.2 Formal Mathematical Statement
-The space A_1 carries a symmetric Jordan product A o B = (AB + BA)/2 and Lie bracket [A, B] = -i(AB - BA), with tangent space T_rho consisting of traceless operators.
+The ambient space Herm(H) carries the symmetric Jordan product A o B = (AB + BA)/2 and the Lie bracket [A, B] = -i(AB - BA). The trace-one slice A_1 is an affine subspace, not closed under either: for A = B = I_2/2, A o B = I_2/4 has trace 1/2 and [A, B] = 0 has trace 0. Its tangent space T_rho at each point is the traceless Hermitian operators. Any operation on A_1 itself must be defined separately.
+
+Correction, 2026-11-17 (external review): an earlier version of this statement put the two products on A_1. The Lean module recorded for this node does not formalize either product; it carries a two-Boolean-field retraction model and residual and authorization facts (TFQ-0612 statement in the DAG).
 
 ### 1.3 Admitted Structural Imports
 - **Admitted**: Hermitian operator spaces, trace-preserving affine projections, and Lie brackets.

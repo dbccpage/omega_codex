@@ -3,6 +3,7 @@
 //! carriers, and the OWE-12 cost replay model. Each binary in `src/bin` replaces the
 //! Python script of the same name.
 
+pub mod claim_alignment;
 pub mod evidence_class;
 pub mod pyjson;
 pub mod source;
@@ -17,6 +18,7 @@ pub mod ftc_defect;
 pub mod owe12;
 pub mod migrate_rust_checks;
 pub mod next_owed;
+pub mod claim_terms;
 
 /// Lower-case hex SHA-256 of raw bytes. Integration tests use this so they do not
 /// take a direct dependency on the hash crate.
