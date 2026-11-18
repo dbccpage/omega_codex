@@ -1043,3 +1043,19 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "WitnessedDifference.SimplicialCochainComplexSlice"
 srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.InnerSeparabilityCountermodel"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.BornReadoutCharacterization"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.QuadraticPathHolonomy"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.ClassicalZeroClassRetract"
+srcDir = "lean4"

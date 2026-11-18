@@ -6905,6 +6905,46 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.InnerSeparabilityCountermodel",
+      "source": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_inner_separability_countermodel_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.BornReadoutCharacterization",
+      "source": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_born_readout_characterization_verification.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.QuadraticPathHolonomy",
+      "source": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_quadratic_path_holonomy_verification.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ClassicalZeroClassRetract",
+      "source": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_classical_zero_class_retract_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -12198,7 +12238,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Presentation-Observation Reciprocity Admission Bridge (Move 1)",
-      "statement": "OWED: Under bare counting cost on two sectors (DER-76), probe independence is not symmetric (DER-78: independent_of_probe vs. independence_not_symmetric). Admitting presentation-observation reciprocity (Reciprocity in WitnessedDifference.TwoMoves) prices the symmetry of mutual probe independence across presentation and observation roles.",
+      "statement": "OWED: Priced as NEEDED by DER-14600 on base TwoMoves.Comparison. Under bare counting cost on two sectors (DER-76), probe independence is not symmetric (DER-78: independent_of_probe vs. independence_not_symmetric), and DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) instantiates l1PairComparison : TwoMoves.Comparison on Int x Int satisfying all 18 base Comparison fields while refuting Reciprocity on u = (1, 0), v = (1, -1) (l1Pair_probeIndep_forward, not_l1Pair_probeIndep_reverse, not_l1Pair_reciprocity; 0/136 forward failures vs 48/136 reverse failures on 1 <= q <= 8, |p| <= 8), retiring reciprocity_terms as NEEDED DER-14600. Supplying presentation-observation reciprocity (Reciprocity in WitnessedDifference.TwoMoves) prices the symmetry of mutual probe independence across presentation and observation roles.",
       "research_map_refs": [
         "N20",
         "RT-07"
@@ -12218,7 +12258,8 @@
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_spine/der_14600_quantum_stage6.md"
         ]
       }
     },
@@ -12229,7 +12270,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Witness Capacity Conservation Admission Bridge (Move 2)",
-      "statement": "OWED: Bare counting cost exhibits a +4 two-sector quadratic capacity defect (DER-77: counting_defect_two_sector) and allows a four-probe table reaching score 4 that violates quadratic capacity 8 > 4 (DER-79: ceiling_table_violates_capacity). Admitting witness capacity conservation under two-sector re-presentation (CapacityConservation and UpperCapacity in WitnessedDifference.TwoMoves) prices the quadratic conservation law.",
+      "statement": "OWED: Priced as NEEDED by DER-14600 on base TwoMoves.Comparison. Bare counting cost exhibits a +4 two-sector quadratic capacity defect (DER-77: counting_defect_two_sector), allows a four-probe table reaching score 4 that violates quadratic capacity 8 > 4 (DER-79: ceiling_table_violates_capacity), and DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) instantiates l1PairComparison : TwoMoves.Comparison on Int x Int satisfying all 18 base Comparison fields while refuting CapacityConservation at u = (1, 0), w = (0, 1) with 8 != 4 (not_l1Pair_capacityConservation; 240/625 pairs on [-2, 2]^2), retiring capacity_conservation_terms as NEEDED DER-14600. Supplying witness capacity conservation under two-sector re-presentation (CapacityConservation and UpperCapacity in WitnessedDifference.TwoMoves) prices the quadratic conservation law.",
       "research_map_refs": [
         "N20",
         "RT-11"
@@ -12249,7 +12290,8 @@
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_spine/der_14600_quantum_stage6.md"
         ]
       }
     },
@@ -124441,7 +124483,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Inner separability: the inner pair is read by the same additive rule as the outer pair",
-      "statement": "OWED term: DER-12304 checks that inner separability q(m, n) = q(m, 0) + q(0, n), together with weight keeping under the mixing map applied to the two coordinates inside one sector (a separate application of the mixing term from DER-12301's two-sector mixing), forces q = w (m^2 + n^2), with no quadratic shape assumed. With only DER-12301's two-sector mixing it is not enough (m^2 + 2n^2, outer_mixing_not_enough). Together with inner mixing it is an alternative to quarter-turn invariance (OWE-10301). Nothing upstream supplies it. Owed: derive it from the disjoint additivity of DER-11040 applied to the inner pair, or record it as a term IMG-03 holds on.",
+      "statement": "OWED term: Priced as NEEDED by DER-14600. DER-12304 checks that inner separability q(m, n) = q(m, 0) + q(0, n), together with weight keeping under the mixing map applied to the two coordinates inside one sector (a separate application of the mixing term from DER-12301's two-sector mixing), forces q = w (m^2 + n^2), with no quadratic shape assumed. DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) shows qCoupled(m, n) = m^2 - m n + 2 n^2 satisfies strict positive definiteness, inner MixLaw _ 2 1, outer disjoint additivity, outer Keeps _ _ 2 1, unit-atom calibration, and CoprimeCount while refuting Split (10 coupled non-split survivors out of 11 PD + MixLaw + CoprimeCount forms in the 729-form {-4..4}^3 census) and separates DER-13001 list-duplicate witnessCount from MixLaw via Guards A and B, retiring inner_separability_terms as NEEDED DER-14600.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -124459,7 +124501,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/12_l1_to_l2/der_12304_inner_separability.md"
+          "dag/derivations/12_l1_to_l2/der_12304_inner_separability.md",
+          "dag/derivations/08_spine/der_14600_quantum_stage6.md"
         ]
       }
     },
@@ -124549,7 +124592,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but units",
-      "statement": "CHOSEN term, recorded as owed: DER-12305 checks that coprime counting fixes w = 1. Nothing upstream supplies it. Owed: say which record supplies the counting unit, or record it as a term IMG-03 holds on.",
+      "statement": "CHOSEN term, recorded as owed and priced as NEEDED by DER-14601: DER-12305 checks that coprime counting fixes w = 1, and DER-14601 (WitnessedDifference.BornReadoutCharacterization) shows qw 2 = 2 * E descends through dephase and satisfies Split and MixLaw _ 2 1 while failing CoprimeCount (coprime_counting_pillar_needed), retiring coprime_counting_terms as NEEDED DER-14601.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -124567,7 +124610,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md"
+          "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md",
+          "dag/derivations/08_spine/der_14600_quantum_stage6.md"
         ]
       }
     },
@@ -127791,6 +127835,229 @@
         "rust_correspondence": "The integer-only i128 Bareiss and Smith Normal Form solver verifies d_{k+1} o d_k = 0, cone homotopies, exact integer Betti numbers across hollow and solid simplices dDelta^2..=Delta^6 (up to 127 simplices), [2] torsion in H^2(RP^2; Z), and adapters to DER-13003, DER-55, and DER-206.",
         "rust_modules": [
           "code/rust/src/spine/information/cohomology_stage5.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14600",
+      "code": "QUANTUM-STAGE6-INNER-SEPARABILITY-AND-R4-COUNTERMODELS",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Coupled positive-definite mixing readout separating OWE-10304, DER-13001 observation-count scope guards, and pairwise L1 TwoMoves countermodel separating OWE-15 and OWE-14",
+      "statement": "In lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean (formal distinction and algebraic countermodel; imports WitnessedDifference.UnitCalibration, WitnessedDifference.TwoMoves, and Reasoning.ObservationIdentity; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 Guards A and B on DER-13001): constructs qCoupled (m, n) = m^2 - m n + 2 n^2 and rCoupled (a, b) = qCoupled a + qCoupled b satisfying four_mul_qCoupled_sq_sum, qCoupled_nonneg, strict positive definiteness qCoupled_eq_zero_iff, inner qCoupled_inner_mix (MixLaw qCoupled 2 1), outer disjoint additivity rCoupled_outer_disjoint_add, outer swap rCoupled_outer_swap, outer qCoupled_outer_keeps (Keeps qCoupled qCoupled 2 1), qCoupled_unit_atom, and qCoupled_coprimeCount, while refuting Split qCoupled (not_split_qCoupled: qCoupled (1, 1) = 2 != 3) and differing from w * E (qCoupled_not_isotropic_square, owe10304_coupled_countermodel), retiring inner_separability_terms on OWE-10304 as NEEDED DER-14600; equates inner SlotDisjointAdd q with q (0, 0) = 0 /\\ Split q (slotDisjointAdd_iff_zero_and_split); bridges DER-13001 witnessCount duplicate-idempotence against MixLaw _ 2 1 via countOnce_incompatible_with_mixLaw, carrier_doubling_two_step_obstruction, Guard A unconstrainedCountCoupled_keeps_mixLaw_not_split, and Guard B originPairCount_one_step_vs_two_step; and instantiates l1PairComparison : TwoMoves.Comparison on Int x Int refuting CapacityConservation at (1, 0), (0, 1) (not_l1Pair_capacityConservation: 8 != 4) and refuting Reciprocity on u = (1, 0), v = (1, -1) (l1Pair_probeIndep_forward, not_l1Pair_probeIndep_reverse, not_l1Pair_reciprocity), retiring capacity_conservation_terms on OWE-15 and reciprocity_terms on OWE-14 as NEEDED DER-14600. Integer-only Rust replay in code/rust/src/spine/information/quantum_stage6.rs exhaustively scans all 729 binary quadratic forms on {-4..4}^3 (137 PSD, 120 PD, 61 MixLaw, 578 gcd=1, 107 PSD+CoprimeCount, 11 PD+MixLaw+CoprimeCount = 1 split E + 10 coupled non-split, unique PSD+Split+MixLaw+CoprimeCount survivor E) and 625 vector pairs plus 136 probe pairs (0 forward vs 48 reverse failures) on l1PairComparison.",
+      "research_map_refs": [
+        "N20",
+        "N29",
+        "RT-07",
+        "RT-11"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "reciprocity_terms",
+        "capacity_conservation_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+        "lean_module": "WitnessedDifference.InnerSeparabilityCountermodel",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_inner_separability_countermodel_verification.json",
+        "lean_theorems": [
+          "qCoupled_zero",
+          "rCoupled_zero",
+          "four_mul_qCoupled_sq_sum",
+          "sq_nonneg_local",
+          "qCoupled_nonneg",
+          "qCoupled_eq_zero_iff",
+          "qCoupled_inner_mix",
+          "rCoupled_outer_disjoint_add",
+          "rCoupled_outer_swap",
+          "qCoupled_outer_keeps",
+          "rCoupled_outer_mix",
+          "qCoupled_unit_atom",
+          "qCoupled_coprimeCount",
+          "not_split_qCoupled",
+          "qCoupled_not_isotropic_square",
+          "owe10304_coupled_countermodel",
+          "witnessCount_dup_idem",
+          "dd_append_superset",
+          "witnessCount_append_self",
+          "mixLaw_double_eq_four",
+          "countOnce_incompatible_with_mixLaw",
+          "carrier_doubling_two_step_obstruction",
+          "mem_filterMap_distinctOriginList",
+          "witnessCount_distinctOriginList",
+          "unconstrainedCountCoupled_eq_qCoupled",
+          "unconstrainedCountCoupled_keeps_mixLaw_not_split",
+          "originPairCount_one_step_vs_two_step",
+          "originPairCount_not_mixLaw",
+          "slotDisjointAdd_iff_zero_and_split",
+          "natAbs_double_int",
+          "le_natAbs_int",
+          "not_l1Pair_capacityConservation",
+          "l1Pair_probeIndep_forward",
+          "not_l1Pair_probeIndep_reverse",
+          "not_l1Pair_reciprocity"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+          "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14600_quantum_stage6.md"
+        ],
+        "rust_correspondence": "Exhaustively scans all 729 binary quadratic forms A m^2 + D m n + C n^2 on {-4..4}^3 (137 PSD, 120 PD, 61 MixLaw, 107 PSD+CoprimeCount, 11 PD+MixLaw+CoprimeCount, 1 unique PSD+Split+MixLaw+CoprimeCount survivor E), checks DER-13001 Guards A and B, and replays l1PairComparison across 625 vector pairs and 136 probe pairs.",
+        "rust_modules": [
+          "code/rust/src/spine/information/quantum_stage6.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14601",
+      "code": "QUANTUM-STAGE6-BORN-READOUT-CHARACTERIZATION",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Born readout as the dephasing-descended, unit-calibrated, inner-separable mixing readout on Gaussian-integer states and three-pillar non-redundancy",
+      "statement": "Born readout = the dephasing-descended (DER-12400), unit-calibrated (DER-12305), inner-separable (DER-12304) mixing readout on terms S0_lean_core_host (OWE-01), inner_separability_terms (OWE-10304), mixing_weight_keeping_terms (OWE-10300), and coprime_counting_terms (OWE-10306). In lean4/WitnessedDifference/BornReadoutCharacterization.lean (formal algebraic characterization over Gaussian-integer vectors and matrices; imports BornObserver.DiagonalRetraction, WitnessedDifference.InnerSeparability, WitnessedDifference.UnitCalibration, WitnessedDifference.InnerSeparabilityCountermodel, and Reasoning.ReportDescent; dependencies within propext and Quot.sound): defines pureDensity psi on Fin n -> GaussInt with diagonal dephase_pureDensity, pureDensity_hermitian, and cexp_pureDensity_hermitian_pos; equates factorization of F : Mat n -> Int through dephase with cexp invariance (matrixReadout_descends_dephase_iff_cexp_invariant, matrixReadout_finite_report_descends, bornTrace_descends_dephase); establishes born_slot_characterization_iff and born_readout_characterization_iff showing q : P -> Int satisfies q(0,0) = 0, nonnegativity, Split q (OWE-10304), MixLaw q 2 1 (OWE-10300), and CoprimeCount q (OWE-10306) iff q = UnitCalibration.E and iff its n-slot pure-state sum equals bornTrace (pureDensity psi); and exhibits three-pillar independence countermodels quadRe_allOnes_not_dephase_descend (dropping dephase descent), inner_separability_pillar_needed (qCoupled dropping Split), and coprime_counting_pillar_needed (qw 2 = 2 * E dropping CoprimeCount, retiring coprime_counting_terms on OWE-10306 as NEEDED DER-14601). Integer-only Rust replay checks 4^n * cexp(rho) diagonal phase-conjugation sums on Mat 2 and Mat 3 and the 5-candidate readout non-redundancy table.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "inner_separability_terms",
+        "mixing_weight_keeping_terms",
+        "coprime_counting_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+        "lean_module": "WitnessedDifference.BornReadoutCharacterization",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_born_readout_characterization_verification.json",
+        "lean_theorems": [
+          "dephase_pureDensity",
+          "pureDensity_hermitian",
+          "cexp_pureDensity_hermitian_pos",
+          "matrixReadout_descends_dephase_iff_cexp_invariant",
+          "matrixReadout_finite_report_descends",
+          "bornTrace_cexp",
+          "bornTrace_descends_dephase",
+          "bornTrace_pureDensity_eq_norm_sum",
+          "born_slot_characterization_iff",
+          "born_readout_characterization_iff",
+          "quadRe_allOnes_not_dephase_descend",
+          "inner_separability_pillar_needed",
+          "coprime_counting_pillar_needed"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+          "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14600_quantum_stage6.md"
+        ],
+        "rust_correspondence": "Evaluates Gaussian-integer pure_density, dephase, cexp, 16-term Mat 2 and 64-term Mat 3 phase-conjugation sums 4^n * cexp(rho), and the 5-candidate non-redundancy table (Born, QuadReAllOnes, QCoupled, TwoBorn, L1Tally).",
+        "rust_modules": [
+          "code/rust/src/spine/information/quantum_stage6.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14602",
+      "code": "QUANTUM-STAGE6-QUADRATIC-PATH-HOLONOMY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Multiplicative walk-phase transport, degree-1 H1Class interference holonomy on step graphs, and time-sliced quadratic middle-sum identification",
+      "statement": "In lean4/WitnessedDifference/QuadraticPathHolonomy.lean (formal distinction and algebraic bridge; imports WitnessedDifference.QuadraticPathSum and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound; stakes no generic sign-problem claim and no numerical turn-scale constant): defines walkPhase C z turnLen G gamma := iph C z turnLen (Walk.tally gamma) over any PhaseCarrier A, establishing multiplicative concatenation transport (walkPhase_nil, walkPhase_append), endpoint-only phase dependence whenever classOf G G.w = zeroClass G (walkPhase_exact_indep), relative interference phase between coterminal walks via closed-loop tally gamma1 * gamma2^{-1} (relative_phase_eq_loop_tally), and closed-loop phase invariance across cohomologous 1-cochains (loop_phase_cohomologous_eq). Instantiates quadDiamondGraph a (4 places, 4 links, compCount = 1, cycle rank k = 1) with chord coordinate 2 * a (quadDiamond_compCount, quadDiamond_h1_coord, quadDiamond_h1_nonzero, quadDiamond_exact_iff_a_zero) and identifies the m-branch walk-phase sum on quadMiddleGraph m a x0 x2 with QuadraticPathSum.quadratic_middle_sum_general (midBranchWalk_tally, quadMiddleGraph_sum_eq_quadratic_middle_sum_general). Integer-only Rust replay computes Stage 5 H^1(G; Z) cycle ranks across quadDiamondGraph, quadMiddleGraph, and T-step lattice graphs over Z/n (n = 3, 4, 5, T = 2, 3: b1 = 10, 16, 21, 33, 36, 56) alongside cyclotomic middle sums.",
+      "research_map_refs": [
+        "N27",
+        "N29"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "path_amplitude_carrier"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+        "lean_module": "WitnessedDifference.QuadraticPathHolonomy",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_quadratic_path_holonomy_verification.json",
+        "lean_theorems": [
+          "walkPhase_nil",
+          "walkPhase_append",
+          "walkPhase_exact_indep",
+          "relative_phase_eq_loop_tally",
+          "loop_phase_cohomologous_eq",
+          "quadDiamond_compCount",
+          "quadDiamond_h1_coord",
+          "quadDiamond_h1_nonzero",
+          "quadDiamond_exact_iff_a_zero",
+          "tally_eq_rec_left",
+          "midBranchWalk_tally",
+          "quadMiddleGraph_sum_eq_quadratic_middle_sum_general"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+          "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14600_quantum_stage6.md"
+        ],
+        "rust_correspondence": "Builds quadDiamondGraph(a), quadMiddleGraph(m, a, x0, x2), and time-sliced Z/n lattice step graphs (n = 3, 4, 5, T = 2, 3), verifying Stage 5 H^1 cycle ranks, chord holonomy classes, and cyclotomic middle sums (Z/2, Eisenstein Z[omega], Z[i] period-4 endpoint-dependent magnitude vs a = 2 and a = 0, and Z[zeta_5]).",
+        "rust_modules": [
+          "code/rust/src/spine/information/quantum_stage6.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14603",
+      "code": "QUANTUM-STAGE6-CLASSICAL-ZERO-CLASS-RETRACT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Contextuality as nonzero H1Z2 class and the classical sector as idempotent Z/2-linear zero-class retraction across Mermin-Peres, GHZ, and Specker covers",
+      "statement": "In lean4/WitnessedDifference/ClassicalZeroClassRetract.lean (formal distinction and algebraic cochain decomposition over Bool xor systems; imports WitnessedDifference.CechContextCohomology and WitnessedDifference.LocalGlobalObstructionSchema; dependencies within propext and Quot.sound): defines ClassicalRetraction sys supplying an xor-linear coboundary projector retractTarget R t := sys.d0Mod2 (R.sectionOf t) and residual contextualDefect R t := retractTarget R t ^^ t, establishing retractTarget_xor, retractTarget_zero, retractTarget_idem, retractTarget_glues, classZ2_retractTarget_zero, retractTarget_eq_self_iff_class_zero (retractTarget R t = t <-> classZ2 sys t = zeroClassZ2 sys), classZ2_contextualDefect_eq, contextualDefect_nonzero_iff_contextual, and retractTarget_eq_self_iff_globalExists; and instantiates mpRetraction, ghzRetraction, and speckerRetraction (mpRetraction_defect_and_control, ghzRetraction_defect_and_control, speckerRetraction_single_context_defect). Integer-only F_2 RREF right-inverse replay verifies idempotence, xor-linearity, and retract(t) = t <-> class = 0 across all 64 Mermin-Peres targets (32 classical fixed vs 32 contextual at defect weight 1), 16 GHZ targets (8 classical vs 8 contextual at weight 1), 8 Specker targets (4 classical vs 4 contextual at weight 1), 16 4-cycle targets (8 + 8), and 8 3-path targets (8 + 0).",
+      "research_map_refs": [
+        "N28",
+        "RT-04"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+        "lean_module": "WitnessedDifference.ClassicalZeroClassRetract",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_classical_zero_class_retract_verification.json",
+        "lean_theorems": [
+          "retractTarget_xor",
+          "retractTarget_zero",
+          "retractTarget_idem",
+          "retractTarget_glues",
+          "classZ2_retractTarget_zero",
+          "retractTarget_eq_self_iff_class_zero",
+          "classZ2_contextualDefect_eq",
+          "fin_exists_true_or_all_false",
+          "contextualDefect_nonzero_iff_contextual",
+          "retractTarget_eq_self_iff_globalExists",
+          "xor_six_rearrange",
+          "mpRetraction_defect_and_control",
+          "ghzRetraction_defect_and_control",
+          "speckerRetraction_single_context_defect"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+          "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14600_quantum_stage6.md"
+        ],
+        "rust_correspondence": "Constructs F_2 RREF coboundary right-inverses and verifies retract(retract(t)) == retract(t), xor-linearity across all target pairs, and retract(t) == t <=> class == 0 across all 64 Mermin-Peres, 16 GHZ, 8 3-window Specker, 16 4-cycle, and 8 3-path targets.",
+        "rust_modules": [
+          "code/rust/src/spine/information/quantum_stage6.rs"
         ]
       }
     }
@@ -175177,6 +175444,174 @@
       "to": "IMG-01",
       "kind": "motivates_bridge",
       "note": "Delivers the degree-generic alternating simplicial cochain complex SCochain V k with sCoboundary_comp_zero (d_{k+1} o d_k = 0 for all k : Nat) and cone-homotopy exactness as the first derived slice toward IMG-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14600",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, integers, pairs, propext, and Quot.sound."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-14600",
+      "kind": "supplies_terms",
+      "note": "Supplies the additive L1 comparison cost target S5_additive_cost_target instantiated on Int x Int."
+    },
+    {
+      "from": "OWE-14",
+      "to": "DER-14600",
+      "kind": "supplies_terms",
+      "note": "Supplies reciprocity_terms tested and separated from base TwoMoves.Comparison by l1PairComparison."
+    },
+    {
+      "from": "OWE-15",
+      "to": "DER-14600",
+      "kind": "supplies_terms",
+      "note": "Supplies capacity_conservation_terms tested and separated from base TwoMoves.Comparison by l1PairComparison."
+    },
+    {
+      "from": "DER-12304",
+      "to": "DER-14600",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.InnerSeparability (via UnitCalibration) for Split and MixLaw definitions separated by qCoupled."
+    },
+    {
+      "from": "DER-12305",
+      "to": "DER-14600",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.UnitCalibration for CoprimeCount and isotropic square E separated by qCoupled."
+    },
+    {
+      "from": "DER-82",
+      "to": "DER-14600",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.TwoMoves to instantiate l1PairComparison and refute CapacityConservation and Reciprocity."
+    },
+    {
+      "from": "DER-13001",
+      "to": "DER-14600",
+      "kind": "derives",
+      "note": "Imports Reasoning.ObservationIdentity for witnessCount duplicate-idempotence and Guards A and B against MixLaw."
+    },
+    {
+      "from": "DER-14600",
+      "to": "OWE-10304",
+      "kind": "motivates_bridge",
+      "note": "Exhibits qCoupled(m, n) = m^2 - m n + 2 n^2 satisfying strict positive definiteness, inner and outer scale-2 mixing, and CoprimeCount while refuting Split, retiring inner_separability_terms as NEEDED DER-14600."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14601",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, integers, finite indexing, propext, and Quot.sound."
+    },
+    {
+      "from": "OWE-10304",
+      "to": "DER-14601",
+      "kind": "supplies_terms",
+      "note": "Supplies inner_separability_terms (Split) in the Born readout characterization."
+    },
+    {
+      "from": "OWE-10300",
+      "to": "DER-14601",
+      "kind": "supplies_terms",
+      "note": "Supplies mixing_weight_keeping_terms (MixLaw _ 2 1) in the Born readout characterization."
+    },
+    {
+      "from": "OWE-10306",
+      "to": "DER-14601",
+      "kind": "supplies_terms",
+      "note": "Supplies coprime_counting_terms (CoprimeCount) fixing unit scale w = 1 and retired as NEEDED DER-14601."
+    },
+    {
+      "from": "DER-12400",
+      "to": "DER-14601",
+      "kind": "derives",
+      "note": "Imports BornObserver.DiagonalRetraction for dephase, cexp, Hermiticity, and PosRe on Gaussian-integer matrices."
+    },
+    {
+      "from": "DER-12304",
+      "to": "DER-14601",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.InnerSeparability for the Split + MixLaw isotropic family qw w."
+    },
+    {
+      "from": "DER-12305",
+      "to": "DER-14601",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.UnitCalibration for CoprimeCount fixing w = 1."
+    },
+    {
+      "from": "DER-14600",
+      "to": "DER-14601",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.InnerSeparabilityCountermodel for the qCoupled non-redundancy witness."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-14601",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportDescent to connect matrix dephasing factorization with ReportDescent.Descends."
+    },
+    {
+      "from": "DER-14601",
+      "to": "IMG-04",
+      "kind": "motivates_bridge",
+      "note": "Characterizes the Gaussian-integer Born readout via dephasing descent, inner separability, mixing, and coprime unit calibration toward IMG-04."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14602",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, integers, finite walks, propext, and Quot.sound."
+    },
+    {
+      "from": "OWE-118",
+      "to": "DER-14602",
+      "kind": "supplies_terms",
+      "note": "Supplies path_amplitude_carrier (PhaseCarrier and AmpCarrier laws) for walk-phase sums."
+    },
+    {
+      "from": "DER-347",
+      "to": "DER-14602",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.QuadraticPathSum for iph and quadratic_middle_sum_general."
+    },
+    {
+      "from": "DER-14500",
+      "to": "DER-14602",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.GraphTallyCohomology for H1Class, zeroClass, and SpanningForestData chord coordinates."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-14602",
+      "kind": "extends_to",
+      "note": "Connects Milestone 5 cyclotomic quadratic phase sums to Stage 5 integer graph H1Class holonomy on time-sliced step graphs."
+    },
+    {
+      "from": "DER-14602",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Identifies relative path-sum interference with degree-1 step-graph H1Class holonomy and reproduces quadratic middle sums toward IMG-03."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14603",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core Bool, Fin, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-14501",
+      "to": "DER-14603",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.CechContextCohomology for Z2CochainSystem, H1Z2, and Mermin-Peres, GHZ, and Specker benchmarks."
+    },
+    {
+      "from": "DER-14502",
+      "to": "DER-14603",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.LocalGlobalObstructionSchema to equate fixed points of ClassicalRetraction with contextualityInstance.GlobalExists."
     }
   ],
   "terms_catalog": {
@@ -175297,7 +175732,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 851,
+      "count": 855,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -175310,9 +175745,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 851 derived results (checked by 17128 constructive Lean 4.33.0 theorems across 648 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 855 derived results (checked by 17202 constructive Lean 4.33.0 theorems across 652 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2596 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3531-node derivation DAG is explicitly typed as DERIVED (851), OWED (2670), or IMAGINED (10), all 17128 theorems across 648 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3535-node derivation DAG is explicitly typed as DERIVED (855), OWED (2670), or IMAGINED (10), all 17202 theorems across 652 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
