@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/BoxReggeAction.lean",
-  "source_sha256": "009a12a99db431cec6308cd5d983077c259dcdc9003a9c505d462a2c003dd800",
+  "source_sha256": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

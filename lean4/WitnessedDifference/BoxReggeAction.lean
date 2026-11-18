@@ -296,8 +296,10 @@ def tess : List Hinge := allEdges.map hingeOf
 
 theorem tess_edges_and_facets : allEdges.length = 32 ∧ allFacets.length = 8 := by decide
 
-/-- Two parallel edges in a common facet carry the same zone, so the box condition is met by
-zones-by-axis. -/
+/-- Zones are taken by axis, so two parallel edges carry the same zone; in particular two
+parallel edges of a common facet do, which is the box condition. This holds by construction
+(the facet hypotheses are not used). That the axis classes are the finest classes the box
+condition forces is checked in Rust, which computes the zones from the cells and finds four. -/
 theorem tess_zones_respect_boxes :
     ∀ e ∈ allEdges, ∀ e' ∈ allEdges, ∀ f ∈ allFacets,
       inFacet e f = true → inFacet e' f = true → e.axis = e'.axis →
