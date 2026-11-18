@@ -5952,6 +5952,19 @@
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_sign_cancellation_verification.json"
     },
     {
+      "module": "Computation.CertificateVerifier",
+      "namespace": "OmegaCodex.Computation.CertificateVerifier.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.CheckSearchCost",
+        "Computation.PolyTimeClasses"
+      ],
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_certificate_verifier_verification.json"
+    },
+    {
       "module": "SnfRetirement.BqnfSlice",
       "namespace": "SnfRetirement.BqnfSlice.",
       "allowed_axioms": [

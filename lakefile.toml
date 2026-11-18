@@ -803,7 +803,9 @@ roots = [
   # Milestone 9 slice 1 (DER-12900): checking against blind search, counted costs; core only.
   "Computation.CheckSearchCost",
   # Milestone 9 slice 2 (DER-12901): sign cancellation by a sign-reversing involution; core only.
-  "Computation.SignCancellation"
+  "Computation.SignCancellation",
+  # Milestone 9 slice 3 (DER-12902): counted NP verifier reusing CheckSearchCost; core only.
+  "Computation.CertificateVerifier"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.

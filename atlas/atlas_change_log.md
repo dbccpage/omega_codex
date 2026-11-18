@@ -1,5 +1,11 @@
 # Atlas change log
 
+## A counted certificate check as an NP verifier (Milestone 9)
+
+[DER-12902](atlas_claim_ledger.md#der-12902), with [OWE-10900](atlas_claim_ledger.md#owe-10900). [Derivation](../dag/derivations/07_computation/der_12902_counted_np_verifier.md).
+
+Registered `lean4/Computation/CertificateVerifier.lean` (45 theorems, core only, dependencies within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/certificate_verifier.rs`. On one declared cost model the counted checker of DER-12900 is a polynomial verifier, and a language whose accepted instances have a witness inside that cubic budget is in NP of the model, by the definition in DER-191. The composition token `[true]` is accepted and is not a certificate encoding. The swap fixture checks at cost 29. A polynomial bound on certificate length for every reachable target is OWE-10900 and stays open, so unbounded reach is not placed in NP of this model. P versus NP (OWE-51), Cook-Levin (OWE-52), agreement with the standard classes (OWE-62) and a Turing-machine model (OWE-54) are not answered. Nothing was deleted.
+
 ## Gaussian-integer pair readouts, inner bookkeeping, and non-complex operational inner splitting (Milestone 3.6)
 
 [DER-12306](atlas_claim_ledger.md#der-12306), [DER-12307](atlas_claim_ledger.md#der-12307), and [DER-12308](atlas_claim_ledger.md#der-12308), with [OWE-10310](atlas_claim_ledger.md#owe-10310); bears on [OWE-10300](atlas_claim_ledger.md#owe-10300) and [IMG-03](atlas_claim_ledger.md#img-03). Derivations: [der_12306_gaussian_readout.md](../dag/derivations/12_l1_to_l2/der_12306_gaussian_readout.md), [der_12307_inner_bookkeeping.md](../dag/derivations/12_l1_to_l2/der_12307_inner_bookkeeping.md), and [der_12308_operational_inner_splitting.md](../dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md).

@@ -1,0 +1,43 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_certificate_verifier_mutations.rs",
+  "nodes": [
+    "DER-12902"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_certificate_verifier_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "9917fafc713267fe7c96decae66dd9ffe33c3b7f",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T07:33:14+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_certificate_verifier_mutations.rs": "a6991d082a4c1b52547281fad704add8609cff6fa23a344d8af3969ceeac72e4",
+    "dag/derivations/07_computation/lean_receipts/computation_certificate_verifier_verification.json": "336cf3a147ea1f8c97c93183c02ba4b2bfb10b1ebd55aa99227054dc65b7ef43",
+    "lean4/Computation/CertificateVerifier.lean": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2",
+    "lean4/Computation/CheckSearchCost.lean": "0bc9be25d3496d6e5984692ab1a006ec83ddcfe5c363aa2552df468e2cb4aedc",
+    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
+    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

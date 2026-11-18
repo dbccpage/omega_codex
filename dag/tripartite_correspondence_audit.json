@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3491 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 648 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2830 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3493 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 649 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2831 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 648 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 347 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2613 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 649 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 348 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2614 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3491,
-    "perfected_count": 648,
+    "total_nodes": 3493,
+    "perfected_count": 649,
     "conditionally_perfected_count": 13,
-    "non_perfected_count": 2830,
+    "non_perfected_count": 2831,
     "bucket_counts": {
-      "DERIVED": 812,
-      "OWED": 2669,
+      "DERIVED": 813,
+      "OWED": 2670,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 801,
+      "lean_verified": 802,
       "lean_partial": 3,
-      "lean_missing": 2687,
-      "checks_present": 840,
-      "checks_missing": 2651,
-      "gated_nodes": 279,
-      "gated_execution_verified": 97,
+      "lean_missing": 2688,
+      "checks_present": 841,
+      "checks_missing": 2652,
+      "gated_nodes": 280,
+      "gated_execution_verified": 98,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 347,
-      "prose_documented": 3491,
+      "rust_mechanized": 348,
+      "prose_documented": 3493,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 825
+      "nodes_with_ungated_checks": 826
     },
-    "lean_formalized_total_theorems": 16049,
-    "lean_formalized_total_modules": 613,
-    "unique_rust_checks": 594,
-    "nodes_with_rust_checks_count": 840,
+    "lean_formalized_total_theorems": 16094,
+    "lean_formalized_total_modules": 614,
+    "unique_rust_checks": 596,
+    "nodes_with_rust_checks_count": 841,
     "rust_verified": true,
-    "rust_files_present": 1275,
-    "rust_mechanized_nodes_count": 347
+    "rust_files_present": 1278,
+    "rust_mechanized_nodes_count": 348
   },
   "perfected_nodes": [
     "DER-52",
@@ -700,7 +700,8 @@
     "DER-13004",
     "DER-12306",
     "DER-12307",
-    "DER-12308"
+    "DER-12308",
+    "DER-12902"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3547,7 +3548,8 @@
     "OWE-11003",
     "OWE-8036",
     "OWE-11004",
-    "OWE-10310"
+    "OWE-10310",
+    "OWE-10900"
   ],
   "nodes": [
     {
@@ -267238,6 +267240,208 @@
         ],
         "defines_terms": [
           "inner_slot_independence_terms"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12902",
+      "code": "M9-COUNTED-NP-VERIFIER",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "A Counted Certificate Check Is a Polynomial Verifier, and Languages Cut by Its Cubic Witness Bound Are NP on This Cost Model",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.CertificateVerifier",
+          "source_file": "lean4/Computation/CertificateVerifier.lean",
+          "receipt_file": "dag/derivations/07_computation/lean_receipts/computation_certificate_verifier_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 45,
+          "theorems": [
+            "decNat_enc",
+            "encNat_length",
+            "decNat_len",
+            "decMarks_enc",
+            "decMarks_spec",
+            "decList_enc",
+            "decList_spec",
+            "decBodies_enc",
+            "decBodies_spec",
+            "decRules_enc",
+            "decRules_spec",
+            "decPairs_enc",
+            "decPairs_spec",
+            "decCert_enc",
+            "decCert_spec",
+            "decInput_enc",
+            "decInput_bounds",
+            "eqC_cost_pos",
+            "getC_cost_pos",
+            "applyMoveC_cost_pos",
+            "runC_none_pos",
+            "checkC_cost_pos",
+            "encPiece_pos",
+            "encInput_min",
+            "token_not_encoded",
+            "verify_encoded",
+            "verify_cost_pos",
+            "cube_mul",
+            "one_le_cubic",
+            "verify_cost_le",
+            "verify_nil",
+            "verify_token",
+            "certOut_idem",
+            "certOut_length",
+            "checker_poly",
+            "decides_accepts",
+            "accepts_inP",
+            "verifier_budget_poly",
+            "short_witness_np",
+            "verify_iff_check",
+            "verify_sound",
+            "swap3_verifier_cost",
+            "swap_wrong_refused",
+            "swap3_has_short_witness",
+            "token_is_not_a_certificate"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g08/tests/test_certificate_verifier.rs",
+            "code/rust/checks/checks_g09/tests/test_certificate_verifier_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_certificate_verifier_mutations.rs",
+              "commit": "9917fafc713267fe7c96decae66dd9ffe33c3b7f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_certificate_verifier_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g08/tests/test_certificate_verifier.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/certificate_verifier.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/07_computation/der_12902_counted_np_verifier.md"
+          ],
+          "research_map_refs": [
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10900",
+      "code": "SHORT-CERTIFICATE-LENGTH-FOR-REACH",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "A polynomial bound on certificate bit length for every reachable target",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10900). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/07_computation/der_12902_counted_np_verifier.md"
+          ],
+          "research_map_refs": [
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "short_certificate_length_for_reach"
+        ],
+        "defines_terms": [
+          "short_certificate_length_for_reach"
         ],
         "open_bridge_dependencies": []
       }
