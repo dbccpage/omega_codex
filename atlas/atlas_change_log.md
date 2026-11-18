@@ -5,6 +5,17 @@
 [DER-12400](atlas_claim_ledger.md#der-12400), beside [DER-263](atlas_claim_ledger.md#der-263) and feeding [IMG-04](atlas_claim_ledger.md#img-04). [Derivation](../dag/derivations/10_quantum_intake/born_observer/der_12400_diagonal_retraction.md).
 
 Registered `lean4/BornObserver/DiagonalRetraction.lean` (27 theorems, core only, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/diagonal_retraction.rs`. Reading the diagonal after building a diagonal matrix gives the population back; the diagonal map is idempotent, additive, commutes with diagonal multiplication on both sides, is unchanged by diagonal unit phases and keeps positivity; the DER-263 phase sum equals its count |G|^n times the diagonal part, and determines it only for a nonempty phase list. Two fixtures mark the limits: the population report has no left inverse, and Hadamard conjugation descends to no map on populations. No Born reading is made; that is slice 4.2.
+## Entropy versus min cut on one HaPPY patch (Milestone 8)
+
+[DER-12801](atlas_claim_ledger.md#der-12801). [Derivation](../dag/derivations/12_black_holes/der_12801_happy_mincut.md).
+
+Moved TFQM's `FrontierHappyMincut.lean` unchanged to `lean4/BlackHoles/HappyMincut.lean` (2 theorems by `decide`, propext only). On one 20-qubit patch, 340 of 380 boundary intervals have entropy equal to min cut and 40 have entropy one below; none is above. The Rust check rebuilds the patch from Pauli words and finds each min cut by search, reproducing both counts. The entropy formula for stabilizer states is a term taken from the literature; the RT formula stays imported.
+
+## Finite horizon: report loss under a reversible step (Milestone 8)
+
+[DER-12800](atlas_claim_ledger.md#der-12800), with [OWE-10800](atlas_claim_ledger.md#owe-10800). [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md).
+
+Registered `lean4/BlackHoles/ReportFibre.lean` (18 theorems, core only, axioms within propext and Quot.sound) and `code/rust/src/spine/information/report_fibre.rs`. A horizon here is only a report with no read-back. Lean checks that a reversible step neither creates nor removes report loss, that keeping total mass does not give injectivity (`[[1,1],[0,0]]`), and that an injective integer map with `K K = 2 I` has no integer inverse. Rust checks every bijection of up to 5 states against every report into up to 3 values, and every small count matrix. Fibre sizes for every finite carrier stay owed. Finite only; nothing is claimed about astrophysical black holes.
 
 ## Maps test, first run (Milestone 2)
 

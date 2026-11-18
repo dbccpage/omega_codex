@@ -56,6 +56,8 @@ defaultTargets = [
   "BookedPhase",
   "CheapPhases",
   "UnnamedStructureC2",
+  # Milestone 8 (finite black holes); core only, no Mathlib.
+  "BlackHoles",
   # Milestone 4 (Born weights and the observer); core only, no Mathlib.
   "BornObserver"
 ]
@@ -175,6 +177,8 @@ roots = [
   "WitnessedDifference.TallyLadder",
   "WitnessedDifference.ShiftSumPhiOne",
   "WitnessedDifference.CornerHolonomy",
+  "WitnessedDifference.BoxReggeAction",
+  "WitnessedDifference.AreaSpectrumLadder",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
   "WitnessedDifference.ReconstructionCertificate",
@@ -889,6 +893,11 @@ roots = [
 name = "SnfRetirement"
 srcDir = "lean4"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
+
+[[lean_lib]]
+name = "BlackHoles"
+srcDir = "lean4"
+roots = ["BlackHoles.ReportFibre", "BlackHoles.HappyMincut"]
 
 [[lean_lib]]
 name = "BornObserver"

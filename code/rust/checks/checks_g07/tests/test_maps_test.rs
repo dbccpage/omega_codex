@@ -63,7 +63,7 @@ fn descent_outcomes_match_an_independent_scan_and_the_general_theorem() {
         let ClaimKind::Descent { map } = c.kind else { continue };
         let f = &p.maps[map];
         let (n, m) = (p.pres[f.from].size, p.pres[f.to].size);
-        let d = c.id.rsplit("d=").next().unwrap().parse::<usize>().unwrap();
+        let d = c.params["d"] as usize;
         let scan = descends_by_pairs(n, m, d);
         assert_eq!(scan, m % d == 0 || n <= m, "general theorem at n={n} m={m} d={d}");
         match &r.outcome {
@@ -91,7 +91,7 @@ fn existence_matches_offset_enumeration() {
     for n in 1..=EXISTS_MAX {
         for m in 1..=n {
             for d in 1..=n {
-                let (src, tgt) = (cyc(n, d as u64), cyc(m, d as u64));
+                let (src, tgt) = (cyc(n, d as u64).unwrap(), cyc(m, d as u64).unwrap());
                 let by_offsets = (0..m).any(|c| {
                     let f: Vec<usize> = (0..n).map(|x| (x + c) % m).collect();
                     (0..n).all(|x| f[(x + 1) % n] == (f[x] + 1) % m && f[x] % d == x % d)
@@ -104,6 +104,7 @@ fn existence_matches_offset_enumeration() {
                     claims: vec![
                         Claim {
                             id: "e".into(),
+                            params: Default::default(),
                             kind: ClaimKind::ExistsCompression { from: 0, to: 1 },
                             expect: Expect::NoPrediction,
                             lean_module: ZMOD_MODULE.into(),
@@ -111,6 +112,7 @@ fn existence_matches_offset_enumeration() {
                         },
                         Claim {
                             id: "control".into(),
+                            params: Default::default(),
                             kind: ClaimKind::ExistsCompression { from: 0, to: 0 },
                             expect: Expect::Refuted,
                             lean_module: ZMOD_MODULE.into(),
@@ -226,21 +228,20 @@ fn histogram_outcomes_match_direct_evaluation() {
     let flat = |c: &[u64]| c.iter().all(|&x| x == c[0]);
     let nf = |c: &[u64]| -> Vec<i64> { c.iter().map(|&x| x as i64 - *c.last().unwrap() as i64).collect() };
     for (c, rep) in p.claims.iter().zip(r.iter()) {
-        let field = |key: &str| c.id.split(&format!("{key}=")).nth(1).and_then(|s| s.split(' ').next()).unwrap().to_string();
-        let ph: usize = field("p").parse().unwrap();
-        let hs = histograms(ph, [(3, 4), (5, 3), (7, 2)].iter().find(|t| t.0 == ph).unwrap().1);
+        let ph = c.params["p"] as usize;
+        let hs = histograms(ph, c.params["k"]);
         let holds = matches!(rep.outcome, Outcome::Holds { .. });
         if c.id.starts_with("flat along nf") {
             let ok = hs.iter().all(|a| hs.iter().all(|b| nf(a) != nf(b) || flat(a) == flat(b)));
             assert!(ok && holds, "{}", c.id);
         } else if c.id.starts_with("ev along nf") {
-            let (l, z): (u64, u64) = (field("l").parse().unwrap(), field("z").parse().unwrap());
+            let (l, z) = (c.params["l"], c.params["z"]);
             let ok = hs.iter().all(|a| hs.iter().all(|b| nf(a) != nf(b) || ev_mod(a, z, l) == ev_mod(b, z, l)));
             assert_eq!(ok, holds, "{}", c.id);
-            assert_eq!(ok, phi_mod(ph, z, l) == 0, "ev_factors_iff_root at {}", c.id);
+            assert_eq!(ok, phi_mod(ph, z, l) == Some(0), "ev_factors_iff_root at {}", c.id);
         } else {
-            let (l, z): (u64, u64) = (field("l").parse().unwrap(), field("z").parse().unwrap());
-            assert_eq!(phi_mod(ph, z, l), 0);
+            let (l, z) = (c.params["l"], c.params["z"]);
+            assert_eq!(phi_mod(ph, z, l), Some(0));
             let ok = hs.iter().all(|a| hs.iter().all(|b| ev_mod(a, z, l) != ev_mod(b, z, l) || flat(a) == flat(b)));
             assert_eq!(ok, holds, "{}", c.id);
             if let Outcome::Refuted(Witness::DescentPair { x, y, .. }) = rep.outcome {
@@ -251,8 +252,8 @@ fn histogram_outcomes_match_direct_evaluation() {
         assert_eq!(c.lean_module, HIST_MODULE);
     }
     // PR #293's pair itself: (0,0,0,2,3) and 0 at z = 3 in F_11.
-    assert_eq!(ev_mod(&[0, 0, 0, 2, 3], 3, 11), 0);
-    assert_eq!(phi_mod(5, 3, 11), 0);
+    assert_eq!(ev_mod(&[0, 0, 0, 2, 3], 3, 11), Some(0));
+    assert_eq!(phi_mod(5, 3, 11), Some(0));
 }
 
 #[test]
@@ -265,5 +266,33 @@ fn histogram_lean_bindings_name_declarations() {
     assert_eq!(names, ["ev_factors_iff_root", "flat_descends_nf", "flat_not_descends_f11", "reduction_loses_the_fibre"]);
     for name in names {
         assert!(lean.contains(&format!("theorem {name} ")), "{name} not declared");
+    }
+}
+
+#[test]
+fn helpers_refuse_a_zero_modulus() {
+    use omega_codex_kernels::presentation::maps_test::reduction;
+    assert_eq!(cyc(0, 3), None);
+    assert_eq!(cyc(4, 0), None);
+    assert_eq!(reduction(4, 0), None);
+    assert_eq!(reduction(4, 2), Some(vec![0, 1, 0, 1]));
+    assert_eq!(phi_mod(5, 3, 0), None);
+    assert_eq!(ev_mod(&[1, 2], 3, 0), None);
+    assert_eq!(phi_mod(5, 3, 1u64 << 33), None);
+    // z larger than l is reduced first: 14 = 3 mod 11
+    assert_eq!(phi_mod(5, 14, 11), Some(0));
+}
+
+#[test]
+fn every_claim_carries_its_parameters() {
+    for c in &zmod_packet(N_MAX, EXISTS_MAX, BUDGET, true).claims {
+        let (n, m, d) = (c.params["n"], c.params["m"], c.params["d"]);
+        assert!(c.id.ends_with(&format!("n={n} m={m} d={d}")), "{}", c.id);
+    }
+    for c in &histogram_packet(HIST_L_MAX, BUDGET).claims {
+        assert!(c.id.contains(&format!("p={}", c.params["p"])), "{}", c.id);
+        if let Some(l) = c.params.get("l") {
+            assert!(c.id.contains(&format!("l={l} z={}", c.params["z"])), "{}", c.id);
+        }
     }
 }

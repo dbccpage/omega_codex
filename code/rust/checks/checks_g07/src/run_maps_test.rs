@@ -114,7 +114,7 @@ pub fn receipt_for(packet: &Packet) -> Result<Value, String> {
             if let (ClaimKind::Descent { map }, Outcome::Holds { .. }) = (&c.kind, &r.outcome) {
                 let f = &packet.maps[*map];
                 let (n, m) = (packet.pres[f.from].size, packet.pres[f.to].size);
-                let d = c.id.rsplit("d=").next().and_then(|s| s.parse::<usize>().ok()).unwrap_or(0);
+                let d = c.params.get("d").copied().unwrap_or(0) as usize;
                 if d != 0 && m % d != 0 {
                     off_terms_descends_without_dvd.push(json!(format!("n={n} m={m} d={d}")));
                 }
@@ -182,7 +182,12 @@ pub fn hist_receipt() -> Value {
     let mut total_lookups: u64 = 0;
     for (c, r) in packet.claims.iter().zip(reports.iter()) {
         total_lookups = total_lookups.saturating_add(r.lookups);
-        let head = c.id.split(" p=").next().unwrap_or("");
+        // The claim's family, from the theorem it is bound to (not from its name).
+        let head = match c.lean_theorem.as_str() {
+            "flat_descends_nf" => "flat along nf",
+            "ev_factors_iff_root" => "ev along nf",
+            _ => "flat along ev",
+        };
         let key = format!("{head} / expect {} / outcome {}", expect_name(c.expect), outcome_name(&r.outcome));
         *counts.entry(key).or_insert(0) += 1;
         if r.agrees == Some(false) {
@@ -194,8 +199,8 @@ pub fn hist_receipt() -> Value {
                     // name the witness by its histograms, not by carrier indices
                     if let Outcome::Refuted(Witness::DescentPair { x, y, .. }) = &r.outcome {
                         let f = &packet.maps[match c.kind { ClaimKind::Descent { map } => map, _ => unreachable!() }];
-                        let p = c.id.split("p=").nth(1).and_then(|s| s.split(' ').next()).and_then(|s| s.parse::<usize>().ok()).unwrap_or(0);
-                        let k = c.id.split("k=").nth(1).and_then(|s| s.split(' ').next()).and_then(|s| s.parse::<u64>().ok()).unwrap_or(0);
+                        let p = c.params["p"] as usize;
+                        let k = c.params["k"];
                         let hs = omega_codex_kernels::presentation::maps_test::histograms(p, k);
                         flat_refuted.push(json!(format!("{}: {:?} and {:?} share report {}", c.id, hs[*x], hs[*y], f.table[*x])));
                     }
