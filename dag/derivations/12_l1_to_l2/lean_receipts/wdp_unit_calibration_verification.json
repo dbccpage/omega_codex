@@ -1,0 +1,68 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/UnitCalibration.lean",
+  "source_sha256": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33",
+  "direct_imports": {
+    "lean4/WitnessedDifference/InnerSeparability.lean": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/InnerSeparability.lean": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0",
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "homogeneous_cannot_fix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_homogeneous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mix_homogeneous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unit_reading": [
+      "propext"
+    ],
+    "coprime_count_iff": [
+      "propext"
+    ],
+    "L_unit": [],
+    "atom_agreement_iff": [
+      "propext"
+    ],
+    "absI_mul_self": [],
+    "square_minus_mark": [
+      "propext",
+      "Quot.sound"
+    ],
+    "square_eq_mark_on_unit_box": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exchange_iff": [
+      "propext"
+    ],
+    "calibration_unique": [
+      "propext"
+    ],
+    "normalization_sum": [
+      "propext"
+    ],
+    "ratio_free": [
+      "propext"
+    ],
+    "ratio_to_marks_reads_w": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
