@@ -340,6 +340,8 @@ The partner law gives symmetry for U0. The original directed route lists the ext
 
 DER-401 compares three ways of trying to obtain the required supply. The registration adds the apartness-first and higher-universe comparisons, with tightness and the declared catalogue where used [DER-805, DER-806]. The carrier comparisons treat half-exchange and diagonal coherence [DER-807, DER-808]. The supplied covers give the local difference and contextual gluing results [DER-809, DER-810]. The reflection branch uses supplied host presentations and the actual verdict image of the Reach checker [DER-811, DER-812]. The [registration record](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md) states each comparison’s scope.
 
+DER-401's third comparison class is enlarged to one grammar that composes: carriers built from a sort with at most one point by Unit, Empty, the proofs of one proposition, product, arrow, subtype, quotient, Σ with a formed index, Π with formed fibres, single-constructor well-founded trees and onto images have at most one point, by one induction [DER-12100]. Bool, Prop, sums and Option stay outside as consequences, and dropping any one side condition gives two points. The proofs of a proposition are formed while Prop itself is not, so Prop used inside one proposition adds no two-ness. A host-wide statement stays open [OWE-201]. [Derivation](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md).
+
 <a id="chapter-2"></a>
 
 ## 2. Distinction
@@ -1362,6 +1364,8 @@ A sum of deficits times hinge sizes can be varied once its terms are declared. O
 
 Two loop-gravity targets are kept as finite fixtures, not as a theory of gravity. On every weight of a spin ladder, with the squared raising coefficients supplied, the Casimir is one number, four times $j(j+1)$; its levels $n(n+2)$ are $0, 3, 8, 15, \dots$ and none past zero is a perfect square [DER-12701, OWE-10702]. SU(2) 6j symbols computed by the supplied Racah formula, kept exactly as a rational times a square root, meet their closed form, all 24 tetrahedral symmetries and orthogonality [DER-12702, OWE-10703]. Units, matter and any limit are owed, one line each, in the [gravity register](../dag/derivations/03_finite_obstruction/gravity/README.md) [OWE-10704, OWE-10705, OWE-10706].
 
+A step cost that is not a translation-invariant quadratic may still be only a coordinate change. Read the cost through its plaquettes, the mixed second differences over two sources and two targets; a bilinear cost $k\,\varphi(x)\psi(u)$ then carries a transport $T=\psi\circ\varphi^{-1}$, and its class in $\mathrm{Aff}(p)\backslash\mathrm{Sym}(p)/\mathrm{Aff}(p)$ cannot be moved by one site relabelling on both ends, onsite terms or a constant. Its trivial class is the coordinate changes; there are 1, 2 and 7 classes at $p=3,5,7$. At $p=5$ all 144 dephased mass keepers carry a transport, and every self-composer lies in the trivial class: the place-dependent costs self-composition allows there are coordinate changes [DER-12703, OWE-10707]. A loop over several steps is owed before any class is compared with a curvature [OWE-10708].
+
 For every finite 2-complex given by integer tables, with the declared unweighted inner product, $d_0$ and $d_1$ are adjoint to their transposes; $d_0 p$, a harmonic $h$ and $d_1^{\mathsf T} q$ are pairwise orthogonal; a split has square norm equal to the sum of its parts; and two splits of one load agree [DER-199]. On the filled triangle scaled by 3, $d_0 d_0^{\mathsf T} + d_1^{\mathsf T} d_1 = 3\,\mathrm{id}$ on $C^1$, so nothing harmonic survives; on a two-hole complex a rank certificate gives $b_1 = 2$ [DER-199]. Existence of a split is checked on fixtures only. This is a formal distinction on rational data with denominators cleared.
 
 ### One and two degrees up
@@ -1783,6 +1787,7 @@ The integration adds the following 19 nodes, without converting their open oblig
 
 - [DER-400] (DERIVED): Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool.
 - [DER-401] (DERIVED): Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers.
+- [DER-12100] (DERIVED): Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point.
 - [DER-402] (DERIVED): Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table.
 - [DER-403] (DERIVED): Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality.
 - [OWE-200] (OWED): Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice.
@@ -2355,6 +2360,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-600 · One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced](atlas_claim_ledger.md#der-600) | DERIVED | Presentation | Yes |
 | [DER-400 · Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool](atlas_claim_ledger.md#der-400) | DERIVED | Distinction | Yes |
 | [DER-401 · Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers](atlas_claim_ledger.md#der-401) | DERIVED | Floor | Yes |
+| [DER-12100 · Former closure: one grammar of carriers built from a sort with at most one point has at most one point](atlas_claim_ledger.md#der-12100) | DERIVED | Floor | Yes |
 | [DER-402 · Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table](atlas_claim_ledger.md#der-402) | DERIVED | Floor | Yes |
 | [DER-403 · Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality](atlas_claim_ledger.md#der-403) | DERIVED | Distinction | Yes |
 | [OWE-200 · Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice](atlas_claim_ledger.md#owe-200) | OWED | Distinction | Yes |
@@ -2519,6 +2525,9 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [OWE-10704 · Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex](atlas_claim_ledger.md#owe-10704) | OWED | Obstruction geometry | Yes |
 | [OWE-10705 · Coupling to matter: no stress-energy source enters any finite gravity node](atlas_claim_ledger.md#owe-10705) | OWED | Obstruction geometry | Yes |
 | [OWE-10706 · Any limit: refinement of box or simplicial complexes toward a smooth geometry](atlas_claim_ledger.md#owe-10706) | OWED | Obstruction geometry | Yes |
+| [DER-12703 · A ruler that varies, or only a coordinate change: the transport class of a step cost, read from its plaquettes, separates the two; every p = 5 self-composer is only a coordinate change](atlas_claim_ledger.md#der-12703) | DERIVED | Obstruction geometry | Yes |
+| [OWE-10707 · Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same](atlas_claim_ledger.md#owe-10707) | OWED | Obstruction geometry | Yes |
+| [OWE-10708 · Loop readout over several steps: transport composed round a closed path of steps](atlas_claim_ledger.md#owe-10708) | OWED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

@@ -617,6 +617,7 @@
     "DER-600": "R5",
     "DER-400": "R2",
     "DER-401": "R1",
+    "DER-12100": "R1",
     "DER-402": "R1",
     "DER-403": "R2",
     "OWE-200": "R2",
@@ -827,6 +828,7 @@
     "DER-11030": "B-GEO",
     "OWE-9030": "B-GEO",
     "DER-11040": "B-GEO",
+    "DER-12400": "B-PHYS",
     "OWE-3000": "B-INTAKE",
     "OWE-3001": "B-INTAKE",
     "OWE-3002": "B-INTAKE",
@@ -3341,6 +3343,9 @@
     "OWE-10703": "B-GEO",
     "OWE-10704": "B-GEO",
     "OWE-10705": "B-GEO",
-    "OWE-10706": "B-GEO"
+    "OWE-10706": "B-GEO",
+    "DER-12703": "B-GEO",
+    "OWE-10707": "B-GEO",
+    "OWE-10708": "B-GEO"
   }
 }

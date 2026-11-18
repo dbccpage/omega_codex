@@ -8369,6 +8369,22 @@ In lean4/WitnessedDifference/TwonessSupply.lean (formal distinction only; every 
 - Rust modules: [code/rust/src/spine/supply.rs](../code/rust/src/spine/supply.rs)
 - Document references: [dag/derivations/08_spine/codex_spine.md](../dag/derivations/08_spine/codex_spine.md), [dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md](../dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md)
 
+<a id="der-12100"></a>
+
+## DER-12100 · Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+In lean4/WitnessedDifference/FormerClosure.lean (formal distinction only; the statement is relative to one declared comparison class): the inductive predicate Formed X on carriers has the formers atom, unit, empty, proof P (PLift P), prod, arrow with arbitrary domain, subtype and quot of a formed carrier, sigma with a formed index and formed fibres, pi with arbitrary domain and formed fibres, wtype (well-founded trees W A B with a formed shape sort and arbitrary arities) and onto (target of an onto map from a formed carrier). Over a supplied sort with at most one point every formed carrier has at most one point (formed_atMostOne, by one induction; atMostOne_w for the W case), so no irreflexive relation on it relates anything (formed_no_floor). DER-401's Code is part of the grammar (code_formed) and its interp_atMostOne is recovered (interp_atMostOne_again). As consequences of closure, Bool, Prop, Unit+Unit and Option Unit are not formed (bool_not_formed, prop_not_formed, sum_not_formed, option_not_formed); the proofs of every proposition are formed while Prop is not (prop_roles_apart). Dropping a side condition gives two points: Sigma over Bool with Unit fibres, Unit -> Bool, W Bool (fun _ => Empty) (sigma_index_needed, pi_fibres_needed, wtype_shape_needed); over Bool the atom already has two (atom_needs_hypothesis). A composite carrier (Sigma over a quotient of X -> X, fibres proofs times a W type over a subtype) is covered in one statement (composite_atMostOne). Not claimed: OWE-201 (host-wide statement), minimality of the side conditions beyond the three fixtures, or any parametricity argument; sum, Prop as a carrier and inductives with two or more constructors remain boundaries.
+
+- Terms: `S0_lean_core_host`
+- Derivation: [dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md)
+- Lean: [lean4/WitnessedDifference/FormerClosure.lean](../lean4/WitnessedDifference/FormerClosure.lean) · `WitnessedDifference.FormerClosure`
+- Lean declarations: `atMostOne_plift`, `atMostOne_w`, `formed_atMostOne`, `formed_no_floor`, `formed_not_two`, `code_formed`, `interp_atMostOne_again`, `bool_not_formed`, `prop_not_formed`, `sum_not_formed`, `option_not_formed`, `proof_formed`, `prop_roles_apart`, `sigma_index_needed`, `pi_fibres_needed`, `w_shape_reflected`, `wtype_shape_needed`, `fixtures_formed_when_conditions_hold`, `composite_atMostOne`, `atom_needs_hypothesis`
+- Verification receipt: [dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json)
+- Rust checks: [code/rust/checks/checks_g09/tests/test_former_closure.rs](../code/rust/checks/checks_g09/tests/test_former_closure.rs), [code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs](../code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs)
+- Document references: [dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md), [dag/derivations/08_spine/milestones/top_ten_milestones.md](../dag/derivations/08_spine/milestones/top_ten_milestones.md)
+
 <a id="der-402"></a>
 
 ## DER-402 · Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table
@@ -11326,6 +11342,40 @@ OWED: DER-12700 varies a vacuum action; no node adds a matter term to it, so not
 OWED: every gravity node is finite and fixed in size. No refinement sequence, convergence statement or limit toward a smooth metric is stated. Owed: a declared refinement of a box complex with a stated quantity whose change under refinement is checked; the smooth tier itself needs the real-analysis host of OWE-46.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/README.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-12703"></a>
+
+## DER-12703 · A ruler that varies, or only a coordinate change: the transport class of a step cost, read from its plaquettes, separates the two; every p = 5 self-composer is only a coordinate change
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Obstruction geometry
+
+In lean4/WitnessedDifference/RulerTransport.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integer tables, read mod p for a kernel z^{c(x,u)}; a formal identity, not a theory of gravity). Terms (ruler_presentation_terms, OWE-10707): the permitted presentation changes of a step cost c(x, u) are one relabelling sigma of the sites applied to both ends of the step, onsite terms f(x) and h(u), and a constant; that these and only these leave the dynamics the same is the term. Loop readout: plaq c x y u v = c(x,u) - c(x,v) - c(y,u) + c(y,v), the mixed second difference over two sources and two targets. (1) The readout does not see onsite terms or a constant (plaq_onsite), and under a relabelling sigma on both ends it is carried along, plaq of the relabelled cost at (x,y,u,v) being the old readout at (sigma x, sigma y, sigma u, sigma v) (plaq_relabel). (2) For c = k phi(x) psi(u) the readout is k (phi x - phi y)(psi u - psi v) (plaq_bilinear): source and target coordinates phi and psi may differ, and T = psi o phi^-1 is the transport data. The translation-invariant quadratic a(u - x)^2 + b(u - x) + e has readout -2a (x - y)(u - v), bilinear with phi = psi and T = 1 (plaq_quadratic). (3) Every permutation of Z/3 is affine (z3_all_affine); the PR #293 site permutation (0, 2, 1, 3, 4) on Z/5 is not (z5_witness_not_affine). Rust (code/rust/checks/checks_g02/src/ruler_transport.rs) shows that the class of T in the double cosets Aff(p) \ Sym(p) / Aff(p) is recovered from the readout alone and is unchanged by every permitted change (random checks at p = 5 and 7), counts the classes exactly (p = 3: one class of 6; p = 5: 20 and 100; p = 7: 42, 294, 588, 588, 882, 882, 1764), puts every relabelled quadratic in the trivial class and the PR #293 witness x sigma(y) in the other p = 5 class, and shows that relabelling source and target separately would erase the class (so the invariant exists only because one sigma acts on both ends). At p = 5 all 144 dephased mass-keeping tables of PR #293 are bilinear, so their transport is defined: 24 lie in the trivial class and 120 in the other. The 480 self-composing representatives of PR #293's census (k u(x)u(y) + c u(y)^2 + d u(y)) all lie in the trivial class, and their dephased parts are exactly those 24: on that census, self-composition at p = 5 admits only transported relabellings and onsite terms, and the place-dependent costs it allows are coordinate changes, not a varying ruler. Seven statement mutations fail to compile. Not claimed: that a nontrivial class is a gravitational field, a curvature or a metric; any readout over several steps (OWE-10708); a classification for primes above 7; that PR #293's census of self-composers is re-derived here (it is used as stated).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md) · [Lean](../lean4/WitnessedDifference/RulerTransport.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/ruler_transport.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_ruler_transport.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_ruler_transport_mutations.rs) · [Rust check 4](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `ruler_presentation_terms` (from [OWE-10707](#owe-10707))
+
+<a id="owe-10707"></a>
+
+## OWE-10707 · Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: DER-12703 takes as terms that the permitted presentation changes of a step cost are one relabelling of the sites acting on both ends, onsite terms on each end, and a constant. Owed: say from what the step is (a map from a space to itself, not between two spaces) why one relabelling must act on both ends, and whether diagonal gauge and onsite factors that change the dynamics (PR #293 separates these) are rightly merged here at the level of the readout.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `ruler_presentation_terms`
+
+<a id="owe-10708"></a>
+
+## OWE-10708 · Loop readout over several steps: transport composed round a closed path of steps
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: the readout of DER-12703 is a single plaquette of one step cost. Owed: a loop readout over several steps, composing transports round a closed path, with its behaviour under the permitted changes of OWE-10707 checked; only then may a nontrivial class be compared with a holonomy such as the corner turn of DER-11301, and the comparison with curvature stays with IMG-08.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-9700"></a>
@@ -42675,3 +42725,15 @@ In lean4/BlackHoles/HappyMincut.lean (core only, no imports, axiom propext only;
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_black_holes/der_12801_happy_mincut.md) · [Lean](../lean4/BlackHoles/HappyMincut.lean) · [Lean receipt](../dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json) · [Rust module](../code/rust/src/spine/information/happy_mincut.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_happy_mincut.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-12400"></a>
+
+## DER-12400 · Diagonal retraction on Z[i] matrices: dephasing after inclusion is the identity, the diagonal map is a phase-invariant positive conditional expectation, and the phase sum is its count times the diagonal part
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BornObserver/DiagonalRetraction.lean (new core-only derivation for Milestone 4, slice 1, of dag/derivations/08_spine/milestones/top_ten_milestones.md; imports ShadowPhaseBlindDescent (DER-263) for Z[i], finite sums and the phase-sum identity; axioms within propext and Quot.sound; formal distinction on a stated carrier, no physical reading). Carrier: square matrices over the Gaussian integers Z[i] and population vectors over Z[i]; no division, every average is a sum with its count |G|^n kept beside it. dephase reads the diagonal, incl builds the diagonal matrix, cexp = incl after dephase. (1) Retraction: dephase (incl p) = p (dephase_incl); cexp keeps each diagonal entry (cexp_diag), fixes diagonal matrices (cexp_incl), is idempotent (cexp_idem), fixes exactly the diagonal matrices (cexp_eq_self_iff) and keeps Hermitian matrices Hermitian (cexp_hermitian; cexp_apply unfolds it). (2) Conditional-expectation laws: cexp is additive (cexp_add), commutes with diagonal multiplication on both sides, cexp (diag a rho diag b) = diag a (cexp rho) diag b (cexp_bimodule), and is unchanged by conjugation with any diagonal unitary of Z[i] (cexp_phase_invariant, from unit_conj_cancel). (3) Positivity: with quadRe rho v the real part of sum_jk conj(v_j) rho_jk v_k, the unit vectors read the diagonal (quadRe_unitVec), so a form nonnegative on all of Z[i]^n has nonnegative real diagonal parts (pos_diag_nonneg); quadRe (cexp rho) v = sum_j |v_j|^2 Re rho_jj (conj_mul_mul_re, quadRe_cexp), so cexp keeps that positivity (cexp_pos). (4) Normalization explicit: for a declared phase list G (unit entries summing to zero), the sum of D rho D* over the |G|^n diagonal unitaries is |G|^n times cexp rho entrywise (phase_sum_eq_scaled_cexp, from DER-263 phase_average_dephases); for a nonempty list the phase sums determine cexp rho (count_ne_zero, phase_sum_determines_cexp). The empty list also meets the PhaseList fields (emptyPhases); its phase sums are zero for every matrix (empty_phase_sum_zero), so two matrices with different cexp share them and the nonempty term cannot be dropped (empty_phase_list_loses_cexp). What is not given, each with a fixture: [[1,1],[1,1]] and I share the population (1,1) and differ (ones_id_same_population, ones_ne_id), so dephase has no left inverse on 2 x 2 matrices (dephase_no_left_inverse) and the amplitude-to-population report is not inverted; conjugation by the integer Hadamard [[1,1],[1,-1]] sends those two to populations (4,0) and (2,2) (adH_ones_population, adH_id_population), so it descends to no map on populations (hadamard_dynamics_not_descend) and arbitrary dynamics does not descend. Not carried: the Gaussian rationals and division by |G|^n, the Born reading of the diagonal (Milestone 4.2), measurement, and frame additivity (frame_additivity_terms stays with IMG-04). No minimum or bound is claimed. Rust mirrors the maps on i64 Gaussian integers and checks every 2 x 2 matrix with entries in {-1,0,1} + i{-1,0,1}, sampled matrices up to 4 x 4, every mu4 diagonal unitary up to n = 3, phase sums over mu4^n and mu2^n against |G|^n cexp, and positivity on Gram matrices A A*. Eight statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/born_observer/der_12400_diagonal_retraction.md) · [Lean](../lean4/BornObserver/DiagonalRetraction.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/born_observer/lean.json) · [Rust module](../code/rust/src/spine/information/diagonal_retraction.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_diagonal_retraction.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Stands beside: [DER-263](#der-263); feeds [IMG-04](#img-04)

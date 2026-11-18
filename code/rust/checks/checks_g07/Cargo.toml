@@ -403,3 +403,8 @@ path = "tests/test_report_fibre.rs"
 [[test]]
 name = "test_happy_mincut"
 path = "tests/test_happy_mincut.rs"
+
+[[test]]
+name = "test_diagonal_retraction"
+path = "tests/test_diagonal_retraction.rs"
+required-features = ["grp_c"]

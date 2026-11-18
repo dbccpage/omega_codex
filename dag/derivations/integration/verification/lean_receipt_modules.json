@@ -5081,6 +5081,18 @@
       "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json"
     },
     {
+      "module": "WitnessedDifference.FormerClosure",
+      "namespace": "WitnessedDifference.FormerClosure.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.TwonessSupply"
+      ],
+      "receipt": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json"
+    },
+    {
       "module": "WitnessedDifference.ShiftSumPhiOne",
       "namespace": "WitnessedDifference.ShiftSumPhiOne.",
       "allowed_axioms": [
@@ -5121,6 +5133,16 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json"
+    },
+    {
+      "module": "WitnessedDifference.RulerTransport",
+      "namespace": "WitnessedDifference.RulerTransport.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json"
     },
     {
       "module": "BookedPhase.Kernel",
@@ -6379,6 +6401,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json"
+    },
+    {
+      "module": "BornObserver.DiagonalRetraction",
+      "namespace": "BornObserver.DiagonalRetraction.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.ShadowPhaseBlindDescent"],
+      "receipt": "dag/derivations/10_quantum_intake/born_observer/lean.json"
     }
   ]
 }
