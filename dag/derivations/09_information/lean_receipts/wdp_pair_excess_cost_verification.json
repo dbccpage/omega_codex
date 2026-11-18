@@ -11,13 +11,17 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 94,
+  "theorems_checked": 96,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "Rel.other_other": [],
     "Rel.other_ne": [],
+    "Atom.partner_partner": [
+      "propext"
+    ],
     "Atom.partner_ne": [],
     "Atom.partner_inj": [
       "propext"

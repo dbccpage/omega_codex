@@ -12,13 +12,18 @@
     "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 2,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 4,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "color_ne_spare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coloring_of_filling": [],
     "graph_coloring_iff_incidence_budget": [
       "propext",
       "Quot.sound"

@@ -6,12 +6,22 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 62,
+  "theorems_checked": 76,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "ite_eq_left": [],
+    "ite_eq_right": [],
+    "dite_eq_left": [],
+    "mem_split_out": [
+      "propext"
+    ],
+    "nodup_length_le_local": [
+      "propext",
+      "Quot.sound"
+    ],
     "constant_window_agrees": [],
     "full_windows_iff_periodic": [
       "propext",
@@ -62,10 +72,18 @@
       "propext",
       "Quot.sound"
     ],
+    "path_agrees_or_breaks": [],
+    "exists_differs_of_ne": [
+      "Quot.sound"
+    ],
     "common_source_forces_repeat": [
       "Quot.sound"
     ],
     "lag_three_admits_three_steps": [],
+    "erased_palette_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
     "seed_palette_mem_iff": [
       "propext",
       "Quot.sound"
@@ -75,6 +93,10 @@
       "Quot.sound"
     ],
     "palette_tuple_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_in_palette_product": [
       "propext",
       "Quot.sound"
     ],
@@ -152,6 +174,7 @@
       "propext",
       "Quot.sound"
     ],
+    "merged_path_cases": [],
     "no_mismatch_witness_has_agreeing_model": [
       "propext",
       "Quot.sound"
@@ -166,7 +189,13 @@
     ],
     "binary_model_iff_comparison_evidence": [],
     "binary_walk_sound": [],
+    "binary_walk_exists": [],
     "binary_walk_parity_unique": [],
+    "binary_walk_connected": [],
+    "leastUpTo_spec": [
+      "Quot.sound"
+    ],
+    "least_unique": [],
     "binary_comparisons_consistent_iff": [
       "propext",
       "Quot.sound"

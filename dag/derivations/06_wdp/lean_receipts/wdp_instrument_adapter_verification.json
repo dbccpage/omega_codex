@@ -11,18 +11,21 @@
     "lean4/WitnessedDifference/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 16,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 19,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "ext": [],
     "algebraMap_inj": [],
     "rat_sq_nonneg": [
       "propext",
       "Quot.sound"
     ],
+    "V2.ext": [],
+    "Mat2G.ext": [],
     "vnorm_nonneg": [
       "propext",
       "Quot.sound"

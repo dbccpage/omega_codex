@@ -18,7 +18,7 @@ pub struct Report {
     pub positive_weight_defects: usize,
 }
 fn valid(q: ExactRat, signed: bool) -> Result<(), Refusal> {
-    if (!signed && q.num < 0) || q.den <= 0 || ExactRat::new(q.num, q.den).ok() != Some(q) {
+    if (!signed && q.num() < 0) || q.den() <= 0 || ExactRat::new(q.num(), q.den()).ok() != Some(q) {
         Err(Refusal::InvalidWeight)
     } else {
         Ok(())
@@ -121,8 +121,8 @@ fn checked(c: &Corpus, signed: bool) -> Result<Report, Refusal> {
         report.cross = add(report.cross, mul(de, dw)?)?;
         report.negative_evaluator_defects += usize::from(local && !p.pass);
         report.positive_evaluator_defects += usize::from(!local && p.pass);
-        report.negative_weight_defects += usize::from(dw.num < 0);
-        report.positive_weight_defects += usize::from(dw.num > 0);
+        report.negative_weight_defects += usize::from(dw.num() < 0);
+        report.positive_weight_defects += usize::from(dw.num() > 0);
     }
     for b in &c.boundaries {
         let mut r = ExactRat::zero();
@@ -188,16 +188,16 @@ pub fn comparison_text() -> String {
                         local,
                         global,
                         r.pairs,
-                        r.global.num,
-                        r.global.den,
-                        r.factored.num,
-                        r.factored.den,
-                        r.evaluator.num,
-                        r.evaluator.den,
-                        r.weight.num,
-                        r.weight.den,
-                        r.cross.num,
-                        r.cross.den,
+                        r.global.num(),
+                        r.global.den(),
+                        r.factored.num(),
+                        r.factored.den(),
+                        r.evaluator.num(),
+                        r.evaluator.den(),
+                        r.weight.num(),
+                        r.weight.den(),
+                        r.cross.num(),
+                        r.cross.den(),
                         r.negative_evaluator_defects,
                         r.positive_evaluator_defects,
                         r.negative_weight_defects,
@@ -258,16 +258,16 @@ pub fn signed_comparison_text() -> String {
                         r,
                         l,
                         mask,
-                        a.global.num,
-                        a.global.den,
-                        a.factored.num,
-                        a.factored.den,
-                        a.evaluator.num,
-                        a.evaluator.den,
-                        a.weight.num,
-                        a.weight.den,
-                        a.cross.num,
-                        a.cross.den,
+                        a.global.num(),
+                        a.global.den(),
+                        a.factored.num(),
+                        a.factored.den(),
+                        a.evaluator.num(),
+                        a.evaluator.den(),
+                        a.weight.num(),
+                        a.weight.den(),
+                        a.cross.num(),
+                        a.cross.den(),
                         a.negative_evaluator_defects,
                         a.positive_evaluator_defects,
                         a.negative_weight_defects,
@@ -293,7 +293,7 @@ mod tests {
                     for mask in 0..8 {
                         let c = signed_example(g, r, l, mask);
                         let signed = fully_corrected_signed(&c).unwrap();
-                        if [ws[g], ws[r], ws[l]].iter().all(|w| w.num >= 0) {
+                        if [ws[g], ws[r], ws[l]].iter().all(|w| w.num() >= 0) {
                             assert_eq!(fully_corrected(&c), Ok(signed));
                         } else {
                             assert_eq!(fully_corrected(&c), Err(Refusal::InvalidWeight));
@@ -331,9 +331,6 @@ mod tests {
         c.global.reverse();
         c.boundaries[0].rights.reverse();
         assert_eq!(fully_corrected_signed(&c), Ok(a));
-        let mut bad = signed_example(1, 1, 3, 7);
-        bad.global[0].weight = ExactRat { num: -2, den: 2 };
-        assert_eq!(fully_corrected_signed(&bad), Err(Refusal::InvalidWeight));
         let mut bad = signed_example(1, 3, 3, 7);
         bad.global[0].weight = ExactRat::from_int(-i128::MAX);
         bad.boundaries[0].rights[0].weight = ExactRat::from_int(2);
@@ -531,9 +528,8 @@ mod tests {
     #[test]
     fn d3_invalid_weights_and_overflow_fail_closed() {
         for w in [
-            ExactRat { num: 1, den: 0 },
-            ExactRat { num: -1, den: 1 },
-            ExactRat { num: 2, den: 2 },
+            // Unreduced, zero- or negative-denominator values can no longer be built here: ExactRat fields are private since 2026-11-17.
+            ExactRat::from_int(-1),
         ] {
             for global in [false, true] {
                 let mut c = example(127, 63, false, 1);

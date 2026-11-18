@@ -494,7 +494,13 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
 
         // Classification
         let mut reasons: Vec<String> = Vec::new();
+        // claim_alignment (optional): a recorded statement/evidence mismatch withholds perfection
+        let alignment = n.get("claim_alignment").cloned();
+        let alignment_status = alignment.as_ref().and_then(|a| a.at("status").as_str()).unwrap_or("UNREVIEWED").to_string();
+        let mismatch = alignment_status == "MISMATCH";
+        let stale = alignment_status == "STALE";
         let facets_pass = bucket == "DERIVED" && lean_status == "VERIFIED" && mech_status == "PRESENT" && prose_status == "DOCUMENTED" && gated_status != "UNVERIFIED";
+        let facets_pass = facets_pass && !mismatch && !stale;
         let classification = if facets_pass && status_detail == "LEAN4_AND_RUST_VERIFIED" && open_deps.is_empty() {
             perfected.push(nid.clone());
             "PERFECTED"
@@ -508,6 +514,14 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             "CONDITIONALLY_PERFECTED"
         } else {
             non_perfected.push(nid.clone());
+            if mismatch {
+                let note = alignment.as_ref().and_then(|a| a.at("note").as_str()).unwrap_or("");
+                reasons.push(format!("Claim alignment MISMATCH: the statement says more than, or other than, the recorded evidence. {note}"));
+            }
+            if stale {
+                let note = alignment.as_ref().and_then(|a| a.at("note").as_str()).unwrap_or("");
+                reasons.push(format!("Claim alignment STALE: the prior comparison no longer applies; a fresh statement/evidence review is required. {note}"));
+            }
             if gated_status == "UNVERIFIED" {
                 let unverified: Vec<String> = gated_records
                     .iter()
@@ -604,6 +618,9 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                 ]),
             ),
         ];
+        if let Some(a) = alignment {
+            node.push(("claim_alignment", a));
+        }
         if let Some(cls) = evidence_class.filter(|c| !c.is_empty()) {
             node.push(("evidence_class", s(cls)));
         }
@@ -710,6 +727,23 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         ));
         b1.push(String::new());
         b1.push("For these nodes the generator executed every computational check on its current bytes and records, under `computational_execution` in the JSON, `COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND` with the SHA-256 of the check and of the local modules it imports; a failing check refuses the audit, and a check changed afterwards no longer matches its recorded hash. Every other `rust_checks` entry is `COMPUTATIONAL_CHECK_REGISTERED`: listed, not executed by this generator.".into());
+        b1.push(String::new());
+    }
+    let aligned = |st: &str| -> Vec<String> { audited.iter().filter(|n| n.at("claim_alignment").at("status").as_str() == Some(st)).map(|n| f(n, "id")).collect() };
+    let (matched, mismatched, stale) = (aligned("MATCHED"), aligned("MISMATCH"), aligned("STALE"));
+    if !matched.is_empty() || !mismatched.is_empty() {
+        b1.push(format!(
+            "Claim alignment is recorded separately from the facets: `MATCHED` (statement compared with the recorded theorems and found or restated to agree), `MISMATCH` (statement says more than, or other than, the recorded evidence; such a node is not classified `PERFECTED`), and `UNREVIEWED` for every node without a record. An `UNREVIEWED` node can still be `PERFECTED`: that class counts facets (Lean, Rust, receipts), not a comparison of the statement with its evidence, so the perfected count is not a claim that every perfected statement has been compared with its theorems. `MATCHED`: {}. `MISMATCH`: {}.",
+            if matched.is_empty() { "None".to_string() } else { ticked(&matched) },
+            if mismatched.is_empty() { "None".to_string() } else { ticked(&mismatched) }
+        ));
+        b1.push(String::new());
+    }
+    if !stale.is_empty() {
+        b1.push(format!(
+            "Claim alignment `STALE` marks a previous comparison invalidated by a changed node; it blocks `PERFECTED` until re-reviewed. Nodes: {}.",
+            ticked(&stale)
+        ));
         b1.push(String::new());
     }
     blocks.insert("@BLOCK1".into(), b1);

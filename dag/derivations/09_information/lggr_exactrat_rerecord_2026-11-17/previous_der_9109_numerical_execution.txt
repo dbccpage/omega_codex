@@ -1,0 +1,20 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `test` profile [unoptimized] target(s) in 0.14s
+     Running tests\spine\information.rs (code\rust\target\debug\deps\spine_information-a4aa3826588ac7a5.exe)
+
+running 3 tests
+test lggr_normal_forms::tests::e5_semantic_boundaries ... ok
+test lggr_normal_forms::tests::e5_complete_truth_table ... ok
+test lggr_normal_forms::tests::e5_actual_lean_comparison ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 225 filtered out; finished in 10.00s
+

@@ -6,12 +6,25 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 135,
+  "theorems_checked": 151,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "ite_eq_left": [],
+    "ite_eq_right": [],
+    "dite_eq_left": [],
+    "total_mono": [
+      "propext"
+    ],
+    "total_scale": [
+      "propext"
+    ],
+    "positive_sub_negative": [
+      "propext",
+      "Quot.sound"
+    ],
     "balanced_mass_is_half_l1": [
       "propext",
       "Quot.sound"
@@ -24,7 +37,19 @@
       "propext",
       "Quot.sound"
     ],
+    "total_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_sub": [
+      "propext",
+      "Quot.sound"
+    ],
     "simulation_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_sum": [
       "propext",
       "Quot.sound"
     ],
@@ -33,6 +58,11 @@
       "Quot.sound"
     ],
     "simulation_risk_transfer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_zero": [],
+    "weighted_simulation_sum": [
       "propext",
       "Quot.sound"
     ],
@@ -91,6 +121,10 @@
       "Quot.sound"
     ],
     "simulation_contracts_positive_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positiveMass_add_scaled_le": [
       "propext",
       "Quot.sound"
     ],
@@ -220,6 +254,10 @@
       "propext",
       "Quot.sound"
     ],
+    "positiveMass_scale": [
+      "propext",
+      "Quot.sound"
+    ],
     "signed_recovery_error_bound": [
       "propext",
       "Quot.sound"
@@ -270,9 +308,16 @@
     "binary_envelope_prefix": [
       "propext"
     ],
+    "total_swap": [
+      "propext",
+      "Quot.sound"
+    ],
     "binary_envelope_gap_le": [
       "propext",
       "Quot.sound"
+    ],
+    "classification_indicator_sum": [
+      "propext"
     ],
     "classification_pooling_le": [
       "propext"
@@ -443,6 +488,10 @@
       "Quot.sound"
     ],
     "recovery_prior_optimal_of_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_nonnegative_zero_at": [
       "propext",
       "Quot.sound"
     ],

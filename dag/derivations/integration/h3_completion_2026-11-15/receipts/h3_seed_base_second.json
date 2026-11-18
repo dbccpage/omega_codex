@@ -20,8 +20,8 @@
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 32,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 162,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -34,6 +34,15 @@
     "two_states_differ": [],
     "passing_on_refutes_bra": [],
     "merge_of_ne": [],
+    "not_mem_remove_self": [
+      "propext"
+    ],
+    "not_mem_remove_absent": [
+      "propext"
+    ],
+    "mem_remove_of_ne": [
+      "propext"
+    ],
     "remove_answer_one_way": [
       "propext",
       "Quot.sound"
@@ -42,6 +51,22 @@
       "propext",
       "Quot.sound"
     ],
+    "filter_drop_head": [
+      "propext"
+    ],
+    "filter_skip_absent": [
+      "propext"
+    ],
+    "map_id_of": [],
+    "merge_fixes_pair": [],
+    "ends_ne_of_wf": [],
+    "name_ne_of_wf": [],
+    "dedup_cons_fresh": [
+      "propext",
+      "Quot.sound"
+    ],
+    "merge_lands_on": [],
+    "pair_to_uu": [],
     "remove_obstruction_first_or_last": [
       "propext",
       "Quot.sound"
@@ -54,6 +79,7 @@
       "propext",
       "Quot.sound"
     ],
+    "fixed_map": [],
     "build_gives_back": [
       "propext",
       "Quot.sound"
@@ -74,11 +100,250 @@
       "propext",
       "Quot.sound"
     ],
+    "cnt_zero": [],
+    "cnt_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt2_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt2_add3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt2_add4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt2_as_cnt": [],
+    "cnt2_zero": [],
+    "cnt_pick": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt2_row": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ind_guard": [],
+    "ind_split": [],
+    "ind_or_le": [],
+    "ind_img_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt2_img_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "term_drop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_size_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "or_id_true": [],
+    "img_from_off": [],
+    "img_from_row": [],
+    "img_from_col": [],
+    "img_from_loop": [],
+    "img_of_asserted": [],
+    "lostA_form": [],
+    "lostB_form": [],
+    "lostA_id_form": [],
+    "lostB_id_form": [],
+    "remove_cell": [],
+    "add_cell": [],
+    "lostA_identify": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lostB_identify": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remove_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lostA_remove": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lostB_remove": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lostA_addTerm": [],
+    "lostB_addTerm": [],
+    "lostA_addAssertion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lostB_addAssertion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bstep_costA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bstep_costB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "breach_costA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "breach_costB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sstep_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sreach_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "additions_b": [],
+    "additions_s": [],
+    "cnt_lt_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt_pad": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt_below": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt2_cell": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ind_add_excl": [],
+    "cnt_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_givenA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_givenB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_onlyBa": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_cleared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "givenA_arb": [],
+    "givenB_both": [],
+    "remove_givenA_cleared": [
+      "Quot.sound"
+    ],
+    "remove_givenB_only": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remove_only_cleared": [
+      "Quot.sound"
+    ],
+    "remove_givenB_givenA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_cleared_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contains_givenA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contains_givenB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contains_only": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bool_eq_false_of_ne_true": [],
+    "contains_cleared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contains_one": [],
+    "lostA_values": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lostB_values": [
+      "propext",
+      "Quot.sound"
+    ],
+    "given_costA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "given_costB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_of_contains_b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_of_contains_s": [
+      "propext",
+      "Quot.sound"
+    ],
     "fewest_changes_A": [
       "propext",
       "Quot.sound"
     ],
     "fewest_changes_B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "band_left": [],
+    "sstep_keeps": [
+      "propext"
+    ],
+    "sreach_keeps": [
+      "propext"
+    ],
+    "sreach_keeps_A": [
+      "propext"
+    ],
+    "givenA_start": [
+      "propext",
+      "Quot.sound"
+    ],
+    "givenB_start": [
       "propext",
       "Quot.sound"
     ],
@@ -102,6 +367,55 @@
       "propext",
       "Quot.sound"
     ],
+    "swap_left": [],
+    "swap_right": [],
+    "swap_of_ne": [],
+    "swap_invol": [],
+    "swap_lt": [],
+    "c_ne_zero": [],
+    "place_zero": [
+      "propext"
+    ],
+    "place_one": [],
+    "unplace_place": [],
+    "place_unplace": [],
+    "place_pres": [
+      "propext",
+      "Quot.sound"
+    ],
+    "any_two": [],
+    "rename_given_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_given_assert": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_given_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_givenB_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contains_renamed_A": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contains_renamed_B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "renamed_givenA_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "renamed_givenB_ok": [
+      "propext",
+      "Quot.sound"
+    ],
     "result_iff_A": [
       "propext",
       "Quot.sound"
@@ -118,7 +432,43 @@
       "propext",
       "Quot.sound"
     ],
+    "carries_id": [],
+    "carries_comp": [],
+    "idstep_carries": [],
+    "idreach_carries": [],
+    "sstep_carries": [],
     "carrying_only_if": [],
+    "carries_legal": [],
+    "merge_agrees": [],
+    "carries_after_identify": [
+      "propext"
+    ],
+    "identify_legal": [
+      "propext"
+    ],
+    "identify_wf": [
+      "propext"
+    ],
+    "collide_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_collide_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "term_count_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapse_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "push_contains": [
+      "propext",
+      "Quot.sound"
+    ],
     "carrying_map_converse": [
       "propext",
       "Quot.sound"

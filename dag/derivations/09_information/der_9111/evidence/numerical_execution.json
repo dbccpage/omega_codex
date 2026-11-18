@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_e7_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e7_ -- --include-ignored",
   "exit_code": 0,
   "tests_passed": 4,
@@ -48,13 +48,13 @@
     "dag/derivations/09_information/der_9111/evidence/legacy_proof_audit.txt": "6693edb8c2d88fb05b41039272899ce8eada21cb743b6d3c65a3cdf46cdfc682",
     "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
     "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
     "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
     "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
-  "log_sha256": "b318cbcc54dfa35d66f59dbef8b3a367bf579af3df501c4b6f5efcbe3030a8e2",
+  "log_sha256": "8bcf9d23f82e448c8e070d123862e044311ec9599abf90dfca3898bae28b82b6",
   "scope": "Both exact E7 additive identities for every finite list of Boolean evaluation triples, including empty lists and repeated occurrences. All four original leaf proofs are preserved and replayed for historical dependency audit. Two active proof terms are replaced without changing their statements; two source proof terms and the complete root delegation are retained. Current Omega count/partition/subtraction proofs and exact source adapters derive the full claim. Numerical checks cover lengths zero through five separately from the arbitrary-list theorem. Count identities alone do not identify a trace. No empirical evaluator adequacy, nonbinary generalization or publication-migration closure.",
   "log_path": "dag/derivations/09_information/der_9111/evidence/numerical_execution.txt"
 }

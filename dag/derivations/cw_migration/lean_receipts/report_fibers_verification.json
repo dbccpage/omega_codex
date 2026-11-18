@@ -6,12 +6,15 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 19,
+  "theorems_checked": 28,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "ite_eq_left": [],
+    "ite_eq_right": [],
+    "dite_eq_left": [],
     "report_eq_after_word": [],
     "fibers_preserved_from_all_words": [],
     "sameAtDepth_iff_bounded_words": [
@@ -20,9 +23,12 @@
     "fixed_depth_iff_all_words": [
       "propext"
     ],
+    "exists_not_of_not_forall_mem": [],
+    "split_has_short_word": [],
     "first_split_iff_shortest_word": [
       "propext"
     ],
+    "runWord_append": [],
     "shortest_word_has_no_pair_loop": [
       "propext",
       "Quot.sound"
@@ -38,6 +44,14 @@
     "reversed_pair_commutes": [],
     "reversed_pair_reads_after_word": [],
     "first_bit_fails_after_swap": [],
+    "remOne_length": [
+      "propext"
+    ],
+    "mem_remOne": [],
+    "nodup_len_le": [
+      "propext",
+      "Quot.sound"
+    ],
     "future_classes_require_memory": [
       "propext",
       "Quot.sound"

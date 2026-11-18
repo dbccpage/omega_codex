@@ -15,14 +15,38 @@
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 9,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "state_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "instrument_cases": [
+      "propext",
+      "Quot.sound"
+    ],
     "read_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "read_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "both_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_edit_forces_equal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minimum_choices": [
       "propext",
       "Quot.sound"
     ],
@@ -38,7 +62,18 @@
       "propext",
       "Quot.sound"
     ],
+    "cheapest_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cheapest_attained": [
+      "propext"
+    ],
     "readOnce_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "price_le_path": [
       "propext",
       "Quot.sound"
     ],
@@ -49,6 +84,15 @@
     "cheapest_adaptive_policy": [
       "propext",
       "Quot.sound"
+    ],
+    "states_eq_both": [
+      "propext"
+    ],
+    "fiber_eq_both": [
+      "propext"
+    ],
+    "strategy_cost_eq_wc": [
+      "propext"
     ],
     "adaptiveOpt_eq_cheapest": [
       "propext",

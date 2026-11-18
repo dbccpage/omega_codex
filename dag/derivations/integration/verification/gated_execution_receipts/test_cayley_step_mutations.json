@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_cayley_step_mutations.rs",
+  "nodes": [
+    "DER-11507"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_cayley_step_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "b3ea84dd3e5250cc92f3f27793fcc04b67fd9e6d",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T01:37:12+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_cayley_step_mutations.rs": "f7186f4745c462ba3863a47bebf4307a3e943961be5cafacfd2cf37bc7d7c770",
+    "dag/derivations/10_quantum_intake/phase_kernels/cayley_step/lean.json": "ae1184d555b0d2b3e612808dfab89c65acd5e445f1228a988ac1d57904b44fa8",
+    "lean4/PhaseKernels/CayleyStep.lean": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
