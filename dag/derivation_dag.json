@@ -6345,6 +6345,26 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.ClaimTerms",
+      "source": "lean4/Reasoning/ClaimTerms.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.ObservationIdentity",
+      "source": "lean4/Reasoning/ObservationIdentity.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -122829,6 +122849,161 @@
           "dag/derivations/09_information/scalar_walk_no_mixing/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-13000",
+      "code": "ENGINE-CLAIM-TERMS",
+      "title": "A claim is a node with terms and a receipt: engine claims are checked by the DAG validator, and the terms check is local",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "In lean4/Reasoning/ClaimTerms.lean (new core-only derivation, Milestone 10.1; axioms within propext and Quot.sound; no imports; an operational specification of a check, not a performed witnessing). A claim is a node with a bucket, the list holdsOn of terms it holds on and an optional receipt digest; a catalog maps each term to its provider and supplies_terms links run from a provider to the node holding on its term. nodeOk is the terms part of the DAG validator for one node: non-empty holdsOn, a receipt on a derived node, every term resolved, every provider a node and, unless the node is imagined, owed, and the links ending at the node coming from exactly its owed providers other than itself. If the base passes and no new link ends at a base node, the spliced book passes exactly when every new claim passes (splice_ok_iff, splice_base_preserved, from bucketOf_splice, bucketOk_splice, filter_dst_nil, incoming_splice, nodeOk_splice); without that condition a passing base and a passing claim splice into a failing book (edge_into_base_breaks). Fixtures by decide: an accepted claim (base_ok, claim_accepted, withImagined_ok) and refusals for an unknown term, a missing link, an extra link, a derived claim with no receipt, a claim with no terms, an owed claim on an imagined provider and an absent provider (unknown_term_refused, missing_link_refused, extra_link_refused, derived_without_receipt_refused, no_terms_refused, owed_on_imagined_refused, absent_provider_refused); an imagined claim on an imagined provider passes with no link and fails with one (imagined_on_imagined_accepted). The Rust module code/rust/checks/checks_g03/src/claim_terms.rs gives the types Terms, Receipt and Claim, emits claims as DAG nodes with their required supplies_terms links, re-reads each receipt digest against the check's bytes, and runs the full validator on the canonical DAG with the claims spliced in; its tests admit derived, owed and imagined claims and refuse unknown terms, missing or extra links, missing, changed or transplanted receipts, Claim Hygiene words, dangling node ids and a claim counted twice, and the one-claim check agrees with the validator on eleven mutations. That differential test found that a first model asking a link from every provider differed from the validator, which asks links only from owed providers; the Lean and Rust rules were corrected. Seven statement mutations fail to compile. Not claimed: that a claim's statement is true, that nodeOk covers the validator's other rules, or that the Omega Engine emits claims this way (OWE-11000).",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ClaimTerms.lean",
+        "lean_module": "Reasoning.ClaimTerms",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json",
+        "lean_theorems": [
+          "bucketOf_splice",
+          "bucketOk_splice",
+          "filter_dst_nil",
+          "incoming_splice",
+          "nodeOk_splice",
+          "splice_base_preserved",
+          "splice_ok_iff",
+          "base_ok",
+          "claim_accepted",
+          "unknown_term_refused",
+          "missing_link_refused",
+          "extra_link_refused",
+          "derived_without_receipt_refused",
+          "no_terms_refused",
+          "withImagined_ok",
+          "owed_on_imagined_refused",
+          "imagined_on_imagined_accepted",
+          "absent_provider_refused",
+          "edge_into_base_breaks"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_claim_terms.rs",
+          "code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13000_claim_terms.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/claim_terms.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-11000",
+      "code": "ENGINE-CLAIM-TERMS-PORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it reports",
+      "statement": "DER-13000 states the claim contract and checks it in omega_codex only. Owed: a port of Terms, Receipt, Claim and the one-claim terms check into the Omega Engine (anomalon omega_engine), a run on actual Woland output in which each reported result carries its terms and a receipt that is re-read before the report, and a local benchmark of refusals on missing, changed or transplanted receipts and on claims whose terms do not resolve. The port must keep the rule that an imagined provider owes no link. Nothing about the truth of engine claims is owed here; that needs the original-task checks of the later Milestone 10 slices.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13000_claim_terms.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-13001",
+      "code": "OBSERVATION-IDENTITY",
+      "title": "Count the same observation once: reports bound to subject, predicate, evidence span and lineage, counted by distinct origin",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "In lean4/Reasoning/ObservationIdentity.lean (new core-only derivation, Milestone 10.2; axioms within propext and Quot.sound; no imports; formal distinction with an operational specification of a count). A report carries a tag (a name, digest or model session), a subject, a predicate, an evidence span and a lineage of relays with the origin last; it is bound when its span has start below end and its lineage is not empty. witnessCount s p counts the distinct origins of the bound reports about s and p. The independence counted is evidential (distinct origins for one statement), not logical and not statistical. Renaming tags does not change the count (tag_invariant); a report already present adds nothing (duplicate_invariant, with mem_dd, dd_cons_mem); relaying a report with a non-empty lineage keeps its origin and the count (origin_relay, contributes_relay, relay_invariant); the count is at most the number of bound reports (count_le_bound, dd_length_le, contributes_retag). A report with an empty lineage counts 0 and, relayed once, would count 1 with the relay as origin (relay_unbound_counterexample), so lineage binding is checked before relaying. Fixtures by decide: six tags from one origin count once and six times as bound reports (six_names_one_witness, six_names_six_bound); two origins count twice (two_origins_two_witnesses); another predicate, a missing span, an empty span and an empty lineage are not counted (other_predicate_not_counted, unbound_not_counted); two disjoint spans of one origin count once (distinct_spans_one_origin); relayed reports keep the count (relayed_report_same_count). The Rust kernel code/rust/src/spine/information/observation_identity.rs gives typed reasons for unbound reports; its tests run every list of up to three reports from 48 shapes (112,945 lists) against an oracle written in the test and check the four laws on each, and 2,176 lists meet a two-witness contract, as inclusion-exclusion gives. Seven statement mutations fail to compile. Choices: one record is one observer, so disjoint spans of one origin count once; the lineage is taken as reported. Statistical independence of distinct origins is OWE-11001. The who-heard-whom origin count of the witness-independence slice in draft PR #296 is a related count on a graph, not a dependency.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ObservationIdentity.lean",
+        "lean_module": "Reasoning.ObservationIdentity",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json",
+        "lean_theorems": [
+          "mem_dd",
+          "dd_length_le",
+          "contributes_retag",
+          "tag_invariant",
+          "dd_cons_mem",
+          "duplicate_invariant",
+          "origin_relay",
+          "contributes_relay",
+          "relay_invariant",
+          "count_le_bound",
+          "six_names_one_witness",
+          "six_names_six_bound",
+          "two_origins_two_witnesses",
+          "other_predicate_not_counted",
+          "unbound_not_counted",
+          "distinct_spans_one_origin",
+          "relayed_report_same_count",
+          "relay_unbound_counterexample"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_observation_identity.rs",
+          "code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13001_observation_identity.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/observation_identity.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-11001",
+      "code": "OBSERVATION-IDENTITY-STATISTICAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "When distinct origins are statistically independent: a declared joint error model and its test",
+      "statement": "DER-13001 counts distinct origins for one subject and predicate. Owed: a declared joint error model for reports from distinct origins (for example a finite table of joint error rates as exact rationals), the condition under which two origins count as statistically independent in it, and a test with a negative control in which two distinct origins share an upstream error source and must not count as two. Also owed: a check that a reported lineage matches the lineage as it happened, since a relay that drops its source makes itself an origin in DER-13001.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13001_observation_identity.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -168605,6 +168780,42 @@
       "to": "DER-12602",
       "kind": "derives",
       "note": "FiniteHermitianization (GaussianRat, gnorm, gnorm_mul, gnorm_eq_zero_iff) is imported for the amplitudes."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13000",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-11000",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the engine port."
+    },
+    {
+      "from": "DER-13000",
+      "to": "OWE-11000",
+      "kind": "motivates_bridge",
+      "note": "The claim contract checked in the Codex is owed in the engine, run on its own output."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13001",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-11001",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the statistical remainder."
+    },
+    {
+      "from": "DER-13001",
+      "to": "OWE-11001",
+      "kind": "motivates_bridge",
+      "note": "Distinct origins are counted; their statistical independence stays owed."
     }
   ],
   "terms_catalog": {
@@ -168713,11 +168924,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 790,
+      "count": 792,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2649,
+      "count": 2651,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -168726,9 +168937,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 790 derived results (checked by 15445 constructive Lean 4.33.0 theorems across 592 modules with 100% theorem coverage and Rust check programs), 2649 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2594 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3449-node derivation DAG is explicitly typed as DERIVED (790), OWED (2649), or IMAGINED (10), all 15445 theorems across 592 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 792 derived results (checked by 15482 constructive Lean 4.33.0 theorems across 594 modules with 100% theorem coverage and Rust check programs), 2651 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2596 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3453-node derivation DAG is explicitly typed as DERIVED (792), OWED (2651), or IMAGINED (10), all 15482 theorems across 594 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
