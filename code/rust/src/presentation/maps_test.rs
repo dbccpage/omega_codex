@@ -472,3 +472,138 @@ pub fn zmod_packet(n_max: usize, exists_max: usize, budget_per_claim: u64, gener
         budget_per_claim,
     }
 }
+
+/// Lean module the histogram packet is bound to (DER-12201).
+pub const HIST_MODULE: &str = "OmegaCodex.HistogramDescent";
+
+fn is_prime(n: u64) -> bool {
+    n >= 2 && (2..n).take_while(|d| d * d <= n).all(|d| n % d != 0)
+}
+
+/// `Φ_p(z) mod l = (1 + z + ... + z^(p-1)) mod l`.
+pub fn phi_mod(p: usize, z: u64, l: u64) -> u64 {
+    let (mut s, mut w) = (0u64, 1u64);
+    for _ in 0..p {
+        s = (s + w) % l;
+        w = (w * z) % l;
+    }
+    s
+}
+
+/// `Σ c_j z^j mod l`, with `c_j` in `0..=k` (no negative entries on this carrier).
+pub fn ev_mod(c: &[u64], z: u64, l: u64) -> u64 {
+    let (mut s, mut w) = (0u64, 1u64);
+    for &cj in c {
+        s = (s + (cj % l) * w) % l;
+        w = (w * z) % l;
+    }
+    s
+}
+
+/// The histograms `0..=k` on `p` phases, in base-`k+1` order.
+pub fn histograms(p: usize, k: u64) -> Vec<Vec<u64>> {
+    let b = k + 1;
+    let total = b.pow(p as u32);
+    (0..total)
+        .map(|mut t| {
+            (0..p)
+                .map(|_| {
+                    let d = t % b;
+                    t /= b;
+                    d
+                })
+                .collect()
+        })
+        .collect()
+}
+
+/// The characteristic-zero report `nf c = (c_j - c_{p-1})_j`, as an index into the list of
+/// distinct normal forms met on the carrier.
+fn nf_table(hs: &[Vec<u64>]) -> (Vec<usize>, usize) {
+    let mut index: std::collections::BTreeMap<Vec<i64>, usize> = std::collections::BTreeMap::new();
+    let mut table = Vec::with_capacity(hs.len());
+    for c in hs {
+        let last = *c.last().unwrap_or(&0) as i64;
+        let key: Vec<i64> = c.iter().map(|&x| x as i64 - last).collect();
+        let n = index.len();
+        table.push(*index.entry(key).or_insert(n));
+    }
+    let n = index.len();
+    (table, n)
+}
+
+/// The second execution packet: histograms of `p` phases (`p` = 3, 5, 7, counts up to
+/// `k_of(p)`), readout `Flat`, the characteristic-zero report `nf`, and for every prime
+/// `l < l_max` and every `z` in `2..l` the report `ev mod l`.
+///
+/// Claims: `Flat` descends along `nf` (`flat_descends_nf`); `ev mod l` descends along `nf`
+/// iff the root relation `Φ_p(z) ≡ 0 mod l` holds (`ev_factors_iff_root`); `Flat` along `ev mod l` is predicted only for the pinned pair
+/// `p = 5, l = 11, z = 3` (`flat_not_descends_f11`, refuted) and recorded otherwise.
+pub fn histogram_packet(l_max: u64, budget_per_claim: u64) -> Packet {
+    let mut pres = Vec::new();
+    let mut maps = Vec::new();
+    let mut claims = Vec::new();
+    let claim = |id: String, kind, expect, thm: &str| Claim {
+        id,
+        kind,
+        expect,
+        lean_module: HIST_MODULE.into(),
+        lean_theorem: thm.into(),
+    };
+    for (p, k) in [(3usize, 4u64), (5, 3), (7, 2)] {
+        let hs = histograms(p, k);
+        let flat: Vec<u64> = hs.iter().map(|c| u64::from(c.iter().all(|&x| x == c[0]))).collect();
+        let (nf, nf_size) = nf_table(&hs);
+        let src = pres.len();
+        pres.push(Pres { name: format!("histograms p={p} k={k}, readout Flat"), size: hs.len(), act: vec![], obs: flat });
+        let nf_pres = pres.len();
+        pres.push(Pres { name: format!("nf p={p}"), size: nf_size, act: vec![], obs: vec![0; nf_size] });
+        maps.push(CarrierMap { name: format!("nf p={p}"), from: src, to: nf_pres, table: nf.clone() });
+        claims.push(claim(format!("flat along nf p={p} k={k}"), ClaimKind::Descent { map: maps.len() - 1 }, Expect::Holds, "flat_descends_nf"));
+        for l in (2..l_max).filter(|&l| is_prime(l)) {
+            let lp = pres.len();
+            pres.push(Pres { name: format!("F_{l}"), size: l as usize, act: vec![], obs: vec![0; l as usize] });
+            for z in 2..l {
+                let ev: Vec<usize> = hs.iter().map(|c| ev_mod(c, z, l) as usize).collect();
+                let root = phi_mod(p, z, l) == 0;
+                // ev mod l as the readout of the histogram carrier, along nf.
+                let evp = pres.len();
+                pres.push(Pres {
+                    name: format!("histograms p={p} k={k}, readout ev at {z} mod {l}"),
+                    size: hs.len(),
+                    act: vec![],
+                    obs: ev.iter().map(|&v| v as u64).collect(),
+                });
+                maps.push(CarrierMap { name: format!("nf p={p} (ev {z} mod {l})"), from: evp, to: nf_pres, table: nf.clone() });
+                let e = if root { Expect::Holds } else { Expect::Refuted };
+                let thm = "ev_factors_iff_root";
+                claims.push(claim(format!("ev along nf p={p} l={l} z={z} root={root}"), ClaimKind::Descent { map: maps.len() - 1 }, e, thm));
+                if root {
+                    maps.push(CarrierMap { name: format!("ev {z} mod {l}"), from: src, to: lp, table: ev });
+                    let pinned = p == 5 && l == 11 && z == 3;
+                    let (e, thm) = if pinned {
+                        (Expect::Refuted, "flat_not_descends_f11")
+                    } else {
+                        (Expect::NoPrediction, "reduction_loses_the_fibre")
+                    };
+                    claims.push(claim(format!("flat along ev p={p} k={k} l={l} z={z}"), ClaimKind::Descent { map: maps.len() - 1 }, e, thm));
+                }
+            }
+        }
+    }
+    Packet {
+        family: format!("histograms on p = 3, 5, 7 phases; Z[x]/(1+...+x^(p-1)) and F_l for primes l < {l_max}"),
+        terms: vec![
+            "finite carrier: count vectors on p phases with entries 0..=k (k = 4, 3, 2 for p = 3, 5, 7)".into(),
+            "readout Flat: every count equals the first".into(),
+            "characteristic-zero report nf c = (c_j - c_{p-1})_j, read as Z[x]/(1+x+...+x^(p-1))".into(),
+            "finite-field report: sum c_j z^j mod l; root relation Phi_p(z) = 0 mod l where predicted".into(),
+            "no actions: the presentations here carry readouts only".into(),
+            "resource model: table lookups per claim, capped by budget_per_claim".into(),
+        ],
+        pres,
+        maps,
+        claims,
+        budget_per_claim,
+    }
+}

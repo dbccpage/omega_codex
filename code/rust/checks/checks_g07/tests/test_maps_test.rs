@@ -199,3 +199,71 @@ fn lean_bindings_name_declarations_in_the_module() {
     }
     assert!(p.claims.iter().all(|c| c.lean_module == "OmegaCodex.ReadoutDescent"));
 }
+
+// ---- DER-12201: histograms, Z[x]/(Φ_p) and F_l ----
+
+use checks_g07::run_maps_test::{hist_receipt, HIST_L_MAX, HIST_RECEIPT};
+use omega_codex_kernels::presentation::maps_test::{ev_mod, histogram_packet, histograms, phi_mod, HIST_MODULE};
+
+#[test]
+fn histogram_receipt_on_disk_matches_a_fresh_run() {
+    let on_disk = std::fs::read_to_string(repo_root().join(HIST_RECEIPT)).expect("receipt present");
+    assert_eq!(on_disk, render(&hist_receipt()), "{HIST_RECEIPT} is stale: rerun run_maps_test --write-all");
+    let v = hist_receipt();
+    assert_eq!(v["disagreements"].as_array().unwrap().len(), 0);
+    assert_eq!(v["counts"]["flat along ev / expect refuted / outcome refuted"], 1);
+    assert_eq!(v["counts"]["ev along nf / expect refuted / outcome refuted"], 858);
+    assert_eq!(v["counts"]["ev along nf / expect holds / outcome holds"], 36);
+    assert_eq!(v["flat_holds_along_ev_within_bound"].as_array().unwrap().len(), 8);
+}
+
+/// Independent check of every histogram claim: equal reports by direct evaluation, Flat by
+/// direct comparison, nf by direct subtraction; no carrier tables from the packet.
+#[test]
+fn histogram_outcomes_match_direct_evaluation() {
+    let p = histogram_packet(HIST_L_MAX, BUDGET);
+    let r = run(&p).unwrap();
+    let flat = |c: &[u64]| c.iter().all(|&x| x == c[0]);
+    let nf = |c: &[u64]| -> Vec<i64> { c.iter().map(|&x| x as i64 - *c.last().unwrap() as i64).collect() };
+    for (c, rep) in p.claims.iter().zip(r.iter()) {
+        let field = |key: &str| c.id.split(&format!("{key}=")).nth(1).and_then(|s| s.split(' ').next()).unwrap().to_string();
+        let ph: usize = field("p").parse().unwrap();
+        let hs = histograms(ph, [(3, 4), (5, 3), (7, 2)].iter().find(|t| t.0 == ph).unwrap().1);
+        let holds = matches!(rep.outcome, Outcome::Holds { .. });
+        if c.id.starts_with("flat along nf") {
+            let ok = hs.iter().all(|a| hs.iter().all(|b| nf(a) != nf(b) || flat(a) == flat(b)));
+            assert!(ok && holds, "{}", c.id);
+        } else if c.id.starts_with("ev along nf") {
+            let (l, z): (u64, u64) = (field("l").parse().unwrap(), field("z").parse().unwrap());
+            let ok = hs.iter().all(|a| hs.iter().all(|b| nf(a) != nf(b) || ev_mod(a, z, l) == ev_mod(b, z, l)));
+            assert_eq!(ok, holds, "{}", c.id);
+            assert_eq!(ok, phi_mod(ph, z, l) == 0, "ev_factors_iff_root at {}", c.id);
+        } else {
+            let (l, z): (u64, u64) = (field("l").parse().unwrap(), field("z").parse().unwrap());
+            assert_eq!(phi_mod(ph, z, l), 0);
+            let ok = hs.iter().all(|a| hs.iter().all(|b| ev_mod(a, z, l) != ev_mod(b, z, l) || flat(a) == flat(b)));
+            assert_eq!(ok, holds, "{}", c.id);
+            if let Outcome::Refuted(Witness::DescentPair { x, y, .. }) = rep.outcome {
+                assert_eq!(ev_mod(&hs[x], z, l), ev_mod(&hs[y], z, l));
+                assert_ne!(flat(&hs[x]), flat(&hs[y]));
+            }
+        }
+        assert_eq!(c.lean_module, HIST_MODULE);
+    }
+    // PR #293's pair itself: (0,0,0,2,3) and 0 at z = 3 in F_11.
+    assert_eq!(ev_mod(&[0, 0, 0, 2, 3], 3, 11), 0);
+    assert_eq!(phi_mod(5, 3, 11), 0);
+}
+
+#[test]
+fn histogram_lean_bindings_name_declarations() {
+    let lean = std::fs::read_to_string(repo_root().join("lean4/OmegaCodex/HistogramDescent.lean")).unwrap();
+    let p = histogram_packet(HIST_L_MAX, BUDGET);
+    let mut names: Vec<&str> = p.claims.iter().map(|c| c.lean_theorem.as_str()).collect();
+    names.sort();
+    names.dedup();
+    assert_eq!(names, ["ev_factors_iff_root", "flat_descends_nf", "flat_not_descends_f11", "reduction_loses_the_fibre"]);
+    for name in names {
+        assert!(lean.contains(&format!("theorem {name} ")), "{name} not declared");
+    }
+}

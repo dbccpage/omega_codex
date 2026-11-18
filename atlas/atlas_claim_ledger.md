@@ -42227,9 +42227,9 @@ In lean4/OmegaCodex/ReadoutDescent.lean, on DER-600's vocabulary: a readout r de
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
 
-DER-12200 runs the maps test only on Z/n with reduction maps. Owed, per Milestone 2 sub-derivations 1 and 2: typed reductions, inclusions and Galois maps for Z[zeta_N], Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, and which readouts descend along each; including PR #293's finite_field_breaks_the_histogram_converse (Z[zeta_p] against F_11) as a retained counterexample, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field.
+DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase histograms with the reports Z[x]/(Phi_p) and F_l, including PR #293's Z[zeta_5] against F_11 pair. Still owed, per Milestone 2 sub-derivations 1 and 2: typed inclusions and Galois maps for Z[zeta_N] (with ring structure, not only the normal form), Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, which readouts descend along each, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field.
 
-- [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200)
+- [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200) · narrowed by [DER-12201](#der-12201)
 
 <a id="owe-10201"></a>
 
@@ -42240,3 +42240,15 @@ DER-12200 runs the maps test only on Z/n with reduction maps. Owed, per Mileston
 compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n &lt;= 12 and all 1 &lt;= m, d &lt;= n off those terms and found a compression (Z/N, step, mod d) -&gt; (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). Owed: a Lean statement for all N, m, d, conjectured from that finite run as: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.
 
 - [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200)
+
+<a id="der-12201"></a>
+
+## DER-12201 · Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Presentation
+
+In lean4/OmegaCodex/HistogramDescent.lean (core only, no imports): a histogram is a list of integer counts c j for the phases j &lt; p, 0 &lt; p; the readout Flat says every count equals the first. The characteristic-zero report is the normal form nf c j = c j - c (p-1) of sum c j x^j modulo Phi = 1 + x + ... + x^(p-1) (Z[zeta_p] for prime p; read as that presentation, no ring structure built). Flat descends along nf (flat_descends_nf). The finite-field report is ev_z(c) mod l; it factors through nf on every histogram iff l divides Phi(z) (ev_factors_through_nf, root_of_factors, ev_factors_iff_root). Phi_5(3) = 121 = 11 * 11, and the histograms (0,0,0,2,3) and 0 have equal F_11 reports at z = 3, different normal forms and different Flat readouts (phi_five_at_three, flat_not_descends_f11), so Flat descends along the map to Z[x]/(Phi_5) and not along its composite with the reduction x -&gt; 3 to F_11 (reduction_loses_the_fibre); this is PR #293's finite_field_breaks_the_histogram_converse as a descent statement. The Rust checker runs the packet for (p, k) = (3, 4), (5, 3), (7, 2), every prime l &lt; 50 and every z in 2..l: run 003, 933 claims, 0 disagreements; ev mod l factors through nf in all 36 cases with the root relation and in none of the 858 without, which led to root_of_factors; with the root relation Flat fails to descend in 28 of 36 cases with retained pairs and holds within the count bound in 8 (p = 3, l in 19, 31, 37, 43), which is not claimed beyond that bound. Not claimed: Galois maps, Z[sqrt2], Q and the dyadic tower (OWE-10200), any statement for all l, or a verdict on the working hypothesis.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · [Lean](../lean4/OmegaCodex/HistogramDescent.lean) · [Lean receipt](../dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json) · [Rust module](../code/rust/src/presentation/maps_test.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_maps_test.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs) · [Run 003](../dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Derives from: [DER-12200](#der-12200)

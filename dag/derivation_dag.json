@@ -6175,6 +6175,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "OmegaCodex.HistogramDescent",
+      "source": "lean4/OmegaCodex/HistogramDescent.lean",
+      "receipt": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -120427,7 +120437,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower",
-      "statement": "DER-12200 runs the maps test only on Z/n with reduction maps. Owed, per Milestone 2 sub-derivations 1 and 2: typed reductions, inclusions and Galois maps for Z[zeta_N], Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, and which readouts descend along each; including PR #293's finite_field_breaks_the_histogram_converse (Z[zeta_p] against F_11) as a retained counterexample, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field.",
+      "statement": "DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase histograms with the reports Z[x]/(Phi_p) and F_l, including PR #293's Z[zeta_5] against F_11 pair. Still owed, per Milestone 2 sub-derivations 1 and 2: typed inclusions and Galois maps for Z[zeta_N] (with ring structure, not only the normal form), Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, which readouts descend along each, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field.",
       "research_map_refs": [
         "N14"
       ],
@@ -120472,6 +120482,54 @@
           "dag/derivations/06_wdp_presentation/maps_test/README.md",
           "dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json"
         ]
+      }
+    },
+    {
+      "id": "DER-12201",
+      "code": "MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD",
+      "title": "Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "research_map_refs": [
+        "N14",
+        "N15"
+      ],
+      "statement": "In lean4/OmegaCodex/HistogramDescent.lean (core only, no imports): a histogram is a list of integer counts c j for the phases j < p, 0 < p; the readout Flat says every count equals the first. The characteristic-zero report is the normal form nf c j = c j - c (p-1) of sum c j x^j modulo Phi = 1 + x + ... + x^(p-1) (Z[zeta_p] for prime p; read as that presentation, no ring structure built). Flat descends along nf (flat_descends_nf). The finite-field report is ev_z(c) mod l; it factors through nf on every histogram iff l divides Phi(z) (ev_factors_through_nf, root_of_factors, ev_factors_iff_root). Phi_5(3) = 121 = 11 * 11, and the histograms (0,0,0,2,3) and 0 have equal F_11 reports at z = 3, different normal forms and different Flat readouts (phi_five_at_three, flat_not_descends_f11), so Flat descends along the map to Z[x]/(Phi_5) and not along its composite with the reduction x -> 3 to F_11 (reduction_loses_the_fibre); this is PR #293's finite_field_breaks_the_histogram_converse as a descent statement. The Rust checker runs the packet for (p, k) = (3, 4), (5, 3), (7, 2), every prime l < 50 and every z in 2..l: run 003, 933 claims, 0 disagreements; ev mod l factors through nf in all 36 cases with the root relation and in none of the 858 without, which led to root_of_factors; with the root relation Flat fails to descend in 28 of 36 cases with retained pairs and holds within the count bound in 8 (p = 3, l in 19, 31, 37, 43), which is not claimed beyond that bound. Not claimed: Galois maps, Z[sqrt2], Q and the dyadic tower (OWE-10200), any statement for all l, or a verdict on the working hypothesis.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/OmegaCodex/HistogramDescent.lean",
+        "lean_module": "OmegaCodex.HistogramDescent",
+        "receipt_json": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json",
+        "lean_theorems": [
+          "flat_descends_nf",
+          "ev_sub_const",
+          "ev_factors_through_nf",
+          "sumTo_zero",
+          "ev_zero",
+          "root_of_factors",
+          "ev_factors_iff_root",
+          "phi_five_at_three",
+          "flat_not_descends_f11",
+          "reduction_loses_the_fibre"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+          "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/presentation/maps_test.rs",
+          "code/rust/checks/checks_g07/src/run_maps_test.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp_presentation/maps_test/README.md",
+          "dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json",
+          "dag/derivations/10_quantum_intake/phase_kernels_swarm/place_cost_p5.rs"
+        ],
+        "rust_correspondence": "The Rust checker builds every histogram for (p, k) = (3, 4), (5, 3), (7, 2), the normal-form report, and ev_z mod l for every prime l < 50 and z in 2..l, and decides each descent claim from the tables; the test re-derives every claim by direct all-pairs evaluation without the packet's tables, checks ev_factors_iff_root against Phi_p(z) mod l on every (p, l, z), verifies every refuting pair, checks PR #293's pair directly, binds each claim to a theorem of the module and compares the receipt with a fresh run byte for byte. Eight statement mutations of the Lean module fail to compile."
       }
     }
   ],
@@ -165769,6 +165827,24 @@
       "to": "OWE-10201",
       "kind": "motivates_bridge",
       "note": "Run 002 found only identity compressions off the terms; the general statement stays owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12201",
+      "kind": "supplies_terms",
+      "note": "Uses the constructive host, the supplied count vectors, the normal-form reading of Z[x]/(Phi_p) and the root relation where stated."
+    },
+    {
+      "from": "DER-12200",
+      "to": "DER-12201",
+      "kind": "derives",
+      "note": "Same Descends question and the same Rust checker, asked of a characteristic-zero host and its reductions to finite fields."
+    },
+    {
+      "from": "DER-12201",
+      "to": "OWE-10200",
+      "kind": "motivates_bridge",
+      "note": "Settles the cyclotomic against finite-field piece for histograms; Galois maps, Z[sqrt2], Q and the dyadic tower stay owed."
     }
   ],
   "terms_catalog": {
@@ -165872,7 +165948,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 772,
+      "count": 773,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -165885,9 +165961,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14453 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2634 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 773 derived results (checked by 14463 constructive Lean 4.33.0 theorems across 576 modules with 100% theorem coverage and Rust check programs), 2634 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2584 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3416-node derivation DAG is explicitly typed as DERIVED (772), OWED (2634), or IMAGINED (10), all 14453 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3417-node derivation DAG is explicitly typed as DERIVED (773), OWED (2634), or IMAGINED (10), all 14463 theorems across 576 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

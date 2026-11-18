@@ -160,7 +160,71 @@ pub fn main() {
         for (path, general) in RECEIPTS {
             std::fs::write(root.join(path), render(&receipt(general))).expect("write receipt");
         }
+        std::fs::write(root.join(HIST_RECEIPT), render(&hist_receipt())).expect("write receipt");
     } else {
         print!("{}", render(&receipt(true)));
     }
+}
+
+/// Run 003: the histogram packet (DER-12201).
+pub const HIST_RECEIPT: &str = "dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json";
+pub const HIST_L_MAX: u64 = 50;
+
+pub fn hist_receipt() -> Value {
+    use omega_codex_kernels::presentation::maps_test::histogram_packet;
+    let packet = histogram_packet(HIST_L_MAX, BUDGET);
+    let reports = run(&packet).expect("the histogram packet validates");
+    let mut counts: BTreeMap<String, u64> = BTreeMap::new();
+    let mut disagreements = Vec::new();
+    let mut flat_refuted = Vec::new();
+    let mut flat_holds = Vec::new();
+    let mut factor_without_root = Vec::new();
+    let mut total_lookups: u64 = 0;
+    for (c, r) in packet.claims.iter().zip(reports.iter()) {
+        total_lookups = total_lookups.saturating_add(r.lookups);
+        let head = c.id.split(" p=").next().unwrap_or("");
+        let key = format!("{head} / expect {} / outcome {}", expect_name(c.expect), outcome_name(&r.outcome));
+        *counts.entry(key).or_insert(0) += 1;
+        if r.agrees == Some(false) {
+            disagreements.push(json!(format!("{}: {}", c.id, compact(&r.outcome))));
+        }
+        if head == "flat along ev" {
+            match &r.outcome {
+                Outcome::Refuted(_) => {
+                    // name the witness by its histograms, not by carrier indices
+                    if let Outcome::Refuted(Witness::DescentPair { x, y, .. }) = &r.outcome {
+                        let f = &packet.maps[match c.kind { ClaimKind::Descent { map } => map, _ => unreachable!() }];
+                        let p = c.id.split("p=").nth(1).and_then(|s| s.split(' ').next()).and_then(|s| s.parse::<usize>().ok()).unwrap_or(0);
+                        let k = c.id.split("k=").nth(1).and_then(|s| s.split(' ').next()).and_then(|s| s.parse::<u64>().ok()).unwrap_or(0);
+                        let hs = omega_codex_kernels::presentation::maps_test::histograms(p, k);
+                        flat_refuted.push(json!(format!("{}: {:?} and {:?} share report {}", c.id, hs[*x], hs[*y], f.table[*x])));
+                    }
+                }
+                Outcome::Holds { .. } => flat_holds.push(json!(c.id.clone())),
+                Outcome::Unresolved { .. } => {}
+            }
+        }
+        if head == "ev along nf" && c.expect == Expect::NoPrediction && matches!(r.outcome, Outcome::Holds { .. }) {
+            factor_without_root.push(json!(c.id.clone()));
+        }
+    }
+    json!({
+        "node": "DER-12201",
+        "run": "003",
+        "lean_module": "OmegaCodex.HistogramDescent",
+        "checker": "omega_codex_kernels::presentation::maps_test",
+        "family": packet.family,
+        "domain": {"phases_and_count_bound": [[3, 4], [5, 3], [7, 2]], "primes_below": HIST_L_MAX, "budget_per_claim_lookups": packet.budget_per_claim},
+        "terms": packet.terms,
+        "claims": packet.claims.len(),
+        "presentations": packet.pres.len(),
+        "maps": packet.maps.len(),
+        "total_lookups": total_lookups,
+        "counts": counts,
+        "disagreements": disagreements,
+        "flat_refuted_along_ev": flat_refuted,
+        "flat_holds_along_ev_within_bound": flat_holds,
+        "ev_factors_through_nf_without_root_relation": factor_without_root,
+        "not_claimed": "Only these phases, count bounds and primes. A descent that holds within the count bound is not claimed beyond it. Not a verdict on the working hypothesis that the world is nothing but maps."
+    })
 }

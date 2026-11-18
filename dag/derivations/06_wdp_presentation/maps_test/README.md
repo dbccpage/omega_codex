@@ -56,3 +56,36 @@ offset enumeration, and compares both receipts byte for byte with a fresh run.
 Only this family, these maps and readouts, these bounds. No verdict on the working
 hypothesis that the world is nothing but maps. Z[ζ_N], Z[√2], Q and the dyadic tower are
 OWE-10200.
+
+# DER-12201: a readout that descends to Z[ζ_p] and not to F_l (run 003)
+
+Second slice, from OWE-10200: PR #293's `finite_field_breaks_the_histogram_converse` as a
+descent question.
+
+| Item | Value |
+|---|---|
+| Carriers | count vectors on `p` phases, entries `0..=k`: `(p, k)` = (3, 4), (5, 3), (7, 2) |
+| Readout | `Flat`: every count equals the first |
+| Maps | `nf c = (c_j - c_{p-1})_j`, the normal form in `Z[x]/(1 + x + ... + x^(p-1))`; `ev_z mod l` for every prime `l < 50` and `z` in `2..l` |
+| Terms | root relation `Φ_p(z) ≡ 0 mod l` where the reduction `x -> z` is used |
+| Source | `lean4/OmegaCodex/HistogramDescent.lean` (core only, 10 theorems) |
+
+## Lean (DER-12201)
+
+- `flat_descends_nf`: `Flat` descends along the characteristic-zero report.
+- `ev_factors_iff_root`: the report modulo `l` factors through `nf` on every histogram iff
+  `l | Φ_p(z)`; the converse direction (`root_of_factors`) came from run 003, where every
+  factorization without the root relation failed.
+- `reduction_loses_the_fibre`: `11 | Φ_5(3) = 121`, `Flat` descends along `nf`, and the
+  pair `(0,0,0,2,3)`, `0` has equal `F_11` reports and different `Flat` readouts.
+
+## What run 003 found
+
+`histogram_run_003.json`: 933 claims, 0 disagreements. `ev mod l` factors through `nf` in all
+36 cases with the root relation and in none of the 858 without. With the root relation,
+`Flat` failed to descend along `ev mod l` in 28 of 36 cases, each with a retained pair. The 8
+where it held are `p = 3` with `l` in 19, 31, 37, 43: there counts up to 4 are too small
+to collide, which says nothing beyond that bound.
+
+Not claimed: Galois maps, `Z[√2]`, `Q` and the dyadic tower (still OWE-10200), any statement
+for all `l`, or a verdict on the working hypothesis.
