@@ -15,10 +15,10 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 - Main-line `OPEN` terms: 75
 - Main-line retired terms: 0
 - Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 22, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 21
-- Catalog terms: 113 (`OPEN`: 113, retired: 0)
-- `S0_lean_core_host` holders: 920
+- Catalog terms: 114 (`OPEN`: 114, retired: 0)
+- `S0_lean_core_host` holders: 923
 - `recovered_claim_intake_2026_11_16` holders: 2401
-- Open obligations (`next_owed`): 2613 open, 2257 ready
+- Open obligations (`next_owed`): 2614 open, 2258 ready
 
 ## Catalog
 
@@ -27,7 +27,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 39 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 29 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 61 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 920 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 923 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | OPEN |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
@@ -80,6 +80,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | holonomy_root_choice_terms | OWE-28 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | infinite_completion_terms | OWE-10 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | inner_separability_terms | OWE-10304 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| inner_slot_independence_terms | OWE-10310 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | integer_thread_discrete_topology_terms | OWE-47 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | internal_syntax_encoding_terms | IMG-10 | PLANNED_STAGE | 1 | R7 | - | OPEN |
 | karp_np_completeness | OWE-53 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
