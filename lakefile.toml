@@ -55,7 +55,9 @@ defaultTargets = [
   "CognitiveWarfareSource",
   "BookedPhase",
   "CheapPhases",
-  "UnnamedStructureC2"
+  "UnnamedStructureC2",
+  # Milestone 8 (finite black holes); core only, no Mathlib.
+  "BlackHoles"
 ]
 
 [[lean_lib]]
@@ -892,3 +894,8 @@ roots = [
 name = "SnfRetirement"
 srcDir = "lean4"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
+
+[[lean_lib]]
+name = "BlackHoles"
+srcDir = "lean4"
+roots = ["BlackHoles.ReportFibre"]
