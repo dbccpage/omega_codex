@@ -117,7 +117,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node and the module header: a core-only reconstruction of LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, `papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean` (namespace `LGGRVI`). The source's headline theorems are stated over `Rat`, and its own axiom report records `Classical.choice` for them; the statements here stay within `propext` and `Quot.sound` (see §3). The module has no import.
+Recorded in the node and the module header: a core-only reconstruction of LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, `papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean` (namespace `LGGRVI`). The source's headline theorems are stated over `Rat`, and its own axiom report records `Classical.choice` for them; the statements here stay within `propext` and `Quot.sound` (see §3). The module has no import.
 
 Differences from the source, as recorded:
 

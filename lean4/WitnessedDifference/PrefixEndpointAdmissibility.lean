@@ -15,10 +15,10 @@ Sources (read-only, pinned). LGGR (local_green_global_red_lggr) at
 `lossyChordDrop`, `streaming_transport_projection_vs_retraction`,
 `non_injective_projection_blocks_retraction`, `streaming_observer_fiber_minimax_monotonicity`;
 the first 551 lines agree with
-`papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean` except for
+`papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean` except for
 the forward-cycle orientation of `incremental_cycle_closure_obstruction`, which is not carried),
 and `lean4/LggrVII.lean`, identical to
-`papers/lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean` (namespace
+`papers/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean` (namespace
 `LggrVII`: `LocalStepsBounded`, `EndpointBounded`, `EveryPrefixBounded3`,
 `local_steps_do_not_imply_endpoint_bound`, `every_prefix_strictly_stronger_than_endpoint`,
 `unsignedTwoStepReport`, `endpointQueryBool`, `unsigned_report_collision_good_vs_bad`,

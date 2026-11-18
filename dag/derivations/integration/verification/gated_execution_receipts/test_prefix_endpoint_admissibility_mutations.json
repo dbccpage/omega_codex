@@ -29,7 +29,7 @@
   "bound_sha256": {
     "docs/wdp_prefix_endpoint_admissibility_verification.json": "5aead55f5c97f5d53af149bc0c7158ad95665f3a063d175be0da0bc00b3f9d1e",
     "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
-    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e",
+    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c",
     "tests/test_prefix_endpoint_admissibility_mutations.py": "5941986ca39c093d42424ca639d38a082cc971dc9ed379d4f226f731015bcf67"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

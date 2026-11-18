@@ -934,7 +934,7 @@
     "kind": "dag_nodes",
     "target_paths": [
      "dag/derivations/03_finite_obstruction/ (new note)",
-     "atlas/projection_obstruction/zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md (correction rows)",
+     "atlas/projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md (correction rows)",
      "dag nodes NEW-A02 (OWED: LR scaling limit), NEW-A03 (OWED: Regge holonomy bridge), NEW-A04 (OWED: continuum current)"
     ],
     "dag_attach": [
@@ -1475,7 +1475,7 @@
     ],
     "omega_counterpart": {
      "kind": "atlas_path",
-     "ref": "atlas/finite_to_continuum"
+     "ref": "atlas/archive/030_finite_to_continuum"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -1779,7 +1779,7 @@
    },
    {
     "id": "LGGR-00/xi-alignment-bound",
-    "source": "LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/density_lift.md:Theorem 4.1,Corollary 4.2",
+    "source": "LGGR@0b026fa:papers/110_conditional_density_lift_and_dual_witness_xi_functional/density_lift.md:Theorem 4.1,Corollary 4.2",
     "kind": "theorem",
     "status": "prose_only",
     "statement": "For optimal (h,phi) with Phi>0 and N=||phi||_1: 1<=N<=m and (1/2)||rho(h)-rho(phi)||_tr <= sqrt(1-1/N) <= sqrt(1-1/m) < 1; zero iff equal supports with |h_i|=Phi/N. Xi:=0 at Phi=0 by convention.",
@@ -1797,7 +1797,7 @@
    },
    {
     "id": "LGGR-00/xi-lex-selection",
-    "source": "LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/density_lift.md:§3",
+    "source": "LGGR@0b026fa:papers/110_conditional_density_lift_and_dual_witness_xi_functional/density_lift.md:§3",
     "kind": "countermodel",
     "status": "prose_only",
     "statement": "Successive coordinate minimization over the compact optimal sets selects a unique pair per fixed order; support-first minimization fails: two disjoint triangles give a non-closed stratum where the infimum is not attained.",
@@ -1814,7 +1814,7 @@
    },
    {
     "id": "LGGR-00/reg-ratio-ceiling-deletion",
-    "source": "LGGR@0b026fa:papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:deletion_shaped_passes,collapsed_pair_passes",
+    "source": "LGGR@0b026fa:papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:deletion_shaped_passes,collapsed_pair_passes",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "Ratio ceiling plus non-increase admits deletion-shaped candidates (geom 3 -> 0, curv 0) and the collapsed 0/0 pair, so it does not preserve constraints against deletion.",
@@ -1830,7 +1830,7 @@
    },
    {
     "id": "LGGR-00/reg-greedy-no-convergence",
-    "source": "LGGR@0b026fa:papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/constraint_regulation.md",
+    "source": "LGGR@0b026fa:papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/constraint_regulation.md",
     "kind": "countermodel",
     "status": "prose_only",
     "statement": "Greedy candidate selection under the regulation rule does not establish convergence.",
@@ -1846,7 +1846,7 @@
    },
    {
     "id": "LGGR-00/rep-plenitude-inflation",
-    "source": "LGGR@0b026fa:papers/003_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:Theorem 2.2",
+    "source": "LGGR@0b026fa:papers/090_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:Theorem 2.2",
     "kind": "claim",
     "status": "prose_only",
     "statement": "An observation-preserving proper extension of a candidate family adding no new profiles strictly increases the underdetermination ratio (family size / profile classes).",
@@ -1863,7 +1863,7 @@
    },
    {
     "id": "LGGR-00/rep-selector-taxonomy",
-    "source": "LGGR@0b026fa:papers/003_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:§4; lean4/Representation.lean:unique_acceptance_breaks",
+    "source": "LGGR@0b026fa:papers/090_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:§4; lean4/Representation.lean:unique_acceptance_breaks",
     "kind": "definition",
     "status": "python_checked",
     "statement": "Candidate receipts are SURVIVOR/REFUTED/REFUSED; family results are ACCEPTED/UNDERDETERMINED/REFUTED/REFUSED; adding a survivor to a uniquely accepted family on the same evidence removes uniqueness.",
@@ -1880,7 +1880,7 @@
    },
    {
     "id": "LGGR-00/lift-density-fiber",
-    "source": "LGGR@0b026fa:papers/013_operator_lifts_trace_metrics_and_representation_limits/operator_lifts_trace_metrics_and_representation_limits_monograph.md:§4; lean4/Lifts.lean:mass_neg,scale_increases_mass",
+    "source": "LGGR@0b026fa:papers/120_operator_lifts_trace_metrics_and_representation_limits/operator_lifts_trace_metrics_and_representation_limits_monograph.md:§4; lean4/Lifts.lean:mass_neg,scale_increases_mass",
     "kind": "claim",
     "status": "python_checked",
     "statement": "The density lift rho forgets mass and global sign: rho(cv)=rho(v)=rho(-v); reconstruction without admitted mass fails; no continuous sign selection on the punctured line (classical).",
@@ -1897,7 +1897,7 @@
    },
    {
     "id": "LGGR-00/prop-translation-splits",
-    "source": "LGGR@0b026fa:papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel",
+    "source": "LGGR@0b026fa:papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not continuation-stable.",
@@ -1913,7 +1913,7 @@
    },
    {
     "id": "LGGR-01/af-obstruction-refuses-truthful-guards",
-    "source": "LGGR@0b026fa:papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:obstruction_cannot_pass_truthful_guards",
+    "source": "LGGR@0b026fa:papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:obstruction_cannot_pass_truthful_guards",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "If c ∉ im d0 (C1/im d0 obstruction) and deltaZero=true → c ∈ im d0 (truthful guard), then the seven guards cannot all pass.",
@@ -1930,7 +1930,7 @@
    },
    {
     "id": "LGGR-01/af-terminalizer-vacuity",
-    "source": "LGGR@0b026fa:papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-03",
+    "source": "LGGR@0b026fa:papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-03",
     "kind": "audit",
     "status": "prose_only",
     "statement": "AF-03 lemma no_formal_to_authority_when_no_terminalizer assumes TerminalizerEvidence → False, but the record is inhabited by ⟨\"\",\"\",false⟩, so the lemma is vacuous.",
@@ -1944,7 +1944,7 @@
    },
    {
     "id": "LGGR-01/af-replay-not-adequacy",
-    "source": "LGGR@0b026fa:papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-22",
+    "source": "LGGR@0b026fa:papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-22",
     "kind": "audit",
     "status": "prose_only",
     "statement": "Section 4 case: all seven guards passed on hard-coded search_exhaustive=True while the answer was wrong; replayability does not supply detector adequacy.",
@@ -1960,7 +1960,7 @@
    },
    {
     "id": "LGGR-01/fa-gate-vector-mismatch",
-    "source": "LGGR@0b026fa:papers/028_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation_claim_ledger.md:FA-D3A",
+    "source": "LGGR@0b026fa:papers/170_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation_claim_ledger.md:FA-D3A",
     "kind": "audit",
     "status": "prose_only",
     "statement": "Paper C1–C8 gate stack and Lean DescentGateVector are different 8-tuples (4/8 correspond); the conjunction ∧C_i is not mechanized.",
@@ -1974,7 +1974,7 @@
    },
    {
     "id": "LGGR-01/vl-collapsing-detector",
-    "source": "LGGR@0b026fa:papers/030_authority_firewall_and_verification_limits/code/tests/test_verification_limits.py:test_minimum_calibration_record_execution",
+    "source": "LGGR@0b026fa:papers/190_authority_firewall_and_verification_limits/code/tests/test_verification_limits.py:test_minimum_calibration_record_execution",
     "kind": "check",
     "status": "python_checked",
     "statement": "Constant terminalizer T(x)=ExactRepair fails the negative and collision calibration cases; four calibration cases do not certify adequacy on an unbounded class.",
@@ -1988,7 +1988,7 @@
    },
    {
     "id": "LGGR-01/fp-overlap-dual",
-    "source": "LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:overlap_dual_residual",
+    "source": "LGGR@0b026fa:papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean:overlap_dual_residual",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "For B families with max common overlap k*, the stated primal J = 2(B−k*) equals μ − Σα and is positive when k* < B; k* = B gives a common point.",
@@ -2004,7 +2004,7 @@
    },
    {
     "id": "LGGR-02/finite-dim-recovery-constant",
-    "source": "LGGR@0b026fa:papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md:§4 (LGR-T5B)",
+    "source": "LGGR@0b026fa:papers/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md:§4 (LGR-T5B)",
     "kind": "claim",
     "status": "prose_only",
     "statement": "For a finite-dimensional realizable defect space Y, soundness gives a finite C with I(s) <= C max_a J^a(s); C = 1/min{p(w): w in Y, |w|_1=1}, and C=1 if Y={0}.",
@@ -2022,7 +2022,7 @@
    },
    {
     "id": "LGGR-02/cycle-blind-spot-dependence",
-    "source": "LGGR@0b026fa:papers/lggr_v_local_green_global_red/lean4/observer_visibility.lean:ObserverVisibility.CycleBlindSpot.cycle_blind_spot_dependence,cycle_unsound_of_finrank_lt,cycle_allGreen_iff_dependent",
+    "source": "LGGR@0b026fa:papers/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean:ObserverVisibility.CycleBlindSpot.cycle_blind_spot_dependence,cycle_unsound_of_finrank_lt,cycle_allGreen_iff_dependent",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "With one-dimensional blind spots K.v_i (v_i != 0) on the cycle, a nonzero realizable defect inside every blind spot exists iff (v_i) is linearly dependent; if m+1 > dim W the cycle is unsound.",
@@ -3428,7 +3428,7 @@
    },
    {
     "id": "PFP-14/contEq-greatest-invariant",
-    "source": "PFP@8050c66:papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:contEq_refl,contEq_symm,contEq_trans,contEq_in_kernel,contEq_stable,contEq_maximal",
+    "source": "PFP@8050c66:papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:contEq_refl,contEq_symm,contEq_trans,contEq_in_kernel,contEq_stable,contEq_maximal",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "ContEq D Fam x y := every finite Fam-word W gives D(W x)=D(W y); it is an equivalence inside ker D, stable under Fam, and contains every ker-D-contained Fam-stable relation R.",
@@ -3535,7 +3535,7 @@
    },
    {
     "id": "PFP-14/phi-zero-gamma-zero-tautology",
-    "source": "PFP@8050c66:papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:phiCycle,gammaAllOnes,phi_zero_implies_gamma_zero",
+    "source": "PFP@8050c66:papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:phiCycle,gammaAllOnes,phi_zero_implies_gamma_zero",
     "kind": "audit",
     "status": "lean_proved",
     "statement": "phi_zero_implies_gamma_zero is proved by `h` because gammaAllOnes and phiCycle are the same definition |a+b+c|; it does not relate a face closure to the quotient residual.",
@@ -5531,7 +5531,7 @@
     ],
     "omega_counterpart": {
      "kind": "atlas_path",
-     "ref": "atlas/computation_complexity_pvnp"
+     "ref": "atlas/archive/090_computation_complexity_pvnp"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -6550,7 +6550,7 @@
     ],
     "omega_counterpart": {
      "kind": "atlas_path",
-     "ref": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing (calculus slice proposed as LGGR-01 'Evaluator gluing defect calculus')"
+     "ref": "atlas/finite_obstruction_calculus/local_green_global_red/020_lggr_ii_organizational_gluing (calculus slice proposed as LGGR-01 'Evaluator gluing defect calculus')"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -7568,7 +7568,7 @@
     ],
     "omega_counterpart": {
      "kind": "dag_node",
-     "ref": "TFQ-0610; atlas/projection_obstruction/zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md:R01-EMERGENT-CAUSALITY"
+     "ref": "TFQ-0610; atlas/projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md:R01-EMERGENT-CAUSALITY"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -7633,7 +7633,7 @@
     "admissions": [],
     "omega_counterpart": {
      "kind": "atlas_path",
-     "ref": "atlas/projection_obstruction/zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md:R02-RELATIONAL-SPINE"
+     "ref": "atlas/projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md:R02-RELATIONAL-SPINE"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []
@@ -7649,7 +7649,7 @@
     ],
     "omega_counterpart": {
      "kind": "atlas_path",
-     "ref": "atlas/projection_obstruction/zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md:R04-OPERATIONAL-STICKINESS"
+     "ref": "atlas/projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md:R04-OPERATIONAL-STICKINESS"
     },
     "verdict": "INTEGRATE_DOC",
     "verifier_corrections": []

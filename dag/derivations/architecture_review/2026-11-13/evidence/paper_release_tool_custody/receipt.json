@@ -115,14 +115,14 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/tools/rebuild_release.py",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/tools/rebuild_release.py",
           "line": 75,
           "end": 85
         },
         {
           "repo": "proposal_fidelity_protocol_pfp",
           "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
-          "path": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/tools/rebuild_release.py",
+          "path": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/tools/rebuild_release.py",
           "line": 75,
           "end": 85
         }
@@ -142,7 +142,7 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/004_role_non_impersonation_and_authority_preservation/code/deposit_paths.py",
+          "path": "papers/100_role_non_impersonation_and_authority_preservation/code/deposit_paths.py",
           "line": 96,
           "end": 106
         },
@@ -169,7 +169,7 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/030_authority_firewall_and_verification_limits/verify_deposit.py",
+          "path": "papers/190_authority_firewall_and_verification_limits/verify_deposit.py",
           "line": 176,
           "end": 186
         },
@@ -196,7 +196,7 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/003_representation_abundance_is_not_physical_authority/scripts/regen_sha256sums.py",
+          "path": "papers/090_representation_abundance_is_not_physical_authority/scripts/regen_sha256sums.py",
           "line": 72,
           "end": 82
         },
@@ -223,7 +223,7 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/003_representation_abundance_is_not_physical_authority/scripts/paper_spine.py",
+          "path": "papers/090_representation_abundance_is_not_physical_authority/scripts/paper_spine.py",
           "line": 53,
           "end": 63
         },
@@ -250,14 +250,14 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_release_envelope.py",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_release_envelope.py",
           "line": 70,
           "end": 80
         },
         {
           "repo": "proposal_fidelity_protocol_pfp",
           "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
-          "path": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/code/tests/test_release_envelope.py",
+          "path": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/code/tests/test_release_envelope.py",
           "line": 70,
           "end": 79
         }
@@ -276,7 +276,7 @@
     {
       "id": "lggr_authority_firewall",
       "repo": "local_green_global_red_lggr",
-      "root": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems",
+      "root": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems",
       "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
       "title": "The Authority Firewall: A Machine-Checked Separation of Evidence from Authority in Finite Systems",
       "manifest_sha256": "05cc6686f79193579d43023946df8ae0757b48b11f4aeb42704d3612ccecfa8f",
@@ -2132,7 +2132,7 @@
   "archive_checks": [
     {
       "package": "lggr_authority_firewall",
-      "archive_path": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems_2026-10-23.zip",
+      "archive_path": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems_2026-10-23.zip",
       "git_blob": "2024b80eca29e5dbf1e82fd96504154a0d7536dd",
       "archive_sha256": "99ac723251e86b114503d5b7a77972333d4449c65091589f36a1c33dcccb4277",
       "archive_manifest_sha256": "05cc6686f79193579d43023946df8ae0757b48b11f4aeb42704d3612ccecfa8f",

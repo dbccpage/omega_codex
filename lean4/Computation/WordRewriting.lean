@@ -8,7 +8,7 @@ Core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d
 `canonicalRegime`, `Step.map`/`Reach.of_map`, `GCtx`/`oneHole_iff_split`, `wordsLE`,
 `succList`, `reachB_iff`, `decideReachB_iff`, `verdict`, `not_closed_of_unbounded`,
 `replay_admitDatum_replicate`, `stepE_data_mono`, `supply_growth`), following the written
-proofs of `atlas/computation_complexity_pvnp/computation_proofs.md` sections 1.0 to 1.5 and 1.10.
+proofs of `atlas/090_computation_complexity_pvnp/computation_proofs.md` sections 1.0 to 1.5 and 1.10.
 The legacy file uses Lean 4.35 with Mathlib (`Finset`, `Fintype`, `Relation.ReflTransGen`,
 `Finset.card`); this module restates everything with lists and explicit enumerations over
 Lean 4.33 core.  `Step`, `Reach` and `inRules` are imported from `Computation.Rewriting`.

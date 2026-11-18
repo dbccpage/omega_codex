@@ -765,7 +765,7 @@ fn round2_and_audit_boundary_regressions() {
 // --- Receipt identity (stricter than the archived decoded-JSON comparison) ---
 
 fn committed(relative: &str) -> Value {
-    let path = repository_root().unwrap().join("atlas/archive/002_cognitive_warfare").join(relative);
+    let path = repository_root().unwrap().join("atlas/archive/100_cognitive_warfare").join(relative);
     serde_json::from_str(&fs::read_to_string(&path).unwrap()).unwrap()
 }
 
@@ -773,15 +773,15 @@ fn committed(relative: &str) -> Value {
 fn lean_free_suites_reproduce_committed_receipts_exactly() {
     assert_eq!(
         run_all_witnesses().unwrap(),
-        committed("009_compressed_assertions_and_epistemic_integrity/receipts/epistemic_witnesses.json")
+        committed("100_compressed_assertions_and_epistemic_integrity/receipts/epistemic_witnesses.json")
     );
     assert_eq!(
         run_experiment().unwrap(),
-        committed("009_compressed_assertions_and_epistemic_integrity/receipts/blind_source_experiment.json")
+        committed("100_compressed_assertions_and_epistemic_integrity/receipts/blind_source_experiment.json")
     );
     assert_eq!(
         run_situated_inquiry_suite().unwrap(),
-        committed("010_situated_inquiry_coupling_feedback_and_retained_distinctions/receipts/situated_inquiry_receipt.json")
+        committed("110_situated_inquiry_coupling_feedback_and_retained_distinctions/receipts/situated_inquiry_receipt.json")
     );
 }
 
@@ -789,7 +789,7 @@ fn lean_free_suites_reproduce_committed_receipts_exactly() {
 fn receipt_comparison_detects_a_changed_count() {
     use inquiry_boundary::papers_009_011::py::py_eq;
     let fresh = run_all_witnesses().unwrap();
-    let receipt = committed("009_compressed_assertions_and_epistemic_integrity/receipts/epistemic_witnesses.json");
+    let receipt = committed("100_compressed_assertions_and_epistemic_integrity/receipts/epistemic_witnesses.json");
     assert!(py_eq(&fresh, &receipt));
     let mut changed = receipt.clone();
     changed["counts"]["occupied_fiber_verdicts"] = json!(619);

@@ -5,7 +5,7 @@ Source: no legacy Lean. This is a new core-only derivation of the counting argum
 C. E. Shannon, "The synthesis of two-terminal switching circuits", Bell System Technical
 Journal 28 (1949), placed on the route of the computation integration plan
 (`integration_computation/PLAN.md`, step Boole -> Shannon, slice C03). The atlas
-(`atlas/computation_complexity_pvnp/from_first_mark_to_quantum_computing.md`) mentions
+(`atlas/090_computation_complexity_pvnp/from_first_mark_to_quantum_computing.md`) mentions
 circuits only in its section 5 (reversible embedding, no counting). No file of the legacy
 repository TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d is reconstructed here: its `lean4/Qc*`
 files concern quantum error correction, not Boolean circuit counting. Notation is

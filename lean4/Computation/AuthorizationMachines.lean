@@ -6,7 +6,7 @@ Core-only Lean 4.33 reconstruction of TFQM revision
 `lean4/AuthIncompleteness/DirectTM.lean`, `lean4/AuthIncompleteness/TokenCode.lean`,
 `lean4/AuthIncompleteness/TapeControl.lean`, `lean4/AuthIncompleteness/TapeTransition.lean`,
 `lean4/AuthIncompleteness/Replay.lean` (legacy: Lean 4.35 with Mathlib, although these five
-files use no Mathlib lemma), and of `atlas/computation_complexity_pvnp/computation_proofs.md`
+files use no Mathlib lemma), and of `atlas/090_computation_complexity_pvnp/computation_proofs.md`
 sections 3.3 items 3 and 4, 3.4 items 1, 3 and 4, and 3.5.
 
 Layer: operational specification (a direct finite-rule machine with a fuel-bounded evaluator,

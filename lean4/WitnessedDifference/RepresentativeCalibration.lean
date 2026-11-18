@@ -3,7 +3,7 @@
 
 Source: LGGR (local_green_global_red_lggr) at revision
 `0b026fac77076df047bcc77f2dfd6533d9e91f11`, path
-`papers/030_authority_firewall_and_verification_limits/lean4/Calibration.lean`
+`papers/190_authority_firewall_and_verification_limits/lean4/Calibration.lean`
 (`calibration_from_representatives`, `representatives_from_calibration`, `sharpness`,
 `example_complete`, `example_sharpness`); PFP (proposal_fidelity_protocol_pfp) at revision
 `8050c66900899771766f33e8f5fdd200b7dd9120`, path

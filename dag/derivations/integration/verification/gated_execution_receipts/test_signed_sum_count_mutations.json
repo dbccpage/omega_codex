@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/computation_signed_sum_count_verification.json": "eb5ebde32ce9635c30f8190c501d4a41f651f72e3ffc77169b3a0a2679bb2ef6",
-    "lean4/Computation/SignedSumCount.lean": "29e89b7a822d61dbde696d461aa58b8cfc8fc79ddbe2c4faf9d244b5ce4cae43",
+    "lean4/Computation/SignedSumCount.lean": "46375fa26924783ac462d82e6df647130bf484239116d4d24ab5d4a0a7bb6c75",
     "tests/test_signed_sum_count_mutations.py": "0fd72f8fdd6549bc4370716b7ca27a7b82af89272fcaa11c9305518b3f95fd02"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
