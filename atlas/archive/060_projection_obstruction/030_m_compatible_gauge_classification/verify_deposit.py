@@ -25,7 +25,7 @@ from pathlib import Path, PurePosixPath
 
 
 ROOT = Path(__file__).resolve().parent
-PAPER_STEM = "030_m_compatible_gauge_classification"
+PAPER_STEM = "m_compatible_gauge_classification"
 RELEASE_DATE = "2026-09-20"
 ARCHIVE_NAME = f"{PAPER_STEM}_{RELEASE_DATE}.zip"
 MANIFEST = ROOT / "SHA256SUMS"

@@ -2,7 +2,7 @@
 
 **Author:** Jeremy H. Carroll
 **Series:** 001_finite_obstruction_calculus
-**Paper Key:** `001_finite_obstruction_calculus/100_role_non_impersonation_and_authority_preservation`
+**Paper Key:** `001_finite_obstruction_calculus/004_role_non_impersonation_and_authority_preservation`
 **Version:** 1.3.0 (2026-10-16)
 **Prior record identifier:** [10.5281/zenodo.20710065](https://doi.org/10.5281/zenodo.20710065)
 **License:** Creative Commons Attribution 4.0 International (CC-BY-4.0)

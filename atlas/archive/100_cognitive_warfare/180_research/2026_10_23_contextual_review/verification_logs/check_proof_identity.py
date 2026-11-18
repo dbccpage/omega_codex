@@ -1,7 +1,7 @@
 from pathlib import Path
 import hashlib,json,zipfile
 r=Path.cwd()
-old=r.parent/'180_research/2026_10_23_contextual_review/historical_release/contextual_prediction_v1_8_2_2026-10-23.zip'
+old=r.parent/'research/2026_10_23_contextual_review/historical_release/contextual_prediction_v1_8_2_2026-10-23.zip'
 out=Path(r'C:\Users\a343o\.codex\visualizations\2026\10\21\01a15f49-0b77-7152-8513-136fd3bd1071\contextual_review_20261023')
 proofs={}
 with zipfile.ZipFile(old) as z:

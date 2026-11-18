@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Self-contained verification script for Paper 1 (080_certified_adaptive_quantum_dynamics).
+"""Self-contained verification script for Paper 1 (certified_adaptive_quantum_dynamics).
 
 Audits cryptographic checksums (SHA256SUMS), Zenodo deposit metadata (.zenodo.json),
 claim ledger mappings, executes the non-vacuous pytest suite with coverage,

@@ -15,7 +15,7 @@ from release_custody import identity, regular, snapshot
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = PACKAGE_ROOT / "SHA256SUMS"
-ARCHIVE_ROOT = "090_zero_container_relational_spacetime_and_witness_holonomy"
+ARCHIVE_ROOT = "zero_container_relational_spacetime_and_witness_holonomy"
 FIXED_TIME = (1980, 1, 1, 0, 0, 0)
 CREATE_SYSTEM_UNIX = 3
 

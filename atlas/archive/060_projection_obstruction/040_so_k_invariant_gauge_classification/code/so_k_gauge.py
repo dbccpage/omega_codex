@@ -1,6 +1,6 @@
 """
 Compatibility facade for so_k_gauge.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 """
 
 from __future__ import annotations

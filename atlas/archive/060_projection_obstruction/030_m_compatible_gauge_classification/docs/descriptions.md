@@ -1,4 +1,4 @@
-# Descriptions: 030_m_compatible_gauge_classification
+# Descriptions: m_compatible_gauge_classification
 
 ## Primary Description
 

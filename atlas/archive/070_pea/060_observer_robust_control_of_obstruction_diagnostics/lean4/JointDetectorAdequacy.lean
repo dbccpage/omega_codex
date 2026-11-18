@@ -3,7 +3,7 @@ import ObserverRobustControlCore
 
 /-!
 # Joint Detector Adequacy and Bounded Coordinate Diagnostics
-Package: `140_observer_robust_control_of_obstruction_diagnostics`
+Package: `019_observer_robust_control_of_obstruction_diagnostics`
 Module: `JointDetectorAdequacy`
 
 Formalizes:

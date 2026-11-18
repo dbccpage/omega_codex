@@ -8,7 +8,7 @@ PDF regeneration: `py -3.12 scripts/build_pdf.py`. This uses the canonical math-
 
 Author: Jeremy H. Carroll  
 Series: `001_finite_obstruction_calculus`  
-Paper Key: `001_finite_obstruction_calculus/170_finite_authority_and_non_terminal_computation`  
+Paper Key: `001_finite_obstruction_calculus/028_finite_authority_and_non_terminal_computation`  
 Version: 2.0.3 (2026-10-23)  
 License: Creative Commons Attribution 4.0 International (CC-BY-4.0) / Apache-2.0 (Code)  
 DOI: not assigned for this prepared edition.

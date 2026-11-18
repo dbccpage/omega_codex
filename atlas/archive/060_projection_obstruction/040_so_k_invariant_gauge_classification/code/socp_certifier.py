@@ -1,6 +1,6 @@
 """
 Second-Order Cone Programming (SOCP) Primal-Dual Certifier.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 
 Provides:
 - Primal-Dual SOCP Zero-Gap Certification:

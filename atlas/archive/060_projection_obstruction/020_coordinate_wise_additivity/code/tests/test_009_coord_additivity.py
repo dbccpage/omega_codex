@@ -1,4 +1,4 @@
-"""Comprehensive Unit Tests for 020_coordinate_wise_additivity core theorems, axioms, and counterexamples."""
+"""Comprehensive Unit Tests for coordinate_wise_additivity core theorems, axioms, and counterexamples."""
 
 from fractions import Fraction
 

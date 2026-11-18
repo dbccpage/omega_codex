@@ -1,7 +1,7 @@
 # Claim ledger — Local Green, Global Red (Part V)
 
-**Paper key:** `finite_obstruction_calculus/local_green_global_red/050_lggr_v_local_green_global_red`  
-**Paper ID:** `050_lggr_v_local_green_global_red` (formerly `029_local_green_global_red` / `PO-029`)  
+**Paper key:** `finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red`  
+**Paper ID:** `lggr_v_local_green_global_red` (formerly `029_local_green_global_red` / `PO-029`)  
 **Paper:** `lggr_v_local_green_global_red.md`  
 Identity: LGR · Canonical version: 1.3.2 (2026-10-15) · License: CC-BY-4.0  
 Author: Jeremy H. Carroll  

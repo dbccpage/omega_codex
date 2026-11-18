@@ -2,7 +2,7 @@ import Init.Omega
 
 /-!
 # Observer-Robust Control Core Formalization
-Package: `140_observer_robust_control_of_obstruction_diagnostics`
+Package: `019_observer_robust_control_of_obstruction_diagnostics`
 Module: `ObserverRobustControlCore`
 
 Defines:

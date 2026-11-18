@@ -2,7 +2,7 @@
 
 - **Status:** Active implementation paper (draft 0.1, 2026-11-15)
 - **Selection:** `N-OBS-02`, the portfolio's same-assertion finalist
-- **Companions:** [Paper 009](../100_compressed_assertions_and_epistemic_integrity/README.md), [Paper 010](../110_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md), [Paper 011](../120_institutions_shared_warrant_and_suppression_of_correction/README.md), [Paper 014](../150_evaluation_authority_separation/README.md), [derivation record](../../../dag/derivations/observer_context_2026_11_15/README.md)
+- **Companions:** [Paper 009](../009_compressed_assertions_and_epistemic_integrity/README.md), [Paper 010](../010_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md), [Paper 011](../011_institutions_shared_warrant_and_suppression_of_correction/README.md), [Paper 014](../014_evaluation_authority_separation/README.md), [derivation record](../../../dag/derivations/observer_context_2026_11_15/README.md)
 - **Outside pin:** [Abramsky and Brandenburger metadata](../../../runs/observer_context_2026-11-15/outside_sources/abramsky_brandenburger_1102.0264.json) for arXiv:1102.0264v7. The PDF is not copied into this archive.
 
 The same claim token, "the encounter was welcome", is presented before and after a synthetic consensual encounter. Worlds are the four pairs of a consent bit and a welcome bit. An observation is admitted only by the declared rule: a felt state is never evidence; a welcome or testimony observation is evidence only when the rule lists it and the consent bit is true.

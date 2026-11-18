@@ -1,6 +1,6 @@
 """
 End-to-end integration and certification tests for so_k_invariant_gauge_classification.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 """
 
 import pytest
@@ -12,7 +12,7 @@ def test_package_evaluator_passes_comprehensively() -> None:
     evaluator = PaperEvaluator()
     res = evaluator.evaluate()
 
-    assert res["paper_id"] == "040_so_k_invariant_gauge_classification"
+    assert res["paper_id"] == "so_k_invariant_gauge_classification"
     assert res["status"] == "EVALUATED_PASS"
 
     # Verify SO(k) invariance

@@ -18,11 +18,11 @@ scope. The five enlarged Genesis obligations remain open.
 ## Source and actual verification
 
 The primary source is
-`omega_engine_projects/030_finite_to_continuum`.
+`omega_engine_projects/finite_to_continuum`.
 Its project tests and demo regression were freshly replayed after the sync:
 
 ```powershell
-py -3.12 -m pytest -q omega_engine_projects/030_finite_to_continuum/tests omega_engine_projects/030_finite_to_continuum/demos/tests
+py -3.12 -m pytest -q omega_engine_projects/finite_to_continuum/tests omega_engine_projects/finite_to_continuum/demos/tests
 ```
 
 All 47 selected checks passed. This verifies the stated test cases, rather

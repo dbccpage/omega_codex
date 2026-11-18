@@ -18,7 +18,7 @@ if [[ -z "$NB" ]]; then
   fi
 fi
 echo
-echo " Intuitive notebook launcher — 050_vector_and_quantum_observer_geometries"
+echo " Intuitive notebook launcher — vector_and_quantum_observer_geometries"
 echo " Package root: $(pwd)"
 echo " Opening:      ${NB}"
 echo " Deps: jupyter + ipywidgets + numpy + scipy + matplotlib via uv"

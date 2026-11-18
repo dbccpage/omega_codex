@@ -3,7 +3,7 @@
 This deposit contains the complete research package for The Authority Firewall: A Machine-Checked Separation of Evidence from Authority in Finite Systems, authored by Jeremy H. Carroll.
 
 Series: 001_finite_obstruction_calculus  
-Paper ID: 001_finite_obstruction_calculus/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems  
+Paper ID: 001_finite_obstruction_calculus/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems  
 Version: 2.1.1 (2026-10-23)  
 
 ---

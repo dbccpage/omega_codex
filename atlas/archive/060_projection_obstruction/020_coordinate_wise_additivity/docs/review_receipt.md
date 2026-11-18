@@ -1,6 +1,6 @@
 # Repository-draft review — 2026-10-02
 
-Scope: GS-000, `020_coordinate_wise_additivity`, unpublished work following
+Scope: GS-000, `coordinate_wise_additivity`, unpublished work following
 canonical v6.1.1. No new public version or DOI is assigned.
 
 ## Findings and resulting changes

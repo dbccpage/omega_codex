@@ -175,7 +175,7 @@ mathematical result, full-profile certification, or external publication.
   No primitive-to-QM reconstruction or external deposit is claimed.
 - Decoupled the exploratory zero-container relational spacetime, emergent Lorentz causality,
   and Regge holonomy research program into dedicated standalone paper package
-  `090_zero_container_relational_spacetime_and_witness_holonomy`.
+  `zero_container_relational_spacetime_and_witness_holonomy`.
 - Restored `projection_obstruction.md` strictly to its core mathematical physics scope:
   short-time projection obstruction, boundary tangent-cone geometry, and Lieb-Robinson
   Duhamel prediction bounds.

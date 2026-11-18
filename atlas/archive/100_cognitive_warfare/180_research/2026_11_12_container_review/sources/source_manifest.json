@@ -19,7 +19,7 @@
   "available_alias_comparisons": [
     {
       "download_name": "carrier_relative_first_contact_v0.1.0.pdf",
-      "repository_path": "papers/090_carrier_relative_first_contact/sources/carrier_relative_first_contact_v0.1.0.pdf",
+      "repository_path": "papers/008_carrier_relative_first_contact/sources/carrier_relative_first_contact_v0.1.0.pdf",
       "download_sha256": "ce201d9e5b64183072fdc8a1cb259a978812e6158d7c5079fc13dca9fb5c696e",
       "checkout_sha256": "ce201d9e5b64183072fdc8a1cb259a978812e6158d7c5079fc13dca9fb5c696e",
       "raw_equal": true,
@@ -27,7 +27,7 @@
     },
     {
       "download_name": "first_contact_not_formula_transmission.pdf",
-      "repository_path": "papers/090_carrier_relative_first_contact/sources/first_contact_not_formula_transmission.pdf",
+      "repository_path": "papers/008_carrier_relative_first_contact/sources/first_contact_not_formula_transmission.pdf",
       "download_sha256": "3952ed53f1468506e9a7d28ebd86c03d9b47488501247275a4d0800e26dd999e",
       "checkout_sha256": "3952ed53f1468506e9a7d28ebd86c03d9b47488501247275a4d0800e26dd999e",
       "raw_equal": true,
@@ -35,7 +35,7 @@
     },
     {
       "download_name": "WTFATA.lean",
-      "repository_path": "papers/090_carrier_relative_first_contact/sources/WTFATA.lean",
+      "repository_path": "papers/008_carrier_relative_first_contact/sources/WTFATA.lean",
       "download_sha256": "501313f916ce7ae65588df8811bbb5e7df56151896eb36aac157c97e6fd928be",
       "checkout_sha256": "34cf6eb419ff3d39934f935a27d18172b464704d204ac17baebe8c5c159dd062",
       "raw_equal": false,
@@ -84,7 +84,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/README.md",
+      "path": "papers/002_institutions_that_can_know/README.md",
       "base_blob": "e64cf606a2b8cdd74461a2b12a5c8349af873c79",
       "base_sha256": "fe1ca98125cd7fbe5e439351b9a2de73db1090cc496d842d29d817b9fc5339b7",
       "working_tree_sha256_at_manifest": "fe1ca98125cd7fbe5e439351b9a2de73db1090cc496d842d29d817b9fc5339b7",
@@ -92,7 +92,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/code/institutional_reasoning.py",
+      "path": "papers/002_institutions_that_can_know/code/institutional_reasoning.py",
       "base_blob": "1fdc93fa08712867ecb91eb4459eb77a54ff4cdb",
       "base_sha256": "4de979a8906a50f677229e1f44d469b5c7508370b3ff626f3eebea1483904ee2",
       "working_tree_sha256_at_manifest": "4de979a8906a50f677229e1f44d469b5c7508370b3ff626f3eebea1483904ee2",
@@ -100,7 +100,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/code/tests/test_institutional_reasoning.py",
+      "path": "papers/002_institutions_that_can_know/code/tests/test_institutional_reasoning.py",
       "base_blob": "d7390b4f8143dc9e0f45bcb2a2b250939a1b74a0",
       "base_sha256": "03fa09fa59070ef6af3e94dab78edb1d8c69d31b005a692347a33a8fd9d82066",
       "working_tree_sha256_at_manifest": "03fa09fa59070ef6af3e94dab78edb1d8c69d31b005a692347a33a8fd9d82066",
@@ -108,7 +108,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/contracts/anomalon_institutional_reasoning.contract.yaml",
+      "path": "papers/002_institutions_that_can_know/contracts/anomalon_institutional_reasoning.contract.yaml",
       "base_blob": "d93e3a2768328e6d4b2b9774e163ac55e921da5b",
       "base_sha256": "b108e0515674b65d09e4a392f53069e656d8181accf7bc251eca5a957d32883d",
       "working_tree_sha256_at_manifest": "b108e0515674b65d09e4a392f53069e656d8181accf7bc251eca5a957d32883d",
@@ -116,7 +116,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/docs/claim_code_map.yaml",
+      "path": "papers/002_institutions_that_can_know/docs/claim_code_map.yaml",
       "base_blob": "4dfb2d813a46255613bff23309c8d4c8b65fd52c",
       "base_sha256": "9ed5d718abcd7079369468cf68e1c9257b9ae4ce7c75c0451dc4c14bc3c25e53",
       "working_tree_sha256_at_manifest": "9ed5d718abcd7079369468cf68e1c9257b9ae4ce7c75c0451dc4c14bc3c25e53",
@@ -124,7 +124,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/docs/lean_claim_map.md",
+      "path": "papers/002_institutions_that_can_know/docs/lean_claim_map.md",
       "base_blob": "e6b117d1b33b71fa4a570879081492950524db90",
       "base_sha256": "ea5a232a80c8031554354d499eb6e5dc36cda52d250c86ab7c519994a39b716b",
       "working_tree_sha256_at_manifest": "ea5a232a80c8031554354d499eb6e5dc36cda52d250c86ab7c519994a39b716b",
@@ -132,7 +132,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/institutions_that_can_know_claim_ledger.md",
+      "path": "papers/002_institutions_that_can_know/institutions_that_can_know_claim_ledger.md",
       "base_blob": "f04e812695baf1703e9904d437700619c817d939",
       "base_sha256": "a79ccf30f407fdef71cf79f378b85f72a8aa89cf60482e091f2984fa04ae97f4",
       "working_tree_sha256_at_manifest": "a79ccf30f407fdef71cf79f378b85f72a8aa89cf60482e091f2984fa04ae97f4",
@@ -140,7 +140,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/institutions_that_can_know_math_spine.json",
+      "path": "papers/002_institutions_that_can_know/institutions_that_can_know_math_spine.json",
       "base_blob": "3a16ec68413b100a6106d516b66d5556be0d74b0",
       "base_sha256": "e373f44b1d2179a24d7ff867484df6b4e27af99618ef4506276ea4aab059418a",
       "working_tree_sha256_at_manifest": "e373f44b1d2179a24d7ff867484df6b4e27af99618ef4506276ea4aab059418a",
@@ -148,7 +148,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/institutions_that_can_know_math_spine.md",
+      "path": "papers/002_institutions_that_can_know/institutions_that_can_know_math_spine.md",
       "base_blob": "7bd3e06a8605e28eb333521765fdcfc0ec34a113",
       "base_sha256": "8926ef1e44cbd0a06ddfff6c75fe0e9b66056f58763eeae8ac9a6e9e60d9baf1",
       "working_tree_sha256_at_manifest": "8926ef1e44cbd0a06ddfff6c75fe0e9b66056f58763eeae8ac9a6e9e60d9baf1",
@@ -156,7 +156,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/institutions_that_can_know_monograph.md",
+      "path": "papers/002_institutions_that_can_know/institutions_that_can_know_monograph.md",
       "base_blob": "24e408cff5bb659fcf5072ed8085f3f5809d7065",
       "base_sha256": "01aa2c1d27ee1d9667e91b75a8ecc44ee886e5b4f1ed59705974801b72d44a42",
       "working_tree_sha256_at_manifest": "01aa2c1d27ee1d9667e91b75a8ecc44ee886e5b4f1ed59705974801b72d44a42",
@@ -164,7 +164,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/lean4/Core.lean",
+      "path": "papers/002_institutions_that_can_know/lean4/Core.lean",
       "base_blob": "316e2b57abf031953dee56b28abf3342af40a085",
       "base_sha256": "4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4",
       "working_tree_sha256_at_manifest": "4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4",
@@ -172,7 +172,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/tools/replay_full_axiom_census.py",
+      "path": "papers/002_institutions_that_can_know/tools/replay_full_axiom_census.py",
       "base_blob": "cbf9501607f5494f2a498cf91be2fb3e795424ba",
       "base_sha256": "06902d8e84f6fc9dbb54d128a12986e44a05d0272b6e203fe76131908a0f1c4e",
       "working_tree_sha256_at_manifest": "06902d8e84f6fc9dbb54d128a12986e44a05d0272b6e203fe76131908a0f1c4e",
@@ -180,7 +180,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/tools/run_checks.py",
+      "path": "papers/002_institutions_that_can_know/tools/run_checks.py",
       "base_blob": "ce84e50bfe7cc06fb57a839df70dfca4d6f14161",
       "base_sha256": "2b45943909b5f79cd03f15de4f8683d627350d7d4442ede429704714446477a3",
       "working_tree_sha256_at_manifest": "2b45943909b5f79cd03f15de4f8683d627350d7d4442ede429704714446477a3",
@@ -188,7 +188,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/030_institutions_that_can_know/verify_deposit.py",
+      "path": "papers/002_institutions_that_can_know/verify_deposit.py",
       "base_blob": "89954e1347b421d4fe51fe934f807db777fdbc38",
       "base_sha256": "b51801c46711783a2a9f22fb8bd4e4786dbd24cbc8b7a1b88992e51e387a1aee",
       "working_tree_sha256_at_manifest": "b51801c46711783a2a9f22fb8bd4e4786dbd24cbc8b7a1b88992e51e387a1aee",
@@ -196,7 +196,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/050_institutional_knowledge_and_witnessed_difference/README.md",
+      "path": "papers/004_institutional_knowledge_and_witnessed_difference/README.md",
       "base_blob": "9bc13762875d9beb6941730fae823ed719112ceb",
       "base_sha256": "542ab0ba4a9c9c3f34ef1aadfc30620166980948ed5ffc362ae51ebec1961f84",
       "working_tree_sha256_at_manifest": "49ef82d3b548e72e4bd68e479556dc5c46bf2efcec6a78f7255ad0b0b68febdd",
@@ -204,7 +204,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/050_institutional_knowledge_and_witnessed_difference/sources/00_supplied_synthesis.md",
+      "path": "papers/004_institutional_knowledge_and_witnessed_difference/sources/00_supplied_synthesis.md",
       "base_blob": "c0405d5f939365308816e448d51f26c73ec92c1e",
       "base_sha256": "917a8b257e344c2dca9e911839d18c211afeab69921382644e177a19678c7cd7",
       "working_tree_sha256_at_manifest": "917a8b257e344c2dca9e911839d18c211afeab69921382644e177a19678c7cd7",
@@ -212,7 +212,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/060_cognitive_warfare_and_optimization/README.md",
+      "path": "papers/005_cognitive_warfare_and_optimization/README.md",
       "base_blob": "62ddaf2b85833d3a49a1a9b4dde4f3f4cfeb5937",
       "base_sha256": "f02782e99588ce23fc76136ebd150a15dfd3eb6e5d1657986d501be94684fe7f",
       "working_tree_sha256_at_manifest": "29314eb1d10d1ebe14db4f5c5f9b2c469ab656bd1833e63b43452f3bb904b76a",
@@ -220,7 +220,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/060_cognitive_warfare_and_optimization/case_contract.md",
+      "path": "papers/005_cognitive_warfare_and_optimization/case_contract.md",
       "base_blob": "fc8ee0abfdb095c005f3a22fcc031a8779e6c5cc",
       "base_sha256": "657943ce463ed77f392047ee23d05ea4427ae78a3f0626dc39d0acec498003df",
       "working_tree_sha256_at_manifest": "9cf6ccbeaec722fe016626dc3f0b03690f6526ef3c44b1828b6d6d1f8b36ba3c",
@@ -228,7 +228,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/060_cognitive_warfare_and_optimization/review.md",
+      "path": "papers/005_cognitive_warfare_and_optimization/review.md",
       "base_blob": "0445be679a2c32844b8489aa1e2ef84344fa4f48",
       "base_sha256": "b98d71ea1ac6c28b54c965abebb151149345ccae9b822582d8dad273f0964ac7",
       "working_tree_sha256_at_manifest": "ba0951d64535c415feab95242b2b0ac8fb077577a0c95b91a3c7f28d50c00e4f",
@@ -236,7 +236,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/070_uncertainty_abstraction_and_observer_limits/README.md",
+      "path": "papers/006_uncertainty_abstraction_and_observer_limits/README.md",
       "base_blob": "9a200a0cd62ac14c26693a1e6d63bb6ece33843d",
       "base_sha256": "05ae20f2ed62ffdf7da8a7ea499856ca51c367db529415de6d277b13bbce5f71",
       "working_tree_sha256_at_manifest": "6e08ff6242db6210779e570075f7af44c209211d8d819cf4dd5c5df8bd64cb30",
@@ -244,7 +244,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/070_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py",
+      "path": "papers/006_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py",
       "base_blob": "9b3b7ff65580ed4312a1c22be2b379b47801c171",
       "base_sha256": "478d290fe3f17c5640906a53786530e396c9a09a02b7c72144dc5335baae2bf6",
       "working_tree_sha256_at_manifest": "aa1e1f80ab32d06cd7299d066b63c8f22490521f3a628c96b863ca3c00c55889",
@@ -252,7 +252,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/080_mathematics_without_a_human_container/README.md",
+      "path": "papers/007_mathematics_without_a_human_container/README.md",
       "base_blob": "d90bd26b00e556a7a1cc156e81ebbada341a49bd",
       "base_sha256": "5e4874673b7dcb20f0fafe3df0e7a2b487e29e1f6c608a2027cbc96454927e56",
       "working_tree_sha256_at_manifest": "dbcc695b2dd8bdf7ace7824bd2125751e20afd6c7e232dff80ba040cf511a94d",
@@ -260,7 +260,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/080_mathematics_without_a_human_container/code/architectures.py",
+      "path": "papers/007_mathematics_without_a_human_container/code/architectures.py",
       "base_blob": "33d7d6057041ac9b8f77f885987ff419bb5b0971",
       "base_sha256": "2769ea3b3fd2121cf823f357a2fac136d0597b8daee280fca5aed4fe99325868",
       "working_tree_sha256_at_manifest": "ecd7e3adcb49f0723617c33de6d93349b5521cb4edbf1e4aadf2795d458bdbe7",
@@ -268,7 +268,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/080_mathematics_without_a_human_container/code/obs_factor.py",
+      "path": "papers/007_mathematics_without_a_human_container/code/obs_factor.py",
       "base_blob": "5c2bf7f9ddd9b6dfc6e137bf1cc50c954ad5351f",
       "base_sha256": "2a71b6905b7db6de5fbd44ece9f77aac539f1afa8063973aa042da20a3f4234b",
       "working_tree_sha256_at_manifest": "d03646787030c258ff63e852c50ebb313f138fcd747be70a6f2a55b0205a04ba",
@@ -276,7 +276,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/080_mathematics_without_a_human_container/lean/ObserverBridge.lean",
+      "path": "papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean",
       "base_blob": "2926c7156bc3fd0ea2ed45a432d2998a4efd8a78",
       "base_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
       "working_tree_sha256_at_manifest": "e5e75e288d23b0b4c91a66f00b20f1d94a85e8a59a8089d02a64806d0c34cb1e",
@@ -284,7 +284,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/080_mathematics_without_a_human_container/receipts/verification.json",
+      "path": "papers/007_mathematics_without_a_human_container/receipts/verification.json",
       "base_blob": "fcc3c0de43453bd9edf77ae66255d9982d37c75b",
       "base_sha256": "2d54d4ef233c1d09c34ecb130ab429018e586ce4a8e498d7d68c13ead6cc75e9",
       "working_tree_sha256_at_manifest": "c6a7909e49191944da1dbf8f46200ab1ecedc6f4efa4c86dbfd24299918832b4",
@@ -292,7 +292,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/090_carrier_relative_first_contact/README.md",
+      "path": "papers/008_carrier_relative_first_contact/README.md",
       "base_blob": "246f18cc3847dd8d8599d8df1c6128355b35df8a",
       "base_sha256": "188b093afd138f24d468641c008f600e0aa4dad34af37805382a37b3a0a8d278",
       "working_tree_sha256_at_manifest": "4c07c14e8d13130a9d59c315603ea8ddfea3ce517212aca153fa245c43079bd7",
@@ -300,7 +300,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/090_carrier_relative_first_contact/lean/CarrierBridge.lean",
+      "path": "papers/008_carrier_relative_first_contact/lean/CarrierBridge.lean",
       "base_blob": "7d69aee9a60acc36990254fe7d0de24ae0a95d74",
       "base_sha256": "3f6d29ad471da2cdd8b7a6ee5c0c0f8249fb401ae5200ef583742d821730142a",
       "working_tree_sha256_at_manifest": "8239f2ecfd613ad8ce90972c18988ce2752cb5f2ad3c1365e9e1eeb16f462072",
@@ -308,7 +308,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/090_carrier_relative_first_contact/lean/WTFATA.lean",
+      "path": "papers/008_carrier_relative_first_contact/lean/WTFATA.lean",
       "base_blob": "42abe434ccd09aaf44cc257955400a65e2cbc70b",
       "base_sha256": "501313f916ce7ae65588df8811bbb5e7df56151896eb36aac157c97e6fd928be",
       "working_tree_sha256_at_manifest": "34cf6eb419ff3d39934f935a27d18172b464704d204ac17baebe8c5c159dd062",
@@ -316,7 +316,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/090_carrier_relative_first_contact/receipts/verification.json",
+      "path": "papers/008_carrier_relative_first_contact/receipts/verification.json",
       "base_blob": "16ce43ddf4f12c1c40731e33c8a4a6b5fb75c8be",
       "base_sha256": "589cfe33131ac9162ad60759f526bfeafefb8894110a2b8fa3d96814abb3dfd8",
       "working_tree_sha256_at_manifest": "b58ed4956d46800e92c9a2a456eb71be6e93b5a3bde6832b69c5b9baf85ff54d",
@@ -324,7 +324,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/090_carrier_relative_first_contact/sources/WTFATA.lean",
+      "path": "papers/008_carrier_relative_first_contact/sources/WTFATA.lean",
       "base_blob": "42abe434ccd09aaf44cc257955400a65e2cbc70b",
       "base_sha256": "501313f916ce7ae65588df8811bbb5e7df56151896eb36aac157c97e6fd928be",
       "working_tree_sha256_at_manifest": "34cf6eb419ff3d39934f935a27d18172b464704d204ac17baebe8c5c159dd062",
@@ -332,7 +332,7 @@
       "scope": "review source or executed verification dependency; not all declarations independently audited"
     },
     {
-      "path": "papers/090_carrier_relative_first_contact/sources/carrier_relative_first_contact_v0.1.0.pdf",
+      "path": "papers/008_carrier_relative_first_contact/sources/carrier_relative_first_contact_v0.1.0.pdf",
       "base_blob": "7d53e92165ced82ee035868c1b9b1c3124a3f9eb",
       "base_sha256": "ce201d9e5b64183072fdc8a1cb259a978812e6158d7c5079fc13dca9fb5c696e",
       "working_tree_sha256_at_manifest": "ce201d9e5b64183072fdc8a1cb259a978812e6158d7c5079fc13dca9fb5c696e",
@@ -340,7 +340,7 @@
       "scope": "hash comparison only; text reviewed through README transcription"
     },
     {
-      "path": "papers/090_carrier_relative_first_contact/sources/first_contact_not_formula_transmission.pdf",
+      "path": "papers/008_carrier_relative_first_contact/sources/first_contact_not_formula_transmission.pdf",
       "base_blob": "27aed896b8226487caa1b453d10256e0276aa023",
       "base_sha256": "3952ed53f1468506e9a7d28ebd86c03d9b47488501247275a4d0800e26dd999e",
       "working_tree_sha256_at_manifest": "3952ed53f1468506e9a7d28ebd86c03d9b47488501247275a4d0800e26dd999e",

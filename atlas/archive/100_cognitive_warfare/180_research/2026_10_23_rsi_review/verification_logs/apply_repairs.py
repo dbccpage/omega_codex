@@ -1,10 +1,10 @@
 from pathlib import Path
 import ast, hashlib, json, shutil
 
-root = Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\010_relational_reasoning_and_rsi_impossibility')
+root = Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\000_relational_reasoning_and_rsi_impossibility')
 work = Path(__file__).parent
 packet = Path(r'C:\Users\a343o\Downloads\rsi_review_2026-10-23')
-evidence = root.parent / '180_research' / '2026_10_23_rsi_review'
+evidence = root.parent / 'research' / '2026_10_23_rsi_review'
 evidence.mkdir(exist_ok=True)
 shutil.copytree(packet, evidence / 'supplied_packet', dirs_exist_ok=True)
 shutil.copy2(Path(r'C:\Users\a343o\.codex\attachments\f16d4309-db64-41ed-9ed9-e5d526c832ef\Pasted text.txt'), evidence / 'pasted_review.txt')

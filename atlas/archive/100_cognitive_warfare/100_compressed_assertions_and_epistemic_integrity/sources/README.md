@@ -18,9 +18,9 @@ Cited by path and commit (neither modified nor mirrored destructively inside thi
 
 ## Primary Referenced Cogwar Files
 
-- [Paper 002: Institutions That Can Know](../../030_institutions_that_can_know/README.md) (sealed deposit; untouched)
-- [Paper 004: Institutional knowledge and witnessed difference](../../050_institutional_knowledge_and_witnessed_difference/README.md) (audited snapshot; untouched)
-- [Paper 005: Cognitive warfare and optimization](../../060_cognitive_warfare_and_optimization/README.md) and [case_contract.md](../../060_cognitive_warfare_and_optimization/case_contract.md) (audited snapshots; untouched)
-- [Paper 006: Uncertainty to whom?](../../070_uncertainty_abstraction_and_observer_limits/README.md) (audited snapshot; untouched)
+- [Paper 002: Institutions That Can Know](../../002_institutions_that_can_know/README.md) (sealed deposit; untouched)
+- [Paper 004: Institutional knowledge and witnessed difference](../../004_institutional_knowledge_and_witnessed_difference/README.md) (audited snapshot; untouched)
+- [Paper 005: Cognitive warfare and optimization](../../005_cognitive_warfare_and_optimization/README.md) and [case_contract.md](../../005_cognitive_warfare_and_optimization/case_contract.md) (audited snapshots; untouched)
+- [Paper 006: Uncertainty to whom?](../../006_uncertainty_abstraction_and_observer_limits/README.md) (audited snapshot; untouched)
 - [Longitudinal experiment documentation](../../../../documentation/experiments/longitudinal.md) and [witnessed_decisions/longitudinal.py](../../../../dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/longitudinal.py)
 - [WholeFiberAcceptance.lean](../../../../lean4/WholeFiberAcceptance.lean) and [Institution.lean](../../../../lean4/Institution.lean)

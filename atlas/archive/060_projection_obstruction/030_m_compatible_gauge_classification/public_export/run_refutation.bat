@@ -7,7 +7,7 @@ if not exist "%NB%" (
   exit /b 1
 )
 echo.
-echo  Refutation sandbox launcher — 030_m_compatible_gauge_classification
+echo  Refutation sandbox launcher — m_compatible_gauge_classification
 echo  Package root: %CD%
 echo  Opening:      %NB%
 echo  Deps: jupyter + ipywidgets + numpy + matplotlib via uv

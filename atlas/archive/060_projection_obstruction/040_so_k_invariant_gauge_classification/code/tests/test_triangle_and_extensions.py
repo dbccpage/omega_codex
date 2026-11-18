@@ -1,6 +1,6 @@
 """
 Unit tests for Triangle Separation and Analytical Cycle Analytics.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 """
 
 import math

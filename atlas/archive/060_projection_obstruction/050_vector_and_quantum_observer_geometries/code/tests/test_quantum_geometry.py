@@ -1,6 +1,6 @@
 """
 Tests for quantum observer geometries, Schatten norms, and Helstrom dual solvers.
-Paper: GS-003 (050_vector_and_quantum_observer_geometries)
+Paper: GS-003 (vector_and_quantum_observer_geometries)
 AuthorityEffect: None.
 """
 

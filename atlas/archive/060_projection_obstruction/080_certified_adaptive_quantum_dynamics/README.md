@@ -98,7 +98,7 @@ and excludes the outer ZIP itself, caches, and transient scratch. The retained
 LaTeX log and auxiliary files document the manuscript build.
 Rebuilding never publishes to Zenodo.
 
-After extracting the ZIP, enter its `080_certified_adaptive_quantum_dynamics`
+After extracting the ZIP, enter its `certified_adaptive_quantum_dynamics`
 directory and use:
 
 ~~~bash

@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "020_coordinate_wise_additivity"
+name = "coordinate_wise_additivity"
 version = "6.1.1+repository.draft"
-description = "Projection Obstruction research package — 020_coordinate_wise_additivity"
+description = "Projection Obstruction research package — coordinate_wise_additivity"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
