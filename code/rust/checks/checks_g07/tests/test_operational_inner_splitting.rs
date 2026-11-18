@@ -208,3 +208,43 @@ fn phase_coupled_mixing_selects_isotropic_and_distinguishes_orientation() {
     assert_eq!((norm_sq_pair(mp.0), norm_sq_pair(mp.1)), (0, 4));
     assert_eq!((norm_sq_pair(mn.0), norm_sq_pair(mn.1)), (4, 0));
 }
+
+#[test]
+fn archimedean_escape_witness_refuses_i64_overflow_instead_of_wrapping() {
+    assert_eq!(
+        archimedean_escape_witness(Ratio::from_integer(0), Ratio::from_integer(5)),
+        None
+    );
+    // Product (|gn| + 1) * bd = (10^7 + 1) * 10^12 = 10^19 + 10^12 > i64::MAX must return None,
+    // never wrapping to a non-positive false witness in --release.
+    assert_eq!(
+        archimedean_escape_witness(
+            Ratio::new(1, 1_000_000_000_000i128),
+            Ratio::new(10_000_000i128, 1)
+        ),
+        None
+    );
+    // Denominator exceeding i64::MAX and numerator at i128::MIN must both refuse cleanly.
+    assert_eq!(
+        archimedean_escape_witness(
+            Ratio::new(1, (i64::MAX as i128) + 1),
+            Ratio::from_integer(0)
+        ),
+        None
+    );
+    assert_eq!(
+        archimedean_escape_witness(Ratio::from_integer(-1), Ratio::from_integer(i128::MIN)),
+        None
+    );
+    // Exact boundary witness r == i64::MAX (|gn| + 1 == i64::MAX, bd == 1) succeeds and satisfies escape.
+    let beta = Ratio::from_integer(1);
+    let gamma = Ratio::from_integer((i64::MAX as i128) - 1);
+    let (p, r) = archimedean_escape_witness(beta, gamma).expect("fits at i64::MAX");
+    assert_eq!((p, r), (-1, i64::MAX));
+    let lhs = Ratio::from_integer(2)
+        * Ratio::from_integer(r as i128)
+        * Ratio::from_integer(p as i128)
+        * beta
+        + Ratio::from_integer((p * p) as i128) * gamma;
+    assert!(lhs < Ratio::from_integer(0));
+}

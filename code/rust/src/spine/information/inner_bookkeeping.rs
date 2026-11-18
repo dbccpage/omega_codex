@@ -21,19 +21,25 @@ use num_traits::Signed;
 pub type Q = Ratio<i128>;
 pub type Pair = (i64, i64);
 
+const OUT_OF_RANGE: &str = "inner_bookkeeping: exact value out of the i64 range (no verdict)";
+
+fn ck<T>(x: Option<T>) -> T {
+    x.expect(OUT_OF_RANGE)
+}
+
 /// First inner-mixing convention `M(m, n) = (m + n, m - n)`.
 pub fn m_op(z: Pair) -> Pair {
-    (z.0 + z.1, z.0 - z.1)
+    (ck(z.0.checked_add(z.1)), ck(z.0.checked_sub(z.1)))
 }
 
 /// Second inner-mixing convention `M'(m, n) = (m - n, m + n)`.
 pub fn m_prime_op(z: Pair) -> Pair {
-    (z.0 - z.1, z.0 + z.1)
+    (ck(z.0.checked_sub(z.1)), ck(z.0.checked_add(z.1)))
 }
 
 /// Second-coordinate sign flip `D(m, n) = (m, -n)`.
 pub fn d_op(z: Pair) -> Pair {
-    (z.0, -z.1)
+    (z.0, ck(z.1.checked_neg()))
 }
 
 /// Coordinate exchange `K(m, n) = (n, m)`.
@@ -43,15 +49,16 @@ pub fn k_op(z: Pair) -> Pair {
 
 /// Quarter turn `J(m, n) = (-n, m)` (multiplication by `i` on `Z[i]`).
 pub fn j_op(z: Pair) -> Pair {
-    (-z.1, z.0)
+    (ck(z.1.checked_neg()), z.0)
 }
 
 /// Partial integer inverse `I_in(u, v) = ((u + v) / 2, (u - v) / 2)` on `u === v (mod 2)`.
 pub fn i_in_even(z: Pair) -> Option<Pair> {
-    if (z.0 - z.1).rem_euclid(2) != 0 {
+    if (z.0 & 1) != (z.1 & 1) {
         return None;
     }
-    Some(((z.0 + z.1) / 2, (z.0 - z.1) / 2))
+    let (u, v) = (z.0 as i128, z.1 as i128);
+    Some((((u + v) / 2) as i64, ((u - v) / 2) as i64))
 }
 
 /// Binary quadratic form `q_{A, B, C}(m, n) = A m^2 + 2 B m n + C n^2`.
@@ -113,16 +120,12 @@ pub fn forward_monoid_level(len: usize) -> BTreeSet<[[i64; 2]; 2]> {
     let mat_m = [[1i64, 1], [1, -1]];
     let mat_mp = [[1i64, -1], [1, 1]];
     let mul2 = |x: [[i64; 2]; 2], y: [[i64; 2]; 2]| -> [[i64; 2]; 2] {
-        [
-            [
-                x[0][0] * y[0][0] + x[0][1] * y[1][0],
-                x[0][0] * y[0][1] + x[0][1] * y[1][1],
-            ],
-            [
-                x[1][0] * y[0][0] + x[1][1] * y[1][0],
-                x[1][0] * y[0][1] + x[1][1] * y[1][1],
-            ],
-        ]
+        let dot = |r: usize, c: usize| -> i64 {
+            ck(x[r][0]
+                .checked_mul(y[0][c])
+                .and_then(|a| a.checked_add(x[r][1].checked_mul(y[1][c])?)))
+        };
+        [[dot(0, 0), dot(0, 1)], [dot(1, 0), dot(1, 1)]]
     };
     let mut level = BTreeSet::new();
     level.insert([[1, 0], [0, 1]]);
