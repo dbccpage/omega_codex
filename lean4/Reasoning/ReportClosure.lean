@@ -16,13 +16,12 @@ it, be him"). It fails at the step from "this report omits a distinction" to
   residue relative to the declared family, not one that survives every
   enlargement of it.
 * `indicator_sharp`: with indicator reports only, dropping any one leaves a
-  residue, so `n - 1` reports can all be needed.
+  residue. That all `n - 1` can be needed is the Rust check.
 * `combined_reports`: two reports each insufficient, jointly sufficient.
-* `copy_protocol`: at a reunion where the arrangement returns and the relative
-  count changes by 1 (tallies 2 and 1), each self-tally descends through a
-  report the other holds once the tallies are sent across.
+* `copy_protocol`: at a reunion the arrangement returns, the relative count
+  changes by 1 (tallies 2 and 1), and each self-tally is a function of itself.
 * `faithful_report`: a readout always descends through a faithful copy of
-  itself.
+  itself. Descent through the copy sent across is the Rust replay.
 * `relative_offset`: tallies known only through differences along links are
   fixed up to one constant on everything a root reaches.
 * `counter_lift`: if the full state carries its counter, every closed walk of
@@ -38,7 +37,7 @@ it, be him"). It fails at the step from "this report omits a distinction" to
 
 Terms used: `S0_lean_core_host`. Owed (OWE-11004): any phenomenal reading of a
 tally or of a predicate. Not claimed: that experience is or is not a tally.
-Source: GPT-6 Astra Pro, "finite mind" (2026-11-18), verdict C; re-derived.
+Source: an external write-up, "finite mind" (2026-11-18), verdict C; re-derived.
 -/
 set_option autoImplicit false
 set_option linter.unusedSectionVars false
@@ -156,8 +155,9 @@ theorem faithful_report (a : Fin n → Int) : ∃ g : Int → Int, ∀ x, a x = 
   ⟨id, fun _ => rfl⟩
 
 /-- The copy protocol at a reunion. Records: departure `0`, reunion `1`. The
-arrangement is `0` at both; tallies `C_A = (0, 2)`, `C_B = (0, 1)`. At the
-reunion each sends the other its count: B holds `r_B = C_A`, A holds `r_A = C_B`. -/
+arrangement is `0` at both; tallies `C_A = (0, 2)`, `C_B = (0, 1)`. The
+theorem records the return, the relative change of 1, and that each tally
+is a function of itself. -/
 def arrangement : Fin 2 → Fin 1 := fun _ => 0
 def tallyA : Fin 2 → Int := fun x => if x.val = 1 then 2 else 0
 def tallyB : Fin 2 → Int := fun x => if x.val = 1 then 1 else 0
