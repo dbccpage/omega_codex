@@ -3604,12 +3604,12 @@
     },
     "DER-45": {
       "id": "DER-45",
-      "code": "WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION",
+      "code": "WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses",
+      "title": "Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses",
       "current_coverage": {
         "lean_theorems_count": 8,
         "rust_checks": [
@@ -3625,7 +3625,7 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal distinguishability. Vulnerability: This module has zero dedicated Python tests in tests/; it relies entirely on check_primitive_difference.py.",
+        "soundness_critique": "Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal distinguishability. Vulnerability: This module has zero dedicated Python tests in tests/; it relies entirely on check_primitive_difference.py.",
         "prose_vs_code": "Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanization leaves evaluation unexercised in Python.",
         "boundaries_and_assumptions": "Boundary conditions: Zero admissions (complete collapse of distinction); singleton admission sets. Unstated assumption: admissions are discrete propositions."
       },
@@ -3636,14 +3636,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal...",
+        "Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal...",
         "Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] Dedicated Python unit test suite in tests/ for PrimitiveAdmissionFloor",
+        "[Adversary 1 - Formal Soundness] Dedicated Python unit test suite in tests/ for PrimitiveTermsFloor",
         "[Adversary 1 - Formal Soundness] Lean boundary theorem for zero-admission reduction.",
-        "[Adversary 2 - Mechanization] Dedicated standalone Python unit tests mechanizing the mathematical structures of WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION (currently binds only to Lean meta-validation scripts).",
+        "[Adversary 2 - Mechanization] Dedicated standalone Python unit tests mechanizing the mathematical structures of WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION (currently binds only to Lean meta-validation scripts).",
         "[Adversary 2 - Mechanization] Input validation unit tests for edge-case carriers (empty sets, singletons, boundary dimensions) in DER-45.",
         "[Adversary 2 - Mechanization] Direct computation unit tests checking theorem invariants (8 theorems) in an executable Python engine."
       ],
@@ -3656,12 +3656,12 @@
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Replay test checking that stripping S1 or S2 from the dependency graph blocks all downstream builds.",
         "[Adversary 2 - Mechanization] Full chain multi-stage execution tests tracing from initial mark '<>' through 1_PRE_SEAL_MARK_AND_TORSOR including DER-45.",
-        "[Adversary 2 - Mechanization] Multi-round replay tests evaluating WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION across repeated update cycles under non-zero admission and retention costs.",
+        "[Adversary 2 - Mechanization] Multi-round replay tests evaluating WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION across repeated update cycles under non-zero admission and retention costs.",
         "[Adversary 2 - Mechanization] Cross-facet correspondence e2e tests asserting that Lean theorem outputs, Python execution states, and prose bounds for DER-45 yield identical numerical results."
       ],
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] Mutate admission floor condition by omitting one required admission witness; verify that the proof fails closed.",
-        "[Adversary 2 - Mechanization] Operator inversion mutation tests (flipping equality, order relations, or boolean connectives in WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION checks).",
+        "[Adversary 2 - Mechanization] Operator inversion mutation tests (flipping equality, order relations, or boolean connectives in WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION checks).",
         "[Adversary 2 - Mechanization] Constant perturbation mutation tests (incrementing/decrementing carrier sizes, dimension bounds, or budget thresholds in DER-45).",
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-45 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-45 causes check failure)."
@@ -13264,8 +13264,8 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission Floor Subsingleton Refusal over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
-        "prose_vs_code": "Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveAdmissionFloor and executable Python checks in code/python/src/wdp/genesis_bridges/primitive_floor.py.",
+        "soundness_critique": "Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission Floor Subsingleton Refusal over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
+        "prose_vs_code": "Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and executable Python checks in code/python/src/wdp/genesis_bridges/primitive_floor.py.",
         "boundaries_and_assumptions": "Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host."
       },
       "adversary_2_findings": {
@@ -13275,15 +13275,15 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admiss...",
-        "Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveAdmissionFloor a...",
+        "Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admiss...",
+        "Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor a...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PrimitiveAdmissionFloor",
+        "[Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PrimitiveTermsFloor",
         "[Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/genesis_bridges/primitive_floor.py.",
         "[Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/genesis_bridges/primitive_floor.py for TFQ-0630.",
-        "[Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor against Python oracle outputs."
+        "[Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor against Python oracle outputs."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) and adjacent stage derivations.",
@@ -13291,14 +13291,14 @@
         "[Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0630."
       ],
       "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.PrimitiveAdmissionFloor through code/python/src/wdp/genesis_bridges/primitive_floor.py.",
+        "[Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.PrimitiveTermsFloor through code/python/src/wdp/genesis_bridges/primitive_floor.py.",
         "[Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0630 from Lean receipt check to Python oracle evaluation.",
         "[Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0630 achieves PERFECTED correspondence."
       ],
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/genesis_bridges/primitive_floor.py and verify fail-closed refusal.",
         "[Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/genesis_bridges/primitive_floor.py for TFQ-0630.",
-        "[Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0630 fails closed when WitnessedDifference.PrimitiveAdmissionFloor source digest is altered."
+        "[Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0630 fails closed when WitnessedDifference.PrimitiveTermsFloor source digest is altered."
       ],
       "existing_tests_execution_evidence": []
     },
@@ -18817,7 +18817,7 @@
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] Checked agreement statement between the local readings and PointedRelation, PrimitiveAdmissionFloor and PrimitiveDifference, where agreement is by inspection only",
+        "[Adversary 1 - Formal Soundness] Checked agreement statement between the local readings and PointedRelation, PrimitiveTermsFloor and PrimitiveDifference, where agreement is by inspection only",
         "[Adversary 1 - Formal Soundness] Python enumeration of the 51 countermodel tables.",
         "[Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of NineReadings in Python.",
         "[Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.",
