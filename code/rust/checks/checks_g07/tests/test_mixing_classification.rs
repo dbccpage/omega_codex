@@ -273,3 +273,47 @@ mod inner_separability {
         }
     }
 }
+
+mod unit_calibration {
+    use omega_codex_kernels::spine::information::mixing_classification::{
+        e_norm, gaussian_box, m_map, mark, coprime_weight_on_lattice, value_gcd_on_box,
+    };
+
+    #[test]
+    fn rescaling_keeps_the_laws() {
+        for w in 1..=4i128 {
+            for z in gaussian_box(4) {
+                let q = |z| w * e_norm(z);
+                assert_eq!(q(z), q((z.0, 0)) + q((0, z.1)));
+                assert_eq!(q(m_map(z)), 2 * q(z));
+            }
+            assert_eq!(w * e_norm((1, 0)), w);
+        }
+    }
+
+    #[test]
+    fn coprime_count_and_marks() {
+        let g: Vec<_> = (0..=4).map(|w| value_gcd_on_box(w, 3)).collect();
+        assert_eq!(g, vec![0, 1, 2, 3, 4]);
+        for z in gaussian_box(4) {
+            let (a, b) = ((z.0 as i128).abs(), (z.1 as i128).abs());
+            assert_eq!(e_norm(z) - mark(z), a * (a - 1) + b * (b - 1));
+            assert_eq!(e_norm(z) == mark(z), a <= 1 && b <= 1);
+        }
+    }
+
+    #[test]
+    fn lattice_table_and_normalization() {
+        assert_eq!(
+            [0, 1, -1].map(|r| coprime_weight_on_lattice(r, 3)),
+            [(1, 1), (1, 2), (2, 1)]
+        );
+        // a normalization over S = {(1,0),(0,1),(1,1)} fixes w = 1/4; ratios do not move with w
+        let s = [(1, 0), (0, 1), (1, 1)];
+        assert_eq!(s.iter().map(|&z| e_norm(z)).sum::<i128>(), 4);
+        for w in 1..=3i128 {
+            assert_eq!((w * e_norm((1, 1))) * e_norm((1, 0)), (w * e_norm((1, 0))) * e_norm((1, 1)));
+            assert_eq!(w * e_norm((1, 0)), w * mark((1, 0)));
+        }
+    }
+}

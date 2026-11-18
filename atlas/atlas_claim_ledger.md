@@ -42378,3 +42378,59 @@ OWED interpretive term: DER-12304 fixes the readout as w (m^2 + n^2) with w >= 0
 
 - [Derivation](../dag/derivations/12_l1_to_l2/der_12304_inner_separability.md) · raised by [DER-12304](#der-12304)
 - Defines terms: `weight_as_probability_terms` · bears on [IMG-03](#img-03)
+
+<a id="der-12305"></a>
+
+## DER-12305 · No rescaling-invariant law fixes the weight of the square readout; coprime counting or one-atom agreement with the mark count fixes it at 1
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+In lean4/WitnessedDifference/UnitCalibration.lean (new core-only derivation, imports WitnessedDifference.InnerSeparability, axioms within propext and Quot.sound; from an external model run (ChatGPT GPT-6 Astra Pro) whose Lean was axioms only; the Lean proofs are written here). For the readout qw w = w (m^2 + n^2) of DER-12304: w = q(1, 0) (unit_reading); a law that survives every positive integer rescaling and holds for one positive w holds for every positive w (homogeneous_cannot_fix), and inner separability and the mixing law are such laws (split_homogeneous, mix_homogeneous). Natural values on all integer pairs with no common divisor but units hold iff w = 1 (coprime_count_iff, term OWE-10306); one-atom agreement with the mark count L = |m| + |n|, q(1, 0) = L(1, 0), holds iff w = 1 (atom_agreement_iff, term OWE-10307); E - L = |m|(|m| - 1) + |n|(|n| - 1) (square_minus_mark), so E = L exactly on {-1, 0, 1}^2 (square_eq_mark_on_unit_box); two parties with fixed readouts agree on every record iff their weights are equal (exchange_iff); a linear calibration w D = t with D nonzero has at most one solution (calibration_unique) and the total over a finite list is w times the total of E (normalization_sum); cross ratios q(x) E(y) = q(y) E(x) hold for every w (ratio_free) while q(1, 0) = w L(1, 0) (ratio_to_marks_reads_w), so ratio-only observation (OWE-10308) is a chosen term, not a forced one. Not checked in Lean: rational weights (Rust replays the coprime weights 1, 1/2, 2 on the lattices Z^2, M Z^2, M^-1 Z^2 and the normalization 1/4 on three records). Physical unit, probability and hbar identification are owed (OWE-10309, OWE-10305).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md) · [Lean](../lean4/WitnessedDifference/UnitCalibration.lean) · [Lean receipt](../dag/derivations/12_l1_to_l2/lean_receipts/wdp_unit_calibration_verification.json) · [Rust module](../code/rust/src/spine/information/mixing_classification.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_mixing_classification.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_unit_calibration_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-12304](#der-12304) · Bears on: [OWE-10306](#owe-10306), [OWE-10307](#owe-10307), [OWE-10308](#owe-10308), [OWE-10309](#owe-10309), [OWE-10305](#owe-10305)
+
+<a id="owe-10306"></a>
+
+## OWE-10306 · Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but units
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Owed bridges
+
+CHOSEN term, recorded as owed: DER-12305 checks that coprime counting fixes w = 1. Nothing upstream supplies it. Owed: say which record supplies the counting unit, or record it as a term IMG-03 holds on.
+
+- [Derivation](../dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md) · raised by [DER-12305](#der-12305)
+- Defines terms: `coprime_counting_terms` · bears on [IMG-03](#img-03)
+
+<a id="owe-10307"></a>
+
+## OWE-10307 · Atomic shared unit: one atom reads the same under the square readout and the mark count
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Owed bridges
+
+CHOSEN term, an alternative to OWE-10306, recorded as owed: DER-12305 checks that q(1, 0) = L(1, 0) fixes w = 1 and that at w = 1 the two readouts agree on {-1, 0, 1}^2. Owed: say what makes the mark count's unit the shared one.
+
+- [Derivation](../dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md) · raised by [DER-12305](#der-12305)
+- Defines terms: `atomic_shared_unit_terms` · bears on [IMG-03](#img-03)
+
+<a id="owe-10308"></a>
+
+## OWE-10308 · Ratio-only observation: only ratios of square readouts are observed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Owed bridges
+
+CHOSEN term, NOT forced, recorded as owed: DER-12305 checks that cross ratios of the square readout do not depend on w, but the ratio to the mark count reads w itself. Adopting ratio-only observation hides w; nothing in mixing or bookkeeping requires it.
+
+- [Derivation](../dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md) · raised by [DER-12305](#der-12305)
+- Defines terms: `ratio_only_observation_terms` · bears on [IMG-03](#img-03)
+
+<a id="owe-10309"></a>
+
+## OWE-10309 · Identifying the readout unit with a physical unit, a probability scale or hbar
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Owed bridges
+
+OWED term: DER-12305 fixes w only relative to a chosen count. Calling the count physical, the normalised readout a probability (with OWE-10305), or tying w to a physical constant such as hbar is a further term, not checked here.
+
+- [Derivation](../dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md) · raised by [DER-12305](#der-12305)
+- Defines terms: `physical_unit_identification_terms` · bears on [IMG-03](#img-03)

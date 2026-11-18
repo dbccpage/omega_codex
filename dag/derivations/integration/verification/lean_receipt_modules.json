@@ -6231,6 +6231,15 @@
         "WitnessedDifference.MixingClassification"
       ],
       "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_separability_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.UnitCalibration",
+      "namespace": "WitnessedDifference.UnitCalibration.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.InnerSeparability"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_unit_calibration_verification.json"
     }
   ]
 }

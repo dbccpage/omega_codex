@@ -371,3 +371,40 @@ pub fn depth_block_keeps(k: u32) -> bool {
         read(&mixed) == 2 * read(&x)
     })
 }
+
+// ---- DER-12305: where the unit of the square readout comes from ----
+
+/// The square readout of unit weight, `m² + n²`.
+pub fn e_norm(z: P) -> i128 {
+    let (m, n) = (z.0 as i128, z.1 as i128);
+    m * m + n * n
+}
+
+/// The mark count `|m| + |n|`.
+pub fn mark(z: P) -> i128 {
+    (z.0 as i128).abs() + (z.1 as i128).abs()
+}
+
+fn gcd_i(a: i128, b: i128) -> i128 {
+    if b == 0 { a.abs() } else { gcd_i(b, a % b) }
+}
+
+/// The gcd of the values of `w · E` on the box of radius `r`.
+pub fn value_gcd_on_box(w: i128, r: i64) -> i128 {
+    gaussian_box(r).into_iter().fold(0, |g, z| gcd_i(g, w * e_norm(z)))
+}
+
+/// The coprime weight `w = den / num` for the lattice `M^r ℤ²` (`r` in -1..=1), as a reduced
+/// fraction `(num, den)`, read from the gcd of the norm values on the box of radius `box_r`.
+pub fn coprime_weight_on_lattice(r: i32, box_r: i64) -> (i128, i128) {
+    // values of E on M^r z, with a common denominator of 4 for r = -1
+    let (g, den) = match r {
+        0 => (gaussian_box(box_r).into_iter().fold(0, |g, z| gcd_i(g, e_norm(z))), 1),
+        1 => (gaussian_box(box_r).into_iter().fold(0, |g, z| gcd_i(g, e_norm(m_map(z)))), 1),
+        -1 => (gaussian_box(box_r).into_iter().fold(0, |g, z| gcd_i(g, e_norm(m_map(z)))), 4),
+        _ => panic!("r outside -1..=1"),
+    };
+    // least positive value is g / den; coprime w = den / g
+    let h = gcd_i(den, g);
+    (den / h, g / h)
+}

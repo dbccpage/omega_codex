@@ -6235,6 +6235,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.UnitCalibration",
+      "source": "lean4/WitnessedDifference/UnitCalibration.lean",
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_unit_calibration_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -121036,6 +121046,172 @@
           "dag/derivations/12_l1_to_l2/der_12304_inner_separability.md"
         ]
       }
+    },
+    {
+      "id": "DER-12305",
+      "code": "UNIT-OF-THE-SQUARE-READOUT",
+      "title": "No rescaling-invariant law fixes the weight of the square readout; coprime counting or one-atom agreement with the mark count fixes it at 1",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/UnitCalibration.lean (new core-only derivation, imports WitnessedDifference.InnerSeparability, axioms within propext and Quot.sound; from an external model run (ChatGPT GPT-6 Astra Pro) whose Lean was axioms only; the Lean proofs are written here). For the readout qw w = w (m^2 + n^2) of DER-12304: w = q(1, 0) (unit_reading); a law that survives every positive integer rescaling and holds for one positive w holds for every positive w (homogeneous_cannot_fix), and inner separability and the mixing law are such laws (split_homogeneous, mix_homogeneous). Natural values on all integer pairs with no common divisor but units hold iff w = 1 (coprime_count_iff, term OWE-10306); one-atom agreement with the mark count L = |m| + |n|, q(1, 0) = L(1, 0), holds iff w = 1 (atom_agreement_iff, term OWE-10307); E - L = |m|(|m| - 1) + |n|(|n| - 1) (square_minus_mark), so E = L exactly on {-1, 0, 1}^2 (square_eq_mark_on_unit_box); two parties with fixed readouts agree on every record iff their weights are equal (exchange_iff); a linear calibration w D = t with D nonzero has at most one solution (calibration_unique) and the total over a finite list is w times the total of E (normalization_sum); cross ratios q(x) E(y) = q(y) E(x) hold for every w (ratio_free) while q(1, 0) = w L(1, 0) (ratio_to_marks_reads_w), so ratio-only observation (OWE-10308) is a chosen term, not a forced one. Not checked in Lean: rational weights (Rust replays the coprime weights 1, 1/2, 2 on the lattices Z^2, M Z^2, M^-1 Z^2 and the normalization 1/4 on three records). Physical unit, probability and hbar identification are owed (OWE-10309, OWE-10305).",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/UnitCalibration.lean",
+        "lean_module": "WitnessedDifference.UnitCalibration",
+        "receipt_json": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_unit_calibration_verification.json",
+        "lean_theorems": [
+          "homogeneous_cannot_fix",
+          "split_homogeneous",
+          "mix_homogeneous",
+          "unit_reading",
+          "coprime_count_iff",
+          "L_unit",
+          "atom_agreement_iff",
+          "absI_mul_self",
+          "square_minus_mark",
+          "square_eq_mark_on_unit_box",
+          "exchange_iff",
+          "calibration_unique",
+          "normalization_sum",
+          "ratio_free",
+          "ratio_to_marks_reads_w"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
+          "code/rust/checks/checks_g09/tests/test_unit_calibration_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md"
+        ],
+        "rust_correspondence": "The Rust module checks that w(m^2 + n^2) is split, doubles under M and reads w at (1, 0) for w in 1..=4 on the box -4..=4; that the gcd of the values on the box -3..=3 is w for w in 0..=4; that E - L = |m|(|m| - 1) + |n|(|n| - 1) and E = L iff both entries lie in -1..=1 on the box -4..=4; the coprime weights 1, 1/2, 2 on Z^2, M Z^2, M^-1 Z^2; the total 4 of E on (1,0), (0,1), (1,1); and cross ratios and q(1,0) = w L(1,0) for w in 1..=3.",
+        "rust_modules": [
+          "code/rust/src/spine/information/mixing_classification.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10306",
+      "code": "COPRIME-COUNTING-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but units",
+      "statement": "CHOSEN term, recorded as owed: DER-12305 checks that coprime counting fixes w = 1. Nothing upstream supplies it. Owed: say which record supplies the counting unit, or record it as a term IMG-03 holds on.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "coprime_counting_terms"
+      ],
+      "defines_terms": [
+        "coprime_counting_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10307",
+      "code": "ATOMIC-SHARED-UNIT-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Atomic shared unit: one atom reads the same under the square readout and the mark count",
+      "statement": "CHOSEN term, an alternative to OWE-10306, recorded as owed: DER-12305 checks that q(1, 0) = L(1, 0) fixes w = 1 and that at w = 1 the two readouts agree on {-1, 0, 1}^2. Owed: say what makes the mark count's unit the shared one.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "atomic_shared_unit_terms"
+      ],
+      "defines_terms": [
+        "atomic_shared_unit_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10308",
+      "code": "RATIO-ONLY-OBSERVATION-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Ratio-only observation: only ratios of square readouts are observed",
+      "statement": "CHOSEN term, NOT forced, recorded as owed: DER-12305 checks that cross ratios of the square readout do not depend on w, but the ratio to the mark count reads w itself. Adopting ratio-only observation hides w; nothing in mixing or bookkeeping requires it.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "ratio_only_observation_terms"
+      ],
+      "defines_terms": [
+        "ratio_only_observation_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10309",
+      "code": "PHYSICAL-UNIT-IDENTIFICATION-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Identifying the readout unit with a physical unit, a probability scale or hbar",
+      "statement": "OWED term: DER-12305 fixes w only relative to a chosen count. Calling the count physical, the normalised readout a probability (with OWE-10305), or tying w to a physical constant such as hbar is a further term, not checked here.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "physical_unit_identification_terms"
+      ],
+      "defines_terms": [
+        "physical_unit_identification_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -166506,6 +166682,72 @@
       "to": "IMG-03",
       "kind": "motivates_bridge",
       "note": "Born-style probabilities hold on weight_as_probability_terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12305",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12304",
+      "to": "DER-12305",
+      "kind": "derives",
+      "note": "DER-12305 imports InnerSeparability (Split, MixLaw) and reads the weight w of its square readout."
+    },
+    {
+      "from": "DER-12305",
+      "to": "OWE-10306",
+      "kind": "motivates_bridge",
+      "note": "Coprime counting fixes w = 1; the count itself is a chosen term."
+    },
+    {
+      "from": "DER-12305",
+      "to": "OWE-10307",
+      "kind": "motivates_bridge",
+      "note": "One-atom agreement with the mark count fixes w = 1; the shared unit is a chosen term."
+    },
+    {
+      "from": "DER-12305",
+      "to": "OWE-10308",
+      "kind": "motivates_bridge",
+      "note": "Cross ratios do not depend on w, but ratio-only observation is not forced."
+    },
+    {
+      "from": "DER-12305",
+      "to": "OWE-10309",
+      "kind": "motivates_bridge",
+      "note": "The unit is fixed only relative to a chosen count; physical identification is owed."
+    },
+    {
+      "from": "DER-12305",
+      "to": "OWE-10305",
+      "kind": "motivates_bridge",
+      "note": "A probability reading needs a stated total; DER-12305 shows a total fixes at most one w."
+    },
+    {
+      "from": "OWE-10306",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "An L2 reading with unit weight can hold on coprime_counting_terms."
+    },
+    {
+      "from": "OWE-10307",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "An L2 reading with unit weight can hold on atomic_shared_unit_terms instead."
+    },
+    {
+      "from": "OWE-10308",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "An L2 reading that leaves the weight free holds on ratio_only_observation_terms."
+    },
+    {
+      "from": "OWE-10309",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "A physical L2 reading holds on physical_unit_identification_terms."
     }
   ],
   "terms_catalog": {
@@ -166610,15 +166852,19 @@
     "quarter_turn_invariance_terms": "OWE-10301",
     "partition_preserving_recoding_terms": "OWE-10302",
     "inner_separability_terms": "OWE-10304",
-    "weight_as_probability_terms": "OWE-10305"
+    "weight_as_probability_terms": "OWE-10305",
+    "coprime_counting_terms": "OWE-10306",
+    "atomic_shared_unit_terms": "OWE-10307",
+    "ratio_only_observation_terms": "OWE-10308",
+    "physical_unit_identification_terms": "OWE-10309"
   },
   "buckets": {
     "DERIVED": {
-      "count": 778,
+      "count": 779,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2640,
+      "count": 2644,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -166627,9 +166873,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 778 derived results (checked by 14570 constructive Lean 4.33.0 theorems across 581 modules with 100% theorem coverage and Rust check programs), 2640 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2590 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3428-node derivation DAG is explicitly typed as DERIVED (778), OWED (2640), or IMAGINED (10), all 14570 theorems across 581 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 779 derived results (checked by 14585 constructive Lean 4.33.0 theorems across 582 modules with 100% theorem coverage and Rust check programs), 2644 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2594 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3433-node derivation DAG is explicitly typed as DERIVED (779), OWED (2644), or IMAGINED (10), all 14585 theorems across 582 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
