@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3435 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3438 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3435 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3438 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3435 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3438 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3435 | 100.0% |
-| Unconditionally Perfected Nodes | 693 | 20.2% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 14 | 0.4% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2728 | 79.4% |
+| Total Derivation DAG Nodes Audited | 3438 | 100.0% |
+| Unconditionally Perfected Nodes | 620 | 18.0% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 13 | 0.4% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2805 | 81.6% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 203 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 164 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 85 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 283 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (183 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (184 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -990,7 +990,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-121` — LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED: Tolerance-Sum Holonomy Bound, Its Sharpness, and a Locally Green, Globally Red Witness
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_tolerance_holonomy_bound_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1034,7 +1034,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_tolerance_holonomy_bound_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_tolerance_holonomy_bound_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -1290,7 +1290,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-151` — LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS: Observer-Bundle Coverage Bound, Blind-Mode Countermodels and Quotient-Versus-Raw Fixture
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1334,7 +1334,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -1390,7 +1390,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-162` — LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING: Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 56 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs', 'code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs', 'code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1434,15 +1434,15 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-164` — CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES: Contextual Fraction Against Minimal Negative Mass on the Mermin p* and Q_{5/8} Tables, Decided on an Int Scale
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 33 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1486,7 +1486,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -1686,7 +1686,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-201` — CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT: Contextual Fraction in Certificate Form: Signed Extensions Pack to Weight 1-(m-1)N, CF <= 7 N_min Tables and Contextual L1 Defect Certificates
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 85 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1730,7 +1730,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -1780,7 +1780,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 - `code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 - `code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
@@ -1788,7 +1788,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-212` — LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES: Minkowski Repair on the Diagonal and Skew Lines: Exact l1, Squared l2 and linf Minima with Attainment Sets, and the (1, -1) Repair Mass 2 (Rational Data, Cleared Denominators)
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 41 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1832,7 +1832,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -1888,7 +1888,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-216` — WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS: Complementary Slackness for L1 Dual Witnesses: Termwise Zero Slack, Forced Sign phi = sgn h on the Support, Mass at Least One, Integer Cauchy Gap and Equal-Norm Trace Gap Identity
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 45 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs', 'code/rust/checks/checks_g09/tests/test_cross_nonneg.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1932,7 +1932,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -2418,7 +2418,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-364` — LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT: LGGR I B2: exact five-trace fixture with reused source proofs and rational rates
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2445,20 +2445,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-365` — LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF: LGGR I source leaf: retained Boolean witness and exact five-trace count proofs
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2485,20 +2485,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-349` — ACCOUNTABILITY-FIBRE-INSTANCES: Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs', 'code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2541,13 +2541,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] A mutant of the rule order in the Rust function terminal.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9101` — LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION: LGGR I C1: evaluated kernel composition on independent complete finite corpora
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2582,13 +2582,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 - `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 - `code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9102` — LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL: LGGR I D2: defect-corrected kernel identity on independent finite corpora
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2619,16 +2619,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9103` — LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL: LGGR I D3: four-term correction for evaluator and weight gluing failures
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2659,16 +2659,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9104` — LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS: LGGR I D4: cancellation retains nonzero pointwise defects
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2699,16 +2699,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9105` — LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS: LGGR I E1: exact sample rates and kernel-error normalization
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2739,16 +2739,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9106` — LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE: LGGR I E2: pass-count gap equals the signed defect sum
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2779,16 +2779,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9107` — LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL: LGGR I E3: local-pass count does not determine global, NGD or signed counts
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2819,16 +2819,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9108` — LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION: LGGR I E4: the local-only quotient cannot carry global verdict or signed defect
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2859,16 +2859,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9109` — LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS: LGGR I E5: exact arithmetic and Boolean defect normal forms
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2899,16 +2899,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9110` — LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE: LGGR I E6: exact arbitrary-list EGD zero gate
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2939,16 +2939,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9111` — LGGR-I-E7-ADDITIVE-DECOMPOSITION: LGGR I E7: exact arbitrary-list EGD decomposition
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -2979,16 +2979,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9112` — LGGR-I-E8-SIGNED-DEFECT-BALANCE: LGGR I E8: exact arbitrary-list signed defect balance
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3019,16 +3019,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9113` — LGGR-I-E9-TWO-RATE-DASHBOARD: LGGR I E9: exact two-rate dashboard counterexample
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3059,16 +3059,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9114` — LGGR-I-E10-DEFECT-MOMENTS: LGGR I E10: exact defect moment reconstruction
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3099,16 +3099,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9115` — LGGR-I-E11-NGD-EXPOSURE: LGGR I E11: NGD exposure decomposition and local-pass bound
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3139,16 +3139,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9116` — LGGR-I-E12-DIAGNOSTIC-QUOTIENT: LGGR I E12: full defect packet through the diagnostic quotient
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3179,16 +3179,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9117` — LGGR-I-E13-PACKET-INSUFFICIENCY: LGGR I E13: full defect packet does not determine either verdict
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3219,16 +3219,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9118` — LGGR-I-E14-ONE-BIT-RECONSTRUCTION: LGGR I E14: full packet plus either verdict reconstructs the dashboard
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 23 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3259,16 +3259,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9119` — LGGR-I-E15-DEFECT-KIND-NORMAL-FORM: LGGR I E15: exact defect-kind normal form and verdict reconstruction
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 29 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3299,16 +3299,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9120` — LGGR-I-E16-BOOL-KEY-MINIMALITY: LGGR I E16: no Boolean key and the exact four-class diagnostic quotient
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3339,16 +3339,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-9122` — LGGR-I-E18-GLOBAL-FAILURE-PARTITION: LGGR I E18: global-failure partition and exact source count transport
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3379,10 +3379,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -3748,7 +3748,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9711` — LGGR-BATCH01-COCHAINS: LGGR recovery batch 01: cochain, cycle, retraction and two-point floor rows
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3758,7 +3758,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9712` — LGGR-BATCH01-COMPLETION-FINITE: LGGR recovery batch 01: finite threads and the stage formula 3 x_n + 1 = (-2)^n without a 2-adic limit
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3768,7 +3768,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9713` — LGGR-BATCH01-CONTEXTUAL: LGGR recovery batch 01: the contextual-fraction row PVII-C-14 named on the DER-164 certificates
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3778,7 +3778,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9714` — LGGR-BATCH01-FINITE-STRUCTURES: LGGR recovery batch 01: twenty-five finite fixtures from LGGR VIII at their source types
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3788,7 +3788,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9715` — LGGR-BATCH01-HISTORIES: LGGR recovery batch 01: prefix, endpoint and telescope history rows on DER-208
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3798,7 +3798,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9716` — LGGR-BATCH01-HOLONOMY: LGGR recovery batch 01: integer holonomy and tolerance statements for rational source rows
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3808,7 +3808,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9717` — LGGR-BATCH01-HOST-RULE: LGGR recovery batch 01: the survivor host rule, sound in model and false-accepting out of model
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3818,7 +3818,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9718` — LGGR-BATCH01-REPORTS: LGGR recovery batch 01: report collisions, Boolean defect trichotomy, samples and descent
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 30 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -4737,6 +4737,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-12703` — RULER-TRANSPORT-CLASS: A ruler that varies, or only a coordinate change: the transport class of a step cost, read from its plaquettes, separates the two; every p = 5 self-composer is only a coordinate change
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/tests/test_ruler_transport.rs', 'code/rust/checks/checks_g09/tests/test_ruler_transport_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'ruler_presentation_terms'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 5_INTERNAL_METATHEORY (17 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
@@ -5538,7 +5548,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 871.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 876.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -6202,7 +6212,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-330` — ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED: Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs', 'code/rust/checks/checks_g08/tests/test_check_exchange_sign_character.rs', 'code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs', 'code/rust/checks/checks_g02/tests/test_gated_execution.rs', 'code/rust/tests/spine/distinction.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -6237,7 +6247,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Mutants of Polarity.neg and Polarity.toInt.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -6720,7 +6730,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-05` — N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT: Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination
 
-- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 62 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/tests/spine/distinction.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -6766,7 +6776,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-05 causes check failure).
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -6969,7 +6979,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9121` — LGGR-I-E17-CARRIER-KERNEL-QUOTIENT: LGGR I E17: exact carrier-kernel quotient and induced readout transport
 
-- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -7000,10 +7010,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -8927,7 +8937,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-209` — SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM: Side-Record Minimum: b Side Bits Recover the Profile iff Every Fibre Holds at Most 2^b Profiles; Task-Sufficient Code-Count Minimum (Codebook Cost Excluded)
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -8971,7 +8981,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -9101,7 +9111,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9710` — HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION: Witnessed package composition with additive certificate cost, and the clocked TM0 and behavioral-quotient fixtures built on it
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 156 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs', 'code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs', 'code/rust/checks/checks_g08/tests/test_five_input_circuit_counting.rs', 'code/rust/checks/checks_g07/tests/test_bench_behavioral_quotient.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -10016,7 +10026,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 6_OWED_BRIDGES (2583 Nodes)
+### Layer: 6_OWED_BRIDGES (2585 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -41131,6 +41141,28 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `OWE-10707` — RULER-PRESENTATION-TERMS: Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10708` — RULER-LOOP-READOUT: Loop readout over several steps: transport composed round a closed path of steps
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -41200,7 +41232,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['causal_poset_window_terms'].
 
 **Missing Unit Tests**:
@@ -43063,7 +43095,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-119` — LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES: Representative Calibration: Completeness, Sharpness and Minimum Probe Count
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -43107,7 +43139,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -44007,7 +44039,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-176` — FTC-DYADIC-CHARACTER-SUM-STABILIZATION: Normalized Character Sums Equal [k = 0] at Every Level Above the Frequency, Given Primitive Roots of Unity
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -44051,13 +44083,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-177` — FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION: Compatible Character Threads of the Dyadic Tower Include the Inverse-of-Three Thread, Which Is the Thread of No Integer
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -44101,13 +44133,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-179` — FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES: Certified Rational Interval Enclosures of pi, exp, ln and sqrt, with Two Legacy Logarithm Defects Fixed
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_ftc_interval_calculus.rs', 'code/rust/checks/checks_g03/tests/test_check_ftc_python_slices.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -44151,13 +44183,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-180` — FTC-DISCRETIZATION-DEFECT-CARRIERS: Discretization Defect Carriers Enclose the Exact Value Whenever the Declared Constant Is a True Bound; the Trapezoid Error on x^2 Is Exactly h^2/6
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g03/src/bin/check_ftc_discretization_defect.rs', 'code/rust/checks/checks_g03/tests/test_check_ftc_python_slices.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -44201,13 +44233,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-181` — FTC-NEVILLE-EXTRAPOLATION-EXACTNESS: Neville Extrapolation in L^-p Is Exact on Polynomial Data and Encloses the Corner Extrapolants of Interval Data; Its Output Is an Uncertified Proxy
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/src/bin/check_ftc_neville_extrapolation.rs', 'code/rust/checks/checks_g03/tests/test_check_ftc_python_slices.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -44251,7 +44283,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -44307,7 +44339,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-213` — LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE: Exact Adjoint Probing on Integer Matrices: Gram Kernel Equals Observation Kernel, Centred Directional Probe, and Full Sign-Cube Recovery from at Most 2^c Distinct Energy Queries (2^(c+1) Listed)
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 50 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -44351,7 +44383,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -44642,7 +44674,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-344` — ACT-PATH-SUM-COMPOSITION: Finite Path Sums: Composition over a Supplied List of Middle Configurations and a Noncancelling Two-Configuration Sign Fixture
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs', 'code/rust/tests/spine/succession.rs', 'code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -44686,7 +44718,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -51561,7 +51593,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-118` — WDP-ALL-ALONG-IMAGE-ADJUNCTION: Forall-Along-q Image of a Predicate: Adjunction with Pullback, Exact Descent and Composition
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -51605,7 +51637,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -51711,7 +51743,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-160` — CW-RECORD-RELATIVE-DETERMINATION-OPERATOR: Record-Relative Determination Operator: Factivity, Introspection, Refinement and Sound Gates
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -51755,7 +51787,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_record_determination_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -53454,7 +53486,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-110` — L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP: Observer Visibility: Passivity, Joint-Kernel Cover, and an Unbounded All-Green Mass Gap on the Three-Patch Family
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -53498,7 +53530,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -53805,7 +53837,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-153` — CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR: Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs', 'code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs', 'code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -53850,7 +53882,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 - `code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
@@ -54007,7 +54039,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-163` — LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS: Completion-Relative 2-Adic Obstruction and the Stagewise Moving-Witness Equivalence
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 22 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -54051,7 +54083,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -54104,7 +54136,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-174` — FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY: Finite Cyclic Duality: Additive Characters of Z/N and of Z/N1 x Z/N2 Correspond to Index Pairings, and Characters Separate Points
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -54148,13 +54180,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-175` — FTC-EXACT-CHARACTER-ORTHOGONALITY: Exact Character Orthogonality over Scalars without Zero Divisors, with a Group-Ring Negative Control
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -54198,13 +54230,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-178` — FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES: Maps Commuting with Both Coboundaries Fix the Top Zero and Preserve Cocycles and Coboundaries
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -54249,7 +54281,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -55712,7 +55744,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9703` — LGGR-F2-DYADIC-SCHEDULES: LGGR F2: cofinal dyadic partition schedules and quantitative rational convergence
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 92 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -55754,7 +55786,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9707` — HYP-B2-INCREMENTAL-F2-REPAIR: Incremental F2 syndrome, dual-basis maintenance and rank-one row-update repair
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 47 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g04/tests/test_bench_incremental_repair.rs', 'code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -56841,7 +56873,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-183` — COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE: Boole from the Primitive Difference: Two-Slot Carrier as Bool, Shannon Expansion, NAND Completeness and the Reversible Embedding
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 24 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs', 'code/rust/tests/spine/distinction.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -56885,13 +56917,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-184` — COMP-BINARY-CODING-EXACT-WIDTH: Binary Coding of Marks: Injective Word Codes and the Exact Fixed Width N <= 2^w
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -56935,13 +56967,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-185` — COMP-SHANNON-CIRCUIT-COUNTING: Shannon Circuit Counting: Fewer NAND Circuits Than Truth Tables Leaves a Function Uncomputed
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 44 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs', 'code/rust/tests/spine/information.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -56985,13 +57017,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-186` — COMP-WORDS-REWRITING-BOUNDED-REACH: Words and Rewriting over Admitted Marks: Separated Alphabets, Renaming, One-Hole Contexts, Decided Bounded Reach with a Sound Verdict, and Supply Growth
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 91 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57035,13 +57067,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-187` — COMP-TURING-MACHINES-BY-REWRITING: Turing Machines by Word Rewriting: TM0 Step Simulation Both Ways, Halting as Irreducible Reach, Finite Rule List and the Right-Runner
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 62 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57085,13 +57117,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-188` — COMP-DIAGONAL-HALTING-OBSTRUCTION: Diagonal Halting Obstruction for Declared Program Systems, Class-Relative Transport, and the Normal-Form Reach Bridge
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57135,13 +57167,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-189` — COMP-AUTHORIZATION-BOUNDARY: Authorization Boundary: Report Factorization, Closed Two-Sided Verdicts and Finite Extensions
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 52 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57185,13 +57217,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-190` — COMP-AUTHORIZATION-MACHINES: Authorization Machines: Direct Machine Halt, Token Code Round Trip, Tape-Control Reports and Replay Binding
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 51 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57235,13 +57267,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-191` — COMP-P-NP-OVER-DECLARED-COST-MODEL: Polynomial Budgets, P and NP over a Declared Cost Model, Choice Replay for an Abstract Step System and Step-Bounded Rewriting Certificates
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 81 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57285,13 +57317,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-192` — COMP-TAGS-COLOURINGS-MAX-CUT: Tags Are 2^b-Colourings, the Apex Step, One-Bit Tags by Gauge Check, and Frustration Equals |E| Minus Max Cut
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 78 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs', 'code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs', 'code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57335,13 +57367,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-193` — COMP-SIGNED-SUM-MODEL-COUNT: Signed Sums of F2 Polynomials Are Model Counts of a Parsimonious CNF
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 60 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs', 'code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs', 'code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57385,13 +57417,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
 #### `DER-194` — QCV-FAULT-TOLERANCE-RECURRENCES: Fault-Tolerance Recurrences: Net-Rate Backlog Dichotomy, Concatenation Threshold Trichotomy, Overhead Growth Criterion and Viability Conjunction over Cleared Denominators
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 68 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57435,7 +57467,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -57759,7 +57791,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9709` — HYP-N2-FERMAT-NUMBERS-EULER-LUCAS: Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 59 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/tests/test_fermat_witness.rs', 'code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -58045,7 +58077,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 9 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 6 | **19** |
-| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `PERFECTED` | 62 | NO | 5 | 4 | 4 | 6 | **19** |
+| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `NON_PERFECTED` | 62 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-06` | `WDP-CH01-MINIMAL-SEPARATION-REGIME4` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 12 | YES | 5 | 4 | 4 | 6 | **19** |
 | `DER-07` | `OQ-04-RT-01-ARITY-COST-UNIQUENESS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 10 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 7 | NO | 5 | 4 | 4 | 6 | **19** |
@@ -58340,7 +58372,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 26 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -58348,10 +58380,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 32 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 49 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -58381,20 +58413,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-148` | `H3V-FILLED-MARK-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 103 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 84 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 14 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 42 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 15 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 22 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 9 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -58432,31 +58464,31 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-44` | `LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-45` | `HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-46` | `SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 7 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-47` | `FTC-INTEGER-SELECTION-ON-DYADIC-DUAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-48` | `FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-49` | `FTC-PRIMITIVE-DYADIC-ROOT-TOWER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-50` | `FTC-DECLARED-REGULARITY-CONSTANTS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-182` | `COMP-WORD-REWRITING-BASE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 44 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 91 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 62 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `CONDITIONALLY_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 52 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 51 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `9_COMPUTATION_AND_COMPLEXITY` | `CONDITIONALLY_PERFECTED` | 81 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 78 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 60 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 68 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 44 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 91 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 62 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 52 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 51 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 81 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 78 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 60 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 68 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-51` | `COMP-P-VERSUS-NP-OPEN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-52` | `COMP-COOK-LEVIN-IMPORT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-53` | `COMP-KARP-COLOURING-MAXCUT-IMPORT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -58472,12 +58504,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-63` | `COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
 | `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 6 | 4 | 4 | 4 | **18** |
-| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 31 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 31 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 75 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 85 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 85 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 61 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -58485,14 +58517,14 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 48 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 55 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 37 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -58549,7 +58581,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-341` | `WDP-SEVEN-TAG-ADAPTER-GATE` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 3 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-342` | `WDP-BINARY-EDITABLE-CHORD-SQUARE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-343` | `ACT-PATH-ACTION-PAIRING-ADDITIVITY-PHASE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | NO | 4 | 4 | 4 | 4 | **16** |
-| `DER-344` | `ACT-PATH-SUM-COMPOSITION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 15 | NO | 4 | 4 | 4 | 4 | **16** |
+| `DER-344` | `ACT-PATH-SUM-COMPOSITION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 15 | NO | 4 | 4 | 4 | 4 | **16** |
 | `OWE-118` | `ACT-PATH-AMPLITUDE-CARRIER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-347` | `ACT-QUADRATIC-MIDDLE-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 4 | 4 | 4 | 4 | **16** |
 | `DER-345` | `ACT-PATH-SUM-REINDEX-QUADRATIC` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
@@ -58561,36 +58593,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-120` | `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 3 | 2 | **9** |
 | `DER-363` | `COMP-FIXED-BASIS-FIT-EXACT-FIXTURE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 0 | NO | 3 | 3 | 4 | 3 | **13** |
 | `OWE-119` | `COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-366` | `WDP-OBSERVER-READOUT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-349` | `ACCOUNTABILITY-FIBRE-INSTANCES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 4 | 4 | 4 | 4 | **16** |
+| `DER-349` | `ACCOUNTABILITY-FIBRE-INSTANCES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 27 | NO | 4 | 4 | 4 | 4 | **16** |
 | `OWE-121` | `ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 4 | 4 | 4 | 2 | **14** |
 | `DER-367` | `WOLAND-FINAL-CANDIDATE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-368` | `WOLAND-ACCEPTANCE-SUCCESSOR` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-369` | `WOLAND-SUCCESSOR-RECHECK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-9101` | `LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9102` | `LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 19 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9103` | `LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9104` | `LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 4 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9105` | `LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9106` | `LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9107` | `LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9108` | `LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9109` | `LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9110` | `LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9111` | `LGGR-I-E7-ADDITIVE-DECOMPOSITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9112` | `LGGR-I-E8-SIGNED-DEFECT-BALANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9113` | `LGGR-I-E9-TWO-RATE-DASHBOARD` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9114` | `LGGR-I-E10-DEFECT-MOMENTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9115` | `LGGR-I-E11-NGD-EXPOSURE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9116` | `LGGR-I-E12-DIAGNOSTIC-QUOTIENT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 21 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9117` | `LGGR-I-E13-PACKET-INSUFFICIENCY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9118` | `LGGR-I-E14-ONE-BIT-RECONSTRUCTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 23 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9119` | `LGGR-I-E15-DEFECT-KIND-NORMAL-FORM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 29 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9120` | `LGGR-I-E16-BOOL-KEY-MINIMALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 19 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9121` | `LGGR-I-E17-CARRIER-KERNEL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `PERFECTED` | 26 | NO | 0 | 2 | 2 | 0 | **4** |
-| `DER-9122` | `LGGR-I-E18-GLOBAL-FAILURE-PARTITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 14 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9101` | `LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9102` | `LGGR-I-D2-WEIGHTED-EVALUATOR-RESIDUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 19 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9103` | `LGGR-I-D3-FULL-WEIGHT-AND-EVALUATOR-RESIDUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 16 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9104` | `LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 4 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9105` | `LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 27 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9106` | `LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9107` | `LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9108` | `LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 31 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9109` | `LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9110` | `LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 13 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9111` | `LGGR-I-E7-ADDITIVE-DECOMPOSITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9112` | `LGGR-I-E8-SIGNED-DEFECT-BALANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 13 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9113` | `LGGR-I-E9-TWO-RATE-DASHBOARD` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9114` | `LGGR-I-E10-DEFECT-MOMENTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9115` | `LGGR-I-E11-NGD-EXPOSURE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 9 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9116` | `LGGR-I-E12-DIAGNOSTIC-QUOTIENT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 21 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9117` | `LGGR-I-E13-PACKET-INSUFFICIENCY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 16 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9118` | `LGGR-I-E14-ONE-BIT-RECONSTRUCTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 23 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9119` | `LGGR-I-E15-DEFECT-KIND-NORMAL-FORM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 29 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9120` | `LGGR-I-E16-BOOL-KEY-MINIMALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 19 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9121` | `LGGR-I-E17-CARRIER-KERNEL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `NON_PERFECTED` | 26 | NO | 0 | 2 | 2 | 0 | **4** |
+| `DER-9122` | `LGGR-I-E18-GLOBAL-FAILURE-PARTITION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 14 | NO | 0 | 2 | 2 | 0 | **4** |
 | `DER-370` | `WOLAND-NEWEST-RECHECK` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-371` | `WOLAND-SELECTED-RECHECK-VERDICT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9123` | `CONSTRUCTIVE-ORDERED-FIELD-SUPPORT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 0 | 2 | 2 | 0 | **4** |
@@ -58674,22 +58706,22 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 53 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9702` | `LGGR-F2-FUNDAMENTAL-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 70 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9703` | `LGGR-F2-DYADIC-SCHEDULES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 92 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9703` | `LGGR-F2-DYADIC-SCHEDULES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 92 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9704` | `LGGR-F2-COMPATIBILITY-PROBE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9705` | `LGGR-F2-SCORE-BOUNDS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 106 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9706` | `LGGR-F2-REAL-HOST-REDUCTIONS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 87 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9707` | `HYP-B2-INCREMENTAL-F2-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 47 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9707` | `HYP-B2-INCREMENTAL-F2-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 47 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9708` | `RATIONAL-LORENTZ-BOOST-INTERVAL` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9709` | `HYP-N2-FERMAT-NUMBERS-EULER-LUCAS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9710` | `HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 156 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9711` | `LGGR-BATCH01-COCHAINS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9712` | `LGGR-BATCH01-COMPLETION-FINITE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9713` | `LGGR-BATCH01-CONTEXTUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9714` | `LGGR-BATCH01-FINITE-STRUCTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9715` | `LGGR-BATCH01-HISTORIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9716` | `LGGR-BATCH01-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9717` | `LGGR-BATCH01-HOST-RULE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9718` | `LGGR-BATCH01-REPORTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 30 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9709` | `HYP-N2-FERMAT-NUMBERS-EULER-LUCAS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9710` | `HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 156 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9711` | `LGGR-BATCH01-COCHAINS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9712` | `LGGR-BATCH01-COMPLETION-FINITE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9713` | `LGGR-BATCH01-CONTEXTUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9714` | `LGGR-BATCH01-FINITE-STRUCTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9715` | `LGGR-BATCH01-HISTORIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9716` | `LGGR-BATCH01-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9717` | `LGGR-BATCH01-HOST-RULE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9718` | `LGGR-BATCH01-REPORTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 30 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9719` | `WIR-INVOLUTION-PRIMITIVE-TRIAL` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 26 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9720` | `WIR-INVOLUTION-POST-MERGE-REVIEW` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9800` | `BOOKED-PHASE-KERNEL` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -61467,6 +61499,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-12601` | `CONE-DILATION-SCALE-NOT-KEPT` | `6_WDP_CANONICAL_CHAPTER` | `CONDITIONALLY_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12602` | `SCALAR-WALK-NO-MIXING` | `6_WDP_CANONICAL_CHAPTER` | `CONDITIONALLY_PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10601` | `DECLARED-SCALAR-WALK-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12703` | `RULER-TRANSPORT-CLASS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10707` | `RULER-PRESENTATION-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10708` | `RULER-LOOP-READOUT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
