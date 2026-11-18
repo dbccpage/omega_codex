@@ -204,3 +204,30 @@ fn classical_branch_residual_plane_wave_gaussian_and_dirichlet_step() {
         assert_eq!(diff, -2 * e * lap + 2 * e * e);
     }
 }
+
+#[test]
+fn phase_kernel_extensions_enforce_bounds_shapes_and_checked_arithmetic() {
+    // Large i64 coefficients reduce cleanly mod p without i64 multiplication overflow.
+    assert!(check_place_quad_instance(
+        3,
+        &[i64::MAX, i64::MAX - 3, i64::MAX - 6],
+        &[0, 1, 1],
+        &[i64::MIN, 0, i64::MAX],
+        &[0, 0, 0],
+        &[i64::MAX, i64::MIN, 5],
+        &[0, 0, 0],
+        &[i64::MIN, i64::MAX, 0],
+    ));
+
+    // Out-of-range cost c[x] >= m_mod, ragged QiMat, and i128 overflow panic cleanly.
+    assert!(std::panic::catch_unwind(|| shift_cost_keeps_mass(2, 4, &[0, 4])).is_err());
+    assert!(std::panic::catch_unwind(|| {
+        let ragged = QiMat {
+            n: 2,
+            rows: vec![vec![qi_from_i64(1, 0)]],
+        };
+        let _ = ragged.adjoint();
+    })
+    .is_err());
+    assert!(std::panic::catch_unwind(|| local_dirichlet(i128::MIN, i128::MAX, 0)).is_err());
+}

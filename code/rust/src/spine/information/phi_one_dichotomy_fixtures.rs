@@ -38,6 +38,10 @@ pub fn coboundary_residual(
 ) -> Vec<BigRational> {
     let m = c.len();
     assert_eq!(b_cols.len(), m);
+    assert!(
+        b_cols.iter().all(|row| row.len() == phi.len()),
+        "coboundary_residual: every row of b_cols must have length phi.len()"
+    );
     (0..m)
         .map(|row| {
             let mut shift = BigRational::zero();
@@ -68,10 +72,14 @@ pub fn check_zero_gap_certificate(
     }
     let one = BigRational::one();
     let mut ops = 0usize;
+    let add_ops = |cur: usize, delta: usize| -> usize {
+        cur.checked_add(delta)
+            .expect("check_zero_gap_certificate op count overflow")
+    };
 
     // 1. Dual box bound |w_e| <= 1
     for we in w {
-        ops += 1;
+        ops = add_ops(ops, 1);
         if we.abs() > one {
             return (false, ops);
         }
@@ -82,7 +90,7 @@ pub fn check_zero_gap_certificate(
         let mut div = BigRational::zero();
         for row in 0..m {
             div += &b_cols[row][col] * &w[row];
-            ops += 2;
+            ops = add_ops(ops, 2);
         }
         if !div.is_zero() {
             return (false, ops);
@@ -93,12 +101,17 @@ pub fn check_zero_gap_certificate(
     let mut dual_obj = BigRational::zero();
     for row in 0..m {
         dual_obj += &w[row] * &c[row];
-        ops += 2;
+        ops = add_ops(ops, 2);
     }
     let res = coboundary_residual(c, b_cols, phi);
-    ops += m * (2 * k + 1);
+    let res_ops = k
+        .checked_mul(2)
+        .and_then(|v| v.checked_add(1))
+        .and_then(|v| m.checked_mul(v))
+        .expect("check_zero_gap_certificate residual op count overflow");
+    ops = add_ops(ops, res_ops);
     let primal_obj = l1_norm_rat(&res);
-    ops += m;
+    ops = add_ops(ops, m);
 
     (dual_obj == primal_obj, ops)
 }
@@ -122,9 +135,11 @@ pub fn k4_reduced_coboundary() -> Vec<Vec<BigRational>> {
 
 /// Exact `3 x 3` determinant over `i64`.
 pub fn det3_i64(m: [[i64; 3]; 3]) -> i64 {
-    m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1])
-        - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0])
-        + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0])
+    let b = |r: usize, c: usize| BigInt::from(m[r][c]);
+    let det = b(0, 0) * (b(1, 1) * b(2, 2) - b(1, 2) * b(2, 1))
+        - b(0, 1) * (b(1, 0) * b(2, 2) - b(1, 2) * b(2, 0))
+        + b(0, 2) * (b(1, 0) * b(2, 1) - b(1, 1) * b(2, 0));
+    i64::try_from(det).expect("det3_i64 overflow")
 }
 
 /// Checks that every `3 x 3` minor of `k4_reduced_coboundary` lies in `{-1, 0, 1}` (`20` minors).
@@ -154,6 +169,7 @@ pub fn check_k4_totally_unimodular_3x3() -> (usize, bool) {
 
 /// Exhaustively searches `phi in [-bound..=bound]^3` on `K_4` and returns `(best_l1, states_evaluated)`.
 pub fn brute_force_k4_integer_potential(c: &[i64; 6], bound: i64) -> (BigRational, usize) {
+    assert!(bound >= 0, "brute_force_k4_integer_potential: bound must be >= 0");
     let b_cols = k4_reduced_coboundary();
     let c_rat: Vec<BigRational> = c.iter().copied().map(rat_i64).collect();
     let mut best: Option<BigRational> = None;
@@ -161,7 +177,7 @@ pub fn brute_force_k4_integer_potential(c: &[i64; 6], bound: i64) -> (BigRationa
     for p0 in -bound..=bound {
         for p1 in -bound..=bound {
             for p2 in -bound..=bound {
-                visited += 1;
+                visited = visited.checked_add(1).expect("visited overflow");
                 let phi = [rat_i64(p0), rat_i64(p1), rat_i64(p2)];
                 let val = l1_norm_rat(&coboundary_residual(&c_rat, &b_cols, &phi));
                 if best.as_ref().is_none_or(|cur| &val < cur) {
@@ -177,6 +193,7 @@ pub fn brute_force_k4_integer_potential(c: &[i64; 6], bound: i64) -> (BigRationa
 /// over `Q`, `phi = 1/2` achieves `||[1 - 2*(1/2), 1]||_1 = 1`, whereas every integer `z in Z`
 /// gives `|1 - 2 z| + 1 >= 2` (half-integral optimality gap `1`).
 pub fn folded_non_unimodular_gap(int_bound: i64) -> (BigRational, BigRational) {
+    assert!(int_bound >= 0, "folded_non_unimodular_gap: int_bound must be >= 0");
     let b_cols = vec![vec![rat_i64(2)], vec![rat_i64(0)]];
     let c = vec![rat_i64(1), rat_i64(1)];
     let q_opt = l1_norm_rat(&coboundary_residual(&c, &b_cols, &[rat_frac(1, 2)]));

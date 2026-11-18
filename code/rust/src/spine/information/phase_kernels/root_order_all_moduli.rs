@@ -18,15 +18,24 @@ use super::ring::{cyclotomic, vanishes};
 pub fn shift_cost_keeps_mass(n_sites: usize, m_mod: usize, c: &[usize]) -> bool {
     assert_eq!(c.len(), n_sites);
     assert!(m_mod >= 1);
+    assert!(
+        c.iter().all(|&cx| cx < m_mod),
+        "shift_cost_keeps_mass: every c[x] must be < m_mod"
+    );
     if m_mod == 1 {
         // In Z[1] = Z, off-diagonal pairing sums `n_sites` copies of `1`, never `0` for `n_sites >= 2`.
         return n_sites <= 1;
     }
     let phi = cyclotomic(m_mod);
+    let m_u128 = u128::try_from(m_mod).expect("m_mod fits in u128");
     for d in 1..n_sites {
         let mut counts = vec![0i64; m_mod];
         for x in 0..n_sites {
-            let exp = (c[(x + d) % n_sites] + m_mod - c[x]) % m_mod;
+            let next_idx = ((u128::try_from(x).unwrap() + u128::try_from(d).unwrap())
+                % u128::try_from(n_sites).unwrap()) as usize;
+            let exp = ((u128::try_from(c[next_idx]).unwrap() + m_u128
+                - u128::try_from(c[x]).unwrap())
+                % m_u128) as usize;
             counts[exp] += 1;
         }
         if !vanishes(&counts, &phi) {
@@ -53,8 +62,10 @@ pub fn n2_self_compose_diag_vanishes(m_mod: usize, c1: usize) -> bool {
     }
     let phi = cyclotomic(m_mod);
     let mut counts = vec![0i64; m_mod];
+    let m_u128 = u128::try_from(m_mod).expect("m_mod fits in u128");
+    let two_c1 = ((u128::try_from(c1).expect("c1 fits in u128") % m_u128) * 2 % m_u128) as usize;
     counts[0] += 1;
-    counts[(2 * c1) % m_mod] += 1;
+    counts[two_c1] += 1;
     vanishes(&counts, &phi)
 }
 
@@ -63,7 +74,11 @@ pub fn anchored_costs(n_sites: usize, m_mod: usize) -> Vec<Vec<usize>> {
     assert!(n_sites >= 1 && m_mod >= 1);
     let mut out = vec![vec![0usize]];
     for _ in 1..n_sites {
-        let mut next = Vec::with_capacity(out.len() * m_mod);
+        let cap = out
+            .len()
+            .checked_mul(m_mod)
+            .expect("anchored_costs capacity overflow");
+        let mut next = Vec::with_capacity(cap);
         for prefix in out {
             for v in 0..m_mod {
                 let mut g = prefix.clone();

@@ -812,6 +812,8 @@ roots = [
   "Computation.CheckSearchCost",
   # Milestone 9 slice 2 (DER-12901): sign cancellation by a sign-reversing involution; core only.
   "Computation.SignCancellation",
+  # Milestone 9 slice 3 (DER-12902): counted NP verifier reusing CheckSearchCost; core only.
+  "Computation.CertificateVerifier",
   "Computation.PhiOneDichotomyFixtures"
 ]
 

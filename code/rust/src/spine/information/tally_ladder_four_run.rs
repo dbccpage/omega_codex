@@ -30,17 +30,23 @@ pub fn ladder_cap(n_runs: usize) -> BigRational {
         1 => rat_i64(2),
         2 => rat_i64(1),
         3 => rat_frac(4, 5),
-        n => rat_frac(2, (n - 1) as i64),
+        n => BigRational::new(BigInt::from(2), BigInt::from(n - 1)),
     }
 }
 
 /// Left-hand energy sum on a 4-run profile `(x0, x1, x2, x3)`:
 /// `(x1 - x0)^2 + (x2 - x1)^2 + (x3 - x2)^2`.
 pub fn four_run_step_energy(x: [i64; 4]) -> BigRational {
-    let d1 = x[1] - x[0];
-    let d2 = x[2] - x[1];
-    let d3 = x[3] - x[2];
-    rat_i64(d1 * d1 + d2 * d2 + d3 * d3)
+    let b = [
+        BigInt::from(x[0]),
+        BigInt::from(x[1]),
+        BigInt::from(x[2]),
+        BigInt::from(x[3]),
+    ];
+    let d1 = &b[1] - &b[0];
+    let d2 = &b[2] - &b[1];
+    let d3 = &b[3] - &b[2];
+    BigRational::from_integer(&d1 * &d1 + &d2 * &d2 + &d3 * &d3)
 }
 
 /// End-to-end squared displacement `(x3 - x0)^2` compared via `(2/3) * (x3 - x0)^2 <= step_energy`
@@ -50,22 +56,32 @@ pub fn four_run_step_energy(x: [i64; 4]) -> BigRational {
 /// and interior sum `b + c`, returns `(lhs, rhs, joint)` matching `TallyLadderFourRun`:
 /// `lhs = a^2 + b^2 + c^2 + d^2 + d1^2 + d2^2 + d3^2` vs endpoint/gluing decomposition.
 pub fn four_run_gluing_residual(a: i64, b: i64, c: i64, d: i64) -> (BigRational, BigRational) {
-    let d1 = b - a;
-    let d2 = c - b;
-    let d3 = d - c;
-    // Exact Cauchy-gluing decomposition on 4 runs (`c_4 = 2/3`):
-    // `(2/3) * ((d1 + d2 + d3)^2) <= 2 * (d1^2 + d2^2 + d3^2)` and on signed endpoint tallies
-    // `a = -d1 - b_shift`, the interior joint term is `(b + c) * (d1 + d3)`.
-    let step_sos = rat_frac(1, 3)
-        * rat_i64((d1 - d2) * (d1 - d2) + (d2 - d3) * (d2 - d3) + (d3 - d1) * (d3 - d1));
-    let joint = rat_frac(2, 3) * rat_i64((b + c) * (d1 + d3));
+    let (ab, bb, cb, db) = (
+        BigInt::from(a),
+        BigInt::from(b),
+        BigInt::from(c),
+        BigInt::from(d),
+    );
+    let d1 = &bb - &ab;
+    let d2 = &cb - &bb;
+    let d3 = &db - &cb;
+    let s12 = &d1 - &d2;
+    let s23 = &d2 - &d3;
+    let s31 = &d3 - &d1;
+    let step_sos =
+        rat_frac(1, 3) * BigRational::from_integer(&s12 * &s12 + &s23 * &s23 + &s31 * &s31);
+    let joint = rat_frac(2, 3) * BigRational::from_integer((&bb + &cb) * (&d1 + &d3));
     (step_sos, joint)
 }
 
 /// Checks `2 * q^2 != p^2` for all nonzero integers `|p|, |q| <= bound`.
 pub fn check_no_rational_sq_half(bound: i64) -> bool {
-    for q in 1..=bound {
-        for p in 1..=(2 * bound) {
+    if bound <= 0 {
+        return true;
+    }
+    let bu = u128::try_from(bound).expect("bound > 0 fits in u128");
+    for q in 1..=bu {
+        for p in 1..=(2 * bu) {
             if 2 * q * q == p * p {
                 return false;
             }

@@ -8,15 +8,16 @@
 //! Exact integer arithmetic only; zero floating point.
 
 use super::place_cost_p5::keeps_mass;
-use super::ring::md;
 use super::site_cost::{column_table, functions};
 
 /// Exact Lean characterization (`dest_mass_keeping_iff`):
 /// `alpha` is constant mod `p` on `0..p-1` and `alpha[0] % p != 0`.
 pub fn predicted_dest_cost(p: usize, alpha: &[i64]) -> bool {
-    let n = p as i64;
-    let a0 = md(alpha[0], n);
-    a0 != 0 && (0..p).all(|x| md(alpha[x], n) == a0)
+    assert!(p >= 1, "predicted_dest_cost: modulus p must be >= 1");
+    assert_eq!(alpha.len(), p, "predicted_dest_cost: alpha length must equal p");
+    let n = i128::try_from(p).expect("predicted_dest_cost p overflow");
+    let a0 = i128::from(alpha[0]).rem_euclid(n);
+    a0 != 0 && (0..p).all(|x| i128::from(alpha[x]).rem_euclid(n) == a0)
 }
 
 /// Checks pointwise equivalence `keeps_mass(column_table(p, alpha), p) == predicted_dest_cost(p, alpha)`

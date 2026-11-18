@@ -22,6 +22,14 @@ pub fn rat_frac(num: i64, den: i64) -> BigRational {
     BigRational::new(BigInt::from(num), BigInt::from(den))
 }
 
+fn assert_square_rel(n: usize, rel: &[Vec<bool>], caller: &str) {
+    assert_eq!(rel.len(), n, "{caller}: outer length must equal n");
+    assert!(
+        rel.iter().all(|row| row.len() == n),
+        "{caller}: every row length must equal n"
+    );
+}
+
 /// Direct enumeration of strict pairs `(u1, v1) <_strict (u2, v2)` (`u1 <= u2, v1 <= v2`, not equal)
 /// in `{0..n-1} x {0..n-1}`.
 pub fn diamond_strict_count_enum(n: usize) -> u64 {
@@ -31,7 +39,9 @@ pub fn diamond_strict_count_enum(n: usize) -> u64 {
             for u2 in u1..n {
                 for v2 in v1..n {
                     if u1 != u2 || v1 != v2 {
-                        count += 1;
+                        count = count
+                            .checked_add(1)
+                            .expect("diamond_strict_count_enum overflow");
                     }
                 }
             }
@@ -41,8 +51,11 @@ pub fn diamond_strict_count_enum(n: usize) -> u64 {
 }
 
 pub fn diamond_total_pairs(n: usize) -> u64 {
-    let nv = (n * n) as u64;
-    (nv * (nv.saturating_sub(1))) / 2
+    let n64 = u64::try_from(n).expect("diamond_total_pairs n overflow");
+    let nv = n64.checked_mul(n64).expect("diamond_total_pairs n^2 overflow");
+    nv.checked_mul(nv.saturating_sub(1))
+        .expect("diamond_total_pairs nv*(nv-1) overflow")
+        / 2
 }
 
 /// Exact ordering fraction `C_strict(n) / P(n)` (`n >= 2`).
@@ -57,7 +70,8 @@ pub fn diamond_ordering_fraction_enum(n: usize) -> BigRational {
 /// Closed-form ordering fraction `(n + 3) / (2 * (n + 1))` (`diamond_ordering_fraction`).
 pub fn diamond_ordering_fraction_closed(n: usize) -> BigRational {
     assert!(n >= 2);
-    rat_frac((n + 3) as i64, (2 * (n + 1)) as i64)
+    let nb = BigInt::from(n);
+    BigRational::new(&nb + BigInt::from(3), BigInt::from(2) * (&nb + BigInt::from(1)))
 }
 
 pub fn mm_reference_fraction(d: usize) -> BigRational {
@@ -87,6 +101,7 @@ pub fn classify_dim(r: &BigRational) -> Vec<usize> {
 
 /// Hasse cover links `u -> v`: `rel[u][v]` with no `w` satisfying `rel[u][w] && rel[w][v]`.
 pub fn hasse_cover(n: usize, rel: &[Vec<bool>]) -> Vec<Vec<bool>> {
+    assert_square_rel(n, rel, "hasse_cover");
     (0..n)
         .map(|u| {
             (0..n)
@@ -98,6 +113,7 @@ pub fn hasse_cover(n: usize, rel: &[Vec<bool>]) -> Vec<Vec<bool>> {
 
 /// Transitive closure of a boolean relation on `0..n` via Warshall steps.
 pub fn transitive_closure(n: usize, sub: &[Vec<bool>]) -> Vec<Vec<bool>> {
+    assert_square_rel(n, sub, "transitive_closure");
     let mut reach = sub.to_vec();
     for k in 0..n {
         for i in 0..n {
@@ -113,6 +129,7 @@ pub fn transitive_closure(n: usize, sub: &[Vec<bool>]) -> Vec<Vec<bool>> {
 
 /// Exact Mobius matrix `mu[u][v]` on a topologically ordered strict poset `rel` (`rel[u][v] => u < v`).
 pub fn mobius_matrix_topological(n: usize, rel: &[Vec<bool>]) -> Vec<Vec<i64>> {
+    assert_square_rel(n, rel, "mobius_matrix_topological");
     let mut mu = vec![vec![0i64; n]; n];
     for i in 0..n {
         mu[i][i] = 1;
@@ -124,7 +141,9 @@ pub fn mobius_matrix_topological(n: usize, rel: &[Vec<bool>]) -> Vec<Vec<i64>> {
                 let mut s = -mu[u][u];
                 for w in (u + 1)..v {
                     if rel[u][w] && rel[w][v] {
-                        s -= mu[u][w];
+                        s = s
+                            .checked_sub(mu[u][w])
+                            .expect("mobius_matrix_topological overflow");
                     }
                 }
                 mu[u][v] = s;
@@ -136,6 +155,7 @@ pub fn mobius_matrix_topological(n: usize, rel: &[Vec<bool>]) -> Vec<Vec<i64>> {
 
 /// Zeta matrix `zeta[u][v] = 1` iff `u == v || rel[u][v]`.
 pub fn zeta_matrix(n: usize, rel: &[Vec<bool>]) -> Vec<Vec<i64>> {
+    assert_square_rel(n, rel, "zeta_matrix");
     (0..n)
         .map(|u| {
             (0..n)

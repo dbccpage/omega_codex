@@ -82,4 +82,18 @@ fn phi_one_dichotomy_k4_unimodularity_certificate_vs_search_and_folded_gap() {
     let (q_opt, z_opt) = folded_non_unimodular_gap(25);
     assert_eq!(q_opt, rat_i64(1));
     assert_eq!(z_opt, rat_i64(2));
+
+    // Negative search bounds and overflowing 3x3 determinants panic cleanly.
+    assert!(
+        std::panic::catch_unwind(|| brute_force_k4_integer_potential(&[0; 6], i64::MIN)).is_err()
+    );
+    assert!(std::panic::catch_unwind(|| folded_non_unimodular_gap(-1)).is_err());
+    assert!(std::panic::catch_unwind(|| {
+        omega_codex_kernels::spine::information::phi_one_dichotomy_fixtures::det3_i64([
+            [i64::MAX, 0, 0],
+            [0, 2, 0],
+            [0, 0, 1],
+        ])
+    })
+    .is_err());
 }

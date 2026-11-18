@@ -18,24 +18,35 @@ use num_traits::{Signed, Zero};
 pub type Gi = (i128, i128);
 
 pub fn gi_add(a: Gi, b: Gi) -> Gi {
-    (a.0 + b.0, a.1 + b.1)
+    (
+        a.0.checked_add(b.0).expect("gi_add real overflow"),
+        a.1.checked_add(b.1).expect("gi_add imag overflow"),
+    )
 }
 
 pub fn gi_sub(a: Gi, b: Gi) -> Gi {
-    (a.0 - b.0, a.1 - b.1)
+    (
+        a.0.checked_sub(b.0).expect("gi_sub real overflow"),
+        a.1.checked_sub(b.1).expect("gi_sub imag overflow"),
+    )
 }
 
 pub fn gi_neg(a: Gi) -> Gi {
-    (-a.0, -a.1)
+    (
+        a.0.checked_neg().expect("gi_neg real overflow"),
+        a.1.checked_neg().expect("gi_neg imag overflow"),
+    )
 }
 
 /// Quarter-turn `i * (m, n) = (-n, m)`.
 pub fn gi_turn(z: Gi) -> Gi {
-    (-z.1, z.0)
+    (z.1.checked_neg().expect("gi_turn overflow"), z.0)
 }
 
 pub fn gi_energy(z: Gi) -> i128 {
-    z.0 * z.0 + z.1 * z.1
+    z.0.checked_mul(z.0)
+        .and_then(|r2| z.1.checked_mul(z.1).and_then(|i2| r2.checked_add(i2)))
+        .expect("gi_energy overflow")
 }
 
 pub fn rat_i128(n: i128) -> BigRational {
@@ -66,14 +77,18 @@ pub fn is_quarter_turn_invariant(a: &BigRational, b: &BigRational, c: &BigRation
 
 /// Recursive Sylvester Hadamard transform `H_{2^k}` on `2^k` Gaussian integers.
 pub fn sylvester_mix(k: usize, x: &[Gi]) -> Vec<Gi> {
-    assert_eq!(x.len(), 1usize << k);
+    let len = u32::try_from(k)
+        .ok()
+        .and_then(|sh| 1usize.checked_shl(sh))
+        .expect("sylvester_mix 2^k overflow");
+    assert_eq!(x.len(), len);
     if k == 0 {
         return x.to_vec();
     }
-    let half = 1usize << (k - 1);
+    let half = len / 2;
     let u = sylvester_mix(k - 1, &x[..half]);
     let v = sylvester_mix(k - 1, &x[half..]);
-    let mut out = Vec::with_capacity(1usize << k);
+    let mut out = Vec::with_capacity(len);
     for i in 0..half {
         out.push(gi_add(u[i], v[i]));
     }
@@ -94,19 +109,22 @@ where
     lhs == c * rhs_sum
 }
 
-/// Given any finite list of input pairs `(a, b)`, returns `b_scale = max(1, max_{pairs}(2(|a|^2+|b|^2)+1))`
-/// for the anisotropic PSD form `q_B(m, n) = B^2 m^2 + B m n + B^2 n^2` (`A = B^2, B_cross = B/2, C = B^2`).
-/// Wait: in `eval_q(A, B_param, C, z) = A m^2 + 2 B_param m n + C n^2`, setting
-/// `(A, B_param, C) = (B^2, B, B^2)` gives `B^2 m^2 + 2 B m n + B^2 n^2` (`A C - B_param^2 = B^4 - B^2 >= 0` for `B >= 1`).
+/// Given any finite list of input pairs `(a, b)`, returns `b_scale = max(2, max_{pairs}(2(|a|^2+|b|^2)+1))`
+/// for the anisotropic PSD form `(A, B_param, C) = (B^2, B, B^2)` (`B^2 m^2 + 2 B m n + B^2 n^2`).
 pub fn finite_test_adversary_params(pairs: &[(Gi, Gi)]) -> (BigRational, BigRational, BigRational) {
-    let mut b_bound: i128 = 2;
+    let mut b_bound = BigInt::from(2);
+    let energy_bi = |z: Gi| -> BigInt {
+        let r = BigInt::from(z.0);
+        let im = BigInt::from(z.1);
+        &r * &r + &im * &im
+    };
     for &(a, b) in pairs {
-        let cur = 2 * (gi_energy(a) + gi_energy(b)) + 1;
+        let cur = BigInt::from(2) * (energy_bi(a) + energy_bi(b)) + BigInt::from(1);
         if cur > b_bound {
             b_bound = cur;
         }
     }
-    let b_rat = rat_i128(b_bound);
+    let b_rat = BigRational::from_integer(b_bound);
     let b_sq = &b_rat * &b_rat;
     (b_sq.clone(), b_rat, b_sq)
 }
@@ -127,7 +145,7 @@ pub fn c4_mix(x: [Gi; 4]) -> [Gi; 4] {
 
 /// Checks whether `y = (p, r)` lies in `Im(H_2)` (`p + r` has even coordinates).
 pub fn in_h2_image(y: (Gi, Gi)) -> bool {
-    (y.0 .0 + y.1 .0).rem_euclid(2) == 0 && (y.0 .1 + y.1 .1).rem_euclid(2) == 0
+    (y.0 .0 & 1) == (y.1 .0 & 1) && (y.0 .1 & 1) == (y.1 .1 & 1)
 }
 
 pub fn h2_mix(x: (Gi, Gi)) -> (Gi, Gi) {
@@ -135,7 +153,11 @@ pub fn h2_mix(x: (Gi, Gi)) -> (Gi, Gi) {
 }
 
 pub fn h2_parent(y: (Gi, Gi)) -> (Gi, Gi) {
-    let a = ((y.0 .0 + y.1 .0) / 2, (y.0 .1 + y.1 .1) / 2);
+    let mid_re = i128::try_from((BigInt::from(y.0 .0) + BigInt::from(y.1 .0)) / 2)
+        .expect("midpoint fits in i128");
+    let mid_im = i128::try_from((BigInt::from(y.0 .1) + BigInt::from(y.1 .1)) / 2)
+        .expect("midpoint fits in i128");
+    let a = (mid_re, mid_im);
     (a, gi_sub(y.0, a))
 }
 
@@ -171,15 +193,17 @@ where
 
 /// Positive quadratic non-separable witness `3 x^2 + 2 x y + y^2` (`x = Re a, y = Re b`) at `c = 2`.
 pub fn quad_non_sep(p: (Gi, Gi)) -> BigRational {
-    let x = p.0 .0;
-    let y = p.1 .0;
-    rat_i128(3 * x * x + 2 * x * y + y * y)
+    let x = BigInt::from(p.0 .0);
+    let y = BigInt::from(p.1 .0);
+    BigRational::from_integer(BigInt::from(3) * &x * &x + BigInt::from(2) * &x * &y + &y * &y)
 }
 
 /// Symmetric non-separable witness at `c = 2`: `x^2 + y^2` when `Im a == 0 && Im b == 0`, else `0`.
 pub fn sym_non_sep(p: (Gi, Gi)) -> BigRational {
     if p.0 .1 == 0 && p.1 .1 == 0 {
-        rat_i128(p.0 .0 * p.0 .0 + p.1 .0 * p.1 .0)
+        let x = BigInt::from(p.0 .0);
+        let y = BigInt::from(p.1 .0);
+        BigRational::from_integer(&x * &x + &y * &y)
     } else {
         BigRational::zero()
     }

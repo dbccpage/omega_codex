@@ -14,18 +14,26 @@
 /// Bipartite binary correlation table `w[x][y][a][b]` (`x, y, a, b in {0, 1}`).
 pub type BipartiteBox = [[[[i64; 2]; 2]; 2]; 2];
 
+fn setting_total_checked(w: &BipartiteBox, x: usize, y: usize) -> Option<i64> {
+    let sum = i128::from(w[x][y][0][0])
+        + i128::from(w[x][y][0][1])
+        + i128::from(w[x][y][1][0])
+        + i128::from(w[x][y][1][1]);
+    i64::try_from(sum).ok()
+}
+
 pub fn setting_total(w: &BipartiteBox, x: usize, y: usize) -> i64 {
-    w[x][y][0][0] + w[x][y][0][1] + w[x][y][1][0] + w[x][y][1][1]
+    setting_total_checked(w, x, y).expect("setting_total overflow")
 }
 
 pub fn is_valid_box(w: &BipartiteBox) -> Option<i64> {
-    let d = setting_total(w, 0, 0);
+    let d = setting_total_checked(w, 0, 0)?;
     if d <= 0 {
         return None;
     }
     for x in 0..2 {
         for y in 0..2 {
-            if setting_total(w, x, y) != d {
+            if setting_total_checked(w, x, y) != Some(d) {
                 return None;
             }
             for a in 0..2 {
@@ -41,30 +49,45 @@ pub fn is_valid_box(w: &BipartiteBox) -> Option<i64> {
 }
 
 pub fn alice_marginal(w: &BipartiteBox, a: usize, x: usize, y: usize) -> i64 {
-    w[x][y][a][0] + w[x][y][a][1]
+    w[x][y][a][0]
+        .checked_add(w[x][y][a][1])
+        .expect("alice_marginal overflow")
 }
 
 pub fn bob_marginal(w: &BipartiteBox, b: usize, x: usize, y: usize) -> i64 {
-    w[x][y][0][b] + w[x][y][1][b]
+    w[x][y][0][b]
+        .checked_add(w[x][y][1][b])
+        .expect("bob_marginal overflow")
 }
 
 pub fn satisfies_no_signalling(w: &BipartiteBox) -> bool {
-    let alice_ok = (0..2).all(|x| (0..2).all(|a| alice_marginal(w, a, x, 0) == alice_marginal(w, a, x, 1)));
-    let bob_ok = (0..2).all(|y| (0..2).all(|b| bob_marginal(w, b, 0, y) == bob_marginal(w, b, 1, y)));
+    let alice_ok = (0..2).all(|x| (0..2).all(|a| {
+        i128::from(w[x][0][a][0]) + i128::from(w[x][0][a][1])
+            == i128::from(w[x][1][a][0]) + i128::from(w[x][1][a][1])
+    }));
+    let bob_ok = (0..2).all(|y| (0..2).all(|b| {
+        i128::from(w[0][y][0][b]) + i128::from(w[0][y][1][b])
+            == i128::from(w[1][y][0][b]) + i128::from(w[1][y][1][b])
+    }));
     alice_ok && bob_ok
 }
 
 /// Unnormalized correlator `E(x, y) * D = W(0,0|x,y) + W(1,1|x,y) - W(0,1|x,y) - W(1,0|x,y)`.
 pub fn correlator_num(w: &BipartiteBox, x: usize, y: usize) -> i64 {
-    w[x][y][0][0] + w[x][y][1][1] - w[x][y][0][1] - w[x][y][1][0]
+    let v = i128::from(w[x][y][0][0]) + i128::from(w[x][y][1][1])
+        - i128::from(w[x][y][0][1])
+        - i128::from(w[x][y][1][0]);
+    i64::try_from(v).expect("correlator_num overflow")
 }
 
 /// Unnormalized CHSH score `(E(0,0) + E(0,1) + E(1,0) - E(1,1)) * D`.
 pub fn chsh_num(w: &BipartiteBox) -> i64 {
-    correlator_num(w, 0, 0)
-        + correlator_num(w, 0, 1)
-        + correlator_num(w, 1, 0)
-        - correlator_num(w, 1, 1)
+    let e = |x: usize, y: usize| -> i128 {
+        i128::from(w[x][y][0][0]) + i128::from(w[x][y][1][1])
+            - i128::from(w[x][y][0][1])
+            - i128::from(w[x][y][1][0])
+    };
+    i64::try_from(e(0, 0) + e(0, 1) + e(1, 0) - e(1, 1)).expect("chsh_num overflow")
 }
 
 /// Popescu-Rohrlich box (`D = 2`): `W(a, b | x, y) = 1` iff `(a ^ b) == (x & y)`.

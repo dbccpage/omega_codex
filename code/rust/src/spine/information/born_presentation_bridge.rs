@@ -14,28 +14,52 @@ pub type Gi = (i64, i64);
 
 #[inline]
 pub fn gi_add(a: Gi, b: Gi) -> Gi {
-    (a.0 + b.0, a.1 + b.1)
+    (
+        a.0.checked_add(b.0).expect("gi_add real overflow"),
+        a.1.checked_add(b.1).expect("gi_add imag overflow"),
+    )
 }
 
 #[inline]
 pub fn gi_sub(a: Gi, b: Gi) -> Gi {
-    (a.0 - b.0, a.1 - b.1)
+    (
+        a.0.checked_sub(b.0).expect("gi_sub real overflow"),
+        a.1.checked_sub(b.1).expect("gi_sub imag overflow"),
+    )
 }
 
 #[inline]
 pub fn gi_mul(a: Gi, b: Gi) -> Gi {
-    (a.0 * b.0 - a.1 * b.1, a.0 * b.1 + a.1 * b.0)
+    let (ar, ai, br, bi) = (
+        i128::from(a.0),
+        i128::from(a.1),
+        i128::from(b.0),
+        i128::from(b.1),
+    );
+    let re = (ar * br)
+        .checked_sub(ai * bi)
+        .and_then(|v| i64::try_from(v).ok())
+        .expect("gi_mul real overflow");
+    let im = (ar * bi)
+        .checked_add(ai * br)
+        .and_then(|v| i64::try_from(v).ok())
+        .expect("gi_mul imag overflow");
+    (re, im)
 }
 
 #[inline]
 pub fn gi_conj(a: Gi) -> Gi {
-    (a.0, -a.1)
+    (a.0, a.1.checked_neg().expect("gi_conj imag overflow"))
 }
 
 /// Born quadratic weight `|z|^2 = re^2 + im^2`.
 #[inline]
 pub fn born_weight(z: Gi) -> i64 {
-    z.0 * z.0 + z.1 * z.1
+    let (zr, zi) = (i128::from(z.0), i128::from(z.1));
+    (zr * zr)
+        .checked_add(zi * zi)
+        .and_then(|v| i64::try_from(v).ok())
+        .expect("born_weight overflow")
 }
 
 /// Two-path balanced mixer `(a + b, a - b)`.

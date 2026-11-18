@@ -192,3 +192,21 @@ fn finite_gravity_obstructions_all_five_checks() {
     assert_eq!(sourced_box_action_residual(&zt, &j_match, &[1, 1, 1]), 0);
     assert_eq!(sourced_box_action_residual(&zt, &j_match, &[99, 7, 42]), 0);
 }
+
+#[test]
+fn relativity_and_gravity_reject_overflows_and_ragged_relations() {
+    // Overflowing setting sum is rejected by is_valid_box rather than wrapping in --release.
+    let mut overflow_box = [[[[0i64; 2]; 2]; 2]; 2];
+    for x in 0..2 {
+        for y in 0..2 {
+            overflow_box[x][y][0][0] = i64::MAX;
+            overflow_box[x][y][0][1] = 2;
+        }
+    }
+    assert_eq!(is_valid_box(&overflow_box), None);
+
+    // Ragged relation tables and i64::MIN fold negation panic cleanly.
+    assert!(std::panic::catch_unwind(|| is_strict_poset(2, &[vec![false]])).is_err());
+    assert!(std::panic::catch_unwind(|| hasse_cover(2, &[vec![false, false]])).is_err());
+    assert!(std::panic::catch_unwind(|| fold_turn_4([0, i64::MIN, 0])).is_err());
+}

@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2598. Ready now: 2242. Second wave: 81. Still blocked: 275.
+Open obligations: 2599. Ready now: 2243. Second wave: 81. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -19,7 +19,7 @@ Open obligations: 2598. Ready now: 2242. Second wave: 81. Still blocked: 275.
 | R4 | 9 | 0 |
 | R5 | 3 | 2 |
 | R6 | 10 | 0 |
-| R7 | 14 | 0 |
+| R7 | 15 | 0 |
 | B-PHYS | 15 | 2 |
 | B-GEO | 6 | 0 |
 | B-GOV | 5 | 0 |
@@ -106,7 +106,7 @@ Open obligations: 2598. Ready now: 2242. Second wave: 81. Still blocked: 275.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-21 | 2 | 2 | Decision procedure for a stake demand at a rung regime over its finitely many well-formed contexts |
-| OWE-51 | 0 | 3 | P versus NP relative to a Turing cost model: open |
+| OWE-51 | 0 | 4 | P versus NP relative to a Turing cost model: open |
 | OWE-25 | 0 | 2 | Label-map capability separating stake rules that read one observable (finer capability count) |
 | OWE-27 | 0 | 2 | Class count of a rung regime as a number: equal length of any two representative lists |
 | OWE-52 | 0 | 2 | Cook-Levin: SAT is NP-complete under the Turing cost model (imported) |
@@ -119,6 +119,7 @@ Open obligations: 2598. Ready now: 2242. Second wave: 81. Still blocked: 275.
 | OWE-57 | 0 | 1 | Output decoding of the fixed interpreter at the TM0 level: open |
 | OWE-62 | 0 | 1 | InP and NP over the Turing cost model coincide with the standard classes P and NP |
 | OWE-63 | 0 | 1 | Halting obstruction for computable deciders: the allowed class is the class of computable predicates |
+| OWE-10900 | 0 | 1 | A polynomial bound on certificate bit length for every reachable target |
 
 ## B-PHYS
 

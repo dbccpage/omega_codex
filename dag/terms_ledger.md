@@ -10,15 +10,15 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 
 ## Summary
 
-- Main-line `R1..R7` nodes: 396
-- Distinct terms on main line `R1..R7`: 74
-- Main-line `OPEN` terms: 74
+- Main-line `R1..R7` nodes: 398
+- Distinct terms on main line `R1..R7`: 75
+- Main-line `OPEN` terms: 75
 - Main-line retired terms: 0
-- Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 22, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 20
-- Catalog terms: 113 (`OPEN`: 113, retired: 0)
-- `S0_lean_core_host` holders: 944
+- Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 22, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 21
+- Catalog terms: 114 (`OPEN`: 114, retired: 0)
+- `S0_lean_core_host` holders: 945
 - `recovered_claim_intake_2026_11_16` holders: 2401
-- Open obligations (`next_owed`): 2598 open, 2242 ready
+- Open obligations (`next_owed`): 2599 open, 2243 ready
 
 ## Catalog
 
@@ -27,7 +27,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 39 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 29 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 61 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 944 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 945 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | OPEN |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
@@ -116,6 +116,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | recovered_claim_intake_2026_11_16 | OWE-3000 | OPEN_PROOF_OBLIGATION | 2401 | - | B-INTAKE | OPEN |
 | rule_label_map_capability_terms | OWE-25 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | ruler_presentation_terms | OWE-10707 | OPEN_PROOF_OBLIGATION | 2 | - | B-GEO | OPEN |
+| short_certificate_length_for_reach | OWE-10900 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | simplicial_metric_edge_terms | IMG-08 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | snf_retirement_intake_2026_11_17 | OWE-7999 | OPEN_PROOF_OBLIGATION | 72 | - | B-INTAKE | OPEN |
 | split_colouring_domain_terms | OWE-38 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |

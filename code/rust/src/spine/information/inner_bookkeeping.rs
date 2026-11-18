@@ -15,13 +15,16 @@
 //! Exact integer and `Ratio<i128>` rational arithmetic only (zero floating point).
 
 use std::collections::BTreeSet;
-use num_rational::Ratio;
-use num_traits::Signed;
+use num_bigint::BigInt;
+use num_rational::{BigRational, Ratio};
+use num_traits::{Signed, Zero};
+
+use crate::spine::information::gaussian_readout::{q_from_big, q_to_big};
 
 pub type Q = Ratio<i128>;
 pub type Pair = (i64, i64);
 
-const OUT_OF_RANGE: &str = "inner_bookkeeping: exact value out of the i64 range (no verdict)";
+const OUT_OF_RANGE: &str = "inner_bookkeeping: exact value out of the i64/i128 range (no verdict)";
 
 fn ck<T>(x: Option<T>) -> T {
     x.expect(OUT_OF_RANGE)
@@ -61,23 +64,54 @@ pub fn i_in_even(z: Pair) -> Option<Pair> {
     Some((((u + v) / 2) as i64, ((u - v) / 2) as i64))
 }
 
+pub(crate) fn q_form_big(a: Q, b: Q, c: Q, z: Pair) -> BigRational {
+    let (ba, bb, bc) = (q_to_big(a), q_to_big(b), q_to_big(c));
+    let x = BigRational::from_integer(BigInt::from(z.0));
+    let y = BigRational::from_integer(BigInt::from(z.1));
+    let two = BigRational::from_integer(BigInt::from(2));
+    ba * &x * &x + two * bb * &x * &y + bc * &y * &y
+}
+
 /// Binary quadratic form `q_{A, B, C}(m, n) = A m^2 + 2 B m n + C n^2`.
 pub fn q_form(a: Q, b: Q, c: Q, z: Pair) -> Q {
-    let x = Ratio::from_integer(z.0 as i128);
-    let y = Ratio::from_integer(z.1 as i128);
-    a * x * x + Ratio::from_integer(2) * b * x * y + c * y * y
+    const FAST_BOUND: u128 = 1_000_000;
+    let (an, ad) = (*a.numer(), *a.denom());
+    let (bn, bd) = (*b.numer(), *b.denom());
+    let (cn, cd) = (*c.numer(), *c.denom());
+    if ad > 0
+        && bd > 0
+        && cd > 0
+        && (ad as u128) <= FAST_BOUND
+        && (bd as u128) <= FAST_BOUND
+        && (cd as u128) <= FAST_BOUND
+        && an.unsigned_abs() <= FAST_BOUND
+        && bn.unsigned_abs() <= FAST_BOUND
+        && cn.unsigned_abs() <= FAST_BOUND
+        && (z.0.unsigned_abs() as u128) <= FAST_BOUND
+        && (z.1.unsigned_abs() as u128) <= FAST_BOUND
+    {
+        let (x, y) = (z.0 as i128, z.1 as i128);
+        let num = an * (x * x) * (bd * cd)
+            + 2 * bn * (x * y) * (ad * cd)
+            + cn * (y * y) * (ad * bd);
+        let den = ad * bd * cd;
+        return Ratio::new(num, den);
+    }
+    q_from_big(q_form_big(a, b, c, z), OUT_OF_RANGE)
 }
 
 /// Positive-semidefinite predicate on `(A, B, C)`: `A >= 0`, `C >= 0`, `B^2 <= A C`.
 pub fn is_psd_triple(a: Q, b: Q, c: Q) -> bool {
-    let zero = Ratio::from_integer(0);
-    a >= zero && c >= zero && b * b <= a * c
+    let zero = BigRational::zero();
+    let (ba, bb, bc) = (q_to_big(a), q_to_big(b), q_to_big(c));
+    ba >= zero && bc >= zero && &bb * &bb <= &ba * &bc
 }
 
 /// Strict positive-definite predicate on `(A, B, C)`: `A > 0`, `C > 0`, `B^2 < A C`.
 pub fn is_strictly_pd(a: Q, b: Q, c: Q) -> bool {
-    let zero = Ratio::from_integer(0);
-    a > zero && c > zero && b * b < a * c
+    let zero = BigRational::zero();
+    let (ba, bb, bc) = (q_to_big(a), q_to_big(b), q_to_big(c));
+    ba > zero && bc > zero && &bb * &bb < &ba * &bc
 }
 
 /// Isotropic predicate `A = C` and `B = 0`.
@@ -97,21 +131,23 @@ pub fn q_star(z: Pair) -> Q {
 
 /// Normalized pullback `Phi_M(A, B, C) = ((A + 2B + C)/2, (A - C)/2, (A - 2B + C)/2)`.
 pub fn phi_m(a: Q, b: Q, c: Q) -> (Q, Q, Q) {
-    let two = Ratio::from_integer(2);
+    let (ba, bb, bc) = (q_to_big(a), q_to_big(b), q_to_big(c));
+    let two = BigRational::from_integer(BigInt::from(2));
     (
-        (a + two * b + c) / two,
-        (a - c) / two,
-        (a - two * b + c) / two,
+        q_from_big((&ba + &two * &bb + &bc) / &two, OUT_OF_RANGE),
+        q_from_big((&ba - &bc) / &two, OUT_OF_RANGE),
+        q_from_big((&ba - &two * &bb + &bc) / &two, OUT_OF_RANGE),
     )
 }
 
 /// Normalized pullback `Phi_{M'}(A, B, C) = ((A + 2B + C)/2, (C - A)/2, (A - 2B + C)/2)`.
 pub fn phi_m_prime(a: Q, b: Q, c: Q) -> (Q, Q, Q) {
-    let two = Ratio::from_integer(2);
+    let (ba, bb, bc) = (q_to_big(a), q_to_big(b), q_to_big(c));
+    let two = BigRational::from_integer(BigInt::from(2));
     (
-        (a + two * b + c) / two,
-        (c - a) / two,
-        (a - two * b + c) / two,
+        q_from_big((&ba + &two * &bb + &bc) / &two, OUT_OF_RANGE),
+        q_from_big((&bc - &ba) / &two, OUT_OF_RANGE),
+        q_from_big((&ba - &two * &bb + &bc) / &two, OUT_OF_RANGE),
     )
 }
 
@@ -143,29 +179,36 @@ pub fn forward_monoid_level(len: usize) -> BTreeSet<[[i64; 2]; 2]> {
 /// Constructive rational witness `(A, B, C)` for `one_linear_probe_is_insufficient`:
 /// given `l_A + l_C = 0`, produces a strictly PD anisotropic triple annihilated by `(l_A, l_B, l_C)`.
 pub fn one_probe_countermodel(la: Q, lb: Q, lc: Q) -> (Q, Q, Q) {
-    assert_eq!(la + lc, Ratio::from_integer(0));
-    let zero = Ratio::from_integer(0);
-    if la == zero && lb == zero {
+    let (bla, blb, blc) = (q_to_big(la), q_to_big(lb), q_to_big(lc));
+    assert_eq!(&bla + &blc, BigRational::zero());
+    if bla.is_zero() && blb.is_zero() {
         return (
             Ratio::from_integer(2),
             Ratio::from_integer(0),
             Ratio::from_integer(1),
         );
     }
-    let one = Ratio::from_integer(1);
-    let two = Ratio::from_integer(2);
-    let s = lb.abs() + two * la.abs();
-    let d = two * (one + s);
-    let tau = one / d;
-    (one + lb * tau, -(two * la * tau), one - lb * tau)
+    let one = BigRational::from_integer(BigInt::from(1));
+    let two = BigRational::from_integer(BigInt::from(2));
+    let s = blb.abs() + &two * bla.abs();
+    let d = &two * (&one + s);
+    let tau = &one / d;
+    (
+        q_from_big(&one + &blb * &tau, OUT_OF_RANGE),
+        q_from_big(-(&two * &bla * &tau), OUT_OF_RANGE),
+        q_from_big(&one - &blb * &tau, OUT_OF_RANGE),
+    )
 }
 
 /// Mod-3 nonquadratic readout `qMod3`: `m^2 + n^2` if `3 | m` and `3 | n`, else `2(m^2 + n^2)`.
 pub fn q_mod3(z: Pair) -> Q {
-    let norm = Ratio::from_integer((z.0 as i128).pow(2) + (z.1 as i128).pow(2));
-    if z.0.rem_euclid(3) == 0 && z.1.rem_euclid(3) == 0 {
-        norm
+    let x2 = (z.0.unsigned_abs() as u128) * (z.0.unsigned_abs() as u128);
+    let y2 = (z.1.unsigned_abs() as u128) * (z.1.unsigned_abs() as u128);
+    let norm = x2 + y2;
+    let scaled = if z.0.rem_euclid(3) == 0 && z.1.rem_euclid(3) == 0 {
+        Some(norm)
     } else {
-        Ratio::from_integer(2) * norm
-    }
+        norm.checked_mul(2)
+    };
+    Ratio::from_integer(ck(scaled.and_then(|v| i128::try_from(v).ok())))
 }

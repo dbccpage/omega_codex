@@ -97,7 +97,7 @@ impl TruncSeriesQi {
         let out_len = self.coeffs.len() - 1;
         let coeffs = (0..out_len)
             .map(|k| {
-                let factor = qi_real(rat_i64((k + 1) as i64));
+                let factor = qi_real(BigRational::from_integer(BigInt::from(k) + BigInt::from(1)));
                 qi_mul(&factor, &self.coeffs[k + 1])
             })
             .collect();
@@ -115,12 +115,12 @@ pub fn gauss_series(sigma: &BigRational, len: usize) -> TruncSeriesQi {
     let mut pow_b = BigRational::one();
     let mut fact = BigInt::from(1);
     let mut m = 0usize;
-    while 2 * m < len {
+    while let Some(deg) = m.checked_mul(2).filter(|&d| d < len) {
         let fact_rat = BigRational::from_integer(fact.clone());
-        coeffs[2 * m] = qi_real(&pow_b / &fact_rat);
+        coeffs[deg] = qi_real(&pow_b / &fact_rat);
         m += 1;
         pow_b *= &base;
-        fact *= BigInt::from(m as u64);
+        fact *= BigInt::from(m);
     }
     TruncSeriesQi { coeffs }
 }
@@ -143,12 +143,20 @@ pub fn stationary_schrod_residual(
 
 /// Exact integer Dirichlet local energy `(a_next - a_curr)^2 + (a_curr - a_prev)^2`.
 pub fn local_dirichlet(a_prev: i128, a_curr: i128, a_next: i128) -> i128 {
-    let d_r = a_next - a_curr;
-    let d_l = a_curr - a_prev;
-    d_r * d_r + d_l * d_l
+    let d_r = a_next.checked_sub(a_curr).expect("local_dirichlet d_r overflow");
+    let d_l = a_curr.checked_sub(a_prev).expect("local_dirichlet d_l overflow");
+    d_r.checked_mul(d_r)
+        .and_then(|r2| d_l.checked_mul(d_l).and_then(|l2| r2.checked_add(l2)))
+        .expect("local_dirichlet energy overflow")
 }
 
 /// Discrete 1D second difference `a_next + a_prev - 2 * a_curr`.
 pub fn discrete_laplacian(a_prev: i128, a_curr: i128, a_next: i128) -> i128 {
-    a_next + a_prev - 2 * a_curr
+    let two_curr = a_curr
+        .checked_mul(2)
+        .expect("discrete_laplacian 2*a_curr overflow");
+    a_next
+        .checked_add(a_prev)
+        .and_then(|s| s.checked_sub(two_curr))
+        .expect("discrete_laplacian overflow")
 }

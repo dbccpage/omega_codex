@@ -223,3 +223,37 @@ fn tally_ladder_four_run_gluing_incommensurability_and_retention() {
         8
     ));
 }
+
+#[test]
+fn boundary_extremes_avoid_wrapping_across_gaussian_born_and_ladder() {
+    use omega_codex_kernels::spine::information::born_presentation_bridge::gi_conj as born_conj;
+    use omega_codex_kernels::spine::information::gaussian_quadratic_selector::h2_parent;
+    use omega_codex_kernels::spine::information::tally_ladder_four_run::four_run_step_energy;
+
+    // Non-positive bound on check_no_rational_sq_half is vacuously true without wrapping -i64::MIN.
+    assert!(check_no_rational_sq_half(0));
+    assert!(check_no_rational_sq_half(i64::MIN));
+
+    // BigInt intermediates handle i64::MIN / i64::MAX differences in four_run_step_energy & gluing.
+    let e_ext = four_run_step_energy([i64::MIN, i64::MAX, i64::MIN, i64::MAX]);
+    assert!(e_ext > tl_i64(0));
+    let (sos_ext, _) = four_run_gluing_residual(i64::MIN, i64::MAX, i64::MIN, i64::MAX);
+    assert!(sos_ext > tl_i64(0));
+
+    // i128::MAX parity and midpoint peeling in GaussianQuadraticSelector do not wrap.
+    assert!(in_h2_image(((i128::MAX, 0), (i128::MAX, 0))));
+    assert_eq!(
+        h2_parent(((i128::MAX, 0), (i128::MAX, 0))),
+        ((i128::MAX, 0), (0, 0))
+    );
+    let (a_adv, b_adv, c_adv) =
+        finite_test_adversary_params(&[((i128::MAX / 2, 0), (i128::MAX / 2, 0))]);
+    assert!(is_psd(&a_adv, &b_adv, &c_adv));
+    assert!(quad_non_sep(((i128::MAX, 0), (i128::MAX, 0))) > rat_i128(0));
+    assert!(sym_non_sep(((i128::MAX, 0), (i128::MAX, 0))) > rat_i128(0));
+
+    // Checked i64 / i128 panic on unrepresentable outputs rather than wrapping in --release.
+    assert!(std::panic::catch_unwind(|| born_conj((0, i64::MIN))).is_err());
+    assert!(std::panic::catch_unwind(|| born_weight((i64::MIN, 0))).is_err());
+    assert!(std::panic::catch_unwind(|| gi_turn((0, i128::MIN))).is_err());
+}

@@ -10,7 +10,6 @@
 //! Exact integer arithmetic only; zero floating point.
 
 use super::place_cost_p5::{keeps_mass, Table};
-use super::ring::md;
 
 /// Constructs the `p x p` exponent table for the general place-indexed degree-2 cost:
 /// `e[y][x] = alpha[y] x^2 + beta[y] x y + gamma[y] y^2 + delta[y] x + eps[y] y + zeta[y] - v[x] mod p`.
@@ -24,21 +23,43 @@ pub fn place_quad_table(
     zeta: &[i64],
     v: &[i64],
 ) -> Table {
-    let n = p as i64;
+    assert!(p >= 1, "place_quad_table: p must be >= 1");
+    for (name, s) in [
+        ("alpha", alpha),
+        ("beta", beta),
+        ("gamma", gamma),
+        ("delta", delta),
+        ("eps", eps),
+        ("zeta", zeta),
+        ("v", v),
+    ] {
+        assert_eq!(s.len(), p, "place_quad_table: {name} length must equal p");
+    }
+    let n = i128::try_from(p).expect("place_quad_table p overflow");
     (0..p)
         .map(|y| {
-            let yi = y as i64;
+            let yi = (i128::try_from(y).expect("y overflow")).rem_euclid(n);
+            let ay = i128::from(alpha[y]).rem_euclid(n);
+            let by = i128::from(beta[y]).rem_euclid(n);
+            let gy = i128::from(gamma[y]).rem_euclid(n);
+            let dy = i128::from(delta[y]).rem_euclid(n);
+            let ey = i128::from(eps[y]).rem_euclid(n);
+            let zy = i128::from(zeta[y]).rem_euclid(n);
+            let yi2 = (yi * yi).rem_euclid(n);
             (0..p)
                 .map(|x| {
-                    let xi = x as i64;
-                    let val = alpha[y] * xi * xi
-                        + beta[y] * xi * yi
-                        + gamma[y] * yi * yi
-                        + delta[y] * xi
-                        + eps[y] * yi
-                        + zeta[y]
-                        - v[x];
-                    md(val, n)
+                    let xi = (i128::try_from(x).expect("x overflow")).rem_euclid(n);
+                    let xi2 = (xi * xi).rem_euclid(n);
+                    let xiyi = (xi * yi).rem_euclid(n);
+                    let vx = i128::from(v[x]).rem_euclid(n);
+                    let val = (ay * xi2).rem_euclid(n)
+                        + (by * xiyi).rem_euclid(n)
+                        + (gy * yi2).rem_euclid(n)
+                        + (dy * xi).rem_euclid(n)
+                        + (ey * yi).rem_euclid(n)
+                        + zy
+                        - vx;
+                    usize::try_from(val.rem_euclid(n)).expect("mod p fits in usize")
                 })
                 .collect()
         })
@@ -47,14 +68,27 @@ pub fn place_quad_table(
 
 /// Coupling-plus-drift map `pi(y) = beta[y] * y + delta[y] mod p`.
 pub fn coupling_drift(p: usize, beta: &[i64], delta: &[i64], y: usize) -> usize {
-    md(beta[y] * (y as i64) + delta[y], p as i64)
+    assert!(p >= 1, "coupling_drift: p must be >= 1");
+    assert_eq!(beta.len(), p, "coupling_drift: beta length must equal p");
+    assert_eq!(delta.len(), p, "coupling_drift: delta length must equal p");
+    assert!(y < p, "coupling_drift: y out of bounds");
+    let n = i128::try_from(p).expect("coupling_drift p overflow");
+    let by = i128::from(beta[y]).rem_euclid(n);
+    let yi = i128::try_from(y).expect("y overflow").rem_euclid(n);
+    let dy = i128::from(delta[y]).rem_euclid(n);
+    usize::try_from(((by * yi).rem_euclid(n) + dy).rem_euclid(n)).expect("mod p fits in usize")
 }
 
 /// Exact Lean characterization (`place_quad_mass_keeping_iff`):
 /// `alpha` is constant mod `p` and `y -> beta[y] * y + delta[y] mod p` is injective on `0..p-1`.
 pub fn predicted_place_quad(p: usize, alpha: &[i64], beta: &[i64], delta: &[i64]) -> bool {
-    let n = p as i64;
-    let uniform_alpha = (0..p).all(|y| md(alpha[y], n) == md(alpha[0], n));
+    assert!(p >= 1, "predicted_place_quad: p must be >= 1");
+    assert_eq!(alpha.len(), p, "predicted_place_quad: alpha length must equal p");
+    assert_eq!(beta.len(), p, "predicted_place_quad: beta length must equal p");
+    assert_eq!(delta.len(), p, "predicted_place_quad: delta length must equal p");
+    let n = i128::try_from(p).expect("predicted_place_quad p overflow");
+    let a0 = i128::from(alpha[0]).rem_euclid(n);
+    let uniform_alpha = (0..p).all(|y| i128::from(alpha[y]).rem_euclid(n) == a0);
     let mut seen = vec![false; p];
     let bij = (0..p).all(|y| {
         let img = coupling_drift(p, beta, delta, y);

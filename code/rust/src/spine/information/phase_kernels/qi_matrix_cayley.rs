@@ -72,6 +72,14 @@ pub struct QiMat {
 }
 
 impl QiMat {
+    fn assert_square(&self) {
+        assert_eq!(self.rows.len(), self.n, "QiMat: row count must equal n");
+        assert!(
+            self.rows.iter().all(|r| r.len() == self.n),
+            "QiMat: every row length must equal n"
+        );
+    }
+
     pub fn identity(n: usize) -> Self {
         let mut rows = vec![vec![qi_zero(); n]; n];
         for i in 0..n {
@@ -81,6 +89,7 @@ impl QiMat {
     }
 
     pub fn adjoint(&self) -> Self {
+        self.assert_square();
         let mut rows = vec![vec![qi_zero(); self.n]; self.n];
         for r in 0..self.n {
             for c in 0..self.n {
@@ -91,10 +100,13 @@ impl QiMat {
     }
 
     pub fn is_hermitian(&self) -> bool {
+        self.assert_square();
         self == &self.adjoint()
     }
 
     pub fn mul(&self, rhs: &Self) -> Self {
+        self.assert_square();
+        rhs.assert_square();
         assert_eq!(self.n, rhs.n);
         let n = self.n;
         let mut rows = vec![vec![qi_zero(); n]; n];
@@ -111,6 +123,7 @@ impl QiMat {
     }
 
     pub fn apply(&self, v: &[Qi]) -> Vec<Qi> {
+        self.assert_square();
         assert_eq!(self.n, v.len());
         (0..self.n)
             .map(|r| {
@@ -125,6 +138,7 @@ impl QiMat {
 
     /// `I + (0, s) * H` (`sign_plus = true`) or `I - (0, s) * H` (`sign_plus = false`).
     pub fn shifted_imag(&self, s: &BigRational, sign_plus: bool) -> Self {
+        self.assert_square();
         let factor = if sign_plus {
             (BigRational::zero(), s.clone())
         } else {
@@ -142,6 +156,7 @@ impl QiMat {
 
     /// Exact Gauss-Jordan inverse over `Q(i)`. Returns `None` iff singular.
     pub fn inverse(&self) -> Option<Self> {
+        self.assert_square();
         let n = self.n;
         let mut a = self.rows.clone();
         let mut inv = Self::identity(n).rows;

@@ -24,16 +24,30 @@ pub fn rat_frac(num: i64, den: i64) -> BigRational {
     BigRational::new(BigInt::from(num), BigInt::from(den))
 }
 
+fn assert_square_rel(n: usize, rel: &[Vec<bool>], caller: &str) {
+    assert_eq!(rel.len(), n, "{caller}: outer length must equal n");
+    assert!(
+        rel.iter().all(|row| row.len() == n),
+        "{caller}: every row length must equal n"
+    );
+}
+
 /// Bounded reachability in `k + 1` steps on `0..n`.
 pub fn reach_in(n: usize, step: &[Vec<bool>], k: usize, u: usize, v: usize) -> bool {
-    if k == 0 {
-        return step[u][v];
+    assert_square_rel(n, step, "reach_in");
+    assert!(u < n && v < n, "reach_in: vertex index out of bounds");
+    fn rec(n: usize, step: &[Vec<bool>], k: usize, u: usize, v: usize) -> bool {
+        if k == 0 {
+            return step[u][v];
+        }
+        (0..n).any(|w| step[u][w] && rec(n, step, k - 1, w, v))
     }
-    (0..n).any(|w| step[u][w] && reach_in(n, step, k - 1, w, v))
+    rec(n, step, k, u, v)
 }
 
 /// Checks `irrefl` and `trans` of a boolean relation on `0..n`.
 pub fn is_strict_poset(n: usize, rel: &[Vec<bool>]) -> bool {
+    assert_square_rel(n, rel, "is_strict_poset");
     let irrefl = (0..n).all(|i| !rel[i][i]);
     let trans = (0..n).all(|i| {
         (0..n).all(|j| (0..n).all(|k| !(rel[i][j] && rel[j][k]) || rel[i][k]))

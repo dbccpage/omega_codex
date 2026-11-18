@@ -38,11 +38,16 @@ impl ClosedFormer {
             ClosedFormer::Atom(i) => atoms[*i],
             ClosedFormer::Unit => 1,
             ClosedFormer::Empty => 0,
-            ClosedFormer::Prod(a, b) => a.cardinality(atoms) * b.cardinality(atoms),
+            ClosedFormer::Prod(a, b) => a
+                .cardinality(atoms)
+                .checked_mul(b.cardinality(atoms))
+                .expect("ClosedFormer::Prod cardinality overflow"),
             ClosedFormer::Arrow(a, b) => {
-                let ca = a.cardinality(atoms) as u32;
+                let ca = u32::try_from(a.cardinality(atoms))
+                    .expect("ClosedFormer::Arrow exponent exceeds u32");
                 let cb = b.cardinality(atoms);
-                cb.pow(ca)
+                cb.checked_pow(ca)
+                    .expect("ClosedFormer::Arrow cardinality overflow")
             }
             ClosedFormer::Subtype(a, kept) => {
                 let ca = a.cardinality(atoms);
@@ -58,11 +63,27 @@ impl ClosedFormer {
             }
             ClosedFormer::Sigma(a, fibres) => {
                 let ca = a.cardinality(atoms);
-                fibres.iter().take(ca).sum()
+                assert_eq!(
+                    fibres.len(),
+                    ca,
+                    "ClosedFormer::Sigma fibre length must match base cardinality"
+                );
+                fibres
+                    .iter()
+                    .try_fold(0usize, |acc, &f| acc.checked_add(f))
+                    .expect("ClosedFormer::Sigma cardinality overflow")
             }
             ClosedFormer::Pi(a, fibres) => {
                 let ca = a.cardinality(atoms);
-                fibres.iter().take(ca).product()
+                assert_eq!(
+                    fibres.len(),
+                    ca,
+                    "ClosedFormer::Pi fibre length must match base cardinality"
+                );
+                fibres
+                    .iter()
+                    .try_fold(1usize, |acc, &f| acc.checked_mul(f))
+                    .expect("ClosedFormer::Pi cardinality overflow")
             }
             ClosedFormer::ProofLift(holds) => usize::from(*holds),
         }

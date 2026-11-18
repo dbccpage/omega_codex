@@ -114,3 +114,20 @@ fn elaborated_expr_floor_census_verifies_der_401_and_der_800_series() {
     .collect();
     assert_eq!(seen_ids, expected);
 }
+
+#[test]
+fn closed_former_rejects_overflow_and_mismatched_fibres() {
+    let panics = |f: fn()| std::panic::catch_unwind(f).is_err();
+    assert!(panics(|| {
+        let big = ClosedFormer::Prod(Box::new(ClosedFormer::Atom(0)), Box::new(ClosedFormer::Atom(1)));
+        let _ = big.cardinality(&[usize::MAX, 2]);
+    }));
+    assert!(panics(|| {
+        let bad_sigma = ClosedFormer::Sigma(Box::new(ClosedFormer::Atom(0)), vec![1]);
+        let _ = bad_sigma.cardinality(&[2]);
+    }));
+    assert!(panics(|| {
+        let bad_pi = ClosedFormer::Pi(Box::new(ClosedFormer::Atom(0)), vec![1, 2, 3]);
+        let _ = bad_pi.cardinality(&[2]);
+    }));
+}
