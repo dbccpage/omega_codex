@@ -107,19 +107,19 @@ Open obligations: 2599. Ready now: 2244. Second wave: 80. Still blocked: 275.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-21 | 2 | 2 | Decision procedure for a stake demand at a rung regime over its finitely many well-formed contexts |
+| OWE-51 | 0 | 3 | P versus NP relative to a Turing cost model: open |
 | OWE-25 | 0 | 2 | Label-map capability separating stake rules that read one observable (finer capability count) |
 | OWE-27 | 0 | 2 | Class count of a rung regime as a number: equal length of any two representative lists |
 | OWE-52 | 0 | 2 | Cook-Levin: SAT is NP-complete under the Turing cost model (imported) |
+| OWE-119 | 0 | 2 | Hardness of the search over an admitted family of presentations against the unpresented problem: open |
 | OWE-22 | 0 | 1 | Converse of the unary Boolean separation check for rung regimes whose forms all have arity one |
 | OWE-24 | 0 | 1 | Behavioural simulation between engine declarations and whether the 144-member class has an initial member |
-| OWE-51 | 0 | 1 | P versus NP relative to a Turing cost model: open |
 | OWE-53 | 0 | 1 | q-colouring (q at least 3) and MAX-CUT are NP-complete (imported) |
 | OWE-54 | 0 | 1 | Turing step counts satisfy the declared cost-model laws with polynomial overhead |
 | OWE-55 | 0 | 1 | A fixed interpreter machine in the rewriting model (host import) |
 | OWE-57 | 0 | 1 | Output decoding of the fixed interpreter at the TM0 level: open |
 | OWE-62 | 0 | 1 | InP and NP over the Turing cost model coincide with the standard classes P and NP |
 | OWE-63 | 0 | 1 | Halting obstruction for computable deciders: the allowed class is the class of computable predicates |
-| OWE-119 | 0 | 1 | Hardness of the search over an admitted family of presentations against the unpresented problem: open |
 
 ## B-PHYS
 
