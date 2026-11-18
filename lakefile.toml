@@ -176,6 +176,7 @@ roots = [
   "WitnessedDifference.BellFragmentGluing",
   "WitnessedDifference.TriangleNegativeMass",
   "WitnessedDifference.TallyLadder",
+  "WitnessedDifference.FormerClosure",
   "WitnessedDifference.ShiftSumPhiOne",
   "WitnessedDifference.CornerHolonomy",
   "WitnessedDifference.BoxReggeAction",
