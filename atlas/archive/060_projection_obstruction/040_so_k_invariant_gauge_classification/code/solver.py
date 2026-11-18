@@ -1,6 +1,6 @@
 """
 Second-Order Cone & Primal-Dual Solvers for Mixed and Coordinate Quotient Obstructions.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 """
 
 from __future__ import annotations

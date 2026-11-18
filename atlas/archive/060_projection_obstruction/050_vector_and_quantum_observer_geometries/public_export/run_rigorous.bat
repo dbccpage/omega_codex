@@ -7,7 +7,7 @@ if not exist "%NB%" (
   exit /b 1
 )
 echo.
-echo  Rigorous notebook launcher — 050_vector_and_quantum_observer_geometries
+echo  Rigorous notebook launcher — vector_and_quantum_observer_geometries
 echo  Package root: %CD%
 echo  Opening:      %NB%
 echo  Deps: jupyter + ipywidgets + numpy + scipy + matplotlib via uv

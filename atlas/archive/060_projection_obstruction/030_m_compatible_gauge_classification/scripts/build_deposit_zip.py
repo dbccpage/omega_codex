@@ -82,7 +82,7 @@ def build_archive(
     entries: list[tuple[str, str]],
     dest: Path,
     root_dir: Path = ROOT,
-    zip_stem: str = "030_m_compatible_gauge_classification",
+    zip_stem: str = "m_compatible_gauge_classification",
 ) -> None:
     temp_zip = dest.with_suffix(".tmp.zip")
     if temp_zip.exists():

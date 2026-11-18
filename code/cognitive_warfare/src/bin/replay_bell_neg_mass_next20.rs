@@ -24,6 +24,8 @@ use std::{
 
 /// The source path relative to the archive root of either repository.
 const PAPER_PATH: &str =
+    "003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/BellNegMass.lean";
+const PAPER_ON_DISK: &str =
     "040_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/BellNegMass.lean";
 const ARCHIVE: &str = "atlas/archive/100_cognitive_warfare";
 const RECORDED_ARCHIVE: &str = "atlas/archive";
@@ -80,7 +82,7 @@ fn render(source: &str, digest: &str, reports: &BTreeMap<&str, String>) -> Strin
 
 fn run(write_receipt: bool) -> Result<bool, String> {
     let root = repository_root()?;
-    let source_path = root.join(ARCHIVE).join(PAPER_PATH);
+    let source_path = root.join(ARCHIVE).join(PAPER_ON_DISK);
     let source = fs::read(&source_path).map_err(|error| format!("{}: {error}", source_path.display()))?;
     let digest = format!("{:x}", Sha256::digest(&source));
     if digest != SOURCE_SHA256 {

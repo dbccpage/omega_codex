@@ -287,17 +287,17 @@ Also, **a complete explanation is a high bar**. One should specify an observable
 These are **suggested new paths**, not claims that the files already exist:
 
 ```text
-omega_engine_atlas/180_research/levin_constraint_repair/README.md
-omega_engine_atlas/180_research/levin_constraint_repair/source_ledger.yaml
-omega_engine_atlas/180_research/levin_constraint_repair/claim_ledger.yaml
-omega_engine_atlas/180_research/levin_constraint_repair/assumptions.md
-omega_engine_atlas/180_research/levin_constraint_repair/model.py
-omega_engine_atlas/180_research/levin_constraint_repair/test_selector.py
-omega_engine_atlas/180_research/levin_constraint_repair/receipts.py
-omega_engine_atlas/180_research/levin_constraint_repair/tests/test_nonidentifiability.py
-omega_engine_atlas/180_research/levin_constraint_repair/tests/test_authorization.py
-omega_engine_atlas/180_research/levin_constraint_repair/lean/FiniteSeparation.lean
-omega_engine_atlas/180_research/levin_constraint_repair/lean/EvidenceDescent.lean
+omega_engine_atlas/research/levin_constraint_repair/README.md
+omega_engine_atlas/research/levin_constraint_repair/source_ledger.yaml
+omega_engine_atlas/research/levin_constraint_repair/claim_ledger.yaml
+omega_engine_atlas/research/levin_constraint_repair/assumptions.md
+omega_engine_atlas/research/levin_constraint_repair/model.py
+omega_engine_atlas/research/levin_constraint_repair/test_selector.py
+omega_engine_atlas/research/levin_constraint_repair/receipts.py
+omega_engine_atlas/research/levin_constraint_repair/tests/test_nonidentifiability.py
+omega_engine_atlas/research/levin_constraint_repair/tests/test_authorization.py
+omega_engine_atlas/research/levin_constraint_repair/lean/FiniteSeparation.lean
+omega_engine_atlas/research/levin_constraint_repair/lean/EvidenceDescent.lean
 ```
 
 **First experiment:** define three synthetic candidate models and two candidate interventions with known predicted outcomes, keep one query underdetermined, and test whether the agent stops or selects a discriminating intervention. Only after this toy contract passes should an actual code-repair harness be attempted.

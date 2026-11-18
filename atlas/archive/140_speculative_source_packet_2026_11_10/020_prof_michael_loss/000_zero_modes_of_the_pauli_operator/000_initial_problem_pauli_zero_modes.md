@@ -1,7 +1,7 @@
 --- yaml
 title: 000_initial_problem_pauli_zero_modes
 file_name: 000_initial_problem_pauli_zero_modes.md
-file_location: ~/anomalon_kernel/docs/research/.ooutwire_research/.academic_publications/.000_in_work_ideas/020_prof_michael_loss/000_zero_modes_of_the_pauli_operator/
+file_location: ~/anomalon_kernel/docs/research/.ooutwire_research/.academic_publications/.000_in_work_ideas/004_prof_michael_loss/000_zero_modes_of_the_pauli_operator/
 status: Goo
 invariance_level: Tier 8
 logic_system: Unclassified

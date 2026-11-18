@@ -7,7 +7,7 @@ if [[ ! -f "$NB" ]]; then
   exit 1
 fi
 echo
-echo " Rigorous notebook launcher — 050_vector_and_quantum_observer_geometries"
+echo " Rigorous notebook launcher — vector_and_quantum_observer_geometries"
 echo " Package root: $(pwd)"
 echo " Opening:      ${NB}"
 echo " Deps: jupyter + ipywidgets + numpy + scipy + matplotlib via uv"

@@ -54,8 +54,8 @@ row below names a different relation between an observer and an answer.
 | Open outcome space (Knightian) | A model that has not admitted the possibility | Revising the model class, not more sampling |
 | Computational irreducibility | An observer with all the information but no known cheaper route | A verified coarse-graining for the target query, if one exists |
 | Undecidability | Every procedure, for a stated class of questions (Rice 1953) | Restricting the question class or accepting partial answers |
-| Quantum contextuality | Any assignment of predetermined, context-free values (Kochen–Specker 1967) | Nothing within the theory; see [paper 003](../040_bell_positive_extensions_and_projection_residuals/README.md) |
-| Presentational | One observer whose view does not identify another's ([ACT-01](../../../documentation/programme/claims.md); [ORPNI](../130_witnessed_constraint_guided_repair/sources/observer_relative_presentation_nonidentifiability_2026-10-30.md)) | Another channel, an intervention, or a defensible model restriction |
+| Quantum contextuality | Any assignment of predetermined, context-free values (Kochen–Specker 1967) | Nothing within the theory; see [paper 003](../003_bell_positive_extensions_and_projection_residuals/README.md) |
+| Presentational | One observer whose view does not identify another's ([ACT-01](../../../documentation/programme/claims.md); [ORPNI](../012_witnessed_constraint_guided_repair/sources/observer_relative_presentation_nonidentifiability_2026-10-30.md)) | Another channel, an intervention, or a defensible model restriction |
 
 The interlocutor's refined claim was that the uncertainty is the gap between the
 conditions a designer sets and what emerges, and that it holds for everyone,
@@ -100,7 +100,7 @@ rule g with `g(Q(x)) = q(x)` for all x exists exactly when q is constant on each
 nonempty fiber of Q.
 
 **Proof.** This is the exact recoverability argument of
-[paper 004, §2](../050_institutional_knowledge_and_witnessed_difference/README.md#the-exact-recoverability-question)
+[paper 004, §2](../004_institutional_knowledge_and_witnessed_difference/README.md#the-exact-recoverability-question)
 with `X` the fine neighbourhoods. ∎
 
 So the answer to "when do the details an abstraction leaves out end up
@@ -109,7 +109,7 @@ Such a pair is a finite, checkable certificate. It also says *which* omitted
 distinction mattered, so it names the repair: refine P, enlarge N, change T,
 or retain the distinguishing witness. These are the four accounts (preserved,
 collapsed, introduced, repairable) of the
-[compression audit](../050_institutional_knowledge_and_witnessed_difference/README.md#a-compression-audit-should-expose-four-accounts).
+[compression audit](../004_institutional_knowledge_and_witnessed_difference/README.md#a-compression-audit-should-expose-four-accounts).
 
 ### A small exhaustive check
 
@@ -118,7 +118,7 @@ Boolean projection `P: {0,1}^N -> {0,1}` with `T = N`, for N = 2 and 3, and
 reports the elementary coarse rules found. Standard library only:
 
 ```powershell
-python -B atlas/archive/070_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py
+python -B atlas/archive/006_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py
 ```
 
 Recorded output, 2026-11-06:

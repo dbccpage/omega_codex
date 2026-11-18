@@ -15,7 +15,7 @@ from pathlib import Path, PurePosixPath
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE_NAME = "certified_adaptive_quantum_dynamics_2026-10-01.zip"
-ARCHIVE_PREFIX = "080_certified_adaptive_quantum_dynamics"
+ARCHIVE_PREFIX = "certified_adaptive_quantum_dynamics"
 ZIP_DATE = (2026, 10, 1, 12, 0, 0)
 
 EXCLUDED_DIRS = {

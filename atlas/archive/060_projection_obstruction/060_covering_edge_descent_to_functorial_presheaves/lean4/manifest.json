@@ -31,9 +31,9 @@
   },
   "lean_home": "lean4",
   "note": "PO-001 formal proof package mechanizes Path A strict completion, Path B coboundary curvature d1 d0 = K, flat locus equivalence, the unconditional operator cocycle delta_2 K = 0, a declared coboundary-image relation, and the PrimitiveDifference / LGGR quotient boundary. Generic H^2 promotion remains open because delta_2 delta_1 need not vanish on non-flat systems.",
-  "paper": "060_covering_edge_descent_to_functorial_presheaves",
+  "paper": "covering_edge_descent_to_functorial_presheaves",
   "programme": "projection_obstruction",
-  "published_root": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves",
+  "published_root": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves",
   "status_legend": {
     "broken": "does not compile as written in any current context",
     "green_standalone": "lake env lean exits 0 on the file alone; axioms within {propext, Classical.choice, Quot.sound}; no sorry/admit",

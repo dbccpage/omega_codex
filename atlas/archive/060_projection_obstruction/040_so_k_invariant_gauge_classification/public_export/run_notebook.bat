@@ -20,7 +20,7 @@ if not defined NB (
   exit /b 1
 )
 echo.
-echo  Visual notebook launcher — 040_so_k_invariant_gauge_classification
+echo  Visual notebook launcher — so_k_invariant_gauge_classification
 echo  Package root: %CD%
 echo  Opening:      %NB%
 echo  Deps: locked pyproject notebook extra via uv

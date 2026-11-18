@@ -1,7 +1,7 @@
 import Lake
 open Lake DSL
 
-package «020_coordinate_wise_additivity» where
+package «coordinate_wise_additivity» where
   version := v!"0.1.0"
   buildDir := "b"
   packagesDir := "p"

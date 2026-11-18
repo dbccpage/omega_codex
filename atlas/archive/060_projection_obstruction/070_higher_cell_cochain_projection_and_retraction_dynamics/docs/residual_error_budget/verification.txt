@@ -12,9 +12,9 @@ tests/test_release_contract.py::test_full_archive_envelope_rejects_extra_bytes_a
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 155 passed, 1 warning in 8.49s
 PASS static Lean census
-OK 070_higher_cell_cochain_projection_and_retraction_dynamics: Census.lean is up to date
+OK higher_cell_cochain_projection_and_retraction_dynamics: Census.lean is up to date
 PASS fresh pinned Lean replay
-OK 070_higher_cell_cochain_projection_and_retraction_dynamics: replayed census successfully
+OK higher_cell_cochain_projection_and_retraction_dynamics: replayed census successfully
 PASS native Jupyter replay
 PASS native-jupyter-kernel: 7 code cells; source 958d8fc23e44f036f6c07bc0e57d98d49deb83b47905df9f0fdaf7b770d57262; recorded=False
 C:\Users\a343o\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.

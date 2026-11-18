@@ -65,7 +65,7 @@ def test_active_reader_docs_do_not_use_obsolete_routes() -> None:
         "000_gs003_coordinate_l1.lean",
         "docs/000_quick_start.md",
         "docs/GS000_ZENODO_METADATA.json",
-        "lean4/research_programs/004_projection_obstruction/020_coordinate_wise_additivity/",
+        "lean4/research_programs/004_projection_obstruction/coordinate_wise_additivity/",
         "[index:index:CoordinateL1.lean]",
     )
     for relative in active_docs:

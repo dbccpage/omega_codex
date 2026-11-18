@@ -2,7 +2,7 @@ from pathlib import Path
 import datetime,hashlib,json,shutil,subprocess,zipfile
 n=Path(__file__).parent
 d=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\002_projection_obstruction\036_bell_positive_extensions_and_projection_residuals')
-stem='2026_10_23_bell_followup_review_patch';research=d.parent/'180_research'
+stem='2026_10_23_bell_followup_review_patch';research=d.parent/'research'
 def sha(p):
  with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def main():
@@ -59,6 +59,6 @@ SHA-256: `{digest}`
 
 The initial clean attempt stopped during dependency extraction with a disk-space error. Its failed log is preserved separately. Only obsolete task-owned verification extractions and a duplicate scratch dependency bundle were removed; the successful run restarted from a new extraction. The companion JSON and raw logs bind both attempts, commands, durations, source/archive digests and the clean extraction. The previous release archive and receipt are retained. No Git commit or publication was performed.
 '''
- (180_research/(stem+'.md')).write_text(text,encoding='utf-8',newline='\n')
+ (research/(stem+'.md')).write_text(text,encoding='utf-8',newline='\n')
  print('Recorded patch receipt:',research/(stem+'.md'));print('Archive sha256:',digest)
 if __name__=='__main__':main()

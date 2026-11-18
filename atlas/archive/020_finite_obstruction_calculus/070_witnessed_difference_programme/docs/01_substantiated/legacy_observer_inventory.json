@@ -7950,7 +7950,7 @@
     },
     {
       "id": "vector_quantum",
-      "path": "atlas/papers/projection_obstruction/050_vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.md",
+      "path": "atlas/papers/projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.md",
       "observed_sha256": "1b6d503d9ed5cf600c47344554eb06161535cc08ab222443540742f4bb63c719"
     },
     {
@@ -8317,7 +8317,7 @@
       },
       {
         "git_blob": "b091d73d5de5ab992e918fc0166d3d8150ead61b",
-        "reachable_path": "atlas/papers/projection_obstruction/030_m_compatible_gauge_classification/lean4/gs001_core.lean",
+        "reachable_path": "atlas/papers/projection_obstruction/m_compatible_gauge_classification/lean4/gs001_core.lean",
         "bytes": 559,
         "sha256": "769ac9bb130c364f1b1aea401cb9f3e115a6e21302f3c98c62c3ba9eec466ad3",
         "matches_original_paths": []
@@ -10322,19 +10322,19 @@
         },
         {
           "line": 37,
-          "excerpt": "| 2 | `002_finite_obstruction_calculus/001_the_observer_object` | `02_foc_001_the_observer_object/` | I |\n| 3 | `011_mind_and_consciousness/000_what_the_hell_is_an_observer` | `03_mind_000_what_the_hell_is_an_observer/` | 0/VII |\n| 4 | `000_witnessed_difference/003_wd3_operational_observer_level_repair` | `04_wd_003_operational_observer_level_repair/` | III |\n| 5 | `004_projection_obstruction/050_vector_and_quantum_observer_geometries` | `05_po_006_vector_and_quantum_observer_geometries/` | IV |"
+          "excerpt": "| 2 | `002_finite_obstruction_calculus/001_the_observer_object` | `02_foc_001_the_observer_object/` | I |\n| 3 | `011_mind_and_consciousness/000_what_the_hell_is_an_observer` | `03_mind_000_what_the_hell_is_an_observer/` | 0/VII |\n| 4 | `000_witnessed_difference/003_wd3_operational_observer_level_repair` | `04_wd_003_operational_observer_level_repair/` | III |\n| 5 | `004_projection_obstruction/vector_and_quantum_observer_geometries` | `05_po_006_vector_and_quantum_observer_geometries/` | IV |"
         },
         {
           "line": 38,
-          "excerpt": "| 3 | `011_mind_and_consciousness/000_what_the_hell_is_an_observer` | `03_mind_000_what_the_hell_is_an_observer/` | 0/VII |\n| 4 | `000_witnessed_difference/003_wd3_operational_observer_level_repair` | `04_wd_003_operational_observer_level_repair/` | III |\n| 5 | `004_projection_obstruction/050_vector_and_quantum_observer_geometries` | `05_po_006_vector_and_quantum_observer_geometries/` | IV |\n| 6 | `008_engine_runtime/015_obstruction_diagnostics_observer_control` | `06_oe_015_obstruction_diagnostics_observer_control/` | V |"
+          "excerpt": "| 3 | `011_mind_and_consciousness/000_what_the_hell_is_an_observer` | `03_mind_000_what_the_hell_is_an_observer/` | 0/VII |\n| 4 | `000_witnessed_difference/003_wd3_operational_observer_level_repair` | `04_wd_003_operational_observer_level_repair/` | III |\n| 5 | `004_projection_obstruction/vector_and_quantum_observer_geometries` | `05_po_006_vector_and_quantum_observer_geometries/` | IV |\n| 6 | `008_engine_runtime/015_obstruction_diagnostics_observer_control` | `06_oe_015_obstruction_diagnostics_observer_control/` | V |"
         },
         {
           "line": 39,
-          "excerpt": "| 4 | `000_witnessed_difference/003_wd3_operational_observer_level_repair` | `04_wd_003_operational_observer_level_repair/` | III |\n| 5 | `004_projection_obstruction/050_vector_and_quantum_observer_geometries` | `05_po_006_vector_and_quantum_observer_geometries/` | IV |\n| 6 | `008_engine_runtime/015_obstruction_diagnostics_observer_control` | `06_oe_015_obstruction_diagnostics_observer_control/` | V |\n"
+          "excerpt": "| 4 | `000_witnessed_difference/003_wd3_operational_observer_level_repair` | `04_wd_003_operational_observer_level_repair/` | III |\n| 5 | `004_projection_obstruction/vector_and_quantum_observer_geometries` | `05_po_006_vector_and_quantum_observer_geometries/` | IV |\n| 6 | `008_engine_runtime/015_obstruction_diagnostics_observer_control` | `06_oe_015_obstruction_diagnostics_observer_control/` | V |\n"
         },
         {
           "line": 40,
-          "excerpt": "| 5 | `004_projection_obstruction/050_vector_and_quantum_observer_geometries` | `05_po_006_vector_and_quantum_observer_geometries/` | IV |\n| 6 | `008_engine_runtime/015_obstruction_diagnostics_observer_control` | `06_oe_015_obstruction_diagnostics_observer_control/` | V |\n\n**Merge law (v0.1.1).** Freezes are **copies**. Live paths remain full manuscripts until human authorizes redirects. Do not develop this package on a foreign agent branch."
+          "excerpt": "| 5 | `004_projection_obstruction/vector_and_quantum_observer_geometries` | `05_po_006_vector_and_quantum_observer_geometries/` | IV |\n| 6 | `008_engine_runtime/015_obstruction_diagnostics_observer_control` | `06_oe_015_obstruction_diagnostics_observer_control/` | V |\n\n**Merge law (v0.1.1).** Freezes are **copies**. Live paths remain full manuscripts until human authorizes redirects. Do not develop this package on a foreign agent branch."
         },
         {
           "line": 46,

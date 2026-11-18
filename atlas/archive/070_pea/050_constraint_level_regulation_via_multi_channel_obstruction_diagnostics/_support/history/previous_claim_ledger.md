@@ -1,6 +1,6 @@
 # Claim Ledger: Constraint-Level Regulation via Multi-Channel Obstruction Diagnostics (Paper 018)
 
-**Package:** `130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics`  
+**Package:** `018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics`  
 **Monograph:** `constraint_level_regulation_via_multi_channel_obstruction_diagnostics_monograph.md`  
 **Version:** 2.0.2  
 **Date:** 2026-10-08  

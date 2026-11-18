@@ -32,7 +32,7 @@
       "scheme": "url"
     },
     {
-      "identifier": "atlas/papers/projection_obstruction/040_so_k_invariant_gauge_classification",
+      "identifier": "atlas/papers/projection_obstruction/so_k_invariant_gauge_classification",
       "relation": "isDerivedFrom",
       "resource_type": "software",
       "scheme": "url"

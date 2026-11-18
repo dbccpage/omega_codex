@@ -1,4 +1,4 @@
-# Tier 1 Quick-Start Card: 020_coordinate_wise_additivity
+# Tier 1 Quick-Start Card: coordinate_wise_additivity
 
 > [!NOTE]
 > Tests and notebooks provide finite computational and regression evidence.
@@ -6,7 +6,7 @@
 >
 ## Core Thesis & Closed-Form Results
 
-- **Package:** `020_coordinate_wise_additivity`
+- **Package:** `coordinate_wise_additivity`
 - **Title:** Coordinate-Wise Additivity and Local ℓ¹ Gauge Selection (GS-000)
 - **Interactive route:** reviewer and refutation notebooks with a locked replay command.
 

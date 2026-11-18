@@ -1,7 +1,7 @@
 Claim Ledger — GS-000: Coordinate-Wise Additivity and Local ℓ¹ Gauge Selection
 ==============================================================================
 
-**Paper Key:** `projection_obstruction/020_coordinate_wise_additivity`  
+**Paper Key:** `projection_obstruction/coordinate_wise_additivity`  
 **Paper Identity:** `GS-000` (`coordinate_wise_additivity.md`)
 
 **Canonical Publication:** `v6.1.1`, DOI `10.5281/zenodo.20723753`

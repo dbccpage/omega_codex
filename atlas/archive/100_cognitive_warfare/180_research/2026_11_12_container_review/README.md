@@ -48,7 +48,7 @@ The strongest novelty objection is that factorization, observational equivalence
 | More agents or more records supply more knowledge | Shared witnesses, blind spots and erased questions | Provenance and residual records | Distinct source IDs do not prove statistical independence | Audit dependence; distinguish custody, corroboration and competence |
 | A missing question must be supplied by an omniscient outsider | Could the institution discover it? | Open research question | Fixed-query examples do not settle acquisition; existential ignorance may be expressible | Separate internal derivation, vocabulary extension, new observation and model revision |
 
-The user subsequently identified the **PHP case** by supplying CISA's October 21, 2026 alert, concerning CVE-2026-109618 and CVE-2026-109619. The original source discussion at `papers/050_institutional_knowledge_and_witnessed_difference/sources/00_supplied_synthesis.md:109–137` and Paper 004 §3, lines 173–182, had no incident identifier. Preserve that historical limitation and append the new evidence. The [case note](php_case_note.md) separates the alert from the Foundation's retrospective account of an earlier recognized concern and delayed resolution. It does not establish that the institution lacked the language to ask the question. [Official CISA bulletin mirror](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/42ff5ac).
+The user subsequently identified the **PHP case** by supplying CISA's October 21, 2026 alert, concerning CVE-2026-109618 and CVE-2026-109619. The original source discussion at `papers/004_institutional_knowledge_and_witnessed_difference/sources/00_supplied_synthesis.md:109–137` and Paper 004 §3, lines 173–182, had no incident identifier. Preserve that historical limitation and append the new evidence. The [case note](php_case_note.md) separates the alert from the Foundation's retrospective account of an earlier recognized concern and delayed resolution. It does not establish that the institution lacked the language to ask the question. [Official CISA bulletin mirror](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/42ff5ac).
 
 ## IV. Admissions, dependency audit and container leakage
 
@@ -186,11 +186,11 @@ Commands from the repository root (the machine used Python 3.10.9 at `C:\Users\a
 ```powershell
 python -B tools/replay_inquiry_boundary.py
 python -B tools/verify.py
-python -B papers/030_institutions_that_can_know/tools/run_checks.py
-python -B papers/070_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py
+python -B papers/002_institutions_that_can_know/tools/run_checks.py
+python -B papers/006_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py
 $env:PAPER_LEAN='lean +leanprover/lean4:v4.35.0'
 python -B tools/replay_papers_007_008.py
-# From papers/030_institutions_that_can_know:
+# From papers/002_institutions_that_can_know:
 python -B verify_deposit.py --lean --test --contract
 ```
 

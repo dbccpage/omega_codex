@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "050_vector_and_quantum_observer_geometries"
+name = "vector_and_quantum_observer_geometries"
 version = "0.4.0"
-description = "Projection Obstruction research package — 050_vector_and_quantum_observer_geometries"
+description = "Projection Obstruction research package — vector_and_quantum_observer_geometries"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

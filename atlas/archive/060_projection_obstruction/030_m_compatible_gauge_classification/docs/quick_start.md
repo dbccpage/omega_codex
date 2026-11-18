@@ -1,11 +1,11 @@
-# Tier 1 Quick-Start Card: 030_m_compatible_gauge_classification
+# Tier 1 Quick-Start Card: m_compatible_gauge_classification
 
 > [!NOTE]
 > **Transparency Note:** This research package has been verified by the Panepistimion 60-Second Falsification Protocol. Full test scorecards are retained in `docs/`for complete audit transparency.
 >
 ## Core Thesis & Closed-Form Results
 
-- **Programme:**`004_projection_obstruction`- **Key Locus:**`030_m_compatible_gauge_classification`- **Title:** M-Compatible Gauge Classification & CPTP Trace-Norm Rigidity
+- **Programme:**`004_projection_obstruction`- **Key Locus:**`m_compatible_gauge_classification`- **Title:** M-Compatible Gauge Classification & CPTP Trace-Norm Rigidity
 - **Falsification Velocity:** Under 60 seconds via interactive Jupyter notebook sandbox.
 
 ## 1-Line Verification
