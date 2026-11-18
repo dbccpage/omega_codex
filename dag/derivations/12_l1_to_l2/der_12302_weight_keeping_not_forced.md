@@ -48,7 +48,7 @@ beyond the four; OWE-10302 names two candidates.
 **Physics.** Counting marks is the L1 reading; it is reversible and additive and still does not
 keep weight under mixing. The step to L2 is a choice of what to keep, not bookkeeping.
 
-**Reasoning engine.** "Lossless re-encoding" and "conserved total" are different guarantees. An
+**Reasoning engine.** "Lossless re-encoding" and "conserved total" are different requirements. An
 engine that infers the second from the first is wrong on a three-line example.
 
 ## Open
