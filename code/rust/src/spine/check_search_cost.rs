@@ -14,6 +14,8 @@
 use super::own_language::{Move, Rules, Word};
 
 const OUT_OF_RANGE: &str = "check_search_cost: exact value out of the u64 range (no verdict)";
+const RULES_OUT_OF_RANGE: &str =
+    "check_search_cost: rules length out of the u32 Move range (no verdict)";
 
 fn add_cost(a: u64, b: u64) -> u64 {
     a.checked_add(b).expect(OUT_OF_RANGE)
@@ -23,6 +25,10 @@ fn mul_cost(a: u64, b: u64) -> u64 {
     a.checked_mul(b).expect(OUT_OF_RANGE)
 }
 
+fn rule_count_u32(len: usize) -> u32 {
+    u32::try_from(len).expect(RULES_OUT_OF_RANGE)
+}
+
 /// `stripC`: strip `l` from the front of `w`, one unit per mark compared.
 pub fn strip_counted<'a>(l: &[u32], w: &'a [u32]) -> (Option<&'a [u32]>, u64) {
     let mut cost = 0u64;
@@ -30,7 +36,7 @@ pub fn strip_counted<'a>(l: &[u32], w: &'a [u32]) -> (Option<&'a [u32]>, u64) {
         match w.get(i) {
             None => return (None, cost),
             Some(b) => {
-                cost += 1;
+                cost = add_cost(cost, 1);
                 if a != b {
                     return (None, cost);
                 }
@@ -42,11 +48,12 @@ pub fn strip_counted<'a>(l: &[u32], w: &'a [u32]) -> (Option<&'a [u32]>, u64) {
 
 /// `getC`: walk to rule `i`, one unit per cell, plus one at the end.
 pub fn get_counted(rules: &Rules, i: u32) -> (Option<&(Word, Word)>, u64) {
-    let i = i as usize;
-    if i < rules.len() {
-        (Some(&rules[i]), i as u64 + 1)
+    let idx = usize::try_from(i).expect(OUT_OF_RANGE);
+    if idx < rules.len() {
+        (Some(&rules[idx]), add_cost(u64::from(i), 1))
     } else {
-        (None, rules.len() as u64 + 1)
+        let r_len = u64::try_from(rules.len()).expect(OUT_OF_RANGE);
+        (None, add_cost(r_len, 1))
     }
 }
 
@@ -54,14 +61,14 @@ pub fn get_counted(rules: &Rules, i: u32) -> (Option<&(Word, Word)>, u64) {
 pub fn apply_move_counted(rules: &Rules, w: &[u32], m: Move) -> (Option<Word>, u64) {
     let (lr, g) = get_counted(rules, m.0);
     let Some((l, r)) = lr else { return (None, g) };
-    let k = (m.1 as usize).min(w.len());
-    let d = k as u64;
+    let k = usize::try_from(m.1).expect(OUT_OF_RANGE).min(w.len());
+    let d = u64::try_from(k).expect(OUT_OF_RANGE);
     let (rest, s) = strip_counted(l, &w[k..]);
     let Some(rest) = rest else { return (None, add_cost(add_cost(g, d), s)) };
     let mut out = w[..k].to_vec();
     out.extend_from_slice(r);
     out.extend_from_slice(rest);
-    let written = out.len() as u64;
+    let written = u64::try_from(out.len()).expect(OUT_OF_RANGE);
     (Some(out), add_cost(add_cost(add_cost(g, d), s), written))
 }
 
@@ -111,7 +118,7 @@ pub fn moves_up_to(r: u32, b: u32) -> Vec<Move> {
 /// `blindSearch`: the first accepted certificate of length `n` with offsets at most `b`, and
 /// the number of candidates tried.
 pub fn blind_search(rules: &Rules, s: &[u32], t: &[u32], b: u32, n: usize) -> (Option<Vec<Move>>, u64) {
-    let ms = moves_up_to(rules.len() as u32, b);
+    let ms = moves_up_to(rule_count_u32(rules.len()), b);
     let mut tries = 0u64;
     if ms.is_empty() && n > 0 {
         return (None, 0);
@@ -120,7 +127,7 @@ pub fn blind_search(rules: &Rules, s: &[u32], t: &[u32], b: u32, n: usize) -> (O
     let mut idx = vec![0usize; n];
     loop {
         let cand: Vec<Move> = idx.iter().map(|&i| ms[i]).collect();
-        tries += 1;
+        tries = add_cost(tries, 1);
         if super::own_language::check(rules, s, t, &cand) {
             return (Some(cand), tries);
         }
@@ -195,5 +202,26 @@ mod tests {
                 assert_eq!((found, tries), (None, total));
             }
         }
+    }
+
+    #[test]
+    fn checked_cost_and_u32_rule_count_bounds() {
+        assert_eq!(get_counted(&swap(), u32::MAX), (None, 2));
+        assert_eq!(rule_count_u32(0), 0);
+        assert_eq!(rule_count_u32(u32::MAX as usize), u32::MAX);
+        #[cfg(target_pointer_width = "64")]
+        {
+            let over = (u32::MAX as usize) + 1;
+            let err = std::panic::catch_unwind(|| rule_count_u32(over))
+                .expect_err("rules length > u32::MAX must stop instead of truncating");
+            let msg = err
+                .downcast_ref::<&str>()
+                .copied()
+                .or_else(|| err.downcast_ref::<String>().map(String::as_str))
+                .unwrap_or("");
+            assert!(msg.contains(RULES_OUT_OF_RANGE));
+        }
+        assert!(std::panic::catch_unwind(|| add_cost(u64::MAX, 1)).is_err());
+        assert!(std::panic::catch_unwind(|| check_budget(u64::MAX, 1, 1, 1, 1)).is_err());
     }
 }

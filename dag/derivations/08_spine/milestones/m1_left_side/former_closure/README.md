@@ -20,7 +20,7 @@ DER-401 has a deep `Code` (atom, Unit, Empty, product, arrow) and four separate 
 lemmas (subtype, quotient, Σ, Π). The lemmas do not compose: a Σ over a quotient of
 `X → X` whose fibres pair the proofs of a predicate with a W type over a subtype of `X` is
 covered by no single statement there. `Formed X` is one inductive predicate over carriers
-with twelve formers, and one induction proves closure for all of them.
+with twelve formers, and one induction shows closure for all of them.
 
 | Former | Side condition | Fixture when the condition is dropped |
 |---|---|---|

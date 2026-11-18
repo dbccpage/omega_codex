@@ -9,7 +9,8 @@
 //! Exact integer and `Ratio<i128>` rational arithmetic only (zero floating point).
 //! Finite checks on bounded boxes mirror the Lean definitions on finite state sets.
 
-use num_rational::Ratio;
+use num_bigint::BigInt;
+use num_rational::{BigRational, Ratio};
 use num_traits::Zero;
 
 pub type Q = Ratio<i128>;
@@ -21,10 +22,20 @@ pub const ZERO_STATE: State = (ZERO_GI, ZERO_GI);
 pub const TEST_PAIR: State = ((1, 0), (0, 1));
 
 const OUT_OF_RANGE: &str =
-    "gaussian_readout: exact value out of the i64/usize range (no verdict)";
+    "gaussian_readout: exact value out of the i64/i128/usize range (no verdict)";
 
 fn ck<T>(x: Option<T>) -> T {
     x.expect(OUT_OF_RANGE)
+}
+
+pub(crate) fn q_to_big(q: Q) -> BigRational {
+    BigRational::new(BigInt::from(*q.numer()), BigInt::from(*q.denom()))
+}
+
+pub(crate) fn q_from_big(r: BigRational, msg: &str) -> Q {
+    let n = i128::try_from(r.numer()).expect(msg);
+    let d = i128::try_from(r.denom()).expect(msg);
+    Ratio::new_raw(n, d)
 }
 
 pub fn gi_add(a: Gi, b: Gi) -> Gi {
@@ -180,11 +191,16 @@ pub fn test_component_bool(s: State) -> bool {
 
 /// Squared Gaussian norm `|a|^2 + |b|^2` as `Q`.
 pub fn norm4_q(s: State) -> Q {
-    let v = (s.0 .0 as i128).pow(2)
-        + (s.0 .1 as i128).pow(2)
-        + (s.1 .0 as i128).pow(2)
-        + (s.1 .1 as i128).pow(2);
-    Ratio::from_integer(v)
+    let sq = |x: i64| -> u128 {
+        let u = x.unsigned_abs() as u128;
+        u * u
+    };
+    let sum = sq(s.0 .0)
+        .checked_add(sq(s.0 .1))
+        .and_then(|acc| acc.checked_add(sq(s.1 .0)))
+        .and_then(|acc| acc.checked_add(sq(s.1 .1)))
+        .and_then(|acc| i128::try_from(acc).ok());
+    Ratio::from_integer(ck(sum))
 }
 
 /// Counterexample `exReIm` (`cutNorm`): `|a|^2 + |b|^2` outside `testComponent`, `0` on `testComponent`.
@@ -207,12 +223,16 @@ pub fn ex_real_axes(s: State) -> Q {
 
 /// Separable binary quadratic readout `axisSum(d, e, f)(a, b) = q(a) + q(b)`.
 pub fn axis_sum(d: Q, e: Q, f: Q, s: State) -> Q {
-    let bin_q = |z: Gi| -> Q {
-        let x = Ratio::from_integer(z.0 as i128);
-        let y = Ratio::from_integer(z.1 as i128);
-        d * x * x + Ratio::from_integer(2) * e * x * y + f * y * y
+    let bd = q_to_big(d);
+    let be = q_to_big(e);
+    let bf = q_to_big(f);
+    let two = BigRational::from_integer(BigInt::from(2));
+    let bin_q = |z: Gi| -> BigRational {
+        let x = BigRational::from_integer(BigInt::from(z.0));
+        let y = BigRational::from_integer(BigInt::from(z.1));
+        &bd * &x * &x + &two * &be * &x * &y + &bf * &y * &y
     };
-    bin_q(s.0) + bin_q(s.1)
+    q_from_big(bin_q(s.0) + bin_q(s.1), OUT_OF_RANGE)
 }
 
 /// Polarized symmetric `4 x 4` rational matrix `B(e_i, e_j) = (R(e_i + e_j) - R(e_i - e_j)) / 4`.
@@ -223,11 +243,13 @@ pub fn polarize_mat4<F: Fn(State) -> Q>(r: &F) -> [[Q; 4]; 4] {
         ((0, 0), (1, 0)),
         ((0, 0), (0, 1)),
     ];
-    let four = Ratio::from_integer(4);
+    let four = BigRational::from_integer(BigInt::from(4));
     let mut a = [[Q::zero(); 4]; 4];
     for i in 0..4 {
         for j in 0..4 {
-            a[i][j] = (r(state_add(basis[i], basis[j])) - r(state_sub(basis[i], basis[j]))) / four;
+            let plus = q_to_big(r(state_add(basis[i], basis[j])));
+            let minus = q_to_big(r(state_sub(basis[i], basis[j])));
+            a[i][j] = q_from_big((plus - minus) / &four, OUT_OF_RANGE);
         }
     }
     a
@@ -236,50 +258,61 @@ pub fn polarize_mat4<F: Fn(State) -> Q>(r: &F) -> [[Q; 4]; 4] {
 /// Evaluate `v^T A v` on a 4-slot state `s`.
 pub fn eval_mat4(a: &[[Q; 4]; 4], s: State) -> Q {
     let v = [
-        Ratio::from_integer(s.0 .0 as i128),
-        Ratio::from_integer(s.0 .1 as i128),
-        Ratio::from_integer(s.1 .0 as i128),
-        Ratio::from_integer(s.1 .1 as i128),
+        BigRational::from_integer(BigInt::from(s.0 .0)),
+        BigRational::from_integer(BigInt::from(s.0 .1)),
+        BigRational::from_integer(BigInt::from(s.1 .0)),
+        BigRational::from_integer(BigInt::from(s.1 .1)),
     ];
-    let mut sum = Q::zero();
+    let mut sum = BigRational::zero();
     for i in 0..4 {
         for j in 0..4 {
-            sum += v[i] * a[i][j] * v[j];
+            sum += &v[i] * q_to_big(a[i][j]) * &v[j];
         }
     }
-    sum
+    q_from_big(sum, OUT_OF_RANGE)
 }
 
 /// Constructive 4-step rational Lagrange square peeling `A = sum_{k=0}^3 d_k (b_k . v)^2`
 /// mirroring `peelMat` and `rational_squares`.
-pub fn lagrange_peel4(mut a: [[Q; 4]; 4]) -> ([Q; 4], [[Q; 4]; 4]) {
-    let mut d = [Q::zero(); 4];
-    let mut b = [[Q::zero(); 4]; 4];
+pub fn lagrange_peel4(a: [[Q; 4]; 4]) -> ([Q; 4], [[Q; 4]; 4]) {
+    let mut cur: [[BigRational; 4]; 4] =
+        std::array::from_fn(|i| std::array::from_fn(|j| q_to_big(a[i][j])));
+    let mut d: [BigRational; 4] = std::array::from_fn(|_| BigRational::zero());
+    let mut b: [[BigRational; 4]; 4] =
+        std::array::from_fn(|_| std::array::from_fn(|_| BigRational::zero()));
     for k in 0..4 {
-        let diag = a[k][k];
-        d[k] = diag;
+        let diag = cur[k][k].clone();
+        d[k] = diag.clone();
         if !diag.is_zero() {
             for j in 0..4 {
-                b[k][j] = a[k][j] / diag;
+                b[k][j] = &cur[k][j] / &diag;
             }
-            let row = b[k];
+            let row = b[k].clone();
             for i in 0..4 {
                 for j in 0..4 {
-                    a[i][j] -= diag * row[i] * row[j];
+                    cur[i][j] -= &diag * &row[i] * &row[j];
                 }
             }
         }
     }
-    (d, b)
+    let d_out = std::array::from_fn(|i| q_from_big(d[i].clone(), OUT_OF_RANGE));
+    let b_out = std::array::from_fn(|i| {
+        std::array::from_fn(|j| q_from_big(b[i][j].clone(), OUT_OF_RANGE))
+    });
+    (d_out, b_out)
 }
 
 /// Enumerate all states in `Z[i]^2` with coordinates in `-bound..=bound`.
 pub fn state_box(bound: i64) -> Vec<State> {
+    if bound < 0 {
+        return Vec::new();
+    }
+    let neg = -bound;
     let mut out = Vec::new();
-    for a1 in -bound..=bound {
-        for a2 in -bound..=bound {
-            for b1 in -bound..=bound {
-                for b2 in -bound..=bound {
+    for a1 in neg..=bound {
+        for a2 in neg..=bound {
+            for b1 in neg..=bound {
+                for b2 in neg..=bound {
                     out.push(((a1, a2), (b1, b2)));
                 }
             }
