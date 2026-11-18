@@ -6377,6 +6377,16 @@
       ]
     },
     {
+      "module": "WitnessedDifference.RulerTransport",
+      "source": "lean4/WitnessedDifference/RulerTransport.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "BornObserver.DiagonalRetraction",
       "source": "lean4/BornObserver/DiagonalRetraction.lean",
       "receipt": "dag/derivations/10_quantum_intake/born_observer/lean.json",
@@ -123122,6 +123132,107 @@
       }
     },
     {
+      "id": "DER-12703",
+      "code": "RULER-TRANSPORT-CLASS",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "A ruler that varies, or only a coordinate change: the transport class of a step cost, read from its plaquettes, separates the two; every p = 5 self-composer is only a coordinate change",
+      "statement": "In lean4/WitnessedDifference/RulerTransport.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integer tables, read mod p for a kernel z^{c(x,u)}; a formal identity, not a theory of gravity). Terms (ruler_presentation_terms, OWE-10707): the permitted presentation changes of a step cost c(x, u) are one relabelling sigma of the sites applied to both ends of the step, onsite terms f(x) and h(u), and a constant; that these and only these leave the dynamics the same is the term. Loop readout: plaq c x y u v = c(x,u) - c(x,v) - c(y,u) + c(y,v), the mixed second difference over two sources and two targets. (1) The readout does not see onsite terms or a constant (plaq_onsite), and under a relabelling sigma on both ends it is carried along, plaq of the relabelled cost at (x,y,u,v) being the old readout at (sigma x, sigma y, sigma u, sigma v) (plaq_relabel). (2) For c = k phi(x) psi(u) the readout is k (phi x - phi y)(psi u - psi v) (plaq_bilinear): source and target coordinates phi and psi may differ, and T = psi o phi^-1 is the transport data. The translation-invariant quadratic a(u - x)^2 + b(u - x) + e has readout -2a (x - y)(u - v), bilinear with phi = psi and T = 1 (plaq_quadratic). (3) Every permutation of Z/3 is affine (z3_all_affine); the PR #293 site permutation (0, 2, 1, 3, 4) on Z/5 is not (z5_witness_not_affine). Rust (code/rust/checks/checks_g02/src/ruler_transport.rs) shows that the class of T in the double cosets Aff(p) \\ Sym(p) / Aff(p) is recovered from the readout alone and is unchanged by every permitted change (random checks at p = 5 and 7), counts the classes exactly (p = 3: one class of 6; p = 5: 20 and 100; p = 7: 42, 294, 588, 588, 882, 882, 1764), puts every relabelled quadratic in the trivial class and the PR #293 witness x sigma(y) in the other p = 5 class, and shows that relabelling source and target separately would erase the class (so the invariant exists only because one sigma acts on both ends). At p = 5 all 144 dephased mass-keeping tables of PR #293 are bilinear, so their transport is defined: 24 lie in the trivial class and 120 in the other. The 480 self-composing representatives of PR #293's census (k u(x)u(y) + c u(y)^2 + d u(y)) all lie in the trivial class, and their dephased parts are exactly those 24: on that census, self-composition at p = 5 admits only transported relabellings and onsite terms, and the place-dependent costs it allows are coordinate changes, not a varying ruler. Seven statement mutations fail to compile. Not claimed: that a nontrivial class is a gravitational field, a curvature or a metric; any readout over several steps (OWE-10708); a classification for primes above 7; that PR #293's census of self-composers is re-derived here (it is used as stated).",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "ruler_presentation_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RulerTransport.lean",
+        "lean_module": "WitnessedDifference.RulerTransport",
+        "receipt_json": "dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json",
+        "lean_theorems": [
+          "plaq_onsite",
+          "plaq_relabel",
+          "plaq_bilinear",
+          "plaq_quadratic",
+          "z3_all_affine",
+          "z5_witness_not_affine"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/tests/test_ruler_transport.rs",
+          "code/rust/checks/checks_g09/tests/test_ruler_transport_mutations.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g02/src/ruler_transport.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md",
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10707",
+      "code": "RULER-PRESENTATION-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same",
+      "statement": "OWED: DER-12703 takes as terms that the permitted presentation changes of a step cost are one relabelling of the sites acting on both ends, onsite terms on each end, and a constant. Owed: say from what the step is (a map from a space to itself, not between two spaces) why one relabelling must act on both ends, and whether diagonal gauge and onsite factors that change the dynamics (PR #293 separates these) are rightly merged here at the level of the readout.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [
+        "ruler_presentation_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md",
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10708",
+      "code": "RULER-LOOP-READOUT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Loop readout over several steps: transport composed round a closed path of steps",
+      "statement": "OWED: the readout of DER-12703 is a single plaquette of one step cost. Owed: a loop readout over several steps, composing transports round a closed path, with its behaviour under the permitted changes of OWE-10707 checked; only then may a nontrivial class be compared with a holonomy such as the corner turn of DER-11301, and the comparison with curvature stays with IMG-08.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md",
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
       "id": "DER-12400",
       "code": "BORN-OBSERVER-DIAGONAL-RETRACTION",
       "title": "Diagonal retraction on Z[i] matrices: dephasing after inclusion is the identity, the diagonal map is a phase-invariant positive conditional expectation, and the phase sum is its count times the diagonal part",
@@ -169021,6 +169132,48 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-12703",
+      "kind": "supplies_terms",
+      "note": "Node DER-12703 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10707",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10707 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10708",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10708 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-10707",
+      "to": "DER-12703",
+      "kind": "supplies_terms",
+      "note": "DER-12703 is booked against the ruler presentation terms."
+    },
+    {
+      "from": "DER-12703",
+      "to": "OWE-10708",
+      "kind": "motivates_bridge",
+      "note": "The readout is one plaquette of one step; a loop over several steps is owed."
+    },
+    {
+      "from": "DER-11301",
+      "to": "OWE-10708",
+      "kind": "motivates_bridge",
+      "note": "The corner turn of DER-11301 is the holonomy a loop readout over several steps could be compared with."
+    },
+    {
+      "from": "DER-12703",
+      "to": "IMG-08",
+      "kind": "extends_to",
+      "note": "A nontrivial transport class is the finite candidate for a ruler that varies; reading it as curvature stays open."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-12400",
       "kind": "supplies_terms",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
@@ -169140,15 +169293,16 @@
     "declared_scalar_walk_terms": "OWE-10601",
     "box_angle_terms": "OWE-10700",
     "su2_ladder_terms": "OWE-10702",
-    "su2_racah_terms": "OWE-10703"
+    "su2_racah_terms": "OWE-10703",
+    "ruler_presentation_terms": "OWE-10707"
   },
   "buckets": {
     "DERIVED": {
-      "count": 794,
+      "count": 795,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2652,
+      "count": 2654,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -169157,9 +169311,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 794 derived results (checked by 15545 constructive Lean 4.33.0 theorems across 596 modules with 100% theorem coverage and Rust check programs), 2652 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2597 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3456-node derivation DAG is explicitly typed as DERIVED (794), OWED (2652), or IMAGINED (10), all 15545 theorems across 596 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 795 derived results (checked by 15551 constructive Lean 4.33.0 theorems across 597 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2599 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3459-node derivation DAG is explicitly typed as DERIVED (795), OWED (2654), or IMAGINED (10), all 15551 theorems across 597 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

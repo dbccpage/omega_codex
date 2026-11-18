@@ -11328,6 +11328,40 @@ OWED: every gravity node is finite and fixed in size. No refinement sequence, co
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
+<a id="der-12703"></a>
+
+## DER-12703 · A ruler that varies, or only a coordinate change: the transport class of a step cost, read from its plaquettes, separates the two; every p = 5 self-composer is only a coordinate change
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Obstruction geometry
+
+In lean4/WitnessedDifference/RulerTransport.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integer tables, read mod p for a kernel z^{c(x,u)}; a formal identity, not a theory of gravity). Terms (ruler_presentation_terms, OWE-10707): the permitted presentation changes of a step cost c(x, u) are one relabelling sigma of the sites applied to both ends of the step, onsite terms f(x) and h(u), and a constant; that these and only these leave the dynamics the same is the term. Loop readout: plaq c x y u v = c(x,u) - c(x,v) - c(y,u) + c(y,v), the mixed second difference over two sources and two targets. (1) The readout does not see onsite terms or a constant (plaq_onsite), and under a relabelling sigma on both ends it is carried along, plaq of the relabelled cost at (x,y,u,v) being the old readout at (sigma x, sigma y, sigma u, sigma v) (plaq_relabel). (2) For c = k phi(x) psi(u) the readout is k (phi x - phi y)(psi u - psi v) (plaq_bilinear): source and target coordinates phi and psi may differ, and T = psi o phi^-1 is the transport data. The translation-invariant quadratic a(u - x)^2 + b(u - x) + e has readout -2a (x - y)(u - v), bilinear with phi = psi and T = 1 (plaq_quadratic). (3) Every permutation of Z/3 is affine (z3_all_affine); the PR #293 site permutation (0, 2, 1, 3, 4) on Z/5 is not (z5_witness_not_affine). Rust (code/rust/checks/checks_g02/src/ruler_transport.rs) shows that the class of T in the double cosets Aff(p) \ Sym(p) / Aff(p) is recovered from the readout alone and is unchanged by every permitted change (random checks at p = 5 and 7), counts the classes exactly (p = 3: one class of 6; p = 5: 20 and 100; p = 7: 42, 294, 588, 588, 882, 882, 1764), puts every relabelled quadratic in the trivial class and the PR #293 witness x sigma(y) in the other p = 5 class, and shows that relabelling source and target separately would erase the class (so the invariant exists only because one sigma acts on both ends). At p = 5 all 144 dephased mass-keeping tables of PR #293 are bilinear, so their transport is defined: 24 lie in the trivial class and 120 in the other. The 480 self-composing representatives of PR #293's census (k u(x)u(y) + c u(y)^2 + d u(y)) all lie in the trivial class, and their dephased parts are exactly those 24: on that census, self-composition at p = 5 admits only transported relabellings and onsite terms, and the place-dependent costs it allows are coordinate changes, not a varying ruler. Seven statement mutations fail to compile. Not claimed: that a nontrivial class is a gravitational field, a curvature or a metric; any readout over several steps (OWE-10708); a classification for primes above 7; that PR #293's census of self-composers is re-derived here (it is used as stated).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md) · [Lean](../lean4/WitnessedDifference/RulerTransport.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/ruler_transport.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_ruler_transport.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_ruler_transport_mutations.rs) · [Rust check 4](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `ruler_presentation_terms` (from [OWE-10707](#owe-10707))
+
+<a id="owe-10707"></a>
+
+## OWE-10707 · Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: DER-12703 takes as terms that the permitted presentation changes of a step cost are one relabelling of the sites acting on both ends, onsite terms on each end, and a constant. Owed: say from what the step is (a map from a space to itself, not between two spaces) why one relabelling must act on both ends, and whether diagonal gauge and onsite factors that change the dynamics (PR #293 separates these) are rightly merged here at the level of the readout.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `ruler_presentation_terms`
+
+<a id="owe-10708"></a>
+
+## OWE-10708 · Loop readout over several steps: transport composed round a closed path of steps
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: the readout of DER-12703 is a single plaquette of one step cost. Owed: a loop readout over several steps, composing transports round a closed path, with its behaviour under the permitted changes of OWE-10707 checked; only then may a nontrivial class be compared with a holonomy such as the corner turn of DER-11301, and the comparison with curvature stays with IMG-08.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
 <a id="der-9700"></a>
 
 ## DER-9700 · Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1

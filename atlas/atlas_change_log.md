@@ -1,5 +1,9 @@
 # Atlas change log
 
+## A ruler that varies, or only a coordinate change (Milestone 7.4)
+
+[DER-12703](atlas_claim_ledger.md#der-12703) reads the transport class of a step cost from its plaquettes. At p = 5 every self-composer of PR #293 is only a coordinate change. Terms [OWE-10707](atlas_claim_ledger.md#owe-10707); a loop over several steps is owed [OWE-10708](atlas_claim_ledger.md#owe-10708). Nothing was deleted.
+
 ## Test civ slice 1: independence of witnesses
 
 [DER-10603](atlas_claim_ledger.md#der-10603), with [OWE-8035](atlas_claim_ledger.md#owe-8035) for the general step budget. Derivation and design note: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
