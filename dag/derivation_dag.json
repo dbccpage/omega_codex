@@ -672,9 +672,9 @@
       ]
     },
     {
-      "module": "WitnessedDifference.PrimitiveAdmissionFloor",
-      "source": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+      "module": "WitnessedDifference.PrimitiveTermsFloor",
+      "source": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
       "theorems_checked": 8,
       "allowed_axioms": [
         "propext"
@@ -6087,6 +6087,16 @@
       ]
     },
     {
+      "module": "CognitiveWarfare.TestCiv.WitnessIndependence",
+      "source": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+      "receipt": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json",
+      "theorems_checked": 36,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "Computation.PeelOneForm",
       "source": "lean4/Computation/PeelOneForm.lean",
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json",
@@ -9290,12 +9300,12 @@
     },
     {
       "id": "DER-45",
-      "code": "WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION",
+      "code": "WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
-      "title": "Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses",
-      "statement": "In lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean, establishes the primitive admission floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires an explicit supply admission, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.",
+      "title": "Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses",
+      "statement": "In lean4/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.",
       "research_map_refs": [
         "N00",
         "N03",
@@ -9308,9 +9318,9 @@
         "S3_endomorphism_composition"
       ],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-        "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+        "lean_file": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+        "lean_module": "WitnessedDifference.PrimitiveTermsFloor",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
         "lean_theorems": [
           "endpoints_apart",
           "no_cut_on_subsingleton",
@@ -9330,7 +9340,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
-          "dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md"
+          "dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
@@ -20412,7 +20422,7 @@
         "S0_lean_core_host"
       ],
       "defines_terms": [],
-      "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
+      "lean_module": "WitnessedDifference.PrimitiveTermsFloor",
       "lean_theorems": [
         "endpoints_apart",
         "no_cut_on_subsingleton",
@@ -20425,9 +20435,9 @@
       ],
       "rust_module": "code/rust/src/wdp_genesis_bridges/primitive_floor.rs",
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-        "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+        "lean_file": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+        "lean_module": "WitnessedDifference.PrimitiveTermsFloor",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
         "lean_theorems": [
           "endpoints_apart",
           "no_cut_on_subsingleton",
@@ -120497,6 +120507,102 @@
       }
     },
     {
+      "id": "DER-10603",
+      "code": "CIV-01-WITNESS-INDEPENDENCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Test civ slice 1: repeaters add no witnesses",
+      "statement": "In CognitiveWarfare.TestCiv.WitnessIndependence, 36 theorems check the following for a civ whose actors are the elements of Fin size, so that every hearing link and every query names an actor of the civ; each actor may have observed a claim, may have heard it from listed actors, and may wear an authority mark. The origins of a belief are the observing actors reached by walking back along heard within a stated step budget, and the count is their number: the distinct declared observing actors reachable through the supplied hearing graph. A relay that did not observe and heard from one actor has that actor's origins one step later. An actor that neither observed nor heard has no origins. If nobody observed, every belief has zero origins however the actors cite each other, so a ring of n+1 citing voices has none. Reach does not read the authority mark, so changing the marks of a civ leaves its origins unchanged. With one observer and n repeaters each repeater has exactly 1 origin at budget 2, for every n. With k observers, one outlet that heard from all of them, and n repeaters of the outlet, each repeater has exactly k origins at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 origins. No function of the number of voices returns the count. That budget size always suffices is owed as OWE-8035. The count is provenance deduplication; it does not by itself make two signals independent. Axioms used are within propext and Quot.sound. The Rust twin code/cognitive_warfare/src/witness_independence.rs is listed under rust_modules: its checked constructor refuses unequal tables and dangling hearing endpoints, and queries for unknown actors are refused. Its crate tests code/cognitive_warfare/tests/witness_independence.rs (9 tests, including all 1,048,576 civs on 4 actors with self-links, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree, and counterexamples showing that the size of a union of origin sets is not a two-signal criterion) passed on 2026-11-17 and are this node's Rust checks; the local gate cw_witness_independence runs them.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+        "lean_module": "CognitiveWarfare.TestCiv.WitnessIndependence",
+        "receipt_json": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json",
+        "lean_theorems": [
+          "mem_upto",
+          "length_upto",
+          "any_congr_mem",
+          "filter_congr_mem",
+          "any_false",
+          "filter_false",
+          "any_upto_eq",
+          "filter_upto_zero",
+          "filter_upto_all",
+          "length_filter_upto_lt",
+          "map_map_own",
+          "allFin_val",
+          "any_map_own",
+          "length_filter_map_own",
+          "count_allFin",
+          "decide_fin_eq",
+          "relay_inherits",
+          "unsourced_has_no_origin",
+          "no_observer_no_origin",
+          "no_observer_count_zero",
+          "ring_voices_without_witness",
+          "authority_not_counted",
+          "authority_same_origins",
+          "star_source",
+          "star_repeater",
+          "star_one_witness",
+          "fan_source",
+          "fan_outlet",
+          "fan_repeater",
+          "fan_count",
+          "fan_k_witnesses",
+          "fan_outlet_k_witnesses",
+          "six_sources_thousand_repeaters",
+          "star2_count",
+          "threeObservers_count",
+          "no_witness_count_from_voices"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/witness_independence.rs"
+        ],
+        "rust_modules": [
+          "code/cognitive_warfare/src/witness_independence.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/test_civ/der_10603_witness_independence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8035",
+      "code": "CIV-01-FUEL-BOUND",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Test civ: a step budget of size always suffices",
+      "statement": "On a civ of size n in CognitiveWarfare.TestCiv.WitnessIndependence, every observer that reach finds at some budget is found at budget n: every reachable origin has a path within n steps of this evaluator. DER-10603 states each count at the budget it uses (2 or 3); no Lean theorem checks this bound. The Rust crate test code/cognitive_warfare/tests/witness_independence.rs checks it on all civs of 4 actors only, which leaves larger civs open.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/test_civ/der_10603_witness_independence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
       "id": "OWE-8032",
       "code": "CW-RAT-LEAN-OWED",
       "bucket": "OWED",
@@ -124676,7 +124782,7 @@
       "from": "OWE-01",
       "to": "DER-45",
       "kind": "supplies_terms",
-      "note": "Uses Lean 4 core inductive types and propext for the primitive admission floor."
+      "note": "Uses Lean 4 core inductive types and propext for the primitive terms floor."
     },
     {
       "from": "OWE-02",
@@ -124694,13 +124800,13 @@
       "from": "DER-01",
       "to": "DER-45",
       "kind": "derives",
-      "note": "PrimitiveDifference irreflexivity and off-diagonal soundness ground the primitive admission floor."
+      "note": "PrimitiveDifference irreflexivity and off-diagonal soundness ground the primitive terms floor."
     },
     {
       "from": "DER-02",
       "to": "DER-45",
       "kind": "derives",
-      "note": "TorsorAndOperations offdiag_nonempty_iff pairs with the primitive admission floor."
+      "note": "TorsorAndOperations offdiag_nonempty_iff pairs with the primitive terms floor."
     },
     {
       "from": "DER-32",
@@ -124736,7 +124842,7 @@
       "from": "DER-45",
       "to": "DER-46",
       "kind": "derives",
-      "note": "PrimitiveAdmissionFloor supply requirements pair with context-floor separation admissions."
+      "note": "PrimitiveTermsFloor supply requirements pair with context-floor separation admissions."
     },
     {
       "from": "OWE-01",
@@ -168132,6 +168238,30 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-10603",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the test civ witness-independence slice."
+    },
+    {
+      "from": "DER-10601",
+      "to": "DER-10603",
+      "kind": "extends_to",
+      "note": "Extends the institutions core from summaries of one record to a civ of actors who pass a claim along channels, and counts the independent witnesses behind each belief."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8035",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms stay required while this node is owed."
+    },
+    {
+      "from": "DER-10603",
+      "to": "OWE-8035",
+      "kind": "motivates_bridge",
+      "note": "The witness counts are stated at fixed budgets; the general budget bound is owed."
+    },
+    {
+      "from": "OWE-01",
       "to": "OWE-8032",
       "kind": "supplies_terms",
       "note": "Lean core host admission stays required while this node is owed."
@@ -169078,11 +169208,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 793,
+      "count": 794,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2653,
+      "count": 2654,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -169091,9 +169221,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 793 derived results (checked by 15488 constructive Lean 4.33.0 theorems across 595 modules with 100% theorem coverage and Rust check programs), 2653 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2598 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3456-node derivation DAG is explicitly typed as DERIVED (793), OWED (2653), or IMAGINED (10), all 15488 theorems across 595 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 794 derived results (checked by 15524 constructive Lean 4.33.0 theorems across 596 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2599 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3458-node derivation DAG is explicitly typed as DERIVED (794), OWED (2654), or IMAGINED (10), all 15524 theorems across 596 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

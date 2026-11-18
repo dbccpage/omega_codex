@@ -4,6 +4,13 @@
 
 [DER-12703](atlas_claim_ledger.md#der-12703) reads the transport class of a step cost from its plaquettes. At p = 5 every self-composer of PR #293 is only a coordinate change. Terms [OWE-10707](atlas_claim_ledger.md#owe-10707); a loop over several steps is owed [OWE-10708](atlas_claim_ledger.md#owe-10708). Nothing was deleted.
 
+## Test civ slice 1: independence of witnesses
+
+[DER-10603](atlas_claim_ledger.md#der-10603), with [OWE-8035](atlas_claim_ledger.md#owe-8035) for the general step budget. Derivation and design note: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
+
+First slice toward a test civilization built from the cognitive warfare actors and institutions. It counts the distinct declared observers upstream of a belief along who-heard-from-whom; repeaters, outlets in uniform and circular citation add none. Lean `CognitiveWarfare.TestCiv.WitnessIndependence` (36 theorems, actors as `Fin size`) and the Rust twin in code/cognitive_warfare (checked constructor, 9 crate tests, local gate `cw_witness_independence`). The count is provenance deduplication; a union of origin sets is not a two-signal criterion. The note keeps PCIV's identity model and proposes kingdom-to-species labels only as a browsing vocabulary.
+
+
 ## Count the same observation once (Milestone 10.2)
 
 [DER-13001](atlas_claim_ledger.md#der-13001), with [OWE-11001](atlas_claim_ledger.md#owe-11001). [Derivation](../dag/derivations/12_reasoning/der_13001_observation_identity.md).

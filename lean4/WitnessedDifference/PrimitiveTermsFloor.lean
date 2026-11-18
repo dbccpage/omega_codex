@@ -1,7 +1,7 @@
-/- Explicit admission floor. The inscription supplies none of these inputs.
+/- Explicit terms floor. The inscription supplies none of these inputs.
    Core Lean; AuthorityEffect: None. -/
 
-namespace WitnessedDifference.PrimitiveAdmissionFloor
+namespace WitnessedDifference.PrimitiveTermsFloor
 
 structure ExhibitedCut (V : Type) where
   relation : V → V → Prop
@@ -74,4 +74,4 @@ def arityCost : SeparationResponse → Nat
 theorem raw_item_cost_ties : itemCost .unaryMark = itemCost .binaryLink := rfl
 theorem declared_arity_cost_selects : arityCost .unaryMark < arityCost .binaryLink := by decide
 
-end WitnessedDifference.PrimitiveAdmissionFloor
+end WitnessedDifference.PrimitiveTermsFloor

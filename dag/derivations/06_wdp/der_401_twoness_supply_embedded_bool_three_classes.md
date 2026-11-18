@@ -264,7 +264,7 @@ Parents (edges into this node):
 - `DER-103` (derives; DERIVED): Nine Readings of One Primitive Difference: Implication Matrix with Four OPEN Located Cells. Uses `Setting`, reading `A` and `Irrefl`.
 - `DER-331` (derives; DERIVED): The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends. Uses `edge`, `edge_holds`, `edge_irrefl_iff`, `qRel`; generalises the unshared-ends construction to a label sort.
 - `DER-333` (derives; DERIVED): The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open. Related: `not_forced_of_model` and the bill of the one-occurrence object; not restated.
-- `DER-45` (derives; DERIVED): Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses. Related: `instance_without_law_allows_singleton`, `law_without_instance_allows_singleton`; not restated.
+- `DER-45` (derives; DERIVED): Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses. Related: `instance_without_law_allows_singleton`, `law_without_instance_allows_singleton`; not restated.
 - `DER-90` (derives; DERIVED): Apartness Schema Prices: Cotransitivity is WLEM, Stability is DNE, Locatedness Implies WLEM. Uses the definition `WLEM`.
 - `DER-400` (derives; proposed): Proposed node of this slice. Uses `BoolComp` for `boolSeparation_of_boolComp`.
 
