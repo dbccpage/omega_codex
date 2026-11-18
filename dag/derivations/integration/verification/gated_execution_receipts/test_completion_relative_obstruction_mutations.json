@@ -1,35 +1,39 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_completion_relative_obstruction_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs",
   "nodes": [
     "DER-163"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_completion_relative_obstruction_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_completion_relative_obstruction_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:39:00+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T04:39:10+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_completion_relative_obstruction_verification.json": "d3a2ec820d97c1d45ef71ff297c021686a47012ba24fa404de46fb654cf2d0f5",
-    "lean4/WitnessedDifference/CompletionRelativeObstruction.lean": "d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d",
-    "tests/test_completion_relative_obstruction_mutations.py": "22324581a709b13f0da200a6b7e281c53edde716d0b9d2ada55c32ecabfd1ccf"
+    "code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs": "ca6960cd391522e4f895835c4aae26ffd8f8d7c1d757bf829bbe9011d897c9de",
+    "dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json": "e1da27c50bbc18fdbf2eec7837b503fd58758f55c7be914441579ae9e0a9a31f",
+    "lean4/WitnessedDifference/CompletionRelativeObstruction.lean": "d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

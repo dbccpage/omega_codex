@@ -1,6 +1,6 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_ftc_lean_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
   "nodes": [
     "DER-174",
     "DER-175",
@@ -12,42 +12,46 @@
     "DER-181"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_ftc_lean_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g08/Cargo.toml",
+    "--test",
+    "test_ftc_lean_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:47:42+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T04:23:09+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/ftc_character_orthogonality_verification.json": "366d53e3bc07722627bdbf36b203bb38be04b653c178b29470b3d5b5631af780",
-    "docs/ftc_cochain_symmetry_verification.json": "4f65ce39783caedffed49ddf33ad2ffda48709ddba8a364dc2abd20009e45959",
-    "docs/ftc_dyadic_character_stabilization_verification.json": "7fb262e00381ccbfc4daec75f8650b4dfe5a970e29ac1f2c981449b3dc6c60d9",
-    "docs/ftc_dyadic_dual_threads_verification.json": "337e970cd754b535ee9f3b444f416f8a479c16840e53156972c471c10d8edc29",
-    "docs/ftc_enclosure_algebra_verification.json": "6f1fb97ed7574d49aa10d4b7abbe7a85a36ee58510a270e0a05108c52320c4a4",
-    "docs/ftc_finite_cyclic_duality_verification.json": "a3df951f46a559900c27e056c6b5fd3c6e2a123e08e54fea45da6f87d298ae66",
+    "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs": "4ee2f184218d45478d9891432363a427e247487b1d5014792c42f5cfd1a6d044",
+    "dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json": "febe6b7f0982c60b38ccee2fd3446a5c2d3c9803bfcf43fcad3dd3db4f87845d",
+    "dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json": "e17e6cf2428ff96f1d7f8636910a0652e1bc573ec77765acf485527549959204",
+    "dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json": "5e95dbe91829942e9cbe148526c52aef213ec2bd0b92146118c3c65d841d251e",
+    "dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json": "740f9d96c445bb000639bdd136c8a51ec6764015b4816aaa4dc6e47e894649bd",
+    "dag/derivations/integration/lean_receipts/ftc_cochain_symmetry_verification.json": "c09478b1728cc4209a8251a5f6a19e9f83682c4bb179af668cb237cd081552f2",
+    "dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json": "0ddf5ea14dd375794efa914cc99333730042d2c19b1abead4451f9592acae6ad",
     "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c",
     "lean4/FiniteToContinuum/CochainSymmetry.lean": "f093dee13f4a0393024d5d47a05e83a172043b396370137f302ed9116b1f85bf",
     "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699",
     "lean4/FiniteToContinuum/DyadicDualThreads.lean": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6",
     "lean4/FiniteToContinuum/EnclosureAlgebra.lean": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88",
     "lean4/FiniteToContinuum/FiniteCyclicDuality.lean": "afd55be5b7fa846cd15327326f8c985352fb953b5de922ed4b6132ee400bca5f",
-    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
-    "tests/test_ftc_lean_mutations.py": "fadb3fb79729432399439494e4ef643432a09f3fd5aa586cf7eae2257fafa70b"
+    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

@@ -579,9 +579,6 @@ roots = [
   "WitnessedDifference.InnerSeparability",
   # Where the unit of the square readout comes from (DER-12305)
   "WitnessedDifference.UnitCalibration",
-  "WitnessedDifference.LeftTailMinimality",
-  "WitnessedDifference.FormerTwonessBoundary",
-  "WitnessedDifference.ChoicePrinciplePrices",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",
@@ -664,6 +661,14 @@ roots = [
   "WitnessedDifference.GaussianReadout",
   "WitnessedDifference.InnerBookkeeping",
   "WitnessedDifference.OperationalInnerSplitting",
+  "WitnessedDifference.GaussianQuadraticSelector",
+  "WitnessedDifference.BornPresentationBridge",
+  "WitnessedDifference.TallyLadderFourRun",
+  "WitnessedDifference.FloorDependencyLedger",
+  "WitnessedDifference.CausalOrder",
+  "WitnessedDifference.NoSignallingCore",
+  "WitnessedDifference.MyrheimMeyer",
+  "WitnessedDifference.FiniteGravityObstructions",
 ]
 
 [[lean_lib]]
@@ -806,7 +811,10 @@ roots = [
   # Milestone 9 slice 1 (DER-12900): checking against blind search, counted costs; core only.
   "Computation.CheckSearchCost",
   # Milestone 9 slice 2 (DER-12901): sign cancellation by a sign-reversing involution; core only.
-  "Computation.SignCancellation"
+  "Computation.SignCancellation",
+  # Milestone 9 slice 3 (DER-12902): counted NP verifier reusing CheckSearchCost; core only.
+  "Computation.CertificateVerifier",
+  "Computation.PhiOneDichotomyFixtures"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
@@ -928,7 +936,16 @@ roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
 [[lean_lib]]
 name = "Reasoning"
 srcDir = "lean4"
-roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity", "Reasoning.ReportDescent", "Reasoning.WalkHolonomy", "Reasoning.ReportClosure"]
+roots = [
+  "Reasoning.ClaimTerms",
+  "Reasoning.ObservationIdentity",
+  "Reasoning.ReportDescent",
+  "Reasoning.WalkHolonomy",
+  "Reasoning.ReportClosure",
+  "Reasoning.SummarySufficiency",
+  "Reasoning.ContextualInconsistency",
+  "Reasoning.JointErrorLineage"
+]
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
 [[lean_lib]]
@@ -939,16 +956,21 @@ roots = [
   "PhaseKernels.GaussNorm",
   "PhaseKernels.QuadraticCycle",
   "PhaseKernels.RootOrderForced",
+  "PhaseKernels.RootOrderAllModuli",
   "PhaseKernels.HbarTurnQuantum",
   "PhaseKernels.PlaceCostP5",
+  "PhaseKernels.PlaceQuadraticCalculus",
   "PhaseKernels.SiteCost",
+  "PhaseKernels.DestinationCost",
   "PhaseKernels.CayleyStep",
+  "PhaseKernels.QiMatrixCayley",
+  "PhaseKernels.ClassicalBranchResidual",
   "PhaseKernels.TransferSums"
 ]
 [[lean_lib]]
 name = "BlackHoles"
 srcDir = "lean4"
-roots = ["BlackHoles.ReportFibre", "BlackHoles.HappyMincut"]
+roots = ["BlackHoles.ReportFibre", "BlackHoles.FibreSizeInvariance", "BlackHoles.HappyMincut"]
 
 [[lean_lib]]
 name = "BornObserver"
@@ -957,3 +979,15 @@ roots = [
   # Diagonal retraction on Z[i] matrices (DER-12400); core only.
   "BornObserver.DiagonalRetraction"
 ]
+
+[[lean_lib]]
+name = "WitnessedDifference.LeftTailMinimality"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.FormerTwonessBoundary"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.ChoicePrinciplePrices"
+srcDir = "lean4"

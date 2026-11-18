@@ -5,6 +5,7 @@
 //! instantiate the hypotheses of the Lean statement they examine.
 
 pub mod floor;
+pub mod floor_dependency_ledger;
 pub mod distinction;
 pub mod supply;
 pub mod succession;
@@ -12,4 +13,5 @@ pub mod information;
 pub mod identity;
 pub mod own_language;
 pub mod check_search_cost;
+pub mod certificate_verifier;
 pub mod sign_cancellation;
