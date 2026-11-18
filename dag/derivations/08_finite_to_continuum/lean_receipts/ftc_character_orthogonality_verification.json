@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/FiniteToContinuum/CharacterOrthogonality.lean",
-  "source_sha256": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc",
+  "source_sha256": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

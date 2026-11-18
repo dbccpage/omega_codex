@@ -5,7 +5,7 @@ import PrimitiveDifference
 
 Source: new derivation on the two-slot carrier of DER-01 (omega_codex `lean4/PrimitiveDifference.lean`:
 `counterpart`, `counterpart_involution`, `counterpart_ne`, `difference = Bool.xor`) for the route of
-`atlas/computation_complexity_pvnp/from_first_mark_to_quantum_computing.md` at omega_codex main
+`atlas/090_computation_complexity_pvnp/from_first_mark_to_quantum_computing.md` at omega_codex main
 416cd75994001b7f4e0c30de1b728c6dbdd88215: section 1 supplies the two separated marks, section 5
 the reversible embedding. The atlas has no Boole, Shannon-expansion or NAND material; those parts
 are new here, and there is no legacy Lean for this slice. The difference formulas of section 2 are

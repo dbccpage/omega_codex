@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_contextual_fraction_certificates_verification.json": "689b93c36ecac16a263575f84344b5622ded085961f038bd5f7ec1faaa431b0c",
-    "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "8726926702cf17aa00835ea9f8a7de24316e9005f1547b3866a1b7f61ed182af",
+    "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "5732e958b856c492c4c1f001ba6e51b05a2732a24f078a108f3400650261d753",
     "lean4/WitnessedDifference/ContextualFractionCertificates.lean": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b",
     "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a",
     "tests/test_contextual_fraction_certificates_mutations.py": "b1a173ac6eea011d6046a04a698d04fcc499d4e98ffd6dcbc97550a4e8210cc9"

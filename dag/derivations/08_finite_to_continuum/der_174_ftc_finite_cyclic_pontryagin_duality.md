@@ -88,7 +88,7 @@ Keep the 27 theorems of `FiniteToContinuum.FiniteCyclicDuality` (`lean4/FiniteTo
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.FiniteCyclicDuality`
 - **Source File**: `lean4/FiniteToContinuum/FiniteCyclicDuality.lean`
-- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json` (`verified`: true; `theorems_checked`: 27; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `a8d3d416a99a75d5eda2f15e3970f84e095380dcb4305db9e3fa0f96f972d696`)
+- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json` (`verified`: true; `theorems_checked`: 27; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `afd55be5b7fa846cd15327326f8c985352fb953b5de922ed4b6132ee400bca5f`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: New statements for stages 0 and 1 of `atlas/finite_to_continuum/code/pontryagin_duality.py` and of `atlas/finite_to_continuum/code/coda_2d_pontryagin.py`; the node statement says the classes `DiscreteLatticeFourier` and `Discrete2DTorusFourier` there loop without evaluating a character. Those two Python files are not present at these paths in this checkout, so the comparison is taken from the node statement and the Lean header.
 

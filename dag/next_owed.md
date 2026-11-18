@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2592. Ready now: 2239. Second wave: 80. Still blocked: 273.
+Open obligations: 2593. Ready now: 2238. Second wave: 80. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -27,7 +27,7 @@ Open obligations: 2592. Ready now: 2239. Second wave: 80. Still blocked: 273.
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 71 | 0 |
-| B-INTAKE | 2094 | 77 |
+| B-INTAKE | 2093 | 77 |
 
 ## R1
 
@@ -245,4 +245,4 @@ Open obligations: 2592. Ready now: 2239. Second wave: 80. Still blocked: 273.
 | OWE-3023 | 0 | 1 | Tsirelson bound (legacy CW form) |
 | OWE-3024 | 0 | 1 | CF <= (160/17) N_min for n >= 64 |
 
-2069 more ready in B-INTAKE.
+2068 more ready in B-INTAKE.

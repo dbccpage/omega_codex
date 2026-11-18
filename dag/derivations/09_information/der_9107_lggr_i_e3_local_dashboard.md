@@ -66,7 +66,7 @@ claims that old compiled proof artifacts had the same dependency census.
 
 Omega main was checked at 0fe1da579f0bb67baf650fe6ee79447f995c61bc;
 EvaluatorGluingDefect.lean matches LF SHA-256
-cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a.
+17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e.
 The E1/E2 bridges and reused Rust implementation are pinned to parent PR #140
 commit 36dbcb149c8b8f44c459ae62cfd66bd9d30df390. These PRs remain unmerged.
 Seven exact source files from LGGR revision

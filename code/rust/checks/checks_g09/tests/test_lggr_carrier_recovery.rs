@@ -3,23 +3,30 @@ use codex_check_common::{repo_root, sha256_hex};
 use checks_g09::lean_mutation::{run_captured, Compiled};
 use std::{env, fs, path::Path, process::Command, time::{Duration, SystemTime, UNIX_EPOCH}};
 const DIR: &str = "dag/derivations/09_information/lggr_carrier_recovery";
-const ARCHIVE: &str = "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4";
+const ARCHIVE: &str = "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4";
 // These literals are bound by the standard execution receipt through this test file.
 // Editing a separate manifest cannot silently change the checked proof/oracle/source inputs.
 const PINNED_LF_INPUTS: &[(&str, &str)] = &[
     ("dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean", "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"),
     ("dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean", "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604"),
-    ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean", "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"),
+    ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean", "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
     ("lean4/WitnessedDifference/FiberMinimaxAcceptor.lean", "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"),
     ("lean4/ZeroEquivalence.lean", "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"),
     ("lean4/PrimitiveDifference.lean", "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"),
     ("lean-toolchain", "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
 ];
 const PINNED_RAW_SOURCES: &[(&str, &str)] = &[
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean", "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean", "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean", "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean", "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean", "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean", "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e"),
 ];
+const SOURCE_ORDER: &[&str] = &["01_local_green_counterexample", "primitive_difference", "21_carrier_kernel_quotient"];
+fn raw_pins_match_archive() {
+    assert_eq!(PINNED_RAW_SOURCES.len(), SOURCE_ORDER.len());
+    for ((path, _), name) in PINNED_RAW_SOURCES.iter().zip(SOURCE_ORDER) {
+        assert_eq!(*path, format!("{ARCHIVE}/{name}.lean"), "{path}");
+    }
+}
 fn lean(root: &Path, scratch: &Path, args: &[&str]) -> Compiled {
     let mut cmd = Command::new("lean");
     cmd.args(args).current_dir(root).env("LEAN_PATH", env::join_paths([scratch, &root.join(".lake/build/lib/lean")]).unwrap());
@@ -35,6 +42,7 @@ fn packet(p: usize, q: usize, i: usize) -> (usize, usize) { (bit(p, i & 1), bit(
 fn signed(local: usize, global: usize) -> i32 { match (local,global) { (1,0) => -1, (0,1) => 1, _ => 0 } }
 #[test]
 fn source_carrier_family_recovers_with_actual_lean() {
+    raw_pins_match_archive();
     let root = repo_root();
     for (path, digest) in PINNED_LF_INPUTS {
         let bytes = fs::read_to_string(root.join(path)).unwrap().replace("\r\n", "\n");
@@ -56,7 +64,7 @@ fn source_carrier_family_recovers_with_actual_lean() {
     let mut build = Command::new("lake");
     build.args(["build", "WitnessedDifference.EvaluatorGluingDefect", "WitnessedDifference.FiberMinimaxAcceptor", "ZeroEquivalence"]).current_dir(&root);
     ok(run_captured(build, Some(Duration::from_secs(120))), "canonical modules");
-    for name in ["01_local_green_counterexample", "primitive_difference", "21_carrier_kernel_quotient"] {
+    for name in SOURCE_ORDER {
         let source = root.join(ARCHIVE).join(format!("{name}.lean"));
         let object = scratch.join(format!("{name}.olean"));
         ok(lean(&root, &scratch, &["-R", ARCHIVE, "-o", object.to_str().unwrap(), source.to_str().unwrap()]), name);

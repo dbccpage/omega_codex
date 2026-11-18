@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/FiniteToContinuum/CochainSymmetry.lean",
-  "source_sha256": "4a21ad2c30a1eae953d55f53aea552bf585b6faec9e5bc35c674659c787f7ac7",
+  "source_sha256": "f093dee13f4a0393024d5d47a05e83a172043b396370137f302ed9116b1f85bf",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

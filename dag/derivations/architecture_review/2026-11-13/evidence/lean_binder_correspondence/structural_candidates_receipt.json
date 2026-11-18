@@ -1256,7 +1256,7 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
+          "path": "papers/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
           "aliases": 1,
           "blob": "92bb08404a5bdaf8a5a73110400ec1831dcd34d7",
           "name": "classOf_eq_of_zero",
@@ -1278,7 +1278,7 @@
             {
               "repo": "local_green_global_red_lggr",
               "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-              "path": "papers/lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
+              "path": "papers/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
               "sha256": "1048d2704aec003d3ce17f4b35d0ac3ffd24c8a9ef4696b8fae42b3f3c0ce42d",
               "line": 13,
               "end_line": 20,
@@ -1287,7 +1287,7 @@
             {
               "repo": "local_green_global_red_lggr",
               "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-              "path": "papers/lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
+              "path": "papers/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
               "sha256": "1048d2704aec003d3ce17f4b35d0ac3ffd24c8a9ef4696b8fae42b3f3c0ce42d",
               "line": 24,
               "end_line": 31,
@@ -1296,7 +1296,7 @@
             {
               "repo": "local_green_global_red_lggr",
               "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-              "path": "papers/lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
+              "path": "papers/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
               "sha256": "1048d2704aec003d3ce17f4b35d0ac3ffd24c8a9ef4696b8fae42b3f3c0ce42d",
               "line": 33,
               "end_line": 40,
@@ -1305,7 +1305,7 @@
             {
               "repo": "local_green_global_red_lggr",
               "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-              "path": "papers/lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
+              "path": "papers/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
               "sha256": "1048d2704aec003d3ce17f4b35d0ac3ffd24c8a9ef4696b8fae42b3f3c0ce42d",
               "line": 37,
               "end_line": 44,
@@ -1314,7 +1314,7 @@
             {
               "repo": "local_green_global_red_lggr",
               "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-              "path": "papers/lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
+              "path": "papers/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
               "sha256": "1048d2704aec003d3ce17f4b35d0ac3ffd24c8a9ef4696b8fae42b3f3c0ce42d",
               "line": 40,
               "end_line": 47,
@@ -4749,7 +4749,7 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/lggr_v_local_green_global_red/lean4/minkowski_repair.lean",
+          "path": "papers/050_lggr_v_local_green_global_red/lean4/minkowski_repair.lean",
           "aliases": 1,
           "blob": "cc3be9c44d235abccdf1510e118f0c6edd1e5baa",
           "name": "abs_add_le",
@@ -6256,7 +6256,7 @@
           "end_line": 300,
           "rawKey": "10c338e59252c5d02c121d6ef1069d2661264a1cb4e258409beac835258ad126",
           "header": "( L : List Γ ) : NoSt ( Sym . lend : : L . reverse . map ( Sym . sym : Γ → Sym Γ Λ ) )",
-          "source_sha256": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+          "source_sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
           "kernel_name": "OmegaCodex.Computation.TuringRewriting.noSt_prefix",
           "elaborated_type": "∀ {Γ : Type u} {Λ : Type v} [Inhabited Γ] (L : List Γ),\n  OmegaCodex.Computation.TuringRewriting.NoSt\n    (OmegaCodex.Computation.TuringRewriting.Sym.lend ::\n      List.map OmegaCodex.Computation.TuringRewriting.Sym.sym L.reverse)",
           "axioms": [
@@ -6272,7 +6272,7 @@
               "repo": "omega_codex",
               "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
               "path": "lean4/Computation/TuringRewriting.lean",
-              "sha256": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+              "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
               "line": 276,
               "end_line": 283,
               "excerpt": "inductive Sym (Γ : Type u) (Λ : Type v) where\n  | lend\n  | rend\n  | st (q : Λ)\n  | sym (a : Γ)\n\n/-- The configuration word `⊢ left^rev q a right ⊣`. -/\ndef cfgWord (c : Cfg Γ Λ) : List (Sym Γ Λ) :="
@@ -6281,7 +6281,7 @@
               "repo": "omega_codex",
               "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
               "path": "lean4/Computation/TuringRewriting.lean",
-              "sha256": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+              "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
               "line": 292,
               "end_line": 299,
               "excerpt": "def NoSt (l : List (Sym Γ Λ)) : Prop := ∀ x, x ∈ l → ∀ q, x ≠ Sym.st q\n\ntheorem noSt_map_sym (l : List Γ) : NoSt (l.map (Sym.sym : Γ → Sym Γ Λ)) := by\n  intro x hx q hxq\n  obtain ⟨a, _, rfl⟩ := List.mem_map.1 hx\n  cases hxq\n\ntheorem noSt_prefix (L : List Γ) :"
@@ -14400,17 +14400,17 @@
       {
         "key": "primary:19:4.35.0",
         "repo": "local_green_global_red_lggr",
-        "source_root": "papers/lggr_ii_organizational_gluing/lean4",
+        "source_root": "papers/020_lggr_ii_organizational_gluing/lean4",
         "toolchain": "4.35.0",
         "preferred_toolchain": {
           "version": "4.35.0",
-          "toolchain_source": "papers/lggr_ii_organizational_gluing/lean4/lean-toolchain"
+          "toolchain_source": "papers/020_lggr_ii_organizational_gluing/lean4/lean-toolchain"
         },
         "modules_in_build_order": [
           {
             "repo": "local_green_global_red_lggr",
             "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-            "path": "papers/lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
+            "path": "papers/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean",
             "sha256": "1048d2704aec003d3ce17f4b35d0ac3ffd24c8a9ef4696b8fae42b3f3c0ce42d",
             "blob": "92bb08404a5bdaf8a5a73110400ec1831dcd34d7",
             "imports": [],
@@ -15266,7 +15266,7 @@
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
             "path": "lean4/Computation/TuringRewriting.lean",
-            "sha256": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+            "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
             "blob": "52748062cd2df6950a5363add2c55cee34527fd0",
             "imports": [
               "Computation.Rewriting"
@@ -18268,17 +18268,17 @@
       {
         "key": "primary:32:4.35.0",
         "repo": "local_green_global_red_lggr",
-        "source_root": "papers/lggr_v_local_green_global_red/lean4",
+        "source_root": "papers/050_lggr_v_local_green_global_red/lean4",
         "toolchain": "4.35.0",
         "preferred_toolchain": {
           "version": "4.35.0",
-          "toolchain_source": "papers/lggr_v_local_green_global_red/lean4/lean-toolchain"
+          "toolchain_source": "papers/050_lggr_v_local_green_global_red/lean4/lean-toolchain"
         },
         "modules_in_build_order": [
           {
             "repo": "local_green_global_red_lggr",
             "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-            "path": "papers/lggr_v_local_green_global_red/lean4/minkowski_repair.lean",
+            "path": "papers/050_lggr_v_local_green_global_red/lean4/minkowski_repair.lean",
             "sha256": "911b88b30f2938ccc85f08e26da85793c341666b8a7b9028aa538f10bd54c091",
             "blob": "cc3be9c44d235abccdf1510e118f0c6edd1e5baa",
             "imports": [
