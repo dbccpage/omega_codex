@@ -612,6 +612,19 @@ fn validate_retirements<'a>(
         };
         out.insert(term, fate);
     }
+    for &start in out.keys() {
+        let mut seen: BTreeSet<&str> = BTreeSet::new();
+        let mut cur = start;
+        while let Some(Fate::MergedInto { target_term }) = out.get(cur) {
+            if !seen.insert(cur) {
+                return Err(Refused::InvalidRetirement {
+                    term: start.to_string(),
+                    reason: "merge target forms a cycle".to_string(),
+                });
+            }
+            cur = target_term.as_str();
+        }
+    }
     Ok(out)
 }
 

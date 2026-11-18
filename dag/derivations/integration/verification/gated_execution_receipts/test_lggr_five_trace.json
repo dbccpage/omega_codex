@@ -19,12 +19,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d7c2964ef936a5a4d3e03c2bc0e0de2010e8cb5c",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.99.0",
   "platform": "windows-x86_64",
-  "recorded_at": "2026-11-14T03:32:42+00:00",
+  "recorded_at": "2026-11-18T04:46:49+00:00",
   "exit_code": 0,
   "tests_run": 4,
   "failures": 0,
@@ -33,7 +33,7 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs": "c03d6c58a109407e88e6aaac3834a11f9a1cc868188ce8feec32426386545135",
-    "dag/derivations/09_information/der_364/evidence/lean_adapter.json": "00aa9b5a44da8b726be03a06e9304df978fd2c028374b8a73892ab416f1b3cff",
+    "dag/derivations/09_information/der_364/evidence/lean_adapter.json": "2b34a8ac6b213b134bd64d006b52bd91a03b7886a477f85b7de3a789bdec3a20",
     "dag/derivations/09_information/der_364/evidence/lean_source.json": "0439271af0e61d00e9b0f9126969e3d7026f5d4bc5241ad621b9ee33dac12066",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "lean4/WitnessedDifference/LggrIFiveTrace.lean": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",

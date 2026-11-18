@@ -27,11 +27,14 @@ const MUST_ABSENT: [&str; 6] = [
     "scripts/installed_smoke.py",
 ];
 
-/// Root files the worktree keeps byte for byte. README.md is checked separately: it
-/// gained a normal-form contracts section in #273 and on the port branch.
-const KEPT: [&str; 3] = [".gitattributes", ".gitignore", "LICENSE"];
+/// Root files the worktree keeps byte for byte. README.md and .gitignore are checked
+/// separately: README.md gained a normal-form contracts section in #273, and .gitignore
+/// gained local experiments/ run and cache rules on main.
+const KEPT: [&str; 2] = [".gitattributes", "LICENSE"];
 /// Links the root README.md must carry to the moved contract tree and the Python archive.
 const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/checks/normal_forms)", "](atlas/archive/110_simplex_normal_forms_python)"];
+/// Local experiments/ rules added to the root .gitignore on main.
+const GITIGNORE_EXPERIMENTS: [&str; 2] = ["experiments/**/runs/", "experiments/**/cache/"];
 
 struct Expect {
     path: &'static str,
@@ -244,6 +247,18 @@ fn test_m12_root_files_add_no_node() {
         assert!(readme.contains(link), "README.md misses the link {link}");
     }
     assert!(rows.iter().any(|r| r.path == "README.md"), "README.md has no receipt row");
+    // .gitignore is the worktree's own file. It keeps every UPSTREAM line and adds the
+    // local experiments/ run and cache ignore rules.
+    let gitignore = read(".gitignore");
+    let upstream_gitignore = String::from_utf8(checks_g03::snf_retirement::git_out(Source::repo().root(), &["show", &format!("{UPSTREAM}:.gitignore")])).expect("UPSTREAM .gitignore is utf-8");
+    let gitignore_now: BTreeSet<&str> = gitignore.lines().collect();
+    for line in upstream_gitignore.lines() {
+        assert!(gitignore_now.contains(line), ".gitignore lost an UPSTREAM line: {line}");
+    }
+    for rule in GITIGNORE_EXPERIMENTS {
+        assert!(gitignore_now.contains(rule), ".gitignore misses the rule {rule}");
+    }
+    assert!(rows.iter().any(|r| r.path == ".gitignore"), ".gitignore has no receipt row");
     let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
     assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked_py = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
@@ -254,7 +269,7 @@ fn test_m12_root_files_add_no_node() {
     // m12 note, no node is pinned to a root or script path, and the ledger does
     // not cite the note.
     let dag = parsed("dag/derivation_dag.json");
-    assert_eq!(ids_of(&dag).len(), 3500, "node count");
+    assert_eq!(ids_of(&dag).len(), 3524, "node count");
     for n in dag.g("nodes").items() {
         let id = n.g("id").as_str().unwrap_or("");
         assert!(!strings(n.g("artifacts").g("rust_checks")).iter().any(|c| c == CHECK), "{id} cites the m12 check");

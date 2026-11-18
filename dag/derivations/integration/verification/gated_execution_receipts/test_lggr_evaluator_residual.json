@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "f288f62c64e111eb2955f89201026c19c5f9a14d",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.99.0",
   "platform": "windows-x86_64",
-  "recorded_at": "2026-11-14T09:37:49+00:00",
+  "recorded_at": "2026-11-18T04:46:33+00:00",
   "exit_code": 0,
   "tests_run": 4,
   "failures": 0,
@@ -32,7 +32,7 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs": "9afe54333a809667cc350d9984a09c450768e0dea0cad8e2c951937af48419f1",
-    "dag/derivations/09_information/der_9102/evidence/lean.json": "ec747c69773d971bd1304d81af324601c4ef8a6b3c3a67346aa95e2a4fcfd569",
+    "dag/derivations/09_information/der_9102/evidence/lean.json": "dc2dafe5d5e5f06732878b717f9e01916abed9657301a39a2b0f068d9148a0e1",
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",

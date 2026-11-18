@@ -113,9 +113,9 @@ fn stage_3_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 405);
-    assert_eq!(s.main_line_distinct_terms, 74);
-    assert_eq!(s.main_line_open_terms, 65);
+    assert_eq!(s.main_line_nodes, 407);
+    assert_eq!(s.main_line_distinct_terms, 75);
+    assert_eq!(s.main_line_open_terms, 66);
     assert_eq!(s.main_line_retired_terms, 9);
 
     let expected_rungs = [
@@ -125,7 +125,7 @@ fn stage_3_numbers_retirements_and_row_invariants() -> Result<(), String> {
         ("R4", 16usize),
         ("R5", 11usize),
         ("R6", 22usize),
-        ("R7", 20usize),
+        ("R7", 21usize),
     ];
     for (rung, expected) in expected_rungs {
         assert_eq!(
@@ -142,7 +142,7 @@ fn stage_3_numbers_retirements_and_row_invariants() -> Result<(), String> {
         ("R4", 16usize),
         ("R5", 11usize),
         ("R6", 19usize),
-        ("R7", 19usize),
+        ("R7", 20usize),
     ];
     for (rung, expected) in expected_open_rungs {
         assert_eq!(
@@ -164,15 +164,15 @@ fn stage_3_numbers_retirements_and_row_invariants() -> Result<(), String> {
         "Stage 3 exit requires R6 OPEN <= 20"
     );
 
-    assert_eq!(s.catalog_terms, 113);
-    assert_eq!(s.catalog_open_terms, 104);
+    assert_eq!(s.catalog_terms, 114);
+    assert_eq!(s.catalog_open_terms, 105);
     assert_eq!(s.catalog_retired_terms, 9);
-    assert_eq!(s.s0_lean_core_host_holders, 931);
+    assert_eq!(s.s0_lean_core_host_holders, 954);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2610);
-    assert_eq!(s.ready_obligations, 2254);
+    assert_eq!(s.open_obligations, 2596);
+    assert_eq!(s.ready_obligations, 2240);
 
-    assert_eq!(ledger.rows.len(), 113);
+    assert_eq!(ledger.rows.len(), 114);
     let mut main_line_row_count: usize = 0;
     let mut retired_row_count: usize = 0;
     let mut prev_term: Option<&str> = None;
@@ -203,7 +203,7 @@ fn stage_3_numbers_retirements_and_row_invariants() -> Result<(), String> {
                     .map_err(|e| e.to_string())?;
         }
     }
-    assert_eq!(main_line_row_count, 74);
+    assert_eq!(main_line_row_count, 75);
     assert_eq!(retired_row_count, 9);
     Ok(())
 }
@@ -233,7 +233,7 @@ fn rendered_output_matches_disk_and_cli_check_passes() -> Result<(), String> {
                 .map_err(|e| e.to_string())?;
         }
     }
-    assert_eq!(table_data_rows, 113);
+    assert_eq!(table_data_rows, 114);
 
     let bin = env!("CARGO_BIN_EXE_terms_ledger");
     let check_out = Command::new(bin)
@@ -430,6 +430,23 @@ fn overflow_and_retirement_refusal_paths() -> Result<(), String> {
     }];
     assert!(matches!(
         build_ledger_with_retirements(&dag, &spine, &non_derived_target),
+        Err(Refused::InvalidRetirement { .. })
+    ));
+
+    let mutual_merge_cycle = [
+        RetirementReceipt {
+            term: "t_a",
+            fate: RetiredFate::MergedInto { target_term: "t_b" },
+            evidence: None,
+        },
+        RetirementReceipt {
+            term: "t_b",
+            fate: RetiredFate::MergedInto { target_term: "t_a" },
+            evidence: None,
+        },
+    ];
+    assert!(matches!(
+        build_ledger_with_retirements(&dag, &spine, &mutual_merge_cycle),
         Err(Refused::InvalidRetirement { .. })
     ));
 

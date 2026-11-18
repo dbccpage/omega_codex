@@ -1,37 +1,41 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_minkowski_repair_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs",
   "nodes": [
     "DER-212"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_minkowski_repair_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g08/Cargo.toml",
+    "--test",
+    "test_minkowski_repair_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:56:56+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T04:25:02+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_minkowski_repair_verification.json": "862276923768b0100d05ff3537a2284a6e1a3c00a0bcccec8eed12489d6b8105",
+    "code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs": "c48bbef857b5686512d68a47494a460483256aad6c722e102d7d573e74434ab4",
+    "dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json": "e76696d3b4578f1992d9ec5c29d9297be22b9afcae319fa96f687f2080627e58",
     "lean4/WitnessedDifference/CycleL1Minimum.lean": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12",
     "lean4/WitnessedDifference/MinkowskiRepair.lean": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277",
-    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
-    "tests/test_minkowski_repair_mutations.py": "b63e37c171f2d51e31430cbcb6389afa99608d50e62a7e3eeb3deb2a4f75f3d9"
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }
