@@ -91,6 +91,7 @@ pub mod phase_kernels;
 pub mod power_chart_selector;
 pub mod mixing_classification;
 pub mod left_tail_stage1;
+pub mod code_universe_stage2;
 pub mod report_descent;
 pub mod report_closure;
 pub mod gaussian_readout;

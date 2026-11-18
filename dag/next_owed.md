@@ -9,13 +9,13 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2599. Ready now: 2243. Second wave: 81. Still blocked: 275.
+Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
 | R1 | 1 | 0 |
 | R2 | 5 | 0 |
-| R3 | 14 | 0 |
+| R3 | 11 | 0 |
 | R4 | 9 | 0 |
 | R5 | 3 | 2 |
 | R6 | 10 | 0 |
@@ -33,7 +33,7 @@ Open obligations: 2599. Ready now: 2243. Second wave: 81. Still blocked: 275.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-201 | 0 | 5 | Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a on… |
+| OWE-201 | 0 | 6 | Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a on… |
 
 ## R2
 
@@ -56,13 +56,10 @@ Open obligations: 2599. Ready now: 2243. Second wave: 81. Still blocked: 275.
 | OWE-06 | 0 | 4 | Genesis-to-Window Multiplicity and Finite Carrier Selection Bridge |
 | OWE-13 | 0 | 3 | Endogenous Non-Supplied Multi-Round Rule Acquisition and Repair Persistence (N22) |
 | OWE-26 | 0 | 3 | Sufficiency of the carrying criterion for reachability between feedback record states |
-| OWE-35 | 0 | 2 | Map From the Leftover-Record State to Aggregate Totals Compatible With the Change Steps and Potential |
+| OWE-34 | 0 | 2 | Selection Rule or Canonicity for the Target Event Lists of a Commuting Translation Between Step Systems |
 | OWE-41 | 0 | 2 | Attainment of the unobstructed change-count bound for every loop-free well-formed target |
-| OWE-34 | 0 | 1 | Selection Rule or Canonicity for the Target Event Lists of a Commuting Translation Between Step Systems |
 | OWE-40 | 0 | 1 | Exhaustion and distinguishing kept by supply, requirement, form and rule events on rung regimes |
 | OWE-42 | 0 | 1 | Additivity of change cost per relation on states with two given names, and reachability by the r part |
-| OWE-250 | 0 | 1 | Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories |
-| OWE-251 | 0 | 1 | Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations |
 
 ## R4
 

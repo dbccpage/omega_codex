@@ -237,6 +237,49 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             rust_replay: "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
         }),
     },
+    RetirementReceipt {
+        term: "translation_event_list_selection_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14202",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "6ea0d4f54542cf26f4666ff4f70abddd6ef5f9ed",
+            lean_file: "lean4/WitnessedDifference/SuccessionTranslationTotals.lean",
+            lean_theorems: &[
+                "sim_endpoints_agree",
+                "owe34_fixed_enc_branchHost_nonunique",
+                "owe34_regHost_fixed_enc_stutter",
+                "owe34_unfixed_enc_occHost_diverges",
+                "sim_tr_unique_of_runInjective",
+                "occStep_sim_tr_unique",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "record_totals_map_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14202",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "6ea0d4f54542cf26f4666ff4f70abddd6ef5f9ed",
+            lean_file: "lean4/WitnessedDifference/SuccessionTranslationTotals.lean",
+            lean_theorems: &[
+                "totals_empty16",
+                "totals_potential",
+                "totals_mass",
+                "step16_to_totals_step",
+                "reach16_to_totals_run",
+                "owe35_totals_homomorphism",
+                "rst_lower_and_mass_via_totals",
+                "totals_step_oneTerm_identify_gap",
+                "totals_step_pair_fibre_gap",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs",
+        }),
+    },
 ];
 
 /// Rendered fate of one catalog term row.

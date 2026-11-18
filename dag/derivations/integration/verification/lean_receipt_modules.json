@@ -6706,6 +6706,36 @@
         "research.unnamed_structure.C6.OrientationPrice"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_choice_principle_prices_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.CodeUniverse",
+      "namespace": "WitnessedDifference.CodeUniverse.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.FormerTwonessBoundary"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_code_universe_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WCodeSuccession",
+      "namespace": "WitnessedDifference.WCodeSuccession.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.CodeUniverse",
+        "WitnessedDifference.SuccessionNaturals"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_w_code_succession_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.SuccessionTranslationTotals",
+      "namespace": "WitnessedDifference.SuccessionTranslationTotals.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.SimulationCycleCollapse",
+        "WitnessedDifference.FeedbackRecordCost",
+        "WitnessedDifference.AdmissionCount"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_succession_translation_totals_verification.json"
     }
   ]
 }
