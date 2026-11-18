@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3461 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 633 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2815 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3465 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 636 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2816 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 633 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 332 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2598 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 636 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 335 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2599 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3461,
-    "perfected_count": 633,
+    "total_nodes": 3465,
+    "perfected_count": 636,
     "conditionally_perfected_count": 13,
-    "non_perfected_count": 2815,
+    "non_perfected_count": 2816,
     "bucket_counts": {
-      "DERIVED": 797,
-      "OWED": 2654,
+      "DERIVED": 800,
+      "OWED": 2655,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 786,
+      "lean_verified": 789,
       "lean_partial": 3,
-      "lean_missing": 2672,
-      "checks_present": 825,
-      "checks_missing": 2636,
-      "gated_nodes": 268,
-      "gated_execution_verified": 86,
+      "lean_missing": 2673,
+      "checks_present": 828,
+      "checks_missing": 2637,
+      "gated_nodes": 271,
+      "gated_execution_verified": 89,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 332,
-      "prose_documented": 3461,
+      "rust_mechanized": 335,
+      "prose_documented": 3465,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 810
+      "nodes_with_ungated_checks": 813
     },
-    "lean_formalized_total_theorems": 15575,
-    "lean_formalized_total_modules": 598,
-    "unique_rust_checks": 573,
-    "nodes_with_rust_checks_count": 825,
+    "lean_formalized_total_theorems": 15658,
+    "lean_formalized_total_modules": 601,
+    "unique_rust_checks": 579,
+    "nodes_with_rust_checks_count": 828,
     "rust_verified": true,
-    "rust_files_present": 1243,
-    "rust_mechanized_nodes_count": 332
+    "rust_files_present": 1252,
+    "rust_mechanized_nodes_count": 335
   },
   "perfected_nodes": [
     "DER-52",
@@ -685,7 +685,10 @@
     "DER-12801",
     "DER-13000",
     "DER-13001",
-    "DER-12400"
+    "DER-12400",
+    "DER-12900",
+    "DER-12901",
+    "DER-12300"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3517,7 +3520,8 @@
     "OWE-11000",
     "OWE-11001",
     "OWE-10707",
-    "OWE-10708"
+    "OWE-10708",
+    "OWE-10300"
   ],
   "nodes": [
     {
@@ -264433,6 +264437,428 @@
           "S0_lean_core_host"
         ],
         "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12900",
+      "code": "M9-CHECK-AGAINST-BLIND-SEARCH",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Checking against Blind Search for Reach Certificates: a Cubic Counted Budget for the Checker and Exactly (R (B + 1))^n Checks for a Refusal",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.CheckSearchCost",
+          "source_file": "lean4/Computation/CheckSearchCost.lean",
+          "receipt_file": "dag/derivations/07_computation/lean_receipts/computation_check_search_cost_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 38,
+          "theorems": [
+            "stripC_fst",
+            "stripC_cost_le",
+            "getC_fst",
+            "getC_cost_le",
+            "dropC_fst",
+            "dropC_cost_le",
+            "applyMoveC_fst",
+            "out_length_le",
+            "applyMoveC_cost_le",
+            "applyMove_length_le",
+            "runC_fst",
+            "moveBudget_mono",
+            "runC_cost_le",
+            "eqC_fst_iff",
+            "eqC_cost_le",
+            "checkC_fst",
+            "checkC_cost_le",
+            "checkBudget_cubic",
+            "checkC_cost_cubic",
+            "sum_map_const",
+            "length_movesUpTo",
+            "mem_movesUpTo",
+            "length_certs",
+            "mem_certs",
+            "firstAccepted_sound",
+            "firstAccepted_complete",
+            "firstAccepted_tries_le",
+            "firstAccepted_none_tries",
+            "blindSearch_sound",
+            "blindSearch_complete",
+            "blindSearch_tries_le",
+            "blindSearch_refusal_tries",
+            "swap3_check_cost",
+            "swap3_search",
+            "swap3_refusal",
+            "swap3_budget",
+            "swap5_check_cost",
+            "swap5_search"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g08/tests/test_check_search_cost.rs",
+            "code/rust/checks/checks_g09/tests/test_check_search_cost_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_check_search_cost_mutations.rs",
+              "commit": "4b3d51ee54587ebf7dc179d2e645a7a4f48f9cc6",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_check_search_cost_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g08/tests/test_check_search_cost.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/check_search_cost.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/07_computation/der_12900_check_against_blind_search.md"
+          ],
+          "research_map_refs": [
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12901",
+      "code": "M9-SIGN-REVERSING-INVOLUTION",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Sign Cancellation as a Cheap Presentation: a Signed Sum under a Sign-Reversing Involution Is the Sum over Its Fixed Points",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.SignCancellation",
+          "source_file": "lean4/Computation/SignCancellation.lean",
+          "receipt_file": "dag/derivations/07_computation/lean_receipts/computation_sign_cancellation_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 18,
+          "theorems": [
+            "sum_map_erase",
+            "length_erase_mem",
+            "mem_erase_nodup",
+            "involution_cancel_le",
+            "involution_cancel",
+            "sum_fixedPart_filter",
+            "involution_cancel_filter",
+            "sum_map_one",
+            "sum_map_eq_one",
+            "involution_cancel_count",
+            "cube3_nodup",
+            "mem_cube3",
+            "cubic_hyps",
+            "cubic_signed_sum",
+            "cubic_fixed_count",
+            "cubic_cheap",
+            "flip0_not_reversing",
+            "flip0_breaks_cancellation"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g08/tests/test_sign_cancellation.rs",
+            "code/rust/checks/checks_g09/tests/test_sign_cancellation_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_sign_cancellation_mutations.rs",
+              "commit": "8fbe640adf8700c8f50d9dd4b861d2b05301e7c7",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_sign_cancellation_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g08/tests/test_sign_cancellation.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/sign_cancellation.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/07_computation/der_12901_sign_reversing_involution.md"
+          ],
+          "research_map_refs": [
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12300",
+      "code": "POWER-CHART-KEPT-BY-TWO-SECTOR-MIXING-IS-EQUAL-WEIGHT-SQUARE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "A two-sector power chart keeps weight under the exchange (a, b) to (a + b, a - b) exactly when its weights are equal and its exponent is 2",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PowerChartSelector",
+          "source_file": "lean4/WitnessedDifference/PowerChartSelector.lean",
+          "receipt_file": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_power_chart_selector_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 27,
+          "theorems": [
+            "mix_twice",
+            "mix_not_onto",
+            "absPow_zero_left",
+            "absPow_one",
+            "absPow_neg_one",
+            "absPow_two",
+            "absPow_sq",
+            "absPow_exp_zero",
+            "square_identity",
+            "equal_squares_keep",
+            "keeping_forces_scale_two",
+            "two_pow_eq_four",
+            "keeping_forces_exponent_two",
+            "selector",
+            "l1_does_not_keep",
+            "unequal_squares_do_not_keep",
+            "zero_exponent_keeps",
+            "zero_weights_keep",
+            "swap_keeps",
+            "swap_selects_no_exponent",
+            "no_unit_scale",
+            "keeps_iff_parallelogram",
+            "squareComparison_N",
+            "square_capacity_conservation",
+            "square_reciprocity",
+            "c4_parseval",
+            "c4_l1_not_scaled"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_power_chart_selector.rs",
+            "code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs",
+              "commit": "7df1348e3981e3fa841111e6bbdd5898925946c2",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_power_chart_selector_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_power_chart_selector.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/power_chart_selector.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10300",
+      "code": "READOUT-KEEPS-WEIGHT-UNDER-MIXING-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Why a readout should keep weight, up to one scale, under the two-sector mixing map for every state",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10300). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "mixing_weight_keeping_terms"
+        ],
+        "defines_terms": [
+          "mixing_weight_keeping_terms"
+        ],
         "open_bridge_dependencies": []
       }
     }

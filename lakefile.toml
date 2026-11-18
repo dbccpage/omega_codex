@@ -567,6 +567,8 @@ roots = [
   "WitnessedDifference.RepairPieces",
   # Gauges additive on disjoint supports are weighted L1 (DER-11040); core only.
   "WitnessedDifference.DisjointAdditiveGauge",
+  # Power chart kept by two-sector mixing: the conditional selector (DER-12300); core only.
+  "WitnessedDifference.PowerChartSelector",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",
@@ -784,7 +786,11 @@ roots = [
   "Computation.SeparatedWordsStateBound",
   "Computation.SortingNetworkObstructions",
   # Peel one form (DER-11000): null subspaces of a symmetric trilinear Bool form; core only.
-  "Computation.PeelOneForm"
+  "Computation.PeelOneForm",
+  # Milestone 9 slice 1 (DER-12900): checking against blind search, counted costs; core only.
+  "Computation.CheckSearchCost",
+  # Milestone 9 slice 2 (DER-12901): sign cancellation by a sign-reversing involution; core only.
+  "Computation.SignCancellation"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
