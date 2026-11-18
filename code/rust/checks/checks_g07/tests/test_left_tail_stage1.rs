@@ -426,4 +426,42 @@ fn explicit_refusal_paths_overflow_domain_and_arity() {
         big = FormerAst::Prod(Box::new(big.clone()), Box::new(big));
     }
     assert_eq!(eval_former_card(&big), Err(Refused::Overflow { op: "eval_former_card Prod" }));
+
+    // Non-square / ragged apart tables and malformed Z2Set / relation shapes are refused
+    let ragged = vec![vec![false, false], vec![false]];
+    let wide = vec![vec![false, true, true], vec![true, false, true]];
+    assert_eq!(
+        is_cotransitive(&ragged),
+        Err(Refused::InvalidModel { reason: "apart table must be square in is_cotransitive" })
+    );
+    assert_eq!(
+        is_tight(&wide),
+        Err(Refused::InvalidModel { reason: "apart table must be square in is_tight" })
+    );
+    assert_eq!(
+        count_same_fibres(&ragged),
+        Err(Refused::InvalidModel { reason: "apart table must be square in count_same_fibres" })
+    );
+    assert_eq!(
+        is_w0_prop(&wide, &[1, 0]),
+        Err(Refused::InvalidModel { reason: "apart table must be square in is_w0_prop" })
+    );
+    assert_eq!(
+        w0_type_bool_readout(&wide, 0, 1),
+        Err(Refused::InvalidModel { reason: "apart table must be square in w0_type_bool_readout" })
+    );
+
+    let ok_dom = Z2Set { size: 1, act: vec![0] };
+    let bad_cod = Z2Set { size: 2, act: vec![1, 1] };
+    let ok_cod = Z2Set { size: 2, act: vec![1, 0] };
+    assert_eq!(
+        count_equivariant_selectors(&ok_dom, &bad_cod, &[vec![false, false]]),
+        Err(Refused::InvalidModel { reason: "invalid codomain Z2Set in count_equivariant_selectors" })
+    );
+    assert_eq!(
+        count_equivariant_selectors(&ok_dom, &ok_cod, &[vec![false, false, true]]),
+        Err(Refused::InvalidModel {
+            reason: "relation column count mismatch in count_equivariant_selectors"
+        })
+    );
 }

@@ -1,36 +1,40 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_tag_colouring_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs",
   "nodes": [
     "DER-192"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_tag_colouring_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_tag_colouring_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-12T00:05:59+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T04:57:45+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/computation_tag_colouring_verification.json": "f748f337366c6b65b0a011832f5c6021b34f919ba7147382612a5d96c21b8f05",
+    "code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs": "dfae69c9d91fa88ecfe1f041c4a5e6a9cd8033f333fd096a058b1c7a3e1368d0",
+    "dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json": "9761aa070c2cb9277e54ff42d33acee1939eb3822d7fc73f3b3005b864a8c47a",
     "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
-    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
-    "tests/test_tag_colouring_mutations.py": "31d6129c75024923fb6ff9740ef016b464151d7409b590446e5e2c17c822e007"
+    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

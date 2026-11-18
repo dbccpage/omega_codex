@@ -16,17 +16,28 @@ type Word = Vec<u64>;
 type Rules = Vec<(Word, Word)>;
 type Move = (u64, u64);
 
+fn add_u64(a: u64, b: u64) -> u64 {
+    a.checked_add(b).expect("test_check_search_cost: u64 overflow")
+}
+
+fn mul_u64(a: u64, b: u64) -> u64 {
+    a.checked_mul(b).expect("test_check_search_cost: u64 overflow")
+}
+
 fn apply_counted(rules: &Rules, w: &[u64], (i, k): Move) -> (Option<Word>, u64) {
-    let Some((l, r)) = rules.get(i as usize) else { return (None, rules.len() as u64 + 1) };
-    let mut cost = i + 1;
-    let k = (k as usize).min(w.len());
-    cost += k as u64;
+    let Some((l, r)) = usize::try_from(i).ok().and_then(|idx| rules.get(idx)) else {
+        let r_len = u64::try_from(rules.len()).expect("rules.len() fits u64");
+        return (None, add_u64(r_len, 1));
+    };
+    let mut cost = add_u64(i, 1);
+    let k = usize::try_from(k).map(|v| v.min(w.len())).unwrap_or(w.len());
+    cost = add_u64(cost, u64::try_from(k).expect("k fits u64"));
     let rest = &w[k..];
     for (j, a) in l.iter().enumerate() {
         match rest.get(j) {
             None => return (None, cost),
             Some(b) => {
-                cost += 1;
+                cost = add_u64(cost, 1);
                 if a != b {
                     return (None, cost);
                 }
@@ -36,31 +47,36 @@ fn apply_counted(rules: &Rules, w: &[u64], (i, k): Move) -> (Option<Word>, u64) 
     let mut out = w[..k].to_vec();
     out.extend_from_slice(r);
     out.extend_from_slice(&rest[l.len()..]);
-    cost += out.len() as u64;
+    cost = add_u64(cost, u64::try_from(out.len()).expect("out.len() fits u64"));
     (Some(out), cost)
 }
 
 fn check_counted(rules: &Rules, s: &[u64], t: &[u64], cert: &[Move]) -> (bool, u64) {
     let mut w = s.to_vec();
-    let mut cost = 0;
+    let mut cost = 0u64;
     for &m in cert {
         let (next, c) = apply_counted(rules, &w, m);
-        cost += c;
+        cost = add_u64(cost, c);
         match next {
             Some(x) => w = x,
             None => return (false, cost),
         }
     }
-    let common = w.iter().zip(t).take_while(|(a, b)| a == b).count() as u64;
+    let common = u64::try_from(w.iter().zip(t).take_while(|(a, b)| a == b).count()).expect("common fits u64");
     if w == t {
-        (true, cost + w.len() as u64 + 1)
+        let w_len = u64::try_from(w.len()).expect("w.len() fits u64");
+        (true, add_u64(add_u64(cost, w_len), 1))
     } else {
-        (false, cost + common + 1)
+        (false, add_u64(add_u64(cost, common), 1))
     }
 }
 
 fn budget(r: u64, l: u64, s: u64, t: u64, n: u64) -> u64 {
-    n * (r + 1 + 2 * (s + n * l) + 2 * l) + t + 1
+    let nl = mul_u64(n, l);
+    let two_s_nl = mul_u64(2, add_u64(s, nl));
+    let two_l = mul_u64(2, l);
+    let inner = add_u64(add_u64(add_u64(r, 1), two_s_nl), two_l);
+    add_u64(add_u64(mul_u64(n, inner), t), 1)
 }
 
 /// Every certificate of length n over `ms`, earlier moves varying slowest (Lean `certs`).

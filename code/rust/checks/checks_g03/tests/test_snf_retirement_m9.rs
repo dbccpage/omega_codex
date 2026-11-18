@@ -108,10 +108,17 @@ const DISCHARGED: [(&str, &str, &str); 6] = [
 /// against least L1) and DER-11021 (observer census) one each; DER-705 (fixture citation,
 /// #281) the next twenty, naming itself at the end of the statement; DER-706 through DER-709
 /// discharge OWE-3976 through OWE-3980, OWE-3977 by citation of the fixture lemmas.
-const LATER_DISCHARGED: [(&str, &str, &str); 35] = [
+const LATER_DISCHARGED: [(&str, &str, &str); 42] = [
     ("OWE-6393", "DER-12601", "DER-12601"),
     ("OWE-3010", "DER-704", "DER-704"),
     ("OWE-3011", "DER-704", "DER-704"),
+    ("OWE-3012", "DER-11514", "DER-11514"),
+    ("OWE-3013", "DER-11514", "DER-11514"),
+    ("OWE-3014", "DER-11514", "DER-11514"),
+    ("OWE-3015", "DER-11514", "DER-11514"),
+    ("OWE-3016", "DER-11514", "DER-11514"),
+    ("OWE-3017", "DER-11514", "DER-11514"),
+    ("OWE-3018", "DER-11514", "DER-11514"),
     ("OWE-3200", "DER-704", "DER-704"),
     ("OWE-3464", "DER-11020", "DER-11020"),
     ("OWE-3634", "DER-11021", "DER-11021"),
@@ -146,9 +153,20 @@ const LATER_DISCHARGED: [(&str, &str, &str); 35] = [
     ("OWE-4944", "DER-11508", "DER-11508"),
 ];
 
-/// Frozen nodes whose statement a later merge from main restated; their title, bucket, code
-/// and status stay frozen.
-const RESTATED: [&str; 5] = ["DER-9302", "DER-9324", "DER-9326", "OWE-5020", "OWE-5022"];
+/// Frozen nodes whose statement a later merge from main restated (including the 75 archive-path
+/// renumbering restatements from #310); their title, bucket, code and status stay frozen.
+const RESTATED: [&str; 80] = [
+    "DER-9302", "DER-9324", "DER-9326", "OWE-3416", "OWE-3447", "OWE-3448", "OWE-3449", "OWE-3450",
+    "OWE-3631", "OWE-3632", "OWE-3635", "OWE-3636", "OWE-3637", "OWE-3638", "OWE-3639", "OWE-3640",
+    "OWE-4574", "OWE-4575", "OWE-4576", "OWE-4577", "OWE-4578", "OWE-4579", "OWE-4580", "OWE-4581",
+    "OWE-4582", "OWE-4583", "OWE-4584", "OWE-4585", "OWE-4591", "OWE-4592", "OWE-4593", "OWE-4594",
+    "OWE-4630", "OWE-4631", "OWE-4632", "OWE-4639", "OWE-4640", "OWE-4641", "OWE-4642", "OWE-4643",
+    "OWE-4644", "OWE-4645", "OWE-4646", "OWE-4647", "OWE-4648", "OWE-4649", "OWE-4650", "OWE-4651",
+    "OWE-4652", "OWE-4653", "OWE-4654", "OWE-4655", "OWE-4656", "OWE-4657", "OWE-4658", "OWE-4659",
+    "OWE-4660", "OWE-4661", "OWE-4662", "OWE-4663", "OWE-4664", "OWE-4665", "OWE-4666", "OWE-4667",
+    "OWE-4668", "OWE-4669", "OWE-4670", "OWE-4671", "OWE-4672", "OWE-5020", "OWE-5022", "OWE-6012",
+    "OWE-6013", "OWE-6014", "OWE-6015", "OWE-6016", "OWE-6017", "OWE-6018", "OWE-6019", "OWE-6024",
+];
 
 /// Every link with an end in DER-10000 through DER-10012, besides the OWE-01 admissions.
 const LINKS: [(&str, &str, &str); 13] = [

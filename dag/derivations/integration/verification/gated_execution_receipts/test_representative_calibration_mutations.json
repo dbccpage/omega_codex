@@ -1,35 +1,39 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_representative_calibration_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs",
   "nodes": [
     "DER-119"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_representative_calibration_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g10/Cargo.toml",
+    "--test",
+    "test_representative_calibration_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:59:50+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T05:08:27+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_representative_calibration_verification.json": "93842bf85209b29fa68bec17ea371c00f13c844a01e28a75e5ccdf58fc4b6f5a",
-    "lean4/WitnessedDifference/RepresentativeCalibration.lean": "5c9a6e8dfaf28ce7c039e34ecca993f054da47245f95e6cc97e964f7d814204d",
-    "tests/test_representative_calibration_mutations.py": "6b522f4832ca32896565cadc527ee74dbba983fac81a777072efbe8dcfcb6485"
+    "code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs": "512bba6c07bf178884ead0cacba7c12c5912b57dec9b6994c53bf2e2f42df93b",
+    "dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json": "e2cf07293f1f0d44cfb58fcd16815edd81703e59e137aa375f232d69e6ddd343",
+    "lean4/WitnessedDifference/RepresentativeCalibration.lean": "5c9a6e8dfaf28ce7c039e34ecca993f054da47245f95e6cc97e964f7d814204d"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

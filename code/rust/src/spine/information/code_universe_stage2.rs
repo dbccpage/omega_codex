@@ -1347,6 +1347,12 @@ pub fn trace_visited_cores(
     start: usize,
 ) -> Result<Vec<usize>, Refused> {
     validate_step_system(sys)?;
+    if host.mu.len() != sys.num_states || host.core.len() != sys.num_states {
+        return Err(Refused::InvalidModel { reason: "MonotoneHost vector length mismatch" });
+    }
+    if start >= sys.num_states {
+        return Err(Refused::InvalidModel { reason: "trace_visited_cores start out of bounds" });
+    }
     let cap = ck_add(events.len(), 1, "trace_visited_cores cap")?;
     let mut cores = Vec::with_capacity(cap);
     let mut cur = start;
@@ -1429,6 +1435,18 @@ pub fn translate_history(
     hist: &[usize],
 ) -> Result<Vec<usize>, Refused> {
     validate_step_system(src)?;
+    if sim.enc.len() != src.num_states || sim.tr.len() != src.num_states {
+        return Err(Refused::InvalidModel { reason: "FiniteSim source state length mismatch" });
+    }
+    for s in 0..src.num_states {
+        let tr_row = slice_ref(&sim.tr, s, "translate_history validate tr_row")?;
+        if tr_row.len() != src.num_events {
+            return Err(Refused::InvalidModel { reason: "FiniteSim tr event length mismatch" });
+        }
+    }
+    if start >= src.num_states {
+        return Err(Refused::InvalidModel { reason: "translate_history start out of bounds" });
+    }
     let mut cur = start;
     let mut out = Vec::new();
     for &e in hist {

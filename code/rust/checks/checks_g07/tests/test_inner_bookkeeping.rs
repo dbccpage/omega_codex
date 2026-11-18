@@ -194,3 +194,90 @@ fn one_probe_countermodel_mod3_and_g2_anisotropy() {
     assert_eq!(r_aniso(((1, 0), ZERO_GI)), Ratio::from_integer(1));
     assert_eq!(r_aniso(((0, 1), ZERO_GI)), two);
 }
+
+#[test]
+fn i_in_even_is_exact_at_i64_extremes() {
+    assert_eq!(i_in_even((i64::MAX, i64::MAX)), Some((i64::MAX, 0)));
+    assert_eq!(i_in_even((i64::MIN, i64::MIN)), Some((i64::MIN, 0)));
+    assert_eq!(
+        i_in_even((i64::MAX, i64::MIN + 1)),
+        Some((0, i64::MAX))
+    );
+    assert_eq!(
+        i_in_even((i64::MIN, i64::MAX - 1)),
+        Some((-1, i64::MIN + 1))
+    );
+    assert_eq!(i_in_even((i64::MAX, 0)), None);
+    assert_eq!(i_in_even((i64::MIN, -1)), None);
+}
+
+fn assert_panics_with<F: FnOnce() + std::panic::UnwindSafe>(f: F, needle: &str) {
+    let err = std::panic::catch_unwind(f).expect_err("expected panic");
+    let msg = if let Some(s) = err.downcast_ref::<&str>() {
+        (*s).to_string()
+    } else if let Some(s) = err.downcast_ref::<String>() {
+        s.clone()
+    } else {
+        String::new()
+    };
+    assert!(
+        msg.contains(needle),
+        "expected panic containing {needle:?}, got {msg:?}"
+    );
+}
+
+#[test]
+fn i128_and_i64_extremes_do_not_wrap_in_bookkeeping_forms_and_predicates() {
+    let msg = "inner_bookkeeping: exact value out of the i64/i128 range";
+
+    // q_star and q_mod3 stop at i64::MIN instead of wrapping 3 * 2^126 or 2 * 2^126 to negative:
+    assert_panics_with(|| { let _ = q_star((i64::MIN, 0)); }, msg);
+    assert_panics_with(|| { let _ = q_mod3((i64::MIN, 0)); }, msg);
+    assert_panics_with(|| { let _ = q_mod3((i64::MIN, i64::MIN)); }, msg);
+    // Divisible-by-3 boundary coordinate -(3 * 3_074_457_345_618_258_602) has norm < 2^127:
+    let div3 = -9_223_372_036_854_775_806i64;
+    assert_eq!(div3.rem_euclid(3), 0);
+    assert!(q_mod3((div3, 0)) > Q::zero());
+
+    // Cancelling quadratic form (m - n)^2 at (i64::MIN, i64::MIN) equals 0 without intermediate i128 overflow:
+    let one = Ratio::from_integer(1);
+    assert_eq!(q_form(one, -one, one, (i64::MIN, i64::MIN)), Q::zero());
+    // Fast-path boundary consistency at 1_000_000 and 1_000_001:
+    for c in [1_000_000i64, 1_000_001] {
+        let expected = Ratio::from_integer(4 * (c as i128) * (c as i128));
+        assert_eq!(q_form(one, one, one, (c, c)), expected);
+    }
+
+    // is_psd_triple and is_strictly_pd are exact at 2^64 and i128::MAX without wrapping mod 2^128:
+    let two64 = Ratio::from_integer(1i128 << 64);
+    assert!(!is_psd_triple(
+        Ratio::from_integer((1i128 << 64) + 1),
+        two64,
+        Ratio::from_integer((1i128 << 64) - 2),
+    ));
+    assert!(is_psd_triple(
+        Ratio::from_integer(i128::MAX),
+        Ratio::from_integer(i128::MAX),
+        Ratio::from_integer(i128::MAX),
+    ));
+    assert!(is_strictly_pd(
+        Ratio::from_integer(i128::MAX),
+        Ratio::from_integer(i128::MAX - 1),
+        Ratio::from_integer(i128::MAX),
+    ));
+
+    // phi_m / phi_m_prime preserve in-range averages at i128::MAX and stop on genuine overflow:
+    let max_q = Ratio::from_integer(i128::MAX);
+    assert_eq!(phi_m(max_q, Q::zero(), max_q), (max_q, Q::zero(), max_q));
+    assert_eq!(phi_m_prime(max_q, Q::zero(), max_q), (max_q, Q::zero(), max_q));
+    assert_panics_with(|| { let _ = phi_m(max_q, max_q, max_q); }, msg);
+
+    // one_probe_countermodel rejects i128::MIN + i128::MIN !== 0 (which wrapped to 0 mod 2^128):
+    let min_q = Ratio::from_integer(i128::MIN);
+    assert!(std::panic::catch_unwind(|| one_probe_countermodel(min_q, Q::zero(), min_q)).is_err());
+    // In-range large probe produces a strictly PD anisotropic triple when denominator fits:
+    let big_probe = Ratio::from_integer(1i128 << 120);
+    let (a, b, c) = one_probe_countermodel(big_probe, big_probe, -big_probe);
+    assert!(is_strictly_pd(a, b, c));
+    assert!(!is_isotropic(a, b, c));
+}
