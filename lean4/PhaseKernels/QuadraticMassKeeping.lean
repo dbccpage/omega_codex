@@ -316,7 +316,7 @@ end MassKeeping
 
 -- Fixture: the terms are met at p = 3 by S = Z/7, z = 2 (a finite field, so not the
 -- conjugate-pairing model). Adapted from the adversary's attack/F.lean.
-namespace Fixture
+namespace MassKeepingFixture
 open MassKeeping
 def Z7 := Fin 7
 def S7 : Scalars (Fin 7) where
@@ -368,12 +368,12 @@ example : sumTo S7 (fun x : Nat => zp S7 3 (2 : Fin 7) (cost 1 0 0 ((x : Int) - 
   row_orth S7 nzd ord3 euclid3 not2 1 0 0 (by decide) 0 1 (by decide)
 -- and the direct value agrees
 example : sumTo S7 (fun x : Nat => zp S7 3 (2 : Fin 7) (cost 1 0 0 ((x : Int) - 0) - cost 1 0 0 ((x : Int) - 1))) 3 = 0 := by decide
-end Fixture
+end MassKeepingFixture
 
 #print axioms MassKeeping.row_orth
 #print axioms MassKeeping.row_diag
 #print axioms MassKeeping.plane_wave
 #print axioms MassKeeping.shift_invariant
-#print axioms Fixture.euclid3
-#print axioms Fixture.nzd
-#print axioms Fixture.ord3
+#print axioms MassKeepingFixture.euclid3
+#print axioms MassKeepingFixture.nzd
+#print axioms MassKeepingFixture.ord3

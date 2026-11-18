@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3439 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3449 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3439 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3449 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3439 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3449 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3439 | 100.0% |
-| Unconditionally Perfected Nodes | 620 | 18.0% |
+| Total Derivation DAG Nodes Audited | 3449 | 100.0% |
+| Unconditionally Perfected Nodes | 627 | 18.2% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 12 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2807 | 81.6% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2810 | 81.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 88 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 95 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 281 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -4737,7 +4737,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (19 Nodes)
+### Layer: 5_INTERNAL_METATHEORY (17 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -5513,26 +5513,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_observer_census.rs', 'code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs']`
-
-**Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
-
-**Independent adversarial review pending.**
-
-#### `DER-13000` — ENGINE-CLAIM-TERMS: A claim is a node with terms and a receipt: engine claims are checked by the DAG validator, and the terms check is local
-
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_claim_terms.rs', 'code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs']`
-
-**Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
-
-**Independent adversarial review pending.**
-
-#### `DER-13001` — OBSERVATION-IDENTITY: Count the same observation once: reports bound to subject, predicate, evidence span and lineage, counted by distinct origin
-
-- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_observation_identity.rs', 'code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -10036,7 +10016,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 6_OWED_BRIDGES (2585 Nodes)
+### Layer: 6_OWED_BRIDGES (2588 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -32341,8 +32321,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -32407,8 +32386,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -33551,8 +33529,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -35036,8 +35013,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -41052,6 +41028,61 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `OWE-9500` — PHASE-KERNELS-PLANAR-CONVERSE: Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500)
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-9501` — PHASE-KERNELS-ROOT-ORDER-EVERY-M: Root order forced for every modulus M, not only within the tested bounds
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-9502` — PHASE-KERNELS-PLACE-COST-BEYOND-P5: Place-dependent kernels that keep mass and self-compose, beyond p = 5, with the equivalence fixed
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-9503` — PHASE-KERNELS-DESTINATION-COEFFICIENT: A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-9504` — PHASE-KERNELS-CAYLEY-INVERSE: For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 #### `OWE-10700` — BOX-ANGLE-TERMS: Box-angle term: each box cell contributes one quarter turn at each of its edges, whatever its side lengths
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
@@ -41141,28 +41172,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Independent adversarial review pending.**
 
 #### `OWE-10601` — DECLARED-SCALAR-WALK-TERMS: Terms of the scalar walk: one Gaussian-rational amplitude per site of Z/p, a translation-invariant nearest-neighbour update, the norm re^2 + im^2 and graph distance |j| are declared
-
-- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
-
-**Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
-
-**Independent adversarial review pending.**
-
-#### `OWE-11000` — ENGINE-CLAIM-TERMS-PORT: The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it reports
-
-- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
-
-**Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
-
-**Independent adversarial review pending.**
-
-#### `OWE-11001` — OBSERVATION-IDENTITY-STATISTICAL: When distinct origins are statistically independent: a declared joint error model and its test
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -41665,7 +41674,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (87 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (96 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -45299,6 +45308,96 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11500` — PHASE-KERNELS-QUADRATIC-MASS-KEEPING: The quadratic step cost keeps mass at every odd prime, and plane waves are its eigenvectors
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_quadratic_mass_keeping.rs', 'code/rust/checks/checks_g09/tests/test_quadratic_mass_keeping_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11501` — PHASE-KERNELS-GAUSS-NORM: Gauss-sum norm: a quadratic Gauss sum times its partner sum is p at every odd prime
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_gauss_norm.rs', 'code/rust/checks/checks_g09/tests/test_gauss_norm_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11502` — PHASE-KERNELS-QUADRATIC-CYCLE: The quadratic step returns after exactly p steps, up to the Gauss scalar
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 22 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_quadratic_cycle.rs', 'code/rust/checks/checks_g09/tests/test_quadratic_cycle_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11503` — PHASE-KERNELS-ROOT-ORDER: Which root order mass keeping forces on few sites, within bounded censuses
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_root_order_forced.rs', 'code/rust/checks/checks_g09/tests/test_root_order_forced_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11504` — PHASE-KERNELS-TURN-UNITS: The least number of phase units per turn is forced on Z/N; the coefficient phase is not
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_hbar_turn_quantum.rs', 'code/rust/checks/checks_g09/tests/test_hbar_turn_quantum_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11505` — PHASE-KERNELS-PLACE-COST-P5: Place-dependent costs at p = 5: kernels that keep mass outside the fixed-coordinate quadratic family
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_place_cost_p5.rs', 'code/rust/checks/checks_g09/tests/test_place_cost_p5_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11506` — PHASE-KERNELS-SITE-COST: Site-dependent step costs on Z/p: a site potential is free, the quadratic coefficient must be uniform, the drift may vary only by a permutation
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_site_cost.rs', 'code/rust/checks/checks_g09/tests/test_site_cost_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11507` — PHASE-KERNELS-CAYLEY-STEP: Euler step against Cayley step: the Euler defect is h h, the Cayley step is unitary and keeps h, and the S-matrix satisfies T - T* = 2i T* T
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 41 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cayley_step.rs', 'code/rust/checks/checks_g09/tests/test_cayley_step_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11508` — PHASE-KERNELS-TRANSFER-SUMS: Signed closed-path sums are bounded by absolute ones, |Tr T^m| <= Tr |T|^m, and the Euler transfer on the triangle has negative paths
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_transfer_sums.rs', 'code/rust/checks/checks_g09/tests/test_transfer_sums_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
@@ -61487,6 +61586,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-707` | `LABEL-EXCHANGE-SAT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-708` | `LINK-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-709` | `TAGGED-CARRIER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11500` | `PHASE-KERNELS-QUADRATIC-MASS-KEEPING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 31 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11501` | `PHASE-KERNELS-GAUSS-NORM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11502` | `PHASE-KERNELS-QUADRATIC-CYCLE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11503` | `PHASE-KERNELS-ROOT-ORDER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11504` | `PHASE-KERNELS-TURN-UNITS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11505` | `PHASE-KERNELS-PLACE-COST-P5` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-9500` | `PHASE-KERNELS-PLANAR-CONVERSE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-9501` | `PHASE-KERNELS-ROOT-ORDER-EVERY-M` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-9502` | `PHASE-KERNELS-PLACE-COST-BEYOND-P5` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11506` | `PHASE-KERNELS-SITE-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-9503` | `PHASE-KERNELS-DESTINATION-COEFFICIENT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11507` | `PHASE-KERNELS-CAYLEY-STEP` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 41 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11508` | `PHASE-KERNELS-TRANSFER-SUMS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-9504` | `PHASE-KERNELS-CAYLEY-INVERSE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12200` | `MAPS-TEST-ZMOD-READOUT-DESCENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10200` | `MAPS-TEST-OTHER-NUMBER-FAMILIES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10201` | `MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -61509,10 +61622,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-12601` | `CONE-DILATION-SCALE-NOT-KEPT` | `6_WDP_CANONICAL_CHAPTER` | `CONDITIONALLY_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12602` | `SCALAR-WALK-NO-MIXING` | `6_WDP_CANONICAL_CHAPTER` | `CONDITIONALLY_PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10601` | `DECLARED-SCALAR-WALK-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-13000` | `ENGINE-CLAIM-TERMS` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-11000` | `ENGINE-CLAIM-TERMS-PORT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-13001` | `OBSERVATION-IDENTITY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-11001` | `OBSERVATION-IDENTITY-STATISTICAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

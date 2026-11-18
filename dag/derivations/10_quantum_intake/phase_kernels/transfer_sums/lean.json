@@ -1,0 +1,45 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/TransferSums.lean",
+  "source_sha256": "0b6a04f922e1e79472e615ee3d850d65b769bf07785e1a1aab68a68ca0685808",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "natAbs_sum_le": [
+      "propext"
+    ],
+    "nsum_mono": [],
+    "entry_bound": [
+      "propext"
+    ],
+    "trace_bound": [
+      "propext"
+    ],
+    "sumTo_congr": [],
+    "cast_nsum": [],
+    "nonneg_equal": [
+      "propext"
+    ],
+    "nonneg_trace": [
+      "propext"
+    ],
+    "eigen_minus": [],
+    "eigen_five": [
+      "propext"
+    ],
+    "length_three": [],
+    "length_three_spectral": [],
+    "length_two": [],
+    "census": [],
+    "census_sum": [],
+    "strict": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

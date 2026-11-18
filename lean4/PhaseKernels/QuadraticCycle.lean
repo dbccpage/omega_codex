@@ -27,6 +27,8 @@ Part C: kernel computation in Z[C_p x C_p] (the circulant row of K^t), modulo th
         0 < t < p, at p = 3 (a = 1, 2), p = 5 (a = 1..4), p = 7 (a = 1, 3, 6).
 -/
 
+namespace QuadraticCycle
+
 /-! ## Part A: the period is p -/
 
 def IsPrime (p : Nat) : Prop := 2 ≤ p ∧ ∀ m, m ∣ p → m = 1 ∨ m = p
@@ -236,3 +238,5 @@ theorem p2_a1_never : patternN 2 1 8 = List.replicate 8 false := by decide
 #print axioms p3_a3_never
 #print axioms p5_a5_never
 #print axioms p2_a1_never
+
+end QuadraticCycle
