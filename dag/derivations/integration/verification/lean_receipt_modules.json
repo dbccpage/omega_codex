@@ -4566,6 +4566,42 @@
       "receipt": "dag/derivations/11_registered_modules/rational_lorentz_boost/lean.json"
     },
     {
+      "module": "WitnessedDifference.RationalBoostGroup",
+      "namespace": "WitnessedDifference.RationalBoostGroup.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.RationalLorentzBoost"
+      ],
+      "receipt": "dag/derivations/09_information/rational_boost_group/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ConeDilation",
+      "namespace": "WitnessedDifference.ConeDilation.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.RationalBoostGroup"
+      ],
+      "receipt": "dag/derivations/09_information/cone_dilation/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ScalarWalkNoMixing",
+      "namespace": "WitnessedDifference.ScalarWalkNoMixing.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/09_information/scalar_walk_no_mixing/lean.json"
+    },
+    {
       "module": "NumberTheory.FermatPrimes",
       "namespace": "NumberTheory.FermatPrimes.",
       "allowed_axioms": [
@@ -6217,6 +6253,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json"
+    },
+    {
+      "module": "BlackHoles.HappyMincut",
+      "namespace": "BlackHoles.HappyMincut.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json"
     }
   ]
 }

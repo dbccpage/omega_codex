@@ -2,7 +2,7 @@
 # Exact character orthogonality
 
 Core-only Lean 4.33, no Mathlib, no `Classical.choice`. A port of the three lemmas of
-`atlas/finite_to_continuum/lean4/CharacterOrthogonality.lean` (which uses Mathlib and
+`atlas/030_finite_to_continuum/lean4/CharacterOrthogonality.lean` (which uses Mathlib and
 `Classical.propDecidable`). The field there is replaced by `Scalars`, a structure whose
 fields are the commutative ring laws, with no zero divisors kept as the separate premise
 `NoZeroDivisors`; nothing here is an axiom. A character of Z/N is a map `χ : Nat -> R`

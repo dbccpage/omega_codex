@@ -27,7 +27,7 @@ Prior maps under `dag/derivations/integration/legacy_2026-11-09/` are not carrie
 | Deletion blocker no | 36 |
 | DAG ids attached | none |
 
-The 26 do-not-import rows are newline-normalized identical to `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/meta/`. The 12 partial rows are the same archive tree with substitutions, not a second pin. Raw SHA-256 differs on every file because the clone is CRLF and the atlas copy is LF.
+The 26 do-not-import rows are newline-normalized identical to `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/meta/`. The 12 partial rows are the same archive tree with substitutions, not a second pin. Raw SHA-256 differs on every file because the clone is CRLF and the atlas copy is LF.
 
 ## Atlas substitutions (partial rows)
 
@@ -62,13 +62,13 @@ What the pin records, and what was checked in the atlas copy: the local seed has
 
 ## Whether the immune-system correspondence is a deletion blocker
 
-No. The comparison would not be lost if the GitHub repository disappeared. The full note is already under `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/meta/immune_system/genesis_correspondence.md`, opened here. It is fenced, so it stays do-not-import as a theorem. It is not promoted to a DAG node. The companion audit files in `immune_system/` are newline-normalized identical in that same archive, including the 66 / 1,028 / 516 / 4,959 probe counts.
+No. The comparison would not be lost if the GitHub repository disappeared. The full note is already under `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/meta/immune_system/genesis_correspondence.md`, opened here. It is fenced, so it stays do-not-import as a theorem. It is not promoted to a DAG node. The companion audit files in `immune_system/` are newline-normalized identical in that same archive, including the 66 / 1,028 / 516 / 4,959 probe counts.
 
 The one unpreserved token is the name of the Genesis contract file on line 5. That is not the 4-versus-13 comparison.
 
 ## Table
 
-Omega archive root below is `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/`. "Read" means `read_file` on that Omega path. "Norm-compared" means full-text equality after newline normalization, without a separate `read_file` of that copy. DAG ids are none on every row.
+Omega archive root below is `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/`. "Read" means `read_file` on that Omega path. "Norm-compared" means full-text equality after newline normalization, without a separate `read_file` of that copy. DAG ids are none on every row.
 
 | Source path | Role | Status | Omega path opened | DAG ids | Destination | Deletion blocker |
 |---|---|---|---|---|---|---|

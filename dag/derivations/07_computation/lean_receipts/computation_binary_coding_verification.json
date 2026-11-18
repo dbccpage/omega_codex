@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Computation/BinaryCoding.lean",
-  "source_sha256": "ab1bf8e6870f33f3b2bddbbac47bcbc85fa98f71bf7631c947c6444a02bac34e",
+  "source_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
   "direct_imports": {
     "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd"
   },

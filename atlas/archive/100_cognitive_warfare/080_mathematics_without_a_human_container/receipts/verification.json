@@ -1,0 +1,88 @@
+{
+ "paper": "080_mathematics_without_a_human_container",
+ "generated": "2026-11-09",
+ "lean_toolchain": "leanprover/lean4:v4.35.0 (repository pin, CI) and v4.33.0 (local), core only, no Mathlib; replay command: python -B tools/replay_papers_007_008.py",
+ "lean_source": "lean/ObserverBridge.lean",
+ "lean_source_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+ "theorems_checked": 17,
+ "sorry_count": 0,
+ "axiom_dependencies": {
+  "ObserverBridge.kerLE_of_translates": [],
+  "ObserverBridge.translates_of_kerLE_classical": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ObserverBridge.listTranslate_spec": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.parity_half_mutual_loss": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.parity_half_joint_sharp": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.commonInvariant_const_on_join": [],
+  "ObserverBridge.joinQuot_common": [
+   "Quot.sound"
+  ],
+  "ObserverBridge.nontrivial_common_of_join_not_total": [
+   "propext"
+  ],
+  "ObserverBridge.no_nontrivial_common_of_join_total": [],
+  "ObserverBridge.bool_nonconstant_same_kernel": [],
+  "ObserverBridge.fin3_no_common_invariant": [
+   "propext"
+  ],
+  "ObserverBridge.aligned_channel_repairs": [],
+  "ObserverBridge.misaligned_channel_fails": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.kerLE_not_decidable_from_A_alone": [
+   "propext"
+  ],
+  "ObserverBridge.kerLE_not_decidable_misaligned": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.aligned_decides_pos": [
+   "propext"
+  ],
+  "ObserverBridge.aligned_decides_neg": [
+   "propext"
+  ]
+ },
+ "outside_allowed_axioms": {
+  "translates_of_kerLE_classical": [
+   "Classical.choice"
+  ]
+ },
+ "python_sources": {
+  "code/obs_factor.py": "2a71b6905b7db6de5fbd44ece9f77aac539f1afa8063973aa042da20a3f4234b",
+  "code/architectures.py": "2769ea3b3fd2121cf823f357a2fac136d0597b8daee280fca5aed4fe99325868"
+ },
+ "python_outputs": {
+  "receipts/obs_factor_output.json": "3d5ac6542e1f82f6a2394916a730b590d076038d9c5dfd998e9bfdc2b5fcab0e",
+  "receipts/architectures_output.json": "f7207b12c441e60c26458df2f84d937d35367d405e43b0a71cc7dd69f6ac478a"
+ },
+ "upstream_pins": {
+  "dbccpage/19L57G1": "217130a61a1c",
+  "dbccpage/omega_codex": "1c8e51aaebc9",
+  "dbccpage/theory_of_finite_quantum_mechanics": "7a7f43e361e1"
+ },
+ "upstream_replays": {
+  "19L57G1 lean4 lake build": "exit 0, 80 jobs, Lean 4.33.0",
+  "omega_codex lake build (default targets)": "exit 0, 19 jobs, Lean 4.33.0"
+ },
+ "unreadable_sources": [
+  "zenodo 10.5281/zenodo.20439167 files (proxy 403)",
+  "github dbccpage/carrier-relative-first-contact (no access)",
+  "DeVito chapter in Vakoch (ed.) CETI",
+  "Aaronson, Lee & Li 2026"
+ ],
+ "ci": "tools/verify.py runs tools/replay_papers_007_008.py: compiles the three paper modules with real imports, audits axioms, checks WTFATA.lean against sources/, regenerates and compares both census receipts"
+}

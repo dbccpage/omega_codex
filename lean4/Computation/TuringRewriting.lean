@@ -8,7 +8,7 @@ Source: TFQM clone at revision fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d, file
 `Rules`, `split_st`, `rep_exists`, `rep_unique`, `step_fwd`, `step_bwd`, `reaches_fwd`,
 `reach_bwd`, `Halts`, `halts_iff`, `runner`, `runner_step`, `runner_unbounded`, `card_sym`,
 `ruleList`, `mem_ruleList`, `reach_ruleList_iff`, `writeOne_halts`), and the atlas text
-`atlas/computation_complexity_pvnp/computation_proofs.md` section 1.6 and the runner part of
+`atlas/090_computation_complexity_pvnp/computation_proofs.md` section 1.6 and the runner part of
 section 1.5. Core-only restatement in Lean 4.33; the shared base `Computation.Rewriting`
 supplies `Step`, `Reach`, `inRules`, `Irreducible`.
 

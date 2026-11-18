@@ -473,7 +473,7 @@
           "repo": "omega_codex",
           "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
           "paths": [
-            "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_exactsym_coverage.py"
+            "atlas/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_exactsym_coverage.py"
           ],
           "qualname": "test_exactsym_float_firewall",
           "start": 103,
