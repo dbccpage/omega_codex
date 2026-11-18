@@ -1,0 +1,73 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WeightKeepingNotForced.lean",
+  "source_sha256": "7740995046c09c146fa9bef919cac6f37681207098e7afad6d6d6afb6078ddc1",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "encode_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decode_encode": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decode_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encode_decode": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bijection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mix_not_onto": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mix_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterate_first": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_finite_closed_set": [
+      "propext",
+      "Quot.sound"
+    ],
+    "r1_zero": [],
+    "r1_unit_left": [],
+    "r1_unit_right": [],
+    "natAbs_add_compatible": [
+      "propext"
+    ],
+    "r1_additive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "r1_table_10": [],
+    "r1_table_11": [],
+    "no_common_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bookkeeping_does_not_force_keeping": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

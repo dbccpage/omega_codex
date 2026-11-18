@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Mixing classification on Gaussian integers, weight keeping not forced, more sectors (Milestone 3)
+
+[DER-12301](atlas_claim_ledger.md#der-12301), [DER-12302](atlas_claim_ledger.md#der-12302) and [DER-12303](atlas_claim_ledger.md#der-12303), with [OWE-10301](atlas_claim_ledger.md#owe-10301), [OWE-10302](atlas_claim_ledger.md#owe-10302) and [OWE-10303](atlas_claim_ledger.md#owe-10303); updates [OWE-10300](atlas_claim_ledger.md#owe-10300) and the scope of [DER-12300](atlas_claim_ledger.md#der-12300). Derivations: [12301](../dag/derivations/12_l1_to_l2/der_12301_mixing_classification.md), [12302](../dag/derivations/12_l1_to_l2/der_12302_weight_keeping_not_forced.md), [12303](../dag/derivations/12_l1_to_l2/der_12303_sign_matrix_mixing.md).
+
+Registered three core-only Lean modules (MixingClassification 43 theorems, WeightKeepingNotForced 18, SignMatrixMixing 10; axioms within propext and Quot.sound) and the Rust replay `code/rust/src/spine/information/mixing_classification.rs`. Two-sector mixing on Gaussian integers keeps exactly the PSD quadratic forms at scale 2, so the square of the modulus needs quarter-turn invariance as a further term (OWE-10301); this narrows the reading of DER-12300 to integer sectors. Finite carriers, disjoint additivity, reversible recoding and normalisation do not force weight keeping (|a| + |b| needs scale 2 and 1 on C 1), so OWE-10300 is an independent term. H4 keeps every PSD form at scale 4, cyclic N = 3 and 4 keep only zero. Sources: external model runs (GPT-6 Astra Pro, GPT-6.2 Astra), rewritten and checked here.
+
 ## Which power chart keeps weight under two-sector mixing (Milestone 3.6)
 
 [DER-12300](atlas_claim_ledger.md#der-12300), with [OWE-10300](atlas_claim_ledger.md#owe-10300); bears on [IMG-03](atlas_claim_ledger.md#img-03). [Derivation](../dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md).

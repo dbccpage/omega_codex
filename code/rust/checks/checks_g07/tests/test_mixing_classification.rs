@@ -1,0 +1,201 @@
+//! Checks for DER-12301 (`WitnessedDifference.MixingClassification`) and DER-12302
+//! (`WitnessedDifference.WeightKeepingNotForced`), Rust module
+//! `omega_codex_kernels::spine::information::mixing_classification`.
+//!
+//! What is compared with what (exact integers, no floats):
+//! - the six forms of the source table keep weight at scale 2 on every pair of Gaussian
+//!   integers with parts in `-3..=3`: 6 * 49^2 = 14,406 checks, all pass (Lean
+//!   `quadratic_keeps`); the rational form is replayed as its multiple by 6;
+//! - for every integer triple in `-3..=3` cubed, nonnegativity on the box `-6..=6` agrees with
+//!   `A >= 0, C >= 0, D^2 <= 4AC` (Lean `nonneg_iff_psd`), and quarter-turn invariance agrees
+//!   with `A = C, D = 0` (Lean `quarter_turn_iff`);
+//! - `m^2 + 2 n^2` keeps weight and is not a multiple of `|z|^2` (Lean `anisotropic_keeps`,
+//!   `anisotropic_not_norm`);
+//! - the seventeen tests accept the local data `(1, 0, 2, 0)`, its zero extension fails at
+//!   `((1,0),(1,0))`, and the forced form `m^2 + m n` is `-1` at `1 - 2i` (Lean `s17_passes`,
+//!   `s17_zero_extension_fails`, `s17_no_global_extension`);
+//! - the perturbation at `z* = 3` passes all seventeen tests and gives `R(3,0) = 10`,
+//!   `R(M(3,0)) = 19` (Lean `no_finite_test_suffices`);
+//! - `M` is a bijection from `C n` onto `D n` with decoder `I` for `n` in `0..=6`, each side of
+//!   size `(2n+1)^2` (Lean `bijection`); `(1,0)` has no preimage (Lean `mix_not_onto`);
+//! - `R1` adds over every sign-compatible pair in `C 2` (Lean `r1_additive`), and on `C 1` its
+//!   scales are exactly `{1, 2}` with the full nine-row table of the source (Lean
+//!   `no_common_scale`).
+
+use omega_codex_kernels::spine::information::mixing_classification::{
+    decode, gaussian_box, in_c, in_d, keeps_at, mix, nonneg_on_box, psd, qf, qloc, quarter_turn_on_box, r1,
+    r1_scales, s17, six_form_checks, u_pert,
+};
+
+#[test]
+fn six_forms_pass_14406_checks() {
+    let (run, ok) = six_form_checks(3);
+    assert_eq!(run, 14_406);
+    assert_eq!(ok, 14_406);
+}
+
+#[test]
+fn psd_and_quarter_turn_criteria_on_triples() {
+    for a in -3..=3 {
+        for d in -3..=3 {
+            for c in -3..=3 {
+                assert_eq!(nonneg_on_box(a, d, c, 6), psd(a, d, c), "psd at {a} {d} {c}");
+                assert_eq!(quarter_turn_on_box(a, d, c, 3), a == c && d == 0, "rot at {a} {d} {c}");
+            }
+        }
+    }
+}
+
+#[test]
+fn anisotropic_form_keeps_and_is_not_the_norm() {
+    let f = |z| qf(1, 0, 2, z);
+    let bx = gaussian_box(3);
+    assert!(bx.iter().all(|&x| bx.iter().all(|&y| keeps_at(&f, &f, 2, 1, x, y))));
+    assert_eq!((f((1, 0)), f((0, 1))), (1, 2));
+}
+
+#[test]
+fn seventeen_tests_accept_data_with_no_global_extension() {
+    let tests = s17();
+    assert_eq!(tests.len(), 17);
+    assert!(tests.iter().all(|&(a, b)| keeps_at(&qloc, &qloc, 2, 1, a, b)));
+    assert!(!keeps_at(&qloc, &qloc, 2, 1, (1, 0), (1, 0)));
+    // the forced global form: A = 1, C = 0, D = D+ - A - C = 1
+    assert_eq!(qf(1, 1, 0, (1, -2)), -1);
+    // perturbation at z* = 3 passes all seventeen tests, fails at (3, 0)
+    let u = |z| u_pert(3, z);
+    let v = |z| qf(1, 0, 1, z);
+    assert!(tests.iter().all(|&(a, b)| keeps_at(&u, &v, 2, 1, a, b)));
+    assert_eq!(u((3, 0)) + v((0, 0)), 10);
+    assert_eq!(u((3, 0)) + v((3, 0)), 19);
+    assert!(!keeps_at(&u, &v, 2, 1, (3, 0), (0, 0)));
+}
+
+#[test]
+fn mixing_is_a_bijection_c_to_d() {
+    for n in 0..=6i64 {
+        let cs: Vec<_> = gaussian_box(n).into_iter().filter(|&s| in_c(n, s)).collect();
+        let ds: Vec<_> = gaussian_box(2 * n).into_iter().filter(|&t| in_d(n, t)).collect();
+        assert_eq!(cs.len() as i64, (2 * n + 1) * (2 * n + 1));
+        assert_eq!(ds.len(), cs.len());
+        for &s in &cs {
+            assert!(in_d(n, mix(s)));
+            assert_eq!(decode(mix(s)), s);
+        }
+        for &t in &ds {
+            assert!(in_c(n, decode(t)));
+            assert_eq!(mix(decode(t)), t);
+        }
+    }
+    assert!(gaussian_box(4).into_iter().all(|s| mix(s) != (1, 0)));
+}
+
+#[test]
+fn r1_is_additive_but_has_no_common_scale() {
+    let bx = gaussian_box(2);
+    for &x in &bx {
+        for &y in &bx {
+            if x.0 * y.0 >= 0 && x.1 * y.1 >= 0 {
+                assert_eq!(r1((x.0 + y.0, x.1 + y.1)), r1(x) + r1(y));
+            }
+        }
+    }
+    assert_eq!((r1((0, 0)), r1((1, 0)), r1((0, 1))), (0, 1, 1));
+    let table: Vec<((i64, i64), (i64, i64), u64, u64)> =
+        gaussian_box(1).into_iter().map(|s| (s, mix(s), r1(s), r1(mix(s)))).collect();
+    let expected = [
+        ((-1, -1), (-2, 0), 2, 2),
+        ((-1, 0), (-1, -1), 1, 2),
+        ((-1, 1), (0, -2), 2, 2),
+        ((0, -1), (-1, 1), 1, 2),
+        ((0, 0), (0, 0), 0, 0),
+        ((0, 1), (1, -1), 1, 2),
+        ((1, -1), (0, 2), 2, 2),
+        ((1, 0), (1, 1), 1, 2),
+        ((1, 1), (2, 0), 2, 2),
+    ];
+    assert_eq!(table, expected);
+    assert_eq!(r1_scales(1), vec![(1, 1), (2, 1)]);
+}
+
+// DER-12303 (`WitnessedDifference.SignMatrixMixing`): N sectors and sign matrices.
+// - the Sylvester matrices: H4ᵀH4 = H4² = 4I, H8ᵀH8 = H8² = 8I; six forms on {0,1,i}^4
+//   (486 checks) and {0,1,i}^8 (39,366 checks) keep weight at scale N (Lean `h4_keeps`);
+// - all 65,536 sign matrices of order 4: exactly 768 have TᵀT = 4I, and the common |z|²
+//   keeps weight on the six states e_j + e_l for exactly those 768;
+// - cyclic N = 3, 4: of all 3^(2N) sampled assignments and six scales, only the zero
+//   assignment passes (Lean `cyclic3_only_zero`, `cyclic4_only_zero`);
+// - the weighted example TᵀDT = 3D with T = [[1,2],[1,-1]], D = diag(1,2) (Lean
+//   `weighted_keeps`); the H4 perturbation at z* = 5 passes all 81 states of {0,1,i}^4 and
+//   reads 26 -> 101 at (5,0,0,0) (Lean `h4_perturbation_witness`); the source's small table.
+
+mod sign_matrices {
+    use omega_codex_kernels::spine::information::mixing_classification::{
+        apply, cyclic_sampled_census, gram, hadamard_form_checks, qf, readout, scalar, sign_matrix_census_4,
+        sylvester, u_pert, weighted_gram, zero_one_i_states, Mat, P,
+    };
+
+    fn square(t: &Mat) -> Mat {
+        let n = t.len();
+        (0..n).map(|i| (0..n).map(|j| (0..n).map(|k| t[i][k] * t[k][j]).sum()).collect()).collect()
+    }
+
+    #[test]
+    fn hadamard_identities_and_form_checks() {
+        for (k, n) in [(2u32, 4usize), (3, 8)] {
+            let h = sylvester(k);
+            assert_eq!(gram(&h), scalar(n, n as i64));
+            assert_eq!(square(&h), scalar(n, n as i64));
+        }
+        assert_eq!(hadamard_form_checks(2), (486, 486));
+        assert_eq!(hadamard_form_checks(3), (39_366, 39_366));
+    }
+
+    #[test]
+    fn sign_matrix_census_order_four() {
+        assert_eq!(sign_matrix_census_4(), (768, 768, 768));
+    }
+
+    #[test]
+    fn cyclic_keeps_only_zero_on_samples() {
+        for n in [3usize, 4] {
+            let (passed, nonzero) = cyclic_sampled_census(n);
+            assert_eq!(nonzero, 0, "cyclic N = {n}");
+            assert_eq!(passed, 6, "cyclic N = {n}: the zero assignment at each scale");
+        }
+    }
+
+    #[test]
+    fn weighted_example_and_perturbation() {
+        let t: Mat = vec![vec![1, 2], vec![1, -1]];
+        assert_eq!(weighted_gram(&t, &[1, 2]), vec![vec![3, 0], vec![0, 6]]);
+        assert_ne!(gram(&t), scalar(2, 2));
+        let h = sylvester(2);
+        let norm = |z: P| qf(1, 0, 1, z);
+        let pert = |z: P| u_pert(5, z);
+        let fs: Vec<&dyn Fn(P) -> i128> = vec![&pert, &norm, &norm, &norm];
+        let states = zero_one_i_states(4);
+        assert_eq!(states.len(), 81);
+        assert!(states.iter().all(|s| readout(&fs, &apply(&h, s)) == 4 * readout(&fs, s)));
+        let w = vec![(5, 0), (0, 0), (0, 0), (0, 0)];
+        assert_eq!((readout(&fs, &w), readout(&fs, &apply(&h, &w))), (26, 101));
+    }
+
+    #[test]
+    fn small_table_of_the_source() {
+        let mut rows = Vec::new();
+        for (a, d, c) in [(1, 2, 1), (1, 0, 2)] {
+            for k in [2u32, 3] {
+                let h = sylvester(k);
+                let n = h.len();
+                let f = move |z: P| qf(a, d, c, z);
+                let fs: Vec<&dyn Fn(P) -> i128> = (0..n).map(|_| &f as &dyn Fn(P) -> i128).collect();
+                let mut s = vec![(0, 0); n];
+                s[0] = (1, 0);
+                s[1] = (0, 1);
+                rows.push((n, readout(&fs, &s), readout(&fs, &apply(&h, &s))));
+            }
+        }
+        assert_eq!(rows, vec![(4, 2, 8), (8, 2, 16), (4, 3, 12), (8, 3, 24)]);
+    }
+}

@@ -1,0 +1,53 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SignMatrixMixing.lean",
+  "source_sha256": "a7838589c372bdc47b9b05a8ee6f875a86c02d8fc62e1a099f5a9d40952f0b91",
+  "direct_imports": {
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "pneg_zero": [],
+    "padd_pneg": [
+      "propext"
+    ],
+    "padd_pneg_left": [
+      "propext"
+    ],
+    "h4_keeps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "h4_anisotropic_keeps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "h4_scale_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "h4_perturbation_witness": [],
+    "cyclic3_only_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyclic4_only_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_keeps": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -6195,6 +6195,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.MixingClassification",
+      "source": "lean4/WitnessedDifference/MixingClassification.lean",
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_mixing_classification_verification.json",
+      "theorems_checked": 43,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WeightKeepingNotForced",
+      "source": "lean4/WitnessedDifference/WeightKeepingNotForced.lean",
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_weight_keeping_not_forced_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SignMatrixMixing",
+      "source": "lean4/WitnessedDifference/SignMatrixMixing.lean",
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_sign_matrix_mixing_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -120553,7 +120583,7 @@
         "N29",
         "RT-07"
       ],
-      "statement": "In lean4/WitnessedDifference/PowerChartSelector.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.TwoMoves; Milestone 3, sub-derivation 3.6 of dag/derivations/08_spine/milestones/top_ten_milestones.md, with the first piece of the IMG-03 slice approved by Jeremy on 2026-11-17; nothing is copied from a legacy repository; layer formal distinction on integer pairs and Gaussian-integer quadruples, no reading of any physical system). Comparison class: a state is a pair (a, b) of integers; the chart is G(a, b) = w0 |a|^p + w1 |b|^p with natural exponent p and integer weights; the mixing map is the exchange H(a, b) = (a + b, a - b), reversible over the rationals (mix_twice: H H = 2) and not onto the integers (mix_not_onto); weight keeping means G(H x) = c G(x) for every integer state x and one integer scale c (KeepsWeightAt, KeepsWeight). Selector: for p >= 1 and w0, w1 > 0, the chart keeps weight exactly when w0 = w1 and p = 2 (selector, with equal_squares_keep, square_identity, keeping_forces_scale_two, keeping_forces_exponent_two, two_pow_eq_four); the scale is then 2. Countermodels at the edges of the class: L1 does not keep weight (l1_does_not_keep); unequal weights on squares do not (unequal_squares_do_not_keep); exponent 0 gives the constant gauge, which keeps weight at scale 1 for every weight pair (zero_exponent_keeps); zero weights keep weight at every exponent (zero_weights_keep); the swap (a, b) to (b, a) keeps every equal-weight chart at every exponent, so a mixing class holding only permutations selects no exponent (swap_keeps, swap_selects_no_exponent); no unit scale keeps weight in the class (no_unit_scale). Comparison with OWE-14, OWE-15 and OWE-16: with equal weights and scale 2, weight keeping under H is the parallelogram law of the one-sector gauge x to w |x|^p (keeps_iff_parallelogram); the exponent-2 gauge on the integer line with cost |x| is a TwoMoves.Comparison (squareComparison, squareComparison_N) whose capacity conservation holds (square_capacity_conservation: the law of OWE-15 inside this class) and hence, through DER-82's law_implies_reciprocity, whose reciprocity holds (square_reciprocity: the law of OWE-14 inside this class). OWE-16 does not follow: H is not onto the integers and the scale is forced to 2, so a normalised exchange needs a scalar outside the integer carrier. Four-point check: on Gaussian integers the transform F_k = sum_j i^(jk) x_j multiplies the sum of squared moduli by 4 (c4_parseval), and the L1 of the real parts has no common scale (c4_l1_not_scaled: the unit goes to four units, the constant vector to one entry of 4). This node discharges none of OWE-14, OWE-15, OWE-16 or IMG-03 in their own scope: OWE-15 concerns the counting cost, which violates the law (DER-85). The selector rests on the term that a readout must keep weight under the mixing map for all states; that term is OWE-10300 and stays open. No minimum is claimed.",
+      "statement": "In lean4/WitnessedDifference/PowerChartSelector.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.TwoMoves; Milestone 3, sub-derivation 3.6 of dag/derivations/08_spine/milestones/top_ten_milestones.md, with the first piece of the IMG-03 slice approved by Jeremy on 2026-11-17; nothing is copied from a legacy repository; layer formal distinction on integer pairs and Gaussian-integer quadruples, no reading of any physical system). Comparison class: a state is a pair (a, b) of integers; the chart is G(a, b) = w0 |a|^p + w1 |b|^p with natural exponent p and integer weights; the mixing map is the exchange H(a, b) = (a + b, a - b), reversible over the rationals (mix_twice: H H = 2) and not onto the integers (mix_not_onto); weight keeping means G(H x) = c G(x) for every integer state x and one integer scale c (KeepsWeightAt, KeepsWeight). Selector: for p >= 1 and w0, w1 > 0, the chart keeps weight exactly when w0 = w1 and p = 2 (selector, with equal_squares_keep, square_identity, keeping_forces_scale_two, keeping_forces_exponent_two, two_pow_eq_four); the scale is then 2. Countermodels at the edges of the class: L1 does not keep weight (l1_does_not_keep); unequal weights on squares do not (unequal_squares_do_not_keep); exponent 0 gives the constant gauge, which keeps weight at scale 1 for every weight pair (zero_exponent_keeps); zero weights keep weight at every exponent (zero_weights_keep); the swap (a, b) to (b, a) keeps every equal-weight chart at every exponent, so a mixing class holding only permutations selects no exponent (swap_keeps, swap_selects_no_exponent); no unit scale keeps weight in the class (no_unit_scale). Comparison with OWE-14, OWE-15 and OWE-16: with equal weights and scale 2, weight keeping under H is the parallelogram law of the one-sector gauge x to w |x|^p (keeps_iff_parallelogram); the exponent-2 gauge on the integer line with cost |x| is a TwoMoves.Comparison (squareComparison, squareComparison_N) whose capacity conservation holds (square_capacity_conservation: the law of OWE-15 inside this class) and hence, through DER-82's law_implies_reciprocity, whose reciprocity holds (square_reciprocity: the law of OWE-14 inside this class). OWE-16 does not follow: H is not onto the integers and the scale is forced to 2, so a normalised exchange needs a scalar outside the integer carrier. Four-point check: on Gaussian integers the transform F_k = sum_j i^(jk) x_j multiplies the sum of squared moduli by 4 (c4_parseval), and the L1 of the real parts has no common scale (c4_l1_not_scaled: the unit goes to four units, the constant vector to one entry of 4). This node discharges none of OWE-14, OWE-15, OWE-16 or IMG-03 in their own scope: OWE-15 concerns the counting cost, which violates the law (DER-85). The selector rests on the term that a readout must keep weight under the mixing map for all states; that term is OWE-10300 and stays open. No minimum is claimed. Scope note (2026-11-18): this selector is for integer sectors inside the power-chart class. On Gaussian-integer sectors with arbitrary separable readouts, mixing keeps every PSD quadratic form A m^2 + D m n + C n^2, and the square of the modulus needs quarter-turn invariance as a further term (DER-12301, OWE-10301).",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -120611,7 +120641,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Why a readout should keep weight, up to one scale, under the two-sector mixing map for every state",
-      "statement": "OWED: DER-12300 checks in Lean that, among two-sector power charts with exponent p >= 1 and positive weights, keeping weight under the exchange (a, b) to (a + b, a - b) for every integer state selects equal weights and p = 2, and that the swap alone selects nothing. The selector uses one term that nothing upstream supplies: a readout must keep weight under the mixing map, for all states and with one scale. Owed: derive that term from an upstream node (for example from what a reversible re-presentation must preserve), or record it as a term IMG-03 holds on and say what is lost without it. Until then the step from the L1 gauges (DER-11040) to the equal-weight square (DER-12300) is conditional on this term, and IMG-03 stays IMAGINED.",
+      "statement": "OWED: DER-12300 checks in Lean that, among two-sector power charts with exponent p >= 1 and positive weights, keeping weight under the exchange (a, b) to (a + b, a - b) for every integer state selects equal weights and p = 2, and that the swap alone selects nothing. The selector uses one term that nothing upstream supplies: a readout must keep weight under the mixing map, for all states and with one scale. Status 2026-11-18: DER-12302 checks in Lean that this term does not follow from finite carriers, additivity over disjoint pieces, reversible recoding and normalisation (|a| + |b| satisfies all four and needs scale 2 at (1, 0) and 1 at (1, 1)). So the term is independent of those four and stays a term, not a derived result. Owed now: derive it from something beyond those four (OWE-10302 names two candidates), or record it as a term IMG-03 holds on and say what is lost without it. Until then the step from the L1 gauges (DER-11040) to the equal-weight square (DER-12300) is conditional on this term, and IMG-03 stays IMAGINED.",
       "research_map_refs": [
         "N29",
         "RT-07"
@@ -120629,7 +120659,269 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md"
+          "dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md",
+          "dag/derivations/12_l1_to_l2/der_12302_weight_keeping_not_forced.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-12301",
+      "code": "SEPARABLE-READOUTS-KEPT-BY-MIXING-ARE-PSD-QUADRATIC-FORMS",
+      "title": "On Gaussian-integer sectors, the separable nonnegative readouts kept by mixing are the positive semidefinite quadratic forms at scale 2, and the square of the modulus needs quarter-turn invariance",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/MixingClassification.lean (new core-only derivation, no imports, axioms within propext and Quot.sound; Milestone 3, L1 to L2; formalises a result reported by an external model run (ChatGPT GPT-6 Astra Pro), rewritten here and checked in Lean; no reading of any physical system). Class: a state is a pair (a, b) of Gaussian integers written as integer pairs; a readout is any separable R(a, b) = u(a) + v(b) with integer-valued u, v, nonnegative and zero at zero; weight keeping at rational scale p/q (q > 0) is q R(a + b, a - b) = p R(a, b) for every state (KeepsAt, Keeps). Four axial states force scale 2 for a nonzero readout (four_axis_scale_two, nonzero_forces_scale_two); then u = v (sectors_equal, sectors_equal_any_scale), the common sector function is even (sector_even) and satisfies the parallelogram law (keeping_gives_parallelogram, parallelogram_any_scale). Every parallelogram function zero at zero is the quadratic form A m^2 + D m n + C n^2 with A = f(1,0), C = f(0,1), D = f(1,1) - A - C, by second-difference recurrences (second_difference_zero, second_difference_affine, parallelogram_quadratic); conversely every such form keeps weight (quadratic_parallelogram, quadratic_keeps). Nonnegativity on all integer points is A >= 0, C >= 0, D^2 <= 4AC (nonneg_iff_psd, with the integer witness (-D, 2A) and completion of the square). Classification: keeping holds iff u = v is such a form and either p = 2q or the form is zero (classification; zero_keeps). The square of the modulus is not forced: m^2 + 2n^2 keeps weight and is no multiple of |z|^2 (anisotropic_keeps, anisotropic_not_norm); a form is invariant under z to iz iff A = C and D = 0, i.e. iff it is A|z|^2 (quarter_turn_iff, qf_norm). So quarter-turn invariance is a separate term (OWE-10301). No finite test list suffices: for every finite list there is a nonnegative readout passing it at scale 2 that fails at an untested state (no_finite_test_suffices, perturbing |z|^2 by one unit at an untested point); seventeen tests accept local data (A, C, D+, D-) = (1, 0, 2, 0) whose only global parallelogram extension takes -1 at 1 - 2i (S17, s17_passes, s17_zero_extension_fails, s17_no_global_extension, s17_not_nonneg). Integer values only: the rational-valued statement of the source is not mechanised; the Rust replay checks rational forms after clearing denominators.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/MixingClassification.lean",
+        "lean_module": "WitnessedDifference.MixingClassification",
+        "receipt_json": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_mixing_classification_verification.json",
+        "lean_theorems": [
+          "two_mul_add",
+          "four_mul_add",
+          "padd_zero",
+          "psub_zero",
+          "zero_padd",
+          "zero_psub",
+          "pneg_pneg",
+          "axis_equations",
+          "four_axis_scale_two",
+          "sectors_equal",
+          "sector_even",
+          "keeping_gives_parallelogram",
+          "parallelogram_keeps",
+          "second_difference_zero",
+          "model_second_difference",
+          "second_difference_affine",
+          "quad_rearrange",
+          "parallelogram_quadratic",
+          "quadratic_parallelogram",
+          "quadratic_keeps",
+          "qf_zero",
+          "witness_value",
+          "complete_square",
+          "sq_nonneg_int",
+          "nonneg_iff_psd",
+          "sectors_equal_any_scale",
+          "parallelogram_any_scale",
+          "classification",
+          "zero_keeps",
+          "nonzero_forces_scale_two",
+          "anisotropic_keeps",
+          "anisotropic_not_norm",
+          "qf_norm",
+          "quarter_turn_iff",
+          "bound_mem",
+          "zstar_ne",
+          "norm_keeps",
+          "no_finite_test_suffices",
+          "s17_length",
+          "s17_passes",
+          "s17_zero_extension_fails",
+          "s17_no_global_extension",
+          "s17_not_nonneg"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
+          "code/rust/checks/checks_g09/tests/test_mixing_classification_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12301_mixing_classification.md"
+        ],
+        "rust_correspondence": "The Rust module replays the classification with exact integers: the six forms of the source (the rational one times 6) keep weight at scale 2 on all 14,406 pairs with parts in -3..=3; for every integer triple in -3..=3 cubed, nonnegativity on the box -6..=6 matches A >= 0, C >= 0, D^2 <= 4AC and quarter-turn invariance matches A = C, D = 0; m^2 + 2n^2 keeps weight and is not the norm; the seventeen tests, the zero extension failing at ((1,0),(1,0)), the forced value -1 at 1 - 2i, and the perturbation at z* = 3 (R(3,0) = 10, R(M(3,0)) = 19).",
+        "rust_modules": [
+          "code/rust/src/spine/information/mixing_classification.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12302",
+      "code": "FINITE-BOOKKEEPING-DOES-NOT-FORCE-WEIGHT-KEEPING-UNDER-MIXING",
+      "title": "Finite carriers, disjoint additivity, reversible recoding and normalisation do not force weight keeping under two-sector mixing",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/WeightKeepingNotForced.lean (new core-only derivation, no imports, axioms within propext and Quot.sound; answers the question of OWE-10300 in the negative; formalises a result reported by an external model run (GPT-6.2 Astra), rewritten here and checked in Lean). Finite carriers and reversible recoding: the mixing code M(a, b) = (a + b, a - b) maps the box C n = {|a| <= n, |b| <= n} into D n = {u = v mod 2, |u + v| <= 2n, |u - v| <= 2n}, the integer decoder I(u, v) = ((u + v)/2, (u - v)/2) maps D n into C n, and they are inverse there (encode_mem, decode_encode, decode_mem, encode_decode, bijection). M is not onto the integer pairs (mix_not_onto), M M = 2 (mix_twice, iterate_first), and no finite list closed under M holds a pair with nonzero first coordinate (no_finite_closed_set). Additivity over disjoint pieces: R1(a, b) = |a| + |b| adds over sign-compatible pieces (natAbs_add_compatible, r1_additive) and is normalised (r1_zero, r1_unit_left, r1_unit_right). No common scale: no rational p/q with q != 0 has q R1(M s) = p R1(s) on C 1, since (1, 0) needs 2 and (1, 1) needs 1 (r1_table_10, r1_table_11, no_common_scale). Bundle: bookkeeping_does_not_force_keeping. So weight keeping under mixing is a term of its own, not a consequence of these four; the follow-ups (which recodings take disjoint partitions to disjoint partitions, and a pair-carrier refinement for the quadratic chart) are OWE-10302.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/WeightKeepingNotForced.lean",
+        "lean_module": "WitnessedDifference.WeightKeepingNotForced",
+        "receipt_json": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_weight_keeping_not_forced_verification.json",
+        "lean_theorems": [
+          "encode_mem",
+          "decode_encode",
+          "decode_mem",
+          "encode_decode",
+          "bijection",
+          "mix_not_onto",
+          "mix_twice",
+          "iterate_first",
+          "no_finite_closed_set",
+          "r1_zero",
+          "r1_unit_left",
+          "r1_unit_right",
+          "natAbs_add_compatible",
+          "r1_additive",
+          "r1_table_10",
+          "r1_table_11",
+          "no_common_scale",
+          "bookkeeping_does_not_force_keeping"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
+          "code/rust/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12302_weight_keeping_not_forced.md"
+        ],
+        "rust_correspondence": "The Rust module replays M and I on C n and D n for n in 0..=6 (each side (2n+1)^2 words, inverse both ways), checks that (1, 0) has no preimage, that R1 adds over every sign-compatible pair in C 2, the full nine-row C 1 table of the source, and that the scales R1(M s)/R1(s) on C 1 are exactly {1, 2}.",
+        "rust_modules": [
+          "code/rust/src/spine/information/mixing_classification.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12303",
+      "code": "HADAMARD-MIXING-KEEPS-PSD-FORMS-CYCLIC-MIXING-KEEPS-NOTHING",
+      "title": "With more sectors, Hadamard mixing keeps the same quadratic family at scale N and cyclic mixing keeps only the zero readout",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/SignMatrixMixing.lean (new core-only derivation, imports WitnessedDifference.MixingClassification, axioms within propext and Quot.sound; the N-sector follow-up to DER-12301, from a further external model run (ChatGPT GPT-6 Astra Pro), rewritten here). Under the 4 x 4 Sylvester matrix H4 every common quadratic form keeps weight at scale 4 (h4_keeps), including the anisotropic m^2 + 2n^2 (h4_anisotropic_keeps): more sectors do not force the square of the modulus. A nonnegative, zero-normalised readout kept by H4 and nonzero somewhere has scale 4, from the eight signed singleton states (h4_scale_four). Under the cyclic map a_j to a_j + a_{j+1} the only nonnegative keeping readout is zero for N = 3 (cyclic3_only_zero) and, for a positive scale, for N = 4 via the alternating kernel state (cyclic4_only_zero). Outside sign matrices unequal weights occur: T = [[1, 2], [1, -1]] keeps q(a) + 2q(b) at scale 3 for every quadratic form (weighted_keeps). The perturbation witness of the source reads 26 at (5, 0, 0, 0) and 101 after H4 (h4_perturbation_witness). Not mechanised here and owed as OWE-10303: the general sign-matrix theorem (a nonzero readout exists iff T^T T = N I, then c = N and all sectors equal one PSD form), the odd-part elimination for H4, and H8.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SignMatrixMixing.lean",
+        "lean_module": "WitnessedDifference.SignMatrixMixing",
+        "receipt_json": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_sign_matrix_mixing_verification.json",
+        "lean_theorems": [
+          "pneg_zero",
+          "padd_pneg",
+          "padd_pneg_left",
+          "h4_keeps",
+          "h4_anisotropic_keeps",
+          "h4_scale_four",
+          "h4_perturbation_witness",
+          "cyclic3_only_zero",
+          "cyclic4_only_zero",
+          "weighted_keeps"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
+          "code/rust/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12303_sign_matrix_mixing.md"
+        ],
+        "rust_correspondence": "The Rust module replays the N-sector statements with exact integers: H4^T H4 = H4^2 = 4I and H8^T H8 = H8^2 = 8I; the six forms keep weight at scale N on all 81 states of {0,1,i}^4 (486 checks) and all 6,561 states of {0,1,i}^8 (39,366 checks); of all 65,536 sign matrices of order 4 exactly 768 have T^T T = 4I and the common |z|^2 keeps weight on the six states e_j + e_l for exactly those; for cyclic N = 3 and 4 only the zero assignment of the sampled values passes at each of six scales; T^T D T = 3D for the weighted example; the H4 perturbation at z* = 5 passes all 81 states and reads 26 to 101; and the source's four-row table.",
+        "rust_modules": [
+          "code/rust/src/spine/information/mixing_classification.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10301",
+      "code": "QUARTER-TURN-INVARIANCE-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Quarter-turn invariance of the sector readout, the term that selects the square of the modulus among the forms kept by mixing",
+      "statement": "OWED term: DER-12301 shows that keeping weight under two-sector mixing on Gaussian integers selects the positive semidefinite forms A m^2 + D m n + C n^2, not |z|^2; the square of the modulus is selected exactly by the further term q(iz) = q(z) (quarter_turn_iff). Nothing upstream supplies this term. Owed: derive it from an upstream node (for example from the C4 phase structure IMG-03 names), or record it as a term IMG-03 holds on. Until then any reading of the L2 step as giving |z|^2 holds on quarter_turn_invariance_terms. DER-12300 is not affected: its carrier is integer sectors, where the equal-weight square is forced inside its power-chart class.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "quarter_turn_invariance_terms"
+      ],
+      "defines_terms": [
+        "quarter_turn_invariance_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12301_mixing_classification.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10302",
+      "code": "PARTITION-PRESERVING-RECODING-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Which reversible integer-linear recodings take disjoint partitions to disjoint partitions, and a pair-carrier refinement for the quadratic chart",
+      "statement": "OWED: DER-12302 shows weight keeping does not follow from finite carriers, disjoint additivity, reversible recoding and normalisation, because the mixing code does not take a disjoint partition of marks to a disjoint partition (the singletons (1,0) and (0,1) go to (1,1) and (1,-1), which cancel in the second column). Owed: (1) classify the lossless integer-linear recodings that take every disjoint marked partition to a disjoint partition, and say what calibration on singleton images then gives one common scale; (2) construct refined carriers P(s) from pairs of marks for the quadratic chart, with explicit bijections P(Ms) to P(s) + P(s) compatible with renaming the input marks. Either would be a candidate upstream source for the term OWE-10300 names.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "partition_preserving_recoding_terms"
+      ],
+      "defines_terms": [
+        "partition_preserving_recoding_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12302_weight_keeping_not_forced.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10303",
+      "code": "SIGN-MATRIX-MIXING-GENERAL-THEOREM",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The general sign-matrix theorem in Lean: a nonzero separable readout kept by a square sign matrix exists iff its columns are orthogonal",
+      "statement": "OWED: the external result behind DER-12303 states that for any square matrix T with entries +1 and -1 of order N >= 2, a nonzero nonnegative zero-normalised separable readout kept by T exists iff T^T T = N I, and then c = N and all sector functions equal one PSD quadratic form; consequently H8 behaves like H4, and the H4 odd parts vanish. DER-12303 checks in Lean only the H4 converse, the H4 scale, cyclic N = 3 and 4, and the weighted example; the Rust replay checks the order-4 census (768 of 65,536) and H8 on finite states. Owed: the statement for all N with sums over Fin N, in core Lean.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12303_sign_matrix_mixing.md"
         ]
       }
     }
@@ -165982,6 +166274,78 @@
       "to": "IMG-03",
       "kind": "motivates_bridge",
       "note": "IMG-03 waits on the term that a readout keeps weight under mixing (mixing_weight_keeping_terms), besides OWE-14, OWE-15 and OWE-16."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12301",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12302",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12303",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12300",
+      "to": "DER-12301",
+      "kind": "extends_to",
+      "note": "DER-12300 selects the equal-weight square among power charts on integer sectors; DER-12301 drops the chart class on Gaussian-integer sectors and finds all PSD quadratic forms, so the square of the modulus needs a further term."
+    },
+    {
+      "from": "DER-12301",
+      "to": "DER-12303",
+      "kind": "derives",
+      "note": "DER-12303 imports MixingClassification (P, qf, the int_ring normaliser) and extends the classification to N sectors."
+    },
+    {
+      "from": "DER-12301",
+      "to": "OWE-10301",
+      "kind": "motivates_bridge",
+      "note": "Mixing selects the PSD forms; the square of the modulus is selected exactly by quarter-turn invariance (quarter_turn_iff), which is owed."
+    },
+    {
+      "from": "OWE-10301",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "An L2 reading with |z|^2 holds on quarter_turn_invariance_terms besides the terms IMG-03 already waits on."
+    },
+    {
+      "from": "DER-12301",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "On Gaussian-integer sectors mixing keeps exactly the PSD forms at scale 2; IMG-03 stays IMAGINED."
+    },
+    {
+      "from": "DER-12302",
+      "to": "OWE-10300",
+      "kind": "motivates_bridge",
+      "note": "Finite carriers, disjoint additivity, reversible recoding and normalisation do not force weight keeping (no_common_scale for |a| + |b|): the term OWE-10300 names is independent of these four."
+    },
+    {
+      "from": "DER-12302",
+      "to": "OWE-10302",
+      "kind": "motivates_bridge",
+      "note": "The obstruction is that mixing does not take disjoint partitions to disjoint partitions; which recodings do, and a pair-carrier refinement, are owed."
+    },
+    {
+      "from": "OWE-10302",
+      "to": "OWE-10300",
+      "kind": "motivates_bridge",
+      "note": "A partition-preserving recoding class or a pair-carrier refinement is a candidate upstream source for the weight-keeping term."
+    },
+    {
+      "from": "DER-12303",
+      "to": "OWE-10303",
+      "kind": "motivates_bridge",
+      "note": "H4, cyclic N = 3 and 4 and the weighted example are checked in Lean; the general sign-matrix theorem and H8 are owed."
     }
   ],
   "terms_catalog": {
@@ -166082,15 +166446,17 @@
     "recovered_claim_intake_2026_11_16": "OWE-3000",
     "snf_retirement_intake_2026_11_17": "OWE-7999",
     "fold_transport_receipt": "OWE-9300",
-    "mixing_weight_keeping_terms": "OWE-10300"
+    "mixing_weight_keeping_terms": "OWE-10300",
+    "quarter_turn_invariance_terms": "OWE-10301",
+    "partition_preserving_recoding_terms": "OWE-10302"
   },
   "buckets": {
     "DERIVED": {
-      "count": 774,
+      "count": 777,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2635,
+      "count": 2638,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -166099,9 +166465,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 774 derived results (checked by 14490 constructive Lean 4.33.0 theorems across 577 modules with 100% theorem coverage and Rust check programs), 2635 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2585 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3419-node derivation DAG is explicitly typed as DERIVED (774), OWED (2635), or IMAGINED (10), all 14490 theorems across 577 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 777 derived results (checked by 14561 constructive Lean 4.33.0 theorems across 580 modules with 100% theorem coverage and Rust check programs), 2638 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2588 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3425-node derivation DAG is explicitly typed as DERIVED (777), OWED (2638), or IMAGINED (10), all 14561 theorems across 580 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

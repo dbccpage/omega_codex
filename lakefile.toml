@@ -558,6 +558,12 @@ roots = [
   "WitnessedDifference.DisjointAdditiveGauge",
   # Power chart kept by two-sector mixing: the conditional selector (DER-12300); core only.
   "WitnessedDifference.PowerChartSelector",
+  # Separable readouts kept by mixing on Gaussian integers are PSD forms (DER-12301); core only.
+  "WitnessedDifference.MixingClassification",
+  # Finite bookkeeping does not force weight keeping under mixing (DER-12302); core only.
+  "WitnessedDifference.WeightKeepingNotForced",
+  # Hadamard mixing keeps the PSD forms, cyclic mixing keeps nothing (DER-12303); core only.
+  "WitnessedDifference.SignMatrixMixing",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",
