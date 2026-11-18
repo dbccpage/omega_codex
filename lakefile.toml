@@ -979,3 +979,15 @@ roots = [
   # Diagonal retraction on Z[i] matrices (DER-12400); core only.
   "BornObserver.DiagonalRetraction"
 ]
+
+[[lean_lib]]
+name = "WitnessedDifference.LeftTailMinimality"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.FormerTwonessBoundary"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.ChoicePrinciplePrices"
+srcDir = "lean4"

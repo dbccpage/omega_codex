@@ -6745,6 +6745,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.LeftTailMinimality",
+      "source": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_left_tail_minimality_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FormerTwonessBoundary",
+      "source": "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_former_twoness_boundary_verification.json",
+      "theorems_checked": 22,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ChoicePrinciplePrices",
+      "source": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_choice_principle_prices_verification.json",
+      "theorems_checked": 32,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -126511,6 +126541,199 @@
           "code/rust/src/spine/information/omega_solvers_terms_gate_bench.rs"
         ]
       }
+    },
+    {
+      "id": "DER-14100",
+      "code": "LEFT-TAIL-STAGE1-U0-MINIMALITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Floor minimality of U0 inside the pre-frozen R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites",
+      "statement": "In lean4/WitnessedDifference/LeftTailMinimality.lean (formal distinction and structural obstruction only; imports OrientationPrice, ApartnessFibres, and FirstThings; dependencies within propext and Quot.sound): extends DER-804's yardstick to an explicit nine-candidate R1 comparison class C_left_tail (LeftTailCandidate) ordered by (twonessRank, extraPriceCount). Candidate 1 (Type-witnessed apartness without carrier Eq in the object bill): W0Prop X plus TypeTight matches Nonempty (Ends X) (u0_gives_w0Prop_and_tight, w0Prop_tight_gives_ends, w0Prop_iff_ends_with_tight), while finite models on Tri (size 3) and Bool x Bool (size 4) satisfy W0Prop and W0Type yet refute TypeTight and Nonempty (Ends X) (cand1_tri_countermodel, cand1_four_point_countermodel); W0Type X induces an unchosen Bool readout (w0Type_induces_bool_readout), so equipping every U0 with W0Type implies UniqueChoiceBool (w0Type_on_u0_implies_uniqueChoiceBool), and any witnessed TypeApart pair forces two distinct points in S0_lean_core_host (typeApart_witness_forces_two). Candidate 2 (symmetric partner relation without function form): RelPartner X plus PartnerUnique and FunctionalPartner (or DecidableEq X with PartnerUnique) recovers Ends X (relPartner_func_gives_ends, relPartner_unique_decidable_gives_ends), whereas K_{1,2} on Tri and K_{2,2} on Bool x Bool satisfy RelPartner and refute PartnerUnique and Ends X (cand2_tri_star_countermodel, cand2_k22_countermodel). Candidate 3 (local two-place bundle over Cycle3): GlobalSection carries Ends iff cycle flip holonomy has even parity (cycle3_sections_ends_iff_even_holonomy), and the twisted bundle (false, false, true) has zero global sections (cand3_twisted_cycle3_no_sections). Candidate 4 (inscription '<>' and unary word rewriting): Unit has at most one mark (unit_mark_atMostOne), List Unit embeds Bool via lengths 0 and 1 yet lacks Ends (word1_borrows_two, word1_has_no_ends), absorbing/growing/full-swap rules fail freeness or two-word orbit coverage (cand4_absorbing_not_free, cand4_growing_no_two_cover, cand4_full_swap_fixes_empty), and an invariant two-word pair recovers Ends (twoWord_orbit_gives_ends). Candidate 5: among candidates interpreting U0 (interpretsU0_iff), u0Floor and u0FieldEliminated (DER-801) achieve minimal cost (1, 0) and no twonessRank = 0 candidate interprets U0 (u0_minimal_in_c_left_tail), establishing that U0_free_single_orbit on OWE-203 is needed inside C_left_tail while OWE-05 remains open.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+        "lean_module": "WitnessedDifference.LeftTailMinimality",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_left_tail_minimality_verification.json",
+        "lean_theorems": [
+          "no_ends_of_three_distinct",
+          "unit_has_no_ends",
+          "tri_has_no_ends",
+          "boolProd_has_no_ends",
+          "ends_forces_two",
+          "typeApart_witness_forces_two",
+          "u0_gives_w0Prop_and_tight",
+          "w0Prop_tight_gives_ends",
+          "w0Prop_iff_ends_with_tight",
+          "cand1_tri_countermodel",
+          "cand1_four_point_countermodel",
+          "w0Type_induces_bool_readout",
+          "w0Type_on_u0_implies_uniqueChoiceBool",
+          "relPartner_forces_two",
+          "u0_gives_relPartner",
+          "relPartner_unique_two_point",
+          "relPartner_func_gives_ends",
+          "relPartner_unique_decidable_gives_ends",
+          "cand2_tri_star_countermodel",
+          "cand2_k22_countermodel",
+          "GlobalSection.ext",
+          "constBundle_sections_ends",
+          "cycle3_sections_ends_iff_even_holonomy",
+          "cand3_twisted_cycle3_no_sections",
+          "unit_mark_atMostOne",
+          "word1_borrows_two",
+          "word1_has_no_ends",
+          "twoWord_orbit_gives_ends",
+          "cand4_absorbing_not_free",
+          "cand4_growing_no_two_cover",
+          "cand4_full_swap_fixes_empty",
+          "localBill_gives_ends",
+          "interpretsU0_iff",
+          "u0_minimal_in_c_left_tail"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+          "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14100_left_tail_stage1.md"
+        ],
+        "rust_correspondence": "The integer-only Rust module replays Candidate 1 (apart, swap) pairs on n = 0..=4 ([1, 1, 8, 216, 16384], confirming Ends and W0Prop+Tight at n = 2 only and non-tight W0Type tables [0, 0, 1, 3, 7]), Candidate 2 binary relations on n = 0..=4 ([1, 2, 16, 512, 65536], confirming K_{2,2} at n = 4), Candidate 3 link-flip holonomy assignments on C_2, C_3, C_4, Candidate 4 unary word rewrite systems up to length 3 with bounded reach cap 6 (79 rule sets), and the C_left_tail (twonessRank, extraPriceCount) bill audit.",
+        "rust_modules": [
+          "code/rust/src/spine/information/left_tail_stage1.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14101",
+      "code": "LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry",
+      "statement": "In lean4/WitnessedDifference/FormerTwonessBoundary.lean (formal distinction only; imports FormerClosure and UnnamedStructure; dependencies within Quot.sound): defines the parameter-free inductive family OneClosed : Type -> Prop closed under Empty, PEmpty, Unit, PUnit, ULift, PLift P (for any P : Prop), Prod, PProd, Sigma, PSigma, Pi (arbitrary domain, OneClosed fibres), Subtype, Quot, Quotient, single-constructor W trees with OneClosed shape sort, onto images, and SingleFieldWrapper retracts. Every OneClosed A satisfies AtMostOne A (oneClosed_atMostOne), embeds DER-12100's Formed X when OneClosed X holds (formed_into_oneClosed), and admits zero off-diagonal pairs, zero injective Bool -> A maps, and zero Ends A structures (oneClosed_no_offDiagonal, oneClosed_no_bool_embeds, oneClosed_no_ends). For every A : Type, OffDiagonalPair A (term S1_off_diagonal_pair_witness on OWE-02), BoolEmbeds A, SumUnitEmbeds A, and OptionUnitEmbeds A are mutually equivalent without choice (twoness_entry_equivalences), and under DecidableEq A also match SubcarrierEnds A (subcarrierEnds_iff_offDiagonal), placing Bool, Sum Unit Unit, Option Unit, and Prop outside OneClosed (entry_carriers_outside_oneClosed). Promoting not (AtMostOne A) to OffDiagonalPair A across all A : Type is equivalent to DNE (not_atMostOne_to_offDiagonal_iff_dne). An external metatheorem over arbitrary user-declared inductives outside OneClosed remains open in OWE-201.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
+        "lean_module": "WitnessedDifference.FormerTwonessBoundary",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_former_twoness_boundary_verification.json",
+        "lean_theorems": [
+          "atMostOne_empty",
+          "atMostOne_pempty",
+          "atMostOne_unit",
+          "atMostOne_punit",
+          "atMostOne_ulift",
+          "atMostOne_prod",
+          "atMostOne_pprod",
+          "atMostOne_sigma",
+          "atMostOne_psigma",
+          "atMostOne_pi",
+          "atMostOne_subtype",
+          "atMostOne_quotient",
+          "atMostOne_singleFieldWrapper",
+          "oneClosed_atMostOne",
+          "formed_into_oneClosed",
+          "oneClosed_no_offDiagonal",
+          "oneClosed_no_bool_embeds",
+          "oneClosed_no_ends",
+          "twoness_entry_equivalences",
+          "subcarrierEnds_iff_offDiagonal",
+          "entry_carriers_outside_oneClosed",
+          "not_atMostOne_to_offDiagonal_iff_dne"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+          "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14100_left_tail_stage1.md"
+        ],
+        "rust_correspondence": "The Rust module evaluates more than 1000 carrier-former ASTs to depth 3 across Empty, Unit, PliftProp, Prod, Sigma, Pi, Subtype, Quot, SingleFieldWrapper, PairWitness, Bool, SumUnit, and OptionUnit using checked integer cardinalities, confirming zero OneClosed ASTs exceed cardinality 1 while every cardinality >= 2 AST uses an explicit two-ness entry former.",
+        "rust_modules": [
+          "code/rust/src/spine/information/left_tail_stage1.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14102",
+      "code": "LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "2_SYMMETRY_QUOTIENT_AND_LOGIC",
+      "title": "Choice, decidable equality, and excluded-middle prices on U0 families and global Z/2-equivariant selector separations",
+      "statement": "In lean4/WitnessedDifference/ChoicePrinciplePrices.lean (formal distinction only; imports OrientationPrice; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 classification findings): BinarySelection implies UniqueChoice and UniqueChoiceBool (binarySelection_implies_uniqueChoiceBool), and U0FamilySection directly implies UniqueChoice by padding {y : Y // R i y} with a Bool flip coordinate (u0FamilySection_implies_uniqueChoice), collapsing BinarySelection <-> UniqueChoice and U0FamilySection to BinarySelection <-> U0FamilySection (binarySelection_iff_u0FamilySection) and matching pointed FamilyOrientation (familyOrientation_iff_binarySelection). UniqueChoiceBool matches PartialTests (partialTests_iff_uniqueChoiceBool) and supplies a uniform Bool equality test across any family of two-element fibres without EM or WLEM (uniqueChoiceBool_uniform_twoFibre_eqb). Pointed initiality Initial (orient p a) matches Nonempty (DecidableEq p.H) (pointed_initial_iff_decidableEq), pricing decidable_carrier_equality_terms on OWE-45 alongside u0_decidableEq_schema_iff_uniqueChoiceBool and carrier_decidableEq_schema_iff_boolComp; observer cotransitivity matches WLEM (observer_cotransitivity_iff_wlem), observer zero-stability matches DNE (observer_stability_iff_dne), and unrestricted RelUndone totality matches EM (undone_totality_schema_iff_em, pricing undone_excluded_middle_terms on OWE-36, while enumerated finite reachability is decidable via relUndone_decidable_of_enumerated). For Z/2-actions, equivariant single-valued graphs force equivariant unique selectors on Fin n unconditionally (z2_graph_equivariant_unique, z2_finiteSource_uniqueChoice) whereas arbitrary triv X sources into finite target Bool cost UniqueChoiceBool (z2_finiteTarget_choice_iff_uniqueChoiceBool); global equivariant selectors and Z2U0Bundle sections fail on triv Unit -> flip Bool and Quot SameFlip -> flip Bool (z2_flip_no_global_selector, z2_bundle_global_section_refuted, z2_quotient_modulo_flip_obstruction) while Kripke-Joyal cover lifting holds (z2_cover_lift_holds). External host non-derivability transfer remains open in OWE-200.",
+      "research_map_refs": [
+        "N05",
+        "N14"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+        "lean_module": "WitnessedDifference.ChoicePrinciplePrices",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_choice_principle_prices_verification.json",
+        "lean_theorems": [
+          "ends_twoElement",
+          "binarySelection_implies_uniqueChoiceBool",
+          "sigma_snd_eq_of_mk_eq",
+          "binarySelection_twoElement_sections",
+          "binarySelection_implies_u0FamilySection",
+          "u0FamilySection_implies_uniqueChoice",
+          "other_point_unique",
+          "uniqueChoice_uniform_ends",
+          "binarySelection_iff_uniqueChoice_and_u0FamilySection",
+          "binarySelection_iff_u0FamilySection",
+          "partialTests_iff_uniqueChoiceBool",
+          "twoElement_eq_or_ne",
+          "uniqueChoiceBool_uniform_twoFibre_eqb",
+          "familyOrientation_iff_binarySelection",
+          "pointed_initial_iff_decidableEq",
+          "u0_decidableEq_schema_iff_uniqueChoiceBool",
+          "carrier_decidableEq_schema_iff_boolComp",
+          "dne_iff_em",
+          "em_implies_wlem",
+          "observer_cotransitivity_iff_wlem",
+          "observer_stability_iff_dne",
+          "undone_totality_schema_iff_em",
+          "relUndone_decidable_of_enumerated",
+          "z2_graph_equivariant_unique",
+          "fin_total_rel_has_selector",
+          "z2_finiteSource_uniqueChoice",
+          "z2_finiteTarget_choice_iff_uniqueChoiceBool",
+          "z2_flip_no_global_selector",
+          "z2_bundle_global_section_refuted",
+          "sameFlip_all",
+          "z2_quotient_modulo_flip_obstruction",
+          "z2_cover_lift_holds"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+          "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14100_left_tail_stage1.md"
+        ],
+        "rust_correspondence": "The Rust module exhaustively checks all 48 Z/2-equivariant contexts (|I| in 1..=2, |Y| in 2..=4, 1122 invariant relations), confirming 136/136 total single-valued relations admit a unique equivariant selector while 50 unordered two-per-row relations have zero global equivariant selectors (minimal obstruction at |I|=1, |Y|=2 with triv and flip), alongside orbit-unique non-selectable instances on |Y|=3.",
+        "rust_modules": [
+          "code/rust/src/spine/information/left_tail_stage1.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -173367,6 +173590,144 @@
       "to": "OWE-11002",
       "kind": "extends_to",
       "note": "Enforces report-descent fibre sufficiency refusal inside omega_solvers::cert_claim_terms_gate."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14100",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core types, inductive definitions, equality, quotients, propext, and Quot.sound."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14101",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core type formers, equality, quotients, and Quot.sound."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14102",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core dependent types, propositions, quotients, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-14100",
+      "kind": "derives",
+      "note": "Provides U0 and Ends definitions used across Candidates 1 through 5 in C_left_tail."
+    },
+    {
+      "from": "DER-801",
+      "to": "DER-14100",
+      "kind": "derives",
+      "note": "Provides involution elimination on free single-orbit swap maps for u0FieldEliminated in C_left_tail."
+    },
+    {
+      "from": "DER-802",
+      "to": "DER-14100",
+      "kind": "derives",
+      "note": "Provides orient and localBill equivalence for orientedInitial in C_left_tail."
+    },
+    {
+      "from": "DER-803",
+      "to": "DER-14100",
+      "kind": "derives",
+      "note": "Provides UniqueChoiceBool orientation pricing applied to W0Type readout extraction on U0."
+    },
+    {
+      "from": "DER-804",
+      "to": "DER-14100",
+      "kind": "extends_to",
+      "note": "Extends the C1 yardstick discipline to the explicit nine-candidate C_left_tail bill syntax and cost order."
+    },
+    {
+      "from": "DER-805",
+      "to": "DER-14100",
+      "kind": "extends_to",
+      "note": "Extends tightness recovery from Prop apartness to Type-witnessed W0Prop and W0Type bills."
+    },
+    {
+      "from": "DER-806",
+      "to": "DER-14100",
+      "kind": "extends_to",
+      "note": "Extends the four-point non-tight apartness fibre countermodel to W0Prop, W0Type, and K_{2,2} partner relations."
+    },
+    {
+      "from": "DER-9143",
+      "to": "DER-14100",
+      "kind": "derives",
+      "note": "Uses TwoPointCarrier and inscription underdetermination alongside Candidate 4 unary word rewrite censuses."
+    },
+    {
+      "from": "DER-14100",
+      "to": "OWE-05",
+      "kind": "motivates_bridge",
+      "note": "Candidate 4 confirms one-mark carriers and bounded unary rewrites do not split '<>' into two ends without borrowed two-ness."
+    },
+    {
+      "from": "DER-401",
+      "to": "DER-14101",
+      "kind": "extends_to",
+      "note": "Extends DER-401's AtMostOne lemmas and Bool embedding equivalences to parameter-free OneClosed closure and DNE pricing."
+    },
+    {
+      "from": "DER-12100",
+      "to": "DER-14101",
+      "kind": "extends_to",
+      "note": "Embeds Formed X over OneClosed X into parameter-free OneClosed with SingleFieldWrapper retracts and PEmpty/PProd/PSigma/ULift."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-14101",
+      "kind": "derives",
+      "note": "Connects Ends subcarriers to OffDiagonalPair and BoolEmbeds under DecidableEq."
+    },
+    {
+      "from": "DER-14101",
+      "to": "OWE-201",
+      "kind": "motivates_bridge",
+      "note": "Closes all single-mode Lean core formers in OneClosed while external metatheoretic closure over arbitrary user inductives remains open."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-14102",
+      "kind": "derives",
+      "note": "Relates BinarySelection and UniqueChoice to U0FamilySection and Z/2-equivariant bundle sections."
+    },
+    {
+      "from": "DER-802",
+      "to": "DER-14102",
+      "kind": "derives",
+      "note": "Uses orient and localBill to establish pointed_initial_iff_decidableEq and familyOrientation_iff_binarySelection."
+    },
+    {
+      "from": "DER-803",
+      "to": "DER-14102",
+      "kind": "extends_to",
+      "note": "Extends per-object UniqueChoiceBool pricing to PartialTests, two-fibre Bool equality, and finite-target Z/2 choice."
+    },
+    {
+      "from": "DER-90",
+      "to": "DER-14102",
+      "kind": "extends_to",
+      "note": "Combines WLEM and DNE observer-apartness schema prices with EM pricing of unrestricted RelUndone totality."
+    },
+    {
+      "from": "DER-14102",
+      "to": "OWE-200",
+      "kind": "motivates_bridge",
+      "note": "Establishes BinarySelection <-> U0FamilySection and global Z2Set selector obstructions in Lean core while external soundness transfer stays open."
+    },
+    {
+      "from": "DER-14102",
+      "to": "OWE-45",
+      "kind": "motivates_bridge",
+      "note": "Prices pointed initiality at DecidableEq p.H, U0 decidable equality at UniqueChoiceBool, and Type-wide DecidableEq at BoolComp."
+    },
+    {
+      "from": "DER-14102",
+      "to": "OWE-36",
+      "kind": "motivates_bridge",
+      "note": "Prices unrestricted RelUndone totality at EM and observer cotransitivity at WLEM while enumerated finite reachability is decidable."
     }
   ],
   "terms_catalog": {
@@ -173487,7 +173848,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 835,
+      "count": 838,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -173500,9 +173861,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 835 derived results (checked by 16597 constructive Lean 4.33.0 theorems across 632 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 838 derived results (checked by 16685 constructive Lean 4.33.0 theorems across 635 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2599 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3515-node derivation DAG is explicitly typed as DERIVED (835), OWED (2670), or IMAGINED (10), all 16597 theorems across 632 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3518-node derivation DAG is explicitly typed as DERIVED (838), OWED (2670), or IMAGINED (10), all 16685 theorems across 635 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

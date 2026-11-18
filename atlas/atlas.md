@@ -342,6 +342,8 @@ DER-401 compares three ways of trying to obtain the required supply. The registr
 
 DER-401's third comparison class is enlarged to one grammar that composes: carriers built from a sort with at most one point by Unit, Empty, the proofs of one proposition, product, arrow, subtype, quotient, Σ with a formed index, Π with formed fibres, single-constructor well-founded trees and onto images have at most one point, by one induction [DER-12100]. Bool, Prop, sums and Option stay outside as consequences, and dropping any one side condition gives two points. The proofs of a proposition are formed while Prop itself is not, so Prop used inside one proposition adds no two-ness. A host-wide statement stays open [OWE-201]. [Derivation](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md).
 
+Stage 1 extends the DER-804 yardstick to a nine-candidate R1 comparison class C_left_tail ordered by (twonessRank, extraPriceCount), comparing Type-witnessed apartness without carrier Eq, symmetric partner relations without function form, cycle-descent two-place bundles over Cycle3, and unary word rewrites over Unit: each weaker candidate fails to interpret U0 on explicit finite countermodels of size 3 or 4 while recovering U0 once its missing price (TypeTight, functional partner selection, even cycle holonomy, or an invariant two-word pair) is added, leaving u0Floor and u0FieldEliminated minimal at cost (1, 0) among candidates interpreting U0 [DER-14100, OWE-203, OWE-05]. Parameter-free OneClosed closure adds PEmpty, PUnit, ULift, PProd, PSigma, Quotient and SingleFieldWrapper retracts to DER-12100 while equating OffDiagonalPair, BoolEmbeds, SumUnitEmbeds and OptionUnitEmbeds in Type and pricing not-AtMostOne-to-OffDiagonalPair at DNE [DER-14101, OWE-02, OWE-201]. [Derivation](../dag/derivations/08_spine/der_14100_left_tail_stage1.md).
+
 <a id="chapter-2"></a>
 
 ## 2. Distinction
@@ -483,6 +485,8 @@ A bit is a difference held still. It has two values and one exchange, and everyt
 ### Integrated rung results (2026-11-13)
 
 Each of the four cells into the located reading is now related in Lean to Boolean comprehension, and the locatedness schema is related to the weak law plus unique choice into Bool [DER-400]. This prices the principles; it does not establish their provability, refutability or independence in Lean core without choice [OWE-200, OWE-44]. The above-point Horn converse is now carried on every carrier without decidable equality [DER-403]; the older obligation [OWE-45] remains in the ledger without an automatic bucket promotion. The rung status is met with the price of excluded middle stated, not a claim that all these principles hold in the constructive host.
+
+Stage 1 collapses BinarySelection <-> UniqueChoice and U0FamilySection directly to BinarySelection <-> U0FamilySection by padding {y : Y // R i y} with a Bool flip coordinate, matches UniqueChoiceBool to PartialTests with an EM-free two-fibre Bool equality test, prices pointed initiality at DecidableEq p.H, U0 decidable equality at UniqueChoiceBool, Type-wide DecidableEq at BoolComp, and unrestricted RelUndone totality at EM (with enumerated finite reachability decidable), and separates unconditional finite-source Z/2-equivariant UniqueChoice on Fin n from global Z2Set selector obstructions on triv Unit -> flip Bool and Quot SameFlip -> flip Bool while Kripke-Joyal cover lifting holds [DER-14102, OWE-200, OWE-45, OWE-36]. [Derivation](../dag/derivations/08_spine/der_14100_left_tail_stage1.md).
 
 <a id="chapter-3"></a>
 

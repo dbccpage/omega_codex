@@ -33,15 +33,15 @@ Open obligations: 2599. Ready now: 2243. Second wave: 81. Still blocked: 275.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-201 | 0 | 4 | Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a on… |
+| OWE-201 | 0 | 5 | Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a on… |
 
 ## R2
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-45 | 1 | 2 | Converse of the above-point identification for Horn clause sets without decidable equality |
+| OWE-45 | 1 | 3 | Converse of the above-point identification for Horn clause sets without decidable equality |
+| OWE-200 | 0 | 4 | Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and uniqu… |
 | OWE-44 | 0 | 3 | The four implications into the located reading Bl of the nine readings, in core logic |
-| OWE-200 | 0 | 3 | Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and uniqu… |
 | OWE-20 | 0 | 1 | Two-occupant exchange matrix is diagonally sign-rephasable iff every component is a path or isolated vertex |
 | OWE-110 | 0 | 1 | Operational bridge for the exchange sign: an observation that does not contain the character determines which … |
 
@@ -51,7 +51,7 @@ Open obligations: 2599. Ready now: 2243. Second wave: 81. Still blocked: 275.
 |---|---:|---:|---|
 | OWE-07 | 46 | 4 | Operational Internal Witness Acquisition and Endogenous Rule Invocation (N21) |
 | OWE-120 | 1 | 4 | The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary P… |
-| OWE-36 | 1 | 1 | Totality of the Three-Outcome Leftover Classification After an Identification or Removal |
+| OWE-36 | 1 | 2 | Totality of the Three-Outcome Leftover Classification After an Identification or Removal |
 | OWE-38 | 1 | 1 | Clique-Size Lower Bound on the Split Number of a State of the Carrying-Map Change System |
 | OWE-06 | 0 | 4 | Genesis-to-Window Multiplicity and Finite Carrier Selection Bridge |
 | OWE-13 | 0 | 3 | Endogenous Non-Supplied Multi-Round Rule Acquisition and Repair Persistence (N22) |
