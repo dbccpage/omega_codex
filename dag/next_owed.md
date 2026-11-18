@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
+Open obligations: 2599. Ready now: 2244. Second wave: 80. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -17,7 +17,7 @@ Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 | R2 | 5 | 0 |
 | R3 | 14 | 0 |
 | R4 | 9 | 0 |
-| R5 | 4 | 2 |
+| R5 | 3 | 2 |
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
 | B-PHYS | 10 | 1 |
@@ -85,7 +85,6 @@ Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 | OWE-47 | 4 | 1 | Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Tw… |
 | OWE-49 | 2 | 4 | A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n |
 | OWE-10200 | 0 | 2 | Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower |
-| OWE-10201 | 0 | 1 | Existence of a compression of the cyclic presentation without the divisibility terms |
 
 ## R6
 

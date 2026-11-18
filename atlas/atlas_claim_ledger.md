@@ -42675,11 +42675,11 @@ DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase 
 
 ## OWE-10201 · Existence of a compression of the cyclic presentation without the divisibility terms
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Presentation
 
-compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n &lt;= 12 and all 1 &lt;= m, d &lt;= n off those terms and found a compression (Z/N, step, mod d) -&gt; (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). Owed: a Lean statement for all N, m, d, conjectured from that finite run as: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.
+Discharged by [DER-12202](#der-12202). compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n &lt;= 12 and all 1 &lt;= m, d &lt;= n off those terms and found a compression (Z/N, step, mod d) -&gt; (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). DER-12202 checks, for all N, m, d, the statement conjectured from that finite run: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.
 
-- [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200)
+- [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200) · discharged by [DER-12202](#der-12202)
 
 <a id="der-12201"></a>
 
@@ -42692,6 +42692,18 @@ In lean4/OmegaCodex/HistogramDescent.lean (core only, no imports): a histogram i
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · [Lean](../lean4/OmegaCodex/HistogramDescent.lean) · [Lean receipt](../dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json) · [Rust module](../code/rust/src/presentation/maps_test.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_maps_test.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs) · [Run 003](../dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Derives from: [DER-12200](#der-12200)
+
+<a id="der-12202"></a>
+
+## DER-12202 · A compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Presentation
+
+In lean4/OmegaCodex/ReadoutDescent.lean, with no divisibility terms: for 0 &lt; N and 0 &lt; m, some compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N). dvd_of_compression: N steps return every point of Z/N to itself, so a compression onto Z/m forces m | N. compression_exists_iff_general is that biconditional. fixture_six_four_none: Z/6 onto Z/4 has no compression for any readout, since 4 does not divide 6. fixture_four_four_three: Z/4 onto Z/4 with readout mod 3 has the identity compression, although 3 does not divide 4. The Rust checker ran the existence search with no divisibility terms as run 004 (zmod_run_004.json), n &lt;= 24 and all 1 &lt;= m, d &lt;= n: 4900 claims, 0 disagreements; 216 compressions where m = n and d does not divide m, each the identity; 3704 refuted where m does not divide n; 777 refuted where m divides n, m &lt; n and d does not divide m; 203 where m | n and d | m. Three tests in test_maps_test.rs re-check the packet against a fresh run. Thirteen statement mutations of the Lean module fail to compile, four of them on these four statements. This discharges OWE-10201. Not claimed: other number families (OWE-10200), or any verdict on the working hypothesis that the world is nothing but maps. Finite runs are evidence for the cases run only. The module receipt counts 20 theorems, propext only.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · [Lean](../lean4/OmegaCodex/ReadoutDescent.lean) · [Lean receipt](../dag/derivations/06_wdp_presentation/maps_test/lean.json) · [Rust module](../code/rust/src/presentation/maps_test.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_maps_test.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs) · [Run 004](../dag/derivations/06_wdp_presentation/maps_test/zmod_run_004.json).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Derives from: [DER-12200](#der-12200); discharges [OWE-10201](#owe-10201)
 
 <a id="der-12800"></a>
 

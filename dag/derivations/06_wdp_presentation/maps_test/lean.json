@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/OmegaCodex/ReadoutDescent.lean",
-  "source_sha256": "5350ed9b6e46a2aa5eeae31d94ec025afdcbd06078dc297f5447d21009c7e500",
+  "source_sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
   "direct_imports": {
     "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79"
   },
@@ -12,8 +12,8 @@
     "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 16,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 20,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -55,6 +55,18 @@
       "propext"
     ],
     "fixture_twelve_four_three": [
+      "propext"
+    ],
+    "dvd_of_compression": [
+      "propext"
+    ],
+    "compression_exists_iff_general": [
+      "propext"
+    ],
+    "fixture_six_four_none": [
+      "propext"
+    ],
+    "fixture_four_four_three": [
       "propext"
     ]
   },

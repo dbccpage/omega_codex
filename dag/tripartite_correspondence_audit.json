@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3464 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 635 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2816 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3465 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 636 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2816 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 635 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 334 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2600 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 636 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 335 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2599 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3464,
-    "perfected_count": 635,
+    "total_nodes": 3465,
+    "perfected_count": 636,
     "conditionally_perfected_count": 13,
     "non_perfected_count": 2816,
     "bucket_counts": {
-      "DERIVED": 799,
+      "DERIVED": 800,
       "OWED": 2655,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 788,
+      "lean_verified": 789,
       "lean_partial": 3,
       "lean_missing": 2673,
-      "checks_present": 827,
+      "checks_present": 828,
       "checks_missing": 2637,
-      "gated_nodes": 270,
-      "gated_execution_verified": 88,
+      "gated_nodes": 271,
+      "gated_execution_verified": 89,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 334,
-      "prose_documented": 3464,
+      "rust_mechanized": 335,
+      "prose_documented": 3465,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 812
+      "nodes_with_ungated_checks": 813
     },
-    "lean_formalized_total_theorems": 15654,
+    "lean_formalized_total_theorems": 15658,
     "lean_formalized_total_modules": 601,
     "unique_rust_checks": 579,
-    "nodes_with_rust_checks_count": 827,
+    "nodes_with_rust_checks_count": 828,
     "rust_verified": true,
     "rust_files_present": 1252,
-    "rust_mechanized_nodes_count": 334
+    "rust_mechanized_nodes_count": 335
   },
   "perfected_nodes": [
     "DER-52",
@@ -680,6 +680,7 @@
     "DER-11508",
     "DER-12200",
     "DER-12201",
+    "DER-12202",
     "DER-12800",
     "DER-12801",
     "DER-13000",
@@ -261827,7 +261828,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs",
-              "commit": "3f660c501a966cae4882918d1ed1fa9c964d663f",
+              "commit": "fad17dcd1472817bf9e93f91dbf9694282b9da10",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -261947,14 +261948,12 @@
       "bucket": "OWED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Existence of a compression of the cyclic presentation without the divisibility terms",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-10201). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-12202."
       ],
       "facets": {
         "lean_4": {
@@ -262099,6 +262098,104 @@
           "research_map_refs": [
             "N14",
             "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12202",
+      "code": "MAPS-TEST-ZMOD-COMPRESSION-EXISTS-IFF",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "A compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "OmegaCodex.ReadoutDescent",
+          "source_file": "lean4/OmegaCodex/ReadoutDescent.lean",
+          "receipt_file": "dag/derivations/06_wdp_presentation/maps_test/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "dvd_of_compression",
+            "compression_exists_iff_general",
+            "fixture_six_four_none",
+            "fixture_four_four_three"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+            "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs",
+              "commit": "fad17dcd1472817bf9e93f91dbf9694282b9da10",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_readout_descent_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/maps_test.rs",
+              "code/rust/checks/checks_g07/src/run_maps_test.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/06_wdp_presentation/maps_test/zmod_run_004.json"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N15",
+            "N16"
           ],
           "all_docs_exist": true
         }

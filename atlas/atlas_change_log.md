@@ -6,6 +6,12 @@
 
 Registered `lean4/WitnessedDifference/PowerChartSelector.lean` (27 theorems, core only, imports WitnessedDifference.TwoMoves, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/power_chart_selector.rs`. For exponent p >= 1 and positive weights, the chart w0 |a|^p + w1 |b|^p keeps weight under (a, b) to (a + b, a - b) exactly when the weights are equal and p = 2, at scale 2. L1, unequal weights, exponent 0, zero weights and the swap are recorded as countermodels. Inside this class the laws OWE-15 and OWE-14 name hold; OWE-16 does not follow. Four-point Parseval on Gaussian integers is checked. The term the selector rests on, `mixing_weight_keeping_terms`, is owed by OWE-10300, which bears on IMG-03. No obligation is discharged.
 
+## Compression exists with no divisibility terms (Milestone 2)
+
+[DER-12202](atlas_claim_ledger.md#der-12202) discharges [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+
+ReadoutDescent now carries four further statements, and the module receipt counts 20 theorems, propext only. A compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N), with no divisibility terms. Run 004 records 4,900 claims and 0 disagreements. Thirteen statement mutations of the module fail to compile. Nothing was deleted.
+
 ## A ruler that varies, or only a coordinate change (Milestone 7.4)
 
 [DER-12703](atlas_claim_ledger.md#der-12703) reads the transport class of a step cost from its plaquettes. At p = 5 every self-composer of PR #293 is only a coordinate change. Terms [OWE-10707](atlas_claim_ledger.md#owe-10707); a loop over several steps is owed [OWE-10708](atlas_claim_ledger.md#owe-10708). Nothing was deleted.
