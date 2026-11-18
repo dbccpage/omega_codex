@@ -110,7 +110,7 @@ The CODA architecture is deliberately engineered to **fail closed**. It does not
 
 ### Failure Mode 1: Role Impersonation & Rubber-Stamp Forgery
 
-* **Governing Paper:** `100_role_non_impersonation_and_authority_preservation` (AF-005, §1, §4, §5)
+* **Governing Paper:** `004_role_non_impersonation_and_authority_preservation` (AF-005, §1, §4, §5)
 * **Mathematical Statement:**
   $$\boxed{ p \in \mathcal{P} \not\Rightarrow \mathsf{Auth}(p) }$$
 * **Structural Mechanism:**
@@ -137,7 +137,7 @@ The CODA architecture is deliberately engineered to **fail closed**. It does not
 
 ### Failure Mode 3: The Seven Halt Guards of the Authority Firewall
 
-* **Governing Paper:** `160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems` (AF-001, §1, §3)
+* **Governing Paper:** `027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems` (AF-001, §1, §3)
 * **Mathematical Statement:**
   $$\mathbb{T} = \mathbb{T}_{\mathsf{auth}} \oplus (\mathbb{T}_{\mathrm{res}} + \mathbb{F}_{\mathrm{res}}), \quad \operatorname{Nat}(\Omega_{\Lambda\Omega}, \mathsf{Auth}) = \varnothing$$
 * **Structural Mechanism:**
@@ -159,7 +159,7 @@ The CODA architecture is deliberately engineered to **fail closed**. It does not
 
 ### Failure Mode 4: Non-Terminal Computation & Resource Exhaustion
 
-* **Governing Paper:** `170_finite_authority_and_non_terminal_computation` (AF-003, §1, §4, §9)
+* **Governing Paper:** `028_finite_authority_and_non_terminal_computation` (AF-003, §1, §4, §9)
 * **Mathematical Statement:**
   $$\text{Universal symbol manipulation is not universal authority.}$$
   $$\text{Reasoning authority is not generated; it is terminalized.}$$
@@ -173,7 +173,7 @@ The CODA architecture is deliberately engineered to **fail closed**. It does not
 
 ### Failure Mode 5: The Anomalon Boundary & Residual Invariance
 
-* **Governing Paper:** `180_the_anomalon_boundary` (FOC-002, §0, §1, §3)
+* **Governing Paper:** `029_the_anomalon_boundary` (FOC-002, §0, §1, §3)
 * **Mathematical Statement:**
   $$\mathrm{Real}_0 = \text{Primitive Difference} \cup \text{Structure}$$
   $$[x] \in V / \mathrm{im}(D_0), \qquad \Phi_1([x]) > 0$$
@@ -189,7 +189,7 @@ The CODA architecture is deliberately engineered to **fail closed**. It does not
 
 ### Failure Mode 6: Verification Limits & The Irreducible Trust Root
 
-* **Governing Paper:** `190_authority_firewall_and_verification_limits` (OE-018, §1, §3)
+* **Governing Paper:** `030_authority_firewall_and_verification_limits` (OE-018, §1, §3)
 * **Mathematical Statement:**
   $$\text{Elaboration-is-not-auditing obstruction: A verifier cannot verify its own adequacy.}$$
 * **Structural Mechanism:**

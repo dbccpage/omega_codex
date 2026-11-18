@@ -5,15 +5,29 @@
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 40,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 46,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "addVec_zero": [
+      "Quot.sound"
+    ],
+    "zeroVec_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scaleVec_zero": [
+      "propext",
+      "Quot.sound"
+    ],
     "subVec_as_add": [
       "propext",
+      "Quot.sound"
+    ],
+    "subVec_zero_zero": [
       "Quot.sound"
     ],
     "addVec_subVec_cancel": [
@@ -28,6 +42,10 @@
       "Quot.sound"
     ],
     "vector_head_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.GuardedChainTransport.LinearMap.map_zero": [
       "propext",
       "Quot.sound"
     ],
@@ -117,6 +135,10 @@
       "Quot.sound"
     ],
     "sound_boundary_checker": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.GuardedChainTransport.Cochain.map_zero": [
       "propext",
       "Quot.sound"
     ],

@@ -1,6 +1,6 @@
 from pathlib import Path
 import os,json,hashlib,zipfile,shutil
-source=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\020_contextual_prediction_and_self_certification')
+source=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\001_contextual_prediction_and_self_certification')
 w=Path(r'C:\Users\a343o\.codex\visualizations\2026\10\21\01a15f49-0b77-7152-8513-136fd3bd1071\contextual_review_20261023')
 parent=w.parent/'cp183'
 parent.mkdir(exist_ok=False)

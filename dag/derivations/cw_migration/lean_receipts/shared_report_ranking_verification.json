@@ -6,21 +6,65 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 6,
+  "theorems_checked": 20,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
     "ranking_excludes_cycles": [],
+    "reaches_member": [
+      "propext"
+    ],
     "acyclic_chain_distinct": [
       "propext"
+    ],
+    "tail_covered": [
+      "propext"
+    ],
+    "chain_snoc": [],
+    "dropFirst_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dropFirst_keeps": [
+      "propext"
+    ],
+    "nodup_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_split": [],
+    "bestBelow_ge": [
+      "propext"
+    ],
+    "bestBelow_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "height_outside": [
+      "propext"
+    ],
+    "height_pos": [
+      "propext"
+    ],
+    "height_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "height_dominates": [
+      "propext",
+      "Quot.sound"
     ],
     "acyclic_has_bounded_rank": [
       "propext",
       "Quot.sound"
     ],
     "shared_rank_iff_acyclic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adjacentB_iff": [
       "propext",
       "Quot.sound"
     ],

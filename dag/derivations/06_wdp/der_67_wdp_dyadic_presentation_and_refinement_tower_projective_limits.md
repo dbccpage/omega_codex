@@ -52,7 +52,9 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-67` (`WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-Constructive Lean 4.33.0 port of WitnessedDifference.DyadicPresentation (15 theorems, zero sorry, zero Classical.choice): formalizes dyadic cell refinement towers, two-branch binary extension fibers 2*k and 2*k+1, and projective restriction compatibility relating to OWE-10.
+Constructive Lean 4.33.0 port of WitnessedDifference.DyadicPresentation (15 theorems, zero sorry, zero Classical.choice): dyadic cell orders with inclusion and restriction maps and their composition and pairing compatibility, and the binary restriction fibre: for a < N and b < 2N, b mod N = a iff b = a or b = a + N (restriction_fiber), the two extensions a and a + N being distinct and both restricting to a (lower_extension_restricts, upper_extension_restricts, extensions_distinct), with no unique adjacent extension (no_unique_adjacent_extension); projective restriction compatibility relates to OWE-10. Not established here: the fibre {2a, 2a + 1} of the interleaved binary convention, or a reindexing between the two conventions.
+
+Correction, 2026-11-17 (external review): an earlier version named the fibre 2k, 2k+1; restriction_fiber gives a, a + N.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`

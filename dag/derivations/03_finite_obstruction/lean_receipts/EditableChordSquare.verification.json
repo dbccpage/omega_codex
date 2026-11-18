@@ -11,8 +11,8 @@
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 9,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 23,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -31,16 +31,51 @@
     "faceDefect_applyEdit": [
       "propext"
     ],
+    "edited_defect_zero_iff": [],
     "repair_iff": [
+      "propext"
+    ],
+    "pair_permission": [],
+    "profile_permitted": [
+      "propext"
+    ],
+    "bit_xor_le": [],
+    "profile_cost_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realize_profile": [
+      "propext"
+    ],
+    "realize_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realize_permitted": [
+      "propext"
+    ],
+    "reduced_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduced_attains": [
       "propext"
     ],
     "minimumCost_spec": [
       "propext",
       "Quot.sound"
     ],
+    "can_flatten_face": [
+      "propext"
+    ],
+    "xor_zero_iff": [],
+    "face_edit": [
+      "propext"
+    ],
     "locallyRepairable_iff_separate_edits": [
       "propext"
     ],
+    "local_false_green_table": [],
     "local_false_green_iff": [
       "propext",
       "Quot.sound"

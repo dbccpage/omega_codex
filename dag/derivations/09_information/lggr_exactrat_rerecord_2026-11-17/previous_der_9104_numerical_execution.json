@@ -1,0 +1,21 @@
+{
+  "schema": "omega_codex.lggr_d4_numerical_execution/1",
+  "date": "2026-11-14",
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information d4_ -- --include-ignored",
+  "exit_code": 0,
+  "tests_passed": 5,
+  "tests_ignored": 0,
+  "cases": {
+    "ordered_two_trace_weight_pairs": 1600
+  },
+  "source_sha256_lf": {
+    "lean4/WitnessedDifference/LggrICancellation.lean": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs": "047af8bb77de76e52e30995a8bcddc5a5ef8dc1ec5def97f7ea0fadb8262bade",
+    "dag/derivations/09_information/der_9104/evidence/D4Oracle.lean": "fa746680120b44a620f7982b1a9ac6c733c418de218c37f4d326e049b2343787",
+    "dag/derivations/09_information/der_9104/evidence/comparison.tsv": "68b9e7b44923ccf2272db684a4684be094691a5156213c9448d85cb09b45a032",
+    "dag/derivations/09_information/der_9104/evidence/theorem_types.txt": "d3c829b81c04e208117d7a5b0b7356bb808cb2a9cdc5b536c887bf264665afec"
+  },
+  "log_sha256": "8aa50d191c8a24d1273bb2cb85a6ffdc02b4df3df84be834965d83be8529ec3b",
+  "scope": "Actual Lean/Rust comparison of both pointwise defects, signed and weighted residuals and defect counts for 1600 finite cases, plus input/order/overflow controls."
+}

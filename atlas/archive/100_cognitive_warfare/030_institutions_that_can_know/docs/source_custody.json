@@ -19,5 +19,5 @@
   },
   "cover_note_sha256": "caead904f52f4bdddfa3fbebeb12f5f798e8ca01ba9c61b2de9e2553b9b4034d",
   "scope": "Byte custody and stated receipt bindings, not independent validation of historical execution.",
-  "archive_location": "../180_research/2026_10_23_institutions/supplied_packet (repository only)"
+  "archive_location": "../research/2026_10_23_institutions/supplied_packet (repository only)"
 }

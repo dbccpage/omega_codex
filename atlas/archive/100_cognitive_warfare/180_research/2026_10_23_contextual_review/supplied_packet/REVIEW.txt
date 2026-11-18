@@ -5,7 +5,7 @@ AuthorityEffect: None
 
 Reviewed repository: dbccpage/the_symbol_game
 Pinned commit: e15a9d4ac6298524ce370cae679314aa0fef7585
-Package: omega_engine_atlas/coda_atlas/F004_papers/012_rsi/020_contextual_prediction_and_self_certification
+Package: omega_engine_atlas/coda_atlas/F004_papers/012_rsi/001_contextual_prediction_and_self_certification
 Edition: 1.6.0, dated 2026-10-21
 Pinned source URL:
 https://github.com/dbccpage/the_symbol_game/tree/e15a9d4ac6298524ce370cae679314aa0fef7585/omega_engine_atlas/coda_atlas/F004_papers/012_rsi/001_contextual_prediction_and_self_certification

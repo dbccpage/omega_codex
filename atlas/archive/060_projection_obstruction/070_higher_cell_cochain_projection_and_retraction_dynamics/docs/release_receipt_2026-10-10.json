@@ -40,7 +40,7 @@
       ],
       "passed": true,
       "seconds": 1.688,
-      "output": "PASS static Lean census\nOK 070_higher_cell_cochain_projection_and_retraction_dynamics: Census.lean is up to date\n"
+      "output": "PASS static Lean census\nOK higher_cell_cochain_projection_and_retraction_dynamics: Census.lean is up to date\n"
     },
     {
       "label": "direct Python notebook replay",
@@ -60,7 +60,7 @@
         "verify_deposit.py",
         "--integrity-only",
         "--archive",
-        "C:\\Users\\a343o\\.codex\\worktrees\\main-fresh-20261010\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\papers\\projection_obstruction\\070_higher_cell_cochain_projection_and_retraction_dynamics\\higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip"
+        "C:\\Users\\a343o\\.codex\\worktrees\\main-fresh-20261010\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\papers\\projection_obstruction\\higher_cell_cochain_projection_and_retraction_dynamics\\higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip"
       ],
       "passed": true,
       "seconds": 2.609,
@@ -83,7 +83,7 @@
       "verify_deposit.py",
       "--integrity-only",
       "--archive",
-      "C:\\Users\\a343o\\.codex\\worktrees\\main-fresh-20261010\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\papers\\projection_obstruction\\070_higher_cell_cochain_projection_and_retraction_dynamics\\higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip"
+      "C:\\Users\\a343o\\.codex\\worktrees\\main-fresh-20261010\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\papers\\projection_obstruction\\higher_cell_cochain_projection_and_retraction_dynamics\\higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip"
     ],
     "cwd": "clean extraction",
     "exit_code": 0,

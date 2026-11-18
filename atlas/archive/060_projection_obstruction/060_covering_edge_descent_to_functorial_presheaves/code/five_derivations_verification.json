@@ -109,15 +109,15 @@
         "-o",
         "addopts=",
         "--import-mode=importlib",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py"
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py"
       ],
       "cwd": "/workspace/paper-dag-and-publication-review",
       "environment": {},
       "exit_code": 0,
       "duration_seconds": 6.201,
-      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0\nrootdir: atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves\nconfigfile: pyproject.toml\nplugins: anyio-4.14.2\ncollected 59 items\n\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py . [  1%]\n..........                                                               [ 18%]\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py . [ 20%]\n..................................                                       [ 77%]\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py . [ 79%]\n............                                                             [100%]\n\n============================== 59 passed in 5.69s ==============================\n",
+      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0\nrootdir: atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves\nconfigfile: pyproject.toml\nplugins: anyio-4.14.2\ncollected 59 items\n\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py . [  1%]\n..........                                                               [ 18%]\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py . [ 20%]\n..................................                                       [ 77%]\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py . [ 79%]\n............                                                             [100%]\n\n============================== 59 passed in 5.69s ==============================\n",
       "output_sha256": "77aaadfaa0e58e94b112b988a3a4050c251eb868740d3dc5e30a833e6d6df763",
       "output_bytes": 1359,
       "omitted_prefix": false,
@@ -236,7 +236,7 @@
         ".lake/build/lib/lean/ConcreteIncidence.olean",
         "ConcreteIncidence.lean"
       ],
-      "cwd": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4",
+      "cwd": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4",
       "environment": {
         "PATH": "/workspace/.toolchains/lean-4.34.0-linux/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback"
       },
@@ -256,7 +256,7 @@
         "lean",
         "HeterogeneousIncidence.lean"
       ],
-      "cwd": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4",
+      "cwd": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4",
       "environment": {
         "PATH": "/workspace/.toolchains/lean-4.34.0-linux/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback"
       },
@@ -276,7 +276,7 @@
         "lean",
         "TransportIdentities.lean"
       ],
-      "cwd": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4",
+      "cwd": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4",
       "environment": {
         "PATH": "/workspace/.toolchains/lean-4.34.0-linux/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback"
       },
@@ -293,8 +293,8 @@
       "command": [
         "/workspace/.toolchains/review-venv/bin/ruff",
         "check",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/observed_transport.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py"
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/observed_transport.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py"
       ],
       "cwd": "/workspace/paper-dag-and-publication-review",
       "environment": {},
@@ -331,7 +331,7 @@
         "lean",
         "HeterogeneousIncidence.lean"
       ],
-      "cwd": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4",
+      "cwd": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4",
       "environment": {
         "PATH_prefix": "/workspace/.toolchains/lean-4.34.0-linux/bin"
       },
@@ -343,15 +343,15 @@
     }
   ],
   "source_digests": {
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/observed_transport.py": "ea2e3a9cbea830847eafd36e4629831e0091990a74d4a76ddc78e5b8db37ed9a",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py": "cb4a51d60716b1d1b12ff0c12a17ef30ad731be9124e10cf23cab6c5ece0109a",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/covering_edge_descent.md": "3e54dbf7ce8483f44bbe042368ad5cfb790e74e878591c9215558f101d91e215",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean": "4035f7b3894f55d7b58ed05390b72557b3eee1ddf8a2a4959aa94bb3d383602c",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/TransportIdentities.lean": "95d8ea763628b04f6f225d5c10afe3092d7c13fdf7438b1c0cf96dd7fb51869a",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/lakefile.lean": "4781e6ff995e91d2ab8d672e291b78ab3592c3601dda4c14bb1afc57adcee917",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/lake-manifest.json": "1a3b13c5950bfa08efcd2cc64bac27441421b8fae3cbe956e7e7879ff4a1421c",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/observed_transport.py": "ea2e3a9cbea830847eafd36e4629831e0091990a74d4a76ddc78e5b8db37ed9a",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py": "cb4a51d60716b1d1b12ff0c12a17ef30ad731be9124e10cf23cab6c5ece0109a",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent.md": "3e54dbf7ce8483f44bbe042368ad5cfb790e74e878591c9215558f101d91e215",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean": "4035f7b3894f55d7b58ed05390b72557b3eee1ddf8a2a4959aa94bb3d383602c",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/TransportIdentities.lean": "95d8ea763628b04f6f225d5c10afe3092d7c13fdf7438b1c0cf96dd7fb51869a",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/lakefile.lean": "4781e6ff995e91d2ab8d672e291b78ab3592c3601dda4c14bb1afc57adcee917",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/lake-manifest.json": "1a3b13c5950bfa08efcd2cc64bac27441421b8fae3cbe956e7e7879ff4a1421c",
     "omega_engine/crates_rs/omega_functional/src/protected_linear_quotient.rs": "30d0b0167012892f5e21bc1db08368f20822fd64513afcd9557e926fcff47216",
     "omega_engine/crates_rs/omega_functional/src/path_error.rs": "50d356f08b623d738062f6ed0358ea34dc376763644d3cc5715b75e7528c7adc",
     "omega_engine/crates_rs/omega_functional/tests/observer_transport.rs": "34c0710e8f31e62b054bc5dac1986b3e0d184f253620b6187eff14313d1b7080",

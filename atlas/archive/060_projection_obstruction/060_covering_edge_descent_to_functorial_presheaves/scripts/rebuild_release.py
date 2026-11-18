@@ -15,7 +15,7 @@ from pathlib import Path, PurePosixPath
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE_NAME = "covering_edge_descent_to_functorial_presheaves.zip"
-ARCHIVE_PREFIX = "060_covering_edge_descent_to_functorial_presheaves"
+ARCHIVE_PREFIX = "covering_edge_descent_to_functorial_presheaves"
 ZIP_DATE = (2026, 10, 2, 12, 0, 0)
 
 EXCLUDED_DIRS = {

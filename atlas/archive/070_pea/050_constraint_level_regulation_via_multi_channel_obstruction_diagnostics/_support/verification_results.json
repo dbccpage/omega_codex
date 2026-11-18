@@ -4,7 +4,7 @@
   "publication_status": "PREPARED_REVISION_NOT_UPLOADED",
   "external_deposit_performed": false,
   "cold_archive_replay": {
-    "paper": "130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
+    "paper": "018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
     "verification_exit": 0,
     "tests_exit": 0,
     "verification_output": "OK: complete archive, sidecar and member bytes verified.\nOK: Manifest and two-way sweep checks passed.\nOK: Lean proofs and axiom census verified.\n\nVerification PASSED.\n",
@@ -12,9 +12,9 @@
     "archive_sha256": "ea77f48aea468a93394b07bdb6852c3d69f225d3533b572a8de75b4f7c79539d"
   },
   "isolated_distribution_install": {
-    "paper": "130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
+    "paper": "018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
     "install_exit": 0,
-    "install_output": "Using CPython 3.13.11 interpreter at: C:\\Users\\a343o\\source\\repos\\the_symbol_game\\.venv\\Scripts\\python.exe\nResolved 1 package in 2ms\n   Building paper-018-constraint-regulation @ file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics\n      Built paper-018-constraint-regulation @ file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics\nPrepared 1 package in 1.21s\nInstalled 1 package in 5ms\n + paper-018-constraint-regulation==2.0.3 (from file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics)\n",
+    "install_output": "Using CPython 3.13.11 interpreter at: C:\\Users\\a343o\\source\\repos\\the_symbol_game\\.venv\\Scripts\\python.exe\nResolved 1 package in 2ms\n   Building paper-018-constraint-regulation @ file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics\n      Built paper-018-constraint-regulation @ file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics\nPrepared 1 package in 1.21s\nInstalled 1 package in 5ms\n + paper-018-constraint-regulation==2.0.3 (from file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics)\n",
     "import_exit": 0,
     "import_output": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\16\\01a145cd-4246-7653-965f-396e1a731f67\\installed-018\\mod_constraint_regulation_core.py\n"
   },

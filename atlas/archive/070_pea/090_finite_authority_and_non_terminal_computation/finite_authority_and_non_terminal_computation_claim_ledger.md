@@ -5,7 +5,7 @@ author: "Jeremy H. Carroll"
 date: "2026-10-23"
 ---
 
-**Paper Key:** `001_finite_obstruction_calculus/170_finite_authority_and_non_terminal_computation`  
+**Paper Key:** `001_finite_obstruction_calculus/028_finite_authority_and_non_terminal_computation`  
 **Retired Paper Identity:** `AF-003`  <!-- Retired 2026-08-18. Stamped from lean_identity_map.yaml, which describes the pre-rename tree, and restamped to the Paper Key above. Kept so an old citation to this code meets an explanation rather than nothing. -->
 
 Prepared edition 2.0.3 (2026-10-23). Companion to this paper's inline Appendix D Claim-Type Ledger. Where this file and the paper differ, the paper is canonical.

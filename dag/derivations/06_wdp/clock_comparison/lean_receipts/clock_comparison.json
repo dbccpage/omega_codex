@@ -17,8 +17,8 @@
     "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 18,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 28,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -32,11 +32,43 @@
       "propext",
       "Quot.sound"
     ],
+    "sub_add_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_sub_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_right_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rat_add_right_comm": [
+      "propext",
+      "Quot.sound"
+    ],
     "EventMatch.equalized_iff": [
       "propext",
       "Quot.sound"
     ],
+    "rat_telescope": [
+      "propext",
+      "Quot.sound"
+    ],
     "matched_readouts_iff_potential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_reverse": [
       "propext",
       "Quot.sound"
     ],
@@ -48,6 +80,9 @@
       "propext",
       "Quot.sound"
     ],
+    "select_fin_walks": [
+      "propext"
+    ],
     "finite_connected_potential_iff": [
       "propext",
       "Quot.sound"
@@ -57,6 +92,10 @@
       "Quot.sound"
     ],
     "potentials_differ_by_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_differences": [
       "propext",
       "Quot.sound"
     ],

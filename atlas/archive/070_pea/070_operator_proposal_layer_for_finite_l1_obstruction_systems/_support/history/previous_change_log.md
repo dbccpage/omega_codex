@@ -1,5 +1,5 @@
 # Change Log: Operator Dynamics and Structural Constraints in L1 Obstruction Systems
-## 150_operator_proposal_layer_for_finite_l1_obstruction_systems (Zenodo Record 20213064)
+## 026_operator_proposal_layer_for_finite_l1_obstruction_systems (Zenodo Record 20213064)
 
 **Authority Nonclaim:** This change log records structural, theoretical, and editorial revisions. It carries no operational authority or institutional standing.
 
@@ -92,7 +92,7 @@ Narrowed the four rows that were labeled proved to the finite sentences elaborat
 ### Version 2.0.0 (2026-10-07)
 
 * **Repository Canonicalization & Clean Architecture:**
-  * Canonicalized under `001_finite_obstruction_calculus/150_operator_proposal_layer_for_finite_l1_obstruction_systems`.
+  * Canonicalized under `001_finite_obstruction_calculus/026_operator_proposal_layer_for_finite_l1_obstruction_systems`.
   * Harmonized with Zenodo Record `20213064` (DOI: `10.5281/zenodo.20213064`).
 * **Jargon & House Language Eradication:**
   * Removed internal esoteric terminology, compliance notes, and Mechanism Inventory tables.

@@ -34,8 +34,8 @@
         "-o",
         "addopts=",
         "--import-mode=importlib",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_gauge_rectification.py"
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_gauge_rectification.py"
       ],
       "exit_code": 0,
       "passed": 48,
@@ -75,7 +75,7 @@
       "cwd": "repository root",
       "command": [
         "/workspace/.toolchains/lean-4.34.0-linux/bin/lean",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean"
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean"
       ],
       "environment": {
         "LEAN_PATH": "/workspace/.toolchains/mathlib4-v4.34.0/.lake/build/lib/lean:/workspace/.toolchains/mathlib4-v4.34.0/.lake/packages/batteries/.lake/build/lib/lean:/workspace/.toolchains/mathlib4-v4.34.0/.lake/packages/Qq/.lake/build/lib/lean:/workspace/.toolchains/mathlib4-v4.34.0/.lake/packages/aesop/.lake/build/lib/lean:/workspace/.toolchains/mathlib4-v4.34.0/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/.toolchains/mathlib4-v4.34.0/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/.toolchains/mathlib4-v4.34.0/.lake/packages/plausible/.lake/build/lib/lean:/workspace/.toolchains/mathlib4-v4.34.0/.lake/packages/importGraph/.lake/build/lib/lean"
@@ -102,9 +102,9 @@
         "-o",
         "addopts=",
         "--import-mode=importlib",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_review_boundaries.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_curved_bicomplex.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_quantum_sheaf_contextuality.py"
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_review_boundaries.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_curved_bicomplex.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_quantum_sheaf_contextuality.py"
       ],
       "exit_code": 0,
       "passed": 25,
@@ -301,14 +301,14 @@
   "source_sha256": {
     "omega_engine/crates_rs/omega_homology/src/restriction_dga.rs": "28b57a61fdacbf43acc2edf147db989118215d4e232b26eb50334765e8985d7c",
     "omega_engine/crates_rs/omega_homology/tests/restriction_dga.rs": "90737364c276bfb15c2cd14af236e5e0b902f2b3dd353b88a798e50492b00106",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_dga.py": "7ab53fbd907f8052b0816beb3336f7b2e425a4d94ae856a3d257e8de4bd43922",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_examples.py": "6603826c2f23d30a08e4facdd9ee784a7a5115cfe4cff7005b5b2c5efdef1204",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_gauge_rectification.py": "00acbfebaff2615edb2f6ba9065d788542f37b74835daa5f7033522904dd459c",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py": "3e58a39519f8030647b7b9659bb2dd2a1011721d21c5d81e081ce17ee874c94c",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/covering_edge_descent.md": "f767b9cb9b3ea80a76ac028b78be9b4478571cd9e2a3930fb53dd7a6335856fb",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/covering_edge_descent_claim_ledger.yaml": "f3c323345df6352c5a11e89f3d91bb57566709cb0e7b693a25d5a59f9b9e241e",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean": "7325faa7e55d87fd5d3391fbab8af8aa3fdf2960436f909a4c07d728e8181a04",
-    "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/lakefile.lean": "9c7b9f40f4449abd67afb62f6eec13141f323ba91552182b63cb2ea5bad93274"
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/operator_incidence_dga.py": "7ab53fbd907f8052b0816beb3336f7b2e425a4d94ae856a3d257e8de4bd43922",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/operator_incidence_examples.py": "6603826c2f23d30a08e4facdd9ee784a7a5115cfe4cff7005b5b2c5efdef1204",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_gauge_rectification.py": "00acbfebaff2615edb2f6ba9065d788542f37b74835daa5f7033522904dd459c",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py": "3e58a39519f8030647b7b9659bb2dd2a1011721d21c5d81e081ce17ee874c94c",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent.md": "f767b9cb9b3ea80a76ac028b78be9b4478571cd9e2a3930fb53dd7a6335856fb",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent_claim_ledger.yaml": "f3c323345df6352c5a11e89f3d91bb57566709cb0e7b693a25d5a59f9b9e241e",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean": "7325faa7e55d87fd5d3391fbab8af8aa3fdf2960436f909a4c07d728e8181a04",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/lakefile.lean": "9c7b9f40f4449abd67afb62f6eec13141f323ba91552182b63cb2ea5bad93274"
   },
   "historical_artifacts": "Original source archives, lean4/manifest.json and previous receipts were preserved."
 }

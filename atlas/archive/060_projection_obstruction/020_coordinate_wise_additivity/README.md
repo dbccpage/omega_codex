@@ -20,7 +20,7 @@ Finite combinatorial base case: edge locality + coordinate permutation symmetry 
 ## Verify (production code)
 
 ```bash
-cd atlas/papers/projection_obstruction/020_coordinate_wise_additivity
+cd atlas/papers/projection_obstruction/coordinate_wise_additivity
 uv sync --frozen --extra notebooks --extra dev
 uv run --frozen --extra dev python -m pytest code/tests -q -p no:debugging \
   --cov=code --cov-branch --cov-report=term-missing --cov-fail-under=95

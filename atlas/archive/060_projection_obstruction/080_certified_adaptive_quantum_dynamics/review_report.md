@@ -60,7 +60,7 @@ The final release check and archive extraction commands are:
 ~~~bash
 python scripts/rebuild_release.py --check
 python verify_deposit.py --skip-lean
-# Within the extracted 080_certified_adaptive_quantum_dynamics directory:
+# Within the extracted certified_adaptive_quantum_dynamics directory:
 python verify_deposit.py --extracted --skip-lean
 ~~~
 

@@ -1,6 +1,6 @@
 """
 006 Vector And Quantum Observer Geometries Core Evaluator Module.
-Paper: GS-003 (050_vector_and_quantum_observer_geometries)
+Paper: GS-003 (vector_and_quantum_observer_geometries)
 AuthorityEffect: None.
 """
 
@@ -20,7 +20,7 @@ from demonstrations import (
 class PaperEvaluator:
     """Core evaluation and verification harness for Paper 006."""
 
-    paper_id: str = "050_vector_and_quantum_observer_geometries"
+    paper_id: str = "vector_and_quantum_observer_geometries"
 
     def evaluate(self) -> Dict[str, Any]:
         """

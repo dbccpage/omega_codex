@@ -7,7 +7,7 @@ if not exist "%NB%" (
   exit /b 1
 )
 echo.
-echo  Refutation sandbox launcher — 020_coordinate_wise_additivity
+echo  Refutation sandbox launcher — coordinate_wise_additivity
 echo  Package root: %CD%
 echo  Opening:      %NB%
 echo  Deps: locked pyproject notebook extra via uv

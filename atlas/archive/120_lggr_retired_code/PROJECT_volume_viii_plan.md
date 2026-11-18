@@ -23,7 +23,7 @@ The LGGR Volume VIII advancement establishes online, streaming detection of comp
 4. **Lean 4 Formalization (`lean4/LggrVIII.lean`)**:
    - 12 formal theorems formalizing online prefix discovery, collision monotonicity, prefix vs endpoint admissibility, and boundary-sufficient certificates.
    - Zero `sorry`, zero custom axioms, builds cleanly under Lean 4.35.0.
-5. **Volume VIII Paper Package (`atlas/archive/papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/`)**:
+5. **Volume VIII Paper Package (`atlas/archive/papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/`)**:
    - Markdown manuscript, 14-row typed claim ledger (`C-01` to `C-14`), companion code, receipts, and mirrored `lean4/`.
 6. **Cookbooks & Wiki Sync (`code/rust/src/practitioner.rs`, Wiki repo)**:
    - 4 runnable Rust derivation fixtures.
@@ -54,7 +54,7 @@ Every feature from the survey phase is inventoried and assigned to a milestone.
 | F14 | Offline deterministic replay | JSON trace artifacts in `dag/derivations/07_recorded_receipts/live_benchmarks/` replayable without network | M2 | R2.2, Acceptance |
 | F15 | Lean 4 online discovery theorems | 12 theorems in `lean4/LggrVIII.lean` (collision monotonicity, prefix separation, etc.) | M3 | R3 |
 | F16 | Lean 4 axiom audit | `lean4/CheckAxioms.lean` verifying zero `sorry` and standard core axioms only | M3 | R3, Acceptance |
-| F17 | Volume VIII manuscript | `atlas/archive/papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/` manuscript | M4 | R3 |
+| F17 | Volume VIII manuscript | `atlas/archive/papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/` manuscript | M4 | R3 |
 | F18 | Volume VIII claim ledger | 14-row typed claim ledger (`C-01` to `C-14`) with proof/code/receipt bindings | M4 | R3 |
 | F19 | Volume VIII companion code & tests | Standalone companion code and tests matching paper claims | M4 | R3 |
 | F20 | 4 Practitioner Cookbooks | Fixtures in `code/rust/src/practitioner.rs` | M5 | R4 |
@@ -75,7 +75,7 @@ Every feature from the survey phase is inventoried and assigned to a milestone.
 | M1 | Core Streaming Monitor & Zipapp CLI | `lggr/streaming.py`, `lggr/__init__.py`, `lggr/__main__.py`, zipapp packaging, unit tests | none | PLANNED |
 | M2 | Live Swarm Benchmarks & Replay | OpenRouter runner, Tests 1–4, empirical NGD/PGD, offline replay JSON artifacts | M1 | PLANNED |
 | M3 | Lean 4 Formalization | `lean4/LggrVIII.lean`, `CheckAxioms.lean`, lake build verification (zero sorry/axioms) | none | PLANNED |
-| M4 | Volume VIII Paper Package | `atlas/archive/papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/` manuscript, claim ledger, companion | M1, M2, M3 | PLANNED |
+| M4 | Volume VIII Paper Package | `atlas/archive/papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/` manuscript, claim ledger, companion | M1, M2, M3 | PLANNED |
 | M5 | Cookbooks, Docs & Wiki Sync | `code/rust/src/practitioner.rs`, `README.md`, monograph index, wiki repo update, `MANIFEST.sha256`, git commit/push | M1, M2, M3, M4 | PLANNED |
 | M-FINAL | Final Milestone: E2E Pass & Hardening | Pass 100% E2E tests, Phase 2 Tier 5 adversarial hardening, zero-violation forensic audit | M-TEST, M1, M2, M3, M4, M5 | PLANNED |
 

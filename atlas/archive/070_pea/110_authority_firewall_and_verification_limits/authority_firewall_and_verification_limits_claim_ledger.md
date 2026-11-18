@@ -1,6 +1,6 @@
 # Claim Ledger: The Authority Firewall and Verification Limits (Paper 030)
 
-**Paper Key:** `001_finite_obstruction_calculus/190_authority_firewall_and_verification_limits`  
+**Paper Key:** `001_finite_obstruction_calculus/030_authority_firewall_and_verification_limits`  
 **Paper:** `authority_firewall_and_verification_limits_monograph.md`  
 **Series:** `001_finite_obstruction_calculus`  
 **Date:** 2026-10-08  

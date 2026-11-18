@@ -1,7 +1,7 @@
 Claim Ledger — GS-002: SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks
 ===================================================================================
 
-**Paper Key:** `000_coda/foc/040_so_k_invariant_gauge_classification`  
+**Paper Key:** `000_coda/foc/so_k_invariant_gauge_classification`  
 **Paper Identity:** `GS-002` (`so_k_invariant_gauge_classification.md`, canonical version: `v2.0.0`)  
 **Legacy Paper Identity:** `Paper 002` / `Paper 006`  
 

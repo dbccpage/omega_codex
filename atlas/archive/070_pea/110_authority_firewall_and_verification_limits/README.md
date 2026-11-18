@@ -4,7 +4,7 @@
 
 Author: Jeremy H. Carroll  
 Series: `001_finite_obstruction_calculus`  
-Paper Key: `001_finite_obstruction_calculus/190_authority_firewall_and_verification_limits`  
+Paper Key: `001_finite_obstruction_calculus/030_authority_firewall_and_verification_limits`  
 Version: 2.2.0 (2026-10-08)  
 License: Creative Commons Attribution 4.0 International (CC-BY-4.0) / MIT (Code)  
 Concept DOI: [10.5281/zenodo.pending](https://zenodo.org/records/pending) *(Provisional pre-deposit identifier)*

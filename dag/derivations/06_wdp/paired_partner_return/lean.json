@@ -32,17 +32,30 @@
     "lean4/WitnessedDifference/SignedCycleWeightBlocks.lean": "78fd2bed2649401010271de154501cb92f16ad7f60d35671364a76e3a517e466"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 10,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "injective_of_involution": [],
     "combined_injective": [],
     "combined_identity_iff": [],
+    "swapped_right_inverse": [],
     "combined_inverse": [],
     "combined_square_identity_iff": [],
+    "reverse_step": [],
+    "reverse_advance": [],
+    "partner_outside_cycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoRows_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eightIndex_injective": [],
     "exact_four_embeds_eight": [
       "propext",
       "Quot.sound"

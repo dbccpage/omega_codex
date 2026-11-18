@@ -13,7 +13,7 @@ else
   NB="${NBS[0]}"
 fi
 echo
-echo " Interactive notebook launcher — 030_m_compatible_gauge_classification"
+echo " Interactive notebook launcher — m_compatible_gauge_classification"
 echo " Package root: $(pwd)"
 echo " Opening:      ${NB}"
 echo " Deps: jupyter + ipywidgets + numpy + matplotlib via uv"

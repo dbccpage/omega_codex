@@ -2,7 +2,7 @@ from pathlib import Path
 import datetime,hashlib,json,shutil,subprocess,zipfile
 n=Path(__file__).parent
 d=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\002_projection_obstruction\036_bell_positive_extensions_and_projection_residuals')
-research=d.parent/'180_research';stem='2026_10_23_bell_lp_tangent_release'
+research=d.parent/'research';stem='2026_10_23_bell_lp_tangent_release'
 
 def sha(p):
  with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
@@ -72,6 +72,6 @@ SHA-256: `{sha(a)}`
 
 The companion JSON and raw logs bind commands, durations, theorem names, source and archive digests, clean extraction, and PDF inspection. Historical archives and receipts are retained. Infinite-dimensional trace-class conversions, full isotropic repair-cost sharpness, Mermin/cohomology results, and general trajectory remainder derivations remain outside the census. No Git commit or publication was performed.
 '''
- (180_research/(stem+'.md')).write_text(text,encoding='utf-8',newline='\n')
+ (research/(stem+'.md')).write_text(text,encoding='utf-8',newline='\n')
  print('Recorded release:',research/(stem+'.md'));print('Archive sha256:',sha(a))
 if __name__=='__main__':main()

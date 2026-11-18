@@ -1,9 +1,9 @@
 import core
 
 /-!
-# 010_lggr_i_evaluated_path_kernels
+# lggr_i_evaluated_path_kernels
 
-Paper Key: `finite_obstruction_calculus/012_local_green_global_red_foundational_series/parts/010_lggr_i_evaluated_path_kernels`
+Paper Key: `finite_obstruction_calculus/012_local_green_global_red_foundational_series/parts/lggr_i_evaluated_path_kernels`
 
 AuthorityEffect: None.
 Anchoring: `sealed-derivation-v1` (`3100c4e`).

@@ -14,14 +14,14 @@ ESTATE_ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE_ROOT = Path(__file__).resolve().parents[4]
 
 PO000_DIR = ESTATE_ROOT / "projection_obstruction_paper"
-PO001_DIR = ESTATE_ROOT / "060_covering_edge_descent_to_functorial_presheaves"
-PO006_DIR = ESTATE_ROOT / "050_vector_and_quantum_observer_geometries"
-PO007_DIR = ESTATE_ROOT / "030_m_compatible_gauge_classification"
-PO008_DIR = ESTATE_ROOT / "040_so_k_invariant_gauge_classification"
-PO009_DIR = ESTATE_ROOT / "020_coordinate_wise_additivity"
-PO033_DIR = ESTATE_ROOT / "080_certified_adaptive_quantum_dynamics"
-PO034_DIR = ESTATE_ROOT / "070_higher_cell_cochain_projection_and_retraction_dynamics"
-PO035_DIR = ESTATE_ROOT / "090_zero_container_relational_spacetime_and_witness_holonomy"
+PO001_DIR = ESTATE_ROOT / "covering_edge_descent_to_functorial_presheaves"
+PO006_DIR = ESTATE_ROOT / "vector_and_quantum_observer_geometries"
+PO007_DIR = ESTATE_ROOT / "m_compatible_gauge_classification"
+PO008_DIR = ESTATE_ROOT / "so_k_invariant_gauge_classification"
+PO009_DIR = ESTATE_ROOT / "coordinate_wise_additivity"
+PO033_DIR = ESTATE_ROOT / "certified_adaptive_quantum_dynamics"
+PO034_DIR = ESTATE_ROOT / "higher_cell_cochain_projection_and_retraction_dynamics"
+PO035_DIR = ESTATE_ROOT / "zero_container_relational_spacetime_and_witness_holonomy"
 
 
 @dataclass(frozen=True)
@@ -47,7 +47,7 @@ ALL_PACKAGES: dict[str, PackageSpec] = {
     ),
     "001": PackageSpec(
         pkg_id="001",
-        name="060_covering_edge_descent_to_functorial_presheaves",
+        name="covering_edge_descent_to_functorial_presheaves",
         path=PO001_DIR,
         manuscript_name="covering_edge_descent.md",
         pytest_command=[sys.executable, "-m", "pytest", "code/tests", "-q", "-p", "no:cacheprovider"],
@@ -56,7 +56,7 @@ ALL_PACKAGES: dict[str, PackageSpec] = {
     ),
     "006": PackageSpec(
         pkg_id="006",
-        name="050_vector_and_quantum_observer_geometries",
+        name="vector_and_quantum_observer_geometries",
         path=PO006_DIR,
         manuscript_name="vector_and_quantum_observer_geometries.md",
         pytest_command=[sys.executable, "-m", "pytest", "code/tests", "-q"],
@@ -65,7 +65,7 @@ ALL_PACKAGES: dict[str, PackageSpec] = {
     ),
     "007": PackageSpec(
         pkg_id="007",
-        name="030_m_compatible_gauge_classification",
+        name="m_compatible_gauge_classification",
         path=PO007_DIR,
         manuscript_name="m_compatible_gauge_classification.md",
         pytest_command=[sys.executable, "-m", "pytest", "code/tests", "-q"],
@@ -74,7 +74,7 @@ ALL_PACKAGES: dict[str, PackageSpec] = {
     ),
     "008": PackageSpec(
         pkg_id="008",
-        name="040_so_k_invariant_gauge_classification",
+        name="so_k_invariant_gauge_classification",
         path=PO008_DIR,
         manuscript_name="so_k_invariant_gauge_classification.md",
         pytest_command=[sys.executable, "-m", "pytest", "code/tests", "-q", "--cov=code", "--cov-branch", "--cov-fail-under=95"],
@@ -83,7 +83,7 @@ ALL_PACKAGES: dict[str, PackageSpec] = {
     ),
     "009": PackageSpec(
         pkg_id="009",
-        name="020_coordinate_wise_additivity",
+        name="coordinate_wise_additivity",
         path=PO009_DIR,
         manuscript_name="coordinate_wise_additivity.md",
         pytest_command=[sys.executable, "-m", "pytest", "code/tests", "-q"],
@@ -92,7 +92,7 @@ ALL_PACKAGES: dict[str, PackageSpec] = {
     ),
     "033": PackageSpec(
         pkg_id="033",
-        name="080_certified_adaptive_quantum_dynamics",
+        name="certified_adaptive_quantum_dynamics",
         path=PO033_DIR,
         manuscript_name="certified_adaptive_quantum_dynamics.md",
         pytest_command=[sys.executable, "-m", "pytest", "code/tests", "-q"],
@@ -101,7 +101,7 @@ ALL_PACKAGES: dict[str, PackageSpec] = {
     ),
     "034": PackageSpec(
         pkg_id="034",
-        name="070_higher_cell_cochain_projection_and_retraction_dynamics",
+        name="higher_cell_cochain_projection_and_retraction_dynamics",
         path=PO034_DIR,
         manuscript_name="higher_cell_cochain_projection_and_retraction_dynamics.md",
         pytest_command=[sys.executable, "-m", "pytest", "code/tests", "-q", "--import-mode=importlib"],
@@ -110,7 +110,7 @@ ALL_PACKAGES: dict[str, PackageSpec] = {
     ),
     "035": PackageSpec(
         pkg_id="035",
-        name="090_zero_container_relational_spacetime_and_witness_holonomy",
+        name="zero_container_relational_spacetime_and_witness_holonomy",
         path=PO035_DIR,
         manuscript_name="zero_container_relational_spacetime_and_witness_holonomy.md",
         pytest_command=[sys.executable, "-m", "pytest", "code/tests", "-q"],

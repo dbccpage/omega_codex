@@ -5,8 +5,8 @@
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 31,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 33,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -23,6 +23,8 @@
     "closure_charge_le_opnorm_mul_phi": [],
     "closure_ratio_bound_of_infimum": [],
     "closure_ratio_signature": [],
+    "sumOver_nil": [],
+    "sumOver_cons": [],
     "sumOver_add": [
       "propext",
       "Quot.sound"

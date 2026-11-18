@@ -1,0 +1,128 @@
+{
+  "schema": "omega_codex.lggr_e9_numerical_execution/1",
+  "date": "2026-11-14",
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e9_ -- --include-ignored",
+  "environment": {
+    "OMEGA_RECORD_E9": "0"
+  },
+  "exit_code": 0,
+  "tests_passed": 4,
+  "tests_ignored": 0,
+  "cases": {
+    "ordered_lists": 73,
+    "min_length": 0,
+    "max_length": 2,
+    "ordered_pairs": 5329,
+    "complete_eight_conjunct_witnesses": 72,
+    "equal_length_local_global_signed_sum_pairs": 729,
+    "profile_fields_compared": 8,
+    "pair_conjuncts_compared": 8,
+    "corrupted_comparison_tables_rejected": 16,
+    "actual_lean_execution": true,
+    "checks": [
+      "exact ordered published fixture and all eight count values",
+      "all eight source/Omega pair conclusions",
+      "empty counts, negative signed value, reversal and duplicate multiplicity",
+      "complete and partial dashboard collisions",
+      "profile and pair coverage and identity/order"
+    ]
+  },
+  "fixture": {
+    "path": "dag/derivations/09_information/der_9113/evidence/fixture.tsv",
+    "format": "name followed by ordered three-bit local-left/local-right/global verdicts",
+    "clean": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "cancelling": [
+      [
+        true,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "source_clean_maps_to": "EvaluatorGluingDefect.sampleD",
+    "source_cancelling_maps_to": "EvaluatorGluingDefect.sampleC",
+    "omega_witness_orientation": "C then D; the adapter proves common length by reflexivity and reverses the other seven equality/inequality conclusions.",
+    "profile_fields": [
+      "length",
+      "local",
+      "global",
+      "signed",
+      "egd",
+      "ngd",
+      "pgd",
+      "zdr"
+    ],
+    "clean_profile": [
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "cancelling_profile": [
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      0
+    ]
+  },
+  "comparison": {
+    "path": "dag/derivations/09_information/der_9113/evidence/comparison.tsv",
+    "rows": 5402,
+    "profile_rows": 73,
+    "pair_rows": 5329,
+    "format": "S index code length local global signed EGD NGD PGD ZDR; then P left-index right-index eight-bit-conjunction-mask",
+    "sha256_raw": "774488c74dca2e385680c6caba4ff4d33543b283dba7c8630c3f1efb3cf19375"
+  },
+  "separate_lean_mutation_tests": {
+    "tests_passed": 4,
+    "false_variants_rejected": 18,
+    "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
+    "receipt": "docs/gated_execution_receipts/test_lggr_two_rate_dashboard.json",
+    "commit": "53206406e20d96590b0874d9306242bba47985da"
+  },
+  "source_sha256_lf": {
+    "lean4/WitnessedDifference/LggrITwoRateDashboard.lean": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119",
+    "code/rust/src/spine/information/lggr_two_rate_dashboard.rs": "087d8600422da6a95e3ed5b8298702a0badcae296e679d45f478255d68a3aa1c",
+    "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs": "ee89acbff61ce24abac06c9a8a00e6ff3c127264cdd03096ef9a3137453d237e",
+    "dag/derivations/09_information/der_9113/evidence/E9Oracle.lean": "c46fe36d07a6505a07c9817fee6c096c299536b9d963d35389803d0a4f65ba11",
+    "dag/derivations/09_information/der_9113/evidence/theorem_types.txt": "3eb27a6fadcad17b9a95780e26e6eb7fb7130a444e6a8b1efe0aa4da7cde0651",
+    "dag/derivations/09_information/der_9113/evidence/fixture.tsv": "8a163735774380a4fd13cc3a3c0b8fc8e930d8bb66c836489cb5a478cfdbb236",
+    "dag/derivations/09_information/der_9113/evidence/comparison.tsv": "774488c74dca2e385680c6caba4ff4d33543b283dba7c8630c3f1efb3cf19375",
+    "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+    "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+    "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
+    "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+    "lean4/WitnessedDifference/LggrIDecomposition.lean": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
+    "lean4/WitnessedDifference/LggrISignedBalance.lean": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
+    "code/rust/src/spine/information/lggr_signed_balance.rs": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+  },
+  "log_sha256": "758eeb90bb9761cd2c5951d4746c08227ed22b6ea6ecc4e5b176b7622020d0de",
+  "log_path": "dag/derivations/09_information/der_9113/evidence/numerical_execution.txt",
+  "scope": "Complete E9 two-rate witness: exact ordered clean/cancelling lists and all eight published conclusions. All five source leaf proofs and complete root delegation are reused unchanged after LF normalization; the entire source leaf is already axiom-free. Exact maps identify the same Omega sampleD/sampleC in reversed witness order, and a second derivation proves the common length directly and transports the other seven conjuncts of the current Omega theorem through E1/E2/E6 adapters. Nine active declarations are axiom-free. Rust independently combines Boolean class counts and signed occurrence counts, checking all eight actual profile values before all eight pair conclusions on 73 lists of lengths zero through two and their 5329 ordered pairs. The bounded census is separate from the published existential witness. Equal normalized rates are asserted only for the common positive length-two published fixture; empty-list checks concern counts only. No empirical evaluator adequacy, minimality or complete publication-migration claim."
+}

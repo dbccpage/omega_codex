@@ -211,14 +211,14 @@
         "-o",
         "addopts=",
         "--import-mode=importlib",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_loss_curvature.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py"
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_loss_curvature.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py"
       ],
       "cwd": "/workspace/paper-dag-and-publication-review",
       "environment": {},
       "exit_code": 0,
       "duration_seconds": 0.723,
-      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0\nrootdir: atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves\nconfigfile: pyproject.toml\nplugins: anyio-4.14.2\ncollected 26 items\n\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_loss_curvature.py . [  3%]\n............                                                             [ 50%]\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py . [ 53%]\n............                                                             [100%]\n\n============================== 26 passed in 0.28s ==============================\n",
+      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0\nrootdir: atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves\nconfigfile: pyproject.toml\nplugins: anyio-4.14.2\ncollected 26 items\n\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_loss_curvature.py . [  3%]\n............                                                             [ 50%]\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py . [ 53%]\n............                                                             [100%]\n\n============================== 26 passed in 0.28s ==============================\n",
       "status": "PASS"
     },
     {
@@ -230,14 +230,14 @@
         "-o",
         "addopts=",
         "--import-mode=importlib",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_gauge_rectification.py"
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_gauge_rectification.py"
       ],
       "cwd": "/workspace/paper-dag-and-publication-review",
       "environment": {},
       "exit_code": 0,
       "duration_seconds": 6.127,
-      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0\nrootdir: atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves\nconfigfile: pyproject.toml\nplugins: anyio-4.14.2\ncollected 50 items\n\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py . [  2%]\n..................................                                       [ 70%]\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_gauge_rectification.py . [ 72%]\n..............                                                           [100%]\n\n============================== 50 passed in 5.68s ==============================\n",
+      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0\nrootdir: atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves\nconfigfile: pyproject.toml\nplugins: anyio-4.14.2\ncollected 50 items\n\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_operator_incidence_dga.py . [  2%]\n..................................                                       [ 70%]\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_gauge_rectification.py . [ 72%]\n..............                                                           [100%]\n\n============================== 50 passed in 5.68s ==============================\n",
       "status": "PASS"
     },
     {
@@ -249,15 +249,15 @@
         "-o",
         "addopts=",
         "--import-mode=importlib",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_review_boundaries.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_ddc_and_downmap_mutations.py",
-        "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_quantum_sheaf_contextuality.py"
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_review_boundaries.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_ddc_and_downmap_mutations.py",
+        "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_quantum_sheaf_contextuality.py"
       ],
       "cwd": "/workspace/paper-dag-and-publication-review",
       "environment": {},
       "exit_code": 0,
       "duration_seconds": 0.495,
-      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0\nrootdir: atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves\nconfigfile: pyproject.toml\nplugins: anyio-4.14.2\ncollected 23 items\n\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_review_boundaries.py . [  4%]\n...........                                                              [ 52%]\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_ddc_and_downmap_mutations.py . [ 56%]\n...                                                                      [ 69%]\atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_quantum_sheaf_contextuality.py . [ 73%]\n......                                                                   [100%]\n\n============================== 23 passed in 0.15s ==============================\n",
+      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0\nrootdir: atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves\nconfigfile: pyproject.toml\nplugins: anyio-4.14.2\ncollected 23 items\n\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_review_boundaries.py . [  4%]\n...........                                                              [ 52%]\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_ddc_and_downmap_mutations.py . [ 56%]\n...                                                                      [ 69%]\atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_quantum_sheaf_contextuality.py . [ 73%]\n......                                                                   [100%]\n\n============================== 23 passed in 0.15s ==============================\n",
       "status": "PASS"
     },
     {
@@ -268,7 +268,7 @@
         "lean",
         "ConcreteIncidence.lean"
       ],
-      "cwd": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4",
+      "cwd": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4",
       "environment": {
         "PATH": "/workspace/.toolchains/lean-4.34.0-linux/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback"
       },
@@ -285,7 +285,7 @@
         "lean",
         "FlatLossAndCurvature.lean"
       ],
-      "cwd": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4",
+      "cwd": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4",
       "environment": {
         "PATH": "/workspace/.toolchains/lean-4.34.0-linux/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback"
       },
@@ -302,7 +302,7 @@
         "lean",
         "AllDegreeCurvature.lean"
       ],
-      "cwd": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4",
+      "cwd": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4",
       "environment": {
         "PATH": "/workspace/.toolchains/lean-4.34.0-linux/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback"
       },
@@ -419,35 +419,35 @@
       "sha256": "03e6f443b261324e70011acd104e1941b49cc9aa88728bb2822bee0e83e4f136"
     },
     {
-      "path": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/certified_geometry.py",
+      "path": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/certified_geometry.py",
       "sha256": "603f2112824cd7ad86352f028975c9f49c9a171cf3129b4a8a7217ed979152a1"
     },
     {
-      "path": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/loss_curvature.py",
+      "path": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/loss_curvature.py",
       "sha256": "033b26845190e1a48cd4a0a815817d6bb13850bcbd0aa2f54a2726589977bd0f"
     },
     {
-      "path": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py",
+      "path": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_certified_geometry.py",
       "sha256": "7fea28cd54f5be096aaeb687059f96d6a9b67504c0d048b652e994f52df94c9a"
     },
     {
-      "path": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests/test_loss_curvature.py",
+      "path": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_loss_curvature.py",
       "sha256": "a4992bf8352e4c5ec9f8b3f9e4af7a2e9785c9868cfdd794735daeb36cf2b305"
     },
     {
-      "path": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean",
+      "path": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean",
       "sha256": "9328c081d793dd0211472fa7f00fb2db342e0713800025ed89ea56b46c70dfd1"
     },
     {
-      "path": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/FlatLossAndCurvature.lean",
+      "path": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/FlatLossAndCurvature.lean",
       "sha256": "bae0816fb203dc228c031a9f89ebf63e44adcfbaa84e9e4421c0872381462c8b"
     },
     {
-      "path": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/lake-manifest.json",
+      "path": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/lake-manifest.json",
       "sha256": "1a3b13c5950bfa08efcd2cc64bac27441421b8fae3cbe956e7e7879ff4a1421c"
     },
     {
-      "path": "atlas/papers/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/lakefile.lean",
+      "path": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/lakefile.lean",
       "sha256": "42af0021f143c59e2917792bf0f2c31c02f27e94a000c6fd82476bc31d4b7307"
     },
     {

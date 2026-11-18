@@ -1,8 +1,8 @@
 {
   "programme": "finite_obstruction_calculus/local_green_global_red",
-  "paper": "050_lggr_v_local_green_global_red",
+  "paper": "lggr_v_local_green_global_red",
   "title": "Local Green, Global Red: Detection and Recovery in Finite Linear Evaluation Models",
-  "published_root": "atlas/papers/finite_obstruction_calculus/local_green_global_red/050_lggr_v_local_green_global_red",
+  "published_root": "atlas/papers/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red",
   "date": "2026-10-15",
   "manuscript_date": "2026-10-15",
   "version": "1.3.2",

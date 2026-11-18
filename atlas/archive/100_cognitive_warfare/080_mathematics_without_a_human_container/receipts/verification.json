@@ -1,5 +1,5 @@
 {
- "paper": "080_mathematics_without_a_human_container",
+ "paper": "007_mathematics_without_a_human_container",
  "generated": "2026-11-09",
  "lean_toolchain": "leanprover/lean4:v4.35.0 (repository pin, CI) and v4.33.0 (local), core only, no Mathlib; replay command: python -B tools/replay_papers_007_008.py",
  "lean_source": "lean/ObserverBridge.lean",

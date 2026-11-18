@@ -11,12 +11,12 @@ for theorem names, assumptions, WDP connections, and formalization limits.
 
 | Volume | Main result and scope |
 | --- | --- |
-| [I: Evaluated path kernels](010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md) | Boolean evaluator defects, conditional composition, and carrier collisions. |
-| [II: Organizational gluing](020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md) | Boundary sufficiency, quotient obstructions, and separately declared closure conditions. |
-| [III: Six-role overlay](030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md) | The same finite evaluator calculus across six mathematical role profiles. |
-| [IV: Completion-relative obstruction](040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md) | Finite-stage solutions, compatible threads, and the extra obligation of descent to the original carrier. |
-| [V: Finite no-recovery](050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md) | Hidden raw defects, soundness on realizable defects, and separate distance-to-repair examples. |
-| [VI: Aggregation and probing](060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Postprocessing preserves blind spots; rational Gram and full sign-cube identities. |
+| [I: Evaluated path kernels](lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md) | Boolean evaluator defects, conditional composition, and carrier collisions. |
+| [II: Organizational gluing](lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md) | Boundary sufficiency, quotient obstructions, and separately declared closure conditions. |
+| [III: Six-role overlay](lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md) | The same finite evaluator calculus across six mathematical role profiles. |
+| [IV: Completion-relative obstruction](lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md) | Finite-stage solutions, compatible threads, and the extra obligation of descent to the original carrier. |
+| [V: Finite no-recovery](lggr_v_local_green_global_red/lggr_v_local_green_global_red.md) | Hidden raw defects, soundness on realizable defects, and separate distance-to-repair examples. |
+| [VI: Aggregation and probing](lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Postprocessing preserves blind spots; rational Gram and full sign-cube identities. |
 
 In I–III, $\Delta_E=E_g-\prod_iE_i$ lies in $\{-1,0,1\}$.
 The value $-1$ means local green/global red; zero means agreement and can include

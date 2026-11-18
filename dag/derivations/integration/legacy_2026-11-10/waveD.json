@@ -1475,7 +1475,7 @@
     ],
     "omega_counterpart": {
      "kind": "atlas_path",
-     "ref": "atlas/030_finite_to_continuum"
+     "ref": "atlas/archive/030_finite_to_continuum"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
@@ -5531,7 +5531,7 @@
     ],
     "omega_counterpart": {
      "kind": "atlas_path",
-     "ref": "atlas/090_computation_complexity_pvnp"
+     "ref": "atlas/archive/090_computation_complexity_pvnp"
     },
     "verdict": "REFERENCE",
     "verifier_corrections": []
