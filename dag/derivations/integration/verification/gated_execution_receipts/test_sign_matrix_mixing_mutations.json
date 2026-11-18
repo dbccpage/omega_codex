@@ -1,0 +1,40 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs",
+  "nodes": [
+    "DER-12303"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_sign_matrix_mixing_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "c7353e62c54f6a10b63ef5b6ba01742488fa9d18",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T03:52:57+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs": "dc5a3618d1c2932e1cfee234cfd7834b77fa4d0c516a2b7f7ec08e174143b8e9",
+    "dag/derivations/12_l1_to_l2/lean_receipts/wdp_sign_matrix_mixing_verification.json": "8e634004c13bd5e1ca5e4c9bf96ed28098bf8db4e193c00ca377f748c635df0f",
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839",
+    "lean4/WitnessedDifference/SignMatrixMixing.lean": "a7838589c372bdc47b9b05a8ee6f875a86c02d8fc62e1a099f5a9d40952f0b91"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
