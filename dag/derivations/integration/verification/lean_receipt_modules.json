@@ -6655,6 +6655,50 @@
         "WitnessedDifference.WitnessedIdentityGroupoid"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_monoidal_associator_obstruction_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.GraphTallyCohomology",
+      "namespace": "WitnessedDifference.GraphTallyCohomology.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "Reasoning.WalkHolonomy",
+        "WitnessedDifference.FamilyClosureNaturality"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_graph_tally_cohomology_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.CechContextCohomology",
+      "namespace": "WitnessedDifference.CechContextCohomology.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.ContextParityCertificates",
+        "WitnessedDifference.LocalCompatibility"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_cech_context_cohomology_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.LocalGlobalObstructionSchema",
+      "namespace": "WitnessedDifference.LocalGlobalObstructionSchema.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "Reasoning.ReportClosure",
+        "WitnessedDifference.CechContextCohomology",
+        "WitnessedDifference.ComponentHolonomy",
+        "WitnessedDifference.RelatedFamily2Groupoid"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_local_global_obstruction_schema_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.SimplicialCochainComplexSlice",
+      "namespace": "WitnessedDifference.SimplicialCochainComplexSlice.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.GraphTallyCohomology",
+        "WitnessedDifference.CechContextCohomology",
+        "WitnessedDifference.HigherSimplicialCohomology",
+        "WitnessedDifference.Z2Associator"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json"
     }
   ]
 }
