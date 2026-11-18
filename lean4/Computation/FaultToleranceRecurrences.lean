@@ -4,7 +4,7 @@
 Source: TFQM repository, revision `fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d`, files
 `lean4/QcRepairQueue.lean`, `lean4/QcConcatenation.lean`, `lean4/QcSelfObstruction.lean`
 (Lean 4.35 with Mathlib), and the atlas text
-`atlas/computation_complexity_pvnp/computation_proofs.md` sections 2.1 to 2.5. This module is a
+`atlas/090_computation_complexity_pvnp/computation_proofs.md` sections 2.1 to 2.5. This module is a
 core-only Lean 4.33 reconstruction: no Mathlib, no Batteries, no `Classical.choice`.
 
 Layer: formal distinction (exact closed forms and dichotomies of declared recurrences). The models

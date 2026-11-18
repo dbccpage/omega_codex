@@ -127,7 +127,7 @@ Every successful Level 05 structural lift emits a machine-verifiable `LiftReceip
 | **DDC-Λ-03** | Structural lift requires discrete licence; otherwise `UnlicensedLift`. | Licensing firewall | [`licensed_lift_gate.rs::tests`](../../../../../omega_engine/crates_rs/omega_wdp/src/ddc/licensed_lift_gate.rs) | `test_automaton.py::test_unlicensed_lift` |
 
 ### Lean 4 Proof Kernel
-[`lean4/Ddc/StructuralLift.lean`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/StructuralLift.lean):
+[`lean4/Ddc/StructuralLift.lean`](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/StructuralLift.lean):
 ```lean
 theorem Ddc.Lambda_norm_invariant : ∀ (v : Vector ℚ n), norm₁ (lift_vector v k) = norm₁ v
 ```

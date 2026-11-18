@@ -4,8 +4,8 @@ import Computation.Rewriting
 # Polynomial budgets, P and NP over a declared cost model, and rewriting certificates
 
 Sources (read only):
-* atlas `atlas/computation_complexity_pvnp/from_first_mark_to_quantum_computing.md` sections 2-4
-  and `atlas/computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md` Proposition 2.1 and
+* atlas `atlas/090_computation_complexity_pvnp/from_first_mark_to_quantum_computing.md` sections 2-4
+  and `atlas/090_computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md` Proposition 2.1 and
   Proposition 6.1 (omega_codex working tree);
 * 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b
   `research/natural_sections/lean/NaturalSections/Budgets.lean` (budget closure, the doubling

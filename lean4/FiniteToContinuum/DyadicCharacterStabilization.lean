@@ -4,7 +4,7 @@ import FiniteToContinuum.CharacterOrthogonality
 # Dyadic character stabilization
 
 Core-only Lean 4.33, no Mathlib, no `Classical.choice`. A port, with new statements, of the
-finite part of `atlas/finite_to_continuum/lean4/circle_haar.lean` (`circleCharacter_trivial_iff`,
+finite part of `atlas/030_finite_to_continuum/lean4/circle_haar.lean` (`circleCharacter_trivial_iff`,
 `finiteCircleAverage_eq`, `finiteCircleAverage_eq_haar`, `dyadic_character_haar_limit`,
 `polynomial_haar_limit`) and of sections 1 and 2 of `code/continuous_haar_limit.py`, whose
 `discrete_sum_at_level` returns the indicator by definition and evaluates no character.

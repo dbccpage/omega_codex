@@ -120,7 +120,7 @@
     "lean4/WitnessedDifference/LggrIDecomposition.lean": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
     "lean4/WitnessedDifference/LggrISignedBalance.lean": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
     "code/rust/src/spine/information/lggr_signed_balance.rs": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
   "log_sha256": "758eeb90bb9761cd2c5951d4746c08227ed22b6ea6ecc4e5b176b7622020d0de",
   "log_path": "dag/derivations/09_information/der_9113/evidence/numerical_execution.txt",

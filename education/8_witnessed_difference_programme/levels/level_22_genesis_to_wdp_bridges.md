@@ -40,7 +40,7 @@ last_verified: '2026-10-01'
 
 **AuthorityEffect:** None.\
 **Level:** Level 22 (Educational Extension: Genesis to WDP Foundational Bridges)\
-**Evidence Posture:** Proposed extension bridges with formal register in [`docs/genesis_bridge_register.md`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md)\
+**Evidence Posture:** Proposed extension bridges with formal register in [`docs/genesis_bridge_register.md`](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md)\
 **Bridge Register Rows:** `GEN-WDP-01` through `GEN-WDP-10`, and obligations `GEN-WDP-O01` through `GEN-WDP-O05` (separate extension register; not part of the live 154-row monograph ledger)\
 **Implementation Status:** The current paper contains Python and standalone Rust `foundational_bridges` modules, their tests, and a core Lean proof supplement. Each is evidence for its actual declared domain. Production source adapters live separately in `omega_wdp`; the presence of either implementation does not close the five enlarged programme obligations.\
 
@@ -57,9 +57,9 @@ Genesis + Genesis Ongoing
   -> CODA, the three Prime algorithms, DDC and lawful execution
 ```
 
-Each arrow is an explicit mathematical proof obligation. The [programme and proofs](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md)
+Each arrow is an explicit mathematical proof obligation. The [programme and proofs](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md)
 record what is derived, what needs admission, and what remains open. The
-[bridge ledger](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md)
+[bridge ledger](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md)
 records the exact scope of each result.
 
 ---

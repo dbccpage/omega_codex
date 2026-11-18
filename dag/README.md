@@ -12,10 +12,10 @@ The [evidence relocation map](evidence_relocation.md) identifies candidates and 
 
 ## Conceptual provenance beside the DAG
 
-[Mark I, Mark II, and witness before identification](../atlas/archive/mark_i_mark_ii_witness/README.md)
+[Mark I, Mark II, and witness before identification](../atlas/archive/010_mark_i_mark_ii_witness/README.md)
 preserves a historical Genesis note, its corrections, and an open conceptual
 question at the author's request. The
-[provenance record](../atlas/archive/mark_i_mark_ii_witness/provenance.json)
+[provenance record](../atlas/archive/010_mark_i_mark_ii_witness/provenance.json)
 links registry entry `L57-research-13/notes-mark-peirce` to documentation
 references on DER-01, DER-02, OWE-03, OWE-07, and DER-250. Those references supply
 context only: the note is not a theorem, a premise on a derivation edge, or a

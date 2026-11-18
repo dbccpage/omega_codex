@@ -52,7 +52,7 @@ E2_count_gap_eq_delta_sum has the entire published conclusion and delegates
 to DER-162's existing global_minus_local_eq_sumDelta after these rewrites.
 The current remote proof source was matched against Omega main
 0fe1da579f0bb67baf650fe6ee79447f995c61bc, with LF SHA-256
-cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a.
+17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e.
 The E1 adapter is separately pinned to PR #139 commit
 76c49ef39d09ffdf19b6781aa282a9609e559b02 and remains unmerged.
 

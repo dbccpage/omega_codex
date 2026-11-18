@@ -33,7 +33,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 The [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-340)
 corresponds to `DER-340` in the [DAG JSON](../../derivation_dag.json).
 This derivation registers the exact finite part of GEN-WDP-47, §14.6 of the
-[archived WDP text](../../../atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme.md)
+[archived WDP text](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md)
 at Omega Codex revision `23625844698e11754968b147eaed837790862152`. The
 [original OBL-03 report](der_340/evidence/priced_observation.md) gives the
 source-to-theorem correspondence, including the historical scope decisions.

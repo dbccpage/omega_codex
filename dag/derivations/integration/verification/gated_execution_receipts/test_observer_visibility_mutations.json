@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_observer_visibility_verification.json": "fc6db7bd54997bdf84778fd645829bd6332da06bd70c5438cd97d863bab83777",
-    "lean4/WitnessedDifference/ObserverVisibility.lean": "aeb28b70fe641952561a2a014e64d37e6c404dcb432ada314e1737a19da6472d",
+    "lean4/WitnessedDifference/ObserverVisibility.lean": "c38a7ecec054bbfd3f151007077c1bb0b878fa65fb239bec61cf8acc5d55cd94",
     "tests/test_observer_visibility_mutations.py": "1ebb899833b58de86fa787b116d35489aa6fcfb9bc5408b61cc8694d807ec4c3"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
