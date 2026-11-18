@@ -171,3 +171,82 @@ fn i64_boundary_unmix_ray_decomp_and_test_component() {
     assert!(!test_component_bool(non_member));
     assert!(!test_component_bool(((0, 0), (0, 200))));
 }
+
+fn assert_panics_with<F: FnOnce() + std::panic::UnwindSafe>(f: F, needle: &str) {
+    let err = std::panic::catch_unwind(f).expect_err("expected panic");
+    let msg = if let Some(s) = err.downcast_ref::<&str>() {
+        (*s).to_string()
+    } else if let Some(s) = err.downcast_ref::<String>() {
+        s.clone()
+    } else {
+        String::new()
+    };
+    assert!(
+        msg.contains(needle),
+        "expected panic containing {needle:?}, got {msg:?}"
+    );
+}
+
+#[test]
+fn norm4_q_state_box_and_rational_ops_do_not_wrap_at_i64_and_i128_bounds() {
+    let msg = "gaussian_readout: exact value out of the i64/i128/usize range";
+
+    // Single i64::MIN coordinate has squared norm 2^126, which fits in Ratio<i128>:
+    assert_eq!(
+        norm4_q(((i64::MIN, 0), ZERO_GI)),
+        Ratio::from_integer(1i128 << 126)
+    );
+    assert_eq!(
+        ex_real_axes(((i64::MIN, 0), ZERO_GI)),
+        Ratio::from_integer(1i128 << 126)
+    );
+
+    // Two or more i64::MIN coordinates give >= 2^127 > i128::MAX and must stop instead of wrapping negative:
+    assert_panics_with(|| { let _ = norm4_q(((i64::MIN, i64::MIN), ZERO_GI)); }, msg);
+    assert_panics_with(|| { let _ = norm4_q(((i64::MIN, i64::MIN), (i64::MIN, i64::MIN))); }, msg);
+    assert_panics_with(|| { let _ = ex_re_im(((i64::MIN, i64::MIN), ZERO_GI)); }, msg);
+    assert_panics_with(|| { let _ = ex_real_axes(((i64::MIN, 0), (i64::MIN, 0))); }, msg);
+
+    // Negative bounds (including i64::MIN) yield an empty state_box without -bound overflow:
+    assert!(state_box(-1).is_empty());
+    assert!(state_box(i64::MIN).is_empty());
+    assert_eq!(state_box(0), vec![ZERO_STATE]);
+
+    // Intermediate i128 overflow in axis_sum / polarize_mat4 / eval_mat4 / lagrange_peel4 reduces cleanly when result fits:
+    let big = Ratio::from_integer(i128::MAX);
+    let neg_big = Ratio::from_integer(-i128::MAX);
+    assert_eq!(axis_sum(big, Q::zero(), neg_big, ((1, 1), ZERO_GI)), Q::zero());
+    assert_panics_with(|| { let _ = axis_sum(big, Q::zero(), big, ((1, 1), ZERO_GI)); }, msg);
+
+    let r_big = |s: State| {
+        axis_sum(
+            Ratio::from_integer(1i128 << 124),
+            Q::zero(),
+            Ratio::from_integer(1i128 << 124),
+            s,
+        )
+    };
+    let mat = polarize_mat4(&r_big);
+    assert_eq!(mat[0][0], Ratio::from_integer(1i128 << 124));
+    let (d, b) = lagrange_peel4(mat);
+    assert_eq!(d[0], Ratio::from_integer(1i128 << 124));
+    assert_eq!(b[0][0], Ratio::from_integer(1));
+    assert_eq!(
+        eval_mat4(&mat, ((1, 0), (-1, 0))),
+        Ratio::from_integer(1i128 << 125)
+    );
+    assert_panics_with(|| { let _ = eval_mat4(&mat, ((3, 0), (0, 0))); }, msg);
+
+    // polarize_mat4 reduces (i128::MAX - (-i128::MAX)) / 4 == i128::MAX / 2 without wrapping:
+    let r_polar = |s: State| -> Q {
+        if s == ((1, 0), (1, 0)) {
+            big
+        } else if s == ((1, 0), (-1, 0)) {
+            neg_big
+        } else {
+            Q::zero()
+        }
+    };
+    let mp = polarize_mat4(&r_polar);
+    assert_eq!(mp[0][2], Ratio::new(i128::MAX, 2));
+}

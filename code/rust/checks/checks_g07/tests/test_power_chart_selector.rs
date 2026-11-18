@@ -97,3 +97,20 @@ fn four_point_parseval_and_l1() {
 fn abs_pow_overflow_stops_instead_of_wrapping() {
     let _ = omega_codex_kernels::spine::information::power_chart_selector::abs_pow(i64::MIN, 3);
 }
+
+#[test]
+fn gi_norm_c4_norm_and_negative_bounds_do_not_wrap() {
+    use omega_codex_kernels::spine::information::power_chart_selector::gi_norm;
+
+    assert!(keeps_weight_at(mix, 1, 2, 3, 5, i64::MIN));
+    assert!(keeping_scales(mix, 1, 1, 2, i64::MIN, 3).is_empty());
+    assert!(!unit_has_preimage(i64::MIN));
+    assert!(c4_box(i64::MIN).is_empty());
+
+    assert_eq!(gi_norm((i64::MIN, 0)), 1i128 << 126);
+    assert!(std::panic::catch_unwind(|| gi_norm((i64::MIN, i64::MIN))).is_err());
+    assert!(std::panic::catch_unwind(|| {
+        c4_norm([(i64::MIN, 0), (i64::MIN, 0), (0, 0), (0, 0)])
+    })
+    .is_err());
+}

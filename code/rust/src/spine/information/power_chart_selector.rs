@@ -43,8 +43,12 @@ pub fn swap(a: i64, b: i64) -> (i64, i64) {
 
 /// Lean `KeepsWeightAt` for the map `m`, on the box `-bound..=bound` squared.
 pub fn keeps_weight_at(m: fn(i64, i64) -> (i64, i64), w0: i64, w1: i64, p: u32, c: i64, bound: i64) -> bool {
-    (-bound..=bound).all(|a| {
-        (-bound..=bound).all(|b| {
+    if bound < 0 {
+        return true;
+    }
+    let neg = -bound;
+    (neg..=bound).all(|a| {
+        (neg..=bound).all(|b| {
             let (x, y) = m(a, b);
             chart(w0, w1, p, x, y) == ck((c as i128).checked_mul(chart(w0, w1, p, a, b)))
         })
@@ -53,12 +57,20 @@ pub fn keeps_weight_at(m: fn(i64, i64) -> (i64, i64), w0: i64, w1: i64, p: u32, 
 
 /// The scales in `-cmax..=cmax` at which the chart keeps weight under `m` on the box.
 pub fn keeping_scales(m: fn(i64, i64) -> (i64, i64), w0: i64, w1: i64, p: u32, cmax: i64, bound: i64) -> Vec<i64> {
-    (-cmax..=cmax).filter(|&c| keeps_weight_at(m, w0, w1, p, c, bound)).collect()
+    if cmax < 0 {
+        return Vec::new();
+    }
+    let neg = -cmax;
+    (neg..=cmax).filter(|&c| keeps_weight_at(m, w0, w1, p, c, bound)).collect()
 }
 
 /// Lean `mix_not_onto`, on the box: no state maps to `(1, 0)`.
 pub fn unit_has_preimage(bound: i64) -> bool {
-    (-bound..=bound).any(|a| (-bound..=bound).any(|b| mix(a, b) == (1, 0)))
+    if bound < 0 {
+        return false;
+    }
+    let neg = -bound;
+    (neg..=bound).any(|a| (neg..=bound).any(|b| mix(a, b) == (1, 0)))
 }
 
 /// A Gaussian integer `(re, im)`.
@@ -80,7 +92,9 @@ fn gi_rot(x: Gi, k: usize) -> Gi {
 
 /// Squared modulus.
 pub fn gi_norm(x: Gi) -> i128 {
-    (x.0 as i128) * (x.0 as i128) + (x.1 as i128) * (x.1 as i128)
+    let r2 = (x.0.unsigned_abs() as u128) * (x.0.unsigned_abs() as u128);
+    let i2 = (x.1.unsigned_abs() as u128) * (x.1.unsigned_abs() as u128);
+    ck(r2.checked_add(i2).and_then(|v| i128::try_from(v).ok()))
 }
 
 /// The four-point character transform with phase `i`: `F k = sum_j i^(j k) x_j`
@@ -97,7 +111,11 @@ pub fn c4_transform(x: [Gi; 4]) -> [Gi; 4] {
 
 /// Every four-point Gaussian state with real and imaginary parts in `-bound..=bound`.
 pub fn c4_box(bound: i64) -> Vec<[Gi; 4]> {
-    let r: Vec<i64> = (-bound..=bound).collect();
+    if bound < 0 {
+        return Vec::new();
+    }
+    let neg = -bound;
+    let r: Vec<i64> = (neg..=bound).collect();
     let mut gis = Vec::new();
     for &a in &r {
         for &b in &r {
@@ -119,7 +137,7 @@ pub fn c4_box(bound: i64) -> Vec<[Gi; 4]> {
 
 /// Sum of squared moduli.
 pub fn c4_norm(x: [Gi; 4]) -> i128 {
-    x.iter().map(|g| gi_norm(*g)).sum()
+    ck(x.iter().try_fold(0i128, |acc, g| acc.checked_add(gi_norm(*g))))
 }
 
 /// L1 of the real parts.
