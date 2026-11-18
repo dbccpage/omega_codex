@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3416 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 690 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2717 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3417 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 691 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2717 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 690 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 310 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 691 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 311 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2584 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3416,
-    "perfected_count": 690,
+    "total_nodes": 3417,
+    "perfected_count": 691,
     "conditionally_perfected_count": 9,
     "non_perfected_count": 2717,
     "bucket_counts": {
-      "DERIVED": 772,
+      "DERIVED": 773,
       "OWED": 2634,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 762,
+      "lean_verified": 763,
       "lean_partial": 3,
       "lean_missing": 2651,
-      "checks_present": 800,
+      "checks_present": 801,
       "checks_missing": 2616,
-      "gated_nodes": 245,
-      "gated_execution_verified": 97,
+      "gated_nodes": 246,
+      "gated_execution_verified": 98,
       "gated_recorded_under_python": 139,
-      "rust_mechanized": 310,
-      "prose_documented": 3416,
+      "rust_mechanized": 311,
+      "prose_documented": 3417,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 785
+      "nodes_with_ungated_checks": 786
     },
-    "lean_formalized_total_theorems": 14453,
-    "lean_formalized_total_modules": 575,
-    "unique_rust_checks": 527,
-    "nodes_with_rust_checks_count": 800,
+    "lean_formalized_total_theorems": 14463,
+    "lean_formalized_total_modules": 576,
+    "unique_rust_checks": 528,
+    "nodes_with_rust_checks_count": 801,
     "rust_verified": true,
-    "rust_files_present": 1177,
-    "rust_mechanized_nodes_count": 310
+    "rust_files_present": 1178,
+    "rust_mechanized_nodes_count": 311
   },
   "perfected_nodes": [
     "DER-52",
@@ -742,7 +742,8 @@
     "DER-707",
     "DER-708",
     "DER-709",
-    "DER-12200"
+    "DER-12200",
+    "DER-12201"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -260060,6 +260061,110 @@
           ],
           "research_map_refs": [
             "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12201",
+      "code": "MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "OmegaCodex.HistogramDescent",
+          "source_file": "lean4/OmegaCodex/HistogramDescent.lean",
+          "receipt_file": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "flat_descends_nf",
+            "ev_sub_const",
+            "ev_factors_through_nf",
+            "sumTo_zero",
+            "ev_zero",
+            "root_of_factors",
+            "ev_factors_iff_root",
+            "phi_five_at_three",
+            "flat_not_descends_f11",
+            "reduction_loses_the_fibre"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+            "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs",
+              "commit": "77b34dd1be1dd60fe9111b9767bfe62d049f778c",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_histogram_descent_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/maps_test.rs",
+              "code/rust/checks/checks_g07/src/run_maps_test.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json",
+            "dag/derivations/10_quantum_intake/phase_kernels_swarm/place_cost_p5.rs"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N15"
           ],
           "all_docs_exist": true
         }
