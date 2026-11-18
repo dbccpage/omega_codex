@@ -248,3 +248,40 @@ fn archimedean_escape_witness_refuses_i64_overflow_instead_of_wrapping() {
         + Ratio::from_integer((p * p) as i128) * gamma;
     assert!(lhs < Ratio::from_integer(0));
 }
+
+#[test]
+fn large_rationals_and_negative_bounds_do_not_wrap_in_operational_splitting() {
+    let max_q = Ratio::from_integer(i128::MAX);
+    let one = Ratio::from_integer(1);
+    let zero = Ratio::from_integer(0);
+
+    // Negative bounds (including i64::MIN) denote empty boxes and never wrap -bound:
+    assert!(probe_indep_on_box(one, one, one, (1, 0), (0, 1), 0));
+    assert!(probe_indep_on_box(one, one, one, (1, 0), (0, 1), i64::MIN));
+    assert!(slot_sign_flip_on_box(one, one, one, -1));
+    assert!(slot_sign_flip_on_box(one, one, one, i64::MIN));
+    assert!(inner_swap_on_box(one, zero, zero, -1));
+    assert!(inner_swap_on_box(one, zero, zero, i64::MIN));
+
+    // polar_pair_qform cancels A u^2 + C v^2 even when q(u + v) alone exceeds i128::MAX:
+    assert_eq!(
+        polar_pair_qform(max_q, one, max_q, (1, 0), (0, 1)),
+        Ratio::from_integer(4)
+    );
+    // q_bilin cancels intermediate products that exceed i128::MAX:
+    assert_eq!(q_bilin(max_q, zero, -max_q, (2, 2), (1, 1)), zero);
+
+    // Cold-path probe_indep_on_box with large Q coefficients does not wrap rr * qu negative:
+    assert!(probe_indep_on_box(max_q, zero, max_q, (1, 0), (0, 1), 4));
+    assert!(!probe_indep_on_box(max_q, one, one, (1, 0), (0, 1), 4));
+
+    // Genuine output overflow in q_bilin / polar_pair_qform panics with out-of-range message:
+    let err = std::panic::catch_unwind(|| q_bilin(max_q, zero, zero, (2, 0), (1, 0)))
+        .expect_err("expected overflow panic");
+    let msg = err
+        .downcast_ref::<&str>()
+        .copied()
+        .or_else(|| err.downcast_ref::<String>().map(String::as_str))
+        .unwrap_or("");
+    assert!(msg.contains("operational_inner_splitting: exact value out of the i64/i128 range"));
+}

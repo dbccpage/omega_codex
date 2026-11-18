@@ -222,3 +222,79 @@ fn negative_fixtures() {
     }
     assert!(split > 0);
 }
+
+fn assert_panics_with<F: FnOnce() + std::panic::UnwindSafe>(f: F, needle: &str) {
+    let err = std::panic::catch_unwind(f).expect_err("expected panic");
+    let msg = if let Some(s) = err.downcast_ref::<&str>() {
+        (*s).to_string()
+    } else if let Some(s) = err.downcast_ref::<String>() {
+        s.clone()
+    } else {
+        String::new()
+    };
+    assert!(
+        msg.contains(needle),
+        "expected panic containing {needle:?}, got {msg:?}"
+    );
+}
+
+#[test]
+fn checked_arithmetic_stops_on_overflow_and_preserves_in_range_cancellations() {
+    let range_msg = "diagonal_retraction: exact value out of the i64 range";
+    // G::conj, G::norm, G::add, G::mul, G::scale overflow traps:
+    assert_panics_with(|| { let _ = G::new(0, i64::MIN).conj(); }, range_msg);
+    assert_panics_with(|| { let _ = G::new(i64::MIN, 0).norm(); }, range_msg);
+    assert_panics_with(|| { let _ = G::new(i64::MAX, 0).add(ONE); }, range_msg);
+    assert_panics_with(|| { let _ = G::new(0, i64::MIN).add(G::new(0, -1)); }, range_msg);
+    assert_panics_with(|| { let _ = G::new(1 << 32, 0).mul(G::new(1 << 32, 0)); }, range_msg);
+    assert_panics_with(|| { let _ = G::new(i64::MIN, i64::MIN).mul(G::new(i64::MIN, i64::MIN)); }, range_msg);
+    assert_panics_with(|| { let _ = G::new(1, 0).scale(i64::MAX).add(ONE); }, range_msg);
+    assert_panics_with(|| { let _ = G::new(i64::MIN, 0).scale(-1); }, range_msg);
+
+    // Exact in-range G::mul when individual i64 products exceed i64::MAX but cancel in re:
+    let z = G::new(3_037_000_500, 3_037_000_500);
+    assert_eq!(z.mul(G::new(1, 1)), G::new(0, 6_074_001_000));
+    assert_eq!(G::new(3_037_000_499, 0).norm(), 9_223_372_030_926_249_001);
+
+    // quad_re and phase_sum overflow traps vs exact cancellations:
+    let one_1x1 = vec![vec![ONE]];
+    assert_panics_with(|| { let _ = quad_re(&one_1x1, &[G::new(1 << 32, 0)]); }, range_msg);
+    assert_panics_with(
+        || { let _ = phase_sum(&mu2(), &vec![vec![G::new(i64::MAX, 0)]]); },
+        range_msg,
+    );
+
+    // Zero matrix with v = [i * i64::MIN] has exact quadRe == 0 and dconj == [[0]]:
+    let zero_1x1 = vec![vec![ZERO]];
+    assert_eq!(quad_re(&zero_1x1, &[G::new(0, i64::MIN)]), 0);
+    assert_eq!(dconj(&[G::new(0, i64::MIN)], &zero_1x1), zero_1x1);
+
+    // Off-diagonal i64::MAX in phase_sum cancels across ordered phases [1, 1, -1, -1]:
+    let off_diag = vec![vec![ZERO, G::new(i64::MAX, 0)], vec![ZERO, ZERO]];
+    let phases = vec![ONE, ONE, G::new(-1, 0), G::new(-1, 0)];
+    let (sum, count) = phase_sum(&phases, &off_diag);
+    assert_eq!(count, 16);
+    assert_eq!(sum, vec![vec![ZERO, ZERO], vec![ZERO, ZERO]]);
+}
+
+#[test]
+fn non_square_and_mismatched_dimensions_are_refused() {
+    let dim_msg = "diagonal_retraction: non-square matrix or mismatched dimensions";
+    let rect_2x3 = vec![vec![ONE, ZERO, ZERO], vec![ZERO, ONE, ZERO]];
+    let ragged = vec![vec![ONE, ZERO], vec![ONE]];
+    let id2 = incl(&[ONE, ONE]);
+    let id3 = incl(&[ONE, ONE, ONE]);
+
+    assert_panics_with(|| { let _ = dephase(&rect_2x3); }, dim_msg);
+    assert_panics_with(|| { let _ = cexp(&ragged); }, dim_msg);
+    assert_panics_with(|| { let _ = adjoint(&rect_2x3); }, dim_msg);
+    assert_panics_with(|| { let _ = sandwich(&[ONE, ONE, ONE], &[ONE, ONE], &id2); }, dim_msg);
+    assert_panics_with(|| { let _ = sandwich(&[ONE, ONE], &[ONE], &id2); }, dim_msg);
+    assert_panics_with(|| { let _ = dconj(&[ONE, ONE, ONE], &id2); }, dim_msg);
+    assert_panics_with(|| { let _ = mmul(&id2, &id3); }, dim_msg);
+    assert_panics_with(|| { let _ = mmul(&rect_2x3, &rect_2x3); }, dim_msg);
+    assert_panics_with(|| { let _ = quad_re(&id2, &[ONE, ONE, ONE]); }, dim_msg);
+    assert_panics_with(|| { let _ = phase_sum(&[], &rect_2x3); }, dim_msg);
+    assert_panics_with(|| { let _ = ad_h(&id3); }, dim_msg);
+    assert_panics_with(|| { let _ = ad_h(&vec![vec![ONE]]); }, dim_msg);
+}
