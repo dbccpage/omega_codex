@@ -42219,7 +42219,6 @@ In lean4/BlackHoles/ReportFibre.lean (new core-only derivation, Milestone 8 sub-
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md) · [Lean](../lean4/BlackHoles/ReportFibre.lean) · [Lean receipt](../dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json) · [Rust module](../code/rust/src/spine/information/report_fibre.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_report_fibre.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
-- Extends: [DER-34](#der-34) (by reading only)
 
 <a id="owe-10800"></a>
 

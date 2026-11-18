@@ -165722,12 +165722,6 @@
       "to": "OWE-10800",
       "kind": "motivates_bridge",
       "note": "Fibre sizes are checked on the fixture and in Rust for n at most 5; the statement for every finite carrier stays owed."
-    },
-    {
-      "from": "DER-34",
-      "to": "DER-12800",
-      "kind": "extends_to",
-      "note": "DER-34 names finite distinction horizons; here a horizon is a report with no read-back. Related by the reading only; no Lean module is shared."
     }
   ],
   "terms_catalog": {
