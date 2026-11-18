@@ -175,6 +175,7 @@ roots = [
   "WitnessedDifference.CornerHolonomy",
   "WitnessedDifference.BoxReggeAction",
   "WitnessedDifference.AreaSpectrumLadder",
+  "WitnessedDifference.RulerTransport",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
   "WitnessedDifference.ReconstructionCertificate",

@@ -1,5 +1,9 @@
 # Atlas change log
 
+## A ruler that varies, or only a coordinate change (Milestone 7.4)
+
+[DER-12703](atlas_claim_ledger.md#der-12703) reads the transport class of a step cost from its plaquettes. At p = 5 every self-composer of PR #293 is only a coordinate change. Terms [OWE-10707](atlas_claim_ledger.md#owe-10707); a loop over several steps is owed [OWE-10708](atlas_claim_ledger.md#owe-10708). Nothing was deleted.
+
 ## Maps test, first run (Milestone 2)
 
 [DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).

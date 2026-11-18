@@ -1357,6 +1357,8 @@ A sum of deficits times hinge sizes can be varied once its terms are declared. O
 
 Two loop-gravity targets are kept as finite fixtures, not as a theory of gravity. On every weight of a spin ladder, with the squared raising coefficients supplied, the Casimir is one number, four times $j(j+1)$; its levels $n(n+2)$ are $0, 3, 8, 15, \dots$ and none past zero is a perfect square [DER-12701, OWE-10702]. SU(2) 6j symbols computed by the supplied Racah formula, kept exactly as a rational times a square root, meet their closed form, all 24 tetrahedral symmetries and orthogonality [DER-12702, OWE-10703]. Units, matter and any limit are owed, one line each, in the [gravity register](../dag/derivations/03_finite_obstruction/gravity/README.md) [OWE-10704, OWE-10705, OWE-10706].
 
+A step cost that is not a translation-invariant quadratic may still be only a coordinate change. Read the cost through its plaquettes, the mixed second differences over two sources and two targets; a bilinear cost $k\,\varphi(x)\psi(u)$ then carries a transport $T=\psi\circ\varphi^{-1}$, and its class in $\mathrm{Aff}(p)\backslash\mathrm{Sym}(p)/\mathrm{Aff}(p)$ cannot be moved by one site relabelling on both ends, onsite terms or a constant. Its trivial class is the coordinate changes; there are 1, 2 and 7 classes at $p=3,5,7$. At $p=5$ all 144 dephased mass keepers carry a transport, and every self-composer lies in the trivial class: the place-dependent costs self-composition allows there are coordinate changes [DER-12703, OWE-10707]. A loop over several steps is owed before any class is compared with a curvature [OWE-10708].
+
 For every finite 2-complex given by integer tables, with the declared unweighted inner product, $d_0$ and $d_1$ are adjoint to their transposes; $d_0 p$, a harmonic $h$ and $d_1^{\mathsf T} q$ are pairwise orthogonal; a split has square norm equal to the sum of its parts; and two splits of one load agree [DER-199]. On the filled triangle scaled by 3, $d_0 d_0^{\mathsf T} + d_1^{\mathsf T} d_1 = 3\,\mathrm{id}$ on $C^1$, so nothing harmonic survives; on a two-hole complex a rank certificate gives $b_1 = 2$ [DER-199]. Existence of a split is checked on fixtures only. This is a formal distinction on rational data with denominators cleared.
 
 ### One and two degrees up
@@ -2501,6 +2503,9 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [OWE-10704 · Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex](atlas_claim_ledger.md#owe-10704) | OWED | Obstruction geometry | Yes |
 | [OWE-10705 · Coupling to matter: no stress-energy source enters any finite gravity node](atlas_claim_ledger.md#owe-10705) | OWED | Obstruction geometry | Yes |
 | [OWE-10706 · Any limit: refinement of box or simplicial complexes toward a smooth geometry](atlas_claim_ledger.md#owe-10706) | OWED | Obstruction geometry | Yes |
+| [DER-12703 · A ruler that varies, or only a coordinate change: the transport class of a step cost, read from its plaquettes, separates the two; every p = 5 self-composer is only a coordinate change](atlas_claim_ledger.md#der-12703) | DERIVED | Obstruction geometry | Yes |
+| [OWE-10707 · Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same](atlas_claim_ledger.md#owe-10707) | OWED | Obstruction geometry | Yes |
+| [OWE-10708 · Loop readout over several steps: transport composed round a closed path of steps](atlas_claim_ledger.md#owe-10708) | OWED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
