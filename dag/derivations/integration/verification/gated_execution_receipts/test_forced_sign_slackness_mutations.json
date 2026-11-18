@@ -1,36 +1,40 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_forced_sign_slackness_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs",
   "nodes": [
     "DER-216"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_forced_sign_slackness_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_forced_sign_slackness_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:46:41+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T04:41:54+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_forced_sign_slackness_verification.json": "fbf293aaa25de77916509993c1969a9793b73b1024955912fcb2532de3cff06c",
+    "code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs": "ff46548f1fefd9734bd6be63724255ff8b6e50cab25202bd974e719c8fdd5da6",
+    "dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json": "d4f6817b3adf3922d51a5ab1b80ddec58e66f11ab13b9cf5b126b96a9b2b8b44",
     "lean4/WitnessedDifference/ForcedSignSlackness.lean": "e40a5c376ca3e2d764dfdb140408817418caf6abcefb8a1501ab670c4d27ee39",
-    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
-    "tests/test_forced_sign_slackness_mutations.py": "d7a5c8a79f9a260e33d9caf294e2f3f058ed5f362e56d26c95724a55eba54b84"
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

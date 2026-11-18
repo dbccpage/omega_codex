@@ -111,6 +111,16 @@ fn set_matrix_entry(table: &mut [Vec<bool>], x: usize, y: usize, val: bool) -> R
     Ok(())
 }
 
+fn validate_square_table(table: &[Vec<bool>], reason: &'static str) -> Result<usize, Refused> {
+    let n = table.len();
+    for row in table {
+        if row.len() != n {
+            return Err(Refused::InvalidModel { reason });
+        }
+    }
+    Ok(n)
+}
+
 /// Enumerate all maps `{0..domain-1} -> {0..codomain-1}` using checked arithmetic.
 pub fn all_maps(domain: usize, codomain: usize) -> Result<Vec<Vec<usize>>, Refused> {
     if domain > 6 {
@@ -236,7 +246,7 @@ pub fn is_ends_swap(swap: &[usize]) -> Result<bool, Refused> {
 
 /// Check `Cotrans` (`apart(x, y) -> apart(x, z) || apart(z, y)`) on a binary table.
 pub fn is_cotransitive(apart: &[Vec<bool>]) -> Result<bool, Refused> {
-    let n = apart.len();
+    let n = validate_square_table(apart, "apart table must be square in is_cotransitive")?;
     for x in 0..n {
         for y in 0..n {
             if matrix_entry(apart, x, y)? {
@@ -255,7 +265,7 @@ pub fn is_cotransitive(apart: &[Vec<bool>]) -> Result<bool, Refused> {
 
 /// Check `Tight` (`!apart(x, y) -> x == y`) on a binary table.
 pub fn is_tight(apart: &[Vec<bool>]) -> Result<bool, Refused> {
-    let n = apart.len();
+    let n = validate_square_table(apart, "apart table must be square in is_tight")?;
     for x in 0..n {
         for y in 0..n {
             if !matrix_entry(apart, x, y)? && x != y {
@@ -268,7 +278,7 @@ pub fn is_tight(apart: &[Vec<bool>]) -> Result<bool, Refused> {
 
 /// Count equivalence classes of `same(x, y) := !apart(x, y)` when `apart` is cotransitive.
 pub fn count_same_fibres(apart: &[Vec<bool>]) -> Result<usize, Refused> {
-    let n = apart.len();
+    let n = validate_square_table(apart, "apart table must be square in count_same_fibres")?;
     let mut visited = vec![false; n];
     let mut fibres: usize = 0;
     for x in 0..n {
@@ -287,7 +297,7 @@ pub fn count_same_fibres(apart: &[Vec<bool>]) -> Result<usize, Refused> {
 
 /// Check `W0Prop` (`apartSwap`, `returnSame`, `oneOrbit`) on `(apart, swap)`.
 pub fn is_w0_prop(apart: &[Vec<bool>], swap: &[usize]) -> Result<bool, Refused> {
-    let n = apart.len();
+    let n = validate_square_table(apart, "apart table must be square in is_w0_prop")?;
     if swap.len() != n {
         return Err(Refused::InvalidModel { reason: "swap length mismatch in is_w0_prop" });
     }
@@ -325,10 +335,10 @@ pub fn is_w0_prop(apart: &[Vec<bool>], swap: &[usize]) -> Result<bool, Refused> 
 /// Count pointed pairs `(a, b)` making `(apart, a, b)` a `W0Type` model:
 /// `apart(a, b)`, `Cotrans(apart)`, and `twoFibre: forall z, !(apart(a, z) && apart(z, b))`.
 pub fn count_w0_type_pointed(apart: &[Vec<bool>]) -> Result<usize, Refused> {
+    let n = validate_square_table(apart, "apart table must be square in count_w0_type_pointed")?;
     if !is_cotransitive(apart)? {
         return Ok(0);
     }
-    let n = apart.len();
     let mut count: usize = 0;
     for a in 0..n {
         for b in 0..n {
@@ -354,7 +364,7 @@ pub fn count_w0_type_pointed(apart: &[Vec<bool>]) -> Result<usize, Refused> {
 /// pointed witness `(apart, a, b)` via cotransitivity (`false` on `a`'s fibre,
 /// `true` on `b`'s fibre).
 pub fn w0_type_bool_readout(apart: &[Vec<bool>], a: usize, b: usize) -> Result<Vec<bool>, Refused> {
-    let n = apart.len();
+    let n = validate_square_table(apart, "apart table must be square in w0_type_bool_readout")?;
     if a >= n || b >= n {
         return Err(Refused::InvalidModel { reason: "w0_type_bool_readout endpoint out of bounds" });
     }
@@ -1625,14 +1635,38 @@ pub fn all_z2_sets(n: usize) -> Result<Vec<Z2Set>, Refused> {
     Ok(out)
 }
 
+fn validate_z2_set(z: &Z2Set, reason: &'static str) -> Result<(), Refused> {
+    if z.act.len() != z.size {
+        return Err(Refused::InvalidModel { reason });
+    }
+    for x in 0..z.size {
+        let ax = *slice_ref(&z.act, x, reason)?;
+        if ax >= z.size {
+            return Err(Refused::InvalidModel { reason });
+        }
+        let aax = *slice_ref(&z.act, ax, reason)?;
+        if aax != x {
+            return Err(Refused::InvalidModel { reason });
+        }
+    }
+    Ok(())
+}
+
 /// Count `Z/2`-equivariant selectors `f : I -> Y` (`f(act_I(i)) == act_Y(f(i))` and `R(i, f(i))`).
 pub fn count_equivariant_selectors(
     dom: &Z2Set,
     cod: &Z2Set,
     rel: &[Vec<bool>],
 ) -> Result<usize, Refused> {
+    validate_z2_set(dom, "invalid domain Z2Set in count_equivariant_selectors")?;
+    validate_z2_set(cod, "invalid codomain Z2Set in count_equivariant_selectors")?;
     if rel.len() != dom.size {
         return Err(Refused::InvalidModel { reason: "relation row count mismatch in count_equivariant_selectors" });
+    }
+    for row in rel {
+        if row.len() != cod.size {
+            return Err(Refused::InvalidModel { reason: "relation column count mismatch in count_equivariant_selectors" });
+        }
     }
     let maps = all_maps(dom.size, cod.size)?;
     let mut count: usize = 0;

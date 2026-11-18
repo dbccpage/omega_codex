@@ -1,36 +1,40 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_word_rewriting_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs",
   "nodes": [
     "DER-186"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_word_rewriting_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_word_rewriting_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-12T00:08:09+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T05:07:11+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/computation_word_rewriting_verification.json": "599a73c0cf10140794592ca4b87158dbeb7079b3e8d63f4a96f677bfebe1bc73",
+    "code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs": "116c193dc0581e5be6a4cb75e41088203032118b522c4711fc1f737c6ffbf3c8",
+    "dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json": "d6cd69f72e6f24ecdb932d4cc0dd74287453068c4f9b66570243bb606252bcea",
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
-    "lean4/Computation/WordRewriting.lean": "e880fbb9757dd672f5bbf0113a01b5cd8664c6918250f2688afd9fd8858f131b",
-    "tests/test_word_rewriting_mutations.py": "cac61a243b63acd7d939965f37c6c8bb99cba5a80e07c5755d4c855ef0991740"
+    "lean4/Computation/WordRewriting.lean": "e880fbb9757dd672f5bbf0113a01b5cd8664c6918250f2688afd9fd8858f131b"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

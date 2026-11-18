@@ -208,3 +208,80 @@ fn phase_coupled_mixing_selects_isotropic_and_distinguishes_orientation() {
     assert_eq!((norm_sq_pair(mp.0), norm_sq_pair(mp.1)), (0, 4));
     assert_eq!((norm_sq_pair(mn.0), norm_sq_pair(mn.1)), (4, 0));
 }
+
+#[test]
+fn archimedean_escape_witness_refuses_i64_overflow_instead_of_wrapping() {
+    assert_eq!(
+        archimedean_escape_witness(Ratio::from_integer(0), Ratio::from_integer(5)),
+        None
+    );
+    // Product (|gn| + 1) * bd = (10^7 + 1) * 10^12 = 10^19 + 10^12 > i64::MAX must return None,
+    // never wrapping to a non-positive false witness in --release.
+    assert_eq!(
+        archimedean_escape_witness(
+            Ratio::new(1, 1_000_000_000_000i128),
+            Ratio::new(10_000_000i128, 1)
+        ),
+        None
+    );
+    // Denominator exceeding i64::MAX and numerator at i128::MIN must both refuse cleanly.
+    assert_eq!(
+        archimedean_escape_witness(
+            Ratio::new(1, (i64::MAX as i128) + 1),
+            Ratio::from_integer(0)
+        ),
+        None
+    );
+    assert_eq!(
+        archimedean_escape_witness(Ratio::from_integer(-1), Ratio::from_integer(i128::MIN)),
+        None
+    );
+    // Exact boundary witness r == i64::MAX (|gn| + 1 == i64::MAX, bd == 1) succeeds and satisfies escape.
+    let beta = Ratio::from_integer(1);
+    let gamma = Ratio::from_integer((i64::MAX as i128) - 1);
+    let (p, r) = archimedean_escape_witness(beta, gamma).expect("fits at i64::MAX");
+    assert_eq!((p, r), (-1, i64::MAX));
+    let lhs = Ratio::from_integer(2)
+        * Ratio::from_integer(r as i128)
+        * Ratio::from_integer(p as i128)
+        * beta
+        + Ratio::from_integer((p * p) as i128) * gamma;
+    assert!(lhs < Ratio::from_integer(0));
+}
+
+#[test]
+fn large_rationals_and_negative_bounds_do_not_wrap_in_operational_splitting() {
+    let max_q = Ratio::from_integer(i128::MAX);
+    let one = Ratio::from_integer(1);
+    let zero = Ratio::from_integer(0);
+
+    // Negative bounds (including i64::MIN) denote empty boxes and never wrap -bound:
+    assert!(probe_indep_on_box(one, one, one, (1, 0), (0, 1), 0));
+    assert!(probe_indep_on_box(one, one, one, (1, 0), (0, 1), i64::MIN));
+    assert!(slot_sign_flip_on_box(one, one, one, -1));
+    assert!(slot_sign_flip_on_box(one, one, one, i64::MIN));
+    assert!(inner_swap_on_box(one, zero, zero, -1));
+    assert!(inner_swap_on_box(one, zero, zero, i64::MIN));
+
+    // polar_pair_qform cancels A u^2 + C v^2 even when q(u + v) alone exceeds i128::MAX:
+    assert_eq!(
+        polar_pair_qform(max_q, one, max_q, (1, 0), (0, 1)),
+        Ratio::from_integer(4)
+    );
+    // q_bilin cancels intermediate products that exceed i128::MAX:
+    assert_eq!(q_bilin(max_q, zero, -max_q, (2, 2), (1, 1)), zero);
+
+    // Cold-path probe_indep_on_box with large Q coefficients does not wrap rr * qu negative:
+    assert!(probe_indep_on_box(max_q, zero, max_q, (1, 0), (0, 1), 4));
+    assert!(!probe_indep_on_box(max_q, one, one, (1, 0), (0, 1), 4));
+
+    // Genuine output overflow in q_bilin / polar_pair_qform panics with out-of-range message:
+    let err = std::panic::catch_unwind(|| q_bilin(max_q, zero, zero, (2, 0), (1, 0)))
+        .expect_err("expected overflow panic");
+    let msg = err
+        .downcast_ref::<&str>()
+        .copied()
+        .or_else(|| err.downcast_ref::<String>().map(String::as_str))
+        .unwrap_or("");
+    assert!(msg.contains("operational_inner_splitting: exact value out of the i64/i128 range"));
+}

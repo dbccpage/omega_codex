@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "f70a550d4770bf6c535595329ef2dda1467bbacb",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "rustc_version": "1.97.0",
-  "platform": "linux-x86_64",
-  "recorded_at": "2026-11-14T02:40:33+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T04:25:13+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -32,7 +32,7 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs": "7ad34bb3429bce3b8aaf8fe6803ab958cf16c1d5478e17572e6abe58de4af237",
-    "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json": "ee0b4bed9a50a8bf5252a324b0979d15bec30cd6565891b213e6bfe8d7253c91",
+    "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json": "d281353bb268ed701a1ef68bfe5840e70f205ea29d90f7be0bb34dd17aea37f2",
     "lean4/WitnessedDifference/AccountabilityInstances.lean": "b730ee6939f19e8e58642766c58c316e847802e911a26e17e225fa647260b635",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "lean4/WitnessedDifference/ProposalAdmissionBridge.lean": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0"
