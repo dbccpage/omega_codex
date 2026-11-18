@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "source": "lean4/BlackHoles/FibreSizeInvariance.lean",
+  "source_sha256": "eddfb12015c248d444d37ac9eb05cc9074f39426285f48106a3d5ef5993069e7",
+  "direct_imports": {
+    "lean4/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
+  },
+  "import_closure": {
+    "lean4/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mem_split": [],
+    "mem_append_of_mem_cons_ne": [],
+    "length_append_cons": [
+      "propext"
+    ],
+    "nodup_sub_length_le": [
+      "propext"
+    ],
+    "nodup_filter": [
+      "propext"
+    ],
+    "nodup_map_of_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reversible_pred_count_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reversible_pred_count_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reversible_fibre_size_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reversible_beq_fibre_size_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allStates_nodup": [],
+    "tangle_preserves_any_bool_fibre": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mergeBool_changes_fibre_size": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

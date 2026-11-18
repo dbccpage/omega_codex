@@ -1,0 +1,66 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/NoSignallingCore.lean",
+  "source_sha256": "e9c5714fdd436b13a4a6df472b99a1af4c51ff151669f77e9b8a01f61a6b0e91",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 14,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumRange_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumRange_mul_left": [
+      "propext"
+    ],
+    "sumRange_mul_right": [
+      "propext"
+    ],
+    "sumRange_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumRange_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkNoSignalling_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_is_noSignalling": [
+      "propext"
+    ],
+    "add_noSignalling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scale_noSignalling": [
+      "propext"
+    ],
+    "local_bob_kernel_marginal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_bob_kernel_preserves_alice_ns": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coinTable_noSignalling_not_product": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prTable_exceeds_all_deterministic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sigTable_refused": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

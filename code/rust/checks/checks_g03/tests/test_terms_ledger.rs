@@ -96,19 +96,19 @@ fn stage_0_baseline_numbers_and_row_invariants() -> Result<(), String> {
         );
     }
 
-    // Pins updated through PR 321 and the DER-12902 / OWE-10900 registration:
+    // Pins updated through PR 326 and PR 327:
     // main-line counts are 398 nodes, 75 distinct terms, 75 OPEN, rungs 7/12/22/16/11/22/21;
     // catalog_terms 114 (short_certificate_length_for_reach);
-    // s0_lean_core_host_holders 923;
+    // s0_lean_core_host_holders 945;
     // recovered_claim_intake_holders unchanged at 2401;
-    // next_owed obligations 2614 open / 2258 ready.
+    // next_owed obligations 2599 open / 2243 ready.
     assert_eq!(s.catalog_terms, 114);
     assert_eq!(s.catalog_open_terms, 114);
     assert_eq!(s.catalog_retired_terms, 0);
-    assert_eq!(s.s0_lean_core_host_holders, 923);
+    assert_eq!(s.s0_lean_core_host_holders, 945);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2614);
-    assert_eq!(s.ready_obligations, 2258);
+    assert_eq!(s.open_obligations, 2599);
+    assert_eq!(s.ready_obligations, 2243);
 
     assert_eq!(ledger.rows.len(), 114);
     let mut main_line_row_count: usize = 0;

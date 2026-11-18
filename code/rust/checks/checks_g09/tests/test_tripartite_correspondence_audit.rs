@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3493);
-    assert_eq!(summary["perfected_count"], 649);
-    assert_eq!(summary["conditionally_perfected_count"], 13);
-    assert_eq!(summary["non_perfected_count"], 2831);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 813, "OWED": 2670, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 16094);
-    assert_eq!(summary["lean_formalized_total_modules"], 614);
-    assert_eq!(summary["unique_rust_checks"], 596);
+    assert_eq!(summary["total_nodes"], 3515);
+    assert_eq!(summary["perfected_count"], 719);
+    assert_eq!(summary["conditionally_perfected_count"], 18);
+    assert_eq!(summary["non_perfected_count"], 2778);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 835, "OWED": 2670, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 16597);
+    assert_eq!(summary["lean_formalized_total_modules"], 632);
+    assert_eq!(summary["unique_rust_checks"], 602);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 280);
-    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 98);
-    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 150);
+    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 99);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 1278);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 348);
+    assert_eq!(summary["rust_files_present"], 1303);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 370);
 }
 
 #[test]
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 649);
-    assert_eq!(cond_perfected.len(), 13);
-    assert_eq!(non_perfected.len(), 2831);
+    assert_eq!(perfected.len(), 719);
+    assert_eq!(cond_perfected.len(), 18);
+    assert_eq!(non_perfected.len(), 2778);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -94,7 +94,7 @@ fn node_set_parity_with_dag() {
 #[test]
 fn conditional_nodes_exact_enumeration() {
     let expected: BTreeSet<String> =
-        ["DER-12", "DER-22", "DER-23", "DER-82", "DER-9132", "DER-9128", "DER-11301", "DER-12700", "DER-12701", "DER-12600", "DER-12601", "DER-12602", "DER-12703"].iter().map(|s| s.to_string()).collect();
+        ["DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191", "DER-9132", "DER-9128", "DER-11301", "DER-12410", "DER-12700", "DER-12701", "DER-12600", "DER-12601", "DER-12602", "DER-12610", "DER-12703", "DER-12710"].iter().map(|s| s.to_string()).collect();
     assert_eq!(id_set(&audit()["conditionally_perfected_nodes"]), expected);
 }
 
@@ -139,29 +139,25 @@ fn non_perfected_derived_baseline() {
     // DER-10601 (InstitutionsCore) is a cognitive-warfare source Lean module with a receipt and no
     // crate test that exercises a Rust twin of it.
     // DER-12702 (exact 6j fixtures) is Rust only, with no Lean module.
-    // After the archive renumbering and byte restore on main (#310, #315) the bound bytes of
-    // 73 older gated receipts no longer match (DER-05 first, test_lggr_carrier_recovery.rs), so the
-    // regenerated audit records those nodes as non-perfected until their receipts are re-recorded.
+    // Re-recording the 37 clean gated suites restored 51 nodes to perfected and 2 (DER-188,
+    // DER-191) to conditionally perfected, leaving the 98 non-perfected DERIVED nodes below.
     assert_eq!(
         derived_non_perfected,
         [
-            "DER-04", "DER-05", "DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20",
-            "DER-24", "DER-38", "DER-51", "TFQ-0003", "DER-110", "DER-114", "DER-115", "DER-118", "DER-119",
-            "DER-121", "DER-151", "DER-153", "DER-160", "DER-162", "DER-163", "DER-164", "DER-174", "DER-175",
-            "DER-176", "DER-177", "DER-178", "DER-179", "DER-180", "DER-181", "DER-183", "DER-184", "DER-185",
-            "DER-186", "DER-187", "DER-188", "DER-189", "DER-190", "DER-191", "DER-192", "DER-193", "DER-194",
-            "DER-330", "DER-201", "DER-208", "DER-209", "DER-212", "DER-213", "DER-214", "DER-216", "DER-219",
-            "DER-340", "DER-344", "DER-363", "DER-364", "DER-365", "DER-349", "DER-9101", "DER-9102", "DER-9103",
-            "DER-9104", "DER-9105", "DER-9106", "DER-9107", "DER-9108", "DER-9109", "DER-9110", "DER-9111", "DER-9112",
-            "DER-9113", "DER-9114", "DER-9115", "DER-9116", "DER-9117", "DER-9118", "DER-9119", "DER-9120", "DER-9121",
-            "DER-9122", "DER-800", "DER-801", "DER-802", "DER-803", "DER-804", "DER-805", "DER-806", "DER-807",
-            "DER-808", "DER-809", "DER-810", "DER-811", "DER-812", "DER-9130", "DER-9131", "DER-9141", "DER-9142",
-            "DER-9143", "DER-9702", "DER-9703", "DER-9704", "DER-9705", "DER-9706", "DER-9707", "DER-9709", "DER-9710",
-            "DER-9711", "DER-9712", "DER-9713", "DER-9714", "DER-9715", "DER-9716", "DER-9717", "DER-9718", "DER-9719",
-            "DER-9720", "DER-9327", "DER-9328", "DER-9329", "DER-9330", "DER-9331", "DER-9332", "DER-9333", "DER-9334",
-            "DER-9335", "DER-9336", "DER-9337", "DER-9338", "DER-9339", "DER-9340", "DER-9341", "DER-9342", "DER-9343",
-            "DER-9344", "DER-9345", "DER-9347", "DER-9348", "DER-9350", "DER-9351", "DER-9352", "DER-9356", "DER-10050",
-            "DER-10051", "DER-10052", "DER-10053", "DER-10054", "DER-10055", "DER-10601", "DER-12702",
+            "DER-04", "DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24",
+            "DER-38", "DER-51", "TFQ-0003", "DER-114", "DER-115", "DER-208", "DER-214", "DER-219",
+            "DER-340", "DER-344", "DER-363", "DER-9101", "DER-9104", "DER-9105", "DER-9106",
+            "DER-9107", "DER-9108", "DER-9109", "DER-9110", "DER-9111", "DER-9112", "DER-9113",
+            "DER-9114", "DER-9115", "DER-9116", "DER-9117", "DER-9118", "DER-9119", "DER-9120",
+            "DER-9121", "DER-9122", "DER-800", "DER-801", "DER-802", "DER-803", "DER-804", "DER-805",
+            "DER-806", "DER-807", "DER-808", "DER-809", "DER-810", "DER-811", "DER-812", "DER-9130",
+            "DER-9131", "DER-9141", "DER-9142", "DER-9143", "DER-9702", "DER-9703", "DER-9704",
+            "DER-9705", "DER-9706", "DER-9719", "DER-9720", "DER-9327", "DER-9328", "DER-9329",
+            "DER-9330", "DER-9331", "DER-9332", "DER-9333", "DER-9334", "DER-9335", "DER-9336",
+            "DER-9337", "DER-9338", "DER-9339", "DER-9340", "DER-9341", "DER-9342", "DER-9343",
+            "DER-9344", "DER-9345", "DER-9347", "DER-9348", "DER-9350", "DER-9351", "DER-9352",
+            "DER-9356", "DER-10050", "DER-10051", "DER-10052", "DER-10053", "DER-10054", "DER-10055",
+            "DER-10601", "DER-12702",
         ]
     );
 }

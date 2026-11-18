@@ -433,3 +433,33 @@ required-features = ["grp_c"]
 name = "test_operational_inner_splitting"
 path = "tests/test_operational_inner_splitting.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_floor_dependency_ledger"
+path = "tests/test_floor_dependency_ledger.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_gaussian_born_and_ladder"
+path = "tests/test_gaussian_born_and_ladder.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_phase_kernels_m5_extensions"
+path = "tests/test_phase_kernels_m5_extensions.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_relativity_m6_m7"
+path = "tests/test_relativity_m6_m7.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_black_holes_and_phi1_m8_m9"
+path = "tests/test_black_holes_and_phi1_m8_m9.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_reasoning_m10_gates"
+path = "tests/test_reasoning_m10_gates.rs"
+required-features = ["grp_c"]
