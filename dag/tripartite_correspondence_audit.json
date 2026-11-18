@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3425 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 695 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2721 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3428 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 696 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2723 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 695 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 315 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2588 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 696 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 316 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2590 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3425,
-    "perfected_count": 695,
+    "total_nodes": 3428,
+    "perfected_count": 696,
     "conditionally_perfected_count": 9,
-    "non_perfected_count": 2721,
+    "non_perfected_count": 2723,
     "bucket_counts": {
-      "DERIVED": 777,
-      "OWED": 2638,
+      "DERIVED": 778,
+      "OWED": 2640,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 767,
+      "lean_verified": 768,
       "lean_partial": 3,
-      "lean_missing": 2655,
-      "checks_present": 805,
-      "checks_missing": 2620,
-      "gated_nodes": 250,
-      "gated_execution_verified": 102,
+      "lean_missing": 2657,
+      "checks_present": 806,
+      "checks_missing": 2622,
+      "gated_nodes": 251,
+      "gated_execution_verified": 103,
       "gated_recorded_under_python": 139,
-      "rust_mechanized": 315,
-      "prose_documented": 3425,
+      "rust_mechanized": 316,
+      "prose_documented": 3428,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 790
+      "nodes_with_ungated_checks": 791
     },
-    "lean_formalized_total_theorems": 14561,
-    "lean_formalized_total_modules": 580,
-    "unique_rust_checks": 534,
-    "nodes_with_rust_checks_count": 805,
+    "lean_formalized_total_theorems": 14570,
+    "lean_formalized_total_modules": 581,
+    "unique_rust_checks": 535,
+    "nodes_with_rust_checks_count": 806,
     "rust_verified": true,
-    "rust_files_present": 1186,
-    "rust_mechanized_nodes_count": 315
+    "rust_files_present": 1187,
+    "rust_mechanized_nodes_count": 316
   },
   "perfected_nodes": [
     "DER-52",
@@ -747,7 +747,8 @@
     "DER-12300",
     "DER-12301",
     "DER-12302",
-    "DER-12303"
+    "DER-12303",
+    "DER-12304"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3481,7 +3482,9 @@
     "OWE-10300",
     "OWE-10301",
     "OWE-10302",
-    "OWE-10303"
+    "OWE-10303",
+    "OWE-10304",
+    "OWE-10305"
   ],
   "nodes": [
     {
@@ -260915,6 +260918,242 @@
           "S0_lean_core_host"
         ],
         "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12304",
+      "code": "INNER-SEPARABILITY-AND-MIXING-FORCE-THE-SQUARE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Inner separability and weight keeping under mixing force the square of the modulus, with no quadratic shape assumed",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.InnerSeparability",
+          "source_file": "lean4/WitnessedDifference/InnerSeparability.lean",
+          "receipt_file": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_separability_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "split_scale_two_square",
+            "split_mixing",
+            "split_square_keeps",
+            "m_law_iff",
+            "m_law_counterexample",
+            "mprime_law_iff",
+            "mprime_law_iff_quarter_turn",
+            "certificate",
+            "mod3_certificate_without_background"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
+            "code/rust/checks/checks_g09/tests/test_inner_separability_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_inner_separability_mutations.rs",
+              "commit": "4bf2868b582cbef4fe9a58cadcc4e3b330eebf4e",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_inner_separability_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_mixing_classification.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/mixing_classification.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12304_inner_separability.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10304",
+      "code": "INNER-SEPARABILITY-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Inner separability: the inner pair is read by the same additive rule as the outer pair",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10304). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12304_inner_separability.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "inner_separability_terms"
+        ],
+        "defines_terms": [
+          "inner_separability_terms"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10305",
+      "code": "WEIGHT-AS-PROBABILITY-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Reading the weight w of the square readout as a probability",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10305). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12304_inner_separability.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "weight_as_probability_terms"
+        ],
+        "defines_terms": [
+          "weight_as_probability_terms"
+        ],
         "open_bridge_dependencies": []
       }
     }

@@ -1,0 +1,40 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_inner_separability_mutations.rs",
+  "nodes": [
+    "DER-12304"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_inner_separability_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "4bf2868b582cbef4fe9a58cadcc4e3b330eebf4e",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T04:18:11+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_inner_separability_mutations.rs": "786c17a993e6fd06aef335fa1a7106a42872140c2737621a80ee39163511c46b",
+    "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_separability_verification.json": "56da5845b5d64d34eec0fa5ca15715cfe2e9cec5eb7b681b2dffdc99e1eb4b9a",
+    "lean4/WitnessedDifference/InnerSeparability.lean": "f12a052d784db080bc96c211ad217d2c28748964b9462fe159977fc9314603f8",
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
