@@ -69,9 +69,17 @@ fn self_loop_fails_and_recovers() {
 
 #[test]
 fn discharged_obligation_needs_a_checked_result() {
-    drop_edge(
-        "DER-360", "OWE-32",
-        "Discharged obligation OWE-32 must be OWED with an incoming extends_to edge from a DERIVED node with verified Lean theorems",
+    break_and_recover(
+        |d| {
+            let e1 = pop_edge(d, "DER-14401", "OWE-32");
+            let e2 = pop_edge(d, "DER-360", "OWE-32");
+            (e1, e2)
+        },
+        |d, ((idx1, e1), (idx2, e2))| {
+            edges(d).insert(idx2, e2);
+            edges(d).insert(idx1, e1);
+        },
+        &["Discharged obligation OWE-32 must be OWED with an incoming extends_to edge from a DERIVED node with verified Lean theorems"],
     );
 }
 
@@ -244,7 +252,7 @@ fn top_level_bucket_count_mismatch_fails_and_recovers() {
             saved
         },
         |d, saved| derived(d).set("count", saved),
-        &["Bucket count mismatch for DERIVED: declared=999, actual=821"],
+        &["Bucket count mismatch for DERIVED: declared=999, actual=824"],
     );
 }
 
@@ -331,13 +339,13 @@ fn unearned_promotion_of_conditional_derivations_fails_closed() {
 #[test]
 fn all_admission_edges_come_from_owed_providers() {
     let data = canonical();
-    assert_eq!(validate(&data).unwrap().supplies_terms_edges, 3641);
+    assert_eq!(validate(&data).unwrap().supplies_terms_edges, 3644);
     let bucket = |id: &str| {
         data.g("nodes").items().iter().find(|n| n.g("id").as_str() == Some(id)).unwrap().g("bucket").as_str().unwrap().to_string()
     };
     let admission_edges: Vec<&J> =
         data.g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("supplies_terms")).collect();
-    assert_eq!(admission_edges.len(), 3641);
+    assert_eq!(admission_edges.len(), 3644);
     for e in admission_edges {
         assert_eq!(bucket(e.g("from").as_str().unwrap()), "OWED");
         assert!(["DERIVED", "OWED"].contains(&bucket(e.g("to").as_str().unwrap()).as_str()));
