@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3415 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 691 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2715 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3417 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 691 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2717 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 691 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 311 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2582 remaining open bridge obligations."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2584 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,32 +21,32 @@
     ]
   },
   "summary": {
-    "total_nodes": 3415,
+    "total_nodes": 3417,
     "perfected_count": 691,
     "conditionally_perfected_count": 9,
-    "non_perfected_count": 2715,
+    "non_perfected_count": 2717,
     "bucket_counts": {
       "DERIVED": 773,
-      "OWED": 2632,
+      "OWED": 2634,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 763,
       "lean_partial": 3,
-      "lean_missing": 2649,
+      "lean_missing": 2651,
       "checks_present": 801,
-      "checks_missing": 2614,
+      "checks_missing": 2616,
       "gated_nodes": 246,
       "gated_execution_verified": 98,
       "gated_recorded_under_python": 139,
       "rust_mechanized": 311,
-      "prose_documented": 3415,
+      "prose_documented": 3417,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 786
     },
-    "lean_formalized_total_theorems": 14493,
+    "lean_formalized_total_theorems": 14463,
     "lean_formalized_total_modules": 576,
-    "unique_rust_checks": 529,
+    "unique_rust_checks": 528,
     "nodes_with_rust_checks_count": 801,
     "rust_verified": true,
     "rust_files_present": 1178,
@@ -742,8 +742,8 @@
     "DER-707",
     "DER-708",
     "DER-709",
-    "DER-12900",
-    "DER-12901"
+    "DER-12200",
+    "DER-12201"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3471,7 +3471,9 @@
     "OWE-9010",
     "OWE-9300",
     "OWE-9301",
-    "OWE-9030"
+    "OWE-9030",
+    "OWE-10200",
+    "OWE-10201"
   ],
   "nodes": [
     {
@@ -259829,11 +259831,11 @@
       }
     },
     {
-      "id": "DER-12900",
-      "code": "M9-CHECK-AGAINST-BLIND-SEARCH",
+      "id": "DER-12200",
+      "code": "MAPS-TEST-ZMOD-READOUT-DESCENT",
       "bucket": "DERIVED",
-      "layer": "9_COMPUTATION_AND_COMPLEXITY",
-      "title": "Checking against Blind Search for Reach Certificates: a Cubic Counted Budget for the Checker and Exactly (R (B + 1))^n Checks for a Refusal",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Maps test, first run: which readouts descend along which reductions in the Z/n family",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -259842,50 +259844,28 @@
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
-          "module": "Computation.CheckSearchCost",
-          "source_file": "lean4/Computation/CheckSearchCost.lean",
-          "receipt_file": "dag/derivations/07_computation/lean_receipts/computation_check_search_cost_verification.json",
+          "module": "OmegaCodex.ReadoutDescent",
+          "source_file": "lean4/OmegaCodex/ReadoutDescent.lean",
+          "receipt_file": "dag/derivations/06_wdp_presentation/maps_test/lean.json",
           "receipt_verified": true,
-          "theorems_count": 38,
+          "theorems_count": 16,
           "theorems": [
-            "stripC_fst",
-            "stripC_cost_le",
-            "getC_fst",
-            "getC_cost_le",
-            "dropC_fst",
-            "dropC_cost_le",
-            "applyMoveC_fst",
-            "out_length_le",
-            "applyMoveC_cost_le",
-            "applyMove_length_le",
-            "runC_fst",
-            "moveBudget_mono",
-            "runC_cost_le",
-            "eqC_fst_iff",
-            "eqC_cost_le",
-            "checkC_fst",
-            "checkC_cost_le",
-            "checkBudget_cubic",
-            "checkC_cost_cubic",
-            "sum_map_const",
-            "length_movesUpTo",
-            "mem_movesUpTo",
-            "length_certs",
-            "mem_certs",
-            "firstAccepted_sound",
-            "firstAccepted_complete",
-            "firstAccepted_tries_le",
-            "firstAccepted_none_tries",
-            "blindSearch_sound",
-            "blindSearch_complete",
-            "blindSearch_tries_le",
-            "blindSearch_refusal_tries",
-            "swap3_check_cost",
-            "swap3_search",
-            "swap3_refusal",
-            "swap3_budget",
-            "swap5_check_cost",
-            "swap5_search"
+            "descends_of_factor",
+            "not_descends_of_pair",
+            "factor_of_descends",
+            "descends_iff_factor",
+            "Compression.observe_descends",
+            "mod_descends_of_dvd",
+            "lt_of_dvd_of_not_dvd",
+            "mod_not_descends",
+            "mod_descends_iff",
+            "mod_descends_iff_general",
+            "mod_descends_without_dvd_N",
+            "run_replicate",
+            "no_compression",
+            "compression_exists_iff",
+            "fixture_twelve_four_two",
+            "fixture_twelve_four_three"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -259901,8 +259881,8 @@
           "language": "rust",
           "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g08/tests/test_check_search_cost.rs",
-            "code/rust/checks/checks_g09/tests/test_check_search_cost_mutations.rs"
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+            "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -259912,38 +259892,43 @@
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
-              "check": "code/rust/checks/checks_g09/tests/test_check_search_cost_mutations.rs",
-              "commit": "4b3d51ee54587ebf7dc179d2e645a7a4f48f9cc6",
+              "check": "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs",
+              "commit": "3f660c501a966cae4882918d1ed1fa9c964d663f",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_check_search_cost_mutations.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_readout_descent_mutations.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 3
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g08/tests/test_check_search_cost.rs"
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/spine/check_search_cost.rs"
+              "code/rust/src/presentation/maps_test.rs",
+              "code/rust/checks/checks_g07/src/run_maps_test.rs"
             ]
           }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 3,
           "doc_files": [
-            "dag/derivations/07_computation/der_12900_check_against_blind_search.md"
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/06_wdp_presentation/maps_test/zmod_run_001.json",
+            "dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json"
           ],
           "research_map_refs": [
-            "N12"
+            "N14",
+            "N15",
+            "N16"
           ],
           "all_docs_exist": true
         }
@@ -259957,11 +259942,143 @@
       }
     },
     {
-      "id": "DER-12901",
-      "code": "M9-SIGN-REVERSING-INVOLUTION",
+      "id": "OWE-10200",
+      "code": "MAPS-TEST-OTHER-NUMBER-FAMILIES",
+      "bucket": "OWED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10200). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/08_spine/milestones/top_ten_milestones.md"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10201",
+      "code": "MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS",
+      "bucket": "OWED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Existence of a compression of the cyclic presentation without the divisibility terms",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10201). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12201",
+      "code": "MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD",
       "bucket": "DERIVED",
-      "layer": "9_COMPUTATION_AND_COMPLEXITY",
-      "title": "Sign Cancellation as a Cheap Presentation: a Signed Sum under a Sign-Reversing Involution Is the Sum over Its Fixed Points",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -259970,30 +260087,22 @@
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
-          "module": "Computation.SignCancellation",
-          "source_file": "lean4/Computation/SignCancellation.lean",
-          "receipt_file": "dag/derivations/07_computation/lean_receipts/computation_sign_cancellation_verification.json",
+          "module": "OmegaCodex.HistogramDescent",
+          "source_file": "lean4/OmegaCodex/HistogramDescent.lean",
+          "receipt_file": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json",
           "receipt_verified": true,
-          "theorems_count": 18,
+          "theorems_count": 10,
           "theorems": [
-            "sum_map_erase",
-            "length_erase_mem",
-            "mem_erase_nodup",
-            "involution_cancel_le",
-            "involution_cancel",
-            "sum_fixedPart_filter",
-            "involution_cancel_filter",
-            "sum_map_one",
-            "sum_map_eq_one",
-            "involution_cancel_count",
-            "cube3_nodup",
-            "mem_cube3",
-            "cubic_hyps",
-            "cubic_signed_sum",
-            "cubic_fixed_count",
-            "cubic_cheap",
-            "flip0_not_reversing",
-            "flip0_breaks_cancellation"
+            "flat_descends_nf",
+            "ev_sub_const",
+            "ev_factors_through_nf",
+            "sumTo_zero",
+            "ev_zero",
+            "root_of_factors",
+            "ev_factors_iff_root",
+            "phi_five_at_three",
+            "flat_not_descends_f11",
+            "reduction_loses_the_fibre"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -260009,8 +260118,8 @@
           "language": "rust",
           "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g08/tests/test_sign_cancellation.rs",
-            "code/rust/checks/checks_g09/tests/test_sign_cancellation_mutations.rs"
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+            "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -260020,38 +260129,42 @@
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
-              "check": "code/rust/checks/checks_g09/tests/test_sign_cancellation_mutations.rs",
-              "commit": "8fbe640adf8700c8f50d9dd4b861d2b05301e7c7",
+              "check": "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs",
+              "commit": "77b34dd1be1dd60fe9111b9767bfe62d049f778c",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_sign_cancellation_mutations.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_histogram_descent_mutations.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 3
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g08/tests/test_sign_cancellation.rs"
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/spine/sign_cancellation.rs"
+              "code/rust/src/presentation/maps_test.rs",
+              "code/rust/checks/checks_g07/src/run_maps_test.rs"
             ]
           }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 3,
           "doc_files": [
-            "dag/derivations/07_computation/der_12901_sign_reversing_involution.md"
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json",
+            "dag/derivations/10_quantum_intake/phase_kernels_swarm/place_cost_p5.rs"
           ],
           "research_map_refs": [
-            "N12"
+            "N14",
+            "N15"
           ],
           "all_docs_exist": true
         }

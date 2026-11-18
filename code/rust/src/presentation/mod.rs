@@ -5,3 +5,4 @@
 pub mod observers;
 pub mod completions;
 pub mod sameness;
+pub mod maps_test;
