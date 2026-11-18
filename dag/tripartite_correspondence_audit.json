@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3427 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 11 nodes as conditionally perfected, and 2727 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3429 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 690 nodes as unconditionally perfected, 11 nodes as conditionally perfected, and 2728 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 689 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 312 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2591 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 690 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 313 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2592 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3427,
-    "perfected_count": 689,
+    "total_nodes": 3429,
+    "perfected_count": 690,
     "conditionally_perfected_count": 11,
-    "non_perfected_count": 2727,
+    "non_perfected_count": 2728,
     "bucket_counts": {
-      "DERIVED": 776,
-      "OWED": 2641,
+      "DERIVED": 777,
+      "OWED": 2642,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 765,
+      "lean_verified": 766,
       "lean_partial": 3,
-      "lean_missing": 2659,
-      "checks_present": 804,
-      "checks_missing": 2623,
-      "gated_nodes": 248,
-      "gated_execution_verified": 102,
+      "lean_missing": 2660,
+      "checks_present": 805,
+      "checks_missing": 2624,
+      "gated_nodes": 249,
+      "gated_execution_verified": 103,
       "gated_recorded_under_python": 137,
-      "rust_mechanized": 312,
-      "prose_documented": 3427,
+      "rust_mechanized": 313,
+      "prose_documented": 3429,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 789
+      "nodes_with_ungated_checks": 790
     },
-    "lean_formalized_total_theorems": 15205,
-    "lean_formalized_total_modules": 578,
-    "unique_rust_checks": 534,
-    "nodes_with_rust_checks_count": 804,
+    "lean_formalized_total_theorems": 15223,
+    "lean_formalized_total_modules": 579,
+    "unique_rust_checks": 536,
+    "nodes_with_rust_checks_count": 805,
     "rust_verified": true,
-    "rust_files_present": 1185,
-    "rust_mechanized_nodes_count": 312
+    "rust_files_present": 1188,
+    "rust_mechanized_nodes_count": 313
   },
   "perfected_nodes": [
     "DER-52",
@@ -741,7 +741,8 @@
     "DER-708",
     "DER-709",
     "DER-12200",
-    "DER-12201"
+    "DER-12201",
+    "DER-12800"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3483,7 +3484,8 @@
     "OWE-10703",
     "OWE-10704",
     "OWE-10705",
-    "OWE-10706"
+    "OWE-10706",
+    "OWE-10800"
   ],
   "nodes": [
     {
@@ -261719,6 +261721,181 @@
           "research_map_refs": [
             "N28",
             "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12800",
+      "code": "FINITE-HORIZON-REPORT-FIBRE",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Finite horizon: a reversible step moves report loss along unchanged, and mass keeping does not give injectivity",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "BlackHoles.ReportFibre",
+          "source_file": "lean4/BlackHoles/ReportFibre.lean",
+          "receipt_file": "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 18,
+          "theorems": [
+            "readsBack_injective",
+            "no_readBack_of_merge",
+            "reversible_injective",
+            "readBack_after_step_iff",
+            "merge_keeps_mass",
+            "merge_merges",
+            "merge_not_injective",
+            "mass_keeping_not_injective",
+            "hadamard_twice",
+            "hadamard_injective",
+            "hadamard_no_integer_inverse",
+            "tangle_tangle",
+            "outside_after_tangle_merges",
+            "outside_after_tangle_no_readBack",
+            "outside_no_readBack",
+            "allStates_complete",
+            "fibres_after_tangle",
+            "full_report_readBack"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_report_fibre.rs",
+            "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs",
+              "commit": "cc193e458f478630ffb8c6207f95c219a4bd9023",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_report_fibre_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_report_fibre.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/report_fibre.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_black_holes/der_12800_report_fibre.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10800",
+      "code": "FINITE-HORIZON-FIBRE-SIZES",
+      "bucket": "OWED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Fibre sizes of a report are kept by a reversible step on every finite carrier",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10800). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/12_black_holes/der_12800_report_fibre.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N31"
           ],
           "all_docs_exist": true
         }
