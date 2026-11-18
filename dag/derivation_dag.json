@@ -6227,6 +6227,36 @@
       ]
     },
     {
+      "module": "WitnessedDifference.RationalBoostGroup",
+      "source": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+      "receipt": "dag/derivations/09_information/rational_boost_group/lean.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ConeDilation",
+      "source": "lean4/WitnessedDifference/ConeDilation.lean",
+      "receipt": "dag/derivations/09_information/cone_dilation/lean.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ScalarWalkNoMixing",
+      "source": "lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
+      "receipt": "dag/derivations/09_information/scalar_walk_no_mixing/lean.json",
+      "theorems_checked": 22,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "Reasoning.ClaimTerms",
       "source": "lean4/Reasoning/ClaimTerms.lean",
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json",
@@ -107955,10 +107985,10 @@
       "id": "OWE-6393",
       "code": "INTAKE-6393",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; …",
-      "statement": "Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-12601. In one spatial dimension in Lean (interval_dilate, dilate_cone_iff, dilate_keeps_interval_iff, interval_not_function_of_cone, dilation_fixture); the two-dimensional fixture below and the Euclidean/Manhattan split are Rust checks there. Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -121037,6 +121067,229 @@
         "rust_correspondence": "The Rust module writes Paulis as words over I, X, Z, Y instead of 40-bit masks, generates the pentagon group from the five-qubit code, computes entropy from both sides of each interval, and finds the min cut by exhaustive search over the 64 side assignments of the six tensors rather than by the closed formula of the Lean file.",
         "rust_modules": [
           "code/rust/src/spine/information/happy_mincut.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12600",
+      "code": "RATIONAL-BOOST-GROUP-DOPPLER",
+      "title": "Rational boosts form a commutative group, labelled faithfully by the Doppler factor k = a + b",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/RationalBoostGroup.lean (imports RationalLorentzBoost, DER-9708; constructive rationals of FiniteHermitianization; c = 1; Milestone 6 sub-derivation 1). With the boost form (t, x) -> (a t - b x, a x - b t) and the normalization a^2 - b^2 = 1 supplied as terms (OWE-10600): (1) applying (c, d) then (a, b) is the boost with coefficients (ac + bd, ad + bc) (boost_comp); the normalization factor multiplies, so normalized pairs are closed (compose_norm, normalized_compose); composition is commutative and associative, (1, 0) is the identity, and (a, -b) is normalized and undoes (a, b) on every displacement (compose_comm, compose_assoc, boost_identity, compose_inverse, boost_inverse). (2) The Doppler factor k = a + b multiplies under composition (doppler_compose); for a normalized pair k(a - b) = 1, so k is nonzero and a - b = 1/k (doppler_times_conjugate, doppler_ne_zero, conjugate_eq_inv). (3) Every nonzero rational k gives the normalized pair ((k + 1/k)/2, (k - 1/k)/2) with Doppler factor k, and every normalized pair is that pair for its own k (fromDoppler_normalized, fromDoppler_doppler, eq_fromDoppler, doppler_injective): the normalized rational boosts are the multiplicative group of nonzero rationals, with composition read as multiplication of k. (4) Positive k gives positive a (time direction kept) and positive factors are closed under composition (fromDoppler_time_positive, doppler_compose_pos). (5) The 3/5 boost of DER-9708 has k = 2, and composed with itself gives (17/8, 15/8), speed 15/17 (three_fifths_doppler, three_fifths_twice). A Rust mirror finds every normalized pair in lowest terms with denominator at most 24 and numerators at most 80 by integer search, independently of the k formula, and checks on it the faithful k label, the group laws, the composite map against applying both maps on a rational grid, exact velocity addition v12 (1 + v1 v2) = v1 + v2, and negative controls. Not derived here: the interval, the clock law, the value of c, or why boosts are linear; the converse (positive a forces positive k) is checked in Rust only; eight statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host",
+        "lorentzian_interval_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+        "lean_module": "WitnessedDifference.RationalBoostGroup",
+        "receipt_json": "dag/derivations/09_information/rational_boost_group/lean.json",
+        "lean_theorems": [
+          "boost_comp",
+          "compose_norm",
+          "normalized_compose",
+          "compose_comm",
+          "compose_assoc",
+          "boost_identity",
+          "compose_inverse",
+          "boost_inverse",
+          "doppler_compose",
+          "conjugate_eq_inv",
+          "fromDoppler_normalized",
+          "eq_fromDoppler",
+          "doppler_injective",
+          "fromDoppler_time_positive",
+          "doppler_compose_pos",
+          "three_fifths_twice",
+          "add_pos",
+          "compose_identity",
+          "doppler_mul_conjugate",
+          "doppler_ne_zero",
+          "doppler_times_conjugate",
+          "fromDoppler_diff",
+          "fromDoppler_doppler",
+          "fromDoppler_sum",
+          "identity_normalized",
+          "inverse_normalized",
+          "three_fifths_doppler",
+          "two_ne_zero"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/tests/test_rational_boost_group.rs",
+          "code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g02/src/rational_boost_group.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/rational_boost_group/README.md"
+        ],
+        "rust_correspondence": "Integer-search census of normalized rational pairs (denominator <= 24); checks the Doppler label, group laws, composite maps, velocity addition and negative controls exactly."
+      }
+    },
+    {
+      "id": "OWE-10600",
+      "code": "LORENTZIAN-INTERVAL-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied",
+      "statement": "OWED: DER-9708 and DER-12600 hold on these terms: one spatial dimension, the interval t^2 - x^2 with c = 1, maps of the form (t, x) -> (a t - b x, a x - b t) over the rationals, and the normalization a^2 - b^2 = 1. None is derived from a step relation or a walk. Owed: a declared finite carrier and update (Milestone 6 sub-derivations 2 and 4) whose kept readout is this interval, or a decisive negative that no such walk in a stated class keeps it; until then the group of DER-12600 is a group of maps that keep a supplied cone.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [
+        "lorentzian_interval_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/09_information/rational_boost_group/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-12601",
+      "code": "CONE-DILATION-SCALE-NOT-KEPT",
+      "title": "Scale is not kept: positive dilation keeps the future cone exactly and multiplies the interval by L^2",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/ConeDilation.lean (imports RationalBoostGroup, DER-12600; rationals; c = 1; one spatial dimension; Milestone 6 sub-derivation 6). On the terms of OWE-10600, with dilate L (t, x) = (L t, L x) and the future cone 0 <= t and x^2 <= t^2: (1) dilation multiplies the interval by L^2 (interval_dilate); (2) for L > 0 it keeps and reflects the future cone, so an event is in the cone iff its image is (dilate_keeps_cone, dilate_reflects_cone, dilate_cone_iff); (3) it keeps the interval of every displacement exactly when L^2 = 1 (dilate_keeps_interval_iff); (4) for L^2 != 1 it is no normalized boost, differing at (1, 0), and it commutes with every boost (dilate_not_boost, dilate_comm_boost); (5) (1, 0) and (2, 0) are both in the future cone with intervals 1 and 4, so the interval is not a function of cone membership (cone_does_not_determine_interval, interval_not_function_of_cone); (6) the fixture L = 2: 1 -> 4, -3 -> -12, and (1, 1) stays on the cone (dilation_fixture). Maps reading: the cone readout descends along dilations and boosts; the interval descends along boosts and not along dilations with L^2 != 1. A Rust mirror checks in one and two spatial dimensions, with exact rationals, the OWE-6393 fixture t = 1, x = (1, 1), L = 2 (l1 radius 2, Euclidean radius^2 2, interval -1 -> -4), cone keeping for the Euclidean and Manhattan cones and L^2 scaling on grids of 49 and 343 events and six scales, that L = -1 keeps the interval but swaps future and past, and that the two dilation-invariant cones differ at (1, (3/5, 3/5)), so dilation invariance fixes neither scale nor isotropy. Not claimed: two-dimensional statements in Lean; which scale a walk picks (6.4). Seven statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host",
+        "lorentzian_interval_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ConeDilation.lean",
+        "lean_module": "WitnessedDifference.ConeDilation",
+        "receipt_json": "dag/derivations/09_information/cone_dilation/lean.json",
+        "lean_theorems": [
+          "interval_dilate",
+          "nonneg_of_pos",
+          "mul_le_mul_left_of_nonneg",
+          "dilate_keeps_cone",
+          "dilate_reflects_cone",
+          "dilate_cone_iff",
+          "dilate_keeps_interval_iff",
+          "dilate_not_boost",
+          "dilate_comm_boost",
+          "cone_does_not_determine_interval",
+          "interval_not_function_of_cone",
+          "dilation_fixture"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/tests/test_cone_dilation.rs",
+          "code/rust/checks/checks_g09/tests/test_cone_dilation_mutations.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g02/src/cone_dilation.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/cone_dilation/README.md"
+        ],
+        "rust_correspondence": "Exact rational checks of cone keeping and L^2 scaling in one and two spatial dimensions, the OWE-6393 fixture, the descent counterexample and the Euclidean/Manhattan split."
+      }
+    },
+    {
+      "id": "DER-12602",
+      "code": "SCALAR-WALK-NO-MIXING",
+      "title": "A one-component nearest-neighbour walk on Z/p, p >= 5, cannot mix: finite propagation for any taps, and unitarity leaves a phase times shift, stay or shift back",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/ScalarWalkNoMixing.lean (imports FiniteHermitianization, TFQ-0617; Gaussian rationals; Milestone 6 sub-derivation 4). On the declared architecture of OWE-10601, one amplitude per site of Z read through p-periodic data, (U f)(x) = a f(x-1) + b f(x) + c f(x+1), adjoint (U* g)(y) = conj(a) g(y+1) + conj(b) g(y) + conj(c) g(y-1): (1) for any taps, U^n f at x reads f only at x + j with |j| <= n (light_cone), and U keeps p-periodic data periodic, so the cone wraps round Z/p (walk_periodic, iter_periodic); (2) if U*U fixes the point mass at residue 0 and p >= 5, then conj(c) a = 0 and conj(b) a + conj(c) b = 0 (unitary_coefficients); (3) hence at most one of a, b, c is nonzero (at_most_one_term, no_mixing) and the survivor has squared norm 1 (surviving_norm): U is a phase times the shift, the stay map or the shift back; (4) for the shift U^n f (x) = a^n f(x - n) (pure_shift_iter), so every amplitude moves at one speed. A Rust mirror checks exactly: over 17 Gaussian-rational tap values (4913 triples) exactly 24 walks are unitary on Z/5 and on Z/7 and all are single-term; on Z/3 the real circulant (2/3, -1/3, 2/3) is orthogonal with three taps; on Z/4 the taps a = (1+i)/2, c = (1-i)/2 are unitary (and not on Z/5); single-term walks move a point mass at speed 1, 0 or -1; a two-component coined walk with coin [[3/5, 4/5], [-4/5, 3/5]] on Z/11 keeps mass and spreads inside radius n (positive control); a non-unitary walk on Z/31 stays inside radius n. So nontrivial mixing needs extra components or another declared architecture. Not claimed: any link from the cone |j| <= n to the Lorentzian interval (OWE-10600) or a scale; the two-component walk in Lean. Seven statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host",
+        "declared_scalar_walk_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
+        "lean_module": "WitnessedDifference.ScalarWalkNoMixing",
+        "receipt_json": "dag/derivations/09_information/scalar_walk_no_mixing/lean.json",
+        "lean_theorems": [
+          "light_cone",
+          "walk_periodic",
+          "iter_periodic",
+          "delta_periodic",
+          "emod_ne_zero_of_pos",
+          "emod_ne_zero_of_neg",
+          "delta_zero",
+          "delta_pos",
+          "delta_neg",
+          "gmul_gzero",
+          "gmul_gone",
+          "gadd_gzero",
+          "gzero_gadd",
+          "walk_delta",
+          "unitary_coefficients",
+          "gnorm_conj",
+          "gmul_eq_zero",
+          "gconj_eq_zero",
+          "at_most_one_term",
+          "no_mixing",
+          "surviving_norm",
+          "pure_shift_iter"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/tests/test_scalar_walk_no_mixing.rs",
+          "code/rust/checks/checks_g09/tests/test_scalar_walk_no_mixing_mutations.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g02/src/scalar_walk_no_mixing.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/scalar_walk_no_mixing/README.md"
+        ],
+        "rust_correspondence": "Exact Gaussian-rational circulant census on Z/3, Z/4, Z/5, Z/7, single-term speed checks, a radius-n cone check and a two-component coined-walk control."
+      }
+    },
+    {
+      "id": "OWE-10601",
+      "code": "DECLARED-SCALAR-WALK-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Terms of the scalar walk: one Gaussian-rational amplitude per site of Z/p, a translation-invariant nearest-neighbour update, the norm re^2 + im^2 and graph distance |j| are declared",
+      "statement": "OWED: DER-12602 holds on this declared architecture: one amplitude per site in the Gaussian rationals, sites Z read through p-periodic data, the update (U f)(x) = a f(x-1) + b f(x) + c f(x+1) with its adjoint, the squared norm re^2 + im^2, and graph distance |j| wrapping round Z/p. None of these is derived from a step relation here. Owed: a reason, from earlier nodes, for this carrier and update, or the declared architecture with extra internal components that DER-12602 shows mixing needs (the two-component coined walk is a Rust control only).",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [
+        "declared_scalar_walk_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/09_information/scalar_walk_no_mixing/README.md"
         ]
       }
     },
@@ -166673,6 +166926,84 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-12600",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-10600",
+      "to": "DER-12600",
+      "kind": "supplies_terms",
+      "note": "The interval, boost form and normalization are supplied terms (lorentzian_interval_terms)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10600",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-9708",
+      "to": "DER-12600",
+      "kind": "derives",
+      "note": "RationalLorentzBoost (boost, squaredInterval) is imported; DER-12600 studies the boosts themselves."
+    },
+    {
+      "from": "DER-12600",
+      "to": "IMG-02",
+      "kind": "extends_to",
+      "note": "A checked group of frame maps that keep the supplied cone; the observer functor and clock synchronization stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12601",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-10600",
+      "to": "DER-12601",
+      "kind": "supplies_terms",
+      "note": "The interval and its cone are supplied terms (lorentzian_interval_terms)."
+    },
+    {
+      "from": "DER-12600",
+      "to": "DER-12601",
+      "kind": "derives",
+      "note": "RationalBoostGroup (Normalized, boost) is imported for dilate_not_boost and dilate_comm_boost."
+    },
+    {
+      "from": "DER-12601",
+      "to": "OWE-6393",
+      "kind": "extends_to",
+      "note": "DER-12601 discharges the recovered dilation claim in one spatial dimension; the two-dimensional fixture is a Rust check."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12602",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-10601",
+      "to": "DER-12602",
+      "kind": "supplies_terms",
+      "note": "The carrier, update, norm and distance are declared terms (declared_scalar_walk_terms)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10601",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-12602",
+      "kind": "derives",
+      "note": "FiniteHermitianization (GaussianRat, gnorm, gnorm_mul, gnorm_eq_zero_iff) is imported for the amplitudes."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-13000",
       "kind": "supplies_terms",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
@@ -166806,17 +167137,19 @@
     "recovered_claim_intake_2026_11_16": "OWE-3000",
     "snf_retirement_intake_2026_11_17": "OWE-7999",
     "fold_transport_receipt": "OWE-9300",
+    "lorentzian_interval_terms": "OWE-10600",
+    "declared_scalar_walk_terms": "OWE-10601",
     "box_angle_terms": "OWE-10700",
     "su2_ladder_terms": "OWE-10702",
     "su2_racah_terms": "OWE-10703"
   },
   "buckets": {
     "DERIVED": {
-      "count": 780,
+      "count": 783,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2644,
+      "count": 2646,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -166825,9 +167158,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 780 derived results (checked by 14552 constructive Lean 4.33.0 theorems across 582 modules with 100% theorem coverage and Rust check programs), 2644 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2594 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3434-node derivation DAG is explicitly typed as DERIVED (780), OWED (2644), or IMAGINED (10), all 14552 theorems across 582 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 783 derived results (checked by 14614 constructive Lean 4.33.0 theorems across 585 modules with 100% theorem coverage and Rust check programs), 2646 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2595 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3439-node derivation DAG is explicitly typed as DERIVED (783), OWED (2646), or IMAGINED (10), all 14614 theorems across 585 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

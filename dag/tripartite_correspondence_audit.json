@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3434 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 695 nodes as unconditionally perfected, 11 nodes as conditionally perfected, and 2728 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3435 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 693 nodes as unconditionally perfected, 14 nodes as conditionally perfected, and 2728 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 695 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 316 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2594 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 693 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 317 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2593 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3434,
-    "perfected_count": 695,
-    "conditionally_perfected_count": 11,
+    "total_nodes": 3435,
+    "perfected_count": 693,
+    "conditionally_perfected_count": 14,
     "non_perfected_count": 2728,
     "bucket_counts": {
-      "DERIVED": 780,
+      "DERIVED": 781,
       "OWED": 2644,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 769,
+      "lean_verified": 770,
       "lean_partial": 3,
       "lean_missing": 2662,
-      "checks_present": 808,
+      "checks_present": 809,
       "checks_missing": 2626,
-      "gated_nodes": 252,
-      "gated_execution_verified": 104,
+      "gated_nodes": 253,
+      "gated_execution_verified": 105,
       "gated_recorded_under_python": 139,
-      "rust_mechanized": 316,
-      "prose_documented": 3434,
+      "rust_mechanized": 317,
+      "prose_documented": 3435,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 793
+      "nodes_with_ungated_checks": 794
     },
-    "lean_formalized_total_theorems": 14552,
-    "lean_formalized_total_modules": 582,
-    "unique_rust_checks": 542,
-    "nodes_with_rust_checks_count": 808,
+    "lean_formalized_total_theorems": 14577,
+    "lean_formalized_total_modules": 583,
+    "unique_rust_checks": 544,
+    "nodes_with_rust_checks_count": 809,
     "rust_verified": true,
-    "rust_files_present": 1196,
-    "rust_mechanized_nodes_count": 316
+    "rust_files_present": 1199,
+    "rust_mechanized_nodes_count": 317
   },
   "perfected_nodes": [
     "DER-52",
@@ -745,9 +745,7 @@
     "DER-12200",
     "DER-12201",
     "DER-12800",
-    "DER-12801",
-    "DER-13000",
-    "DER-13001"
+    "DER-12801"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -760,7 +758,10 @@
     "DER-9128",
     "DER-11301",
     "DER-12700",
-    "DER-12701"
+    "DER-12701",
+    "DER-12600",
+    "DER-12601",
+    "DER-12602"
   ],
   "non_perfected_nodes": [
     "OWE-01",
@@ -3489,8 +3490,8 @@
     "OWE-10705",
     "OWE-10706",
     "OWE-10800",
-    "OWE-11000",
-    "OWE-11001"
+    "OWE-10600",
+    "OWE-10601"
   ],
   "nodes": [
     {
@@ -44200,10 +44201,9 @@
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
             "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
-            "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "6b36d99c8b5350ccce1da55ffb37ae5f7834f2149add79b1cdb763dbed86cc26",
+            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44333,10 +44333,9 @@
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
             "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
-            "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "6b36d99c8b5350ccce1da55ffb37ae5f7834f2149add79b1cdb763dbed86cc26",
+            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44362,10 +44361,9 @@
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
             "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
-            "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "6b36d99c8b5350ccce1da55ffb37ae5f7834f2149add79b1cdb763dbed86cc26",
+            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44527,10 +44525,9 @@
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
             "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
-            "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "6b36d99c8b5350ccce1da55ffb37ae5f7834f2149add79b1cdb763dbed86cc26",
+            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -233195,14 +233192,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-6393). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-12601."
       ],
       "facets": {
         "lean_4": {
@@ -261240,44 +261235,56 @@
       }
     },
     {
-      "id": "DER-13000",
-      "code": "ENGINE-CLAIM-TERMS",
+      "id": "DER-12600",
+      "code": "RATIONAL-BOOST-GROUP-DOPPLER",
       "bucket": "DERIVED",
-      "layer": "5_INTERNAL_METATHEORY",
-      "title": "A claim is a node with terms and a receipt: engine claims are checked by the DAG validator, and the terms check is local",
-      "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
-      "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Rational boosts form a commutative group, labelled faithfully by the Doppler factor k = a + b",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-10600. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming supplies_terms edge(s) from OWED provider(s): OWE-10600."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
-          "module": "Reasoning.ClaimTerms",
-          "source_file": "lean4/Reasoning/ClaimTerms.lean",
-          "receipt_file": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json",
+          "module": "WitnessedDifference.RationalBoostGroup",
+          "source_file": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+          "receipt_file": "dag/derivations/09_information/rational_boost_group/lean.json",
           "receipt_verified": true,
-          "theorems_count": 19,
+          "theorems_count": 28,
           "theorems": [
-            "bucketOf_splice",
-            "bucketOk_splice",
-            "filter_dst_nil",
-            "incoming_splice",
-            "nodeOk_splice",
-            "splice_base_preserved",
-            "splice_ok_iff",
-            "base_ok",
-            "claim_accepted",
-            "unknown_term_refused",
-            "missing_link_refused",
-            "extra_link_refused",
-            "derived_without_receipt_refused",
-            "no_terms_refused",
-            "withImagined_ok",
-            "owed_on_imagined_refused",
-            "imagined_on_imagined_accepted",
-            "absent_provider_refused",
-            "edge_into_base_breaks"
+            "boost_comp",
+            "compose_norm",
+            "normalized_compose",
+            "compose_comm",
+            "compose_assoc",
+            "boost_identity",
+            "compose_inverse",
+            "boost_inverse",
+            "doppler_compose",
+            "conjugate_eq_inv",
+            "fromDoppler_normalized",
+            "eq_fromDoppler",
+            "doppler_injective",
+            "fromDoppler_time_positive",
+            "doppler_compose_pos",
+            "three_fifths_twice",
+            "add_pos",
+            "compose_identity",
+            "doppler_mul_conjugate",
+            "doppler_ne_zero",
+            "doppler_times_conjugate",
+            "fromDoppler_diff",
+            "fromDoppler_doppler",
+            "fromDoppler_sum",
+            "identity_normalized",
+            "inverse_normalized",
+            "three_fifths_doppler",
+            "two_ne_zero"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -261293,8 +261300,8 @@
           "language": "rust",
           "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g03/tests/test_claim_terms.rs",
-            "code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs"
+            "code/rust/checks/checks_g02/tests/test_rational_boost_group.rs",
+            "code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -261304,27 +261311,27 @@
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
-              "check": "code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs",
-              "commit": "cee04ada6cfd81a7f9bace528cc0f6e8c084eb1a",
+              "check": "code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs",
+              "commit": "b3c78fcefc4bf17d479d36ee1b926189b2513ff9",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_claim_terms_mutations.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_rational_boost_group_mutations.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 3
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g03/tests/test_claim_terms.rs"
+            "code/rust/checks/checks_g02/tests/test_rational_boost_group.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/checks/checks_g03/src/claim_terms.rs"
+              "code/rust/checks/checks_g02/src/rational_boost_group.rs"
             ]
           }
         },
@@ -261332,34 +261339,37 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13000_claim_terms.md"
+            "dag/derivations/09_information/rational_boost_group/README.md"
           ],
           "research_map_refs": [
-            "N28"
+            "RT-07"
           ],
           "all_docs_exist": true
         }
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "S0_lean_core_host"
+          "S0_lean_core_host",
+          "lorentzian_interval_terms"
         ],
         "defines_terms": [],
-        "open_bridge_dependencies": []
+        "open_bridge_dependencies": [
+          "OWE-10600"
+        ]
       }
     },
     {
-      "id": "OWE-11000",
-      "code": "ENGINE-CLAIM-TERMS-PORT",
+      "id": "OWE-10600",
+      "code": "LORENTZIAN-INTERVAL-TERMS",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it reports",
+      "title": "Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-11000). Awaiting constructive discharge or minimal-premise reduction.",
+        "Open bridge proof obligation (OWE-10600). Awaiting constructive discharge or minimal-premise reduction.",
         "Lacks Lean 4 formalization.",
         "Lacks Rust mechanization."
       ],
@@ -261397,10 +261407,10 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13000_claim_terms.md"
+            "dag/derivations/09_information/rational_boost_group/README.md"
           ],
           "research_map_refs": [
-            "N28"
+            "RT-07"
           ],
           "all_docs_exist": true
         }
@@ -261409,48 +261419,47 @@
         "holds_on": [
           "S0_lean_core_host"
         ],
-        "defines_terms": [],
+        "defines_terms": [
+          "lorentzian_interval_terms"
+        ],
         "open_bridge_dependencies": []
       }
     },
     {
-      "id": "DER-13001",
-      "code": "OBSERVATION-IDENTITY",
+      "id": "DER-12601",
+      "code": "CONE-DILATION-SCALE-NOT-KEPT",
       "bucket": "DERIVED",
-      "layer": "5_INTERNAL_METATHEORY",
-      "title": "Count the same observation once: reports bound to subject, predicate, evidence span and lineage, counted by distinct origin",
-      "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
-      "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Scale is not kept: positive dilation keeps the future cone exactly and multiplies the interval by L^2",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-10600. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming supplies_terms edge(s) from OWED provider(s): OWE-10600."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
-          "module": "Reasoning.ObservationIdentity",
-          "source_file": "lean4/Reasoning/ObservationIdentity.lean",
-          "receipt_file": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json",
+          "module": "WitnessedDifference.ConeDilation",
+          "source_file": "lean4/WitnessedDifference/ConeDilation.lean",
+          "receipt_file": "dag/derivations/09_information/cone_dilation/lean.json",
           "receipt_verified": true,
-          "theorems_count": 18,
+          "theorems_count": 12,
           "theorems": [
-            "mem_dd",
-            "dd_length_le",
-            "contributes_retag",
-            "tag_invariant",
-            "dd_cons_mem",
-            "duplicate_invariant",
-            "origin_relay",
-            "contributes_relay",
-            "relay_invariant",
-            "count_le_bound",
-            "six_names_one_witness",
-            "six_names_six_bound",
-            "two_origins_two_witnesses",
-            "other_predicate_not_counted",
-            "unbound_not_counted",
-            "distinct_spans_one_origin",
-            "relayed_report_same_count",
-            "relay_unbound_counterexample"
+            "interval_dilate",
+            "nonneg_of_pos",
+            "mul_le_mul_left_of_nonneg",
+            "dilate_keeps_cone",
+            "dilate_reflects_cone",
+            "dilate_cone_iff",
+            "dilate_keeps_interval_iff",
+            "dilate_not_boost",
+            "dilate_comm_boost",
+            "cone_does_not_determine_interval",
+            "interval_not_function_of_cone",
+            "dilation_fixture"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -261466,8 +261475,8 @@
           "language": "rust",
           "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g03/tests/test_observation_identity.rs",
-            "code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs"
+            "code/rust/checks/checks_g02/tests/test_cone_dilation.rs",
+            "code/rust/checks/checks_g09/tests/test_cone_dilation_mutations.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -261477,27 +261486,27 @@
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
-              "check": "code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs",
-              "commit": "0ad3b21d1ca093c670dc9862fd075632723775e7",
+              "check": "code/rust/checks/checks_g09/tests/test_cone_dilation_mutations.rs",
+              "commit": "e077b375ead5f9c70c7ea6f57ecc7f9c66eeee5c",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_observation_identity_mutations.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cone_dilation_mutations.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 3
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g03/tests/test_observation_identity.rs"
+            "code/rust/checks/checks_g02/tests/test_cone_dilation.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/spine/information/observation_identity.rs"
+              "code/rust/checks/checks_g02/src/cone_dilation.rs"
             ]
           }
         },
@@ -261505,34 +261514,155 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13001_observation_identity.md"
+            "dag/derivations/09_information/cone_dilation/README.md"
           ],
           "research_map_refs": [
-            "N28"
+            "RT-07"
           ],
           "all_docs_exist": true
         }
       },
       "admissions_and_bridges": {
         "holds_on": [
-          "S0_lean_core_host"
+          "S0_lean_core_host",
+          "lorentzian_interval_terms"
         ],
         "defines_terms": [],
-        "open_bridge_dependencies": []
+        "open_bridge_dependencies": [
+          "OWE-10600"
+        ]
       }
     },
     {
-      "id": "OWE-11001",
-      "code": "OBSERVATION-IDENTITY-STATISTICAL",
+      "id": "DER-12602",
+      "code": "SCALAR-WALK-NO-MIXING",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "A one-component nearest-neighbour walk on Z/p, p >= 5, cannot mix: finite propagation for any taps, and unitarity leaves a phase times shift, stay or shift back",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-10601. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming supplies_terms edge(s) from OWED provider(s): OWE-10601."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ScalarWalkNoMixing",
+          "source_file": "lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
+          "receipt_file": "dag/derivations/09_information/scalar_walk_no_mixing/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 22,
+          "theorems": [
+            "light_cone",
+            "walk_periodic",
+            "iter_periodic",
+            "delta_periodic",
+            "emod_ne_zero_of_pos",
+            "emod_ne_zero_of_neg",
+            "delta_zero",
+            "delta_pos",
+            "delta_neg",
+            "gmul_gzero",
+            "gmul_gone",
+            "gadd_gzero",
+            "gzero_gadd",
+            "walk_delta",
+            "unitary_coefficients",
+            "gnorm_conj",
+            "gmul_eq_zero",
+            "gconj_eq_zero",
+            "at_most_one_term",
+            "no_mixing",
+            "surviving_norm",
+            "pure_shift_iter"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g02/tests/test_scalar_walk_no_mixing.rs",
+            "code/rust/checks/checks_g09/tests/test_scalar_walk_no_mixing_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_scalar_walk_no_mixing_mutations.rs",
+              "commit": "4d461f6c30db487d0d46d3e264d9d1b9f761634d",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_scalar_walk_no_mixing_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/tests/test_scalar_walk_no_mixing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g02/src/scalar_walk_no_mixing.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/09_information/scalar_walk_no_mixing/README.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "declared_scalar_walk_terms"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": [
+          "OWE-10601"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10601",
+      "code": "DECLARED-SCALAR-WALK-TERMS",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "When distinct origins are statistically independent: a declared joint error model and its test",
+      "title": "Terms of the scalar walk: one Gaussian-rational amplitude per site of Z/p, a translation-invariant nearest-neighbour update, the norm re^2 + im^2 and graph distance |j| are declared",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-11001). Awaiting constructive discharge or minimal-premise reduction.",
+        "Open bridge proof obligation (OWE-10601). Awaiting constructive discharge or minimal-premise reduction.",
         "Lacks Lean 4 formalization.",
         "Lacks Rust mechanization."
       ],
@@ -261570,10 +261700,10 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13001_observation_identity.md"
+            "dag/derivations/09_information/scalar_walk_no_mixing/README.md"
           ],
           "research_map_refs": [
-            "N28"
+            "RT-07"
           ],
           "all_docs_exist": true
         }
@@ -261582,7 +261712,9 @@
         "holds_on": [
           "S0_lean_core_host"
         ],
-        "defines_terms": [],
+        "defines_terms": [
+          "declared_scalar_walk_terms"
+        ],
         "open_bridge_dependencies": []
       }
     }

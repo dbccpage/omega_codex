@@ -11418,6 +11418,63 @@ In lean4/WitnessedDifference/RationalLorentzBoost.lean (imports FiniteHermitiani
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/11_registered_modules/rational_lorentz_boost/README.md) · [Lean](../lean4/WitnessedDifference/RationalLorentzBoost.lean) · [Lean receipt](../dag/derivations/11_registered_modules/rational_lorentz_boost/lean.json) · [Rust check](../code/rust/tests/rational_lorentz_boost.rs).
 
+<a id="der-12600"></a>
+
+## DER-12600 · Rational boosts form a commutative group, labelled faithfully by the Doppler factor k = a + b
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/RationalBoostGroup.lean (imports RationalLorentzBoost, DER-9708; constructive rationals of FiniteHermitianization; c = 1; Milestone 6 sub-derivation 1). With the boost form (t, x) -> (a t - b x, a x - b t) and the normalization a^2 - b^2 = 1 supplied as terms (OWE-10600): (1) applying (c, d) then (a, b) is the boost with coefficients (ac + bd, ad + bc) (boost_comp); the normalization factor multiplies, so normalized pairs are closed (compose_norm, normalized_compose); composition is commutative and associative, (1, 0) is the identity, and (a, -b) is normalized and undoes (a, b) on every displacement (compose_comm, compose_assoc, boost_identity, compose_inverse, boost_inverse). (2) The Doppler factor k = a + b multiplies under composition (doppler_compose); for a normalized pair k(a - b) = 1, so k is nonzero and a - b = 1/k (doppler_times_conjugate, doppler_ne_zero, conjugate_eq_inv). (3) Every nonzero rational k gives the normalized pair ((k + 1/k)/2, (k - 1/k)/2) with Doppler factor k, and every normalized pair is that pair for its own k (fromDoppler_normalized, fromDoppler_doppler, eq_fromDoppler, doppler_injective): the normalized rational boosts are the multiplicative group of nonzero rationals, with composition read as multiplication of k. (4) Positive k gives positive a (time direction kept) and positive factors are closed under composition (fromDoppler_time_positive, doppler_compose_pos). (5) The 3/5 boost of DER-9708 has k = 2, and composed with itself gives (17/8, 15/8), speed 15/17 (three_fifths_doppler, three_fifths_twice). A Rust mirror finds every normalized pair in lowest terms with denominator at most 24 and numerators at most 80 by integer search, independently of the k formula, and checks on it the faithful k label, the group laws, the composite map against applying both maps on a rational grid, exact velocity addition v12 (1 + v1 v2) = v1 + v2, and negative controls. Not derived here: the interval, the clock law, the value of c, or why boosts are linear; the converse (positive a forces positive k) is checked in Rust only; eight statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/rational_boost_group/README.md) · [Lean](../lean4/WitnessedDifference/RationalBoostGroup.lean) · [Lean receipt](../dag/derivations/09_information/rational_boost_group/lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/rational_boost_group.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_rational_boost_group.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `lorentzian_interval_terms` (from [OWE-10600](#owe-10600))
+
+<a id="der-12601"></a>
+
+## DER-12601 · Scale is not kept: positive dilation keeps the future cone exactly and multiplies the interval by L^2
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/ConeDilation.lean (imports RationalBoostGroup, DER-12600; rationals; c = 1; one spatial dimension; Milestone 6 sub-derivation 6). On the terms of OWE-10600, with dilate L (t, x) = (L t, L x) and the future cone 0 <= t and x^2 <= t^2: (1) dilation multiplies the interval by L^2 (interval_dilate); (2) for L > 0 it keeps and reflects the future cone, so an event is in the cone iff its image is (dilate_keeps_cone, dilate_reflects_cone, dilate_cone_iff); (3) it keeps the interval of every displacement exactly when L^2 = 1 (dilate_keeps_interval_iff); (4) for L^2 != 1 it is no normalized boost, differing at (1, 0), and it commutes with every boost (dilate_not_boost, dilate_comm_boost); (5) (1, 0) and (2, 0) are both in the future cone with intervals 1 and 4, so the interval is not a function of cone membership (cone_does_not_determine_interval, interval_not_function_of_cone); (6) the fixture L = 2: 1 -> 4, -3 -> -12, and (1, 1) stays on the cone (dilation_fixture). Maps reading: the cone readout descends along dilations and boosts; the interval descends along boosts and not along dilations with L^2 != 1. A Rust mirror checks in one and two spatial dimensions, with exact rationals, the OWE-6393 fixture t = 1, x = (1, 1), L = 2 (l1 radius 2, Euclidean radius^2 2, interval -1 -> -4), cone keeping for the Euclidean and Manhattan cones and L^2 scaling on grids of 49 and 343 events and six scales, that L = -1 keeps the interval but swaps future and past, and that the two dilation-invariant cones differ at (1, (3/5, 3/5)), so dilation invariance fixes neither scale nor isotropy. Not claimed: two-dimensional statements in Lean; which scale a walk picks (6.4). Seven statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/cone_dilation/README.md) · [Lean](../lean4/WitnessedDifference/ConeDilation.lean) · [Lean receipt](../dag/derivations/09_information/cone_dilation/lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/cone_dilation.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_cone_dilation.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_cone_dilation_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `lorentzian_interval_terms` (from [OWE-10600](#owe-10600))
+
+<a id="owe-10600"></a>
+
+## OWE-10600 · Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Physics and quantum comparisons
+
+OWED: DER-9708 and DER-12600 hold on these terms: one spatial dimension, the interval t^2 - x^2 with c = 1, maps of the form (t, x) -> (a t - b x, a x - b t) over the rationals, and the normalization a^2 - b^2 = 1. None is derived from a step relation or a walk. Owed: a declared finite carrier and update (Milestone 6 sub-derivations 2 and 4) whose kept readout is this interval, or a decisive negative that no such walk in a stated class keeps it; until then the group of DER-12600 is a group of maps that keep a supplied cone.
+
+- [Derivation](../dag/derivations/09_information/rational_boost_group/README.md) · raised by [DER-12600](#der-12600)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `lorentzian_interval_terms`
+
+<a id="der-12602"></a>
+
+## DER-12602 · A one-component nearest-neighbour walk on Z/p, p >= 5, cannot mix: finite propagation for any taps, and unitarity leaves a phase times shift, stay or shift back
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/ScalarWalkNoMixing.lean (imports FiniteHermitianization, TFQ-0617; Gaussian rationals; Milestone 6 sub-derivation 4). On the declared architecture of OWE-10601, one amplitude per site of Z read through p-periodic data, (U f)(x) = a f(x-1) + b f(x) + c f(x+1), adjoint (U* g)(y) = conj(a) g(y+1) + conj(b) g(y) + conj(c) g(y-1): (1) for any taps, U^n f at x reads f only at x + j with |j| <= n (light_cone), and U keeps p-periodic data periodic, so the cone wraps round Z/p (walk_periodic, iter_periodic); (2) if U*U fixes the point mass at residue 0 and p >= 5, then conj(c) a = 0 and conj(b) a + conj(c) b = 0 (unitary_coefficients); (3) hence at most one of a, b, c is nonzero (at_most_one_term, no_mixing) and the survivor has squared norm 1 (surviving_norm): U is a phase times the shift, the stay map or the shift back; (4) for the shift U^n f (x) = a^n f(x - n) (pure_shift_iter), so every amplitude moves at one speed. A Rust mirror checks exactly: over 17 Gaussian-rational tap values (4913 triples) exactly 24 walks are unitary on Z/5 and on Z/7 and all are single-term; on Z/3 the real circulant (2/3, -1/3, 2/3) is orthogonal with three taps; on Z/4 the taps a = (1+i)/2, c = (1-i)/2 are unitary (and not on Z/5); single-term walks move a point mass at speed 1, 0 or -1; a two-component coined walk with coin [[3/5, 4/5], [-4/5, 3/5]] on Z/11 keeps mass and spreads inside radius n (positive control); a non-unitary walk on Z/31 stays inside radius n. So nontrivial mixing needs extra components or another declared architecture. Not claimed: any link from the cone |j| <= n to the Lorentzian interval (OWE-10600) or a scale; the two-component walk in Lean. Seven statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/scalar_walk_no_mixing/README.md) · [Lean](../lean4/WitnessedDifference/ScalarWalkNoMixing.lean) · [Lean receipt](../dag/derivations/09_information/scalar_walk_no_mixing/lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/scalar_walk_no_mixing.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_scalar_walk_no_mixing.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_scalar_walk_no_mixing_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `declared_scalar_walk_terms` (from [OWE-10601](#owe-10601))
+
+<a id="owe-10601"></a>
+
+## OWE-10601 · Terms of the scalar walk: one Gaussian-rational amplitude per site of Z/p, a translation-invariant nearest-neighbour update, the norm re^2 + im^2 and graph distance |j| are declared
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Physics and quantum comparisons
+
+OWED: DER-12602 holds on this declared architecture: one amplitude per site in the Gaussian rationals, sites Z read through p-periodic data, the update (U f)(x) = a f(x-1) + b f(x) + c f(x+1) with its adjoint, the squared norm re^2 + im^2, and graph distance |j| wrapping round Z/p. None of these is derived from a step relation here. Owed: a reason, from earlier nodes, for this carrier and update, or the declared architecture with extra internal components that DER-12602 shows mixing needs (the two-component coined walk is a Rust control only).
+
+- [Derivation](../dag/derivations/09_information/scalar_walk_no_mixing/README.md) · raised by [DER-12602](#der-12602)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `declared_scalar_walk_terms`
+
 <a id="der-9709"></a>
 
 ## DER-9709 · Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test
@@ -39597,10 +39654,11 @@ Recovered claim (low value): Boundary matrices alone do not determine a cup prod
 
 ## OWE-6393 · Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-12601. In one spatial dimension in Lean (interval_dilate, dilate_cone_iff, dilate_keeps_interval_iff, interval_not_function_of_cone, dilation_fixture); the two-dimensional fixture below and the Euclidean/Manhattan split are Rust checks there. Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharged by [DER-12601](#der-12601)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [TFQ-0608](#tfq-0608)
 
