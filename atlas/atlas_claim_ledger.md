@@ -11452,6 +11452,29 @@ OWED: DER-9708 and DER-12600 hold on these terms: one spatial dimension, the int
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Defines terms: `lorentzian_interval_terms`
 
+<a id="der-12602"></a>
+
+## DER-12602 · A one-component nearest-neighbour walk on Z/p, p >= 5, cannot mix: finite propagation for any taps, and unitarity leaves a phase times shift, stay or shift back
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/ScalarWalkNoMixing.lean (imports FiniteHermitianization, TFQ-0617; Gaussian rationals; Milestone 6 sub-derivation 4). On the declared architecture of OWE-10601, one amplitude per site of Z read through p-periodic data, (U f)(x) = a f(x-1) + b f(x) + c f(x+1), adjoint (U* g)(y) = conj(a) g(y+1) + conj(b) g(y) + conj(c) g(y-1): (1) for any taps, U^n f at x reads f only at x + j with |j| <= n (light_cone), and U keeps p-periodic data periodic, so the cone wraps round Z/p (walk_periodic, iter_periodic); (2) if U*U fixes the point mass at residue 0 and p >= 5, then conj(c) a = 0 and conj(b) a + conj(c) b = 0 (unitary_coefficients); (3) hence at most one of a, b, c is nonzero (at_most_one_term, no_mixing) and the survivor has squared norm 1 (surviving_norm): U is a phase times the shift, the stay map or the shift back; (4) for the shift U^n f (x) = a^n f(x - n) (pure_shift_iter), so every amplitude moves at one speed. A Rust mirror checks exactly: over 17 Gaussian-rational tap values (4913 triples) exactly 24 walks are unitary on Z/5 and on Z/7 and all are single-term; on Z/3 the real circulant (2/3, -1/3, 2/3) is orthogonal with three taps; on Z/4 the taps a = (1+i)/2, c = (1-i)/2 are unitary (and not on Z/5); single-term walks move a point mass at speed 1, 0 or -1; a two-component coined walk with coin [[3/5, 4/5], [-4/5, 3/5]] on Z/11 keeps mass and spreads inside radius n (positive control); a non-unitary walk on Z/31 stays inside radius n. So nontrivial mixing needs extra components or another declared architecture. Not claimed: any link from the cone |j| <= n to the Lorentzian interval (OWE-10600) or a scale; the two-component walk in Lean. Seven statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/scalar_walk_no_mixing/README.md) · [Lean](../lean4/WitnessedDifference/ScalarWalkNoMixing.lean) · [Lean receipt](../dag/derivations/09_information/scalar_walk_no_mixing/lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/scalar_walk_no_mixing.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_scalar_walk_no_mixing.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_scalar_walk_no_mixing_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `declared_scalar_walk_terms` (from [OWE-10601](#owe-10601))
+
+<a id="owe-10601"></a>
+
+## OWE-10601 · Terms of the scalar walk: one Gaussian-rational amplitude per site of Z/p, a translation-invariant nearest-neighbour update, the norm re^2 + im^2 and graph distance |j| are declared
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Physics and quantum comparisons
+
+OWED: DER-12602 holds on this declared architecture: one amplitude per site in the Gaussian rationals, sites Z read through p-periodic data, the update (U f)(x) = a f(x-1) + b f(x) + c f(x+1) with its adjoint, the squared norm re^2 + im^2, and graph distance |j| wrapping round Z/p. None of these is derived from a step relation here. Owed: a reason, from earlier nodes, for this carrier and update, or the declared architecture with extra internal components that DER-12602 shows mixing needs (the two-component coined walk is a Rust control only).
+
+- [Derivation](../dag/derivations/09_information/scalar_walk_no_mixing/README.md) · raised by [DER-12602](#der-12602)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `declared_scalar_walk_terms`
+
 <a id="der-9709"></a>
 
 ## DER-9709 · Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test

@@ -11,6 +11,7 @@ pub mod box_regge_action;
 pub mod corner_holonomy;
 pub mod rational_boost_group;
 pub mod cone_dilation;
+pub mod scalar_walk_no_mixing;
 pub mod shift_sum_phi_one;
 pub mod six_j;
 pub mod unordered_pointing;

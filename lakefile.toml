@@ -623,6 +623,7 @@ roots = [
   "WitnessedDifference.RationalLorentzBoost",
   "WitnessedDifference.RationalBoostGroup",
   "WitnessedDifference.ConeDilation",
+  "WitnessedDifference.ScalarWalkNoMixing",
   "WitnessedDifference.F2.IntervalDomain",
   "WitnessedDifference.F2.MinimumPolynomial",
   "WitnessedDifference.F2.FundamentalCalculus",

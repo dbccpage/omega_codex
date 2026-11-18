@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Milestone 6, slice 4: a one-component walk cannot mix
+
+[DER-12602](atlas_claim_ledger.md#der-12602): on one Gaussian-rational amplitude per site of Z/p with a nearest-neighbour update, propagation is finite for any taps, and for p >= 5 unitarity leaves only a phase times shift, stay or shift back; Z/3 and Z/4 mix, and two components spread. The walk is declared as terms in [OWE-10601](atlas_claim_ledger.md#owe-10601). Derivation: [scalar walk](../dag/derivations/09_information/scalar_walk_no_mixing/README.md).
+
 ## Milestone 6, slice 6: scale is not kept
 
 [DER-12601](atlas_claim_ledger.md#der-12601): a positive dilation keeps the future cone exactly and multiplies the interval by L squared; the cone readout does not determine the interval. It discharges [OWE-6393](atlas_claim_ledger.md#owe-6393) in one spatial dimension; the two-dimensional fixture is a Rust check. Axioms `propext` and `Quot.sound`; seven statement mutations fail to compile. Nothing was deleted.

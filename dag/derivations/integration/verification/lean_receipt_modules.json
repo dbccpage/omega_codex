@@ -4590,6 +4590,18 @@
       "receipt": "dag/derivations/09_information/cone_dilation/lean.json"
     },
     {
+      "module": "WitnessedDifference.ScalarWalkNoMixing",
+      "namespace": "WitnessedDifference.ScalarWalkNoMixing.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/09_information/scalar_walk_no_mixing/lean.json"
+    },
+    {
       "module": "NumberTheory.FermatPrimes",
       "namespace": "NumberTheory.FermatPrimes.",
       "allowed_axioms": [
