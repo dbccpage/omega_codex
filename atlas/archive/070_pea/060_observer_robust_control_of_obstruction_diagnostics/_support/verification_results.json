@@ -4,7 +4,7 @@
   "publication_status": "PREPARED_REVISION_NOT_UPLOADED",
   "external_deposit_performed": false,
   "cold_archive_replay": {
-    "paper": "140_observer_robust_control_of_obstruction_diagnostics",
+    "paper": "019_observer_robust_control_of_obstruction_diagnostics",
     "verification_exit": 0,
     "tests_exit": 0,
     "verification_output": "OK: complete archive, sidecar and member bytes verified.\nOK: Manifest and two-way sweep checks passed.\nOK: Lean proofs and axiom census verified.\n\nVerification PASSED.\n",
@@ -12,9 +12,9 @@
     "archive_sha256": "4db7872577bcacfffa6d5a62dd76909fe5725d6300b5f33d62f9bb8d7fa20690"
   },
   "isolated_distribution_install": {
-    "paper": "140_observer_robust_control_of_obstruction_diagnostics",
+    "paper": "019_observer_robust_control_of_obstruction_diagnostics",
     "install_exit": 0,
-    "install_output": "Using CPython 3.13.11 interpreter at: C:\\Users\\a343o\\source\\repos\\the_symbol_game\\.venv\\Scripts\\python.exe\nResolved 1 package in 2ms\n   Building paper-019-observer-control @ file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/140_observer_robust_control_of_obstruction_diagnostics\n      Built paper-019-observer-control @ file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/140_observer_robust_control_of_obstruction_diagnostics\nPrepared 1 package in 1.28s\nInstalled 1 package in 5ms\n + paper-019-observer-control==2.1.2 (from file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/140_observer_robust_control_of_obstruction_diagnostics)\n",
+    "install_output": "Using CPython 3.13.11 interpreter at: C:\\Users\\a343o\\source\\repos\\the_symbol_game\\.venv\\Scripts\\python.exe\nResolved 1 package in 2ms\n   Building paper-019-observer-control @ file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/019_observer_robust_control_of_obstruction_diagnostics\n      Built paper-019-observer-control @ file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/019_observer_robust_control_of_obstruction_diagnostics\nPrepared 1 package in 1.28s\nInstalled 1 package in 5ms\n + paper-019-observer-control==2.1.2 (from file:///C:/Users/a343o/.codex/worktrees/222a/the_symbol_game/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/019_observer_robust_control_of_obstruction_diagnostics)\n",
     "import_exit": 0,
     "import_output": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\10\\16\\01a145cd-4246-7653-965f-396e1a731f67\\installed-019\\mod_observer_robust_control_core.py\n"
   },

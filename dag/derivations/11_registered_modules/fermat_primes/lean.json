@@ -6,7 +6,7 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 59,
+  "theorems_checked": 86,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -218,9 +218,105 @@
       "propext",
       "Quot.sound"
     ],
+    "pow_two_two_pow_mod_12": [
+      "propext",
+      "Quot.sound"
+    ],
     "fermatNum_mod_12": [
       "propext",
       "Quot.sound"
+    ],
+    "gaussMap3_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussInv3_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussInv3_gaussMap3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussMap3_gaussInv3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_range1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count1_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count1_range1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup1_append": [
+      "propext"
+    ],
+    "nodup1_range1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup1_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count1_eq_zero_of_not_mem": [],
+    "count1_eq_one_of_nodup1_mem": [],
+    "mem_of_count1_pos": [
+      "propext"
+    ],
+    "listProd_erase1": [
+      "propext"
+    ],
+    "count1_erase1": [
+      "propext"
+    ],
+    "listProd_eq_of_count1_eq": [
+      "propext"
+    ],
+    "listProd_map_gaussMap3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod_eq_of_add_mod_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flipCount_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flipCount_range1_low": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flipCount_range1_mid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flipCount_range1_high": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flipCount_range1_top": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prod_gaussMap3_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_dvd_listProd_range1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "range1_length": [
+      "propext"
     ],
     "pepin_necessary": [
       "propext",

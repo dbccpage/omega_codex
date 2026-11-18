@@ -9,13 +9,33 @@
     "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 29,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 37,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "starts_nil": [],
+    "finishes_nil": [],
+    "starts_start": [
+      "propext"
+    ],
+    "starts_finish": [
+      "propext"
+    ],
+    "finishes_start": [
+      "propext"
+    ],
+    "finishes_finish": [
+      "propext"
+    ],
+    "starts_append": [
+      "propext"
+    ],
+    "finishes_append": [
+      "propext"
+    ],
     "prefixSafe_nil": [
       "propext"
     ],

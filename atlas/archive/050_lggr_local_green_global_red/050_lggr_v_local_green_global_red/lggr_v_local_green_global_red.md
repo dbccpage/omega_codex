@@ -3,15 +3,15 @@ title: "Local Green, Global Red"
 subtitle: "Detection and Recovery in Finite Linear Evaluation Models"
 author: "Jeremy H. Carroll"
 date: "2026-10-15"
-series: "finite_obstruction_calculus / local_green_global_red / 050_lggr_v_local_green_global_red"
-paper_id: "050_lggr_v_local_green_global_red"
+series: "finite_obstruction_calculus / local_green_global_red / lggr_v_local_green_global_red"
+paper_id: "lggr_v_local_green_global_red"
 version: "1.3.2"
 abstract: |
   Consider a finite system of sites connected by directed interfaces. Each interface carries a non-expansive linear translation, and each evaluator observes a subset of interface defects through non-expansive linear measurements. We establish four principal conclusions. First, every evaluator score is bounded above by the total defect mass. Second, all evaluators score zero exactly when every interface defect lies in the joint kernel of that interface's watchers. Third, complete interface coverage does not ensure soundness: an explicit construction with three component sites, three overlap sites, six interfaces, and three evaluators has an identically zero score vector while its total defect mass can equal any prescribed $R > 0$. Consequently, no finite-valued function of the maximum evaluator score can uniformly upper-bound the true defect on this system. Fourth, trivial joint kernels at every interface are sufficient but not necessary for soundness, because coupling among realizable interface defects can eliminate otherwise invisible directions. The finite-dimensional quantitative recovery bound is proved in prose by compactness. Lean 4 formalizes the specified abstract observer statements and edge-level identities; rational repair identities include squared Euclidean quantities, while the real infima and square roots are established by the written proofs. The results apply only when a concrete evaluation system instantiates the stated finite linear model.
 ---
 
-**Series:** `finite_obstruction_calculus / local_green_global_red / 050_lggr_v_local_green_global_red`  
-**Paper ID:** `050_lggr_v_local_green_global_red`  
+**Series:** `finite_obstruction_calculus / local_green_global_red / lggr_v_local_green_global_red`  
+**Paper ID:** `lggr_v_local_green_global_red`  
 **Date:** 2026-10-15  
 **Version:** 1.3.2  
 **Claim Ledger:** `lggr_v_local_green_global_red_claim_ledger.md`  

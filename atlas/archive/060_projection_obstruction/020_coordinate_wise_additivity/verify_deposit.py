@@ -258,7 +258,7 @@ def verify_release_archive(entries: list[ManifestEntry]) -> None:
         ROOT / ARCHIVE_NAME,
         ROOT,
         entries,
-        prefix="020_coordinate_wise_additivity",
+        prefix="coordinate_wise_additivity",
         zip_date=ZIP_DATE,
     )
     print("  OK: archive members, bytes, order, paths, timestamps, modes, and platform agree.")

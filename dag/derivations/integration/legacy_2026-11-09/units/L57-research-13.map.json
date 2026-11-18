@@ -337,7 +337,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/090_computation_complexity_pvnp"
+    "ref": "atlas/archive/090_computation_complexity_pvnp"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Textbook closure facts; useful as a cited caution that the class is a declaration, not a Lean module priority."

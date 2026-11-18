@@ -1,7 +1,7 @@
 Paper 027 Claim Ledger
 ======================
 
-**Paper Key:** `001_finite_obstruction_calculus/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems`  
+**Paper Key:** `001_finite_obstruction_calculus/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems`  
 **Retired Paper Identity:** `AF-001`  <!-- Retired 2026-08-18. Historical AF/PL identifiers remain as stable tracking codes. -->
 
 Paper: `authority_firewall_monograph.md`

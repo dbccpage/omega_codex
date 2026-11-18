@@ -1,8 +1,8 @@
 from pathlib import Path
 import hashlib,json,shutil,datetime
-r=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\020_contextual_prediction_and_self_certification')
+r=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\001_contextual_prediction_and_self_certification')
 w=Path(r'C:\Users\a343o\.codex\visualizations\2026\10\21\01a15f49-0b77-7152-8513-136fd3bd1071\contextual_review_20261023')
-e=r.parent/'180_research/2026_10_23_contextual_review'
+e=r.parent/'research/2026_10_23_contextual_review'
 hashfile=lambda p: hashlib.file_digest(p.open('rb'),'sha256').hexdigest()
 labels=['source_tests_verified','source_named_verified','source_full_census','source_execution_replay','repaired_review','pdf_build','archive_build','source_deposit','cold_extract','cold_tests','cold_independent_review','cold_deposit_lean','cold_seal','cold_future_reproduction']
 runs={label:json.loads((w/(label+'.json')).read_text()) for label in labels}

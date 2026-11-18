@@ -20,7 +20,7 @@ if not defined NB (
   exit /b 1
 )
 echo.
-echo  Intuitive notebook launcher — 050_vector_and_quantum_observer_geometries
+echo  Intuitive notebook launcher — vector_and_quantum_observer_geometries
 echo  Package root: %CD%
 echo  Opening:      %NB%
 echo  Deps: jupyter + ipywidgets + numpy + scipy + matplotlib via uv

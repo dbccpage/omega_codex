@@ -5,7 +5,7 @@ AuthorityEffect: None.
 
 Target: dbccpage/the_symbol_game
 Commit: e15a9d4ac6298524ce370cae679314aa0fef7585
-Directory: omega_engine_atlas/coda_atlas/F004_papers/012_rsi/010_relational_reasoning_and_rsi_impossibility
+Directory: omega_engine_atlas/coda_atlas/F004_papers/012_rsi/000_relational_reasoning_and_rsi_impossibility
 Pinned source root: https://github.com/dbccpage/the_symbol_game/blob/e15a9d4ac6298524ce370cae679314aa0fef7585/omega_engine_atlas/coda_atlas/F004_papers/012_rsi/000_relational_reasoning_and_rsi_impossibility/
 
 VERDICT

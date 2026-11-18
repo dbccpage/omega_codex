@@ -9,7 +9,7 @@
       "-B",
       "verify_deposit.py"
     ],
-    "cwd": "papers/070_higher_cell_cochain_projection_and_retraction_dynamics",
+    "cwd": "papers/higher_cell_cochain_projection_and_retraction_dynamics",
     "exit_code": 0,
     "seconds": 42.86142826080322
   },

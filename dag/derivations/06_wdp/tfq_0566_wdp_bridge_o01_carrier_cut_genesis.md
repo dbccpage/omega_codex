@@ -52,7 +52,7 @@ Establish the cost-two floor for irreflexive cuts and demonstrate inability of i
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: The cost-two floor for generating distinctions from the inert base.
 2. **What it does not support**: Autonomous spontaneous symmetry breaking without external admission cost.
-3. **The narrowest defensible claim**: Irreflexive cuts require cost at least 2; inert seeds require external supply to generate distinctions.
+3. **The narrowest defensible claim**: An irreflexive cut whose related pairs are all separated by some observer exists iff some observer separates two points, so an inert observer family admits no such cut (carrier_cut_challenge_floor_iff, inert_seed_cannot_generate_irreflexive_cut). Correction, 2026-11-17 (external review): an earlier version said irreflexive cuts require cost at least 2; no recorded theorem has a cost in it, and that floor is not established.
 4. **The next test needed**: Verify cost floor across higher-order seed combinations.
 
 ---

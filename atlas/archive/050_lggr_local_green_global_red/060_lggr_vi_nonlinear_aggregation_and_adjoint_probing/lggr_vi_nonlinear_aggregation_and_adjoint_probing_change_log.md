@@ -1,8 +1,8 @@
 # Change Log: LGGR VI (Nonlinear Aggregation and Adjoint Probing)
 
-**Paper ID:** `060_lggr_vi_nonlinear_aggregation_and_adjoint_probing`  
+**Paper ID:** `lggr_vi_nonlinear_aggregation_and_adjoint_probing`  
 **Title:** Blind Spots Under Nonlinear Aggregation and Adjoint Probing  
-**Series:** `finite_obstruction_calculus / 012_local_green_global_red_foundational_series / 060_lggr_vi_nonlinear_aggregation_and_adjoint_probing`  
+**Series:** `finite_obstruction_calculus / 012_local_green_global_red_foundational_series / lggr_vi_nonlinear_aggregation_and_adjoint_probing`  
 **Anchor Tag:** `sealed-derivation-v1` (`3100c4e`)  
 
 ---

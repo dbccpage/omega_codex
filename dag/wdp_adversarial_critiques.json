@@ -2908,7 +2908,7 @@
       "missing_mutation": "Mutation: Reclassify OWE-46 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
     "DER-174": {
-      "soundness": "Verified across 27 Lean theorems in FiniteToContinuum.FiniteCyclicDuality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
+      "soundness": "Verified across 27 Lean theorems in FiniteToContinuum.FiniteCyclicDuality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
       "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
       "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
@@ -2917,7 +2917,7 @@
       "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "DER-175": {
-      "soundness": "Verified across 17 Lean theorems in FiniteToContinuum.CharacterOrthogonality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
+      "soundness": "Verified across 17 Lean theorems in FiniteToContinuum.CharacterOrthogonality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
       "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
       "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
@@ -2926,7 +2926,7 @@
       "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "DER-176": {
-      "soundness": "Verified across 27 Lean theorems in FiniteToContinuum.DyadicCharacterStabilization under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
+      "soundness": "Verified across 27 Lean theorems in FiniteToContinuum.DyadicCharacterStabilization under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
       "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
       "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
@@ -2935,7 +2935,7 @@
       "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "DER-177": {
-      "soundness": "Verified across 12 Lean theorems in FiniteToContinuum.DyadicDualThreads under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
+      "soundness": "Verified across 12 Lean theorems in FiniteToContinuum.DyadicDualThreads under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
       "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
       "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
@@ -2944,7 +2944,7 @@
       "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "DER-178": {
-      "soundness": "Verified across 7 Lean theorems in FiniteToContinuum.CochainSymmetry under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
+      "soundness": "Verified across 7 Lean theorems in FiniteToContinuum.CochainSymmetry under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
       "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
       "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
@@ -2953,7 +2953,7 @@
       "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "DER-179": {
-      "soundness": "Verified across 6 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
+      "soundness": "Verified across 6 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
       "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
       "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
@@ -2962,7 +2962,7 @@
       "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "DER-180": {
-      "soundness": "Verified across 5 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
+      "soundness": "Verified across 5 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
       "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
       "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
@@ -2971,7 +2971,7 @@
       "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "DER-181": {
-      "soundness": "Verified across 2 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
+      "soundness": "Verified across 2 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/archive/030_finite_to_continuum in one session by one author and reviewed by one independent reader.",
       "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
       "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",

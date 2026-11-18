@@ -1,6 +1,6 @@
 """
 Unit tests for GraphComplex and Cochain representations.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 """
 
 import numpy as np

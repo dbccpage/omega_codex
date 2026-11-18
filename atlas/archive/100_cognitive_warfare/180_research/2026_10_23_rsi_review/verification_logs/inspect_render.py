@@ -1,6 +1,6 @@
 from pathlib import Path
 import fitz, json
-root=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\010_relational_reasoning_and_rsi_impossibility')
+root=Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\000_relational_reasoning_and_rsi_impossibility')
 work=Path(__file__).parent
 p=root/'relational_reasoning_and_rsi_impossibility_monograph.pdf'
 with fitz.open(p) as doc:

@@ -5,7 +5,7 @@ Version 1.2.3, 2026-10-23. The supplied review audits commit
 Its eight executable probes nevertheless reproduced their reported behavior on
 the pre-repair 1.2.2 working tree. The source-bound baseline, complete supplied
 packet, original Unicode fixture and release verification are retained in the
-adjacent research dossier `../180_research/2026_10_23_rsi_review/` (from the paper root).
+adjacent research dossier `../research/2026_10_23_rsi_review/` (from the paper root).
 The earlier numerical-completion report did not establish that the shipped
 cochain solver had the claimed exactness correction; the fresh baseline exposed
 that gap. This edition repairs the actual deposited implementation.

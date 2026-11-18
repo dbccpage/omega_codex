@@ -2,7 +2,7 @@
   "command": [
     "C:\\Users\\a343o\\anaconda3\\python.exe",
     "-B",
-    "papers/030_institutions_that_can_know/tools/run_checks.py"
+    "papers/002_institutions_that_can_know/tools/run_checks.py"
   ],
   "exit_code": 0,
   "stdout": "",

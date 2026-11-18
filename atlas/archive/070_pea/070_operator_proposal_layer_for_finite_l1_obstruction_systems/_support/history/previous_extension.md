@@ -1,7 +1,7 @@
 # Operator-Relative Continuation-Stable Erasure
 
 **Document ID:** `docs/mathematical_extension.md`  
-**Parent Monograph:** `150_operator_proposal_layer_for_finite_l1_obstruction_systems`  
+**Parent Monograph:** `026_operator_proposal_layer_for_finite_l1_obstruction_systems`  
 **Version:** 2.0.3  
 **Status:** Derivation supplied with review; formal extension of FOC-026 path erasure boundaries. No novelty claim is made for the general equivalence construction.
 

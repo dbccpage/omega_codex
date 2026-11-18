@@ -3,7 +3,7 @@
 This deposit contains the complete research package for Finite Authority and Non-Terminal Computation, authored by Jeremy H. Carroll.
 
 Series: 001_finite_obstruction_calculus  
-Paper ID: 001_finite_obstruction_calculus/170_finite_authority_and_non_terminal_computation  
+Paper ID: 001_finite_obstruction_calculus/028_finite_authority_and_non_terminal_computation  
 Version: 2.0.3 (2026-10-23)  
 DOI: not assigned for this prepared edition.  
 

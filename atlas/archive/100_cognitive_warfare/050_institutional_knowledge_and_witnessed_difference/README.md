@@ -109,7 +109,7 @@ novelty claim; it is a precise obligation generator. *Certificate:* with states
 query "is it a car?" is recoverable; "how many doors?" is not, since `(red, 2)` and
 `(red, 4)` collide. Refining `Q` to `(category, door_count)` resolves it and still
 does not determine colour. Task-relative sufficiency is weaker than full
-reconstruction. [Paper 006](../070_uncertainty_abstraction_and_observer_limits/README.md)
+reconstruction. [Paper 006](../006_uncertainty_abstraction_and_observer_limits/README.md)
 applies the same condition to coarse-grained dynamics.
 
 ### A compression audit should expose four accounts

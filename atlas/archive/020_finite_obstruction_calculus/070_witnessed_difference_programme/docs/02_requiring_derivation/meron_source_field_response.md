@@ -239,7 +239,7 @@ it introduces no second field/interval solver. AuthorityEffect is None.
 From the repository root, run the bounded companions:
 
 ```sh
-py -3.12 -B -m pytest -q -o addopts= -p no:cacheprovider omega_engine_projects/030_finite_to_continuum/tests/source_response omega_engine_projects/030_finite_to_continuum/tests/observable_transport
+py -3.12 -B -m pytest -q -o addopts= -p no:cacheprovider omega_engine_projects/finite_to_continuum/tests/source_response omega_engine_projects/finite_to_continuum/tests/observable_transport
 cargo test --offline --locked -j1 --manifest-path omega_engine/crates_rs/Cargo.toml -p omega_measurement --test finite_response
 cargo test --offline --locked -j1 --manifest-path omega_engine/crates_rs/Cargo.toml -p omega_quantum_physics -p omega_wdp --test meron_source_field --test meron_source_adapter
 ```

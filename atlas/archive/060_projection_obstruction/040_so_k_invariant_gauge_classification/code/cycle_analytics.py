@@ -1,6 +1,6 @@
 """
 Analytical Single-Cycle and Multi-Cycle Solutions and Separation Formulas.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 """
 
 from __future__ import annotations

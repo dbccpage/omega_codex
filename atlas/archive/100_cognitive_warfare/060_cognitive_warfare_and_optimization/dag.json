@@ -35,7 +35,7 @@
       "state": "defined",
       "evidence": [
         "tools/audit_cogwar.py",
-        "atlas/archive/060_cognitive_warfare_and_optimization/catalogue_audit.json"
+        "atlas/archive/005_cognitive_warfare_and_optimization/catalogue_audit.json"
       ],
       "acceptance": "Reproduce scoped audit; retain conflicting variants and lexical coverage locations.",
       "remaining_obligation": "Resolve variants through reviewed overlay records; do not select last UID occurrence."

@@ -70,7 +70,7 @@ def binding_checks():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for name in ["test", "lean", "contract", "notebook", "170_documents", "archive"]:
+    for name in ["test", "lean", "contract", "notebook", "documents", "archive"]:
         parser.add_argument("--" + name, action="store_true")
     args = parser.parse_args()
     try:

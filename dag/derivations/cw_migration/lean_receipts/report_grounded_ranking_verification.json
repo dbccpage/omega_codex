@@ -6,12 +6,25 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 33,
+  "theorems_checked": 40,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "split_members": [
+      "propext"
+    ],
+    "list_pigeonhole": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_or_fail": [],
+    "first_fail": [],
     "collision_excludes_dominance": [],
     "adjacent_implies_pairwise": [
       "propext",
@@ -36,6 +49,10 @@
     "grounding_iff_report_factor": [],
     "report_factor_unique_on_image": [],
     "report_order_strict": [],
+    "test_fails_before_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
     "failed_step_before_capacity": [
       "propext",
       "Quot.sound"
@@ -74,6 +91,10 @@
       "Quot.sound"
     ],
     "uncharged_chain_bypasses_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncharged_after": [
       "propext",
       "Quot.sound"
     ],

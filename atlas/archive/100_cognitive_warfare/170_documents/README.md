@@ -22,7 +22,7 @@ Use `git show f563faaed2d54ba907d01801aa4dd74bbfa673ff:<page-path>` to recover a
 
 - Basis 00–10 and Corpus 00–03. Those pages rendered `documentation/basis_*.jsonl` and the related catalogues. The source text remains in the JSONL `content` fields and in [documentation](../../../documentation/README.md).
 - Governance 01–04. Those pages concatenated designs that already live in [documentation/intelligence_community](../../../documentation/intelligence_community/README.md), including the directorate and bureau YAML.
-- Research 01–03. Those pages were navigation to [paper 004](../050_institutional_knowledge_and_witnessed_difference/README.md), the [research core](../../../documentation/programme/research_core.md), and the [institution record](../../../documentation/programme/institution.md).
+- Research 01–03. Those pages were navigation to [paper 004](../004_institutional_knowledge_and_witnessed_difference/README.md), the [research core](../../../documentation/programme/research_core.md), and the [institution record](../../../documentation/programme/institution.md).
 - Home, sidebar, and footer provided wiki navigation. The earlier local import manifest is documented in the [research guide](../../../documentation/cognitive_warfare_research_guide.md).
 
 Historical publication receipts under `dag/derivations/publication_records/evidence/` still name the old wiki URL. They record the 2026-10-31 push. They are not live links.

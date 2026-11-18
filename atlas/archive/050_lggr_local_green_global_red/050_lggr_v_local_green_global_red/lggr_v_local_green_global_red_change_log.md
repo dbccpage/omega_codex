@@ -1,7 +1,7 @@
 # Change log — Local Green, Global Red (Part V)
 
-Paper: `050_lggr_v_local_green_global_red` (formerly `projection_obstruction/029_local_green_global_red`)
-Series: `finite_obstruction_calculus/local_green_global_red/050_lggr_v_local_green_global_red`
+Paper: `lggr_v_local_green_global_red` (formerly `projection_obstruction/029_local_green_global_red`)
+Series: `finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red`
 Canonical version: 1.3.2 · Date: 2026-10-15
 Scope: This log records version history and package modifications.
 
@@ -387,7 +387,7 @@ purging either:
 
 ## v1.0.0 (2026-09-13) — Consolidation into LGGR Foundational Series
 
-* **Relocation to Foundational Series:** Moved package from `projection_obstruction/029_local_green_global_red` to `finite_obstruction_calculus/012_local_green_global_red_foundational_series/parts/050_lggr_v_local_green_global_red` as Part V of the unified master monograph.
+* **Relocation to Foundational Series:** Moved package from `projection_obstruction/029_local_green_global_red` to `finite_obstruction_calculus/012_local_green_global_red_foundational_series/parts/lggr_v_local_green_global_red` as Part V of the unified master monograph.
 * **Canonical document naming:** Renamed primary documents to `lggr_v_local_green_global_red.md`, `lggr_v_local_green_global_red_claim_ledger.md`, and `lggr_v_local_green_global_red_change_log.md`.
 * **Cross-reference synchronization:** Reconciled series paths and sibling metadata links.
 

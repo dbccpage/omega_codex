@@ -3,6 +3,7 @@
 //! carriers, and the OWE-12 cost replay model. Each binary in `src/bin` replaces the
 //! Python script of the same name.
 
+pub mod claim_alignment;
 pub mod evidence_class;
 pub mod pyjson;
 pub mod source;

@@ -52,19 +52,19 @@ fn schema_and_summary_totals() {
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
     assert_eq!(summary["total_nodes"], 3435);
-    assert_eq!(summary["perfected_count"], 693);
+    assert_eq!(summary["perfected_count"], 691);
     assert_eq!(summary["conditionally_perfected_count"], 14);
-    assert_eq!(summary["non_perfected_count"], 2728);
+    assert_eq!(summary["non_perfected_count"], 2730);
     assert_eq!(summary["bucket_counts"], json!({"DERIVED": 781, "OWED": 2644, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 14577);
+    assert_eq!(summary["lean_formalized_total_theorems"], 15287);
     assert_eq!(summary["lean_formalized_total_modules"], 583);
     assert_eq!(summary["unique_rust_checks"], 544);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 253);
-    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 105);
-    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 139);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 107);
+    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 137);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 1199);
+    assert_eq!(summary["rust_files_present"], 1200);
     assert_eq!(summary["rust_mechanized_nodes_count"], 317);
 }
 
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 693);
+    assert_eq!(perfected.len(), 691);
     assert_eq!(cond_perfected.len(), 14);
-    assert_eq!(non_perfected.len(), 2728);
+    assert_eq!(non_perfected.len(), 2730);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -142,8 +142,8 @@ fn non_perfected_derived_baseline() {
     assert_eq!(
         derived_non_perfected,
         [
-            "DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24",
-            "DER-38", "DER-51", "DER-114", "DER-115", "DER-208", "DER-214", "DER-219", "DER-340",
+            "DER-04", "DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24",
+            "DER-38", "DER-51", "TFQ-0003", "DER-114", "DER-115", "DER-208", "DER-214", "DER-219", "DER-340",
             "DER-363", "DER-800", "DER-801", "DER-802", "DER-803", "DER-804", "DER-805", "DER-806",
             "DER-807", "DER-808", "DER-809", "DER-810", "DER-811", "DER-812", "DER-9130", "DER-9131",
             "DER-9141", "DER-9142", "DER-9143", "DER-9702", "DER-9704", "DER-9705", "DER-9706", "DER-9719",
