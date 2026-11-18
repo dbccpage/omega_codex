@@ -5784,7 +5784,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (24 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (25 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -6693,6 +6693,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - `code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
+
+#### `DER-12100` — FORMER-CLOSURE-ENLARGED-GRAMMAR: Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_former_closure.rs', 'code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
 
 #### `DER-9719` — WIR-INVOLUTION-PRIMITIVE-TRIAL: Involution as a candidate primitive: what the laws give and what a moved point needs
 
@@ -41444,7 +41454,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 21, Outgoing edges: 1.
+- *Integration Seams*: Incoming edges: 20, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['frame_additivity_terms'].
 
 **Missing Unit Tests**:
@@ -45687,7 +45697,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_CHAPTER (165 Nodes)
+### Layer: 6_WDP_CANONICAL_CHAPTER (164 Nodes)
 
 #### `TFQ-0537` — PGW-WDP-POINTED-APARTNESS: Pointed Relation Independence and Local Apartness
 
@@ -52200,16 +52210,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'declared_scalar_walk_terms'].
-
-**Independent adversarial review pending.**
-
-#### `DER-12400` — BORN-OBSERVER-DIAGONAL-RETRACTION: Diagonal retraction on Z[i] matrices: dephasing after inclusion is the identity, the diagonal map is a phase-invariant positive conditional expectation, and the phase sum is its count times the diagonal part
-
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 27 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_diagonal_retraction.rs', 'code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs']`
-
-**Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
@@ -58917,6 +58917,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9165` | `BELL-FRAGMENT-GLUING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9166` | `TRIANGLE-NEGATIVE-MASS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 97 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12100` | `FORMER-CLOSURE-ENLARGED-GRAMMAR` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 53 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9702` | `LGGR-F2-FUNDAMENTAL-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 70 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -61736,7 +61737,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-12703` | `RULER-TRANSPORT-CLASS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10707` | `RULER-PRESENTATION-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10708` | `RULER-LOOP-READOUT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-12400` | `BORN-OBSERVER-DIAGONAL-RETRACTION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

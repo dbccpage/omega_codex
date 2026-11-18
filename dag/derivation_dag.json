@@ -4667,6 +4667,16 @@
       ]
     },
     {
+      "module": "WitnessedDifference.FormerClosure",
+      "source": "lean4/WitnessedDifference/FormerClosure.lean",
+      "receipt": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.HilbertLiftCompletion",
       "source": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
       "receipt": "dag/derivations/10_quantum_intake/hilbert_lift_completion/lean.json",
@@ -46066,6 +46076,59 @@
           "dag/derivations/03_finite_obstruction/tally_ladder/README.md"
         ],
         "rust_correspondence": "The Rust target rebuilds the 81- and 256-assignment grids, recomputes every two- and three-run pair table by enumerating single runs for d at most 7 and all p in [-d,d], checks both certificates pointwise on every assignment and their pairing with the tables for d at most 40, checks that the two-run families reproduce the tables and that the chosen one is nonnegative exactly below the two-run cap for d at most 60, regenerates the sixteen CHSH relabelings and spreads both three-run families over their orbits, checks they reproduce eight times the three-run tables, and that the chosen one is nonnegative exactly below the cubic cap with exact tables for d at most 60, recomputes the n-run moments for n at most 6 (M=(4d)^n, R=nM, d*P_s=s*p*R), checks that the n-run tables rebuilt from run lists extend the two- and three-run tables and are 0 on wrong-parity cells for n at most 4, evaluates the square on every assignment of {-n..n}^4 for n at most 3 and pairs it with the n-run tables for n at most 4, which gives 2R(d^2-2p^2), checks that the two- and three-run joints extended by zero have the n-run tables at (4d,4p) for d at most 8 and at (2d,2p) for d at most 9, with each of the four families counted (the high three-run family occurs at (7,4) and (9,5) only), and that every table is 1 at zero runs, and that d^2=2p^2 has no solution for d up to 20000. Eighteen statement mutations of the Lean module fail to compile."
+      }
+    },
+    {
+      "id": "DER-12100",
+      "code": "FORMER-CLOSURE-ENLARGED-GRAMMAR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point",
+      "statement": "In lean4/WitnessedDifference/FormerClosure.lean (formal distinction only; the statement is relative to one declared comparison class): the inductive predicate Formed X on carriers has the formers atom, unit, empty, proof P (PLift P), prod, arrow with arbitrary domain, subtype and quot of a formed carrier, sigma with a formed index and formed fibres, pi with arbitrary domain and formed fibres, wtype (well-founded trees W A B with a formed shape sort and arbitrary arities) and onto (target of an onto map from a formed carrier). Over a supplied sort with at most one point every formed carrier has at most one point (formed_atMostOne, by one induction; atMostOne_w for the W case), so no irreflexive relation on it relates anything (formed_no_floor). DER-401's Code is part of the grammar (code_formed) and its interp_atMostOne is recovered (interp_atMostOne_again). As consequences of closure, Bool, Prop, Unit+Unit and Option Unit are not formed (bool_not_formed, prop_not_formed, sum_not_formed, option_not_formed); the proofs of every proposition are formed while Prop is not (prop_roles_apart). Dropping a side condition gives two points: Sigma over Bool with Unit fibres, Unit -> Bool, W Bool (fun _ => Empty) (sigma_index_needed, pi_fibres_needed, wtype_shape_needed); over Bool the atom already has two (atom_needs_hypothesis). A composite carrier (Sigma over a quotient of X -> X, fibres proofs times a W type over a subtype) is covered in one statement (composite_atMostOne). Not claimed: OWE-201 (host-wide statement), minimality of the side conditions beyond the three fixtures, or any parametricity argument; sum, Prop as a carrier and inductives with two or more constructors remain boundaries.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FormerClosure.lean",
+        "lean_module": "WitnessedDifference.FormerClosure",
+        "receipt_json": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json",
+        "lean_theorems": [
+          "atMostOne_plift",
+          "atMostOne_w",
+          "formed_atMostOne",
+          "formed_no_floor",
+          "formed_not_two",
+          "code_formed",
+          "interp_atMostOne_again",
+          "bool_not_formed",
+          "prop_not_formed",
+          "sum_not_formed",
+          "option_not_formed",
+          "proof_formed",
+          "prop_roles_apart",
+          "sigma_index_needed",
+          "pi_fibres_needed",
+          "w_shape_reflected",
+          "wtype_shape_needed",
+          "fixtures_formed_when_conditions_hold",
+          "composite_atMostOne",
+          "atom_needs_hypothesis"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_former_closure.rs",
+          "code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md",
+          "dag/derivations/08_spine/milestones/top_ten_milestones.md"
+        ],
+        "rust_correspondence": "The Rust target builds every former on explicit finite carriers (pairs, function graphs, filtered subtypes, union-find quotient classes, dependent pairs and functions, W trees by least fixed point, onto images), enumerates all grammar terms of depth at most 2 over supplied sorts of size 0 and 1 with every listed parameter choice and checks each has at most one element; it checks that the boundaries and the three dropped-condition fixtures have two elements and that the same shapes with the conditions kept have one."
       }
     },
     {
@@ -135988,6 +136051,24 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-12100",
+      "kind": "supplies_terms",
+      "note": "Uses the constructive host: Eq, Prop, function types, Quot, inductive types and funext."
+    },
+    {
+      "from": "DER-401",
+      "to": "DER-12100",
+      "kind": "derives",
+      "note": "Enlarges DER-401's third comparison class (Code and the one-step subtype, quotient, Sigma and Pi lemmas) to one composing grammar; reuses AtMostOne, Two, Code and the boundary fixtures."
+    },
+    {
+      "from": "DER-12100",
+      "to": "OWE-201",
+      "kind": "motivates_bridge",
+      "note": "One enlarged comparison class toward OWE-201; sum, Prop as a carrier and multi-constructor inductives remain boundaries."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-9700",
       "kind": "supplies_terms",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
@@ -169298,7 +169379,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 795,
+      "count": 796,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -169311,9 +169392,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 795 derived results (checked by 15551 constructive Lean 4.33.0 theorems across 597 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 796 derived results (checked by 15571 constructive Lean 4.33.0 theorems across 598 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2599 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3459-node derivation DAG is explicitly typed as DERIVED (795), OWED (2654), or IMAGINED (10), all 15551 theorems across 597 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3460-node derivation DAG is explicitly typed as DERIVED (796), OWED (2654), or IMAGINED (10), all 15571 theorems across 598 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
