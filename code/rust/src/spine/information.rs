@@ -28,6 +28,7 @@ pub mod accountability;
 pub mod detector_and_determination;
 pub mod window_capacity;
 pub mod report_fibre;
+pub mod happy_mincut;
 pub mod lggr_five_trace;
 
 pub mod lggr_kernel_composition;
