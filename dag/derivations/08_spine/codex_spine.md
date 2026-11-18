@@ -6,12 +6,12 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 3485 nodes: 396 on the seven rungs, 2856 in bands off the ladder, 233 unsorted.
+The DAG has 3488 nodes: 399 on the seven rungs, 2856 in bands off the ladder, 233 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 24 | 6 |
-| 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 29 | 6 |
+| 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 26 | 6 |
+| 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 30 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 62 | 16 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 79 | 10 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 49 | 6 |
@@ -37,7 +37,7 @@ U0 is a supplied free single orbit with no chosen end. Selecting an end gives th
 - Forced, given the admissions: U0 gives a unique occurrence modulo exchange, and freeness and coverage force the involution law (DER-800, DER-801). With the stated equality decisions, the pair quotient and full-support symmetric relation recover the orbit, and equivariant maps are unique modulo post-swap. The raw swap obstructs invariant pointing (DER-800, DER-801). After selection, the oriented comparison recovers the local bill and pointed initiality with decidable carrier equality (DER-802, DER-102, DER-331, DER-333, DER-335). Per-object existence in Prop costs UniqueChoiceBool (DER-803). The uniform unordered extraction schema costs BinarySelection (DER-800, OWE-202), alongside DER-402’s ordered UniqueChoice price. DER-401 gives the supply equivalence and the limits of its three comparison classes.
 - Admitted: Lean’s host logic (OWE-01), a carrier and free single orbit with propositional coverage (OWE-203). The original oriented route supplies an off-diagonal witness (OWE-02). An end and equality decisions are extra inputs wherever the oriented or presentation theorem uses them.
 - Missing: Host-wide supply of two beyond the classes in DER-401 remains open (OWE-201). The common bill grammar and any grammar-wide minimum remain open (DER-804). A choice-free set model separates UniqueChoice from BinarySelection. The Lean 4 soundness transfer for this model remains open (OWE-200).
-- Derived nodes (24): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333, DER-401, DER-402, DER-800, DER-801, DER-802, DER-803, DER-9143, DER-9148, DER-9149, DER-9150, DER-12100
+- Derived nodes (26): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333, DER-401, DER-402, DER-800, DER-801, DER-802, DER-803, DER-9143, DER-9148, DER-9149, DER-9150, DER-12100, DER-14100, DER-14101
 - Owed nodes (6): OWE-01, OWE-02, OWE-05, OWE-201, OWE-202, OWE-203
 
 ## Rung 2. Distinction
@@ -49,7 +49,7 @@ Apartness, sameness, the bit, and the logic that follows a supplied orbit.
 - Forced, given the admissions: The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330). Each of the four cells into the located reading is Boolean comprehension, that is excluded middle plus unique choice into Bool, and the locatedness schema is the weak law plus unique choice into Bool (DER-400). The Horn above-point converse holds on every carrier without decidable equality (DER-403). The apartness-first branch records tightness and the scope of catalogue-relative forcing (DER-805, DER-806). The quantum and contextual comparisons supply their carrier or cover (DER-807, DER-808, DER-809, DER-810).
 - Admitted: The historical oriented route supplies the symmetry extension S2 inside OWE-03. The U0 partner law already gives symmetry (DER-800). Located readings use excluded middle with unique choice into Bool where specified (DER-400).
 - Missing: Whether the pricing principles are provable in the host is not carried (OWE-200). The exchange-sign items OWE-20 and OWE-110 stay open; OWE-110 needs an agreed observation type.
-- Derived nodes (29): DER-02, DER-04, DER-05, DER-06, DER-21, DER-46, TFQ-0538, TFQ-0536, TFQ-0452, TFQ-0321, TFQ-0627, TFQ-0631, TFQ-0691, TFQ-0700, TFQ-0702, DER-90, DER-103, DER-104, DER-112, DER-124, DER-138, DER-140, DER-166, DER-183, DER-330, DER-400, DER-403, DER-9121, DER-9140
+- Derived nodes (30): DER-02, DER-04, DER-05, DER-06, DER-21, DER-46, TFQ-0538, TFQ-0536, TFQ-0452, TFQ-0321, TFQ-0627, TFQ-0631, TFQ-0691, TFQ-0700, TFQ-0702, DER-90, DER-103, DER-104, DER-112, DER-124, DER-138, DER-140, DER-166, DER-183, DER-330, DER-400, DER-403, DER-9121, DER-9140, DER-14102
 - Owed nodes (6): OWE-03, OWE-20, OWE-44, OWE-45, OWE-110, OWE-200
 
 ## Rung 3. Succession

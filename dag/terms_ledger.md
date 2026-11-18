@@ -10,13 +10,14 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 
 ## Summary
 
-- Main-line `R1..R7` nodes: 396
+- Main-line `R1..R7` nodes: 399
 - Distinct terms on main line `R1..R7`: 74
-- Main-line `OPEN` terms: 74
-- Main-line retired terms: 0
+- Main-line `OPEN` terms: 70
+- Main-line retired terms: 4
 - Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 22, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 20
-- Catalog terms: 112 (`OPEN`: 112, retired: 0)
-- `S0_lean_core_host` holders: 917
+- Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 20, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 19
+- Catalog terms: 112 (`OPEN`: 108, retired: 4)
+- `S0_lean_core_host` holders: 920
 - `recovered_claim_intake_2026_11_16` holders: 2401
 - Open obligations (`next_owed`): 2611 open, 2255 ready
 
@@ -27,13 +28,13 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 39 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 29 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 61 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 917 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
-| S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 920 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | NEEDED DER-14101 |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
 | S4_retention_state_bit | OWE-03 | SUPPLIED_HOST_TERMS | 18 | R1, R2, R3, R4, R5, R6 | B-AUDIT | OPEN |
 | S5_additive_cost_target | OWE-03 | SUPPLIED_HOST_TERMS | 80 | R2, R3, R4, R5, R6 | B-GEO, B-PHYS, B-GOV, B-AUDIT, NONE | OPEN |
-| U0_free_single_orbit | OWE-203 | SUPPLIED_HOST_TERMS | 12 | R1 | B-PHYS, B-BRANCH | OPEN |
+| U0_free_single_orbit | OWE-203 | SUPPLIED_HOST_TERMS | 12 | R1 | B-PHYS, B-BRANCH | NEEDED DER-14100 |
 | accountability_operational_binding_terms | OWE-121 | OPEN_PROOF_OBLIGATION | 1 | - | B-GOV | OPEN |
 | action_continuum_bridge_terms | OWE-120 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | at_most_n_probe_count_terms | OWE-19 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
@@ -53,7 +54,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | coprime_counting_terms | OWE-10306 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | cost_bound_attainment_terms | OWE-41 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | de_bruijn_window_sequence_terms | OWE-43 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
-| decidable_carrier_equality_terms | OWE-45 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
+| decidable_carrier_equality_terms | OWE-45 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | NEEDED DER-14102 |
 | declared_regularity_constant_terms | OWE-50 | OPEN_PROOF_OBLIGATION | 1 | - | B-EXT | OPEN |
 | declared_scalar_walk_terms | OWE-10601 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | demand_decidability_terms | OWE-21 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
@@ -132,7 +133,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | translation_event_list_selection_terms | OWE-34 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | unary_check_converse_terms | OWE-22 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | unbounded_fresh_mark_supply | OWE-56 | SUPPLIED_HOST_TERMS | 1 | R7 | - | OPEN |
-| undone_excluded_middle_terms | OWE-36 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| undone_excluded_middle_terms | OWE-36 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | NEEDED DER-14102 |
 | univalent_identity_host_terms | OWE-350 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | wdp_ch01_d03_full_represented_world_bridge_terms | OWE-12 | OPEN_PROOF_OBLIGATION | 2 | R6 | B-AUDIT | OPEN |
 | weight_as_probability_terms | OWE-10305 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |

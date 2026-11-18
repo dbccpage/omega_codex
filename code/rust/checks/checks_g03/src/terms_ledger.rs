@@ -142,15 +142,102 @@ pub enum RetiredFate {
     },
 }
 
+/// Source-bound evidence attached to a canonical [`RetirementReceipt`] in [`RETIRED_TERMS`].
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct RetirementEvidence {
+    pub commit: &'static str,
+    pub lean_file: &'static str,
+    pub lean_theorems: &'static [&'static str],
+    pub host_soundness_deps: &'static [&'static str],
+    pub rust_replay: &'static str,
+}
+
 /// Static receipt binding one `terms_catalog` key to a non-open fate.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct RetirementReceipt {
     pub term: &'static str,
     pub fate: RetiredFate,
+    pub evidence: Option<RetirementEvidence>,
 }
 
-/// Explicit retirement table. Empty at Stage 0 so every catalog term starts `OPEN`.
-pub static RETIRED_TERMS: &[RetirementReceipt] = &[];
+/// Explicit retirement table populated stage by stage across Stages 1-10.
+pub static RETIRED_TERMS: &[RetirementReceipt] = &[
+    RetirementReceipt {
+        term: "U0_free_single_orbit",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14100",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "91f9b6a93bb6cf8db38eae8c165b96c6ef2cfb7b",
+            lean_file: "lean4/WitnessedDifference/LeftTailMinimality.lean",
+            lean_theorems: &[
+                "w0Prop_iff_ends_with_tight",
+                "cand1_tri_countermodel",
+                "cand2_k22_countermodel",
+                "cand3_twisted_cycle3_no_sections",
+                "interpretsU0_iff",
+                "u0_minimal_in_c_left_tail",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "S1_off_diagonal_pair_witness",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14101",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "91f9b6a93bb6cf8db38eae8c165b96c6ef2cfb7b",
+            lean_file: "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
+            lean_theorems: &[
+                "oneClosed_atMostOne",
+                "oneClosed_no_offDiagonal",
+                "oneClosed_no_bool_embeds",
+                "twoness_entry_equivalences",
+                "subcarrierEnds_iff_offDiagonal",
+                "not_atMostOne_to_offDiagonal_iff_dne",
+            ],
+            host_soundness_deps: &["Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "decidable_carrier_equality_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14102",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "91f9b6a93bb6cf8db38eae8c165b96c6ef2cfb7b",
+            lean_file: "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+            lean_theorems: &[
+                "pointed_initial_iff_decidableEq",
+                "u0_decidableEq_schema_iff_uniqueChoiceBool",
+                "carrier_decidableEq_schema_iff_boolComp",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "undone_excluded_middle_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14102",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "91f9b6a93bb6cf8db38eae8c165b96c6ef2cfb7b",
+            lean_file: "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+            lean_theorems: &[
+                "observer_cotransitivity_iff_wlem",
+                "observer_stability_iff_dne",
+                "undone_totality_schema_iff_em",
+                "relUndone_decidable_of_enumerated",
+            ],
+            host_soundness_deps: &["propext"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+        }),
+    },
+];
 
 /// Rendered fate of one catalog term row.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -207,6 +294,7 @@ pub struct LedgerSummary {
     pub main_line_open_terms: usize,
     pub main_line_retired_terms: usize,
     pub per_rung_distinct_terms: BTreeMap<String, usize>,
+    pub per_rung_open_terms: BTreeMap<String, usize>,
     pub catalog_terms: usize,
     pub catalog_open_terms: usize,
     pub catalog_retired_terms: usize,
@@ -290,10 +378,56 @@ fn validate_derived_target(
     }
 }
 
+fn validate_evidence(term: &str, ev: &RetirementEvidence) -> Result<(), Refused> {
+    let commit = ev.commit;
+    if commit.len() < 7
+        || commit.len() > 40
+        || !commit
+            .bytes()
+            .all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b))
+    {
+        return Err(Refused::InvalidRetirement {
+            term: term.to_string(),
+            reason: format!("commit `{commit}` must be 7..=40 lowercase hex characters"),
+        });
+    }
+    if ev.lean_file.is_empty() || !ev.lean_file.ends_with(".lean") {
+        return Err(Refused::InvalidRetirement {
+            term: term.to_string(),
+            reason: format!("lean_file `{}` must be a non-empty .lean path", ev.lean_file),
+        });
+    }
+    if ev.lean_theorems.is_empty() || ev.lean_theorems.iter().any(|t| t.trim().is_empty()) {
+        return Err(Refused::InvalidRetirement {
+            term: term.to_string(),
+            reason: "lean_theorems must be non-empty".to_string(),
+        });
+    }
+    for &dep in ev.host_soundness_deps {
+        if dep != "propext" && dep != "Quot.sound" {
+            return Err(Refused::InvalidRetirement {
+                term: term.to_string(),
+                reason: format!("disallowed soundness dependency `{dep}`"),
+            });
+        }
+    }
+    if ev.rust_replay.is_empty() || !ev.rust_replay.ends_with(".rs") {
+        return Err(Refused::InvalidRetirement {
+            term: term.to_string(),
+            reason: format!(
+                "rust_replay `{}` must be a non-empty .rs path",
+                ev.rust_replay
+            ),
+        });
+    }
+    Ok(())
+}
+
 fn validate_retirements<'a>(
     retirements: &'a [RetirementReceipt],
     catalog_suppliers: &BTreeMap<&str, &str>,
     bucket_by_node: &BTreeMap<&str, &str>,
+    require_evidence: bool,
 ) -> Result<BTreeMap<&'a str, Fate>, Refused> {
     let mut out: BTreeMap<&'a str, Fate> = BTreeMap::new();
     for receipt in retirements {
@@ -308,6 +442,17 @@ fn validate_retirements<'a>(
             return Err(Refused::DuplicateRetirement {
                 term: term.to_string(),
             });
+        }
+        match &receipt.evidence {
+            Some(ev) => validate_evidence(term, ev)?,
+            None if require_evidence => {
+                return Err(Refused::InvalidRetirement {
+                    term: term.to_string(),
+                    reason: "canonical RETIRED_TERMS entry must include RetirementEvidence"
+                        .to_string(),
+                });
+            }
+            None => {}
         }
         let fate = match receipt.fate {
             RetiredFate::Priced { principle, derivation } => {
@@ -361,7 +506,7 @@ fn validate_retirements<'a>(
 
 /// Build the terms ledger using the canonical [`RETIRED_TERMS`] slice.
 pub fn build_ledger(dag: &J, spine: &J) -> Result<Ledger, Refused> {
-    build_ledger_with_retirements(dag, spine, RETIRED_TERMS)
+    build_ledger_inner(dag, spine, RETIRED_TERMS, true)
 }
 
 /// Build the terms ledger against an explicit slice of retirement receipts.
@@ -369,6 +514,15 @@ pub fn build_ledger_with_retirements(
     dag: &J,
     spine: &J,
     retirements: &[RetirementReceipt],
+) -> Result<Ledger, Refused> {
+    build_ledger_inner(dag, spine, retirements, false)
+}
+
+fn build_ledger_inner(
+    dag: &J,
+    spine: &J,
+    retirements: &[RetirementReceipt],
+    require_evidence: bool,
 ) -> Result<Ledger, Refused> {
     let catalog_entries = dag
         .get("terms_catalog")
@@ -500,7 +654,12 @@ pub fn build_ledger_with_retirements(
         }
     }
 
-    let fate_by_term = validate_retirements(retirements, &catalog_suppliers, &bucket_by_node)?;
+    let fate_by_term = validate_retirements(
+        retirements,
+        &catalog_suppliers,
+        &bucket_by_node,
+        require_evidence,
+    )?;
 
     let mut rows: Vec<TermRow> = Vec::new();
     let mut main_line_distinct_terms: usize = 0;
@@ -559,9 +718,24 @@ pub fn build_ledger_with_retirements(
     let total_holdings = checked_total_holdings(&rows)?;
 
     let mut per_rung_distinct_terms: BTreeMap<String, usize> = BTreeMap::new();
+    let mut per_rung_open_terms: BTreeMap<String, usize> = BTreeMap::new();
     for rung in MAIN_LINE_RUNGS {
         let count = per_rung_sets.get(rung).map_or(0, BTreeSet::len);
         per_rung_distinct_terms.insert(rung.to_string(), count);
+        let mut open_on_rung: usize = 0;
+        if let Some(rset) = per_rung_sets.get(rung) {
+            for &t in rset {
+                let is_open = fate_by_term.get(t).map_or(true, Fate::is_open);
+                if is_open {
+                    open_on_rung = checked_add_usize(
+                        open_on_rung,
+                        1,
+                        format!("per_rung_open_terms for `{rung}`"),
+                    )?;
+                }
+            }
+        }
+        per_rung_open_terms.insert(rung.to_string(), open_on_rung);
     }
 
     let s0_lean_core_host_holders = holder_counts.get("S0_lean_core_host").copied().unwrap_or(0);
@@ -588,6 +762,7 @@ pub fn build_ledger_with_retirements(
             main_line_open_terms,
             main_line_retired_terms,
             per_rung_distinct_terms,
+            per_rung_open_terms,
             catalog_terms,
             catalog_open_terms,
             catalog_retired_terms,
@@ -619,6 +794,13 @@ pub fn render(ledger: &Ledger) -> String {
             format!("`{r}`: {n}")
         })
         .collect();
+    let rung_open_parts: Vec<String> = MAIN_LINE_RUNGS
+        .iter()
+        .map(|r| {
+            let n = s.per_rung_open_terms.get(*r).copied().unwrap_or(0);
+            format!("`{r}`: {n}")
+        })
+        .collect();
 
     let mut out = String::new();
     out.push_str("# Terms ledger\n\n");
@@ -642,6 +824,10 @@ pub fn render(ledger: &Ledger) -> String {
     out.push_str(&format!(
         "- Per-rung distinct terms: {}\n",
         rung_parts.join(", ")
+    ));
+    out.push_str(&format!(
+        "- Per-rung `OPEN` terms: {}\n",
+        rung_open_parts.join(", ")
     ));
     out.push_str(&format!(
         "- Catalog terms: {} (`OPEN`: {}, retired: {})\n",
@@ -799,7 +985,8 @@ mod tests {
     #[test]
     fn synthetic_ledger_and_retirement_validation() -> Result<(), String> {
         let (dag, spine) = sample_dag_and_spine();
-        let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
+        let ledger =
+            build_ledger_with_retirements(&dag, &spine, &[]).map_err(|e| e.to_string())?;
         assert_eq!(ledger.summary.main_line_nodes, 2);
         assert_eq!(ledger.summary.main_line_distinct_terms, 1);
         assert_eq!(ledger.summary.main_line_open_terms, 1);
@@ -823,18 +1010,21 @@ mod tests {
                     principle: "ExcludedMiddle",
                     derivation: "DER-10",
                 },
+                evidence: None,
             },
             RetirementReceipt {
                 term: "beta_term",
                 fate: RetiredFate::MergedInto {
                     target_term: "alpha_term",
                 },
+                evidence: None,
             },
         ];
         let retired =
             build_ledger_with_retirements(&dag, &spine, &receipts).map_err(|e| e.to_string())?;
         assert_eq!(retired.summary.main_line_open_terms, 0);
         assert_eq!(retired.summary.main_line_retired_terms, 1);
+        assert_eq!(retired.summary.per_rung_open_terms.get("R1"), Some(&0));
         assert_eq!(
             retired.rows[0].fate.render(),
             "PRICED (ExcludedMiddle / DER-10)"
@@ -846,9 +1036,28 @@ mod tests {
             fate: RetiredFate::MergedInto {
                 target_term: "alpha_term",
             },
+            evidence: None,
         }];
         assert!(matches!(
             build_ledger_with_retirements(&dag, &spine, &bad_self_merge),
+            Err(Refused::InvalidRetirement { .. })
+        ));
+
+        let bad_commit = [RetirementReceipt {
+            term: "alpha_term",
+            fate: RetiredFate::Needed {
+                derivation: "DER-10",
+            },
+            evidence: Some(RetirementEvidence {
+                commit: "NOT_HEX",
+                lean_file: "lean4/Sample.lean",
+                lean_theorems: &["thm"],
+                host_soundness_deps: &["propext"],
+                rust_replay: "code/rust/sample.rs",
+            }),
+        }];
+        assert!(matches!(
+            build_ledger_with_retirements(&dag, &spine, &bad_commit),
             Err(Refused::InvalidRetirement { .. })
         ));
         Ok(())

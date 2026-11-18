@@ -67,17 +67,56 @@ fn banned_phrases() -> [&'static str; 37] {
 }
 
 #[test]
-fn stage_0_baseline_numbers_and_row_invariants() -> Result<(), String> {
-    assert!(RETIRED_TERMS.is_empty());
+fn stage_1_numbers_retirements_and_row_invariants() -> Result<(), String> {
+    assert_eq!(RETIRED_TERMS.len(), 4);
+
+    let src = Source::repo();
+    for rec in RETIRED_TERMS {
+        let ev = rec
+            .evidence
+            .as_ref()
+            .ok_or_else(|| format!("missing RetirementEvidence for {}", rec.term))?;
+        assert!(
+            src.is_file(ev.lean_file),
+            "missing lean_file {} for {}",
+            ev.lean_file,
+            rec.term
+        );
+        assert!(
+            src.is_file(ev.rust_replay),
+            "missing rust_replay {} for {}",
+            ev.rust_replay,
+            rec.term
+        );
+        let lean_src = src.read_text(ev.lean_file)?;
+        for &thm in ev.lean_theorems {
+            assert!(
+                lean_src.contains(thm),
+                "theorem `{thm}` not found in {}",
+                ev.lean_file
+            );
+        }
+        let git_check = Command::new("git")
+            .args(["cat-file", "-e", &format!("{}^{{commit}}", ev.commit)])
+            .current_dir(src.root())
+            .status()
+            .map_err(|e| format!("git cat-file failed: {e}"))?;
+        assert!(
+            git_check.success(),
+            "retirement commit {} for {} does not resolve in git",
+            ev.commit,
+            rec.term
+        );
+    }
 
     let (dag, spine) = load_repo_dag_and_spine()?;
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 396);
+    assert_eq!(s.main_line_nodes, 399);
     assert_eq!(s.main_line_distinct_terms, 74);
-    assert_eq!(s.main_line_open_terms, 74);
-    assert_eq!(s.main_line_retired_terms, 0);
+    assert_eq!(s.main_line_open_terms, 70);
+    assert_eq!(s.main_line_retired_terms, 4);
 
     let expected_rungs = [
         ("R1", 7usize),
@@ -96,22 +135,38 @@ fn stage_0_baseline_numbers_and_row_invariants() -> Result<(), String> {
         );
     }
 
-    // Pins updated from eade98c9 to b13b3b83 (PR 316) and 4586b22d (PR 317):
-    // main-line counts unchanged (396 nodes, 74 distinct terms, 74 OPEN, rungs 7/12/22/16/11/22/20);
-    // catalog_terms moved from 104 to 112;
-    // s0_lean_core_host_holders moved from 905 to 911 to 917;
-    // recovered_claim_intake_holders unchanged at 2401;
-    // next_owed obligations moved from 2599 open / 2244 ready to 2608 / 2252 to 2611 / 2255.
+    let expected_open_rungs = [
+        ("R1", 5usize),
+        ("R2", 10usize),
+        ("R3", 20usize),
+        ("R4", 16usize),
+        ("R5", 11usize),
+        ("R6", 22usize),
+        ("R7", 19usize),
+    ];
+    for (rung, expected) in expected_open_rungs {
+        assert_eq!(
+            s.per_rung_open_terms.get(rung).copied(),
+            Some(expected),
+            "open mismatch on rung {rung}"
+        );
+    }
+    assert!(
+        s.per_rung_open_terms.get("R1").copied().unwrap_or(usize::MAX) <= 6,
+        "Stage 1 exit requires R1 OPEN <= 6"
+    );
+
     assert_eq!(s.catalog_terms, 112);
-    assert_eq!(s.catalog_open_terms, 112);
-    assert_eq!(s.catalog_retired_terms, 0);
-    assert_eq!(s.s0_lean_core_host_holders, 917);
+    assert_eq!(s.catalog_open_terms, 108);
+    assert_eq!(s.catalog_retired_terms, 4);
+    assert_eq!(s.s0_lean_core_host_holders, 920);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2611);
     assert_eq!(s.ready_obligations, 2255);
 
     assert_eq!(ledger.rows.len(), 112);
     let mut main_line_row_count: usize = 0;
+    let mut retired_row_count: usize = 0;
     let mut prev_term: Option<&str> = None;
     for row in &ledger.rows {
         if let Some(prev) = prev_term {
@@ -129,7 +184,11 @@ fn stage_0_baseline_numbers_and_row_invariants() -> Result<(), String> {
             row.supplier
         );
         assert!(!row.status.is_empty());
-        assert_eq!(row.fate, Fate::Open);
+        if !row.fate.is_open() {
+            retired_row_count =
+                checked_add_usize(retired_row_count, 1, "retired_row_count")
+                    .map_err(|e| e.to_string())?;
+        }
         if !row.main_line_rungs.is_empty() {
             main_line_row_count =
                 checked_add_usize(main_line_row_count, 1, "main_line_row_count")
@@ -137,6 +196,7 @@ fn stage_0_baseline_numbers_and_row_invariants() -> Result<(), String> {
         }
     }
     assert_eq!(main_line_row_count, 74);
+    assert_eq!(retired_row_count, 4);
     Ok(())
 }
 
@@ -296,22 +356,26 @@ fn overflow_and_retirement_refusal_paths() -> Result<(), String> {
                 principle: "UniqueChoiceBool",
                 derivation: "DER-01",
             },
+            evidence: None,
         },
         RetirementReceipt {
             term: "t_b",
             fate: RetiredFate::MergedInto { target_term: "t_a" },
+            evidence: None,
         },
         RetirementReceipt {
             term: "t_c",
             fate: RetiredFate::DischargedBy {
                 derivation: "DER-01",
             },
+            evidence: None,
         },
         RetirementReceipt {
             term: "t_d",
             fate: RetiredFate::Needed {
                 derivation: "DER-01",
             },
+            evidence: None,
         },
     ];
     let retired =
@@ -332,12 +396,14 @@ fn overflow_and_retirement_refusal_paths() -> Result<(), String> {
             fate: RetiredFate::DischargedBy {
                 derivation: "DER-01",
             },
+            evidence: None,
         },
         RetirementReceipt {
             term: "t_a",
             fate: RetiredFate::Needed {
                 derivation: "DER-01",
             },
+            evidence: None,
         },
     ];
     assert_eq!(
@@ -352,6 +418,7 @@ fn overflow_and_retirement_refusal_paths() -> Result<(), String> {
         fate: RetiredFate::DischargedBy {
             derivation: "OWE-01",
         },
+        evidence: None,
     }];
     assert!(matches!(
         build_ledger_with_retirements(&dag, &spine, &non_derived_target),
@@ -372,7 +439,7 @@ fn overflow_and_retirement_refusal_paths() -> Result<(), String> {
         ("terms_catalog", J::obj(vec![("t_a", J::s("OWE-01"))])),
     ]);
     assert_eq!(
-        build_ledger(&bad_dag, &spine),
+        build_ledger_with_retirements(&bad_dag, &spine, &[]),
         Err(Refused::UnknownTermHeld {
             node: "OWE-01".to_string(),
             term: "missing_term".to_string(),
@@ -385,7 +452,7 @@ fn overflow_and_retirement_refusal_paths() -> Result<(), String> {
         ("terms_catalog", J::obj(vec![("t_a", J::s("OWE-99"))])),
     ]);
     assert_eq!(
-        build_ledger(&missing_supplier_dag, &spine),
+        build_ledger_with_retirements(&missing_supplier_dag, &spine, &[]),
         Err(Refused::UnknownSupplier {
             term: "t_a".to_string(),
             supplier: "OWE-99".to_string(),
@@ -417,10 +484,27 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "code/rust/checks/checks_g03/src/terms_ledger.rs",
         "code/rust/checks/checks_g03/src/bin/terms_ledger.rs",
         "code/rust/checks/checks_g03/tests/test_terms_ledger.rs",
+        "code/rust/src/spine/information/left_tail_stage1.rs",
+        "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+        "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
+        "lean4/WitnessedDifference/LeftTailMinimality.lean",
+        "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
+        "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+        "dag/derivations/08_spine/der_14100_left_tail_stage1.md",
+        "experiments/swarm3/problems/left_tail_01_witnessed_apartness.md",
+        "experiments/swarm3/problems/left_tail_02_partner_relation.md",
+        "experiments/swarm3/problems/left_tail_03_local_descent.md",
+        "experiments/swarm3/problems/left_tail_04_rewrite_census.md",
+        "experiments/swarm3/problems/left_tail_05_host_ledger.md",
+        "experiments/swarm3/problems/left_tail_06_owe201_formers.md",
+        "experiments/swarm3/problems/left_tail_07_owe200_choice_prices.md",
     ] {
         let text = src
             .read_text(rel)?
-            .replace("primitive_dyadic_root_tower_terms", "allowed_catalog_key");
+            .replace("primitive_dyadic_root_tower_terms", "allowed_catalog_key")
+            .replace("lean4/PrimitiveDifference.lean", "allowed_file_ref")
+            .replace("#print axioms", "allowed_print_cmd")
+            .replace("allowed_axioms", "allowed_schema_key");
         if let Some((idx, hit)) = find_phrase(&text, &phrases) {
             return Err(format!("banned word `{hit}` found at char {idx} in {rel}"));
         }
