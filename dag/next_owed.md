@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2591. Ready now: 2238. Second wave: 80. Still blocked: 273.
+Open obligations: 2592. Ready now: 2239. Second wave: 80. Still blocked: 273.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Open obligations: 2591. Ready now: 2238. Second wave: 80. Still blocked: 273.
 | R5 | 4 | 2 |
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
-| B-PHYS | 3 | 1 |
+| B-PHYS | 4 | 1 |
 | B-GEO | 8 | 0 |
 | B-GOV | 1 | 0 |
 | B-AUDIT | 1 | 0 |
@@ -128,6 +128,7 @@ Open obligations: 2591. Ready now: 2238. Second wave: 80. Still blocked: 273.
 | OWE-61 | 5 | 1 | Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices |
 | OWE-60 | 2 | 1 | Uniform quantum circuits and BQP as a conditional branch |
 | OWE-9000 | 0 | 1 | Candidate count for peeling: trial points, contraction rank, and a row in the annihilator |
+| OWE-10800 | 0 | 1 | Fibre sizes of a report are kept by a reversible step on every finite carrier |
 
 ## B-GEO
 

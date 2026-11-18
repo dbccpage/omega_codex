@@ -6222,6 +6222,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json"
+    },
+    {
+      "module": "BlackHoles.ReportFibre",
+      "namespace": "BlackHoles.ReportFibre.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json"
     }
   ]
 }

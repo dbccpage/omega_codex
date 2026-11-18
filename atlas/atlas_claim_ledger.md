@@ -42381,3 +42381,25 @@ In lean4/OmegaCodex/HistogramDescent.lean (core only, no imports): a histogram i
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · [Lean](../lean4/OmegaCodex/HistogramDescent.lean) · [Lean receipt](../dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json) · [Rust module](../code/rust/src/presentation/maps_test.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_maps_test.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs) · [Run 003](../dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Derives from: [DER-12200](#der-12200)
+
+<a id="der-12800"></a>
+
+## DER-12800 · Finite horizon: a reversible step moves report loss along unchanged, and mass keeping does not give injectivity
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BlackHoles/ReportFibre.lean (new core-only derivation, Milestone 8 sub-derivations 8.1 and 8.5; no imports; axioms within propext and Quot.sound). Terms: a carrier of full states, a step with an explicitly supplied two-sided inverse (Reversible), and a report r, the part of the state the outside keeps. A read-back of r recovers every state from its report; a horizon here means only a report with no read-back. A read-back forces an injective report (readsBack_injective, no_readBack_of_merge), and for a reversible step the report after the step has a read-back exactly when the report before it has one (readBack_after_step_iff), so a reversible step neither creates nor removes report loss. Mass keeping does not give injectivity: the population map of [[1,1],[0,0]] keeps the total of every count vector and merges (1,0) and (0,1) (mass_keeping_not_injective). The integer map (a,b) to (a+b,a-b) is injective and applied twice is doubling, yet no integer linear map undoes it (hadamard_no_integer_inverse); an inverse needs the coefficients extended by 1/2, a term not supplied here. Fixture on (inside, outside) bits: (i,o) to (i, o xor i) is its own inverse, the outside bit after it has no read-back and fibres of 2, and adding the inside bit restores a read-back. Rust checks every bijection of 0..n for n at most 5 against every report into 0..m for m at most 3 (35722 pairs), every 2 x 2 and 3 x 3 count matrix with entries 0..2 (mass kept exactly when columns sum to 1; injective among those exactly for permutation matrices, 2 of 4 and 6 of 27), and the 8 integer matrices with entries in -3..3 and K^T K = 2I (none has an integer inverse). Seven statement mutations fail to compile. Finite only: no claim about astrophysical black holes, Hawking radiation or the information problem. General fibre-size invariance is owed (OWE-10800).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md) · [Lean](../lean4/BlackHoles/ReportFibre.lean) · [Lean receipt](../dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json) · [Rust module](../code/rust/src/spine/information/report_fibre.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_report_fibre.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-10800"></a>
+
+## OWE-10800 · Fibre sizes of a report are kept by a reversible step on every finite carrier
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Physics and quantum comparisons
+
+DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.
+
+- [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md) · raised by [DER-12800](#der-12800)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
