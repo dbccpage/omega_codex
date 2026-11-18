@@ -6225,6 +6225,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "BlackHoles.HappyMincut",
+      "source": "lean4/BlackHoles/HappyMincut.lean",
+      "receipt": "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -121036,6 +121046,42 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-12801",
+      "code": "HAPPY-PATCH-ENTROPY-VS-MINCUT",
+      "title": "Entropy versus minimal cut on one 20-qubit HaPPY patch: 340 equalities, 40 deficits of one, never above",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "research_map_refs": [
+        "N31"
+      ],
+      "statement": "In lean4/BlackHoles/HappyMincut.lean (core only, no imports, axiom propext only; moved unchanged from TFQM lean4/FrontierHappyMincut.lean at theory_of_finite_quantum_mechanics@d289fd1, node ADS-HAPPY-ENTROPY-MINCUT-TARGET; Milestone 8 sub-derivation 8.3). Terms: one central pentagon joined along its 5 edges to five outer pentagons, each a copy of the five-qubit code with its bulk leg in |0_L>; entropy of a boundary interval A as rank(G restricted to A) - |A| over GF(2), a formula for stabilizer states taken from the literature and not derived here; min cut as the least number of bonds separating A from its complement in the six-node star graph. By decide: the 20 boundary generators commute and have rank 20; of the 380 contiguous intervals, 340 have entropy equal to min cut, 40 have entropy one below min cut, and none is above. Rust rebuilds the patch from Pauli words, checks every operator of the patch against the 32-element group of one pentagon, checks entropy against the entropy of the complement, finds the min cut by search over all 64 side assignments, and reproduces 340 and 40; the deficits have lengths 8 to 12 and fall 8 per outer block. Five statement mutations fail to compile. The deficits are kept as controls: this is not an equality for every interval. The continuum RT formula stays imported and the toy-to-duality bridge stays open; nothing is claimed for larger patches.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/BlackHoles/HappyMincut.lean",
+        "lean_module": "BlackHoles.HappyMincut",
+        "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json",
+        "lean_theorems": [
+          "boundary_stabilizer_commutes_and_full_rank_20",
+          "happy_patch_380_intervals_entropy_vs_mincut"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_happy_mincut.rs",
+          "code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_black_holes/der_12801_happy_mincut.md"
+        ],
+        "rust_correspondence": "The Rust module writes Paulis as words over I, X, Z, Y instead of 40-bit masks, generates the pentagon group from the five-qubit code, computes entropy from both sides of each interval, and finds the min cut by exhaustive search over the 64 side assignments of the six tensors rather than by the closed formula of the Lean file.",
+        "rust_modules": [
+          "code/rust/src/spine/information/happy_mincut.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -166524,6 +166570,12 @@
       "to": "OWE-10800",
       "kind": "motivates_bridge",
       "note": "Fibre sizes are checked on the fixture and in Rust for n at most 5; the statement for every finite carrier stays owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12801",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
     }
   ],
   "terms_catalog": {
@@ -166630,7 +166682,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 778,
+      "count": 779,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -166643,9 +166695,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 778 derived results (checked by 14533 constructive Lean 4.33.0 theorems across 580 modules with 100% theorem coverage and Rust check programs), 2642 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 779 derived results (checked by 14535 constructive Lean 4.33.0 theorems across 581 modules with 100% theorem coverage and Rust check programs), 2642 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2592 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3430-node derivation DAG is explicitly typed as DERIVED (778), OWED (2642), or IMAGINED (10), all 14533 theorems across 580 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3431-node derivation DAG is explicitly typed as DERIVED (779), OWED (2642), or IMAGINED (10), all 14535 theorems across 581 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

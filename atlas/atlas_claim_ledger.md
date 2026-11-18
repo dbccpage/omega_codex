@@ -42403,3 +42403,14 @@ DER-12800 carries read-back existence across a reversible step for every carrier
 
 - [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md) · raised by [DER-12800](#der-12800)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-12801"></a>
+
+## DER-12801 · Entropy versus minimal cut on one 20-qubit HaPPY patch: 340 equalities, 40 deficits of one, never above
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BlackHoles/HappyMincut.lean (core only, no imports, axiom propext only; moved unchanged from TFQM lean4/FrontierHappyMincut.lean at theory_of_finite_quantum_mechanics@d289fd1, node ADS-HAPPY-ENTROPY-MINCUT-TARGET; Milestone 8 sub-derivation 8.3). Terms: one central pentagon joined along its 5 edges to five outer pentagons, each a copy of the five-qubit code with its bulk leg in |0_L>; entropy of a boundary interval A as rank(G restricted to A) - |A| over GF(2), a formula for stabilizer states taken from the literature and not derived here; min cut as the least number of bonds separating A from its complement in the six-node star graph. By decide: the 20 boundary generators commute and have rank 20; of the 380 contiguous intervals, 340 have entropy equal to min cut, 40 have entropy one below min cut, and none is above. Rust rebuilds the patch from Pauli words, checks every operator of the patch against the 32-element group of one pentagon, checks entropy against the entropy of the complement, finds the min cut by search over all 64 side assignments, and reproduces 340 and 40; the deficits have lengths 8 to 12 and fall 8 per outer block. Five statement mutations fail to compile. The deficits are kept as controls: this is not an equality for every interval. The continuum RT formula stays imported and the toy-to-duality bridge stays open; nothing is claimed for larger patches.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_black_holes/der_12801_happy_mincut.md) · [Lean](../lean4/BlackHoles/HappyMincut.lean) · [Lean receipt](../dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json) · [Rust module](../code/rust/src/spine/information/happy_mincut.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_happy_mincut.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
