@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 3419 Derivation DAG Nodes",
-  "generated_at": "2026-11-18T01:35:00.412142+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 3425 Derivation DAG Nodes",
+  "generated_at": "2026-11-18T03:58:24.306894+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3419 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3425 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,10 +133,10 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 3419,
-    "perfected_nodes": 692,
+    "total_nodes_audited": 3425,
+    "perfected_nodes": 695,
     "conditionally_perfected_nodes": 9,
-    "non_perfected_nodes": 2718,
+    "non_perfected_nodes": 2721,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 197,
+    "existing_tests_with_sufficient_execution_evidence": 200,
     "existing_tests_with_insufficient_execution_evidence": 164
   },
   "nodes": {
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 859
+        "outgoing_edge_count": 863
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 858.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 863.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4706,7 +4706,7 @@
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 36,
+        "incoming_edge_count": 38,
         "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
@@ -4718,7 +4718,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 34, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 38, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['parseval_l2_pairing_terms']."
       },
       "key_adversarial_vulnerabilities": [
@@ -148738,7 +148738,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -148749,7 +148749,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -148782,6 +148782,189 @@
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['mixing_weight_keeping_terms']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['mixing_weight_keeping_terms']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-12301": {
+      "id": "DER-12301",
+      "code": "SEPARABLE-READOUTS-KEPT-BY-MIXING-ARE-PSD-QUADRATIC-FORMS",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "On Gaussian-integer sectors, the separable nonnegative readouts kept by mixing are the positive semidefinite quadratic forms at scale 2, and the square of the modulus needs quarter-turn invariance",
+      "current_coverage": {
+        "lean_theorems_count": 43,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
+          "code/rust/checks/checks_g09/tests/test_mixing_classification_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 3
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 3.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_mixing_classification_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "DER-12302": {
+      "id": "DER-12302",
+      "code": "FINITE-BOOKKEEPING-DOES-NOT-FORCE-WEIGHT-KEEPING-UNDER-MIXING",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Finite carriers, disjoint additivity, reversible recoding and normalisation do not force weight keeping under two-sector mixing",
+      "current_coverage": {
+        "lean_theorems_count": 18,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
+          "code/rust/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 2
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 2.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "DER-12303": {
+      "id": "DER-12303",
+      "code": "HADAMARD-MIXING-KEEPS-PSD-FORMS-CYCLIC-MIXING-KEEPS-NOTHING",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "With more sectors, Hadamard mixing keeps the same quadratic family at scale N and cyclic mixing keeps only the zero readout",
+      "current_coverage": {
+        "lean_theorems_count": 10,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
+          "code/rust/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-10301": {
+      "id": "OWE-10301",
+      "code": "QUARTER-TURN-INVARIANCE-TERMS",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Quarter-turn invariance of the sector readout, the term that selects the square of the modulus among the forms kept by mixing",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
         "incoming_edge_count": 1,
         "outgoing_edge_count": 1
       },
@@ -148795,11 +148978,89 @@
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
         "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
-        "admission_traceability": "Declared unpriced admissions: ['mixing_weight_keeping_terms']."
+        "admission_traceability": "Declared unpriced admissions: ['quarter_turn_invariance_terms']."
       },
       "key_adversarial_vulnerabilities": [
         "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['mixing_weight_keeping_terms']."
+        "Admissions dependency: Relies on unpriced inputs ['quarter_turn_invariance_terms']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-10302": {
+      "id": "OWE-10302",
+      "code": "PARTITION-PRESERVING-RECODING-TERMS",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Which reversible integer-linear recodings take disjoint partitions to disjoint partitions, and a pair-carrier refinement for the quadratic chart",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['partition_preserving_recoding_terms']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['partition_preserving_recoding_terms']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-10303": {
+      "id": "OWE-10303",
+      "code": "SIGN-MATRIX-MIXING-GENERAL-THEOREM",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "The general sign-matrix theorem in Lean: a nonzero separable readout kept by a square sign matrix exists iff its columns are orthogonal",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],

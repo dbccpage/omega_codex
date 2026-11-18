@@ -166342,6 +166342,12 @@
       "note": "A partition-preserving recoding class or a pair-carrier refinement is a candidate upstream source for the weight-keeping term."
     },
     {
+      "from": "OWE-01",
+      "to": "OWE-10303",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
       "from": "DER-12303",
       "to": "OWE-10303",
       "kind": "motivates_bridge",
