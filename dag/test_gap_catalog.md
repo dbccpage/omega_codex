@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 98 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 281 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 101 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 278 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -6028,7 +6028,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs', 'code/rust/tests/spine/floor.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal...
+- Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal dis...
 - Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition'].
 
@@ -6166,7 +6166,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -6348,7 +6348,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PointingFloor.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -6442,7 +6442,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.Beginning.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -48931,8 +48931,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/tests/spine/floor.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admiss...
-- Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor a...
+- Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and e...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3456 Derivation DAG Nodes",
-  "generated_at": "2026-11-18T03:30:53.262655+00:00",
+  "generated_at": "2026-11-18T03:40:01.821058+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 98,
-    "existing_tests_with_insufficient_execution_evidence": 281
+    "existing_tests_with_sufficient_execution_evidence": 101,
+    "existing_tests_with_insufficient_execution_evidence": 278
   },
   "nodes": {
     "DER-52": {
@@ -3636,7 +3636,7 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal...",
+        "Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal dis...",
         "Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition']."
       ],
@@ -13275,8 +13275,8 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admiss...",
-        "Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor a...",
+        "Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission ...",
+        "Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and e...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
@@ -18845,8 +18845,8 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -30361,8 +30361,8 @@
         {
           "check": "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -30829,8 +30829,8 @@
         {
           "check": "code/rust/checks/checks_g07/tests/test_beginning_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },

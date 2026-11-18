@@ -37,8 +37,8 @@
       "checks_present": 822,
       "checks_missing": 2634,
       "gated_nodes": 265,
-      "gated_execution_verified": 80,
-      "gated_recorded_under_python": 101,
+      "gated_execution_verified": 83,
+      "gated_recorded_under_python": 98,
       "rust_mechanized": 330,
       "prose_documented": 3456,
       "prose_missing": 0,
@@ -32830,27 +32830,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs",
-              "commit": "d473f752c73684b826c2285502d5135efa335d30",
+              "commit": "9bbdf173a6a1e8e71e83628652d3df1a13390170",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "REMOVED",
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_nine_readings_mutations.json",
-              "receipt_schema": "omega_codex.gated_execution_receipt/1",
-              "recorded_check": "tests/test_nine_readings_mutations.py",
               "skipped": 0,
-              "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-              "tests_run": 2
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -52425,27 +52421,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs",
-              "commit": "d473f752c73684b826c2285502d5135efa335d30",
+              "commit": "9bbdf173a6a1e8e71e83628652d3df1a13390170",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "REMOVED",
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_pointing_floor_mutations.json",
-              "receipt_schema": "omega_codex.gated_execution_receipt/1",
-              "recorded_check": "tests/test_pointing_floor_mutations.py",
               "skipped": 0,
-              "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-              "tests_run": 5
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 6
             }
           ],
           "ungated_checks": [
@@ -53170,26 +53162,22 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g07/tests/test_beginning_mutations.rs",
-              "commit": "2820eb75ea98888f717f9c6ef702dff19154bd3c",
+              "commit": "9bbdf173a6a1e8e71e83628652d3df1a13390170",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "note": "recorded under Python, not yet re-recorded in Rust",
-              "python_suite": "REMOVED",
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_beginning_mutations.json",
-              "receipt_schema": "omega_codex.gated_execution_receipt/1",
-              "recorded_check": "tests/test_beginning_mutations.py",
               "skipped": 0,
-              "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
+              "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 9
             }
           ],
@@ -55646,7 +55634,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
-              "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
+              "commit": "9bbdf173a6a1e8e71e83628652d3df1a13390170",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -55774,7 +55762,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
-              "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
+              "commit": "9bbdf173a6a1e8e71e83628652d3df1a13390170",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -55883,7 +55871,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
-              "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
+              "commit": "9bbdf173a6a1e8e71e83628652d3df1a13390170",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
