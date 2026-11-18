@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Maps test, first run (Milestone 2)
+
+[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+
+Added the Lean module OmegaCodex.ReadoutDescent (16 theorems, propext only), the Rust checker code/rust/src/presentation/maps_test.rs and its runner, and two run receipts. Run 001 checked 5,146 claims on Z/n, n <= 24, with no disagreement; off the terms all 216 descents with d not dividing m had m = n, which led to the general theorem mod_descends_iff_general, checked in run 002 (5,673 claims, no disagreement). Nothing was deleted.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

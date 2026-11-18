@@ -42208,3 +42208,35 @@ In lean4/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivatio
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/der_11040_disjoint_additive_gauge.md) · [Lean](../lean4/WitnessedDifference/DisjointAdditiveGauge.lean) · [Lean receipt](../dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json) · [Rust module](../code/rust/src/spine/information/disjoint_additive_gauge.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Stands beside: [TFQ-0357](#tfq-0357)
+
+<a id="der-12200"></a>
+
+## DER-12200 · Maps test, first run: which readouts descend along which reductions in the Z/n family
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Presentation
+
+In lean4/OmegaCodex/ReadoutDescent.lean, on DER-600's vocabulary: a readout r descends along a report q when q x = q y forces r x = r y (Descends). A factor through q gives descent, one pair with equal report and unequal readout refutes it, and with a section s of q given as data a descended readout has the explicit factor r o s (factor_of_descends, descends_iff_factor); a DER-600 compression is exactly an action-commuting map with a section along which the observer descends (Compression.observe_descends, compression_of_descends). On Fin N with report x mod m and readout x mod d: with the terms m | N and d | N, descent holds iff d | m, refuted by the pair (0, m) (mod_descends_iff); with no divisibility terms, descent holds iff d | m or N &lt;= m (mod_descends_iff_general); the control N = m = 4, d = 3 shows mod_descends_iff needs d | N or m &lt; N. For the cyclic presentation (Z/N, step, mod d) and the same terms, some compression onto (Z/m, step, mod d) exists iff d | m, and when d does not divide m no carrier map at all is a compression (compression_exists_iff, no_compression). The Rust checker code/rust/src/presentation/maps_test.rs validates a typed packet (presentations, maps, readouts, terms, a lookup budget, a Lean binding per claim, at least one negative control), decides each claim from the tables (descent with r_bar built on the report image and r = r_bar o q re-checked; compression squares; exhaustive existence search, budget exhaustion unresolved), and compares the packet's expectations with the outcomes. First execution, n &lt;= 24 (existence n &lt;= 12): run 001, 5146 claims, 0 disagreements, 259 retained counterexamples; off the terms 216 descents with d not dividing m, all at m = n, which led to the general theorem; run 002, 5673 claims, 0 disagreements, 43 off-terms compressions found, all the identity at m = n. Not claimed: other number families (OWE-10200), the general existence statement off the terms (OWE-10201), or any verdict on the working hypothesis that the world is nothing but maps.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · [Lean](../lean4/OmegaCodex/ReadoutDescent.lean) · [Lean receipt](../dag/derivations/06_wdp_presentation/maps_test/lean.json) · [Rust module](../code/rust/src/presentation/maps_test.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_maps_test.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs) · [Run 001](../dag/derivations/06_wdp_presentation/maps_test/zmod_run_001.json) · [Run 002](../dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Derives from: [DER-600](#der-600)
+
+<a id="owe-10200"></a>
+
+## OWE-10200 · Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
+
+DER-12200 runs the maps test only on Z/n with reduction maps. Owed, per Milestone 2 sub-derivations 1 and 2: typed reductions, inclusions and Galois maps for Z[zeta_N], Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, and which readouts descend along each; including PR #293's finite_field_breaks_the_histogram_converse (Z[zeta_p] against F_11) as a retained counterexample, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field.
+
+- [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200)
+
+<a id="owe-10201"></a>
+
+## OWE-10201 · Existence of a compression of the cyclic presentation without the divisibility terms
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
+
+compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n &lt;= 12 and all 1 &lt;= m, d &lt;= n off those terms and found a compression (Z/N, step, mod d) -&gt; (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). Owed: a Lean statement for all N, m, d, conjectured from that finite run as: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.
+
+- [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200)
