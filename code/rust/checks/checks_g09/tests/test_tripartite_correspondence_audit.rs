@@ -60,8 +60,8 @@ fn schema_and_summary_totals() {
     assert_eq!(summary["lean_formalized_total_modules"], 579);
     assert_eq!(summary["unique_rust_checks"], 536);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 249);
-    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 101);
-    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 139);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 104);
+    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 136);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
     assert_eq!(summary["rust_files_present"], 1187);

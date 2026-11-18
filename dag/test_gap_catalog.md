@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 199 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 164 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 202 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 161 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -5538,7 +5538,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 868.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 870.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -6002,7 +6002,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-45` — WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION: Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
+#### `DER-45` — WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION: Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs', 'code/rust/tests/spine/floor.rs']`
@@ -6121,7 +6121,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] Checked agreement statement between the local readings and PointedRelation, PrimitiveAdmissionFloor and PrimitiveDifference, where agreement is by inspection only
+- [Adversary 1 - Formal Soundness] Checked agreement statement between the local readings and PointedRelation, PrimitiveTermsFloor and PrimitiveDifference, where agreement is by inspection only
 - [Adversary 1 - Formal Soundness] Python enumeration of the 51 countermodel tables.
 - [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of NineReadings in Python.
 - [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
@@ -6146,7 +6146,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -6328,7 +6328,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PointingFloor.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -6422,7 +6422,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.Beginning.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -48696,13 +48696,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/tests/spine/floor.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admiss...
-- Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveAdmissionFloor a...
+- Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and e...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission Floor Subsingleton Refusal over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
-- *Prose vs Code*: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveAdmissionFloor and executable Python checks in code/python/src/wdp/genesis_bridges/primitive_floor.py.
+- *Soundness*: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission Floor Subsingleton Refusal over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and executable Python checks in code/python/src/wdp/genesis_bridges/primitive_floor.py.
 - *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -48711,10 +48711,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PrimitiveAdmissionFloor
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PrimitiveTermsFloor
 - [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/genesis_bridges/primitive_floor.py.
 - [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/genesis_bridges/primitive_floor.py for TFQ-0630.
-- [Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor against Python oracle outputs.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor against Python oracle outputs.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) and adjacent stage derivations.
@@ -48722,14 +48722,14 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0630.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.PrimitiveAdmissionFloor through code/python/src/wdp/genesis_bridges/primitive_floor.py.
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.PrimitiveTermsFloor through code/python/src/wdp/genesis_bridges/primitive_floor.py.
 - [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0630 from Lean receipt check to Python oracle evaluation.
 - [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0630 achieves PERFECTED correspondence.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/genesis_bridges/primitive_floor.py and verify fail-closed refusal.
 - [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/genesis_bridges/primitive_floor.py for TFQ-0630.
-- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0630 fails closed when WitnessedDifference.PrimitiveAdmissionFloor source digest is altered.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0630 fails closed when WitnessedDifference.PrimitiveTermsFloor source digest is altered.
 
 ---
 
@@ -58024,7 +58024,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 5 | **18** |
-| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 8 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-45` | `WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 8 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 5 | **18** |
