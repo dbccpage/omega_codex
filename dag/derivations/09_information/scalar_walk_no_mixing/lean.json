@@ -1,0 +1,111 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
+  "source_sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 22,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "light_cone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_periodic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iter_periodic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta_periodic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "emod_ne_zero_of_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "emod_ne_zero_of_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_gzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_gone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_gzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gzero_gadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_delta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitary_coefficients": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_conj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gconj_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "at_most_one_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_mixing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "surviving_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pure_shift_iter": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
