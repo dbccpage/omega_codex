@@ -8369,6 +8369,22 @@ In lean4/WitnessedDifference/TwonessSupply.lean (formal distinction only; every 
 - Rust modules: [code/rust/src/spine/supply.rs](../code/rust/src/spine/supply.rs)
 - Document references: [dag/derivations/08_spine/codex_spine.md](../dag/derivations/08_spine/codex_spine.md), [dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md](../dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md)
 
+<a id="der-12100"></a>
+
+## DER-12100 · Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+In lean4/WitnessedDifference/FormerClosure.lean (formal distinction only; the statement is relative to one declared comparison class): the inductive predicate Formed X on carriers has the formers atom, unit, empty, proof P (PLift P), prod, arrow with arbitrary domain, subtype and quot of a formed carrier, sigma with a formed index and formed fibres, pi with arbitrary domain and formed fibres, wtype (well-founded trees W A B with a formed shape sort and arbitrary arities) and onto (target of an onto map from a formed carrier). Over a supplied sort with at most one point every formed carrier has at most one point (formed_atMostOne, by one induction; atMostOne_w for the W case), so no irreflexive relation on it relates anything (formed_no_floor). DER-401's Code is part of the grammar (code_formed) and its interp_atMostOne is recovered (interp_atMostOne_again). As consequences of closure, Bool, Prop, Unit+Unit and Option Unit are not formed (bool_not_formed, prop_not_formed, sum_not_formed, option_not_formed); the proofs of every proposition are formed while Prop is not (prop_roles_apart). Dropping a side condition gives two points: Sigma over Bool with Unit fibres, Unit -> Bool, W Bool (fun _ => Empty) (sigma_index_needed, pi_fibres_needed, wtype_shape_needed); over Bool the atom already has two (atom_needs_hypothesis). A composite carrier (Sigma over a quotient of X -> X, fibres proofs times a W type over a subtype) is covered in one statement (composite_atMostOne). Not claimed: OWE-201 (host-wide statement), minimality of the side conditions beyond the three fixtures, or any parametricity argument; sum, Prop as a carrier and inductives with two or more constructors remain boundaries.
+
+- Terms: `S0_lean_core_host`
+- Derivation: [dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md)
+- Lean: [lean4/WitnessedDifference/FormerClosure.lean](../lean4/WitnessedDifference/FormerClosure.lean) · `WitnessedDifference.FormerClosure`
+- Lean declarations: `atMostOne_plift`, `atMostOne_w`, `formed_atMostOne`, `formed_no_floor`, `formed_not_two`, `code_formed`, `interp_atMostOne_again`, `bool_not_formed`, `prop_not_formed`, `sum_not_formed`, `option_not_formed`, `proof_formed`, `prop_roles_apart`, `sigma_index_needed`, `pi_fibres_needed`, `w_shape_reflected`, `wtype_shape_needed`, `fixtures_formed_when_conditions_hold`, `composite_atMostOne`, `atom_needs_hypothesis`
+- Verification receipt: [dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json)
+- Rust checks: [code/rust/checks/checks_g09/tests/test_former_closure.rs](../code/rust/checks/checks_g09/tests/test_former_closure.rs), [code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs](../code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs)
+- Document references: [dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md), [dag/derivations/08_spine/milestones/top_ten_milestones.md](../dag/derivations/08_spine/milestones/top_ten_milestones.md)
+
 <a id="der-402"></a>
 
 ## DER-402 · Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table

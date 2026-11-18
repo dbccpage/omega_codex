@@ -333,6 +333,8 @@ The partner law gives symmetry for U0. The original directed route lists the ext
 
 DER-401 compares three ways of trying to obtain the required supply. The registration adds the apartness-first and higher-universe comparisons, with tightness and the declared catalogue where used [DER-805, DER-806]. The carrier comparisons treat half-exchange and diagonal coherence [DER-807, DER-808]. The supplied covers give the local difference and contextual gluing results [DER-809, DER-810]. The reflection branch uses supplied host presentations and the actual verdict image of the Reach checker [DER-811, DER-812]. The [registration record](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md) states each comparison’s scope.
 
+DER-401's third comparison class is enlarged to one grammar that composes: carriers built from a sort with at most one point by Unit, Empty, the proofs of one proposition, product, arrow, subtype, quotient, Σ with a formed index, Π with formed fibres, single-constructor well-founded trees and onto images have at most one point, by one induction [DER-12100]. Bool, Prop, sums and Option stay outside as consequences, and dropping any one side condition gives two points. The proofs of a proposition are formed while Prop itself is not, so Prop used inside one proposition adds no two-ness. A host-wide statement stays open [OWE-201]. [Derivation](../dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md).
+
 <a id="chapter-2"></a>
 
 ## 2. Distinction
@@ -1764,6 +1766,7 @@ The integration adds the following 19 nodes, without converting their open oblig
 
 - [DER-400] (DERIVED): Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool.
 - [DER-401] (DERIVED): Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers.
+- [DER-12100] (DERIVED): Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point.
 - [DER-402] (DERIVED): Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table.
 - [DER-403] (DERIVED): Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality.
 - [OWE-200] (OWED): Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice.
@@ -2336,6 +2339,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-600 · One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced](atlas_claim_ledger.md#der-600) | DERIVED | Presentation | Yes |
 | [DER-400 · Located Cell Prices: Each of the Four Cells into the Located Reading Is Boolean Comprehension, and the Locatedness Schema Is the Weak Law plus Unique Choice into Bool](atlas_claim_ledger.md#der-400) | DERIVED | Distinction | Yes |
 | [DER-401 · Two-ness Supply: the Floor Supply Is an Embedded Host Bool, and Is Not Created by Maps, by Properties Kept along the Morphisms of DER-102, or by Unit, Empty, Product, Function, Subtype, Quotient and Dependent Formers](atlas_claim_ledger.md#der-401) | DERIVED | Floor | Yes |
+| [DER-12100 · Former closure: one grammar of carriers built from a sort with at most one point has at most one point](atlas_claim_ledger.md#der-12100) | DERIVED | Floor | Yes |
 | [DER-402 · Pointing Extraction: Producing the Pointing of a Single-Edge Relation as Data Is Unique Choice, and Costs Nothing from a One-Occurrence Quiver or an Enumerated Boolean Table](atlas_claim_ledger.md#der-402) | DERIVED | Floor | Yes |
 | [DER-403 · Horn Above-Point Converse on Every Carrier: Transfer above the Point Is Entailment of r x x -> x = y, without Decidable Equality](atlas_claim_ledger.md#der-403) | DERIVED | Distinction | Yes |
 | [OWE-200 · Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and unique choice into Bool are provable, refutable or independent in Lean core without choice](atlas_claim_ledger.md#owe-200) | OWED | Distinction | Yes |

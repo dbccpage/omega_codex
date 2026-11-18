@@ -1,0 +1,68 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FormerClosure.lean",
+  "source_sha256": "92af9c32f8fa064842d465e9b367c28527e58ef808b12c8be3b2bac0cfe1f3f3",
+  "direct_imports": {
+    "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+    "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 20,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "atMostOne_plift": [],
+    "atMostOne_w": [
+      "Quot.sound"
+    ],
+    "formed_atMostOne": [
+      "Quot.sound"
+    ],
+    "formed_no_floor": [
+      "Quot.sound"
+    ],
+    "formed_not_two": [
+      "Quot.sound"
+    ],
+    "code_formed": [],
+    "interp_atMostOne_again": [
+      "Quot.sound"
+    ],
+    "bool_not_formed": [
+      "Quot.sound"
+    ],
+    "prop_not_formed": [
+      "Quot.sound"
+    ],
+    "sum_not_formed": [
+      "Quot.sound"
+    ],
+    "option_not_formed": [
+      "Quot.sound"
+    ],
+    "proof_formed": [],
+    "prop_roles_apart": [
+      "Quot.sound"
+    ],
+    "sigma_index_needed": [],
+    "pi_fibres_needed": [],
+    "w_shape_reflected": [],
+    "wtype_shape_needed": [],
+    "fixtures_formed_when_conditions_hold": [],
+    "composite_atMostOne": [
+      "Quot.sound"
+    ],
+    "atom_needs_hypothesis": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

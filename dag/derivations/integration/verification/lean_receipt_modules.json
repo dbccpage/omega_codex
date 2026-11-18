@@ -5045,6 +5045,18 @@
       "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json"
     },
     {
+      "module": "WitnessedDifference.FormerClosure",
+      "namespace": "WitnessedDifference.FormerClosure.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.TwonessSupply"
+      ],
+      "receipt": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json"
+    },
+    {
       "module": "WitnessedDifference.ShiftSumPhiOne",
       "namespace": "WitnessedDifference.ShiftSumPhiOne.",
       "allowed_axioms": [
