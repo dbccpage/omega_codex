@@ -1,0 +1,22 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `test` profile [unoptimized] target(s) in 15.35s
+     Running tests\spine\information.rs (code\rust\target\debug\deps\spine_information-a4aa3826588ac7a5.exe)
+
+running 4 tests
+test lggr_decomposition::tests::e7_inconsistent_counts_and_arithmetic_are_refused ... ok
+test lggr_decomposition::tests::e7_empty_singletons_cancellation_and_duplicates ... ok
+test lggr_decomposition::tests::e7_exhaustive_lists_and_additive_splits ... ok
+test lggr_decomposition::tests::e7_actual_lean_comparison ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 232 filtered out; finished in 30.59s
+

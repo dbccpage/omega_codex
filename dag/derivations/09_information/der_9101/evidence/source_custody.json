@@ -49,7 +49,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
-      "sha256_lf": "082f9d5834e2450994f78399cc2ee79002c17280c41ecdf813de16e83e00b5f1"
+      "sha256_lf": "19b6fec34ca993b983fe190991d6c58aaf178332ca366bd9e4b887ef716cd1fd"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",

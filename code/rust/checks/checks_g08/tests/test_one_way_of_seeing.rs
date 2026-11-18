@@ -47,5 +47,5 @@ fn test_five_receipts_exist_and_restrict_axioms() {
         }
         total_theorems += deps.len();
     }
-    assert_eq!(total_theorems, 42);
+    assert_eq!(total_theorems, 64);
 }

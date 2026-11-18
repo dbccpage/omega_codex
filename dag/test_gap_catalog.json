@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3435 Derivation DAG Nodes",
-  "generated_at": "2026-11-18T02:21:01.228498+00:00",
+  "generated_at": "2026-11-18T02:29:21.985075+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 3435,
-    "perfected_nodes": 693,
+    "perfected_nodes": 691,
     "conditionally_perfected_nodes": 14,
-    "non_perfected_nodes": 2728,
+    "non_perfected_nodes": 2730,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 203,
-    "existing_tests_with_insufficient_execution_evidence": 164
+    "existing_tests_with_sufficient_execution_evidence": 205,
+    "existing_tests_with_insufficient_execution_evidence": 162
   },
   "nodes": {
     "DER-52": {
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 871.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 876.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -929,7 +929,7 @@
       "code": "N11-MIRROR-NON-IDENTIFICATION",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "PERFECTED",
+      "tripartite_status": "NON_PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Mirror Non-Identification and Internal-vs-External Asymmetry",
       "current_coverage": {
@@ -4656,7 +4656,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['causal_poset_window_terms']."
       },
       "key_adversarial_vulnerabilities": [
@@ -6879,7 +6879,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Bare Counting with Disjoint Additivity Forces an l1 Cost on a Declared Window",
       "current_coverage": {
-        "lean_theorems_count": 6,
+        "lean_theorems_count": 12,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
@@ -7198,7 +7198,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Self-Dual Nonnegative Cone Reducibility and Order-8 Counting Symmetry Obstruction",
       "current_coverage": {
-        "lean_theorems_count": 3,
+        "lean_theorems_count": 4,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
@@ -7262,7 +7262,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "Conditional Closure Under the Two Moves: Polar Bi-Additivity, Integer Homogeneity, Capacity Bound, Reciprocity, and Readout Uniqueness",
       "current_coverage": {
-        "lean_theorems_count": 9,
+        "lean_theorems_count": 24,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
@@ -7626,7 +7626,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Graph Cochain Host and Well-Defined Boundary Defect",
       "current_coverage": {
-        "lean_theorems_count": 31,
+        "lean_theorems_count": 33,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -7685,7 +7685,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Closure Requires Degree and Bounded Boundary Ratio",
       "current_coverage": {
-        "lean_theorems_count": 31,
+        "lean_theorems_count": 33,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -7744,7 +7744,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Exact Sequence H1 to Q1 and Defect Factorization",
       "current_coverage": {
-        "lean_theorems_count": 31,
+        "lean_theorems_count": 33,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -7803,7 +7803,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Filled Triangle K3 Primal-Dual Circulation Signature",
       "current_coverage": {
-        "lean_theorems_count": 31,
+        "lean_theorems_count": 33,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -8161,7 +8161,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Observation Ladder Receipts and Non-Authority Evaluator",
       "current_coverage": {
-        "lean_theorems_count": 4,
+        "lean_theorems_count": 8,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -8279,7 +8279,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Self-Reference Presentation Blind Spot Invariance",
       "current_coverage": {
-        "lean_theorems_count": 4,
+        "lean_theorems_count": 8,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -8752,7 +8752,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Synthesis Trunk Tiers and Master Replay Closure",
       "current_coverage": {
-        "lean_theorems_count": 41,
+        "lean_theorems_count": 51,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -8811,7 +8811,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Failed Sameness",
       "current_coverage": {
-        "lean_theorems_count": 26,
+        "lean_theorems_count": 28,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
@@ -10944,7 +10944,7 @@
       "code": "PGW-FO-CARRIER-SIGNATURE",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "PERFECTED",
+      "tripartite_status": "NON_PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite Obstruction Calculus On A Declared Carrier",
       "current_coverage": {
@@ -12365,7 +12365,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Qs01 Amplitude Bridge And Phase Holonomy",
       "current_coverage": {
-        "lean_theorems_count": 48,
+        "lean_theorems_count": 49,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -13784,7 +13784,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Gb14 Guarded Chain Transport Additive Vector Cancellation",
       "current_coverage": {
-        "lean_theorems_count": 40,
+        "lean_theorems_count": 46,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -13902,7 +13902,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Gb16 Guarded Schedule Topology Prefix Safety",
       "current_coverage": {
-        "lean_theorems_count": 29,
+        "lean_theorems_count": 37,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -15323,7 +15323,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Sc18 Sparse Chain Transport Geometric Balance",
       "current_coverage": {
-        "lean_theorems_count": 45,
+        "lean_theorems_count": 53,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -15679,7 +15679,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Sc24 Complex Growth Subdivision Residual Invariance",
       "current_coverage": {
-        "lean_theorems_count": 12,
+        "lean_theorems_count": 14,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -16564,7 +16564,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Classical Corner Stochastic Preservation And Signed Witness",
       "current_coverage": {
-        "lean_theorems_count": 29,
+        "lean_theorems_count": 31,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -16682,7 +16682,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Composition Local Recoverability And Witness Non Transitivity",
       "current_coverage": {
-        "lean_theorems_count": 15,
+        "lean_theorems_count": 16,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
@@ -16742,7 +16742,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Core Finite Carrier Swap And Summation Primitives",
       "current_coverage": {
-        "lean_theorems_count": 6,
+        "lean_theorems_count": 12,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
@@ -17042,7 +17042,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Instrument Adapter Quadratic Variation And Calibration Bounds",
       "current_coverage": {
-        "lean_theorems_count": 16,
+        "lean_theorems_count": 19,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
@@ -17283,7 +17283,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Routing Profile Compatibility And Refuted Route Separation",
       "current_coverage": {
-        "lean_theorems_count": 2,
+        "lean_theorems_count": 4,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
@@ -17401,7 +17401,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Tolerance Adapter Pseudometric Laws And Non Transitivity",
       "current_coverage": {
-        "lean_theorems_count": 25,
+        "lean_theorems_count": 26,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
@@ -17725,7 +17725,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Seed-22 Pair-Level Exact Change Minimum n + Sum |excess| with Parity and Reachability Obstructions",
       "current_coverage": {
-        "lean_theorems_count": 94,
+        "lean_theorems_count": 96,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs",
@@ -17784,8 +17784,8 @@
         {
           "check": "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -31176,7 +31176,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Drop-One Witnesses for the Dynamics and Field Imports: Four Gaussian Half Steps of the Toggle and None over Q, a Transition-Preserving F3 Induced by No Unitary, a Conditional-Conjugation Ray Countermodel, Four Collapse Dilations, Inner Derivations at d = 2, the Complex Carrier and Realification",
       "current_coverage": {
-        "lean_theorems_count": 52,
+        "lean_theorems_count": 76,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g06/tests/test_drop_one_imports_mutations.rs",
@@ -31227,8 +31227,8 @@
         {
           "check": "code/rust/checks/checks_g06/tests/test_drop_one_imports_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -32678,7 +32678,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Equal Repair Cost and Observation Sufficiency on the Hidden Chord-Square",
       "current_coverage": {
-        "lean_theorems_count": 7,
+        "lean_theorems_count": 9,
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
@@ -32731,7 +32731,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Least Worst-Case Observation Cost for Hidden-Chord Repair",
       "current_coverage": {
-        "lean_theorems_count": 9,
+        "lean_theorems_count": 21,
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
@@ -32905,7 +32905,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Exact Repair with Editable Edges on the Binary Chord-Square",
       "current_coverage": {
-        "lean_theorems_count": 9,
+        "lean_theorems_count": 23,
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
@@ -33226,7 +33226,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Reindexing, gauge covariance, and quadratic composition of finite path sums",
       "current_coverage": {
-        "lean_theorems_count": 7,
+        "lean_theorems_count": 14,
         "rust_checks": [
           "code/rust/tests/spine/succession.rs"
         ],
@@ -33279,7 +33279,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Occupant budgets, quotient colouring, and parity for locally distinct incidences",
       "current_coverage": {
-        "lean_theorems_count": 3,
+        "lean_theorems_count": 6,
         "rust_checks": [
           "code/rust/tests/spine/distinction.rs"
         ],
@@ -33332,7 +33332,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Heterogeneous presentation families, compatible arrow equations, and loop actions",
       "current_coverage": {
-        "lean_theorems_count": 7,
+        "lean_theorems_count": 14,
         "rust_checks": [
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
         ],
@@ -33385,7 +33385,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Unique componentwise gluing and a weak excluded middle lower bound",
       "current_coverage": {
-        "lean_theorems_count": 3,
+        "lean_theorems_count": 10,
         "rust_checks": [
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
         ],
@@ -33438,7 +33438,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Graph colouring reduces to incidence budgets, with exact clique budgets",
       "current_coverage": {
-        "lean_theorems_count": 2,
+        "lean_theorems_count": 4,
         "rust_checks": [
           "code/rust/tests/spine/distinction.rs"
         ],
@@ -37684,7 +37684,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite clock synchronization and its cycle obstruction",
       "current_coverage": {
-        "lean_theorems_count": 18,
+        "lean_theorems_count": 28,
         "rust_checks": [
           "code/rust/tests/port/wdp.rs"
         ],
@@ -38927,7 +38927,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Exact four-step return from two supplied partners",
       "current_coverage": {
-        "lean_theorems_count": 10,
+        "lean_theorems_count": 17,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_paired_partner_return.rs"
         ],
@@ -38967,7 +38967,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Cycle overlap and rational repair mass",
       "current_coverage": {
-        "lean_theorems_count": 22,
+        "lean_theorems_count": 38,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs"
         ],
@@ -39007,7 +39007,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Ordered return, shared staging and exact norm descent",
       "current_coverage": {
-        "lean_theorems_count": 11,
+        "lean_theorems_count": 12,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs"
         ],
@@ -39047,7 +39047,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Conditional finite lift of attained repair weights",
       "current_coverage": {
-        "lean_theorems_count": 12,
+        "lean_theorems_count": 14,
         "rust_checks": [
           "code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs"
         ],
@@ -39247,7 +39247,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Signed reconstruction and positive joint feasibility",
       "current_coverage": {
-        "lean_theorems_count": 7,
+        "lean_theorems_count": 14,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_signed_bell_reconstruction.rs",
           "code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs"
@@ -39288,7 +39288,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Positive joint feasibility for noisy triangle marginals",
       "current_coverage": {
-        "lean_theorems_count": 4,
+        "lean_theorems_count": 9,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs"
         ],
@@ -39934,7 +39934,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Incremental F2 syndrome, dual-basis maintenance and rank-one row-update repair",
       "current_coverage": {
-        "lean_theorems_count": 47,
+        "lean_theorems_count": 66,
         "rust_checks": [
           "code/rust/checks/checks_g04/tests/test_bench_incremental_repair.rs",
           "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs"
@@ -40022,7 +40022,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test",
       "current_coverage": {
-        "lean_theorems_count": 59,
+        "lean_theorems_count": 86,
         "rust_checks": [
           "code/rust/checks/checks_g02/tests/test_fermat_witness.rs",
           "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs"
@@ -40070,7 +40070,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Witnessed package composition with additive certificate cost, and the clocked TM0 and behavioral-quotient fixtures built on it",
       "current_coverage": {
-        "lean_theorems_count": 156,
+        "lean_theorems_count": 354,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
           "code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs",
@@ -136966,7 +136966,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Base and second seeds: census, cost, answers, carrying maps",
       "current_coverage": {
-        "lean_theorems_count": 32,
+        "lean_theorems_count": 162,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -137045,7 +137045,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "title": "Seventeenth through twenty-first: refutation, letter supply, named round, listing, refusal",
       "current_coverage": {
-        "lean_theorems_count": 25,
+        "lean_theorems_count": 57,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
@@ -146515,7 +146515,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite loss transfer, deficiency, and recovery bounds in integer units",
       "current_coverage": {
-        "lean_theorems_count": 135,
+        "lean_theorems_count": 151,
         "rust_checks": [
           "code/cognitive_warfare/tests/bounded_loss.rs",
           "code/cognitive_warfare/tests/deficiency.rs",
@@ -146604,7 +146604,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Context-graph boundaries, syndromes, and the archived nine-point graph",
       "current_coverage": {
-        "lean_theorems_count": 18,
+        "lean_theorems_count": 36,
         "rust_checks": [
           "code/cognitive_warfare/tests/context_graph_boundary.rs"
         ],
@@ -146644,7 +146644,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Joint report stopping within the product of two carriers",
       "current_coverage": {
-        "lean_theorems_count": 8,
+        "lean_theorems_count": 14,
         "rust_checks": [
           "code/cognitive_warfare/tests/joint_report_stopping.rs"
         ],
@@ -146958,7 +146958,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Cap-bounded elimination search over permutations",
       "current_coverage": {
-        "lean_theorems_count": 3,
+        "lean_theorems_count": 5,
         "rust_checks": [
           "code/cognitive_warfare/tests/probabilistic_gluing.rs"
         ],
@@ -147038,7 +147038,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Checked archive append and recall",
       "current_coverage": {
-        "lean_theorems_count": 2,
+        "lean_theorems_count": 5,
         "rust_checks": [
           "code/cognitive_warfare/tests/checked_archive.rs"
         ],
@@ -147118,7 +147118,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Bounded intervention planning with finite support",
       "current_coverage": {
-        "lean_theorems_count": 43,
+        "lean_theorems_count": 47,
         "rust_checks": [
           "code/cognitive_warfare/tests/intervention_planning.rs"
         ],
@@ -147198,7 +147198,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite-support gluing, the minimum-defect solver, and running intersection",
       "current_coverage": {
-        "lean_theorems_count": 18,
+        "lean_theorems_count": 21,
         "rust_checks": [
           "code/cognitive_warfare/tests/finite_support_gluing.rs"
         ],
@@ -147238,7 +147238,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Latency endpoints, comparison evidence, and finite stream seeds",
       "current_coverage": {
-        "lean_theorems_count": 62,
+        "lean_theorems_count": 76,
         "rust_checks": [
           "code/cognitive_warfare/tests/latency_endpoints.rs"
         ],
@@ -147278,7 +147278,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Report fibres under update words and memory encodings",
       "current_coverage": {
-        "lean_theorems_count": 19,
+        "lean_theorems_count": 28,
         "rust_checks": [
           "code/cognitive_warfare/tests/distinguishing_update_words.rs",
           "code/cognitive_warfare/tests/future_equivalence_partition.rs",
@@ -147323,7 +147323,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Report-grounded ranking, admission budgets, and sync horizons",
       "current_coverage": {
-        "lean_theorems_count": 33,
+        "lean_theorems_count": 40,
         "rust_checks": [
           "code/cognitive_warfare/tests/report_grounded_ranking.rs"
         ],
@@ -147363,7 +147363,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Shared report ranking exists exactly for acyclic relations",
       "current_coverage": {
-        "lean_theorems_count": 6,
+        "lean_theorems_count": 20,
         "rust_checks": [
           "code/cognitive_warfare/tests/shared_report_ranking.rs"
         ],

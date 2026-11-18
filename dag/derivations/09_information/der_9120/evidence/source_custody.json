@@ -209,7 +209,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_cancellation.rs",
-      "sha256_lf": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+      "sha256_lf": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
       "remote_commit": "9c521805c5568528b4e5261912d22271c517d6e2",
       "pr": "https://github.com/dbccpage/omega_codex/pull/151"
     },
@@ -263,7 +263,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
-      "sha256_lf": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872",
+      "sha256_lf": "946177a45005f389d6528dad7ed71f8c9e6019ca2e84c453b7745a98db68444d",
       "remote_commit": "9c521805c5568528b4e5261912d22271c517d6e2",
       "pr": "https://github.com/dbccpage/omega_codex/pull/151"
     },

@@ -101,6 +101,26 @@ fn standard_lp_refusals() {
     assert_eq!(r.code, RefusalCode::InvalidInput);
 }
 
+
+#[test]
+fn standard_lp_cleanup_pivots_obey_budget() {
+    // A has two dependent zero-RHS rows with cancelling column sums.
+    // Phase 1 is already optimal with both artificial variables basic.
+    // Cleanup still needs one genuine pivot to replace the first artificial.
+    let costs = v(&[0]);
+    let a = vec![v(&[1]), v(&[-1])];
+    let b = v(&[0, 0]);
+    assert_eq!(
+        solve_standard_lp(&costs, &a, &b, 0).unwrap_err().code,
+        RefusalCode::BudgetExhausted
+    );
+    let sol = solve_standard_lp(&costs, &a, &b, 1).unwrap();
+    assert_eq!(sol.pivots, 1, "the artificial-basis cleanup pivot must be charged");
+    assert_eq!(sol.primal, v(&[0]));
+    assert_eq!(sol.value, rint(0));
+    assert!(verify_standard_lp(&costs, &a, &b, &sol));
+}
+
 #[test]
 fn quotient_of_coboundary_is_zero_and_verifies() {
     let cert = exact_quotient_l1(&triangle(), &v(&[2, 3, 5]), None).unwrap();
@@ -285,4 +305,93 @@ fn pipeline_cochain_to_obstruction() {
     assert_eq!(edge_sign_gauge_transport(&t, &h, &[1, -1, 1]).unwrap(), v(&[2, -1, 3]));
     let e = |x: &i64, y: &i64| rint(x - y);
     assert_eq!(antisymmetrized_excess(e, &3, &1), rint(4));
+}
+
+// Regression cases from the external review of 2026-11-17 (pinned at fd79b734).
+
+#[test]
+fn standard_lp_review_artificial_left_in_basis() {
+    // min -x0 s.t. -x0 = 0, x0 + x1 = 1: the only feasible point is (0, 1), value 0.
+    let costs = v(&[-1, 0]);
+    let a = vec![v(&[-1, 0]), v(&[1, 1])];
+    let b = v(&[0, 1]);
+    let sol = solve_standard_lp(&costs, &a, &b, DEFAULT_MAX_PIVOTS).unwrap();
+    assert_eq!(sol.primal, v(&[0, 1]));
+    assert_eq!(sol.value, rint(0));
+    assert!(verify_standard_lp(&costs, &a, &b, &sol));
+}
+
+#[test]
+fn standard_lp_review_single_degenerate_row() {
+    // min -x0 s.t. -x0 = 0: x0 = 0 is the unique feasible point, not unbounded.
+    let costs = v(&[-1]);
+    let a = vec![v(&[-1])];
+    let b = v(&[0]);
+    let sol = solve_standard_lp(&costs, &a, &b, DEFAULT_MAX_PIVOTS).unwrap();
+    assert_eq!(sol.primal, v(&[0]));
+    assert_eq!(sol.value, rint(0));
+}
+
+#[test]
+fn standard_lp_review_empty_dimensions() {
+    // No variables, one row 0 = 1: infeasible.
+    let r = solve_standard_lp(&[], &[vec![]], &v(&[1]), DEFAULT_MAX_PIVOTS).unwrap_err();
+    assert_eq!(r.code, RefusalCode::NoRule);
+    // No variables, one row 0 = 0: feasible, empty solution.
+    let sol = solve_standard_lp(&[], &[vec![]], &v(&[0]), DEFAULT_MAX_PIVOTS).unwrap();
+    assert!(sol.primal.is_empty());
+    // No rows, min -x0: unbounded.
+    let r = solve_standard_lp(&v(&[-1]), &[], &[], DEFAULT_MAX_PIVOTS).unwrap_err();
+    assert_eq!(r.code, RefusalCode::Unbounded);
+    // No rows, min x0: optimum x0 = 0, with a primal of full length.
+    let sol = solve_standard_lp(&v(&[1]), &[], &[], DEFAULT_MAX_PIVOTS).unwrap();
+    assert_eq!(sol.primal, v(&[0]));
+    assert_eq!(sol.value, rint(0));
+    // No variables, no matrix rows, but one rhs entry: invalid dimensions.
+    let r = solve_standard_lp(&[], &[], &v(&[0]), DEFAULT_MAX_PIVOTS).unwrap_err();
+    assert_eq!(r.code, RefusalCode::InvalidInput);
+}
+
+/// Exhaustive sweep: every quotient certificate on small complexes, cochains in
+/// {-2..2}^E (triangle, square) and {-1..1}^E (tetrahedron), unit and mixed weights,
+/// must verify, and its primal LP point must be feasible. Prints the sum of values so
+/// a run before and after a solver change can be compared.
+#[test]
+fn quotient_certificates_verify_on_small_sweep() {
+    let mut failures = Vec::new();
+    let mut total = rint(0);
+    let mut count = 0usize;
+    for (name, cx, lo, hi) in [("triangle", triangle(), -2i64, 2i64), ("square", square(), -2, 2), ("tetrahedron", tetrahedron(), -1, 1)] {
+        let n_e = cx.edges.len();
+        let span = (hi - lo + 1) as usize;
+        let mut idx = vec![0usize; n_e];
+        loop {
+            let h: Vec<Rat> = idx.iter().map(|&k| rint(lo + k as i64)).collect();
+            let mixed: Vec<Rat> = (0..n_e).map(|e| rint(1 + (e as i64 % 2))).collect();
+            for w in [None, Some(&mixed[..])] {
+                match exact_quotient_l1(&cx, &h, w) {
+                    Ok(cert) => {
+                        total = &total + &cert.value;
+                        count += 1;
+                        if verify_quotient_certificate(&cert).is_err() {
+                            failures.push(format!("{name} h={h:?} w={}", w.is_some()));
+                        }
+                    }
+                    Err(r) => failures.push(format!("{name} h={h:?} w={} refused {:?}", w.is_some(), r.code)),
+                }
+            }
+            let mut k = 0;
+            loop {
+                if k == n_e { break; }
+                idx[k] += 1;
+                if idx[k] < span { break; }
+                idx[k] = 0;
+                k += 1;
+            }
+            if k == n_e { break; }
+        }
+    }
+    println!("sweep: {count} certificates, value sum {total}, {} failures", failures.len());
+    for f in failures.iter().take(20) { println!("  {f}"); }
+    assert!(failures.is_empty(), "{} certificates failed", failures.len());
 }

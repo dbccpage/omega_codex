@@ -13,13 +13,30 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 52,
+  "theorems_checked": 76,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "gadd_def": [],
+    "gsub_def": [],
+    "gneg_def": [],
+    "gmul_def": [],
+    "gi_ext": [],
+    "gi_ext_iff": [],
+    "M2.ext_iff'": [],
+    "m2mul_def": [],
+    "m2add_def": [],
+    "m2sub_def": [],
     "gnorm_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_sq_eq_zero": [
+      "propext"
+    ],
+    "int_sq_sum_zero": [
       "propext",
       "Quot.sound"
     ],
@@ -28,6 +45,10 @@
       "Quot.sound"
     ],
     "gi_mul_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_sq_eq_sq": [
       "propext",
       "Quot.sound"
     ],
@@ -85,6 +106,9 @@
       "propext",
       "Quot.sound"
     ],
+    "gnorm_conj": [
+      "propext"
+    ],
     "condConj_involutive": [
       "propext"
     ],
@@ -95,7 +119,21 @@
     "condConj_real_probe": [
       "propext"
     ],
+    "gnorm_neg": [
+      "propext"
+    ],
     "orthogonal_norm_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_of_balanced_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "condConj_of_bal": [],
+    "condConj_of_not": [],
+    "condConj_zero": [],
+    "condConj_orth_forward": [
       "propext",
       "Quot.sound"
     ],
@@ -116,6 +154,7 @@
       "Quot.sound"
     ],
     "four_dilations": [],
+    "census_core": [],
     "dilation_census": [
       "propext"
     ],
@@ -148,6 +187,18 @@
     ],
     "cx_embedding": [
       "propext"
+    ],
+    "phi_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_int": [
+      "propext",
+      "Quot.sound"
     ],
     "gaussian_ring_endo": [
       "propext",

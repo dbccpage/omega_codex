@@ -6,12 +6,15 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 2,
+  "theorems_checked": 5,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "ite_eq_left": [],
+    "ite_eq_right": [],
+    "dite_eq_left": [],
     "append_checked_iff": [],
     "recall_checked_iff": [
       "propext"

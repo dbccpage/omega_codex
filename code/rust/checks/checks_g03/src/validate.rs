@@ -602,6 +602,14 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         if !ec_problems.is_empty() {
             return Err(ec_problems.join("; "));
         }
+        // claim_alignment is optional; when present it must be well formed
+        let ca_problems = crate::claim_alignment::problems(node);
+        if !ca_problems.is_empty() {
+            return Err(ca_problems.join("; "));
+        }
+        if let Some(note) = node.get("claim_alignment").and_then(|a| a.get("note")).and_then(J::as_str) {
+            check_claim_hygiene_text(note, &format!("node[{nid}].claim_alignment.note"))?;
+        }
 
         node_by_id.insert(nid.to_string(), node);
         node_order.push(nid.to_string());
