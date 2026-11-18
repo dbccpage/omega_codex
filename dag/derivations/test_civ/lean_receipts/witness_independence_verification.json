@@ -1,0 +1,118 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+  "source_sha256": "a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 36,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mem_upto": [],
+    "length_upto": [
+      "propext"
+    ],
+    "any_congr_mem": [],
+    "filter_congr_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "any_false": [
+      "propext"
+    ],
+    "filter_false": [
+      "propext"
+    ],
+    "any_upto_eq": [
+      "propext"
+    ],
+    "filter_upto_zero": [
+      "propext"
+    ],
+    "filter_upto_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_filter_upto_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "map_map_own": [
+      "propext"
+    ],
+    "allFin_val": [
+      "propext"
+    ],
+    "any_map_own": [
+      "propext"
+    ],
+    "length_filter_map_own": [
+      "propext"
+    ],
+    "count_allFin": [
+      "propext"
+    ],
+    "decide_fin_eq": [],
+    "relay_inherits": [
+      "propext"
+    ],
+    "unsourced_has_no_origin": [
+      "propext"
+    ],
+    "no_observer_no_origin": [
+      "propext"
+    ],
+    "no_observer_count_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ring_voices_without_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "authority_not_counted": [],
+    "authority_same_origins": [
+      "propext",
+      "Quot.sound"
+    ],
+    "star_source": [],
+    "star_repeater": [
+      "propext"
+    ],
+    "star_one_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fan_source": [],
+    "fan_outlet": [
+      "propext"
+    ],
+    "fan_repeater": [
+      "propext"
+    ],
+    "fan_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fan_k_witnesses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fan_outlet_k_witnesses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "six_sources_thousand_repeaters": [
+      "propext",
+      "Quot.sound"
+    ],
+    "star2_count": [],
+    "threeObservers_count": [],
+    "no_witness_count_from_voices": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_quadratic_mass_keeping_mutations.rs",
+  "nodes": [
+    "DER-11500"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_quadratic_mass_keeping_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "bb7480a0f078ac452abc5fbfe85b82f3f87b5182",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:30:55+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_quadratic_mass_keeping_mutations.rs": "7412ae306b7ab2c808fdddbfbf051fc22705e6bb9637f2d49b21b51dd8b3178f",
+    "dag/derivations/10_quantum_intake/phase_kernels/quadratic_mass_keeping/lean.json": "e4639840213b966ff21342ab88ca57373ae35329570c0ded44921935e335063d",
+    "lean4/PhaseKernels/QuadraticMassKeeping.lean": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

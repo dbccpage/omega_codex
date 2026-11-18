@@ -1160,7 +1160,7 @@
         "unique_acceptance_breaks"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4/Representation.lean",
+      "recovered_as": "research/recovered_sources/papers_lean_recovery/090_representation_abundance_is_not_physical_authority/lean4/Representation.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -1279,7 +1279,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
+      "source": "100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
       "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5",
       "imports": [],
       "declarations": [
@@ -1302,7 +1302,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "004_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean",
+      "source": "100_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean",
       "sha256": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
       "imports": [],
       "declarations": [
@@ -1332,7 +1332,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "004_role_non_impersonation_and_authority_preservation/lean4/Census.lean",
+      "source": "100_role_non_impersonation_and_authority_preservation/lean4/Census.lean",
       "sha256": "a9626b995bde7770e2239dfe21a5f8e8a62773593321a0297da3819cbe6ef529",
       "imports": [
         "RoleFailure",
@@ -1349,7 +1349,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "004_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean",
+      "source": "100_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean",
       "sha256": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0",
       "imports": [],
       "declarations": [
@@ -1373,7 +1373,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "004_role_non_impersonation_and_authority_preservation/lean4/lakefile.lean",
+      "source": "100_role_non_impersonation_and_authority_preservation/lean4/lakefile.lean",
       "sha256": "bfdd8609a6943ae5b81c0c5f35eff1c092fbef8af18384d35939ac1de13db382",
       "imports": [
         "Lake"
@@ -1386,7 +1386,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "004_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean",
+      "source": "100_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean",
       "sha256": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
       "imports": [
         "RoleFailure"
@@ -1414,7 +1414,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "004_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean",
+      "source": "100_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean",
       "sha256": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26",
       "imports": [],
       "declarations": [
@@ -1566,7 +1566,7 @@
         "lower_phi_preferred"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
+      "recovered_as": "research/recovered_sources/papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -1646,7 +1646,7 @@
         "mixed_stalls"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
+      "recovered_as": "research/recovered_sources/papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -1694,7 +1694,7 @@
         "empty_not_jointly_adequate"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
+      "recovered_as": "research/recovered_sources/papers_lean_recovery/140_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -1729,7 +1729,7 @@
         "observer_bounds_coordinate"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
+      "recovered_as": "research/recovered_sources/papers_lean_recovery/140_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -1807,7 +1807,7 @@
         "translation_splits_kernel"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
+      "recovered_as": "research/recovered_sources/papers_lean_recovery/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -1877,13 +1877,13 @@
         "cochain_bridge_obstruction_not_auth_s"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean",
+      "recovered_as": "research/recovered_sources/papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "028_finite_authority_and_non_terminal_computation/lean4/Census.lean",
+      "source": "170_finite_authority_and_non_terminal_computation/lean4/Census.lean",
       "sha256": "99220749ea671875e9832af562a39413c5ddeec9a97b427297fc5afead089c69",
       "imports": [
         "FiniteAuthority"
@@ -1896,7 +1896,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "028_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean",
+      "source": "170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean",
       "sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "imports": [],
       "declarations": [
@@ -1958,7 +1958,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "028_finite_authority_and_non_terminal_computation/lean4/lakefile.lean",
+      "source": "170_finite_authority_and_non_terminal_computation/lean4/lakefile.lean",
       "sha256": "5ac8aa50614c454c4ac9a453a0cd0645dc94e9ca4c48245396601b9a6184259c",
       "imports": [
         "Lake"
@@ -2020,7 +2020,7 @@
         "broken_roles_incomplete"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean",
+      "recovered_as": "research/recovered_sources/papers_lean_recovery/180_the_anomalon_boundary/lean4/FiniteBoundary.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -2039,7 +2039,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "030_authority_firewall_and_verification_limits/lean4/Calibration.lean",
+      "source": "190_authority_firewall_and_verification_limits/lean4/Calibration.lean",
       "sha256": "6895ebad9d3a83217b9a6e37efce0309a6fc9b5b3529c04d2bb6ea3f49e7fa71",
       "imports": [],
       "declarations": [
@@ -2073,7 +2073,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "030_authority_firewall_and_verification_limits/lean4/lakefile.lean",
+      "source": "190_authority_firewall_and_verification_limits/lean4/lakefile.lean",
       "sha256": "9b710b3907373a1666755e82e32e425e22b48a69bb4da2fc755fee7694e53f45",
       "imports": [
         "Lake"

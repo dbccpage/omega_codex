@@ -42,9 +42,9 @@ defaultTargets = [
   "InterpreterVerdict",
   # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "ReportGroundedImprovement",
-  # Finite-to-continuum atlas integration (atlas/finite_to_continuum); core only, no Mathlib.
+  # Finite-to-continuum atlas integration (atlas/archive/030_finite_to_continuum); core only, no Mathlib.
   "FiniteToContinuum",
-  # Computation wave (atlas/computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
+  # Computation wave (atlas/archive/090_computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
   "Computation",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "SideRecordMinimum",
@@ -56,6 +56,9 @@ defaultTargets = [
   "BookedPhase",
   "CheapPhases",
   "UnnamedStructureC2",
+  "Reasoning",
+  # Milestone 5 (DER-11500..11508): phase kernels, the Gauss-sum norm, site costs, the Cayley step and transfer sums; core only.
+  "PhaseKernels",
   # Milestone 8 (finite black holes); core only, no Mathlib.
   "BlackHoles"
 ]
@@ -198,7 +201,7 @@ roots = [
   "WitnessedDifference.ObserverDescent",
   "WitnessedDifference.ClockComparison",
   "WitnessedDifference.OriginalGenesisObserver",
-  "WitnessedDifference.PrimitiveAdmissionFloor",
+  "WitnessedDifference.PrimitiveTermsFloor",
   "WitnessedDifference.PrimitiveContextFloor",
   "WitnessedDifference.RootGaugeNormalization",
   "WitnessedDifference.SparseChainTransportBounds",
@@ -623,6 +626,9 @@ roots = [
   "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
   "WitnessedDifference.LggrRecovery.Batch01.HostRule",
   "WitnessedDifference.RationalLorentzBoost",
+  "WitnessedDifference.RationalBoostGroup",
+  "WitnessedDifference.ConeDilation",
+  "WitnessedDifference.ScalarWalkNoMixing",
   "WitnessedDifference.F2.IntervalDomain",
   "WitnessedDifference.F2.MinimumPolynomial",
   "WitnessedDifference.F2.FundamentalCalculus",
@@ -748,7 +754,7 @@ roots = [
   "FiniteToContinuum.EnclosureAlgebra"
 ]
 
-# Computation wave (atlas/computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
+# Computation wave (atlas/archive/090_computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
 [[lean_lib]]
 name = "Computation"
 srcDir = "lean4"
@@ -813,7 +819,7 @@ roots = [
 [[lean_lib]]
 name = "CognitiveWarfare"
 srcDir = "lean4"
-roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery", "CognitiveWarfare.ReportFibers", "CognitiveWarfare.SyntheticTrials"]
+roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.TestCiv.WitnessIndependence", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery", "CognitiveWarfare.ReportFibers", "CognitiveWarfare.SyntheticTrials"]
 
 # Cognitive warfare M19-M29 source modules, copied from cognitive_warfare@75e7487a and ported
 # from Lean 4.35 to 4.33 (shims only). Core only; axioms within propext and Quot.sound.
@@ -892,7 +898,28 @@ name = "SnfRetirement"
 srcDir = "lean4"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
 
+# Milestone 10.1 (DER-13000): engine claims checked by the DAG terms rules; core only.
+[[lean_lib]]
+name = "Reasoning"
+srcDir = "lean4"
+roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity"]
+
+# Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
+[[lean_lib]]
+name = "PhaseKernels"
+srcDir = "lean4"
+roots = [
+  "PhaseKernels.QuadraticMassKeeping",
+  "PhaseKernels.GaussNorm",
+  "PhaseKernels.QuadraticCycle",
+  "PhaseKernels.RootOrderForced",
+  "PhaseKernels.HbarTurnQuantum",
+  "PhaseKernels.PlaceCostP5",
+  "PhaseKernels.SiteCost",
+  "PhaseKernels.CayleyStep",
+  "PhaseKernels.TransferSums"
+]
 [[lean_lib]]
 name = "BlackHoles"
 srcDir = "lean4"
-roots = ["BlackHoles.ReportFibre"]
+roots = ["BlackHoles.ReportFibre", "BlackHoles.HappyMincut"]

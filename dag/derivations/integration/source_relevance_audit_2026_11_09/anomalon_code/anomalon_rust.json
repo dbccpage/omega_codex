@@ -41631,7 +41631,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -42038,7 +42038,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -42886,7 +42886,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -58255,7 +58255,7 @@
         {
           "category": "cochain_obstruction",
           "line": 249,
-          "excerpt": "(\"PO-000\", \"002_projection_obstruction/000_projection_obstruction\"),"
+          "excerpt": "(\"PO-000\", \"002_projection_obstruction/010_projection_obstruction\"),"
         },
         {
           "category": "genesis_difference",
@@ -67094,7 +67094,7 @@
         {
           "category": "cochain_obstruction",
           "line": 356,
-          "excerpt": "let rel_relocation = \"omega_engine_atlas/000_projection_obstruction/evidence/000_mechanization_run.json\";"
+          "excerpt": "let rel_relocation = \"omega_engine_atlas/010_projection_obstruction/evidence/000_mechanization_run.json\";"
         }
       ],
       "declarations": [
@@ -72554,7 +72554,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -72721,7 +72721,7 @@
           "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
         },
         {
-          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
           "line_ranges_inclusive": [
             {
               "start": 69,
@@ -74310,7 +74310,7 @@
         {
           "category": "cochain_obstruction",
           "line": 22,
-          "excerpt": "\"path\": \"omega_research/programs/004_projection_obstruction/000_projection_obstruction/000_projection_obstruction.md\","
+          "excerpt": "\"path\": \"omega_research/programs/004_projection_obstruction/010_projection_obstruction/000_projection_obstruction.md\","
         }
       ],
       "declarations": []

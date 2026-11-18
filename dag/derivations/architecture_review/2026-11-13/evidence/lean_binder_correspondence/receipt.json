@@ -80,7 +80,7 @@
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
         "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
         "blob": "09991f1ef4a840299c61b47ef35f8bc1e353d662",
-        "sha256": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e",
+        "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c",
         "line": 204,
         "line_end": 205,
         "theorem": "prefix_breach_persists",
@@ -91,7 +91,7 @@
       {
         "repo": "local_green_global_red_lggr",
         "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-        "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+        "path": "papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
         "blob": "0a01b57c6c9766bfe1620a6fd1b046b1987290d3",
         "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
         "line": 227,
@@ -104,7 +104,7 @@
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
         "path": "lean4/WitnessedDifference/AdjointProbing.lean",
         "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
-        "sha256": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f",
+        "sha256": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc",
         "line": 214,
         "line_end": 214,
         "theorem": "gram_symm",
@@ -113,7 +113,7 @@
       {
         "repo": "local_green_global_red_lggr",
         "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-        "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+        "path": "papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
         "blob": "0a01b57c6c9766bfe1620a6fd1b046b1987290d3",
         "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
         "line": 252,
@@ -126,7 +126,7 @@
         "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
         "path": "lean4/WitnessedDifference/AdjointProbing.lean",
         "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
-        "sha256": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f",
+        "sha256": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc",
         "line": 251,
         "line_end": 252,
         "theorem": "dot_applyGram_self",
@@ -161,7 +161,7 @@
       {
         "repo": "local_green_global_red_lggr",
         "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-        "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+        "path": "papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
         "blob": "0a01b57c6c9766bfe1620a6fd1b046b1987290d3",
         "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
         "line": 9,
@@ -198,7 +198,7 @@
         "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
         "filename": "WitnessedDifference/PrefixEndpointAdmissibility.lean",
         "blob": "09991f1ef4a840299c61b47ef35f8bc1e353d662",
-        "sha256": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e"
+        "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
       },
       {
         "repo": "omega_codex",
@@ -206,7 +206,7 @@
         "path": "lean4/WitnessedDifference/AdjointProbing.lean",
         "filename": "WitnessedDifference/AdjointProbing.lean",
         "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
-        "sha256": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f"
+        "sha256": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc"
       },
       {
         "repo": "omega_codex",
@@ -235,7 +235,7 @@
       {
         "repo": "local_green_global_red_lggr",
         "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-        "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+        "path": "papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
         "filename": "PinnedLggrVI.lean",
         "blob": "0a01b57c6c9766bfe1620a6fd1b046b1987290d3",
         "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494"

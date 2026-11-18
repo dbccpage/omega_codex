@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs",
+  "nodes": [
+    "DER-13001"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_observation_identity_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "0ad3b21d1ca093c670dc9862fd075632723775e7",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:57:47+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs": "9ca5bf05fed9b8d681ae4f285f05a615af5e0fdb45ab44c3318a4e82d8328a67",
+    "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json": "f9277bc2ea4181d212f1a4312e590408adceb597ea2c011bd6b61eeaffcb280c",
+    "lean4/Reasoning/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

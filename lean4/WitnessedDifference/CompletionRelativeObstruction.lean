@@ -3,7 +3,7 @@
 
 Source: LGGR (github.com/dbccpage/local_green_global_red_lggr) at revision
 `0b026fac77076df047bcc77f2dfd6533d9e91f11`, file
-`papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean`
+`papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean`
 (`x`, `finite_stage_identity`, `thread_compatibility`, `no_integral_global_solution`,
 `FinDesc`, `finite_stage_collision_iff`, `finite_notFinDesc_iff_collisions`) and the claim
 ledger of the same folder (claim P1). This module is a Lean 4.33 core-only

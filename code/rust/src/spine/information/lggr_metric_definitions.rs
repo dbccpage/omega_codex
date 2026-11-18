@@ -35,7 +35,7 @@ fn arithmetic<T>(r: Result<T, &'static str>) -> Result<T, Refusal> {
     r.map_err(|_| Refusal::Arithmetic)
 }
 fn valid(q: ExactRat) -> Result<(), Refusal> {
-    if q.den <= 0 || ExactRat::new(q.num, q.den).ok() != Some(q) {
+    if q.den() <= 0 || ExactRat::new(q.num(), q.den()).ok() != Some(q) {
         Err(Refusal::InvalidRational)
     } else {
         Ok(())
@@ -111,10 +111,7 @@ pub struct KernelError {
     pub normalized: Option<ExactRat>,
     pub denominator: ExactRat,
 }
-pub const DEFAULT_EPSILON: ExactRat = ExactRat {
-    num: 1,
-    den: 1_000_000_000_000,
-};
+pub const DEFAULT_EPSILON: ExactRat = ExactRat::new_reduced(1, 1_000_000_000_000);
 /// Source scalar formula, with an explicit undefined value at direct+epsilon=0.
 /// This algebraic entry point permits signed scalars; use checked_kernel for the paper domain.
 pub fn kernel_error(
@@ -127,7 +124,7 @@ pub fn kernel_error(
     }
     let absolute = arithmetic(arithmetic(direct.checked_sub(composed))?.checked_abs())?;
     let denominator = arithmetic(direct.checked_add(epsilon))?;
-    let normalized = if denominator.num == 0 {
+    let normalized = if denominator.num() == 0 {
         None
     } else {
         Some(arithmetic(absolute.checked_div(denominator))?)
@@ -148,7 +145,7 @@ pub fn checked_kernel(
     }
     for q in [direct.mass, composed.mass, epsilon] {
         valid(q)?;
-        if q.num < 0 {
+        if q.num() < 0 {
             return Err(Refusal::NegativeKernelInput);
         }
     }
@@ -199,7 +196,7 @@ fn traces(n: u32, mut code: u32) -> Vec<Triple> {
         .collect()
 }
 fn qtext(q: ExactRat) -> String {
-    format!("{}/{}", q.num, q.den)
+    format!("{}/{}", q.num(), q.den())
 }
 fn otext(q: Option<ExactRat>) -> String {
     q.map(qtext).unwrap_or_else(|| "NONE".into())
@@ -359,9 +356,9 @@ mod tests {
                             );
                             if ma != mb {
                                 assert_eq!(got, Err(Refusal::ModeMismatch))
-                            } else if a.num < 0 || b.num < 0 || e.num < 0 {
+                            } else if a.num() < 0 || b.num() < 0 || e.num() < 0 {
                                 assert_eq!(got, Err(Refusal::NegativeKernelInput))
-                            } else if a.num == 0 && e.num == 0 {
+                            } else if a.num() == 0 && e.num() == 0 {
                                 assert_eq!(got, Err(Refusal::ZeroNormalizationDenominator))
                             } else {
                                 assert!(got.is_ok(), "{i}");
@@ -375,9 +372,7 @@ mod tests {
     #[test]
     fn e1_malformed_rationals_and_overflow_refused() {
         for bad in [
-            ExactRat { num: 1, den: 0 },
-            ExactRat { num: 1, den: -1 },
-            ExactRat { num: 2, den: 2 },
+            // Unreduced, zero- or negative-denominator values can no longer be built here: ExactRat fields are private since 2026-11-17.
             ExactRat::from_int(i128::MIN),
         ] {
             for pos in 0..3 {

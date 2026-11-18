@@ -459,10 +459,10 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/finite_to_continuum"
+    "ref": "atlas/archive/030_finite_to_continuum"
    },
    "verdict": "REFERENCE",
-   "reason": "Illustrates finite-table vs chosen-shadow distinction already policed in finite_to_continuum; cite."
+   "reason": "Illustrates finite-table vs chosen-shadow distinction already policed in 030_finite_to_continuum; cite."
   },
   {
    "id": "CW-03/supplied-review-audit",

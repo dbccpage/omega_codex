@@ -9,7 +9,7 @@ Sources.
   (read for what is claimed; Mathlib, `Real` and `Classical` in the legacy).
 * LGGR (github.com/dbccpage/local_green_global_red_lggr) at revision
   `0b026fac77076df047bcc77f2dfd6533d9e91f11`, paper
-  `papers/lggr_vii_projection_residuals_and_witness_composition`: `lean4/LggrVII.lean`
+  `papers/070_lggr_vii_projection_residuals_and_witness_composition`: `lean4/LggrVII.lean`
   (`ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal`, which hard-codes the values) and
   `code/lggr_vii_core.py` (`build_pstar_behavior`).
 Omega already carries the exact Python replay `scripts/check_cf_negative_mass.py` with

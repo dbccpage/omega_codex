@@ -99,7 +99,7 @@
    "status": "python_checked",
    "source": "pfp/workflows/wf0004/workflow.py:evaluate_global; tests/test_wf0004.py:test_local_green_global_red_is_detected_even_with_unanimity",
    "admissions": ["locals never evaluate semantics", "LggrGluingAdapter lives in ops/adversary (out of unit)"],
-   "omega_counterpart": {"kind": "atlas_path", "ref": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing (calculus slice proposed as LGGR-01 'Evaluator gluing defect calculus')"},
+   "omega_counterpart": {"kind": "atlas_path", "ref": "atlas/finite_obstruction_calculus/local_green_global_red/020_lggr_ii_organizational_gluing (calculus slice proposed as LGGR-01 'Evaluator gluing defect calculus')"},
    "verdict": "REFERENCE",
    "reason": "This is an application of Delta_E, not a new result. The -1 comes from the evaluator split, not from a gluing obstruction."
   },

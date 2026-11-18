@@ -5,8 +5,8 @@
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 7,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 14,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -22,6 +22,34 @@
       "Quot.sound"
     ],
     "chsh_from_report": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "section_reports": [
+      "propext",
+      "Quot.sound"
+    ],
+    "section_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optimal_negative_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isotropic_section_exact": [
       "propext",
       "Quot.sound"
     ],

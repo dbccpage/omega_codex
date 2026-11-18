@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_representative_calibration_verification.json": "93842bf85209b29fa68bec17ea371c00f13c844a01e28a75e5ccdf58fc4b6f5a",
-    "lean4/WitnessedDifference/RepresentativeCalibration.lean": "642d64d41ab2e25eb270d575cafa93d1ef10ae8f2699714761d0ed6f77eb9b17",
+    "lean4/WitnessedDifference/RepresentativeCalibration.lean": "5c9a6e8dfaf28ce7c039e34ecca993f054da47245f95e6cc97e964f7d814204d",
     "tests/test_representative_calibration_mutations.py": "6b522f4832ca32896565cadc527ee74dbba983fac81a777072efbe8dcfcb6485"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -5,12 +5,12 @@ import WitnessedDifference.Obstruction
 
 Source: LGGR (local_green_global_red_lggr) at revision
 `0b026fac77076df047bcc77f2dfd6533d9e91f11`, paths
-`papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean`
+`papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean`
 (declarations `term`, `slack`, `linfOk`, `mass`, `sumSq`, `dotp`, `term_nonneg`,
 `slack_nonneg`, `forced_sign`, `dual_mass_at_least_one`, `cauchy_gap_nonneg`, `cross_nonneg`,
 `expand_gap`, `cross_id`, `weights_sum_to_one`, `weight_sign_cross`, `weight_scale_cross`,
 `mass_neg`, `mass_scale`) and
-`papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean`
+`papers/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean`
 (declarations `subL`, `addL`, `sumSq_sub`, `sumSq_add`, `trace_gap_identity`,
 `mass_scale_int`). Both files were read in full. This module is a Lean 4.33 core-only
 reconstruction, not a copy: the main legacy proofs (`term_nonneg`, `slack_nonneg`,

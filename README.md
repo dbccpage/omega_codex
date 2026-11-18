@@ -34,7 +34,7 @@ The earlier [discussion of questions and judgment](dag/derivations/01_pregenesis
 
 ## Normal-form contracts
 
-The simplex normal-form contracts and diagrams live in [`normal_forms/`](normal_forms/README.md). The tree comes from `simplex-normal-forms` commit `17a9adfd`. Contract file bytes match that commit. The Rust port that reads them is [`code/rust/checks/normal_forms`](code/rust/checks/normal_forms); the source Python is kept as an archive copy in [`atlas/archive/simplex_normal_forms_python/`](atlas/archive/simplex_normal_forms_python). AuthorityEffect is None.
+The simplex normal-form contracts and diagrams live in [`normal_forms/`](normal_forms/README.md). The tree comes from `simplex-normal-forms` commit `17a9adfd`. Contract file bytes match that commit. The Rust port that reads them is [`code/rust/checks/normal_forms`](code/rust/checks/normal_forms); the source Python is kept as an archive copy in [`atlas/archive/110_simplex_normal_forms_python/`](atlas/archive/110_simplex_normal_forms_python). AuthorityEffect is None.
 
 ## Existing evidence
 

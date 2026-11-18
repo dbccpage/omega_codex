@@ -3,77 +3,77 @@
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "files": [
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
       "bytes": 48315,
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/generate_figures.py",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/generate_figures.py",
       "bytes": 10588,
       "sha256": "4f2592e670e885397d80a8917e8563d549f845b47138ac974153a3e59bd2ed2b"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/epk_nb.py",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/epk_nb.py",
       "bytes": 1488,
       "sha256": "ece39d6bb190b7059816708f43dc149899ed01a566a9a4eae4ec61ef8955853c"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "bytes": 5307,
       "sha256": "499af69cc96c68d24c22568598a9bdf5944573dce0edcceda2e2eee5b50d27c8"
     },
     {
-      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
       "bytes": 19922,
       "sha256": "c2339432c14d82cea49ad161325143c6917319a8df6246fa6eb0f64ad87ff78f"
     },
     {
-      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+      "path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
       "bytes": 19461,
       "sha256": "f0c00888b6c4ba841bcc08b001b33363a1e379e287d605345ae10322eca7333f"
     },
     {
-      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
       "bytes": 21078,
       "sha256": "8abbca22c45159c213d0554cbe5885a1e0e6e019c27f808a294aee6fd8fdabd3"
     },
     {
-      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
       "bytes": 20212,
       "sha256": "456495a7b97f491646767a65c814a79c909a982e50125ccf2840906a93119023"
     },
     {
-      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
       "bytes": 18785,
       "sha256": "5c778627850c29fce7e7052c19b59eb696c85d45d7f887088829ac38d476a3ed"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "bytes": 5906,
       "sha256": "d7104af6c55bae4eaee3158a308d90392dfda35ca2045e9345daf9834ecd5a02"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "bytes": 12578,
       "sha256": "7ab01a155b15552c6ee2d955452efe39c8db671de43ac9d5345e608054cc3bf8"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
       "bytes": 55477,
       "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
       "bytes": 647458,
       "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
       "bytes": 55477,
       "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838"
     },
     {
-      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
+      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
       "bytes": 647458,
       "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a"
     },

@@ -1824,7 +1824,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
-      "sha256": "77f3adf8ceb5002f3380a2672c8f93d0c8d233ba10996b0d905a30b4a2ee9b14"
+      "sha256": "7c3491390107210eb644ecb2429c257bc89e3cd675cb3b6f8596dce802886680"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
@@ -1868,7 +1868,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-      "sha256": "554467df211a6a1128a8bc53b48ecdfd8a4c629ac80b24e21b6606a01c2a6ce0"
+      "sha256": "5c80f24b52f514ba86ec60ccfd63f3c3c58202d8d06c552e1e102b855f5a97f9"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs",
@@ -3312,35 +3312,35 @@
     },
     {
       "path": "lean4/Computation/AuthorizationBoundary.lean",
-      "sha256": "45dc8ba72558dcf09be396d390ab15e83d4e9d7cb287bd9b85e20a0291973516"
+      "sha256": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767"
     },
     {
       "path": "lean4/Computation/AuthorizationMachines.lean",
-      "sha256": "6e8312fbc804530b2c0b65f00e9e3196c8c12a226099b77316d466f6e36a5b13"
+      "sha256": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be"
     },
     {
       "path": "lean4/Computation/BinaryCoding.lean",
-      "sha256": "ab1bf8e6870f33f3b2bddbbac47bcbc85fa98f71bf7631c947c6444a02bac34e"
+      "sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702"
     },
     {
       "path": "lean4/Computation/BooleFromDifference.lean",
-      "sha256": "7f025ff97fa7ef4e2fdb6eb5c2ce372c67d180f1224eb52637bcdc22fc255958"
+      "sha256": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7"
     },
     {
       "path": "lean4/Computation/CircuitCounting.lean",
-      "sha256": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d"
+      "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea"
     },
     {
       "path": "lean4/Computation/DiagonalHalting.lean",
-      "sha256": "934605299c5ee6849b49cb634dec9aea78e1b6b5305ac7cabaf440be003429ac"
+      "sha256": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab"
     },
     {
       "path": "lean4/Computation/FaultToleranceRecurrences.lean",
-      "sha256": "02cc52549f44ca1519e00bb7d7896dc8b3c15d019d5f5273f24355b1b53b59a5"
+      "sha256": "7169be4b9210cd62892f23df2ca8d1f62a71a3178e4fb00afc1d0aacd04e71b2"
     },
     {
       "path": "lean4/Computation/PolyTimeClasses.lean",
-      "sha256": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b"
+      "sha256": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd"
     },
     {
       "path": "lean4/Computation/ReachCertificate.lean",
@@ -3356,7 +3356,7 @@
     },
     {
       "path": "lean4/Computation/SignedSumCount.lean",
-      "sha256": "29e89b7a822d61dbde696d461aa58b8cfc8fc79ddbe2c4faf9d244b5ce4cae43"
+      "sha256": "46375fa26924783ac462d82e6df647130bf484239116d4d24ab5d4a0a7bb6c75"
     },
     {
       "path": "lean4/Computation/SortingNetworkObstructions.lean",
@@ -3368,15 +3368,15 @@
     },
     {
       "path": "lean4/Computation/TagColouring.lean",
-      "sha256": "d41727879806d6e7cffbf23cde7b0998cfac470ea21ccff0fa3a8339b11d1189"
+      "sha256": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1"
     },
     {
       "path": "lean4/Computation/TuringRewriting.lean",
-      "sha256": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93"
+      "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
     },
     {
       "path": "lean4/Computation/WordRewriting.lean",
-      "sha256": "61bbca2a7efbda1d82d9c136c21bef2950da7f6e6bdf894d296703835c9b3cd6"
+      "sha256": "e880fbb9757dd672f5bbf0113a01b5cd8664c6918250f2688afd9fd8858f131b"
     },
     {
       "path": "lean4/EditableChordSquareCensus.lean",
@@ -3384,27 +3384,27 @@
     },
     {
       "path": "lean4/FiniteToContinuum/CharacterOrthogonality.lean",
-      "sha256": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc"
+      "sha256": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c"
     },
     {
       "path": "lean4/FiniteToContinuum/CochainSymmetry.lean",
-      "sha256": "4a21ad2c30a1eae953d55f53aea552bf585b6faec9e5bc35c674659c787f7ac7"
+      "sha256": "f093dee13f4a0393024d5d47a05e83a172043b396370137f302ed9116b1f85bf"
     },
     {
       "path": "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean",
-      "sha256": "8f397ba1a52db871c043321a640011e7c587a83dbed3f5912c8bf17be4825e81"
+      "sha256": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699"
     },
     {
       "path": "lean4/FiniteToContinuum/DyadicDualThreads.lean",
-      "sha256": "50950716f6f3c799ea62d3e1d37ad7ab8cb3a24e8759f2f778cde219c63e179b"
+      "sha256": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6"
     },
     {
       "path": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
-      "sha256": "3c6d27166291ff8bb444e2d5af3f069dac440843ee188e03531ccd2a08836df0"
+      "sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88"
     },
     {
       "path": "lean4/FiniteToContinuum/FiniteCyclicDuality.lean",
-      "sha256": "a8d3d416a99a75d5eda2f15e3970f84e095380dcb4305db9e3fa0f96f972d696"
+      "sha256": "afd55be5b7fa846cd15327326f8c985352fb953b5de922ed4b6132ee400bca5f"
     },
     {
       "path": "lean4/HiddenChordSquareCensus.lean",
@@ -3684,7 +3684,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/AdjointProbing.lean",
-      "sha256": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f"
+      "sha256": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc"
     },
     {
       "path": "lean4/WitnessedDifference/AdmissionCount.lean",
@@ -3768,7 +3768,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean",
-      "sha256": "8726926702cf17aa00835ea9f8a7de24316e9005f1547b3866a1b7f61ed182af"
+      "sha256": "5732e958b856c492c4c1f001ba6e51b05a2732a24f078a108f3400650261d753"
     },
     {
       "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
@@ -3796,7 +3796,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/CompletionRelativeObstruction.lean",
-      "sha256": "534a6cfc8128ae6a23be0bc67d1001529f78435d64a72277470ab764ded2f552"
+      "sha256": "d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d"
     },
     {
       "path": "lean4/WitnessedDifference/ComplexGrowth.lean",
@@ -3952,7 +3952,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-      "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+      "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
     },
     {
       "path": "lean4/WitnessedDifference/ExactProgressQuotient.lean",
@@ -4060,7 +4060,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/ForcedSignSlackness.lean",
-      "sha256": "480c091498591b0f72b24a11ff404906423e86548d52a927178e8dc55b3236d2"
+      "sha256": "e40a5c376ca3e2d764dfdb140408817418caf6abcefb8a1501ab670c4d27ee39"
     },
     {
       "path": "lean4/WitnessedDifference/ForwardDifferenceCertificates.lean",
@@ -4328,7 +4328,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/MinkowskiRepair.lean",
-      "sha256": "9442536bdb781e5fc0c3daf646be380e6405d2ef743775115d93c101a70504d0"
+      "sha256": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277"
     },
     {
       "path": "lean4/WitnessedDifference/MorphismClasses.lean",
@@ -4360,7 +4360,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/ObserverCoverage.lean",
-      "sha256": "c64e485b716c3823ee4cbee3949176b81d3c67aabac6b90ccaccf1c75082b47d"
+      "sha256": "4f15ad6f501b68b65cb850adbad58815d3e631a250979922715fdee684dc7685"
     },
     {
       "path": "lean4/WitnessedDifference/ObserverDescent.lean",
@@ -4380,7 +4380,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/ObserverVisibility.lean",
-      "sha256": "aeb28b70fe641952561a2a014e64d37e6c404dcb432ada314e1737a19da6472d"
+      "sha256": "c38a7ecec054bbfd3f151007077c1bb0b878fa65fb239bec61cf8acc5d55cd94"
     },
     {
       "path": "lean4/WitnessedDifference/Obstruction.lean",
@@ -4456,7 +4456,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
-      "sha256": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e"
+      "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
     },
     {
       "path": "lean4/WitnessedDifference/PrefixThreads.lean",
@@ -4592,7 +4592,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/RepresentativeCalibration.lean",
-      "sha256": "642d64d41ab2e25eb270d575cafa93d1ef10ae8f2699714761d0ed6f77eb9b17"
+      "sha256": "5c9a6e8dfaf28ce7c039e34ecca993f054da47245f95e6cc97e964f7d814204d"
     },
     {
       "path": "lean4/WitnessedDifference/RetentionChoices.lean",
@@ -4704,7 +4704,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/ToleranceHolonomyBound.lean",
-      "sha256": "822d40024d7cef5708c612342b1b30762f5d7e89d650df2f3f3002eaeda856c4"
+      "sha256": "759e366dcfbd73c701b34c9507c5088c67a67aebe52c428611c2c8e93d017735"
     },
     {
       "path": "lean4/WitnessedDifference/ToricCodeSmallSurfaces.lean",
@@ -4760,7 +4760,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/UniversalImageDescent.lean",
-      "sha256": "d89cfd97c463fef9b4598b8c647618adfefb9da322ab1413c5e397ab7e495034"
+      "sha256": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
     },
     {
       "path": "lean4/WitnessedDifference/WalkTransportCovariance.lean",

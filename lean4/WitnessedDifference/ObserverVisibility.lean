@@ -17,7 +17,7 @@ edited): `atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_
 (`PO000.ObserverVisibility`: `allGreen_iff_kernel`, `ThreePatch.three_patch_witness`,
 `ThreePatch.rawNorm_scaled`, `ThreePatch.no_recovery_modulus`,
 `rawNorm_eq_zero_of_allGreen`) and
-`atlas/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lean4/observer_visibility.lean`
+`atlas/finite_obstruction_calculus/local_green_global_red/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean`
 (`tally_le_rawNorm`, `allGreen_iff_kernel`, `master_soundness_iff`).
 
 Layer: structural obstruction over a stated finite class. The class is: a supplied

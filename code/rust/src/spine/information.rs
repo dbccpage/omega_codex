@@ -28,6 +28,7 @@ pub mod accountability;
 pub mod detector_and_determination;
 pub mod window_capacity;
 pub mod report_fibre;
+pub mod happy_mincut;
 pub mod lggr_five_trace;
 
 pub mod lggr_kernel_composition;
@@ -84,3 +85,5 @@ pub mod sequential_retention;
 pub mod harmonic_residual_l1;
 pub mod repair_pieces;
 pub mod disjoint_additive_gauge;
+pub mod observation_identity;
+pub mod phase_kernels;

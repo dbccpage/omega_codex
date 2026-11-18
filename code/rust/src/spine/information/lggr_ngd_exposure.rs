@@ -253,7 +253,7 @@ mod tests {
                 match q {
                     None => assert_eq!((e.local, e.ngd), (0, 0)),
                     Some(q) => {
-                        assert!(q.num >= 0 && q.num <= q.den);
+                        assert!(q.num() >= 0 && q.num() <= q.den());
                         assert!(e.local > 0);
                     }
                 }

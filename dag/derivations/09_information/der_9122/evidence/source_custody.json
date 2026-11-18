@@ -6,140 +6,140 @@
   "omega_parent_pr_commit": "5dcc0314ce8c46d7d2c73382cb40ea80226dd051",
   "preserved_files": [
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
       "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
       "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
       "bytes": 3314
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
       "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
       "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
       "bytes": 24773
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
       "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
       "bytes": 3951
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
       "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
       "bytes": 5729
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
       "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
       "bytes": 1872
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
       "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
       "bytes": 2746
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
       "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
       "bytes": 2488
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
       "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
       "bytes": 3891
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
       "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
       "bytes": 2333
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
       "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
       "bytes": 2782
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
       "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
       "bytes": 5141
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
       "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
       "bytes": 4176
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
       "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
       "bytes": 38627
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
       "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811",
       "bytes": 2596
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
       "bytes": 5059
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
       "sha256": "8f8a34fbbdc404a8e51d247aeba8ac6466bb8ca1840ad36ca928482594790bc3",
       "bytes": 5632
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
       "sha256": "4b740cfdeccd91913f9cda2789c930b15902c5f196276340562fa79840adeca9",
       "bytes": 3151
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
       "sha256": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e",
       "bytes": 29616
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
       "sha256": "a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4",
       "bytes": 7338
     }
   ],
   "earlier_omega_root": {
-    "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
     "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
     "unchanged": true
   },
@@ -147,7 +147,7 @@
     {
       "role": "Exact four definitions and three E18 supporting leaf proofs",
       "text_lf": "def isLRGRTriple (t : EvalTriple) : Bool :=\n  (!isLocalGreenTriple t) && (!t.eg)\n\ndef isGlobalFailureTriple (t : EvalTriple) : Bool :=\n  !t.eg\n\ndef globalFailureCount (samples : List EvalTriple) : Nat :=\n  classCount isGlobalFailureTriple samples\n\ndef lrgrCount (samples : List EvalTriple) : Nat :=\n  classCount isLRGRTriple samples\n\ntheorem sample_count_eq_global_pass_add_global_failure (samples : List EvalTriple) :\n    samples.length = globalPassCount samples + globalFailureCount samples := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons t ts ih =>\n      cases t with\n      | mk e1 e2 eg =>\n          cases eg <;>\n            simp [\n              globalPassCount,\n              globalFailureCount,\n              classCount,\n              isGlobalGreenTriple,\n              isGlobalFailureTriple,\n              ih\n            ] <;> omega\n\ntheorem global_failure_indicator_eq_ngd_add_lrgr (t : EvalTriple) :\n    (if isGlobalFailureTriple t then 1 else 0 : Nat) =\n      (if isNGDTriple t then 1 else 0) +\n      (if isLRGRTriple t then 1 else 0) := by\n  cases t with\n  | mk e1 e2 eg =>\n      cases e1 <;> cases e2 <;> cases eg <;>\n        decide\n\ntheorem global_failure_count_eq_ngd_add_lrgr (samples : List EvalTriple) :\n    globalFailureCount samples =\n      classCount isNGDTriple samples + lrgrCount samples := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons t ts ih =>\n      change\n        (if isGlobalFailureTriple t then 1 else 0) + globalFailureCount ts =\n          ((if isNGDTriple t then 1 else 0) + classCount isNGDTriple ts) +\n          ((if isLRGRTriple t then 1 else 0) + lrgrCount ts)\n      rw [global_failure_indicator_eq_ngd_add_lrgr, ih]\n      omega",
-      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
+      "source_destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
       "sha256_lf": "193b2c167e5aa28c586a5d8d9230a3b764dc88b5f9356e0de02a5965f8f0c7ab"
     },
     {
@@ -169,7 +169,7 @@
   "remote_source_matches": [
     {
       "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-      "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "sha256_lf": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
       "remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
     }
   ],
@@ -188,7 +188,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_cancellation.rs",
-      "sha256_lf": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c"
+      "sha256_lf": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b"
     },
     {
       "path": "code/rust/src/spine/information/lggr_count_gap.rs",
@@ -200,7 +200,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
-      "sha256_lf": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872"
+      "sha256_lf": "946177a45005f389d6528dad7ed71f8c9e6019ca2e84c453b7745a98db68444d"
     }
   ],
   "checked_inputs": [
@@ -254,7 +254,7 @@
   "archived_source_audit": {
     "source_slice_text_lf": "def isLRGRTriple (t : EvalTriple) : Bool :=\n  (!isLocalGreenTriple t) && (!t.eg)\n\ndef isGlobalFailureTriple (t : EvalTriple) : Bool :=\n  !t.eg\n\ndef globalFailureCount (samples : List EvalTriple) : Nat :=\n  classCount isGlobalFailureTriple samples\n\ndef lrgrCount (samples : List EvalTriple) : Nat :=\n  classCount isLRGRTriple samples\n\ntheorem sample_count_eq_global_pass_add_global_failure (samples : List EvalTriple) :\n    samples.length = globalPassCount samples + globalFailureCount samples := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons t ts ih =>\n      cases t with\n      | mk e1 e2 eg =>\n          cases eg <;>\n            simp [\n              globalPassCount,\n              globalFailureCount,\n              classCount,\n              isGlobalGreenTriple,\n              isGlobalFailureTriple,\n              ih\n            ] <;> omega\n\ntheorem global_failure_indicator_eq_ngd_add_lrgr (t : EvalTriple) :\n    (if isGlobalFailureTriple t then 1 else 0 : Nat) =\n      (if isNGDTriple t then 1 else 0) +\n      (if isLRGRTriple t then 1 else 0) := by\n  cases t with\n  | mk e1 e2 eg =>\n      cases e1 <;> cases e2 <;> cases eg <;>\n        decide\n\ntheorem global_failure_count_eq_ngd_add_lrgr (samples : List EvalTriple) :\n    globalFailureCount samples =\n      classCount isNGDTriple samples + lrgrCount samples := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons t ts ih =>\n      change\n        (if isGlobalFailureTriple t then 1 else 0) + globalFailureCount ts =\n          ((if isNGDTriple t then 1 else 0) + classCount isNGDTriple ts) +\n          ((if isLRGRTriple t then 1 else 0) + lrgrCount ts)\n      rw [global_failure_indicator_eq_ngd_add_lrgr, ih]\n      omega",
     "source_slice_sha256_lf": "193b2c167e5aa28c586a5d8d9230a3b764dc88b5f9356e0de02a5965f8f0c7ab",
-    "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
+    "source_destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
     "replay_source": "dag/derivations/09_information/der_9122/evidence/LegacyProofAudit.lean",
     "log": "dag/derivations/09_information/der_9122/evidence/legacy_proof_audit.txt",
     "theorems": 4,

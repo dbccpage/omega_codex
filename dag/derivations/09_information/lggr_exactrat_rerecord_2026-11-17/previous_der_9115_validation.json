@@ -1,0 +1,220 @@
+{
+  "schema": "omega_codex.lggr_e11_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "cb25eed03fde81265d8eb395f769de846f779279",
+  "status": "LOCAL_VALIDATED_PR_UNMERGED",
+  "scope": "Complete E11 local exposure decomposition and NGD bound for arbitrary finite occurrence lists. The source definitions, four matching leaf proof terms and full root delegation are retained unchanged after LF normalization. The one original count induction and entire leaf remain preserved and replayed historically; its unchanged active statement has an explicit constructive induction. The bound is also transported from the current Omega theorem through exact E1/E2 adapters, and exact LGG predicate/count maps are retained. Nine active declarations are checked: three axiom-free and six using only propext and Quot.sound. Rust directly counts local, locally-and-globally-green and NGD occurrences, checks the additive split and overflow, and retains an undefined conditional NGD rate when local-pass count is zero. Positive denominators use exact rational values, cross-checked with E1. Actual Lean source/Omega execution reuses the paired E6/E2 occurrence tables on all 37449 ordered lists through length five, including empty inputs, repeated occurrences and positive/zero exposure implications. Arithmetic admission alone does not identify actual traces. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
+  "results": {
+    "lean_census": {
+      "theorems": 9,
+      "axiom_free_theorems": 3,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 5,
+      "leaf_proof_terms_reused_verbatim": 4,
+      "source_definitions_retained": true,
+      "root_delegation_retained": true,
+      "active_proof_terms_replaced": 1,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 6,
+      "leaf_theorems": 5,
+      "root_included": true,
+      "axiom_free": 1,
+      "other_five_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "record": "dag/derivations/09_information/der_9115/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "tests_passed": 5,
+      "ordered_lists": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "corrupted_paired_tables_rejected": 15,
+      "actual_lean_execution": true,
+      "shared_fixtures_unchanged": true,
+      "record": "dag/derivations/09_information/der_9115/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 11,
+      "original_compiles": true,
+      "receipt": "docs/gated_execution_receipts/test_lggr_ngd_exposure.json",
+      "commit": "a62de92c7db1b987cc28384d72ad9c32767d36f9"
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 420
+    },
+    "dag_validation": {
+      "valid": true,
+      "nodes": 552,
+      "edges": 1750,
+      "modules": 345,
+      "theorems": 9699
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 552,
+      "check_mode_passed": true
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    },
+    "required_gates": [
+      {
+        "name": "rust_workspace_build",
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "exit_code": 0
+      },
+      {
+        "name": "fisher_compile",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s1",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s2",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "exit_code": 0
+      },
+      {
+        "name": "autop_s3",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "exit_code": 0
+      },
+      {
+        "name": "atpu_s4",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "exit_code": 0
+      }
+    ],
+    "s3_final": {
+      "tests_passed": 3,
+      "recording_disabled": true
+    },
+    "s4_final": {
+      "tests_passed": 16,
+      "recording_disabled": true,
+      "physical_measurements": 0
+    },
+    "generated_audits": {
+      "tripartite_exit_code": 0,
+      "classification": "PERFECTED",
+      "classification_scope": "Artifact/receipt classification only; no empirical or migration closure.",
+      "gap_catalog_exit_code": 0
+    },
+    "graph_and_catalog_regressions": {
+      "dag_tests": 22,
+      "scope_count_tests": 5,
+      "tripartite_tests": 6,
+      "gap_catalog_tests": 13,
+      "failures": 0
+    }
+  },
+  "lggr_deletion_eligible": false,
+  "remote_import_verified": false,
+  "pr_merged": false,
+  "review": {
+    "author": "Implementation author; no independent second review asserted.",
+    "record": "dag/derivations/09_information/der_9115/evidence/author_review.md"
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted Actions (repository uses local-gate)",
+    "Physical hardware"
+  ],
+  "local_gate_launcher": "Required commands run directly; the local-gate launcher is unavailable.",
+  "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+  "repaired_attempts": [],
+  "whitespace_check": "Raw execution logs retain their final blank lines as byte-preserved evidence.",
+  "executed_commands": [
+    {
+      "name": "lake",
+      "command": "lake build",
+      "exit_code": 0
+    },
+    {
+      "name": "numerical",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e11_ -- --include-ignored",
+      "exit_code": 0
+    },
+    {
+      "name": "mutations",
+      "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
+      "exit_code": 0
+    },
+    {
+      "name": "lean_receipt",
+      "command": "code/rust/target/debug/check_primitive_difference.exe --module WitnessedDifference.LggrINgdExposure --verify-receipt",
+      "exit_code": 0
+    },
+    {
+      "name": "dag",
+      "command": "code/rust/target/debug/validate_derivation_dag.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "tripartite",
+      "command": "code/rust/target/debug/generate_tripartite_correspondence_audit.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "gap_catalog",
+      "command": "code/rust/target/debug/generate_test_gap_catalog.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "atlas",
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+      "exit_code": 0
+    },
+    {
+      "name": "historical_proof_axiom_audit",
+      "command": "lake env lean dag/derivations/09_information/der_9115/evidence/LegacyProofAudit.lean",
+      "exit_code": 0
+    },
+    {
+      "name": "graph_catalog_tests",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g07 -p checks_g09 --test test_derivation_dag --test test_dag_scope_counts --test test_tripartite_correspondence_audit --test test_test_gap_catalog",
+      "exit_code": 0
+    }
+  ],
+  "execution_log_sha256": {
+    "e11-numeric.log": "260ccfc3fb87c89b32851693e7db67fa15ffa8f17b488492540babedabea9657",
+    "e11-mutations.log": "ab1a1191435861fde0c21d03548efb3804db660d1e3cd4f0b88a6746fe567f4d",
+    "e11-historical-final.log": "dc8e1507781aee2fc2aeb2711b025a873e2569579d06eec0823e599bc5e7e2ff",
+    "e11-lake-full.log": "b2e0d7d01f47197523947c47cabc922e628ee4432c6bf9c80e406da00defdf11",
+    "e11-receipt-verify.log": "18eacfc795bdfd4231d164ba961fea1ce21839feda2864adc97366525af12138",
+    "e11-gated-execution.log": "4a7a54a399471443ef81d12e9f26b4f6b0c7ae7b5ac68720278c464578679442",
+    "e11-dag-validator.log": "f9647e2d616587326d76c8ddddfa42daa654129504ee0de57e63c81d9c357c28",
+    "e11-audit.log": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+    "e11-gap-catalog.log": "2e12186a842c3011bdbe4ea0db2bce443640c6e95ef00aeca10b70ade8225517",
+    "e11-final-regressions.log": "14a3c4fb227bc37a18923a0c00800b314d59ddc4b4fd10db401a1b7deb482fce",
+    "e11-atlas-check.log": "af2c90de7052aeda30b05b5ee8bf3b84c25ae9d85689956c855f2f8d1994acc6",
+    "e11-gate-rust_workspace_build.log": "cb9dc19a9e2a7da3fd7debaf9ffa7ebb7202d8a2cf4a0e8853e6c378d54900bc",
+    "e11-gate-fisher_compile.log": "63b0df78212c54435e7f7f30362d7aa47ef1f7eea86c288cd17300808e385b2f",
+    "e11-gate-autop_s1.log": "bef23dcd08a31e33174b63ce9626a465696474390dacfd60c454044487629f0a",
+    "e11-gate-autop_s2.log": "35d5cb80c3c325e67c249d89f13df0916523eab713cf729872b335e1c93cafa3",
+    "e11-gate-autop_s3.log": "4514888291e7220c6107978c29b2ea5929268f6b0defc6e91203d5a0749c9b13",
+    "e11-gate-atpu_s4.log": "64e6ca13d0cdbdfb2e1fc129957fd794e23372dd1909667736c7f70e7737404f"
+  }
+}
