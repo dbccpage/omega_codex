@@ -5067,6 +5067,26 @@
       "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json"
     },
     {
+      "module": "WitnessedDifference.BoxReggeAction",
+      "namespace": "WitnessedDifference.BoxReggeAction.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/box_regge_action_lean.json"
+    },
+    {
+      "module": "WitnessedDifference.AreaSpectrumLadder",
+      "namespace": "WitnessedDifference.AreaSpectrumLadder.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json"
+    },
+    {
       "module": "BookedPhase.Kernel",
       "namespace": "BookedPhase.Kernel.",
       "allowed_axioms": [
@@ -5868,6 +5888,278 @@
       "receipt": "dag/derivations/cw_migration/report_fibers_verification.json"
     },
     {
+      "module": "CognitiveWarfare.SyntheticTrials",
+      "standalone": true,
+      "namespace": "SyntheticTrials.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/synthetic_trials_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.AdaptiveQueries",
+      "standalone": true,
+      "namespace": "AdaptiveQueries.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/adaptive_queries_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.BoundedLoss",
+      "standalone": true,
+      "namespace": "BoundedLoss.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/bounded_loss_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.CapBoundedElimination",
+      "standalone": true,
+      "namespace": "CapBoundedElimination.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Perm",
+        "Init.Data.List.Find"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/cap_bounded_elimination_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner",
+      "standalone": true,
+      "namespace": "CertifiedGuardedTransitionPlanner.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/certified_guarded_transition_planner_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.CheckedArchive",
+      "standalone": true,
+      "namespace": "CheckedArchive.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/checked_archive_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ContextGraphBoundary",
+      "standalone": true,
+      "namespace": "ContextGraphBoundary.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Count"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/context_graph_boundary_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.Divergence",
+      "standalone": true,
+      "namespace": "Divergence.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/divergence_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.FiberMinimax",
+      "standalone": true,
+      "namespace": "FiberMinimax.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/fiber_minimax_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.FinitePrefixBudget",
+      "standalone": true,
+      "namespace": "FinitePrefixBudget.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/finite_prefix_budget_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.FiniteSupportGluing",
+      "standalone": true,
+      "namespace": "FiniteSupportGluing.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Count"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/finite_support_gluing_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.InquiryBoundary",
+      "standalone": false,
+      "namespace": "InquiryBoundary.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "CognitiveWarfare.Source.InstitutionsCore"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/inquiry_boundary_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.InstitutionsCore",
+      "standalone": true,
+      "namespace": "InstitutionalReasoning.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/institutions_core_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.InterventionPlanning",
+      "standalone": true,
+      "namespace": "InterventionPlanning.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/intervention_planning_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.JointReportStopping",
+      "standalone": true,
+      "namespace": "JointReportStopping.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Perm"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/joint_report_stopping_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.LatencyEndpoints",
+      "standalone": true,
+      "namespace": "LatencyEndpoints.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Perm",
+        "Init.Data.List.OfFn"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/latency_endpoints_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.MinimumRSI",
+      "standalone": true,
+      "namespace": "MinimumRSI.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/minimum_rsi_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+      "standalone": true,
+      "namespace": "PairwiseGlobalObstruction.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/pairwise_global_obstruction_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ProofKnowledgeObligations",
+      "standalone": true,
+      "namespace": "ProofKnowledgeObligations.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/proof_knowledge_obligations_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReportFibers",
+      "standalone": true,
+      "namespace": "ReportFibers.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/report_fibers_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReportGroundedRanking",
+      "standalone": true,
+      "namespace": "ReportGroundedRanking.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Nat.Pairwise",
+        "Init.Data.List.Perm"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/report_grounded_ranking_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.SharedReportRanking",
+      "standalone": true,
+      "namespace": "SharedReportRanking.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Data.List.Perm"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/shared_report_ranking_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.WholeFiberAcceptance",
+      "standalone": true,
+      "namespace": "WholeFiberAcceptance.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/whole_fiber_acceptance_verification.json"
+    },
+    {
       "module": "WitnessedDifference.SequentialRetention",
       "namespace": "WitnessedDifference.SequentialRetention.",
       "allowed_axioms": [
@@ -5904,6 +6196,20 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json"
+    },
+    {
+      "module": "OmegaCodex.ReadoutDescent",
+      "namespace": "OmegaCodex.ReadoutDescent.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["OmegaCodex.Presentation"],
+      "receipt": "dag/derivations/06_wdp_presentation/maps_test/lean.json"
+    },
+    {
+      "module": "OmegaCodex.HistogramDescent",
+      "namespace": "OmegaCodex.HistogramDescent.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json"
     }
   ]
 }

@@ -46,7 +46,7 @@ compared with a 7-round bounded search on 27,889 ordered pairs of the 167 result
 and 5 rounds. That is a finite check, not a statement for all states.
 
 Until this is discharged, any use of the criterion enters as a hypothesis on the pair `(g, h)`
-(admission `carrying_criterion_sufficiency_admission`).
+(admission `carrying_criterion_sufficiency_terms`).
 
 ## §3. Partial Results Already Carried
 
@@ -81,9 +81,9 @@ is a separate statement that is also not carried).
 
 ## §5. Admission and Neighbours
 
-Admissions named by the DAG node: `carrying_criterion_sufficiency_admission`.
+Admissions named by the DAG node: `carrying_criterion_sufficiency_terms`.
 
-Admission defined by this node: `carrying_criterion_sufficiency_admission`.
+Admission defined by this node: `carrying_criterion_sufficiency_terms`.
 
 Edges:
 

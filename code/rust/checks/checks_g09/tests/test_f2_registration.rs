@@ -88,7 +88,7 @@ fn registration_custody_and_graph_binding() {
     assert_eq!(n["artifacts"]["receipt_json"], format!("{DIR}/lean.json"));
     assert_eq!(n["artifacts"]["lean_theorems"], json!(ns));
     for (from, kind) in [
-        ("OWE-01", "requires_admission"),
+        ("OWE-01", "supplies_terms"),
         ("DER-9126", "derives"),
         ("DER-9124", "derives"),
     ] {

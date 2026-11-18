@@ -46,7 +46,7 @@ NB-15). Because the counter-encoding refutation of DER-127 shows that a commutin
 injective encoding can be had cheaply, the content of a translation lies in which `tr` is used,
 so leaving it unselected is a real gap and not a formality.
 
-Admission while open (`translation_event_list_selection_admission`): the target event lists of
+Admission while open (`translation_event_list_selection_terms`): the target event lists of
 the translation are supplied by the author of the translation.
 
 ## §3. Partial Results Already Carried
@@ -76,9 +76,9 @@ A negative answer (no rule) needs its class of rules stated; otherwise it is not
 
 ## §5. Admission and Neighbours
 
-Admissions named by the DAG node: `translation_event_list_selection_admission`.
+Admissions named by the DAG node: `translation_event_list_selection_terms`.
 
-Admission defined by this node: `translation_event_list_selection_admission`.
+Admission defined by this node: `translation_event_list_selection_terms`.
 
 Edges:
 

@@ -55,7 +55,7 @@ impl Facts {
             "der" => derived_with("DER-"),
             "tfq" => derived_with("TFQ-"),
             "edges" => edges.len(),
-            "admission_edges" => edges.iter().filter(|e| e["kind"] == "requires_admission").count(),
+            "admission_edges" => edges.iter().filter(|e| e["kind"] == "supplies_terms").count(),
             "modules" => modules.len(),
             "theorems" => {
                 return modules.iter().map(|m| m["theorems_checked"].as_u64().expect("theorems_checked")).sum()
@@ -113,13 +113,13 @@ fn readme_summary() {
     f.expect(
         &f.readme,
         ": {} nodes ({} `DERIVED`, {} `OWED`, {} `IMAGINED`), {} edges \
-         ({} `requires_admission`), and a `lean_inventory` of {} modules with \
+         ({} `supplies_terms`), and a `lean_inventory` of {} modules with \
          {} theorems",
         &["nodes", "derived", "owed", "imagined", "edges", "admission_edges", "modules", "theorems"],
     );
     f.expect(
         &f.readme,
-        "all {} nodes and {} directed edges ({} `requires_admission` edges)",
+        "all {} nodes and {} directed edges ({} `supplies_terms` edges)",
         &["nodes", "edges", "admission_edges"],
     );
     f.expect(&f.readme, "across all {} Lean modules (`{}` total theorems)", &["modules", "theorems"]);
@@ -153,7 +153,7 @@ fn readme_conditional_bridges() {
         .unwrap()
         .iter()
         .filter(|e| {
-            e["kind"] == "requires_admission"
+            e["kind"] == "supplies_terms"
                 && f.conditional.iter().any(|c| e["to"] == c.as_str())
                 && e["from"].as_str().is_some_and(|from| open.contains(from))
         })

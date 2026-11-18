@@ -1,5 +1,19 @@
 # Atlas change log
 
+## Maps test, first run (Milestone 2)
+
+[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+
+Added the Lean module OmegaCodex.ReadoutDescent (16 theorems, propext only), the Rust checker code/rust/src/presentation/maps_test.rs and its runner, and two run receipts. Run 001 checked 5,146 claims on Z/n, n <= 24, with no disagreement; off the terms all 216 descents with d not dividing m had m = n, which led to the general theorem mod_descends_iff_general, checked in run 002 (5,673 claims, no disagreement). Nothing was deleted.
+
+[DER-12201](atlas_claim_ledger.md#der-12201) adds run 003 on phase histograms (Lean module OmegaCodex.HistogramDescent, 10 theorems): Flat descends to Z[x]/(Phi_p) and not to F_11, and the F_l report factors through the characteristic-zero one iff Phi_p(z) = 0 mod l, the converse found by the run. [OWE-10200](atlas_claim_ledger.md#owe-10200) is narrowed to the families still owed.
+
+## Cognitive warfare M16 to M35
+
+[DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
+
+Added the synthetic trial nodes, one node for each of M17 to M35, and one node for each further registered Lean module of the source tree. Milestones with no Lean receipt and no admitted Rust check stay owed. The five core-Rat Lean files and the Institution module stay owed. The three Python replays are ported to Rust in code/cognitive_warfare and checked by the crate test papers_009_011.rs and two replay bins; [OWE-8033](atlas_claim_ledger.md#owe-8033) records the port and stays open, because no DERIVED Lean node checks it. Test files under code/cognitive_warfare/tests count as Rust checks (owner decision, 2026-11-17), so twenty of the twenty-one source Lean nodes are LEAN4_AND_RUST_VERIFIED; DER-10601 stays Lean-only.
+
 ## Certification sweep 2026-11-17
 
 The [certification sweep](atlas_claim_ledger.md#certification-sweep-2026-11-17) checked every cited Lean theorem mechanically (names, axioms) and read 41 sampled nodes against their theorem types. The default Lean build now covers all 56 cited modules it missed. [TFQ-0676](atlas_claim_ledger.md#tfq-0676), [DER-65](atlas_claim_ledger.md#der-65), [TFQ-0595](atlas_claim_ledger.md#tfq-0595), [TFQ-0326](atlas_claim_ledger.md#tfq-0326), [TFQ-0619](atlas_claim_ledger.md#tfq-0619), [TFQ-0658](atlas_claim_ledger.md#tfq-0658), [TFQ-0666](atlas_claim_ledger.md#tfq-0666), [DER-208](atlas_claim_ledger.md#der-208) and [DER-801](atlas_claim_ledger.md#der-801) were restated to say what their theorems carry. The new Rust bin `next_owed` writes [dag/next_owed.md](../dag/next_owed.md), the ready frontier of open obligations by spine rung.
@@ -215,7 +229,13 @@ Added the exact minimum negative mass for the binary triangle, its lower bound f
 
 [DER-11100](atlas_claim_ledger.md#der-11100) · [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md).
 
-Registered `lean4/WitnessedDifference/TallyLadder.lean` (36 theorems, core only, axioms within propext and Quot.sound) and its Rust replay. Two-run tallies of the isotropic report glue exactly when p²+4pd ≤ 3d² (c ≤ √7−2), by an integer certificate on all 81 assignments and two explicit symmetric joints; three-run gluing forces c³+3c ≤ 2 (CHSH on majority votes). The three-run converse, the cap c_N < 1/√2 for every N and the limit of the ladder are not claimed. From the c-cap tournament and OpenAI referee rounds of 2026-11-17.
+Registered `lean4/WitnessedDifference/TallyLadder.lean` (36 theorems, core only, axioms within propext and Quot.sound) and its Rust replay. Two-run tallies of the isotropic report glue exactly when p²+4pd ≤ 3d² (c ≤ √7−2), by an integer certificate on all 81 assignments and two explicit symmetric joints; three-run gluing forces c³+3c ≤ 2 (CHSH on majority votes). The three-run converse, the cap c_N < 1/√2 for every N and the limit of the ladder are not claimed in this first pass (the second pass below closes the first and bounds the second). From the c-cap tournament and OpenAI referee rounds of 2026-11-17.
+
+Same day, second pass: the module now has 85 theorems. Three-run tallies glue exactly when c³+3c ≤ 2, by two explicit symmetric joints at eight times the table scale (13 and 9 orbits), and at every number of runs N ≥ 1 gluing forces 2p² < d², so every gluing rational c stays below 1/√2. Sixteen statement mutations fail to compile. The exact rung for N ≥ 4 and the limit of the ladder stay open.
+
+Same day, review fixes: the module now has 97 theorems. At zero runs every report glues, so the every-N cap needs N ≥ 1. The N-run tables are 0 on wrong-parity cells, and with the hypothesis of the every-N cap read at (4d, 4p) for two runs and at (2d, 2p) for three, the tallies glue exactly under the two- and three-run caps. Eighteen statement mutations fail to compile. The Rust replay now also evaluates the square on every assignment, pairs it with the n-run tables rebuilt from run lists, and extends the two- and three-run joints by zero.
+
+Same day, final review pass: no theorem changed (97). Titles and prose now say "at every number of runs N ≥ 1", since at zero runs every report glues. The Rust replay of the extension by zero runs the three-run case to d ≤ 9 and counts the four families, so the high three-run family, which first occurs at (7, 4), is exercised. The derivation README says that a failed compile of a mutation does not by itself show which statement is false.
 
 ## Finite reconstruction certificate soundness
 

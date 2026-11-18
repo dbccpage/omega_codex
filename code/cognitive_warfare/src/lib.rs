@@ -2,6 +2,7 @@
 //! bridge candidates and question grammar used by these examples.
 
 pub mod adaptive_queries;
+pub mod archived_lean;
 pub mod archived_born_support;
 pub mod binary_cycle_feasibility;
 pub mod bounded_loss;
@@ -24,6 +25,7 @@ pub mod memory_updates;
 pub mod minimum_rsi;
 pub mod odd_cycle_repair;
 pub mod one_click_gluing;
+pub mod papers_009_011;
 pub mod prefix_budget;
 pub(crate) mod process_clock;
 pub mod proof_obligations;

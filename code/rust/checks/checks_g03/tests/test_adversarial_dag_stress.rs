@@ -126,9 +126,9 @@ fn self_loop_on_imagined_node_fails() {
 // --- admission tampering ----------------------------------------------------------------
 
 #[test]
-fn duplicate_requires_admission_edge_fails() {
+fn duplicate_supplies_terms_edge_fails() {
     stress_edges(
-        vec![edge("OWE-01", "DER-01", "requires_admission", "Duplicate requires_admission edge.")],
+        vec![edge("OWE-01", "DER-01", "supplies_terms", "Duplicate supplies_terms edge.")],
         &["Duplicate edge ('OWE-01', 'DER-01')"],
     );
 }
@@ -142,7 +142,7 @@ const S1: &str = "S1_off_diagonal_pair_witness";
 const S2: &str = "S2_symmetric_closure";
 
 fn catalog(d: &mut J) -> &mut J {
-    d.get_mut("admissions_catalog").unwrap()
+    d.get_mut("terms_catalog").unwrap()
 }
 
 #[test]
@@ -158,7 +158,7 @@ fn swap_provider_nodes_in_catalog_fails() {
             catalog(d).set(S1, s1);
             catalog(d).set(S2, s2);
         },
-        &["Admission 'S1_off_diagonal_pair_witness' mapped to 'OWE-03' in admissions_catalog is not listed in OWE-03.defines_admissions"],
+        &["Admission 'S1_off_diagonal_pair_witness' mapped to 'OWE-03' in terms_catalog is not listed in OWE-03.defines_terms"],
     );
 }
 
@@ -170,47 +170,47 @@ fn swap_providers_in_both_catalog_and_defines_fails_downstream_edges() {
         |d| {
             catalog(d).set(S1, J::s("OWE-03"));
             catalog(d).set(S2, J::s("OWE-02"));
-            node(d, "OWE-02").set("defines_admissions", J::strs(&[S2]));
-            node(d, "OWE-03").set("defines_admissions", with(S1));
+            node(d, "OWE-02").set("defines_terms", J::strs(&[S2]));
+            node(d, "OWE-03").set("defines_terms", with(S1));
         },
         |d, ()| {
             catalog(d).set(S1, J::s("OWE-02"));
             catalog(d).set(S2, J::s("OWE-03"));
-            node(d, "OWE-02").set("defines_admissions", J::strs(&[S1]));
-            node(d, "OWE-03").set("defines_admissions", with(S2));
+            node(d, "OWE-02").set("defines_terms", J::strs(&[S1]));
+            node(d, "OWE-03").set("defines_terms", with(S2));
         },
-        &["Node OWE-02 is missing required 'requires_admission' edge(s) from OWED provider(s): ['OWE-03']"],
+        &["Node OWE-02 is missing required 'supplies_terms' edge(s) from OWED provider(s): ['OWE-03']"],
     );
 }
 
 #[test]
 fn partial_bridge_debt_token_drop_on_multi_debt_node_fails() {
     // DER-23 requires OWE-07 and OWE-13; the OWE-07 token is dropped while its edge remains
-    let token = "operational_witness_acquisition_invocation_admission";
+    let token = "operational_witness_acquisition_invocation_terms";
     stress(
         |d| {
-            let admissions = list(node(d, "DER-23"), "unpriced_inputs_or_admissions");
+            let admissions = list(node(d, "DER-23"), "holds_on");
             let saved = admissions.clone();
             admissions.retain(|a| a.as_str() != Some(token));
             saved
         },
-        |d, saved| node(d, "DER-23").set("unpriced_inputs_or_admissions", J::Arr(saved)),
-        &["Node DER-23 has 'requires_admission' edge(s) from ['OWE-07'] not matching its declared unpriced_inputs_or_admissions"],
+        |d, saved| node(d, "DER-23").set("holds_on", J::Arr(saved)),
+        &["Node DER-23 has 'supplies_terms' edge(s) from ['OWE-07'] not matching its declared holds_on"],
     );
 }
 
 #[test]
 fn stealth_debt_stripping_on_conditional_derivation_fails() {
     // the OWE-12 token and its edge are both stripped from DER-12
-    let token = "wdp_ch01_d03_full_represented_world_bridge_admission";
+    let token = "wdp_ch01_d03_full_represented_world_bridge_terms";
     stress(
         |d| {
-            list(node(d, "DER-12"), "unpriced_inputs_or_admissions").retain(|a| a.as_str() != Some(token));
+            list(node(d, "DER-12"), "holds_on").retain(|a| a.as_str() != Some(token));
             pop_edge(d, "OWE-12", "DER-12")
         },
         |d, (idx, e)| {
             edges(d).insert(idx, e);
-            list(node(d, "DER-12"), "unpriced_inputs_or_admissions").push(J::s(token));
+            list(node(d, "DER-12"), "holds_on").push(J::s(token));
         },
         &["DERIVED_CONDITIONALLY node DER-12 must depend on at least one OWED OPEN_PROOF_OBLIGATION bridge node"],
     );
@@ -234,7 +234,7 @@ fn tamper_bucket_count(bucket: &'static str, value: i64, expect: &str) {
 
 #[test]
 fn owed_bucket_count_tampering_fails() {
-    tamper_bucket_count("OWED", 11, "Bucket count mismatch for OWED: declared=11, actual=2615");
+    tamper_bucket_count("OWED", 11, "Bucket count mismatch for OWED: declared=11, actual=2634");
 }
 
 #[test]

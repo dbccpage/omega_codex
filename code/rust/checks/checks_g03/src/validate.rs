@@ -3,7 +3,7 @@
 //!
 //! Scope: structural graph integrity, source-to-receipt SHA-256 and module-identity binding,
 //! surjective theorem and reference coverage, and consistency between the declared
-//! `unpriced_inputs_or_admissions` identifiers and `requires_admission` edges. It does not
+//! `holds_on` identifiers and `supplies_terms` edges. It does not
 //! review whether a Lean theorem statement captures an informal claim or whether declared
 //! premises are complete.
 
@@ -16,7 +16,7 @@ use std::path::Path;
 use std::process::Command;
 
 pub const ALLOWED_BUCKETS: [&str; 3] = ["DERIVED", "OWED", "IMAGINED"];
-pub const ALLOWED_EDGE_KINDS: [&str; 4] = ["derives", "requires_admission", "motivates_bridge", "extends_to"];
+pub const ALLOWED_EDGE_KINDS: [&str; 4] = ["derives", "supplies_terms", "motivates_bridge", "extends_to"];
 pub const FORBIDDEN_AXIOMS: [&str; 2] = ["Classical.choice", "sorryAx"];
 
 /// What a successful validation reports. `to_json` gives the keys the Python summary had,
@@ -29,7 +29,7 @@ pub struct Summary {
     /// DERIVED, OWED, IMAGINED.
     pub bucket_counts: BTreeMap<String, usize>,
     pub total_edges: usize,
-    pub requires_admission_edges: usize,
+    pub supplies_terms_edges: usize,
     pub lean_modules_verified: usize,
     pub total_lean_theorems: i64,
     pub checks_executed: usize,
@@ -49,7 +49,7 @@ impl Summary {
                 J::Obj(ALLOWED_BUCKETS.iter().map(|b| (b.to_string(), n(self.bucket_counts[*b]))).collect()),
             ),
             ("total_edges", n(self.total_edges)),
-            ("requires_admission_edges", n(self.requires_admission_edges)),
+            ("supplies_terms_edges", n(self.supplies_terms_edges)),
             ("lean_modules_verified", n(self.lean_modules_verified)),
             ("total_lean_theorems", J::int(self.total_lean_theorems)),
             ("rust_checks_executed", n(self.checks_executed)),
@@ -201,7 +201,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         "description",
         "claim_hygiene_scope",
         "buckets",
-        "admissions_catalog",
+        "terms_catalog",
         "lean_inventory",
         "nodes",
         "edges",
@@ -222,15 +222,15 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         }
     }
 
-    let admissions_catalog = match data.g("admissions_catalog") {
+    let terms_catalog = match data.g("terms_catalog") {
         J::Obj(m) if !m.is_empty() => m,
         _ => {
             return Err(
-                "admissions_catalog must be a non-empty object mapping admission IDs to provider node IDs".into()
+                "terms_catalog must be a non-empty object mapping admission IDs to provider node IDs".into()
             )
         }
     };
-    let catalog: HashMap<&str, &J> = admissions_catalog.iter().map(|(k, v)| (k.as_str(), v)).collect();
+    let catalog: HashMap<&str, &J> = terms_catalog.iter().map(|(k, v)| (k.as_str(), v)).collect();
 
     // Lean inventory: receipts bound to sources, imports and the import closure
     let mut receipt_theorems: HashMap<String, HashSet<String>> = HashMap::new();
@@ -435,25 +435,25 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             _ => return Err(format!("Node {nid} must declare non-empty research_map_refs")),
         }
 
-        let adm_list = node.g("unpriced_inputs_or_admissions");
+        let adm_list = node.g("holds_on");
         if !adm_list.truthy() || !unique_nonblank_strings(adm_list) {
             return Err(format!(
-                "Node {nid} must declare a non-empty list of unique admission IDs in unpriced_inputs_or_admissions"
+                "Node {nid} must declare a non-empty list of unique admission IDs in holds_on"
             ));
         }
         let adm_ids = str_list(adm_list).unwrap_or_default();
 
-        match node.get("defines_admissions") {
+        match node.get("defines_terms") {
             Some(J::Null) => {}
             defines => {
                 let empty = J::Arr(Vec::new());
                 let defines = defines.unwrap_or(&empty);
                 if !unique_nonblank_strings(defines) {
-                    return Err(format!("Node {nid} has malformed defines_admissions"));
+                    return Err(format!("Node {nid} has malformed defines_terms"));
                 }
                 if defines.truthy() && bucket == "DERIVED" {
                     return Err(format!(
-                        "Only OWED or IMAGINED nodes may declare defines_admissions (found on {nid})"
+                        "Only OWED or IMAGINED nodes may declare defines_terms (found on {nid})"
                     ));
                 }
                 defined_admissions.push((nid.to_string(), str_list(defines).unwrap_or_default()));
@@ -537,8 +537,10 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
 
         let checks = str_list(artifacts.g("rust_checks")).unwrap_or_default();
         for check_rel in &checks {
-            if !(check_rel.starts_with("code/rust/") && check_rel.ends_with(".rs")) {
-                return Err(format!("Node {nid} lists a rust_check that is not a Rust source under code/rust: {check_rel}"));
+            if !((check_rel.starts_with("code/rust/") || is_cw_crate_test(check_rel)) && check_rel.ends_with(".rs")) {
+                return Err(format!(
+                    "Node {nid} lists a rust_check that is not a Rust source under code/rust or code/cognitive_warfare/tests: {check_rel}"
+                ));
             }
             if !memo.is_file(check_rel) {
                 return Err(format!("Node {nid} references missing rust_check: {check_rel}"));
@@ -590,7 +592,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             }
             if !adm_ids.iter().any(|a| a == "S0_lean_core_host") {
                 return Err(format!(
-                    "DERIVED node {nid} must declare 'S0_lean_core_host' in unpriced_inputs_or_admissions"
+                    "DERIVED node {nid} must declare 'S0_lean_core_host' in holds_on"
                 ));
             }
         }
@@ -609,16 +611,16 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
     let bucket_of = |id: &str| node_by_id[id].g("bucket").as_str().unwrap_or("");
     let defines_of: HashMap<&str, &Vec<String>> = defined_admissions.iter().map(|(k, v)| (k.as_str(), v)).collect();
 
-    // admissions_catalog against node definitions
-    for (adm_id, provider) in admissions_catalog {
+    // terms_catalog against node definitions
+    for (adm_id, provider) in terms_catalog {
         if adm_id.trim().is_empty() {
-            return Err(format!("Invalid admission identifier in admissions_catalog: {}", py_repr(adm_id)));
+            return Err(format!("Invalid admission identifier in terms_catalog: {}", py_repr(adm_id)));
         }
         let provider_id = match provider.as_str() {
             Some(p) if node_by_id.contains_key(p) => p,
             _ => {
                 return Err(format!(
-                    "Admission {} in admissions_catalog points to unknown provider node {}",
+                    "Admission {} in terms_catalog points to unknown provider node {}",
                     py_repr(adm_id),
                     provider.repr()
                 ))
@@ -635,7 +637,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         }
         if !defines_of.get(provider_id).map(|d| d.contains(adm_id)).unwrap_or(false) {
             return Err(format!(
-                "Admission {} mapped to {} in admissions_catalog is not listed in {provider_id}.defines_admissions",
+                "Admission {} mapped to {} in terms_catalog is not listed in {provider_id}.defines_terms",
                 py_repr(adm_id),
                 py_repr(provider_id)
             ));
@@ -645,7 +647,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         for adm_id in sorted(defs.iter().cloned()) {
             if catalog.get(adm_id.as_str()).and_then(|p| p.as_str()) != Some(nid.as_str()) {
                 return Err(format!(
-                    "Node {nid} declares defines_admissions entry {} not mapped to {nid} in admissions_catalog",
+                    "Node {nid} declares defines_terms entry {} not mapped to {nid} in terms_catalog",
                     py_repr(&adm_id)
                 ));
             }
@@ -658,10 +660,10 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         let node = node_by_id[nid];
         let bucket = bucket_of(nid);
         let required = required_providers.entry(nid.as_str()).or_default();
-        for adm_id in str_list(node.g("unpriced_inputs_or_admissions")).unwrap_or_default() {
+        for adm_id in str_list(node.g("holds_on")).unwrap_or_default() {
             let Some(provider_id) = catalog.get(adm_id.as_str()).and_then(|p| p.as_str()) else {
                 return Err(format!(
-                    "Node {nid} references unresolved admission identifier {} not in admissions_catalog",
+                    "Node {nid} references unresolved admission identifier {} not in terms_catalog",
                     py_repr(&adm_id)
                 ));
             };
@@ -780,15 +782,15 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
                 "Epistemic ordering violation: {dst_bucket} node {to} cannot depend on IMAGINED node {from}"
             ));
         }
-        if dst_bucket == "DERIVED" && src_bucket == "OWED" && kind != "requires_admission" {
+        if dst_bucket == "DERIVED" && src_bucket == "OWED" && kind != "supplies_terms" {
             return Err(format!(
-                "Edge from OWED node {from} to DERIVED node {to} must have kind 'requires_admission'"
+                "Edge from OWED node {from} to DERIVED node {to} must have kind 'supplies_terms'"
             ));
         }
-        if kind == "requires_admission" {
+        if kind == "supplies_terms" {
             if src_bucket != "OWED" {
                 return Err(format!(
-                    "Edge ({rf} -> {rt}) has kind 'requires_admission' but source {rf} is in bucket {}",
+                    "Edge ({rf} -> {rt}) has kind 'supplies_terms' but source {rf} is in bucket {}",
                     py_repr(src_bucket)
                 ));
             }
@@ -816,21 +818,21 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         }
     }
 
-    // Exact correspondence between required OWED admission providers and requires_admission edges
+    // Exact correspondence between required OWED admission providers and supplies_terms edges
     for nid in &node_order {
         let required = &required_providers[nid.as_str()];
         let actual = &actual_providers[nid.as_str()];
         let missing: Vec<String> = required.difference(actual).cloned().collect();
         if !missing.is_empty() {
             return Err(format!(
-                "Node {nid} is missing required 'requires_admission' edge(s) from OWED provider(s): {}",
+                "Node {nid} is missing required 'supplies_terms' edge(s) from OWED provider(s): {}",
                 py_repr_list(&missing)
             ));
         }
         let extra: Vec<String> = actual.difference(required).cloned().collect();
         if !extra.is_empty() {
             return Err(format!(
-                "Node {nid} has 'requires_admission' edge(s) from {} not matching its declared unpriced_inputs_or_admissions",
+                "Node {nid} has 'supplies_terms' edge(s) from {} not matching its declared holds_on",
                 py_repr_list(&extra)
             ));
         }
@@ -881,7 +883,7 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         total_nodes: node_order.len(),
         bucket_counts,
         total_edges: edges.len(),
-        requires_admission_edges: actual_providers.values().map(BTreeSet::len).sum(),
+        supplies_terms_edges: actual_providers.values().map(BTreeSet::len).sum(),
         lean_modules_verified: inventory.len(),
         total_lean_theorems,
         checks_executed: if opts.run_checks { all_checks.len() } else { 0 },
@@ -897,6 +899,20 @@ pub enum Runner {
     Bin { package: String, name: String },
     /// `cargo test --offline -p <package> --test <name> -- --nocapture` in `code/rust`.
     Test { package: String, name: String },
+    /// `cargo test --offline --test <name> -- --nocapture` in the standalone crate `code/cognitive_warfare`.
+    CwCrateTest { name: String },
+}
+
+/// The one directory outside `code/rust` whose files count as rust_checks: the test files
+/// `code/cognitive_warfare/tests/<name>.rs` of the standalone cognitive-warfare crate
+/// (no subdirectories).
+pub const CW_CRATE_TESTS: &str = "code/cognitive_warfare/tests/";
+
+/// Whether `check_rel` is a test file directly under `code/cognitive_warfare/tests/`.
+pub fn is_cw_crate_test(check_rel: &str) -> bool {
+    check_rel
+        .strip_prefix(CW_CRATE_TESTS)
+        .is_some_and(|name| name.ends_with(".rs") && !name.contains(['/', '\\']))
 }
 
 /// The Rust target that carries a listed check, or `None` when there is none.
@@ -911,6 +927,9 @@ pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
     let stem = |file: &str| file.rsplit_once('.').map(|(s, _)| s.to_string()).unwrap_or_else(|| file.to_string());
     if !check_rel.ends_with(".rs") {
         return None;
+    }
+    if is_cw_crate_test(check_rel) {
+        return Some(Runner::CwCrateTest { name: stem(parts[parts.len() - 1]) });
     }
     if parts.len() >= 6 && parts[..3] == ["code", "rust", "checks"] {
         let package = parts[3].to_string();
@@ -1009,16 +1028,18 @@ fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
         Runner::Test { package, name } => {
             cmd.args(["test", "--offline", "-p", package, "--test", name, "--", "--nocapture"])
         }
+        Runner::CwCrateTest { name } => cmd.args(["test", "--offline", "--test", name, "--", "--nocapture"]),
     };
+    let dir = if matches!(runner, Runner::CwCrateTest { .. }) { "code/cognitive_warfare" } else { "code/rust" };
     let out = cmd
-        .current_dir(root.join("code/rust"))
+        .current_dir(root.join(dir))
         .env("OMEGA_CODEX_ROOT", root)
         .output()
         .map_err(|e| format!("Check {check_rel}: cannot start cargo: {e}"))?;
     let stdout = String::from_utf8_lossy(&out.stdout).into_owned();
     let stderr = String::from_utf8_lossy(&out.stderr).into_owned();
     let skipped = match runner {
-        Runner::Test { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
+        Runner::Test { .. } | Runner::CwCrateTest { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
         Runner::Bin { .. } => 0,
     };
     Ok(CheckRun { exit_code: out.status.code().unwrap_or(-1), stdout, stderr, skipped })
@@ -1047,6 +1068,12 @@ mod tests {
             Some(Runner::Test { package: "checks_g03".into(), name: "test_cf_negative_mass".into() })
         );
         assert_eq!(resolve_runner(root, "audit/x.py"), None);
+        assert_eq!(
+            resolve_runner(root, "code/cognitive_warfare/tests/bounded_loss.rs"),
+            Some(Runner::CwCrateTest { name: "bounded_loss".into() })
+        );
+        assert_eq!(resolve_runner(root, "code/cognitive_warfare/tests/sub/x.rs"), None);
+        assert_eq!(resolve_runner(root, "code/cognitive_warfare/src/lib.rs"), None);
     }
 
     #[test]

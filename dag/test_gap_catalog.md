@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3368 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3427 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3368 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3427 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3368 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3427 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3368 | 100.0% |
-| Unconditionally Perfected Nodes | 624 | 18.5% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2736 | 81.2% |
+| Total Derivation DAG Nodes Audited | 3427 | 100.0% |
+| Unconditionally Perfected Nodes | 691 | 20.2% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 11 | 0.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2725 | 79.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 154 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 204 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 198 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 164 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -75,7 +75,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Severity**: `HIGH`
 - **Affected Files**: `dag/derivation_dag.json, dag/tripartite_correspondence_audit.json`
-- **Description**: (1) DER-22 is marked DERIVED_CONDITIONALLY on open bridge OWE-08. DER-49 derives directly from DER-22, yet DER-49 is classified as unconditionally PERFECTED without inheriting OWE-08 or an incoming admission edge. (2) 51 of 56 DERIVED nodes drop transitive OWED admission dependencies from their unpriced_inputs_or_admissions (such as OWE-02 S1-S3 substrate, declared only on DER-01 and DER-02).
+- **Description**: (1) DER-22 is marked DERIVED_CONDITIONALLY on open bridge OWE-08. DER-49 derives directly from DER-22, yet DER-49 is classified as unconditionally PERFECTED without inheriting OWE-08 or an incoming admission edge. (2) 51 of 56 DERIVED nodes drop transitive OWED admission dependencies from their holds_on (such as OWE-02 S1-S3 substrate, declared only on DER-01 and DER-02).
 - **Epistemic Impact**: Downstream derivations appear unconditionally established despite depending transitively on open bridge debts or unpriced foundational admissions.
 - **Remediation**: Compute transitive closures of admission dependencies during DAG validation and propagate open bridge debts downstream.
 
@@ -85,7 +85,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Affected Files**: `dag/derivation_dag.json`
 - **Description**: Open bridge obligations OWE-05 (diamond-to-root gap), OWE-06 (genesis-to-window gap), and OWE-10 (infinite completion) have zero outgoing edges in dag/derivation_dag.json. Downstream nodes bypass them completely by assuming restricted finite carriers without explicit graph dependency edges.
 - **Epistemic Impact**: The DAG topology masks open foundational debts by isolating bridge nodes rather than explicitly wiring them to consumers.
-- **Remediation**: Connect open bridge obligations to their downstream recipient nodes with explicit requires_admission or motivates_bridge edges.
+- **Remediation**: Connect open bridge obligations to their downstream recipient nodes with explicit supplies_terms or motivates_bridge edges.
 
 ### VULN-08: Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)
 
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (180 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (183 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -3748,7 +3748,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9711` — LGGR-BATCH01-COCHAINS: LGGR recovery batch 01: cochain, cycle, retraction and two-point floor rows
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3758,7 +3758,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9712` — LGGR-BATCH01-COMPLETION-FINITE: LGGR recovery batch 01: finite threads and the stage formula 3 x_n + 1 = (-2)^n without a 2-adic limit
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3768,7 +3768,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9713` — LGGR-BATCH01-CONTEXTUAL: LGGR recovery batch 01: the contextual-fraction row PVII-C-14 named on the DER-164 certificates
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3778,7 +3778,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9714` — LGGR-BATCH01-FINITE-STRUCTURES: LGGR recovery batch 01: twenty-five finite fixtures from LGGR VIII at their source types
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3788,7 +3788,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9715` — LGGR-BATCH01-HISTORIES: LGGR recovery batch 01: prefix, endpoint and telescope history rows on DER-208
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3798,7 +3798,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9716` — LGGR-BATCH01-HOLONOMY: LGGR recovery batch 01: integer holonomy and tolerance statements for rational source rows
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3808,7 +3808,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9717` — LGGR-BATCH01-HOST-RULE: LGGR recovery batch 01: the survivor host rule, sound in model and false-accepting out of model
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3818,7 +3818,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9718` — LGGR-BATCH01-REPORTS: LGGR recovery batch 01: report collisions, Boolean defect trichotomy, samples and descent
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 30 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -4628,8 +4628,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-11301` — CORNER-FRAME-HOLONOMY: Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/corner_holonomy.rs', 'code/rust/checks/checks_g02/tests/test_corner_holonomy.rs', 'code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/corner_holonomy.rs', 'code/rust/checks/checks_g02/tests/test_corner_holonomy.rs', 'code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'fold_transport_receipt'].
@@ -4704,6 +4704,38 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12700` — BOX-REGGE-EXACT-STEP: A Regge action on box cells and its exact finite Euler-Lagrange step: one equation per zone, flat complexes fix no length, the four-cube boundary has no stationary geometry
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 23 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/box_regge_action.rs', 'code/rust/checks/checks_g02/tests/test_box_regge_action.rs', 'code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'box_angle_terms'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12701` — AREA-SPECTRUM-LADDER: Area spectrum as a finite fixture: one Casimir n(n+2) on every weight of a spin ladder, smallest nonzero level 3 at spin one half, never a perfect square
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/six_j.rs', 'code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs', 'code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'su2_ladder_terms'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12702` — SIX-J-EXACT-FIXTURES: Exact SU(2) 6j symbols as finite fixtures: closed form at a zero entry, all 24 tetrahedral symmetries and orthogonality, checked exactly as a rational times a square root
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'su2_racah_terms'].
 
 **Independent adversarial review pending.**
 
@@ -5508,7 +5540,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 804.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 858.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -6797,7 +6829,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-08). Verified across 9 Lean theorems in ProfilePreorderAndGenerator.lean. Formalizes the 10-stic...
 - Prose vs code gap: Prose suggests that 10-stick reflection and 4-step phase lifts reflect deep physical geometry. The Lean formalization constructs concrete finite combinatorial i...
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'ten_stick_carrier_and_period_four_necessity_admission'].
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'ten_stick_carrier_and_period_four_necessity_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-08). Verified across 9 Lean theorems in ProfilePreorderAndGenerator.lean. Formalizes the 10-stick carrier (Fin 10 -> Bool) with reflection involution and 4-step cyclic lift. Vulnerability: Carrier size n = 10 and 4-step period are supplied parameters. The Lean code establishes properties of these supplied models, but does not endogenously derive why n = 10 is selected over n = 3, or why 4-step holonomy is forced over the trivial 2-step lift.
@@ -6807,7 +6839,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'ten_stick_carrier_and_period_four_necessity_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'ten_stick_carrier_and_period_four_necessity_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorems establishing reflection residual properties for all intermediate lengths n in 4..9
@@ -6817,7 +6849,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test verifying that DER-22 carries an explicit requires_admission dependency on OWE-08, and that removing the dependency flag triggers an audit error.
+- [Adversary 1 - Formal Soundness] Seam test verifying that DER-22 carries an explicit supplies_terms dependency on OWE-08, and that removing the dependency flag triggers an audit error.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['OWE-01', 'OWE-04', 'OWE-08'] satisfy type preconditions and invariants of DER-22.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of DER-22 satisfy input contracts for dependent nodes ['DER-49'].
 - [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['S0_lean_core_host', 'M2_indexed_context_family']) are enforced without silent omission.
@@ -6977,7 +7009,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (81 Nodes)
+### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (129 Nodes)
 
 #### `DER-06` — WDP-CH01-MINIMAL-SEPARATION-REGIME4: Pruned 4-Tuple Regime4, Mention Irrelevance, Permutation Invariance, and Kernel Bridge
 
@@ -7289,7 +7321,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-12). Verified across 8 Lean theorems in RetentionAndRefusal.lean. Formalizes closure duality and...
 - Prose vs code gap: Prose discusses general horizon morphisms and closure duality. Lean theorems explicitly carry the hypothesis cAdm = 0 and cRet = 0, indicating that unconditiona...
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'wdp_ch01_d03_full_represented_world_bridge_admission'].
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'wdp_ch01_d03_full_represented_world_bridge_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-12). Verified across 8 Lean theorems in RetentionAndRefusal.lean. Formalizes closure duality and horizon morphisms, establishing replay commutation. Critical vulnerability: Commutation is established under the explicit premise that admission and retention costs are zero (cAdm = 0, cRet = 0) and views are singletons. In any realistic setting with positive costs, commutation fails without the compensated budget bridge OWE-12.
@@ -7299,7 +7331,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 6.
-- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'wdp_ch01_d03_full_represented_world_bridge_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'wdp_ch01_d03_full_represented_world_bridge_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem showing failure of replay commutation when cAdm > 0 without budget compensation
@@ -7338,7 +7370,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridges OWE-07 and OWE-13). Verified across 35 Lean theorems in ProfilePreorderAndGenerator.lean. Formalize...
 - Prose vs code gap: Prose presents profile collision as an inescapable geometric obstruction. The Lean code demonstrates this for initial-segment chains List.range (n + 1) where ch...
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'operational_witness_acquisition_invocation_admission', 'multi_round_law_and_repair_persistence_admission'].
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'operational_witness_acquisition_invocation_terms', 'multi_round_law_and_repair_persistence_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as CONDITIONALLY_PERFECTED (requires open bridges OWE-07 and OWE-13). Verified across 35 Lean theorems in ProfilePreorderAndGenerator.lean. Formalizes supplied generator traces (stepM, stepRefl) and interior profile collisions. Critical vulnerability: Relies on supplied two-constructor sum types (tok vs receipt) and external step invocation. It does not constructively derive rule acquisition (OWE-07) or state repair persistence (OWE-13).
@@ -7348,7 +7380,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'operational_witness_acquisition_invocation_admission', 'multi_round_law_and_repair_persistence_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'operational_witness_acquisition_invocation_terms', 'multi_round_law_and_repair_persistence_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem evaluating profile collision on tree and grid topologies rather than linear chains
@@ -7358,7 +7390,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test verifying that DER-23 audit records incoming requires_admission edges from OWE-07 and OWE-13.
+- [Adversary 1 - Formal Soundness] Seam test verifying that DER-23 audit records incoming supplies_terms edges from OWE-07 and OWE-13.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['OWE-01', 'OWE-04', 'OWE-07'] satisfy type preconditions and invariants of DER-23.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that DER-23 exports valid terminal invariants or extension interfaces.
 - [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['S0_lean_core_host', 'M2_indexed_context_family']) are enforced without silent omission.
@@ -9071,7 +9103,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9710` — HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION: Witnessed package composition with additive certificate cost, and the clocked TM0 and behavioral-quotient fixtures built on it
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 156 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs', 'code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs', 'code/rust/checks/checks_g08/tests/test_five_input_circuit_counting.rs', 'code/rust/checks/checks_g07/tests/test_bench_behavioral_quotient.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -9440,6 +9472,458 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-10563` — CW-M16-CARD: Card deletion runs on 511 bit inputs
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10564` — CW-M16-FIBRE: Fibre action criterion on 585 small cases
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10565` — CW-M16-QUERY: Query closure, clean capacity, and design rows
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10566` — CW-M16-RESERVE: Reserve pairs, method rotation, and order balance
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10567` — CW-M16-GROWTH: Growth-word census and the ranking grid
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_synthetic_trials.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8031` — CW-M16-PROSE: Seeded labels, sealed hashes, and host clocks stay unformalized
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10568` — CW-M17-CATALOGUE: Derivation-unit catalogue copied, no check binds it yet
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10569` — CW-M18-FIXTURES: Observer editions, Bell replay, and obligation fixtures copied
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10570` — CW-M19-READMES: Report memory, admission, and comparison-horizon notes copied
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10571` — CW-M20-READMES: Query and intervention planning notes copied
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10572` — CW-M21-READMES: Deficiency and recovery certificate notes copied
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10573` — CW-M22-READMES: Gluing, cycle, and cochain repair notes copied
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10574` — CW-M23-PROGRAMME: Programme claim ledger and experiment protocols copied, no check binds them yet
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10575` — CW-M24-ADAPTIVE-QUERIES: Bounded binary query plans and the open-margin deadline
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/adaptive_queries.rs', 'code/cognitive_warfare/tests/intervention_planning.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10576` — CW-M25-BOUNDED-LOSS: Finite loss transfer, deficiency, and recovery bounds in integer units
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 135 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/bounded_loss.rs', 'code/cognitive_warfare/tests/deficiency.rs', 'code/cognitive_warfare/tests/deficiency_composition.rs', 'code/cognitive_warfare/tests/deficiency_decision.rs', 'code/cognitive_warfare/tests/deficiency_lp.rs', 'code/cognitive_warfare/tests/deficiency_simplex.rs', 'code/cognitive_warfare/tests/least_favorable.rs', 'code/cognitive_warfare/tests/primal_slacks.rs', 'code/cognitive_warfare/tests/prior_deficiency.rs', 'code/cognitive_warfare/tests/task_compression.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10577` — CW-M26-PAIRWISE-OBSTRUCTION: Three pairwise-satisfiable constraints with no common point
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/constraint_triangle.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10578` — CW-M27-CONTEXT-GRAPH: Context-graph boundaries, syndromes, and the archived nine-point graph
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/context_graph_boundary.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10579` — CW-M28-JOINT-STOP: Joint report stopping within the product of two carriers
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/joint_report_stopping.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10580` — CW-M29-DIVERGENCE: Institutional and pooled belief divergence, threshold drift, and the room cascade
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_divergence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10581` — CW-M30-REPLAY-OBS: Observer-context replay fixtures copied, no check binds them yet
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10582` — CW-M31-REPLAY-INS: Institution replay fixtures copied, no check binds them yet
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10583` — CW-M32-REPLAY-DEC: Deception-correction replay fixtures copied, no check binds them yet
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10584` — CW-M33-REPLAY-SIT: Situated-practice replay fixtures copied, no check binds them yet
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10585` — CW-M34-REPLAY-MAT: Finite-cover replay fixtures copied, no check binds them yet
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10586` — CW-M35-ARCHIVE: Archive reading and owed-node census copied, no check binds it yet
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10587` — CW-M24-CAP-ELIMINATION: Cap-bounded elimination search over permutations
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/probabilistic_gluing.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10588` — CW-M24-GUARDED-PLANNER: Certified guarded transition planner
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/certified_guarded_transition_planner.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10589` — CW-M24-CHECKED-ARCHIVE: Checked archive append and recall
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/checked_archive.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10590` — CW-M24-PREFIX-BUDGET: Finite prefix budget invariants
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/prefix_budget.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10591` — CW-M24-INTERVENTION: Bounded intervention planning with finite support
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/intervention_planning.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10592` — CW-M24-MINIMUM-RSI: Tap and delete card programs
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/minimum_rsi.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10593` — CW-M27-SUPPORT-GLUING: Finite-support gluing, the minimum-defect solver, and running intersection
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/finite_support_gluing.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10594` — CW-M28-LATENCY: Latency endpoints, comparison evidence, and finite stream seeds
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 62 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/latency_endpoints.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10595` — CW-M28-REPORT-FIBRES: Report fibres under update words and memory encodings
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/distinguishing_update_words.rs', 'code/cognitive_warfare/tests/future_equivalence_partition.rs', 'code/cognitive_warfare/tests/future_memory.rs', 'code/cognitive_warfare/tests/guarded_updates.rs', 'code/cognitive_warfare/tests/memory_updates.rs', 'code/cognitive_warfare/tests/report_fibers.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10596` — CW-M28-GROUNDED-RANKING: Report-grounded ranking, admission budgets, and sync horizons
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 33 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/report_grounded_ranking.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10597` — CW-M28-SHARED-RANKING: Shared report ranking exists exactly for acyclic relations
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/shared_report_ranking.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10598` — CW-M28-WHOLE-FIBRE: Whole-fibre acceptance is the greatest sound report-only acceptor
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/whole_fiber.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10599` — CW-M29-FIBRE-MINIMAX: Fibre minimax in integer units with half-integer centres
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/fiber_minimax.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10600` — CW-M29-INQUIRY: Inquiry boundary: an old grammar ignores the second bit
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/inquiry_boundary.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10601` — CW-M29-INSTITUTIONS-CORE: Institutions core: relative non-identification and image recovery
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-10602` — CW-M29-PROOF-KNOWLEDGE: Proof-knowledge obligations on the reserve split
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/proof_obligations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8032` — CW-RAT-LEAN-OWED: Five core-Rat Lean files of the source are not carried
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8033` — CW-PY-REPLAY-PORT: Rust port of three Python replays of the source, checked by crate tests
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/papers_009_011.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8034` — CW-M29-INSTITUTION-RECEIPT: Institution Lean module builds but has no receipt
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 #### `DER-11010` — SEQUENTIAL-RETENTION-CONFLICT-GRAPH: Sequential retention: a summary read with a later report is adequate exactly when it properly colours the conflict graph
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
@@ -9461,7 +9945,49 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 6_OWED_BRIDGES (2574 Nodes)
+#### `DER-12200` — MAPS-TEST-ZMOD-READOUT-DESCENT: Maps test, first run: which readouts descend along which reductions in the Z/n family
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_maps_test.rs', 'code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10200` — MAPS-TEST-OTHER-NUMBER-FAMILIES: Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10201` — MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS: Existence of a compression of the cyclic presentation without the divisibility terms
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12201` — MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD: Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_maps_test.rs', 'code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+### Layer: 6_OWED_BRIDGES (2581 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -9472,7 +9998,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Represents the open bridge from causal diamonds to the literal root. Awaiting...
 - Prose vs code gap: Prose describes this bridge as connecting causal diamond boundaries to the genesis root. No formalization or mechanization exists in the codebase....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['pg_r_gap_diamond_to_root_admission'].
+- Admissions dependency: Relies on unpriced inputs ['pg_r_gap_diamond_to_root_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Represents the open bridge from causal diamonds to the literal root. Awaiting constructive derivation or minimal-premise reduction.
@@ -9482,20 +10008,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 8, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['pg_r_gap_diamond_to_root_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['pg_r_gap_diamond_to_root_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Constructive Lean formalization of diamond-to-root boundary reduction
 - [Adversary 1 - Formal Soundness] Python unit test verifying diamond interval intersections.
 - [Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-05 (PG-R-GAP-DIAMOND-TO-ROOT).
-- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['pg_r_gap_diamond_to_root_admission'] triggers explicit validation failure.
+- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['pg_r_gap_diamond_to_root_terms'] triggers explicit validation failure.
 - [Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-05.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-05 to DER-32 genesis construction.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['OWE-02'] satisfy type preconditions and invariants of OWE-05.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that OWE-05 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['pg_r_gap_diamond_to_root_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['pg_r_gap_diamond_to_root_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Verification of diamond-based event propagation reaching the root mark.
@@ -9521,7 +10047,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems. Mechanization in 4_frozen_checks.py. Represents the bridge from genesis mark to non-quotient carrier exp...
 - Prose vs code gap: Prose describes the transition from cardinality 2 to 3. Lean formalization achieves this through products (Bool x Bool), leaving the non-product route open....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['pg_r_gap_genesis_to_window_admission'].
+- Admissions dependency: Relies on unpriced inputs ['pg_r_gap_genesis_to_window_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems. Mechanization in 4_frozen_checks.py. Represents the bridge from genesis mark to non-quotient carrier expansion beyond cardinality 2 without product formation. Narrowed by DER-29 (pair quotient), but single-copy carrier growth remains unclosed.
@@ -9531,20 +10057,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['pg_r_gap_genesis_to_window_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['pg_r_gap_genesis_to_window_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean formalization of endogenous single-carrier expansion
 - [Adversary 1 - Formal Soundness] Python unit test testing non-product 3-state state machine.
 - [Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-06 (PG-R-GAP-GENESIS-TO-WINDOW).
-- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['pg_r_gap_genesis_to_window_admission'] triggers explicit validation failure.
+- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['pg_r_gap_genesis_to_window_terms'] triggers explicit validation failure.
 - [Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-06.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test between OWE-06 and DER-29 pair quotient.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-04', 'DER-29'] satisfy type preconditions and invariants of OWE-06.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that OWE-06 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['pg_r_gap_genesis_to_window_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['pg_r_gap_genesis_to_window_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Verification of single-copy carrier growth without product-space embedding.
@@ -9570,7 +10096,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts in its own entry (reduced conditionally in DER-56). Represents internal witnes...
 - Prose vs code gap: Prose describes autonomous witness acquisition. Formalization in DER-56 establishes that autonomous two-state systems exhaust their observation orbits by step 2...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['operational_witness_acquisition_invocation_admission'].
+- Admissions dependency: Relies on unpriced inputs ['operational_witness_acquisition_invocation_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts in its own entry (reduced conditionally in DER-56). Represents internal witnessing rule acquisition without external caller or constructor splitting. Awaiting constructive discharge.
@@ -9580,20 +10106,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 47.
-- *Admission Traceability*: Declared unpriced admissions: ['operational_witness_acquisition_invocation_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['operational_witness_acquisition_invocation_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean constructive formalization of endogenous rule acquisition on n-state carriers
 - [Adversary 1 - Formal Soundness] Python unit test simulating autonomous witness generation without external inputs.
 - [Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-07 (N21-N22-INTERNAL-WITNESSING-AND-PERSISTENCE).
-- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['operational_witness_acquisition_invocation_admission'] triggers explicit validation failure.
+- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['operational_witness_acquisition_invocation_terms'] triggers explicit validation failure.
 - [Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-07.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test linking OWE-07 resolution to conditional node DER-23.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-06', 'DER-56'] satisfy type preconditions and invariants of OWE-07.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-07 satisfy input contracts for dependent nodes ['DER-23'].
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['operational_witness_acquisition_invocation_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['operational_witness_acquisition_invocation_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Multi-step run demonstrating autonomous rule generation without constructor splitting.
@@ -9618,7 +10144,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 3_regime_deletions.py and profile_preorder_...
 - Prose vs code gap: Prose emphasizes the necessity of 4-step holonomy and 10-stick carriers. Lean code in DER-56 demonstrates that 2-step irreflexivity uniquely selects sheet-flip ...
-- Admissions dependency: Relies on unpriced inputs ['ten_stick_carrier_and_period_four_necessity_admission'].
+- Admissions dependency: Relies on unpriced inputs ['ten_stick_carrier_and_period_four_necessity_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 3_regime_deletions.py and profile_preorder_and_generator_models.py). Represents endogenous forcing of 4-step sheet-flip holonomy over 2-step trivial lift, and endogenous selection of n = 10 over the minimal n = 3 threshold.
@@ -9628,20 +10154,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['ten_stick_carrier_and_period_four_necessity_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['ten_stick_carrier_and_period_four_necessity_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem establishing endogenous necessity of 2-step irreflexivity
 - [Adversary 1 - Formal Soundness] Python property-based test testing holonomy across all 2-step lifts.
 - [Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-08 (N19-N20-TEN-STICK-REFLECTION-AND-FOUR-STEP-LIFT).
-- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['ten_stick_carrier_and_period_four_necessity_admission'] triggers explicit validation failure.
+- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['ten_stick_carrier_and_period_four_necessity_terms'] triggers explicit validation failure.
 - [Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-08.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test linking OWE-08 discharge to conditional node DER-22.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-03', 'DER-25', 'DER-56'] satisfy type preconditions and invariants of OWE-08.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-08 satisfy input contracts for dependent nodes ['DER-22', 'OWE-10'].
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['ten_stick_carrier_and_period_four_necessity_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['ten_stick_carrier_and_period_four_necessity_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Verification of end-to-end phase evolution under endogenous sheet-flip forcing.
@@ -9667,7 +10193,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 4 Lean theorems in LocalGlobalObstruction.lean and Python checks in 11_oq05_to_oq08_checks.py. Represents cross-orbit weigh...
 - Prose vs code gap: Prose notes that L1 weights are uniquely determined once independent fundamental cycle costs are supplied. The Lean formalization in DER-56 confirms uniqueness ...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['canonical_admissibility_pricing_functional_admission'].
+- Admissions dependency: Relies on unpriced inputs ['canonical_admissibility_pricing_functional_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 4 Lean theorems in LocalGlobalObstruction.lean and Python checks in 11_oq05_to_oq08_checks.py. Represents cross-orbit weight ratio calibration on non-edge-transitive graphs. Automorphism invariance leaves weight ratios free; calibration requires external loop cost inputs.
@@ -9677,20 +10203,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['canonical_admissibility_pricing_functional_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['canonical_admissibility_pricing_functional_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem establishing full Cramer rule solvability for k-orbit calibration
 - [Adversary 1 - Formal Soundness] Python unit test testing weight calibration on random non-edge-transitive graphs.
 - [Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-09 (L1-R-RESIDUAL-TO-WEIGHTS).
-- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['canonical_admissibility_pricing_functional_admission'] triggers explicit validation failure.
+- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['canonical_admissibility_pricing_functional_terms'] triggers explicit validation failure.
 - [Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-09.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-09 weight calibration with DER-27 orbit cochain weights.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-14', 'DER-27', 'DER-56'] satisfy type preconditions and invariants of OWE-09.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-09 satisfy input contracts for dependent nodes ['IMG-03'].
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['canonical_admissibility_pricing_functional_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['canonical_admissibility_pricing_functional_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Full calibration pipeline taking cycle costs and outputting calibrated edge weights for L1 minimization.
@@ -9716,7 +10242,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems. Checked in 5_forcing_checks.py. Represents the bridge from discrete profile preorders (N23) to continuum...
 - Prose vs code gap: Prose discusses continuous emergence and real completeness. No formalization of Dedekind cuts, Cauchy sequences, or continuum topology exists in the repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['infinite_completion_admission'].
+- Admissions dependency: Relies on unpriced inputs ['infinite_completion_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems. Checked in 5_forcing_checks.py. Represents the bridge from discrete profile preorders (N23) to continuum real completeness (N26) and continuous limits. Awaiting formalization.
@@ -9726,20 +10252,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['infinite_completion_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['infinite_completion_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Constructive Lean formalization of Cauchy completeness on discrete metric quotients
 - [Adversary 1 - Formal Soundness] Python numerical test checking continuum convergence rates.
 - [Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-10 (N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION).
-- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['infinite_completion_admission'] triggers explicit validation failure.
+- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['infinite_completion_terms'] triggers explicit validation failure.
 - [Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-10.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test between OWE-10 and DER-21 profile preorder equivalence.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['OWE-08', 'DER-30', 'DER-55'] satisfy type preconditions and invariants of OWE-10.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that OWE-10 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['infinite_completion_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['infinite_completion_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Continuum scaling limit test checking convergence of discrete defect sums to smooth integrals.
@@ -9764,7 +10290,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 11_oq05_to_oq08_checks.py). Represents mult...
 - Prose vs code gap: Prose describes OWE-12 as the bridge removing the zero-cost restriction from DER-12. Lean formalization in DER-56 establishes that positive-cost traces are admi...
-- Admissions dependency: Relies on unpriced inputs ['wdp_ch01_d03_full_represented_world_bridge_admission'].
+- Admissions dependency: Relies on unpriced inputs ['wdp_ch01_d03_full_represented_world_bridge_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 11_oq05_to_oq08_checks.py). Represents multi-locus view decomposition and positive-cost budget compensation for replay commutation. Awaiting unconditional discharge.
@@ -9774,20 +10300,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['wdp_ch01_d03_full_represented_world_bridge_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['wdp_ch01_d03_full_represented_world_bridge_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem verifying budget compensation under variable cost rates
 - [Adversary 1 - Formal Soundness] Python unit test evaluating compensated budgets across 100 random traces.
 - [Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-12 (OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE).
-- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['wdp_ch01_d03_full_represented_world_bridge_admission'] triggers explicit validation failure.
+- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['wdp_ch01_d03_full_represented_world_bridge_terms'] triggers explicit validation failure.
 - [Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-12.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-12 resolution to conditional node DER-12.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-09', 'DER-28', 'DER-56'] satisfy type preconditions and invariants of OWE-12.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-12 satisfy input contracts for dependent nodes ['DER-12'].
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['wdp_ch01_d03_full_represented_world_bridge_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['wdp_ch01_d03_full_represented_world_bridge_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Multi-locus trace replay under positive costs verifying commutation under compensated budgets.
@@ -9812,7 +10338,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in profile_preorder_and_generator_models.py). ...
 - Prose vs code gap: Prose describes state-mutation repair under fixed-radius observation. Lean formalization in DER-56 establishes that adding a shortcut edge restores radius-1 vis...
-- Admissions dependency: Relies on unpriced inputs ['multi_round_law_and_repair_persistence_admission'].
+- Admissions dependency: Relies on unpriced inputs ['multi_round_law_and_repair_persistence_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in profile_preorder_and_generator_models.py). Represents multi-round law persistence and repair without an unbounded alphabet. Awaiting unconditional discharge.
@@ -9822,20 +10348,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['multi_round_law_and_repair_persistence_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['multi_round_law_and_repair_persistence_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem demonstrating that shortcut-edge addition preserves overall graph planar topology
 - [Adversary 1 - Formal Soundness] Python unit test verifying repair persistence across 50 multi-round steps.
 - [Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-13 (N22-MULTI-ROUND-LAW-AND-REPAIR-PERSISTENCE-BRIDGE).
-- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['multi_round_law_and_repair_persistence_admission'] triggers explicit validation failure.
+- [Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['multi_round_law_and_repair_persistence_terms'] triggers explicit validation failure.
 - [Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-13.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-13 resolution to conditional node DER-23.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-26', 'DER-06', 'DER-56'] satisfy type preconditions and invariants of OWE-13.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-13 satisfy input contracts for dependent nodes ['DER-23'].
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['multi_round_law_and_repair_persistence_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['multi_round_law_and_repair_persistence_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Multi-round repair execution demonstrating persistent distinctness under bounded alphabet.
@@ -9860,7 +10386,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices presentation-observation reciprocity (Move 1), which fails un...
 - Prose vs code gap: Prose identifies OWE-14 as the first recovery move pricing mutual probe independence symmetry. Code tracks OWE-14 as an open admission edge feeding DER-82....
-- Admissions dependency: Relies on unpriced inputs ['reciprocity_admission'].
+- Admissions dependency: Relies on unpriced inputs ['reciprocity_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices presentation-observation reciprocity (Move 1), which fails under bare two-sector counting cost (DER-78). Vulnerability: Reciprocity is introduced as an explicit structural admission rather than derived from bare counting.
@@ -9870,7 +10396,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['reciprocity_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['reciprocity_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem formalizing a concrete counterexample where CapacityConservation fails without Reciprocity
@@ -9881,8 +10407,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test verifying that DER-78 asymmetry motivates OWE-14 and feeds DER-82.
-- [Adversary 2 - Mechanization] Integration tests verifying that OWE-14 is registered in admissions_catalog under reciprocity_admission.
-- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-14.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-14 is registered in terms_catalog under reciprocity_terms.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-14.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-14 is classified as NON_PERFECTED open bridge obligation.
 
 **Missing End-to-End Tests**:
@@ -9893,8 +10419,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-14 as DERIVED without Lean theorems; verify DAG validation and tripartite audit fail closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting reciprocity_admission and verifying DAG validation fails closed.
-- [Adversary 2 - Mechanization] Edge kind mutation tests changing OWE-14 -> DER-82 from requires_admission to derives.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting reciprocity_terms and verifying DAG validation fails closed.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing OWE-14 -> DER-82 from supplies_terms to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-14 as PERFECTED without Lean formalization.
 
 ---
@@ -9907,7 +10433,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices witness capacity conservation under two-sector re-presentatio...
 - Prose vs code gap: Prose identifies OWE-15 as the parallelogram capacity conservation law required to bound multi-probe readouts. Code binds OWE-15 as an open admission required b...
-- Admissions dependency: Relies on unpriced inputs ['capacity_conservation_admission'].
+- Admissions dependency: Relies on unpriced inputs ['capacity_conservation_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices witness capacity conservation under two-sector re-presentation (Move 2), addressing the +4 counting defect (DER-77) and ceiling-4 violation (DER-79). Vulnerability: Capacity conservation N(u+v) + N(u-v) = 2*(N(u) + N(v)) is admitted as Move 2 rather than derived from l1 counting.
@@ -9917,7 +10443,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['capacity_conservation_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['capacity_conservation_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem showing that l1 counting cost violates UpperCapacity on (1,1) and (1,-1)
@@ -9928,8 +10454,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test linking DER-77 and DER-79 capacity defects to OWE-15 and DER-82.
-- [Adversary 2 - Mechanization] Integration tests verifying that OWE-15 is registered in admissions_catalog under capacity_conservation_admission.
-- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-15.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-15 is registered in terms_catalog under capacity_conservation_terms.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-15.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-15 is classified as NON_PERFECTED open bridge obligation.
 
 **Missing End-to-End Tests**:
@@ -9940,7 +10466,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Drop OWE-15 from DER-82 unpriced admissions; verify validate_derivation_dag.py fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting capacity_conservation_admission and verifying DAG validation fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting capacity_conservation_terms and verifying DAG validation fails closed.
 - [Adversary 2 - Mechanization] Parallelogram coefficient mutation tests changing 2*(N(u)+N(v)) to (N(u)+N(v)) in capacity conservation checks.
 - [Adversary 2 - Mechanization] Status mutation tests marking DER-82 as unconditionally PERFECTED while depending on OWE-15.
 
@@ -9954,17 +10480,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices the fixed real-embedded sqrt(2) scalar action needed to cross...
 - Prose vs code gap: Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-1...
-- Admissions dependency: Relies on unpriced inputs ['sqrt2_scalar_action_admission'].
+- Admissions dependency: Relies on unpriced inputs ['sqrt2_scalar_action_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices the fixed real-embedded sqrt(2) scalar action needed to cross the Z[sqrt(2)] Galois conjugation boundary (DER-80). Vulnerability: Integer polarization uniqueness (DER-82) establishes Z-homogeneity, leaving the choice between +sqrt(2) and -sqrt(2) embeddings as an explicit admission.
-- *Prose vs Code*: Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-16 in admissions_catalog and wires it to DER-82.
+- *Prose vs Code*: Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-16 in terms_catalog and wires it to DER-82.
 - *Boundaries & Assumptions*: Boundary conditions: Rational vs quadratic-surd coordinates; Galois involution sigma(sqrt(2)) = -sqrt(2). Unstated assumption: an ordered field embedding selecting the positive root of x^2 = 2 is fixed externally.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['sqrt2_scalar_action_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['sqrt2_scalar_action_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem showing that polar_int_homogeneous commutes with both Galois embeddings on Z[sqrt
@@ -9977,8 +10503,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-80 readout plurality and OWE-16 to DER-82 and IMG-03.
-- [Adversary 2 - Mechanization] Integration tests verifying that OWE-16 is registered in admissions_catalog under sqrt2_scalar_action_admission.
-- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-16.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-16 is registered in terms_catalog under sqrt2_scalar_action_terms.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-16.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-16 is classified as NON_PERFECTED open bridge obligation.
 
 **Missing End-to-End Tests**:
@@ -9989,7 +10515,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Promote IMG-03 to DERIVED while OWE-16 remains OWED; verify DAG bucket and audit checks fail closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting sqrt2_scalar_action_admission and verifying DAG validation fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting sqrt2_scalar_action_terms and verifying DAG validation fails closed.
 - [Adversary 2 - Mechanization] Embedding sign mutation tests conflating sigma(sqrt(2)) = -sqrt(2) with +sqrt(2).
 - [Adversary 2 - Mechanization] Bucket mutation tests promoting IMG-03 to DERIVED while OWE-16 remains open.
 
@@ -10004,17 +10530,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission transcript_evaluator_...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-122 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['transcript_evaluator_converse_admission'].
+- Admissions dependency: Relies on unpriced inputs ['transcript_evaluator_converse_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission transcript_evaluator_converse_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission transcript_evaluator_converse_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-122 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: Sharpness of a transcript-computed evaluator on every partition-fixing probe transcript is admitted as a hypothesis; only the necessity half and the complete-table case are carried. Discharge: A Lean rule R : Tr -> Eval with axiom report within propext and Quot.sound such that, for all n and T, Fixes n T implies R T is Sharp on 0..n-1 for every actor consistent with T; or a carried countermodel for the candidate rule.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['transcript_evaluator_converse_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['transcript_evaluator_converse_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10025,7 +10551,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-122 to OWE-18 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-18 is registered in admissions_catalog under transcript_evaluator_converse_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-18 is registered in terms_catalog under transcript_evaluator_converse_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-122.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10037,7 +10563,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-18 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting transcript_evaluator_converse_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting transcript_evaluator_converse_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-18 DERIVED without Lean formalization.
 
@@ -10052,17 +10578,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission at_most_n_probe_count...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-122, DER-101 ...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['at_most_n_probe_count_admission'].
+- Admissions dependency: Relies on unpriced inputs ['at_most_n_probe_count_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission at_most_n_probe_count_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission at_most_n_probe_count_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-122, DER-101 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The probe count under a class-count promise is admitted as a hypothesis for n and N beyond the finite game model, with the protocol and rule supplied as external functions. Discharge: A core-only Lean theorem for every n and N equating the worst-case probe cost over actors with at most N classes to N(N-1)/2+(n-N)(N-1), or a carried countermodel at one pair (n, N).
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['at_most_n_probe_count_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['at_most_n_probe_count_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10073,7 +10599,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-122 to OWE-19 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-19 is registered in admissions_catalog under at_most_n_probe_count_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-19 is registered in terms_catalog under at_most_n_probe_count_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-122, DER-101.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10085,7 +10611,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-19 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting at_most_n_probe_count_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting at_most_n_probe_count_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-19 DERIVED without Lean formalization.
 
@@ -10100,17 +10626,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exchange_linear_fores...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-155 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['exchange_linear_forest_admission'].
+- Admissions dependency: Relies on unpriced inputs ['exchange_linear_forest_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exchange_linear_forest_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exchange_linear_forest_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-155 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The linear-forest criterion is admitted as a hypothesis outside the finite census (n <= 5), with root walks per configuration component supplied when the gauge criterion is used. Discharge: A core-only Lean theorem stating, for every finite graph, that the two-occupant exchange matrix is diagonally +-1 rephasable iff each component is a path or isolated vertex, or a carried countermodel graph.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['exchange_linear_forest_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['exchange_linear_forest_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10121,7 +10647,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-155 to OWE-20 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-20 is registered in admissions_catalog under exchange_linear_forest_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-20 is registered in terms_catalog under exchange_linear_forest_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-155.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10133,7 +10659,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-20 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting exchange_linear_forest_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting exchange_linear_forest_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-20 DERIVED without Lean formalization.
 
@@ -10145,20 +10671,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission demand_decidability_a...
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission demand_decidability_t...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-136, DER-106 ...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['demand_decidability_admission'].
+- Admissions dependency: Relies on unpriced inputs ['demand_decidability_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission demand_decidability_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission demand_decidability_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-136, DER-106 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: Decidability of HasDemand at a regime is admitted as an instance argument or excluded middle on HasDemand until an enumeration over well-formed contexts is carried. Discharge: A core-only Lean function demandDecide with a theorem demandDecide S r = true iff HasDemand S r for every declared Stake S and RungRegime r.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['demand_decidability_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['demand_decidability_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10169,7 +10695,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-136 to OWE-21 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-21 is registered in admissions_catalog under demand_decidability_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-21 is registered in terms_catalog under demand_decidability_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-136, DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10181,7 +10707,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-21 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting demand_decidability_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting demand_decidability_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-21 DERIVED without Lean formalization.
 
@@ -10196,17 +10722,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission unary_check_converse_...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['unary_check_converse_admission'].
+- Admissions dependency: Relies on unpriced inputs ['unary_check_converse_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission unary_check_converse_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission unary_check_converse_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The converse of the unary Boolean separation check is admitted only as a hypothesis for arity-one regimes until a Lean theorem carries it. Discharge: A core-only Lean theorem that for well-formed regimes with all forms of arity one, unarySeparatedBool r i j = true iff separable r i j, with collapse read as its negation.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['unary_check_converse_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['unary_check_converse_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10217,7 +10743,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-106 to OWE-22 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-22 is registered in admissions_catalog under unary_check_converse_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-22 is registered in terms_catalog under unary_check_converse_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10229,7 +10755,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-22 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting unary_check_converse_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting unary_check_converse_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-22 DERIVED without Lean formalization.
 
@@ -10241,20 +10767,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_rule_readings_a...
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_rule_readings_t...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-135 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['stake_rule_readings_admission'].
+- Admissions dependency: Relies on unpriced inputs ['stake_rule_readings_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_rule_readings_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_rule_readings_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-135 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The invariance of the readings of E2, E5, E6, E7 and E9 under regime isomorphism is admitted as a hypothesis with a chosen rule-to-reading table and supplied profile-size and class-count readouts. Discharge: Core-only Lean readings of E2, E5, E6, E7 and E9 each with a theorem that the reading is carried under every Iso r s at admitted data, or a carried countermodel.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['stake_rule_readings_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['stake_rule_readings_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10265,7 +10791,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-135 to OWE-23 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-23 is registered in admissions_catalog under stake_rule_readings_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-23 is registered in terms_catalog under stake_rule_readings_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-135.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10277,7 +10803,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-23 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting stake_rule_readings_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting stake_rule_readings_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-23 DERIVED without Lean formalization.
 
@@ -10292,17 +10818,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission engine_simulation_mor...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-74 and no out...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['engine_simulation_morphism_admission'].
+- Admissions dependency: Relies on unpriced inputs ['engine_simulation_morphism_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission engine_simulation_morphism_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission engine_simulation_morphism_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-74 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: A behavioural simulation relation and run semantics for engine declarations are admitted as supplied choices until a Lean definition and a decided initial-member statement are carried. Discharge: A core-only Lean simulation order on EngineDecl with run semantics and a decided theorem that allEngines has, or has not, an initial member under it.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['engine_simulation_morphism_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['engine_simulation_morphism_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10313,7 +10839,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-74 to OWE-24 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-24 is registered in admissions_catalog under engine_simulation_morphism_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-24 is registered in terms_catalog under engine_simulation_morphism_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-74.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10325,7 +10851,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-24 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting engine_simulation_morphism_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting engine_simulation_morphism_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-24 DERIVED without Lean formalization.
 
@@ -10340,17 +10866,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission rule_label_map_capabi...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-135, DER-74 a...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['rule_label_map_capability_admission'].
+- Admissions dependency: Relies on unpriced inputs ['rule_label_map_capability_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission rule_label_map_capability_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission rule_label_map_capability_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-135, DER-74 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The refined capability list per stake rule is a chosen declaration, and any minimum over engines built from it needs its class and cost measure stated. Discharge: A core-only Lean definition of the refined list with its label-map entry computed from the rule's reading, a theorem that E3 and E4 receive different lists, and the least refined count over allEngines stated with task, class and cost measure.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['rule_label_map_capability_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['rule_label_map_capability_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10361,7 +10887,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-135 to OWE-25 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-25 is registered in admissions_catalog under rule_label_map_capability_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-25 is registered in terms_catalog under rule_label_map_capability_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-135, DER-74.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10373,7 +10899,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-25 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting rule_label_map_capability_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting rule_label_map_capability_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-25 DERIVED without Lean formalization.
 
@@ -10388,17 +10914,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission carrying_criterion_su...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-145, DER-144 ...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['carrying_criterion_sufficiency_admission'].
+- Admissions dependency: Relies on unpriced inputs ['carrying_criterion_sufficiency_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission carrying_criterion_sufficiency_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission carrying_criterion_sufficiency_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-145, DER-144 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The existence of a carrying map from g to h enters as a hypothesis on the pair of states, under the record reading by occurrence count and admission typed as an assertion addition. Discharge: A core-only Lean theorem that a carrying map from g to h yields Reach16 g h k for some k, or a carried countermodel.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['carrying_criterion_sufficiency_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['carrying_criterion_sufficiency_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10409,7 +10935,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-145 to OWE-26 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-26 is registered in admissions_catalog under carrying_criterion_sufficiency_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-26 is registered in terms_catalog under carrying_criterion_sufficiency_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-145, DER-144.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10421,7 +10947,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-26 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting carrying_criterion_sufficiency_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting carrying_criterion_sufficiency_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-26 DERIVED without Lean formalization.
 
@@ -10436,17 +10962,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission class_count_represent...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-137, DER-106 ...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['class_count_representative_length_admission'].
+- Admissions dependency: Relies on unpriced inputs ['class_count_representative_length_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission class_count_representative_length_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission class_count_representative_length_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-137, DER-106 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: Equal length of two representative lists of one regime is used only through excluded middle on collapse over every well formed context, or a supplied decision of collapse. Discharge: A core-only Lean theorem that any two representative lists of one RungRegime have equal length, or a carried regime with two such lists of different lengths.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['class_count_representative_length_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['class_count_representative_length_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10457,7 +10983,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-137 to OWE-27 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-27 is registered in admissions_catalog under class_count_representative_length_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-27 is registered in terms_catalog under class_count_representative_length_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-137, DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10469,7 +10995,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-27 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting class_count_representative_length_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting class_count_representative_length_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-27 DERIVED without Lean formalization.
 
@@ -10484,7 +11010,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing....
 - Prose vs code gap: The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['holonomy_root_choice_admission'].
+- Admissions dependency: Relies on unpriced inputs ['holonomy_root_choice_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.
@@ -10494,7 +11020,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['holonomy_root_choice_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['holonomy_root_choice_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) Build a model that separates unrestricted gluing from weak excluded middle, or establish sufficiency.
@@ -10708,17 +11234,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission translation_event_lis...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-127 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['translation_event_list_selection_admission'].
+- Admissions dependency: Relies on unpriced inputs ['translation_event_list_selection_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission translation_event_list_selection_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission translation_event_list_selection_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-127 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The target event lists of a translation between step systems are supplied by its author, not selected by a rule. Discharge: A core-only Lean selection construction for a stated class of source systems, or a carried countermodel showing that the lists are not determined by the source.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['translation_event_list_selection_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['translation_event_list_selection_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10729,7 +11255,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-127 to OWE-34 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-34 is registered in admissions_catalog under translation_event_list_selection_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-34 is registered in terms_catalog under translation_event_list_selection_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-127.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10741,7 +11267,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-34 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting translation_event_list_selection_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting translation_event_list_selection_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-34 DERIVED without Lean formalization.
 
@@ -10753,20 +11279,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission record_totals_map_adm...
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission record_totals_map_ter...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-144, DER-145 ...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['record_totals_map_admission'].
+- Admissions dependency: Relies on unpriced inputs ['record_totals_map_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission record_totals_map_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission record_totals_map_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-144, DER-145 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The pair-level record change system and the aggregate totals change system are declared separately, and their identification through a totals map is a chosen reading. Discharge: A core-only Lean totals map from the record state with a theorem that record changes map to aggregate changes with equal potentials, or a decided case where they do not.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['record_totals_map_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['record_totals_map_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10777,7 +11303,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-144 to OWE-35 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-35 is registered in admissions_catalog under record_totals_map_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-35 is registered in terms_catalog under record_totals_map_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-144, DER-145.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10789,7 +11315,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-35 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting record_totals_map_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting record_totals_map_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-35 DERIVED without Lean formalization.
 
@@ -10804,17 +11330,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission undone_excluded_middl...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-146 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['undone_excluded_middle_admission'].
+- Admissions dependency: Relies on unpriced inputs ['undone_excluded_middle_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission undone_excluded_middle_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission undone_excluded_middle_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-146 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: Excluded middle on the proposition Undone G H (decidability of whether one later change restores G up to renaming). Discharge: A core-only Lean theorem of totality of the leftover classification, for example through a decision procedure for Undone over the finitely many successors of H.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['undone_excluded_middle_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['undone_excluded_middle_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10825,7 +11351,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-146 to OWE-36 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-36 is registered in admissions_catalog under undone_excluded_middle_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-36 is registered in terms_catalog under undone_excluded_middle_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-146.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10837,7 +11363,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-36 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting undone_excluded_middle_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting undone_excluded_middle_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-36 DERIVED without Lean formalization.
 
@@ -10853,7 +11379,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-97, DER-148, ...
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission ordered_pair_edge_cochain_translation_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission ordered_pair_edge_cochain_translation_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-97, DER-148, DER-114 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: A chosen presentation of the ordered pairs of a state, loops included, as oriented weighted edges of a declared complex for the cochain problem. Discharge: A core-only Lean theorem relating the least shift sum to Phi_1 for a stated class of tables, or a carried statement of the matching of weights and orientations with the exact residual no shift moves.
 
@@ -10871,7 +11397,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-97 to OWE-37 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-37 is registered in admissions_catalog under ordered_pair_edge_cochain_translation_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-37 is registered in terms_catalog under ordered_pair_edge_cochain_translation_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-97, DER-148, DER-114.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10883,7 +11409,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-37 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting ordered_pair_edge_cochain_translation_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting ordered_pair_edge_cochain_translation_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-37 DERIVED without Lean formalization.
 
@@ -10898,17 +11424,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission split_colouring_domai...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-147 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['split_colouring_domain_admission'].
+- Admissions dependency: Relies on unpriced inputs ['split_colouring_domain_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission split_colouring_domain_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission split_colouring_domain_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-147 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: The colouring is defined on all of Nat and only the endpoints of asserted pairs are tested. Discharge: A core-only Lean theorem that the least split number is at least the size of any clique of asserted pairs, with a fixture where the bound is strict.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['split_colouring_domain_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['split_colouring_domain_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10919,7 +11445,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-147 to OWE-38 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-38 is registered in admissions_catalog under split_colouring_domain_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-38 is registered in terms_catalog under split_colouring_domain_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-147.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10931,7 +11457,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-38 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting split_colouring_domain_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting split_colouring_domain_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-38 DERIVED without Lean formalization.
 
@@ -10946,17 +11472,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_weaker_than_uni...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['stake_weaker_than_uniform_admission'].
+- Admissions dependency: Relies on unpriced inputs ['stake_weaker_than_uniform_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_weaker_than_uniform_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_weaker_than_uniform_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: A chosen condition on the declared stake, weaker than Uniform, used as a hypothesis for two-way demand transport along an Iso. Discharge: A core-only Lean theorem that two-way demand transport along every Iso implies Uniform S, or a carried non-uniform stake with that transport.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['stake_weaker_than_uniform_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['stake_weaker_than_uniform_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -10967,7 +11493,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-106 to OWE-39 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-39 is registered in admissions_catalog under stake_weaker_than_uniform_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-39 is registered in terms_catalog under stake_weaker_than_uniform_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10979,7 +11505,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-39 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting stake_weaker_than_uniform_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting stake_weaker_than_uniform_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-39 DERIVED without Lean formalization.
 
@@ -10994,17 +11520,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exhaustion_step_keep_...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['exhaustion_step_keep_admission'].
+- Admissions dependency: Relies on unpriced inputs ['exhaustion_step_keep_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exhaustion_step_keep_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission exhaustion_step_keep_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: An event-by-event analysis of Exhausted and Distinguishes on RungRegime, taken as a hypothesis where used. Discharge: Core-only Lean theorems on RungRegime for the two step-keep statements, the fresh-form statement, the two genesis statements and the four begin and end exhibits, or a carried fixture showing a legacy form fails on RungRegime with the corrected statement.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['exhaustion_step_keep_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['exhaustion_step_keep_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11015,7 +11541,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-106 to OWE-40 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-40 is registered in admissions_catalog under exhaustion_step_keep_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-40 is registered in terms_catalog under exhaustion_step_keep_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11027,7 +11553,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-40 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting exhaustion_step_keep_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting exhaustion_step_keep_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-40 DERIVED without Lean formalization.
 
@@ -11042,17 +11568,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission cost_bound_attainment...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-95 and no out...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['cost_bound_attainment_admission'].
+- Admissions dependency: Relies on unpriced inputs ['cost_bound_attainment_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission cost_bound_attainment_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission cost_bound_attainment_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-95 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: Attainment of the unobstructed change-count bound at a target, taken as a hypothesis per target where used. Discharge: A core-only Lean theorem giving, for each loop-free well-formed target with a = 0 and b in {0,1}, a Reach17 sequence of n changes with n + 3 = costA g and n + 4 = costB g.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['cost_bound_attainment_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['cost_bound_attainment_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11063,7 +11589,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-95 to OWE-41 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-41 is registered in admissions_catalog under cost_bound_attainment_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-41 is registered in terms_catalog under cost_bound_attainment_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-95.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11075,7 +11601,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-41 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting cost_bound_attainment_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting cost_bound_attainment_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-41 DERIVED without Lean formalization.
 
@@ -11090,17 +11616,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission eighth_seed_named_for...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-99 and no out...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['eighth_seed_named_forms_admission'].
+- Admissions dependency: Relies on unpriced inputs ['eighth_seed_named_forms_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission eighth_seed_named_forms_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission eighth_seed_named_forms_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-99 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: A two-relation carrier with two named terms and a destroyed-given cost, chosen where the named forms of additivity and reachability are used. Discharge: Core-only Lean theorems for per-relation additivity of the destroyed-given cost and for reachability by the r part, on a two-relation carrier with two named terms.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['eighth_seed_named_forms_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['eighth_seed_named_forms_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11111,7 +11637,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-99 to OWE-42 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-42 is registered in admissions_catalog under eighth_seed_named_forms_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-42 is registered in terms_catalog under eighth_seed_named_forms_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-99.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11123,7 +11649,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-42 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting eighth_seed_named_forms_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting eighth_seed_named_forms_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-42 DERIVED without Lean formalization.
 
@@ -11138,17 +11664,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission de_bruijn_window_sequ...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-100 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['de_bruijn_window_sequence_admission'].
+- Admissions dependency: Relies on unpriced inputs ['de_bruijn_window_sequence_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission de_bruijn_window_sequence_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission de_bruijn_window_sequence_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-100 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: Existence of a linear sequence over k symbols whose windows of length 2d+1 are pairwise distinct and exhaust the k^(2d+1) words, for every k and d, is admitted as an external classical theorem; it is carried in core Lean only at radius 0 and, for two colours, at radii 1 and 2. Discharge: A core-only Lean construction, for every k >= 1 and d >= 0, of a colouring below k on {0, ..., k^(2d+1)+2d+1} with pairwise distinct deep radius-d windows.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['de_bruijn_window_sequence_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['de_bruijn_window_sequence_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11159,7 +11685,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-100 to OWE-43 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-43 is registered in admissions_catalog under de_bruijn_window_sequence_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-43 is registered in terms_catalog under de_bruijn_window_sequence_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-100.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11171,7 +11697,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-43 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting de_bruijn_window_sequence_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting de_bruijn_window_sequence_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-43 DERIVED without Lean formalization.
 
@@ -11183,20 +11709,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission located_relation_admi...
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission located_relation_term...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-103, DER-90 a...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['located_relation_admission'].
+- Admissions dependency: Relies on unpriced inputs ['located_relation_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission located_relation_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission located_relation_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-103, DER-90 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: A Boolean locating function for the relation of a Setting, supplied per use. Discharge: For each of the four cells, a core-only Lean derivation, a core-only Lean statement tying it to a named principle with carried status, or a carried countermodel.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['located_relation_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['located_relation_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11207,7 +11733,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-103 to OWE-44 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-44 is registered in admissions_catalog under located_relation_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-44 is registered in terms_catalog under located_relation_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-103, DER-90.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11219,7 +11745,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-44 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting located_relation_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting located_relation_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-44 DERIVED without Lean formalization.
 
@@ -11234,17 +11760,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission decidable_carrier_equ...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-112 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['decidable_carrier_equality_admission'].
+- Admissions dependency: Relies on unpriced inputs ['decidable_carrier_equality_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission decidable_carrier_equality_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission decidable_carrier_equality_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-112 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: Decidable equality on the carrier, supplied as an explicit instance argument. Discharge: A core-only Lean theorem of the converse without a DecidableEq instance, or a carried reduction of it to a named principle with carried status.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['decidable_carrier_equality_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['decidable_carrier_equality_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11255,7 +11781,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-112 to OWE-45 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-45 is registered in admissions_catalog under decidable_carrier_equality_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-45 is registered in terms_catalog under decidable_carrier_equality_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-112.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11267,7 +11793,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-45 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting decidable_carrier_equality_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting decidable_carrier_equality_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-45 DERIVED without Lean formalization.
 
@@ -11279,20 +11805,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission real_analysis_host_ad...
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission real_analysis_host_te...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-107 and no ou...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_admission'].
+- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission real_analysis_host_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission real_analysis_host_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-107 and no outgoing edge.
 - *Boundaries & Assumptions*: Admission: A real-analysis host (reals, derivatives, differentiable weights, one-parameter groups) supplied as a declared admission. Discharge: A Lean theorem of the smooth statement over a declared analysis host with both premises shown needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11303,7 +11829,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-107 to OWE-46 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-46 is registered in admissions_catalog under real_analysis_host_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-46 is registered in terms_catalog under real_analysis_host_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-107.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11315,7 +11841,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-46 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting real_analysis_host_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting real_analysis_host_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-46 DERIVED without Lean formalization.
 
@@ -11330,17 +11856,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_threa...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['dyadic_integer_thread_selection_admission', 'integer_thread_discrete_topology_admission'].
+- Admissions dependency: Relies on unpriced inputs ['dyadic_integer_thread_selection_terms', 'integer_thread_discrete_topology_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission stay named hypotheses until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms stay named hypotheses until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177.
-- *Boundaries & Assumptions*: Admissions: dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission. Discharge: as stated in the node.
+- *Boundaries & Assumptions*: Admissions: dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms. Discharge: as stated in the node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['dyadic_integer_thread_selection_admission', 'integer_thread_discrete_topology_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['dyadic_integer_thread_selection_terms', 'integer_thread_discrete_topology_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11351,7 +11877,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-177 to OWE-47 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in terms_catalog under dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-177.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11363,7 +11889,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-47 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-47 DERIVED without Lean formalization.
 
@@ -11378,17 +11904,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission circle_haar_integral_...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-175, DER-176,...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['circle_haar_integral_admission'].
+- Admissions dependency: Relies on unpriced inputs ['circle_haar_integral_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission circle_haar_integral_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission circle_haar_integral_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-175, DER-176, OWE-47, OWE-49.
-- *Boundaries & Assumptions*: Admission: circle_haar_integral_admission. Discharge: as stated in the node.
+- *Boundaries & Assumptions*: Admission: circle_haar_integral_terms. Discharge: as stated in the node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['circle_haar_integral_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['circle_haar_integral_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11399,7 +11925,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-175 to OWE-48 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-48 is registered in admissions_catalog under circle_haar_integral_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-48 is registered in terms_catalog under circle_haar_integral_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-175, DER-176, OWE-47, OWE-49.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11411,7 +11937,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-48 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting circle_haar_integral_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting circle_haar_integral_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-48 DERIVED without Lean formalization.
 
@@ -11426,17 +11952,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission primitive_dyadic_root...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-176....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['primitive_dyadic_root_tower_admission'].
+- Admissions dependency: Relies on unpriced inputs ['primitive_dyadic_root_tower_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission primitive_dyadic_root_tower_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission primitive_dyadic_root_tower_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-176.
-- *Boundaries & Assumptions*: Admission: primitive_dyadic_root_tower_admission. Discharge: as stated in the node.
+- *Boundaries & Assumptions*: Admission: primitive_dyadic_root_tower_terms. Discharge: as stated in the node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['primitive_dyadic_root_tower_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['primitive_dyadic_root_tower_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11447,7 +11973,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-176 to OWE-49 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-49 is registered in admissions_catalog under primitive_dyadic_root_tower_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-49 is registered in terms_catalog under primitive_dyadic_root_tower_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-176.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11459,7 +11985,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-49 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting primitive_dyadic_root_tower_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting primitive_dyadic_root_tower_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-49 DERIVED without Lean formalization.
 
@@ -11474,17 +12000,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission declared_regularity_c...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-180, DER-181....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['declared_regularity_constant_admission'].
+- Admissions dependency: Relies on unpriced inputs ['declared_regularity_constant_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission declared_regularity_constant_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission declared_regularity_constant_terms stays a named hypothesis until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-180, DER-181.
-- *Boundaries & Assumptions*: Admission: declared_regularity_constant_admission. Discharge: as stated in the node.
+- *Boundaries & Assumptions*: Admission: declared_regularity_constant_terms. Discharge: as stated in the node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['declared_regularity_constant_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['declared_regularity_constant_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11495,7 +12021,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-180 to OWE-50 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-50 is registered in admissions_catalog under declared_regularity_constant_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-50 is registered in terms_catalog under declared_regularity_constant_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-180, DER-181.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11507,7 +12033,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-50 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting declared_regularity_constant_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting declared_regularity_constant_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-50 DERIVED without Lean formalization.
 
@@ -11543,7 +12069,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-62, OWE-54, DER-191 to OWE-51 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-51 is registered in admissions_catalog under tm_cost_model_laws.
+- [Adversary 2 - Mechanization] Integration tests that OWE-51 is registered in terms_catalog under tm_cost_model_laws.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-62, OWE-54, DER-191.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11591,7 +12117,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-193, DER-191 to OWE-52 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-52 is registered in admissions_catalog under cook_levin_import.
+- [Adversary 2 - Mechanization] Integration tests that OWE-52 is registered in terms_catalog under cook_levin_import.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-193, DER-191.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11639,7 +12165,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-192 to OWE-53 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-53 is registered in admissions_catalog under karp_np_completeness.
+- [Adversary 2 - Mechanization] Integration tests that OWE-53 is registered in terms_catalog under karp_np_completeness.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-192.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11687,7 +12213,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-187 to OWE-54 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-54 is registered in admissions_catalog under tm_cost_model_laws.
+- [Adversary 2 - Mechanization] Integration tests that OWE-54 is registered in terms_catalog under tm_cost_model_laws.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-187.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11735,7 +12261,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-187 to OWE-55 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-55 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.
+- [Adversary 2 - Mechanization] Integration tests that OWE-55 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-187.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11782,7 +12308,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-186, DER-187 to OWE-56 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-56 is registered in admissions_catalog under unbounded_fresh_mark_supply.
+- [Adversary 2 - Mechanization] Integration tests that OWE-56 is registered in terms_catalog under unbounded_fresh_mark_supply.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-186, DER-187.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11830,7 +12356,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-55, DER-188 to OWE-57 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-57 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.
+- [Adversary 2 - Mechanization] Integration tests that OWE-57 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-55, DER-188.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11878,7 +12404,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-192 to OWE-58 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-58 is registered in admissions_catalog under phi1_coefficient_dichotomy.
+- [Adversary 2 - Mechanization] Integration tests that OWE-58 is registered in terms_catalog under phi1_coefficient_dichotomy.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-192.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11902,20 +12428,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: real_analysis_host_admission s...
+- Formal limitation: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: real_analysis_host_terms stays...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-46, DER-184, DER-185....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_admission'].
+- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: real_analysis_host_admission stays a named admission until the discharge condition is met.
+- *Soundness*: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: real_analysis_host_terms stays a named admission until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-46, DER-184, DER-185.
-- *Boundaries & Assumptions*: Admissions: real_analysis_host_admission. Discharge as stated in the node.
+- *Boundaries & Assumptions*: Admissions: real_analysis_host_terms. Discharge as stated in the node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11926,7 +12452,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-46, DER-184, DER-185 to OWE-59 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-59 is registered in admissions_catalog under real_analysis_host_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-59 is registered in terms_catalog under real_analysis_host_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-46, DER-184, DER-185.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11938,7 +12464,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-59 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting real_analysis_host_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting real_analysis_host_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-59 DERIVED without Lean formalization.
 
@@ -11974,7 +12500,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-183 to OWE-60 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-60 is registered in admissions_catalog under finite_quantum_gate_model.
+- [Adversary 2 - Mechanization] Integration tests that OWE-60 is registered in terms_catalog under finite_quantum_gate_model.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-183.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11998,20 +12524,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: complex_matrix_host_admission ...
+- Formal limitation: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: complex_matrix_host_terms stay...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-194....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['complex_matrix_host_admission'].
+- Admissions dependency: Relies on unpriced inputs ['complex_matrix_host_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: complex_matrix_host_admission stays a named admission until the discharge condition is met.
+- *Soundness*: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: complex_matrix_host_terms stays a named admission until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-194.
-- *Boundaries & Assumptions*: Admissions: complex_matrix_host_admission. Discharge as stated in the node.
+- *Boundaries & Assumptions*: Admissions: complex_matrix_host_terms. Discharge as stated in the node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['complex_matrix_host_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['complex_matrix_host_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -12022,7 +12548,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-194 to OWE-61 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-61 is registered in admissions_catalog under complex_matrix_host_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-61 is registered in terms_catalog under complex_matrix_host_terms.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-194.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12034,7 +12560,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-61 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting complex_matrix_host_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting complex_matrix_host_terms.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-61 DERIVED without Lean formalization.
 
@@ -12070,7 +12596,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-54, DER-191 to OWE-62 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-62 is registered in admissions_catalog under tm_cost_model_laws.
+- [Adversary 2 - Mechanization] Integration tests that OWE-62 is registered in terms_catalog under tm_cost_model_laws.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-54, DER-191.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12118,7 +12644,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-55, DER-188 to OWE-63 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-63 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.
+- [Adversary 2 - Mechanization] Integration tests that OWE-63 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-55, DER-188.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12656,17 +13182,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types....
 - Prose vs code gap: Plan only (docs/cubical_agda_track.md); nothing installed or built....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['univalent_identity_host_admission'].
+- Admissions dependency: Relies on unpriced inputs ['univalent_identity_host_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types.
 - *Prose vs Code*: Plan only (docs/cubical_agda_track.md); nothing installed or built.
-- *Boundaries & Assumptions*: Admission univalent_identity_host_admission, named and used by no derived node.
+- *Boundaries & Assumptions*: Admission univalent_identity_host_terms, named and used by no derived node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['univalent_identity_host_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['univalent_identity_host_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) The structure identity principle for presentations in Cubical Agda.
@@ -12695,17 +13221,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: No theorem is attached. The node lists five obligations and, for each, the finite theorem on main that a continuum statement would have as its finite instances....
 - Prose vs code gap: The carried statements named in the node (phase, iph, amp, amp_compose, the quadratic middle sum, StationaryAt, stationary_iff_variation) are declared in the ci...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['action_continuum_bridge_admission'].
+- Admissions dependency: Relies on unpriced inputs ['action_continuum_bridge_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: No theorem is attached. The node lists five obligations and, for each, the finite theorem on main that a continuum statement would have as its finite instances. Vulnerability: the pairing of each owed item with a finite theorem is a judgement about what the limit should be, and no check in the repository tests that pairing.
 - *Prose vs Code*: The carried statements named in the node (phase, iph, amp, amp_compose, the quadratic middle sum, StationaryAt, stationary_iff_variation) are declared in the cited Lean modules. The readings of hbar as a count of units to the turn and of the end-free factor as a normalisation are marked as readings and have no Lean statement.
-- *Boundaries & Assumptions*: Nothing is discharged. Items (1) to (4) need a host with real numbers and limits (real_analysis_host_admission of OWE-46). OWE-46, OWE-48 and OWE-49 keep their own statements; this node cites them. The list of five items is not claimed to be complete.
+- *Boundaries & Assumptions*: Nothing is discharged. Items (1) to (4) need a host with real numbers and limits (real_analysis_host_terms of OWE-46). OWE-46, OWE-48 and OWE-49 keep their own statements; this node cites them. The list of five items is not claimed to be complete.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['action_continuum_bridge_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['action_continuum_bridge_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) A core-only finite statement toward item (3), for one cost that is not quadratic, would show whether any exact finite form of stationary phase exists beyond DER-347.
@@ -12774,17 +13300,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Open obligation, no Lean statement of its own. DER-349 decides what the fibre criterion says about a justified no-change, the kinds of local green and global re...
 - Prose vs code gap: Statement in dag/derivation_dag.json and dag/derivations/integration/der_349_accountability_instances.md. The finding that no audited proposal type has a no-cha...
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['accountability_operational_binding_admission'].
+- Admissions dependency: Relies on unpriced inputs ['accountability_operational_binding_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open obligation, no Lean statement of its own. DER-349 decides what the fibre criterion says about a justified no-change, the kinds of local green and global red and obligations over supplied models; it does not decide anything about a running system, an institution or the world outside the admitted model.
 - *Prose vs Code*: Statement in dag/derivation_dag.json and dag/derivations/integration/der_349_accountability_instances.md. The finding that no audited proposal type has a no-change variant comes from a reading of the source repositories at fixed commits on 2026-11-14 and is not bound to a hash in this repository.
-- *Boundaries & Assumptions*: Admission: accountability_operational_binding_admission. Citing DER-349, a passing fixture run, or a signature by a labelled role does not discharge any item. Item (5), model membership, cannot be discharged by replay inside the model.
+- *Boundaries & Assumptions*: Admission: accountability_operational_binding_terms. Citing DER-349, a passing fixture run, or a signature by a labelled role does not discharge any item. Item (5), model membership, cannot be discharged by replay inside the model.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['accountability_operational_binding_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['accountability_operational_binding_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] A formal statement of authority that does not reduce to equality of supplied labels
@@ -12819,7 +13345,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiabi...
 - Prose vs code gap: The conditional mean-value premise and the separate constructed rational example are explicit in the F3 derivation....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_admission'].
+- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9127 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original fractional-power/clipped curve and grid optimizer Rust port remains open. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
@@ -12829,7 +13355,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] The original clipped floating-point curve and optimizer port remain pending.
@@ -12858,7 +13384,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Same-author formal review, not an independent adversary: Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, pos...
 - Prose vs code gap: Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_admission'].
+- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Same-author formal review, not an independent adversary: Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, positivity and exp(a+b)=exp(a)*exp(b), and instantiate the F4 GibbsWeight with exp(-J). DER-9128 supplies the finite normalization theorem and the algebra conditional on that weight law, plus a nonconstant dyadic natural-energy instance; it does not identify that instance with the real exponential. Source floating-point checks are finite execution evidence rather than the missing analytic realization. Full F4 migration remains open.
@@ -12868,7 +13394,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Real exponential fixtures remain unavailable until the source-compatible analytic host is constructed.
@@ -40478,6 +41004,83 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `OWE-10700` — BOX-ANGLE-TERMS: Box-angle term: each box cell contributes one quarter turn at each of its edges, whatever its side lengths
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10701` — SIMPLICIAL-REGGE-STEP-AND-BOUNDARY-TERM: Simplicial Regge step with length-dependent angles, and a boundary term
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10702` — SU2-LADDER-TERMS: Spin ladder terms: weights -j..j with squared raising coefficient (j - m)(j + m + 1), and the area reading of the Casimir
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10703` — SU2-RACAH-TERMS: Racah formula for 6j symbols: supplied, not derived from recoupling
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10704` — GRAVITY-UNITS: Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10705` — GRAVITY-MATTER-COUPLING: Coupling to matter: no stress-energy source enters any finite gravity node
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10706` — GRAVITY-CONTINUUM-LIMIT: Any limit: refinement of box or simplicial complexes toward a smooth geometry
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -40489,7 +41092,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting higher semi-simplicial cochain complex...
 - Prose vs code gap: Prose roadmap envisions higher semi-simplicial extensions. Zero lines of code exist in this repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['higher_simplicial_carrier_admission'].
+- Admissions dependency: Relies on unpriced inputs ['higher_simplicial_carrier_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting higher semi-simplicial cochain complexes and non-abelian presheaf cohomology. Entirely unformalized and unmechanized.
@@ -40499,7 +41102,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 9, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['higher_simplicial_carrier_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['higher_simplicial_carrier_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Constructive Lean formalization of semi-simplicial cochain complexes
@@ -40512,7 +41115,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test linking IMG-01 with DER-55 pentachoron exactness.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-13', 'DER-15', 'DER-30'] satisfy type preconditions and invariants of IMG-01.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of IMG-01 satisfy input contracts for dependent nodes ['IMG-07', 'IMG-08'].
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['higher_simplicial_carrier_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['higher_simplicial_carrier_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Presheaf cohomology calculation on a triangulated manifold.
@@ -40538,7 +41141,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting observer functors, causal diamonds, an...
 - Prose vs code gap: Prose discusses causal diamonds and clock synchronization. Zero formal code exists in the repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['causal_poset_window_admission'].
+- Admissions dependency: Relies on unpriced inputs ['causal_poset_window_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting observer functors, causal diamonds, and local clock synchronization.
@@ -40548,7 +41151,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['causal_poset_window_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['causal_poset_window_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean formalization of poset causal diamond topologies
@@ -40561,7 +41164,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test connecting IMG-02 to OWE-05 causal diamond gap.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-12'] satisfy type preconditions and invariants of IMG-02.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-02 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['causal_poset_window_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['causal_poset_window_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Multi-observer causal network simulation verifying synchronization without global clock.
@@ -40587,7 +41190,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting L1-to-L2 Parseval phase bridge and com...
 - Prose vs code gap: Prose envisions deriving complex quantum amplitudes from discrete L1 defect norms. Zero formal definitions or proofs exist in the repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['parseval_l2_pairing_admission'].
+- Admissions dependency: Relies on unpriced inputs ['parseval_l2_pairing_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting L1-to-L2 Parseval phase bridge and complex Hilbert amplitude emergence.
@@ -40597,7 +41200,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 34, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['parseval_l2_pairing_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['parseval_l2_pairing_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean formalization of Parseval identity on discrete finite sequences
@@ -40610,7 +41213,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test between IMG-03 and DER-30 L1 optimization.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-13', 'OWE-09'] satisfy type preconditions and invariants of IMG-03.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of IMG-03 satisfy input contracts for dependent nodes ['IMG-04', 'IMG-06'].
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['parseval_l2_pairing_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['parseval_l2_pairing_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Verification of amplitude extraction from discrete defect distributions.
@@ -40636,7 +41239,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting finite quantum mechanics: Born rule, f...
 - Prose vs code gap: Prose outlines quantum measurement foundations. No quantum state vectors, density matrices, or CPTP channel formalizations exist in this codebase....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['frame_additivity_admission'].
+- Admissions dependency: Relies on unpriced inputs ['frame_additivity_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting finite quantum mechanics: Born rule, finite Gleason frame, and CPTP channels.
@@ -40646,7 +41249,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 20, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['frame_additivity_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['frame_additivity_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean constructive formalization of finite frame functions on C^3
@@ -40659,7 +41262,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test between IMG-04 and IMG-03 Hilbert amplitude emergence.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-03'] satisfy type preconditions and invariants of IMG-04.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of IMG-04 satisfy input contracts for dependent nodes ['IMG-05'].
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['frame_additivity_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['frame_additivity_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Quantum state tomography simulation validating Born rule probabilities.
@@ -40685,7 +41288,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting Mutually Unbiased Bases (MUB), tensor ...
 - Prose vs code gap: Prose references MUB existence across prime power dimensions. Zero formal code exists in the repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['composite_tensor_pairing_admission'].
+- Admissions dependency: Relies on unpriced inputs ['composite_tensor_pairing_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting Mutually Unbiased Bases (MUB), tensor composite systems, and entanglement.
@@ -40695,7 +41298,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 127, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['composite_tensor_pairing_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['composite_tensor_pairing_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean formalization of MUB overlap condition |<u|v>|^2 = 1/d
@@ -40708,7 +41311,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test linking IMG-05 with IMG-04 finite quantum mechanics.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-04'] satisfy type preconditions and invariants of IMG-05.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-05 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['composite_tensor_pairing_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['composite_tensor_pairing_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Bell inequality violation simulation on bipartite entangled MUB states.
@@ -40734,7 +41337,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting discrete action variational principle,...
 - Prose vs code gap: Prose describes discrete variational principles. Zero formal code exists in the repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['discrete_variational_stationarity_admission'].
+- Admissions dependency: Relies on unpriced inputs ['discrete_variational_stationarity_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting discrete action variational principle, Noether conservation, and canonical pairs.
@@ -40744,7 +41347,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['discrete_variational_stationarity_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['discrete_variational_stationarity_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean formalization of discrete Euler-Lagrange equations on graphs
@@ -40757,7 +41360,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test between IMG-06 and DER-18 monotonic no-return.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-03'] satisfy type preconditions and invariants of IMG-06.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-06 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['discrete_variational_stationarity_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['discrete_variational_stationarity_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Discrete trajectory simulation confirming energy and momentum conservation.
@@ -40783,7 +41386,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting finite lattice gauge theory: U(1) QED,...
 - Prose vs code gap: Prose references Standard Model gauge groups on discrete lattices. Zero formal code exists in the repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['gauge_group_fiber_admission'].
+- Admissions dependency: Relies on unpriced inputs ['gauge_group_fiber_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting finite lattice gauge theory: U(1) QED, SU(2)xU(1) Electroweak, and SU(3) Color.
@@ -40793,7 +41396,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['gauge_group_fiber_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['gauge_group_fiber_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean formalization of Wilson loop trace identities for finite subgroups of SU
@@ -40806,7 +41409,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test connecting IMG-07 to DER-55 pentachoron exactness.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-01'] satisfy type preconditions and invariants of IMG-07.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-07 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['gauge_group_fiber_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['gauge_group_fiber_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Lattice Monte Carlo simulation evaluating plaquette expectation values.
@@ -40832,7 +41435,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting simplicial 3D/4D Regge-Barbero-Immirzi...
 - Prose vs code gap: Prose outlines discrete quantum gravity. Zero formal code exists in the repository (DER-53 only handles single tetrahedron integer arithmetic)....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['simplicial_metric_edge_admission'].
+- Admissions dependency: Relies on unpriced inputs ['simplicial_metric_edge_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting simplicial 3D/4D Regge-Barbero-Immirzi gravity and discrete Einstein-Hilbert action.
@@ -40842,7 +41445,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['simplicial_metric_edge_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['simplicial_metric_edge_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean formalization of 4D Regge action on simplicial 4-manifolds
@@ -40855,7 +41458,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test linking IMG-08 with DER-53 discrete Gauss-Bonnet.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-01', 'DER-53'] satisfy type preconditions and invariants of IMG-08.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-08 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['simplicial_metric_edge_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['simplicial_metric_edge_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] 4D simplicial gravity evolution simulation checking discrete Bianchi identity preservation.
@@ -40881,7 +41484,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting finite constructor theory, irreversibi...
 - Prose vs code gap: Prose discusses constructor theory principles (achievable vs precluded tasks, thermodynamic cost). Zero formal code exists in the repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['bath_partition_admission'].
+- Admissions dependency: Relies on unpriced inputs ['bath_partition_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting finite constructor theory, irreversibility, and Landauer erasure cost.
@@ -40891,7 +41494,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['bath_partition_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['bath_partition_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean formalization of constructor task algebra
@@ -40904,7 +41507,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test connecting IMG-09 to DER-10 memory packet retention.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-10', 'DER-18'] satisfy type preconditions and invariants of IMG-09.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-09 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['bath_partition_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['bath_partition_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Constructor engine execution demonstrating thermodynamic irreversibility.
@@ -40930,7 +41533,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting self-hosting Cosmos internal mathemati...
 - Prose vs code gap: Prose outlines reflective self-hosting of the metatheory. Zero formal code exists in the repository....
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['internal_syntax_encoding_admission'].
+- Admissions dependency: Relies on unpriced inputs ['internal_syntax_encoding_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems and 0 Python check scripts. Prospective downstream stage targeting self-hosting Cosmos internal mathematics, proof checker, and reflective closure.
@@ -40940,7 +41543,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['internal_syntax_encoding_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['internal_syntax_encoding_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Constructive Lean formalization of a self-verifying proof checker for core formulas
@@ -40953,7 +41556,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test linking IMG-10 to DER-16 constitutional initiality.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-17'] satisfy type preconditions and invariants of IMG-10.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-10 exports valid terminal invariants or extension interfaces.
-- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['internal_syntax_encoding_admission']) are enforced without silent omission.
+- [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['internal_syntax_encoding_terms']) are enforced without silent omission.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Self-verification run where the system compiles and certifies its own codebase.
@@ -41354,7 +41957,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-65` — WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS: Cleared-Denominator Meron Action Constants, Plaquette Frustration Thresholds, and Thermodynamic Scaling Bounds
+#### `DER-65` — WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS: Cleared-Denominator Meron Action and Thermodynamic Scaling Constants (Arithmetic Only)
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs']`
@@ -42169,7 +42772,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 9 Lean theorems in TwoMoves.lean under propext and Quot.sound. Conditional on reciprocity (OWE-14), capacity conservation (OWE-15), and sqrt(2) ...
 - Prose vs code gap: Prose describes Slices S7-S8 as conditional recovery of the polar pairing and uniqueness under the Two Moves. Lean code axiomatizes N : V -> Int via hypothesis ...
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'reciprocity_admission', 'capacity_conservation_admission', 'sqrt2_scalar_action_admission'].
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'reciprocity_terms', 'capacity_conservation_terms', 'sqrt2_scalar_action_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Verified across 9 Lean theorems in TwoMoves.lean under propext and Quot.sound. Conditional on reciprocity (OWE-14), capacity conservation (OWE-15), and sqrt(2) scalar action (OWE-16), derives polar bi-additivity, integer homogeneity, discrete Cauchy-Schwarz polar(u,v)^2 <= 16*N(u)*N(v), reciprocity, and integer readout uniqueness. Vulnerability: Homogeneity is established over integers Z (polar_int_homogeneous); extension to quadratic-surd scalars in Z[sqrt(2)] requires the external admission OWE-16.
@@ -42179,7 +42782,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 12, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'reciprocity_admission', 'capacity_conservation_admission', 'sqrt2_scalar_action_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'reciprocity_terms', 'capacity_conservation_terms', 'sqrt2_scalar_action_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean theorem instantiating TwoMoves hypotheses on the concrete 2D integer quadratic form N(x,y) = x^2 + y^2
@@ -44599,8 +45202,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-11300` — SHIFT-SUM-PHI1-TRANSLATION: Least shift sum and Phi_1: twice Phi_1 on the complete graph for antisymmetric tables, with the loop and two-way residue no shift moves
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/shift_sum_phi_one.rs', 'code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs', 'code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/shift_sum_phi_one.rs', 'code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs', 'code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
@@ -44758,30 +45361,30 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_h...
 - Prose vs code gap: Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstra...
-- Admissions dependency: Relies on unpriced inputs ['sqrt2_homogeneity_admission'].
+- Admissions dependency: Relies on unpriced inputs ['sqrt2_homogeneity_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_homogeneous_on_grid). Tracks sqrt(2)-homogeneity of an abstract readout on pair scalars (sqrt2_homogeneity_admission) as a priced admission.
+- *Soundness*: Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_homogeneous_on_grid). Tracks sqrt(2)-homogeneity of an abstract readout on pair scalars (sqrt2_homogeneity_terms) as a priced admission.
 - *Prose vs Code*: Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstract readout law priced by OWE-17.
 - *Boundaries & Assumptions*: Boundary conditions: Pair scalar sqrt2 = (0, 1); 25-point Rt2 grid [-2..2]^2.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['sqrt2_homogeneity_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['sqrt2_homogeneity_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Lean proof of general gConj sqrt
 - [Adversary 1 - Formal Soundness] -homogeneity for all x : Rt2
 - [Adversary 1 - Formal Soundness] Python unit test checking non-homogeneous readout rivals under multiplication by sqrt2.
-- [Adversary 2 - Mechanization] Unit tests verifying OWE-17 bucket, status_detail, and sqrt2_homogeneity_admission in derivation_dag.json.
+- [Adversary 2 - Mechanization] Unit tests verifying OWE-17 bucket, status_detail, and sqrt2_homogeneity_terms in derivation_dag.json.
 - [Adversary 2 - Mechanization] Scalar homogeneity unit tests checking gQuad and gConj under multiplication by sqrt2 = (0, 1).
 - [Adversary 2 - Mechanization] Documentation unit tests confirming 02_glossary.md and 05_dag_changes.md record OWE-17.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test linking DER-85 normalized comparison theorems to OWE-17 sqrt2_homogeneity_admission.
+- [Adversary 1 - Formal Soundness] Seam test linking DER-85 normalized comparison theorems to OWE-17 sqrt2_homogeneity_terms.
 - [Adversary 2 - Mechanization] Integration tests verifying gates edge from OWE-17 to IMG-03.
-- [Adversary 2 - Mechanization] Catalog integration tests confirming sqrt2_homogeneity_admission maps to OWE-17.
+- [Adversary 2 - Mechanization] Catalog integration tests confirming sqrt2_homogeneity_terms maps to OWE-17.
 - [Adversary 2 - Mechanization] Audit integration tests checking that OWE-17 is classified as NON_PERFECTED in tripartite_correspondence_audit.json.
 
 **Missing End-to-End Tests**:
@@ -44793,7 +45396,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Change OWE-17 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED; verify validator fails closed.
 - [Adversary 2 - Mechanization] Unearned promotion mutation tests setting OWE-17 bucket to DERIVED and verifying validator failure.
-- [Adversary 2 - Mechanization] Catalog removal mutation tests deleting sqrt2_homogeneity_admission.
+- [Adversary 2 - Mechanization] Catalog removal mutation tests deleting sqrt2_homogeneity_terms.
 - [Adversary 2 - Mechanization] Claim hygiene mutation tests injecting forbidden words into OWE-17 statement and verifying rejection.
 
 ---
@@ -50046,7 +50649,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `TFQ-0676` — PGW-WDP-SC29-MERON-LIMIT: Wdp Sc29 Meron Thermo Limit Kotecky Preiss Convergence
+#### `TFQ-0676` — PGW-WDP-SC29-MERON-LIMIT: Wdp Sc29 Meron Thermo Limit Rational Constants (Arithmetic Only)
 
 - **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs']`
@@ -51256,7 +51859,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9700` — QM020-HILBERT-LIFT-FINITE-COMPLETION: Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 53 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_hilbert_lift_completion.rs', 'code/rust/checks/checks_g09/tests/test_hilbert_lift_completion_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -51266,7 +51869,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9701` — QM020-BORN-NORMALIZATION-LAWS: Born normalization laws, the finite l1 defect, Hadamard mixing and the trace form on two-by-two Hermitian matrices
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 63 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_born_normalization_laws.rs', 'code/rust/checks/checks_g09/tests/test_born_normalization_laws_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -54364,7 +54967,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: 80 Lean theorems in LocalTomographyTensor.lean; every one depends on at most propext and Quot.sound (2 on none). Vulnerability: all matrix data are integer or Gaussian-integer numerators of rational data; positivity is given by explicit Gram or Lagrange identities, never by eigenvalues; the separability statement covers finite nonnegative integer mixtures of unnormalised product projectors, which is the cleared form of rational mixtures, not the closed real cone.
 - *Prose vs Code*: The legacy prose states the selection d = 0 or d = 2 (unrestricted) and d = 2 for d > 0; the source states the selection for multiplicativity over all n, m >= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity (dimension_identity). For d in {1, 2} the count equality is equivalent to the products filling the composite (cited, not stated). The source's displayed computation of the witness on the dephased Bell mixture gives 1/4, an arithmetic slip that its own note corrects; the Lean carries 0 (bell_mixture_collision). The legacy Pauli Y statement is carried for every integer R with R^2 = k^2 I, k != 0, with no symmetry assumed (no_real_pauli_y). The legacy bilinear interface requires two symmetric factors and homogeneity; the Lean carries one symmetric factor (real_product_orthogonality) and derives homogeneity from additivity over Int (additive_int_linear).
-- *Boundaries & Assumptions*: Boundary conditions: n = 1 or m = 1 (K_trivial_factor; mutation M3 refutes dropping n >= 2), d = 0 (mutation M7), c = 0 in bell_not_separable (M18), k = 0 in uniform_table_entangled (M20), q = 0 in psiU_product_iff and phase_gate_entangles (M25, M32), non-unitary V in no_signalling (M24), k^2 I square condition in no_real_pauli_y (M33), Kraus sum in no_signalling_channel (M37), d = 0 in der72_case (M40), u = 1 in phase_gate_entangles (M44). Unstated assumption made explicit: the composite pairing tr(rho (A (x) B)) is declared as composite_tensor_pairing_admission and is not derived.
+- *Boundaries & Assumptions*: Boundary conditions: n = 1 or m = 1 (K_trivial_factor; mutation M3 refutes dropping n >= 2), d = 0 (mutation M7), c = 0 in bell_not_separable (M18), k = 0 in uniform_table_entangled (M20), q = 0 in psiU_product_iff and phase_gate_entangles (M25, M32), non-unitary V in no_signalling (M24), k^2 I square condition in no_real_pauli_y (M33), Kraus sum in no_signalling_channel (M37), d = 0 in der72_case (M40), u = 1 in phase_gate_entangles (M44). Unstated assumption made explicit: the composite pairing tr(rho (A (x) B)) is declared as composite_tensor_pairing_terms and is not derived.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
@@ -54741,7 +55344,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_activation_density.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f3_mean_value_witness_admission'].
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f3_mean_value_witness_terms'].
 
 **Independent adversarial review pending.**
 
@@ -54753,7 +55356,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Same-author formal review, not an independent adversary: For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive su...
 - Prose vs code gap: Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization....
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f4_real_gibbs_weight_admission'].
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f4_real_gibbs_weight_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Same-author formal review, not an independent adversary: For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive sum of expert products is equivalent to at least one candidate having every expert score positive. Empty joint support has zero denominator and is refused. Under a positive denominator, normalized masses are nonnegative, bounded by one and sum to one; any zero expert factor vetoes its candidate. For a supplied positive Gibbs weight with weight(0)=1 and weight(a+b)=weight(a)*weight(b), candidate-independent positive expert constants factor out and cancel, leaving the weight of the summed energy over its finite normalizer. A nonconstant dyadic natural-energy instance and exact source rational fixtures are checked. Thirty-two Lean declarations reuse the existing constructive ordered-field and rational host. The Rust source port retains log-domain scaling, full validation after zero factors, the original two distributions and the 1100-expert underflow fixture. Actual Lean and independent integer-product Rust agree on 21297 matrices. The literal real exponential and its law are not constructed; no floating-point all-input accuracy or empirical reliability claim is made. Full F4 import and LGGR deletion eligibility remain false.
@@ -54763,7 +55366,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
-- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'f4_real_gibbs_weight_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'f4_real_gibbs_weight_terms'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] Real exponential fixtures remain unavailable until the source-compatible analytic host is constructed.
@@ -55007,10 +55610,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `DER-11100` — TALLY-LADDER: Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report
+#### `DER-11100` — TALLY-LADDER: Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 36 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_tally_ladder.rs', 'code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs']`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 97 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_tally_ladder.rs', 'code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -55071,7 +55674,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9707` — HYP-B2-INCREMENTAL-F2-REPAIR: Incremental F2 syndrome, dual-basis maintenance and rank-one row-update repair
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 47 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g04/tests/test_bench_incremental_repair.rs', 'code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57076,7 +57679,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9709` — HYP-N2-FERMAT-NUMBERS-EULER-LUCAS: Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 59 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/tests/test_fermat_witness.rs', 'code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57086,7 +57689,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9800` — BOOKED-PHASE-KERNEL: Booked-phase branch kernel: booking a prefix of a Boolean phase presentation into 2^k AQ branches
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57096,7 +57699,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9801` — BOOKED-PHASE-AQ-EVALUATOR: Exact evaluator for affine-quadratic phase sums with a polynomial step bound
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 59 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57106,7 +57709,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9802` — BOOKED-PHASE-CLIFFORD-AMPLITUDE: Clifford circuits compile to affine-quadratic path sums (amplitude-level Gottesman-Knill)
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 33 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57116,7 +57719,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9803` — BOOKED-PHASE-BOOKING-COMPARISON: Coordinate booking on Clifford+CCZ phases is a cubic hitting set, with comparison fixtures
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57126,7 +57729,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9804` — BOOKED-PHASE-AFFINE-BOOKING: Booking affine forms instead of coordinates
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57136,7 +57739,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9805` — BOOKED-PHASE-CCZ-COMPILER: Clifford+CCZ circuits compile with one booked form per CCZ gate
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57146,7 +57749,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9806` — BOOKED-PHASE-SUPPORT-AWARE-REDUCTION: Support-aware reduction of booked cubic terms
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57156,7 +57759,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9807` — BOOKED-PHASE-AFFINE-VS-COORDINATE: Affine booking can be smaller than coordinate booking
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57166,7 +57769,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9808` — BOOKED-PHASE-BOOKING-LOWER-BOUND: Third-difference lower bound for affine booking
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57176,7 +57779,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9809` — BOOKED-PHASE-TWO-CCZ-MINIMUM: Two disjoint CCZ phases need two affine bookings
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57186,7 +57789,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9810` — BOOKED-PHASE-BOOKING-INVARIANCE: Bookability is invariant under invertible affine changes of variables
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57196,7 +57799,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9811` — BOOKED-PHASE-AQ-EQUIVALENCE: Pointwise equivalence test for affine-quadratic presentations
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57206,7 +57809,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9812` — BOOKED-PHASE-CLIFFORD-STATE-EQUIVALENCE: Output-state equivalence of Clifford circuits from the zero state
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57216,7 +57819,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9813` — BOOKED-PHASE-CHOI-INNER-PRODUCT: The Choi inner product of two Clifford circuits as one AQ evaluation
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57226,7 +57829,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9814` — BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE: Clifford map equivalence up to a nonzero scalar
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57236,7 +57839,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9815` — BOOKED-PHASE-NORMALISED-CLIFFORD-EQUIVALENCE: Normalised Clifford map equivalence up to a global phase
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57246,7 +57849,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9816` — BOOKED-PHASE-CCZ-MAP-EQUIVALENCE: Clifford+CCZ map equivalence up to a phase
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57256,7 +57859,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9817` — BOOKED-PHASE-SCALED-UNITARITY: Scaled unitarity of unnormalised Clifford+CCZ runs and a one-evaluation equivalence test
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57266,7 +57869,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9818` — BOOKED-PHASE-CHECKED-EQUIVALENCE: Checked equivalence procedures that refuse malformed circuits
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57276,7 +57879,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9820` — CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES: The half swap and the quarter turn generate the single-qubit Clifford group (24 classes, 6 pointing rays)
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57286,7 +57889,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9821` — CHEAP-PHASES-SYMPLECTIC-PRESENTATION: Conjugation by the cheap gates is a symplectic F2 map plus signs (24 = 4 x 6; all 720 of Sp(4, F2))
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57296,7 +57899,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9822` — CHEAP-PHASES-WEIGHTS-FROM-TABLE: Stabilizer states have weights 0 or 1/2^k, with k read from the stabilizer table (one and two registers)
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57306,7 +57909,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9823` — CHEAP-PHASES-EIGHTH-TURN-BOUNDARY: The eighth turn T leaves the cheap set: T X T^H is no Pauli up to phase and H T has infinite order
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 29 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57316,7 +57919,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9824` — CHEAP-PHASES-QUTRIT-WIGNER: Qutrit stabilizer states have Wigner tables that glue; states past them carry negative mass
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57987,47 +58590,47 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9164` | `RATIONAL-FORM-TRANSPORT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9165` | `BELL-FRAGMENT-GLUING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9166` | `TRIANGLE-NEGATIVE-MASS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 36 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 53 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 97 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 53 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9702` | `LGGR-F2-FUNDAMENTAL-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 70 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9703` | `LGGR-F2-DYADIC-SCHEDULES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 92 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9704` | `LGGR-F2-COMPATIBILITY-PROBE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9705` | `LGGR-F2-SCORE-BOUNDS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 106 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9706` | `LGGR-F2-REAL-HOST-REDUCTIONS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 87 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9707` | `HYP-B2-INCREMENTAL-F2-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 47 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9707` | `HYP-B2-INCREMENTAL-F2-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 47 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9708` | `RATIONAL-LORENTZ-BOOST-INTERVAL` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9709` | `HYP-N2-FERMAT-NUMBERS-EULER-LUCAS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9710` | `HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 156 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9711` | `LGGR-BATCH01-COCHAINS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9712` | `LGGR-BATCH01-COMPLETION-FINITE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9713` | `LGGR-BATCH01-CONTEXTUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9714` | `LGGR-BATCH01-FINITE-STRUCTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9715` | `LGGR-BATCH01-HISTORIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9716` | `LGGR-BATCH01-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9717` | `LGGR-BATCH01-HOST-RULE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9718` | `LGGR-BATCH01-REPORTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 30 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9709` | `HYP-N2-FERMAT-NUMBERS-EULER-LUCAS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9710` | `HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 156 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9711` | `LGGR-BATCH01-COCHAINS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9712` | `LGGR-BATCH01-COMPLETION-FINITE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9713` | `LGGR-BATCH01-CONTEXTUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9714` | `LGGR-BATCH01-FINITE-STRUCTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9715` | `LGGR-BATCH01-HISTORIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9716` | `LGGR-BATCH01-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9717` | `LGGR-BATCH01-HOST-RULE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9718` | `LGGR-BATCH01-REPORTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 30 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9719` | `WIR-INVOLUTION-PRIMITIVE-TRIAL` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 26 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9720` | `WIR-INVOLUTION-POST-MERGE-REVIEW` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9800` | `BOOKED-PHASE-KERNEL` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9801` | `BOOKED-PHASE-AQ-EVALUATOR` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9802` | `BOOKED-PHASE-CLIFFORD-AMPLITUDE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 33 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9803` | `BOOKED-PHASE-BOOKING-COMPARISON` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9804` | `BOOKED-PHASE-AFFINE-BOOKING` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9805` | `BOOKED-PHASE-CCZ-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9806` | `BOOKED-PHASE-SUPPORT-AWARE-REDUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9807` | `BOOKED-PHASE-AFFINE-VS-COORDINATE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9808` | `BOOKED-PHASE-BOOKING-LOWER-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9809` | `BOOKED-PHASE-TWO-CCZ-MINIMUM` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9810` | `BOOKED-PHASE-BOOKING-INVARIANCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9811` | `BOOKED-PHASE-AQ-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9812` | `BOOKED-PHASE-CLIFFORD-STATE-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9813` | `BOOKED-PHASE-CHOI-INNER-PRODUCT` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9814` | `BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9815` | `BOOKED-PHASE-NORMALISED-CLIFFORD-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9816` | `BOOKED-PHASE-CCZ-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9817` | `BOOKED-PHASE-SCALED-UNITARITY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 31 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9818` | `BOOKED-PHASE-CHECKED-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9800` | `BOOKED-PHASE-KERNEL` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9801` | `BOOKED-PHASE-AQ-EVALUATOR` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9802` | `BOOKED-PHASE-CLIFFORD-AMPLITUDE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 33 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9803` | `BOOKED-PHASE-BOOKING-COMPARISON` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9804` | `BOOKED-PHASE-AFFINE-BOOKING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9805` | `BOOKED-PHASE-CCZ-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9806` | `BOOKED-PHASE-SUPPORT-AWARE-REDUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9807` | `BOOKED-PHASE-AFFINE-VS-COORDINATE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9808` | `BOOKED-PHASE-BOOKING-LOWER-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9809` | `BOOKED-PHASE-TWO-CCZ-MINIMUM` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9810` | `BOOKED-PHASE-BOOKING-INVARIANCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9811` | `BOOKED-PHASE-AQ-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9812` | `BOOKED-PHASE-CLIFFORD-STATE-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9813` | `BOOKED-PHASE-CHOI-INNER-PRODUCT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9814` | `BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9815` | `BOOKED-PHASE-NORMALISED-CLIFFORD-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9816` | `BOOKED-PHASE-CCZ-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9817` | `BOOKED-PHASE-SCALED-UNITARITY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 31 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9818` | `BOOKED-PHASE-CHECKED-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3000` | `INTAKE-HUB-2026-11-16` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3001` | `INTAKE-3001` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3002` | `INTAKE-3002` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -60509,11 +61112,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-5020` | `H3-TWENTYTHIRD-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-5021` | `H3-TWENTYFOURTH-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-5022` | `H3-TWENTYFIFTH-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9820` | `CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9821` | `CHEAP-PHASES-SYMPLECTIC-PRESENTATION` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9822` | `CHEAP-PHASES-WEIGHTS-FROM-TABLE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9823` | `CHEAP-PHASES-EIGHTH-TURN-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 29 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9824` | `CHEAP-PHASES-QUTRIT-WIGNER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9820` | `CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9821` | `CHEAP-PHASES-SYMPLECTIC-PRESENTATION` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9822` | `CHEAP-PHASES-WEIGHTS-FROM-TABLE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9823` | `CHEAP-PHASES-EIGHTH-TURN-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 29 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9824` | `CHEAP-PHASES-QUTRIT-WIGNER` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10500` | `CW-M01-PREFIX-SPENDING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10501` | `CW-M01-TOTAL-DESCENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10502` | `CW-M01-CHECKED-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -60699,13 +61302,57 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-10561` | `CW-M15-STOP` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10562` | `CW-M15-RANK` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-8030` | `CW-M15-PROSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10563` | `CW-M16-CARD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10564` | `CW-M16-FIBRE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10565` | `CW-M16-QUERY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10566` | `CW-M16-RESERVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10567` | `CW-M16-GROWTH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8031` | `CW-M16-PROSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10568` | `CW-M17-CATALOGUE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10569` | `CW-M18-FIXTURES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10570` | `CW-M19-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10571` | `CW-M20-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10572` | `CW-M21-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10573` | `CW-M22-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10574` | `CW-M23-PROGRAMME` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10575` | `CW-M24-ADAPTIVE-QUERIES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10576` | `CW-M25-BOUNDED-LOSS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 135 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10577` | `CW-M26-PAIRWISE-OBSTRUCTION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10578` | `CW-M27-CONTEXT-GRAPH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10579` | `CW-M28-JOINT-STOP` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10580` | `CW-M29-DIVERGENCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10581` | `CW-M30-REPLAY-OBS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10582` | `CW-M31-REPLAY-INS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10583` | `CW-M32-REPLAY-DEC` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10584` | `CW-M33-REPLAY-SIT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10585` | `CW-M34-REPLAY-MAT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10586` | `CW-M35-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10587` | `CW-M24-CAP-ELIMINATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10588` | `CW-M24-GUARDED-PLANNER` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10589` | `CW-M24-CHECKED-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10590` | `CW-M24-PREFIX-BUDGET` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10591` | `CW-M24-INTERVENTION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 43 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10592` | `CW-M24-MINIMUM-RSI` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10593` | `CW-M27-SUPPORT-GLUING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10594` | `CW-M28-LATENCY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 62 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10595` | `CW-M28-REPORT-FIBRES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10596` | `CW-M28-GROUNDED-RANKING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 33 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10597` | `CW-M28-SHARED-RANKING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10598` | `CW-M28-WHOLE-FIBRE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10599` | `CW-M29-FIBRE-MINIMAX` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10600` | `CW-M29-INQUIRY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10601` | `CW-M29-INSTITUTIONS-CORE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10602` | `CW-M29-PROOF-KNOWLEDGE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8032` | `CW-RAT-LEAN-OWED` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8033` | `CW-PY-REPLAY-PORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8034` | `CW-M29-INSTITUTION-RECEIPT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11000` | `PEEL-ONE-FORM` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9000` | `PEEL-ONE-FORM-CANDIDATE-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11010` | `SEQUENTIAL-RETENTION-CONFLICT-GRAPH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9010` | `SEQUENTIAL-RETENTION-EVERY-LATER-REPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-704` | `UNORDERED-POINTING-INITIALITY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-11300` | `SHIFT-SUM-PHI1-TRANSLATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-11301` | `CORNER-FRAME-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11300` | `SHIFT-SUM-PHI1-TRANSLATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11301` | `CORNER-FRAME-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9300` | `FOLD-TRANSPORT-RULE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9301` | `SHIFT-SUM-PHI1-NON-ANTISYMMETRIC` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11020` | `HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -60718,6 +61365,20 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-707` | `LABEL-EXCHANGE-SAT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-708` | `LINK-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-709` | `TAGGED-CARRIER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12200` | `MAPS-TEST-ZMOD-READOUT-DESCENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10200` | `MAPS-TEST-OTHER-NUMBER-FAMILIES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10201` | `MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12201` | `MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12700` | `BOX-REGGE-EXACT-STEP` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 23 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10700` | `BOX-ANGLE-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10701` | `SIMPLICIAL-REGGE-STEP-AND-BOUNDARY-TERM` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12701` | `AREA-SPECTRUM-LADDER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12702` | `SIX-J-EXACT-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10702` | `SU2-LADDER-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10703` | `SU2-RACAH-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10704` | `GRAVITY-UNITS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10705` | `GRAVITY-MATTER-COUPLING` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10706` | `GRAVITY-CONTINUUM-LIMIT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

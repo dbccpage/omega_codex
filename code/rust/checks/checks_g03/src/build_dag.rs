@@ -231,8 +231,8 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
         ("title", J::Str(c.title)),
         ("statement", J::Str(c.statement)),
         ("research_map_refs", J::strs(&c.refs)),
-        ("unpriced_inputs_or_admissions", J::strs(&["S0_lean_core_host"])),
-        ("defines_admissions", J::Arr(Vec::new())),
+        ("holds_on", J::strs(&["S0_lean_core_host"])),
+        ("defines_terms", J::Arr(Vec::new())),
         ("lean_module", J::s(c.module)),
         ("lean_theorems", J::strs(&theorems)),
         ("rust_module", rust_module.map(|m| J::Str(m)).unwrap_or(J::Null)),
@@ -256,7 +256,7 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
 }
 
 fn owe01_edge(nid: &str) -> J {
-    edge("OWE-01", nid, "requires_admission", format!("Node {nid} requires explicit admission(s) provided by OWE-01."))
+    edge("OWE-01", nid, "supplies_terms", format!("Node {nid} requires explicit admission(s) provided by OWE-01."))
 }
 
 fn ids(v: &J, key: &str) -> Vec<String> {
@@ -551,10 +551,10 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         ("statement", J::s(DER_86_STATEMENT)),
         ("research_map_refs", J::strs(&["N03", "N04", "N08", "N09", "N12", "RT-09"])),
         (
-            "unpriced_inputs_or_admissions",
+            "holds_on",
             J::strs(&["S0_lean_core_host", "S1_off_diagonal_pair_witness", "S4_retention_state_bit", "M3_step_history_dynamics"]),
         ),
-        ("defines_admissions", J::Arr(Vec::new())),
+        ("defines_terms", J::Arr(Vec::new())),
         (
             "artifacts",
             J::obj(vec![
@@ -574,10 +574,10 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
         ),
     ]));
     for (from, kind, note) in [
-        ("OWE-01", "requires_admission", "OccurrenceLadder requires Lean core host S0_lean_core_host."),
-        ("OWE-02", "requires_admission", "OccurrenceLadder requires off-diagonal pair witness S1_off_diagonal_pair_witness."),
-        ("OWE-03", "requires_admission", "OccurrenceLadder requires retention state bit S4_retention_state_bit."),
-        ("OWE-04", "requires_admission", "OccurrenceLadder requires step history dynamics M3_step_history_dynamics."),
+        ("OWE-01", "supplies_terms", "OccurrenceLadder requires Lean core host S0_lean_core_host."),
+        ("OWE-02", "supplies_terms", "OccurrenceLadder requires off-diagonal pair witness S1_off_diagonal_pair_witness."),
+        ("OWE-03", "supplies_terms", "OccurrenceLadder requires retention state bit S4_retention_state_bit."),
+        ("OWE-04", "supplies_terms", "OccurrenceLadder requires step history dynamics M3_step_history_dynamics."),
         ("DER-01", "derives", "OccurrenceLadder imports PrimitiveDifference."),
         ("DER-02", "derives", "OccurrenceLadder imports TorsorAndOperations (IsApart)."),
         ("DER-05", "derives", "OccurrenceLadder extends RetentionAndRefusal log and reread semantics."),
@@ -594,7 +594,7 @@ real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois \
 plurality boundary (DER-80).";
 const IMG_04_SUFFIX: &str = " Remains IMAGINED: while DER-79 bounds capacity-respecting two-setting \
 readouts by s^2 <= 8, full frame additivity across multi-outcome projectors \
-still requires discharging frame_additivity_admission.";
+still requires discharging frame_additivity_terms.";
 
 fn node_id(n: &J) -> &str {
     n.g("id").as_str().unwrap_or("")
@@ -616,14 +616,14 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
     }).cloned());
     data.set("lean_inventory", J::Arr(inventory));
 
-    // 2. admissions_catalog
-    let mut catalog = data.g("admissions_catalog").clone();
-    for kv in inputs.g("new_admissions_catalog").items() {
+    // 2. terms_catalog
+    let mut catalog = data.g("terms_catalog").clone();
+    for kv in inputs.g("new_terms_catalog").items() {
         if let (Some(k), Some(v)) = (kv.items().first().and_then(J::as_str), kv.items().get(1)) {
             catalog.set(k, v.clone());
         }
     }
-    data.set("admissions_catalog", catalog);
+    data.set("terms_catalog", catalog);
 
     // 3. nodes; rust_modules of a rebuilt node is carried over from the node it replaces
     let old_nodes = data.g("nodes").items().to_vec();
