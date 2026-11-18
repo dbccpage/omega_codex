@@ -234,7 +234,7 @@ fn tamper_bucket_count(bucket: &'static str, value: i64, expect: &str) {
 
 #[test]
 fn owed_bucket_count_tampering_fails() {
-    tamper_bucket_count("OWED", 11, "Bucket count mismatch for OWED: declared=11, actual=2640");
+    tamper_bucket_count("OWED", 11, "Bucket count mismatch for OWED: declared=11, actual=2644");
 }
 
 #[test]
