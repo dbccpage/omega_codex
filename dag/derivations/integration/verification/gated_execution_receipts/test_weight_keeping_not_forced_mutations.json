@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs",
+  "nodes": [
+    "DER-12302"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_weight_keeping_not_forced_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "0d7944d72fc55122c6b981f0cbef60df0880620d",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T05:38:22+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs": "de3959367fc455d8102160e5186a970b5954a11cfabac445cb91df4dd28eb2e6",
+    "dag/derivations/12_l1_to_l2/lean_receipts/wdp_weight_keeping_not_forced_verification.json": "2192d5645b6f19cba482d31463150ff769c2299d430826b4c7fa6631f93297f9",
+    "lean4/WitnessedDifference/WeightKeepingNotForced.lean": "7740995046c09c146fa9bef919cac6f37681207098e7afad6d6d6afb6078ddc1"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

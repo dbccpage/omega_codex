@@ -2,7 +2,8 @@
   "schema": "omega_codex.gated_execution_receipt/2",
   "check": "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs",
   "nodes": [
-    "DER-12200"
+    "DER-12200",
+    "DER-12202"
   ],
   "command": [
     "cargo",
@@ -18,12 +19,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "3f660c501a966cae4882918d1ed1fa9c964d663f",
+  "commit": "fad17dcd1472817bf9e93f91dbf9694282b9da10",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "rustc_version": "1.97.0",
-  "platform": "linux-x86_64",
-  "recorded_at": "2026-11-18T00:14:43+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T03:23:48+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -31,10 +32,10 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs": "2c2079d0140ccdc417d763f4765124af743fa4f2880bd9d146161c219e062dc7",
-    "dag/derivations/06_wdp_presentation/maps_test/lean.json": "8f9608ccc03cd06652eafb91e24a99f8afa84c8e7c4a3846968757aaf678ee26",
+    "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs": "734833ffa82526980153aaa14c8c60e3ded2d18ebba6c7da80a78d44c8a9febf",
+    "dag/derivations/06_wdp_presentation/maps_test/lean.json": "97ea22d61b48f0dd593717fe57f9d4a9632a8bf21b615d912ac13a9f9545d678",
     "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
-    "lean4/OmegaCodex/ReadoutDescent.lean": "5350ed9b6e46a2aa5eeae31d94ec025afdcbd06078dc297f5447d21009c7e500",
+    "lean4/OmegaCodex/ReadoutDescent.lean": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
     "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
     "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
     "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e"

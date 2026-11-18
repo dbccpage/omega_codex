@@ -413,3 +413,8 @@ required-features = ["grp_c"]
 name = "test_power_chart_selector"
 path = "tests/test_power_chart_selector.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_mixing_classification"
+path = "tests/test_mixing_classification.rs"
+required-features = ["grp_c"]

@@ -80,8 +80,10 @@ term OWE-10300.
 
 **Physics.** Jeremy's reading is that L1 weights are Born weights and L1 and L2 are two
 presentations of one object, linked by squaring. This node makes one joint of that reading
-exact: the square is not chosen for convenience, it is the only power chart that survives the
-exchange. The price is visible: the exchange doubles weight, so a weight-preserving version
+exact: on integer sectors the square is not chosen for convenience, it is the only power chart
+that survives the exchange. On Gaussian-integer sectors with arbitrary separable readouts it is
+not: every PSD quadratic form survives, and the square of the modulus needs quarter-turn
+invariance as a further term ([DER-12301](der_12301_mixing_classification.md), OWE-10301). The price is visible: the exchange doubles weight, so a weight-preserving version
 needs √2, which the integers do not hold (OWE-16). That is where amplitudes leave the integer
 carrier.
 
@@ -92,7 +94,9 @@ a test an engine summary can be run against (Milestone 3.9 and Milestone 10).
 
 ## Open
 
-- **OWE-10300**: why a readout should keep weight under the mixing map for every state. IMG-03
+- **OWE-10300**: why a readout should keep weight under the mixing map for every state. It does
+  not follow from finite carriers, disjoint additivity, reversible recoding and normalisation
+  ([DER-12302](der_12302_weight_keeping_not_forced.md)); it is an independent term. IMG-03
   waits on this term (`mixing_weight_keeping_terms`) besides OWE-14, OWE-15 and OWE-16.
 - Next slices of Milestone 3: more sectors and the full group of signed permutations with the
   exchange; rational exponents; the readout section and lost fibres (3.8).
