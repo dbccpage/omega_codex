@@ -4,7 +4,7 @@ import WitnessedDifference.DyadicPresentation
 # Dyadic dual threads
 
 Core-only Lean 4.33, no Mathlib, no `Classical.choice`. New statements for stage 2 of
-`atlas/finite_to_continuum/code/pontryagin_duality.py` (the "unbounded period declaration",
+`atlas/030_finite_to_continuum/code/pontryagin_duality.py` (the "unbounded period declaration",
 which the legacy code records as a modelling choice) and for the first point of section 4 of
 `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/
 cs_q_presentation_completion.md` (no finite prefix separates integer threads from the others;

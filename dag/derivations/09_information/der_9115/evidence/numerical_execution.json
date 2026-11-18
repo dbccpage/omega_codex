@@ -73,7 +73,7 @@
     "lean4/WitnessedDifference/LggrITwoRateDashboard.lean": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119",
     "lean4/WitnessedDifference/LggrIDefectMoments.lean": "18036948506bf014241a0d436514bbcf66550406d4abf11d39b116633ec51d4e",
     "code/rust/src/spine/information/lggr_metric_definitions.rs": "946177a45005f389d6528dad7ed71f8c9e6019ca2e84c453b7745a98db68444d",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
   "log_sha256": "e5547c4fd67c329d3c94a5c77d50c3a7f92c2a1b78f911f801369f892ee159fa",
   "log_path": "dag/derivations/09_information/der_9115/evidence/numerical_execution.txt",

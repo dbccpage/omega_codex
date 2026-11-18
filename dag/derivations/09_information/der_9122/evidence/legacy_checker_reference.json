@@ -5,12 +5,12 @@
   "scope": "Pinned historical Python kept as reference text only; Rust preserves the exact four-trace fixture, empty-input refusal and both-witness helper guard. The all-list theorem separately includes empty counts. No Python is imported or executed.",
   "references": [
     {
-      "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
       "sha256_raw": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "text_lf": "    @staticmethod\n    def failure_partition(\n        triples: Sequence[EvaluatorVerdictTriple],\n    ) -> tuple[int, int, int]:\n        \"\"\"Return global-failure, NGD, and local-red/global-red counts.\"\"\"\n        if len(triples) == 0:\n            raise ValueError(\"Cannot partition an empty trace set.\")\n        ngd = sum(1 for trace in triples if trace.is_ngd)\n        lrgr = sum(1 for trace in triples if trace.is_lrgr)\n        failure = sum(1 for trace in triples if trace.is_global_failure)\n        return failure, ngd, lrgr\n\n    @staticmethod\n    def failure_partition_holds(triples: Sequence[EvaluatorVerdictTriple]) -> bool:\n        failure, ngd, lrgr = EPKMetrics.failure_partition(triples)\n        return failure == ngd + lrgr\n\n    @staticmethod\n    def ngd_below_failure_given_both_witnesses(\n        triples: Sequence[EvaluatorVerdictTriple],\n    ) -> bool:\n        \"\"\"Finite content of the structural-guard strict gap: both witnesses present.\"\"\"\n        failure, ngd, lrgr = EPKMetrics.failure_partition(triples)\n        if ngd < 1 or lrgr < 1:\n            raise ValueError(\"NGD and LRGR witnesses are both required\")\n        return ngd < failure"
     },
     {
-      "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "sha256_raw": "b59a6ccc8ea389f0562e99d079ae863d924cda03e4d689fe0fbf251b456b9ac0",
       "text_lf": "def test_e18_h2_failure_partition() -> None:\n    sample = [\n        EvaluatorVerdictTriple(1, 1, 0),\n        EvaluatorVerdictTriple(0, 0, 0),\n        EvaluatorVerdictTriple(1, 1, 1),\n        EvaluatorVerdictTriple(0, 1, 1),\n    ]\n    assert EPKMetrics.failure_partition_holds(sample)\n    failure, ngd, lrgr = EPKMetrics.failure_partition(sample)\n    assert (failure, ngd, lrgr) == (2, 1, 1)\n    assert EPKMetrics.ngd_below_failure_given_both_witnesses(sample) is True\n    with pytest.raises(ValueError, match=\"empty\"):\n        EPKMetrics.failure_partition([])\n    with pytest.raises(ValueError, match=\"witnesses\"):\n        EPKMetrics.ngd_below_failure_given_both_witnesses(\n            [EvaluatorVerdictTriple(1, 1, 0)]\n        )"
     }

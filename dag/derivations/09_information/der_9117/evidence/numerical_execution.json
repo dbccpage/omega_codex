@@ -65,7 +65,7 @@
     "code/rust/src/spine/information/lggr_local_quotient.rs": "9f88dbaed2cc11cd256f823275e1fcc6a64eb8fe742c6bcdafc8d6ccfeccf63a",
     "lean4/WitnessedDifference/LggrIDiagnosticQuotient.lean": "fd43bd92e3dc3d6bfa00ed394b93221f741bf5c9a4e1449dfa92c70972c57a94",
     "code/rust/src/spine/information/lggr_diagnostic_quotient.rs": "13f0836ad02f53e10a2ea23826db56fedb92dd6759ceb805e1346395461a366f",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
   "log_sha256": "292053e3eab337c253aef29f220debd45119744345e4d0b3960a918128fc37c5",
   "log_path": "dag/derivations/09_information/der_9117/evidence/numerical_execution.txt",

@@ -51,7 +51,7 @@ ANCHOR_THEOREMS = {
 MUT = "tests/test_ftc_lean_mutations.py"
 PYT = "tests/test_check_ftc_python_slices.py"
 CPD = "scripts/check_primitive_difference.py"
-SRC = "atlas/finite_to_continuum"
+SRC = "atlas/030_finite_to_continuum"
 
 # Node texts. {F1} .. {G4} are replaced by the assigned ids.
 NODES = {

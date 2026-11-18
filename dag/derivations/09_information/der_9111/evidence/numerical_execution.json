@@ -52,7 +52,7 @@
     "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
     "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
     "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
   "log_sha256": "8bcf9d23f82e448c8e070d123862e044311ec9599abf90dfca3898bae28b82b6",
   "scope": "Both exact E7 additive identities for every finite list of Boolean evaluation triples, including empty lists and repeated occurrences. All four original leaf proofs are preserved and replayed for historical dependency audit. Two active proof terms are replaced without changing their statements; two source proof terms and the complete root delegation are retained. Current Omega count/partition/subtraction proofs and exact source adapters derive the full claim. Numerical checks cover lengths zero through five separately from the arbitrary-list theorem. Count identities alone do not identify a trace. No empirical evaluator adequacy, nonbinary generalization or publication-migration closure.",

@@ -4,10 +4,10 @@
   "source_sha256": "5a7abb17d1547fe062f4338ff79b6cd0f505044fee3843fc82ecc3263915b46d",
   "direct_imports": {
     "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
-    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc"
+    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c"
   },
   "import_closure": {
-    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc",
+    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c",
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "lean4/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
     "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",

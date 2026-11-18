@@ -3,7 +3,7 @@
 
 Source: LGGR (github.com/dbccpage/local_green_global_red_lggr) at revision
 `0b026fac77076df047bcc77f2dfd6533d9e91f11`, folder
-`papers/lggr_i_evaluated_path_kernels/lean4/`, files `01_local_green_counterexample.lean`
+`papers/010_lggr_i_evaluated_path_kernels/lean4/`, files `01_local_green_counterexample.lean`
 (`local_green_global_red_counterexample`), `02_delta_partition.lean`
 (`exactly_one_defect_class`, `cancellation_not_pointwise_zero`),
 `07_dashboard_insufficiency.lean` (`local_pass_count_does_not_determine_global_pass_count`),
@@ -22,7 +22,7 @@ Source: LGGR (github.com/dbccpage/local_green_global_red_lggr) at revision
 `green_mixed_strict_pass_gap`, `sample_green_mixed_forces_ngd`),
 `22_detector_adequacy.lean` (`global_failure_count_eq_ngd_add_lrgr`,
 `ngd_strictly_below_global_failure_iff_lrgr_positive`); and, from
-`papers/lggr_ii_organizational_gluing/lean4/`, `03_non_additivity.lean`
+`papers/020_lggr_ii_organizational_gluing/lean4/`, `03_non_additivity.lean`
 (`three_binary_defects_sum_can_leave_binary_range`) and `05_detector_adequacy.lean`
 (`zero_defect_does_not_imply_all_pass`, `aligned_local_product_forces_zero_defect`,
 `aligned_validator_proxy_collapsing_detector`). This module is a Lean 4.33 core-only

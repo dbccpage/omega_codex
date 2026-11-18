@@ -1,9 +1,9 @@
 # WDP derivation guide
 
-The expert swarm completed all nineteen registered open targets at explicit finite or conditional scopes. All154 canonical IDs remain. The final source-bound observer result recovers all 44 original texts, verifies529 absorbed occurrences and supplies distinct typed adapters for every identified family. [The completion proof](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/observer_adapter_completion.md) gives the exact criterion, countermodels and domains. External Genesis access is unnecessary.
+The expert swarm completed all nineteen registered open targets at explicit finite or conditional scopes. All154 canonical IDs remain. The final source-bound observer result recovers all 44 original texts, verifies529 absorbed occurrences and supplies distinct typed adapters for every identified family. [The completion proof](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/observer_adapter_completion.md) gives the exact criterion, countermodels and domains. External Genesis access is unnecessary.
 
 
-Read the [paper derivation review](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/derivation_review.md) and its expert proof notes for exact statements, constructive witnesses and scope. Appendix J contains the new derivations; the canonical claim ledger controls status.
+Read the [paper derivation review](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/derivation_review.md) and its expert proof notes for exact statements, constructive witnesses and scope. Appendix J contains the new derivations; the canonical claim ledger controls status.
 
 | Topic | What is now established |
 | --- | --- |

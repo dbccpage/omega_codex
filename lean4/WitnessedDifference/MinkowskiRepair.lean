@@ -5,14 +5,14 @@ import WitnessedDifference.CycleL1Minimum
 
 Source: LGGR (local_green_global_red_lggr) at revision
 `0b026fac77076df047bcc77f2dfd6533d9e91f11`, paths
-`papers/lggr_v_local_green_global_red/lean4/minkowski_repair.lean` (namespace
+`papers/050_lggr_v_local_green_global_red/lean4/minkowski_repair.lean` (namespace
 `MinkowskiRepair`: `diag_l1_ge`, `diag_l1_iff`, `diag_l2_cleared`, `diag_l2_sq_iff`,
 `diag_l2_sq_ge`, `diag_linf_iff`, `diag_zero_l1_iff`, `diag_zero_l2_iff`,
 `diag_zero_linf_iff`, `diag_vanish_iff`, `r2_l1_iff`, `r2_l2_sq`, `r2_l2_sq_iff`,
 `r2_linf_iff`, `skew_l1_ge`, `skew_l1_iff`, `skew_l2_cleared`, `skew_l2_sq_iff`,
 `skew_l2_sq_ge`, `skew_linf_iff`, `skew_vanish_iff`, `skew_points_coincide_iff`,
 `skew_pair_values`, `skew_zero_l1_iff`, `skew_zero_l2_iff`, `skew_zero_linf_iff`) and
-`papers/lggr_v_local_green_global_red/lean4/observer_visibility.lean` (namespace
+`papers/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean` (namespace
 `ObserverVisibility.QuotientWitness`: `d0`, `omega`, `massL1`, `repair_mass_ge_two`,
 `repair_mass_attained`, `omega_not_exact`; and the surrounding
 `ObserverVisibility.MinkowskiQuotient` block, read for context). This module is a Lean 4.33

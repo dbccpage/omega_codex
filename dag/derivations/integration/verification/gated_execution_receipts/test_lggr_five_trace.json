@@ -35,7 +35,7 @@
     "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs": "c03d6c58a109407e88e6aaac3834a11f9a1cc868188ce8feec32426386545135",
     "dag/derivations/09_information/der_364/evidence/lean_adapter.json": "00aa9b5a44da8b726be03a06e9304df978fd2c028374b8a73892ab416f1b3cff",
     "dag/derivations/09_information/der_364/evidence/lean_source.json": "0439271af0e61d00e9b0f9126969e3d7026f5d4bc5241ad621b9ee33dac12066",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "lean4/WitnessedDifference/LggrIFiveTrace.lean": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
     "lean4/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"
   },

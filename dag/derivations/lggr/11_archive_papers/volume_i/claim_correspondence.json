@@ -53,7 +53,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta"
@@ -614,7 +614,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy",
@@ -917,7 +917,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel"
@@ -1038,7 +1038,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length",
@@ -1162,7 +1162,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta"
@@ -1283,7 +1283,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel",
@@ -1405,7 +1405,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global",
@@ -1544,7 +1544,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class",
@@ -1666,7 +1666,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr"
@@ -1785,7 +1785,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd",
@@ -1905,7 +1905,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd"
@@ -2024,7 +2024,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel"
@@ -2143,7 +2143,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta",
@@ -2263,7 +2263,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes"
@@ -2382,7 +2382,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class",
@@ -2521,7 +2521,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local",
@@ -2653,7 +2653,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global",
@@ -2775,7 +2775,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq"
@@ -2896,7 +2896,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact",
@@ -3148,7 +3148,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr"
@@ -4366,7 +4366,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned",
@@ -4464,7 +4464,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr"
@@ -4548,7 +4548,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr"
@@ -4620,7 +4620,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr",
@@ -5119,7 +5119,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport"
@@ -5197,7 +5197,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect"
@@ -5278,7 +5278,7 @@
         {
           "node": "DER-162",
           "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-          "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+          "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
           "theorems": [
             "WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap"

@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Computation/AuthorizationMachines.lean",
-  "source_sha256": "6e8312fbc804530b2c0b65f00e9e3196c8c12a226099b77316d466f6e36a5b13",
+  "source_sha256": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

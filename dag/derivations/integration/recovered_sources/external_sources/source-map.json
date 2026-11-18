@@ -1893,23 +1893,23 @@
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/003_representation_abundance_is_not_physical_authority/lean4/Census.lean",
+      "source": "papers/090_representation_abundance_is_not_physical_authority/lean4/Census.lean",
       "sha256": "1304776c8ca133daf5fb9399a02a3f81f32ce9243d837a98a740f7b7809fc741",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/003_representation_abundance_is_not_physical_authority/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/090_representation_abundance_is_not_physical_authority/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/003_representation_abundance_is_not_physical_authority/lean4/Representation.lean",
+      "source": "papers/090_representation_abundance_is_not_physical_authority/lean4/Representation.lean",
       "sha256": "f7e513883be1f5a7f2b64da2ec35b4ad4fc0fe406abf5c1e35c743c0be32cf85",
-      "research_path": "research/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4/Representation.lean",
+      "research_path": "research/recovered_sources/papers_lean_recovery/090_representation_abundance_is_not_physical_authority/lean4/Representation.lean",
       "copied": false
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/003_representation_abundance_is_not_physical_authority/lean4/lakefile.lean",
+      "source": "papers/090_representation_abundance_is_not_physical_authority/lean4/lakefile.lean",
       "sha256": "b6c80f0a11bbf5658ec7420325f06dc0db07e98e004675991608fa9dc8919727",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/003_representation_abundance_is_not_physical_authority/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/090_representation_abundance_is_not_physical_authority/lean4/lakefile.lean",
       "copied": true
     },
     {
@@ -1935,51 +1935,51 @@
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
+      "source": "papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
       "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean",
+      "source": "papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean",
       "sha256": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/004_role_non_impersonation_and_authority_preservation/lean4/Census.lean",
+      "source": "papers/100_role_non_impersonation_and_authority_preservation/lean4/Census.lean",
       "sha256": "a9626b995bde7770e2239dfe21a5f8e8a62773593321a0297da3819cbe6ef529",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/100_role_non_impersonation_and_authority_preservation/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/004_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean",
+      "source": "papers/100_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean",
       "sha256": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/100_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/004_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean",
+      "source": "papers/100_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean",
       "sha256": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/100_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/004_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean",
+      "source": "papers/100_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean",
       "sha256": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/100_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/004_role_non_impersonation_and_authority_preservation/lean4/lakefile.lean",
+      "source": "papers/100_role_non_impersonation_and_authority_preservation/lean4/lakefile.lean",
       "sha256": "bfdd8609a6943ae5b81c0c5f35eff1c092fbef8af18384d35939ac1de13db382",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/100_role_non_impersonation_and_authority_preservation/lean4/lakefile.lean",
       "copied": true
     },
     {
@@ -2005,170 +2005,170 @@
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Census.lean",
+      "source": "papers/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Census.lean",
       "sha256": "893c8e2434f55cce06a14d8eb4ce6443b9f97e9129f636f57a7d727e62626757",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
+      "source": "papers/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
       "sha256": "f88694fc02e8592bf0320db84e63176b8ecefbf3eae0cd34c17aeb16004768a0",
-      "research_path": "research/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
+      "research_path": "research/recovered_sources/papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
       "copied": false
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/lakefile.lean",
+      "source": "papers/120_operator_lifts_trace_metrics_and_representation_limits/lean4/lakefile.lean",
       "sha256": "5e1ba8409f1e1b916c67cc7ffb43ac8ce6c7dbadc5b0581b4e6d092ab0b74e4c",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/120_operator_lifts_trace_metrics_and_representation_limits/lean4/lakefile.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Census.lean",
+      "source": "papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Census.lean",
       "sha256": "90668e8e1806794e2f4c1b84a8c5fe90384f6ea5107f4723b86fa6b0827a47e3",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
+      "source": "papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
       "sha256": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
-      "research_path": "research/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
+      "research_path": "research/recovered_sources/papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
       "copied": false
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/lakefile.lean",
+      "source": "papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/lakefile.lean",
       "sha256": "b64bf7319eab14740e095aea35e56350083f2d26ce826522ad648f77e5d9f5b9",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/lakefile.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/Census.lean",
+      "source": "papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/Census.lean",
       "sha256": "3ac3c5eaafeb7df371b9a12145f3786a1f6b3ab638e3c138ac7d853ede366d25",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
+      "source": "papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
       "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab",
-      "research_path": "research/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
+      "research_path": "research/recovered_sources/papers_lean_recovery/140_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
       "copied": false
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
+      "source": "papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
       "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0",
-      "research_path": "research/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
+      "research_path": "research/recovered_sources/papers_lean_recovery/140_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
       "copied": false
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/lakefile.lean",
+      "source": "papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/lakefile.lean",
       "sha256": "8de736e18723e6473e332d1249889ed458fc3ad65588a8f2a53e3d7f2ca88ad9",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/lakefile.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Census.lean",
+      "source": "papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Census.lean",
       "sha256": "0ec993ae5678fdd07a5c3cdecec055a1cef79ae553a59d8666130b4be22bfde0",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
+      "source": "papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
       "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
-      "research_path": "research/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
+      "research_path": "research/recovered_sources/papers_lean_recovery/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
       "copied": false
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/lakefile.lean",
+      "source": "papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/lakefile.lean",
       "sha256": "9bb23b83602b34f1e696612e2f41e28a55ab75cdf4969e94361760e25f1a3879",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/lakefile.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/Census.lean",
+      "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/Census.lean",
       "sha256": "a7a222a7b1e4960e904a27473dc05ecf03e820724d6583b1fd82f01b8cba1e48",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean",
+      "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean",
       "sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
-      "research_path": "research/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean",
+      "research_path": "research/recovered_sources/papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean",
       "copied": false
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/lakefile.lean",
+      "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/lakefile.lean",
       "sha256": "f0ebd2d367d3e3078e8c19c704e8d8e4fe8b96c90f6a4f3d23dec98d48c424b8",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/lakefile.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/028_finite_authority_and_non_terminal_computation/lean4/Census.lean",
+      "source": "papers/170_finite_authority_and_non_terminal_computation/lean4/Census.lean",
       "sha256": "99220749ea671875e9832af562a39413c5ddeec9a97b427297fc5afead089c69",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/170_finite_authority_and_non_terminal_computation/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/028_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean",
+      "source": "papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean",
       "sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/028_finite_authority_and_non_terminal_computation/lean4/lakefile.lean",
+      "source": "papers/170_finite_authority_and_non_terminal_computation/lean4/lakefile.lean",
       "sha256": "5ac8aa50614c454c4ac9a453a0cd0645dc94e9ca4c48245396601b9a6184259c",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/170_finite_authority_and_non_terminal_computation/lean4/lakefile.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/029_the_anomalon_boundary/lean4/Census.lean",
+      "source": "papers/180_the_anomalon_boundary/lean4/Census.lean",
       "sha256": "d7c3674a947f00819439f2ff50ee9813b8acc9bc414968d08e55b096077f8635",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/029_the_anomalon_boundary/lean4/Census.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/180_the_anomalon_boundary/lean4/Census.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/029_the_anomalon_boundary/lean4/FiniteBoundary.lean",
+      "source": "papers/180_the_anomalon_boundary/lean4/FiniteBoundary.lean",
       "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
-      "research_path": "research/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean",
+      "research_path": "research/recovered_sources/papers_lean_recovery/180_the_anomalon_boundary/lean4/FiniteBoundary.lean",
       "copied": false
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/029_the_anomalon_boundary/lean4/lakefile.lean",
+      "source": "papers/180_the_anomalon_boundary/lean4/lakefile.lean",
       "sha256": "aa8f5a8bf5c9c2c8afdcc3f30d8fca8d779c00058eacd4fd1930251b23b3171d",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/029_the_anomalon_boundary/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/180_the_anomalon_boundary/lean4/lakefile.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/030_authority_firewall_and_verification_limits/lean4/Calibration.lean",
+      "source": "papers/190_authority_firewall_and_verification_limits/lean4/Calibration.lean",
       "sha256": "6895ebad9d3a83217b9a6e37efce0309a6fc9b5b3529c04d2bb6ea3f49e7fa71",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/030_authority_firewall_and_verification_limits/lean4/Calibration.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/190_authority_firewall_and_verification_limits/lean4/Calibration.lean",
       "copied": true
     },
     {
       "repository": "proposal_fidelity_protocol_pfp",
-      "source": "papers/030_authority_firewall_and_verification_limits/lean4/lakefile.lean",
+      "source": "papers/190_authority_firewall_and_verification_limits/lean4/lakefile.lean",
       "sha256": "9b710b3907373a1666755e82e32e425e22b48a69bb4da2fc755fee7694e53f45",
-      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/030_authority_firewall_and_verification_limits/lean4/lakefile.lean",
+      "research_path": "research/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/190_authority_firewall_and_verification_limits/lean4/lakefile.lean",
       "copied": true
     },
     {
