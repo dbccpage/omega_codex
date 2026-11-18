@@ -420,6 +420,21 @@ path = "tests/test_mixing_classification.rs"
 required-features = ["grp_c"]
 
 [[test]]
+name = "test_gaussian_readout"
+path = "tests/test_gaussian_readout.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_inner_bookkeeping"
+path = "tests/test_inner_bookkeeping.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_operational_inner_splitting"
+path = "tests/test_operational_inner_splitting.rs"
+required-features = ["grp_c"]
+
+[[test]]
 name = "test_left_tail_stage1"
 path = "tests/test_left_tail_stage1.rs"
 required-features = ["grp_c"]

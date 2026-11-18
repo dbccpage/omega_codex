@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3490 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 648 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2829 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3494 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 651 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2830 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 648 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 347 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2612 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 651 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 350 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2613 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3490,
-    "perfected_count": 648,
+    "total_nodes": 3494,
+    "perfected_count": 651,
     "conditionally_perfected_count": 13,
-    "non_perfected_count": 2829,
+    "non_perfected_count": 2830,
     "bucket_counts": {
-      "DERIVED": 812,
-      "OWED": 2668,
+      "DERIVED": 815,
+      "OWED": 2669,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 801,
+      "lean_verified": 804,
       "lean_partial": 3,
-      "lean_missing": 2686,
-      "checks_present": 840,
-      "checks_missing": 2650,
-      "gated_nodes": 279,
-      "gated_execution_verified": 97,
+      "lean_missing": 2687,
+      "checks_present": 843,
+      "checks_missing": 2651,
+      "gated_nodes": 282,
+      "gated_execution_verified": 100,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 347,
-      "prose_documented": 3490,
+      "rust_mechanized": 350,
+      "prose_documented": 3494,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 825
+      "nodes_with_ungated_checks": 828
     },
-    "lean_formalized_total_theorems": 15892,
-    "lean_formalized_total_modules": 613,
-    "unique_rust_checks": 590,
-    "nodes_with_rust_checks_count": 840,
+    "lean_formalized_total_theorems": 16137,
+    "lean_formalized_total_modules": 616,
+    "unique_rust_checks": 596,
+    "nodes_with_rust_checks_count": 843,
     "rust_verified": true,
-    "rust_files_present": 1269,
-    "rust_mechanized_nodes_count": 347
+    "rust_files_present": 1278,
+    "rust_mechanized_nodes_count": 350
   },
   "perfected_nodes": [
     "DER-52",
@@ -698,6 +698,9 @@
     "DER-13003",
     "DER-10604",
     "DER-13004",
+    "DER-12306",
+    "DER-12307",
+    "DER-12308",
     "DER-14100",
     "DER-14101",
     "DER-14102"
@@ -3546,7 +3549,8 @@
     "OWE-11002",
     "OWE-11003",
     "OWE-8036",
-    "OWE-11004"
+    "OWE-11004",
+    "OWE-10310"
   ],
   "nodes": [
     {
@@ -266652,6 +266656,592 @@
           "S0_lean_core_host"
         ],
         "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12306",
+      "code": "GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Nonnegative rational readouts on Gaussian-integer pairs under mixing, swap, parallelogram, and axis separability",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.GaussianReadout",
+          "source_file": "lean4/WitnessedDifference/GaussianReadout.lean",
+          "receipt_file": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_gaussian_readout_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 179,
+          "theorems": [
+            "unmix_m",
+            "m_injective",
+            "iterM_injective",
+            "m_unmix",
+            "image_m",
+            "m_sq",
+            "m_la",
+            "m_dblPow",
+            "even_odd_levels",
+            "int_natAbs_sq",
+            "norm4_pos_of_ne_zl",
+            "int_parseval_pair",
+            "norm4_m",
+            "norm4_la_self",
+            "decompAux_spec",
+            "decomp_isRoot",
+            "decomp_iterM",
+            "iterM_unique",
+            "ray_decomposition",
+            "la_div2L",
+            "dblPow_la_comm",
+            "dblPow_succ_right",
+            "depth_and_root",
+            "vTwoAux_spec",
+            "la_injective",
+            "dblPow_injective",
+            "dblPow_succ_in_twoL",
+            "vTwoIs_unique",
+            "unique_vTwo",
+            "depth_sum",
+            "negG_involutive",
+            "negG_ne_self",
+            "pm_iff_eq_or_negG",
+            "pm_zg_iff",
+            "not_eqMod2_ne_pm",
+            "enumAxis_inj",
+            "enumAxis_iff",
+            "enumOffAxis_inj",
+            "enumOffAxis_iff",
+            "signedPerm_swap_left",
+            "root_class_sizes",
+            "powQ_nonneg",
+            "iterM_zl",
+            "iterM_root_ne_zl",
+            "buildReadout_levels",
+            "levels_unique",
+            "levels_gives_ok_mix",
+            "mix_gives_levels",
+            "vanishes_ok_mix_swap",
+            "mix_alone_class",
+            "free_mix_data",
+            "sw_m",
+            "sw_la",
+            "sw_dblPow",
+            "sw_iterM_even",
+            "sw_iterM_odd",
+            "isRoot_sw",
+            "isRoot_negB",
+            "signedPerm_sw",
+            "signedPerm_negB",
+            "levels_swap_of_dataOK",
+            "rat_mul_left_cancel",
+            "mix_swap_negB",
+            "mix_swap_signedPerm",
+            "orbit_class",
+            "free_data",
+            "possible_scales",
+            "nRat_eq_ofInt",
+            "zRat_eq_ofInt",
+            "ofInt_sub",
+            "ofInt_mul",
+            "zRat_zero",
+            "zRat_one",
+            "zRat_add",
+            "zRat_sub",
+            "zRat_neg",
+            "zRat_mul",
+            "coords_la",
+            "coords_ls",
+            "sum4_add",
+            "sum4_sub",
+            "sum4_mul_const",
+            "sum4_const_mul",
+            "term_par",
+            "form4_par",
+            "two_pos_rat",
+            "four_pos_rat",
+            "two_ne_zero_rat",
+            "four_ne_zero_rat",
+            "par_zero",
+            "par_even",
+            "ls_zl_ls",
+            "par_ls_comm",
+            "par_double",
+            "polarB_diag",
+            "la_comm",
+            "polarB_symm",
+            "polarB_zl_left",
+            "polarB_neg_left",
+            "polarB_mid",
+            "polarB_add_left",
+            "polarB_nScale_left",
+            "polarB_zScale_left",
+            "polarB_add_right",
+            "polarB_zScale_right",
+            "nScale_basis0",
+            "zScale_basis0",
+            "nScale_basis1",
+            "zScale_basis1",
+            "nScale_basis2",
+            "zScale_basis2",
+            "nScale_basis3",
+            "zScale_basis3",
+            "state_basis_decomp",
+            "par_alone",
+            "eval4_scale",
+            "fin4_cases",
+            "mul_four_rat",
+            "polarB_form4",
+            "mk_mul_ofInt_den",
+            "zRat_pos_of_pos",
+            "par_readout",
+            "eval4_unitVec",
+            "eval4_vec2",
+            "matOK_zero_diag_kills_row",
+            "eval4_peel",
+            "peelMat_sym",
+            "peelMat_zero_at",
+            "peelMat_preserves_zero",
+            "eval4_update_zero_row",
+            "lin4_cancel_at",
+            "peelMat_matOK",
+            "rational_squares",
+            "sq_nonneg_rat",
+            "binQ_nonneg",
+            "rat_parseval_pair",
+            "rat_parseval_cross",
+            "add3_rearrange",
+            "binQ_diag_par",
+            "binQ_cross_par",
+            "binQ_par",
+            "binQ_zg",
+            "axisSum_laws",
+            "psd2_of_matOK",
+            "mix_swap_par",
+            "listed_separable",
+            "mix_swap_par_separable",
+            "la_axes",
+            "add_iff_separable",
+            "nonneg_sum_eq_zero",
+            "mix_add",
+            "mix_add_separable",
+            "natAbs_double",
+            "l1Bound_la_self",
+            "l1Bound_dblPow",
+            "pow2_pos",
+            "two_mul_le_two_pow2",
+            "odd_le_four_pow2",
+            "fin8_cases",
+            "l1Bound_testOrbit",
+            "testComponent_depth_le_l1Bound",
+            "hasOrbitHitAt_iff",
+            "anyUpTo_iff",
+            "testComponentBool_iff",
+            "psd2_one_zero_one",
+            "dblPow_eq_zg_iff",
+            "dblPow_snd_eq_zg_iff",
+            "testOrbit_entries_nonzero",
+            "testComponent_not_on_axes",
+            "signedPerm_symm",
+            "signedPerm_trans",
+            "isRoot_testOrbit",
+            "testComponent_m_iff",
+            "testComponent_sw",
+            "testComponent_sw_iff",
+            "weak_axis_re_im_counterexample",
+            "realState_m_iff",
+            "realState_sw_iff",
+            "weak_real_axes_counterexample"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_gaussian_readout.rs",
+            "code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs",
+              "commit": "c5663a3025f26c0469312b7285e463632047ed18",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_gaussian_readout_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_gaussian_readout.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/gaussian_readout.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12306_gaussian_readout.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12307",
+      "code": "INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Inner bookkeeping, quarter-turn symmetry, and isotropic norm selection on Z[i] and Z[i]^2",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.InnerBookkeeping",
+          "source_file": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+          "receipt_file": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_bookkeeping_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 41,
+          "theorems": [
+            "qForm_eq_binQ",
+            "qForm_one_zero",
+            "qForm_zero_one",
+            "qForm_one_one",
+            "qForm_one_neg_one",
+            "qForm_neg_one_one",
+            "qForm_M_poly",
+            "single_M_classification",
+            "qForm_Mprime_iso_poly",
+            "single_Mprime_classification",
+            "quarter_turn_on_qForm",
+            "mprime_iff_both_iff_quarter_turn",
+            "rat_sq_ne_two_sq",
+            "rational_boundary_pos_def",
+            "qStar_nonsquare_certificate",
+            "operator_identities",
+            "integral_quarter_turn_walk",
+            "split_at_zero",
+            "one_dim_par_quadratic",
+            "intrinsic_split_eigen_classification",
+            "finite_bookkeeping_certificate",
+            "qForm_label_poly",
+            "output_label_classification",
+            "middle_exchange_iff_common_scalar",
+            "four_slot_exchange_classification",
+            "absQ_nonneg",
+            "absQ_sq",
+            "le_absQ",
+            "pos_of_pos_mul_pos",
+            "probe_add_id",
+            "probe_sub_id",
+            "probe_diff_id",
+            "one_linear_probe_is_insufficient",
+            "depth_k_nonsquare_survives",
+            "bothMod3Zero_M",
+            "bothMod3Zero_Mprime",
+            "bothMod3Zero_J",
+            "mod3_nonquadratic_counterexample",
+            "quarter_turn_selects_isotropic_on_G2",
+            "inner_split_and_inner_mix_selects_isotropic_on_G2",
+            "outer_mix_and_inner_split_allows_anisotropy"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_inner_bookkeeping.rs",
+            "code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs",
+              "commit": "c5663a3025f26c0469312b7285e463632047ed18",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_inner_bookkeeping_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_inner_bookkeeping.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/inner_bookkeeping.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12307_inner_bookkeeping.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12308",
+      "code": "OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Five non-complex operational record equivalences for inner splitting, upstream non-derivation from OWE-10300/OWE-14/OWE-15, and phase-coupled orientation separation",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.OperationalInnerSplitting",
+          "source_file": "lean4/WitnessedDifference/OperationalInnerSplitting.lean",
+          "receipt_file": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_operational_inner_splitting_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 25,
+          "theorems": [
+            "innerDisjoint_zero",
+            "innerDisjoint_implies_split",
+            "split_implies_innerDisjoint",
+            "inner_disjoint_additive_iff_split",
+            "der11040_full_incompatible_with_outer_mixing",
+            "par1_unit_split_polar_identity",
+            "qBilin_symm",
+            "qForm_lin_comb_poly",
+            "qForm_lin_comb",
+            "rat_archimedean_linear_escape",
+            "qForm_probeIndep_iff_bilin_zero",
+            "qForm_reciprocal",
+            "qBilin_units",
+            "unit_split_iff_B_zero",
+            "inner_disjoint_iff_B_zero",
+            "slot_sign_flip_iff_B_zero",
+            "polar_units_zero_iff_B_zero",
+            "five_way_operational_equivalence",
+            "qStar_par1",
+            "qStar_upstream_countermodel",
+            "inner_disjoint_and_inner_swap_selects_isotropic",
+            "inner_swap_alone_allows_nonsquare",
+            "qForm_mixPhasePos_iso",
+            "phase_mix_selects_isotropic",
+            "phase_mix_distinguishes_orientation"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_operational_inner_splitting.rs",
+            "code/rust/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs",
+              "commit": "c5663a3025f26c0469312b7285e463632047ed18",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_operational_inner_splitting_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_operational_inner_splitting.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/operational_inner_splitting.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10310",
+      "code": "INNER-SLOT-INDEPENDENCE-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Inner-slot independence on two-slot sector records: any of five equivalent non-complex operational terms supplies q(1, 1) = q(1, 0) + q(0, 1), while OWE-10300, OWE-14, and OWE-15 do not",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10310). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "inner_slot_independence_terms"
+        ],
+        "defines_terms": [
+          "inner_slot_independence_terms"
+        ],
         "open_bridge_dependencies": []
       }
     },

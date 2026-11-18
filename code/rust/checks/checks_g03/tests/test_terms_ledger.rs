@@ -156,15 +156,15 @@ fn stage_1_numbers_retirements_and_row_invariants() -> Result<(), String> {
         "Stage 1 exit requires R1 OPEN <= 6"
     );
 
-    assert_eq!(s.catalog_terms, 112);
-    assert_eq!(s.catalog_open_terms, 108);
+    assert_eq!(s.catalog_terms, 113);
+    assert_eq!(s.catalog_open_terms, 109);
     assert_eq!(s.catalog_retired_terms, 4);
-    assert_eq!(s.s0_lean_core_host_holders, 922);
+    assert_eq!(s.s0_lean_core_host_holders, 925);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2612);
-    assert_eq!(s.ready_obligations, 2256);
+    assert_eq!(s.open_obligations, 2613);
+    assert_eq!(s.ready_obligations, 2257);
 
-    assert_eq!(ledger.rows.len(), 112);
+    assert_eq!(ledger.rows.len(), 113);
     let mut main_line_row_count: usize = 0;
     let mut retired_row_count: usize = 0;
     let mut prev_term: Option<&str> = None;
@@ -225,7 +225,7 @@ fn rendered_output_matches_disk_and_cli_check_passes() -> Result<(), String> {
                 .map_err(|e| e.to_string())?;
         }
     }
-    assert_eq!(table_data_rows, 112);
+    assert_eq!(table_data_rows, 113);
 
     let bin = env!("CARGO_BIN_EXE_terms_ledger");
     let check_out = Command::new(bin)

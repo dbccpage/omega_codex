@@ -6511,6 +6511,34 @@
       "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_unit_calibration_verification.json"
     },
     {
+      "module": "WitnessedDifference.GaussianReadout",
+      "namespace": "WitnessedDifference.GaussianReadout.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_gaussian_readout_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.InnerBookkeeping",
+      "namespace": "WitnessedDifference.InnerBookkeeping.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.GaussianReadout",
+        "WitnessedDifference.GaussianIntQuantumReadout"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_bookkeeping_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.OperationalInnerSplitting",
+      "namespace": "WitnessedDifference.OperationalInnerSplitting.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.InnerBookkeeping"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_operational_inner_splitting_verification.json"
+    },
+    {
       "module": "WitnessedDifference.LeftTailMinimality",
       "namespace": "WitnessedDifference.LeftTailMinimality.",
       "allowed_axioms": ["propext", "Quot.sound"],

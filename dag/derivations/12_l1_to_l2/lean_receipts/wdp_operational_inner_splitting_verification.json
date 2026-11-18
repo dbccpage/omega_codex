@@ -1,0 +1,124 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/OperationalInnerSplitting.lean",
+  "source_sha256": "658615b1489505302d33d01ad78f79266102034717d8304256d9f85d7ea5dfb4",
+  "direct_imports": {
+    "lean4/WitnessedDifference/InnerBookkeeping.lean": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
+    "lean4/WitnessedDifference/GaussianReadout.lean": "28c59e9fb0316c82de1c46246044af27ae44e2c79ef7f5bf536c8dcaf00ad887",
+    "lean4/WitnessedDifference/InnerBookkeeping.lean": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "innerDisjoint_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "innerDisjoint_implies_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_implies_innerDisjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inner_disjoint_additive_iff_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der11040_full_incompatible_with_outer_mixing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "par1_unit_split_polar_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qBilin_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_lin_comb_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_lin_comb": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rat_archimedean_linear_escape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_probeIndep_iff_bilin_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_reciprocal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qBilin_units": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unit_split_iff_B_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inner_disjoint_iff_B_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slot_sign_flip_iff_B_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polar_units_zero_iff_B_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_way_operational_equivalence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qStar_par1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qStar_upstream_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inner_disjoint_and_inner_swap_selects_isotropic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inner_swap_alone_allows_nonsquare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_mixPhasePos_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase_mix_selects_isotropic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase_mix_distinguishes_orientation": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
