@@ -103,6 +103,6 @@ why = "Execute the imported LGGR checks as their own Cargo workspace: 93 exact R
 id = "cw_witness_independence"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/cognitive_warfare/Cargo.toml", "--test", "witness_independence"]
-paths = ["code/cognitive_warfare/src/witness_independence.rs", "code/cognitive_warfare/tests/witness_independence.rs", "code/cognitive_warfare/src/lib.rs", "code/cognitive_warfare/Cargo.toml", "code/cognitive_warfare/Cargo.lock"]
+paths = ["code/cognitive_warfare/src/witness_independence.rs", "code/cognitive_warfare/tests/witness_independence.rs", "code/cognitive_warfare/src/lib.rs", "code/cognitive_warfare/Cargo.toml", "code/cognitive_warfare/Cargo.lock", "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean", "dag/derivations/test_civ/**"]
 timeout = 600
 why = "DER-10603's Rust checks (test civ witness independence). code/cognitive_warfare is outside the code/rust workspace, so rust_build does not reach it; this keeps the crate test under regression when its sources change."

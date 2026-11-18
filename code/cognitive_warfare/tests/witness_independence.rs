@@ -37,6 +37,15 @@ fn finite_domain_refusals() {
     let empty = Civ::new(vec![], vec![], vec![]).unwrap();
     assert_eq!(empty.civ_witness_count(), 0);
     assert!(empty.origins(0).is_err());
+
+    // A caller-supplied large fuel must not recurse or overflow on cycles.
+    // At fuel 1 only the current actor may count; fuel 2 sees one hearing hop.
+    let cyclic = Civ::new(vec![false, true], vec![vec![0, 1], vec![1]], vec![false; 2]).unwrap();
+    assert!(!cyclic.reach_fuel(1, 0, 1).unwrap());
+    assert!(cyclic.reach_fuel(2, 0, 1).unwrap());
+    assert_eq!(cyclic.origins_fuel(usize::MAX, 0).unwrap(), set(&[1]));
+    assert!(cyclic.reach_fuel(usize::MAX, 0, 1).unwrap());
+    assert!(ring(0).origins_fuel(usize::MAX, 0).unwrap().is_empty());
 }
 
 /// `six_sources_thousand_repeaters`, `fan_k_witnesses`, `fan_outlet_k_witnesses`.
