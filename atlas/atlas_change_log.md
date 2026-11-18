@@ -17,6 +17,18 @@ Registered `lean4/PhaseKernels/SiteCost.lean` (14 core theorems, axioms within p
 [DER-11500](atlas_claim_ledger.md#der-11500) through [DER-11505](atlas_claim_ledger.md#der-11505), with [OWE-9500](atlas_claim_ledger.md#owe-9500) through [OWE-9502](atlas_claim_ledger.md#owe-9502). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
 
 Registered the phase-kernel results of PR #293 (moved from `phase_kernels_swarm/` to `lean4/PhaseKernels/`) and the new Gauss-sum norm, six core Lean modules with 87 theorems, axioms within propext and Quot.sound, and the Rust module `code/rust/src/spine/information/phase_kernels/` with 44 checks and 25 statement mutations. Lean checks that the quadratic step cost keeps mass at every odd prime and that a quadratic Gauss sum times its partner sum is p; the cycle period p; the reduced denominator of the phase per turn; bounded root-order censuses; and a p = 5 kernel that keeps mass outside the fixed-coordinate quadratic family. The converse for every odd prime, every modulus M, and place-dependent kernels beyond p = 5 stay owed. OWE-3123 stays open for prime powers and the sign law. Known results; no novelty is claimed.
+## Milestone 6, slice 4: a one-component walk cannot mix
+
+[DER-12602](atlas_claim_ledger.md#der-12602): on one Gaussian-rational amplitude per site of Z/p with a nearest-neighbour update, propagation is finite for any taps, and for p >= 5 unitarity leaves only a phase times shift, stay or shift back; Z/3 and Z/4 mix, and two components spread. The walk is declared as terms in [OWE-10601](atlas_claim_ledger.md#owe-10601). Derivation: [scalar walk](../dag/derivations/09_information/scalar_walk_no_mixing/README.md).
+
+## Milestone 6, slice 6: scale is not kept
+
+[DER-12601](atlas_claim_ledger.md#der-12601): a positive dilation keeps the future cone exactly and multiplies the interval by L squared; the cone readout does not determine the interval. It discharges [OWE-6393](atlas_claim_ledger.md#owe-6393) in one spatial dimension; the two-dimensional fixture is a Rust check. Axioms `propext` and `Quot.sound`; seven statement mutations fail to compile. Nothing was deleted.
+
+## Milestone 6, slice 1: rational boosts as a group
+
+[DER-12600](atlas_claim_ledger.md#der-12600) takes the rational boosts of DER-9708 as the object: they compose to a commutative group, the Doppler factor k = a + b multiplies, and every nonzero rational k gives exactly one normalized pair, so the boosts are the nonzero rationals under multiplication. The interval, the boost form and the normalization stay supplied terms, booked as [OWE-10600](atlas_claim_ledger.md#owe-10600). Axioms `propext` and `Quot.sound`; eight statement mutations fail to compile. Nothing was deleted.
+
 ## Entropy versus min cut on one HaPPY patch (Milestone 8)
 
 [DER-12801](atlas_claim_ledger.md#der-12801). [Derivation](../dag/derivations/12_black_holes/der_12801_happy_mincut.md).

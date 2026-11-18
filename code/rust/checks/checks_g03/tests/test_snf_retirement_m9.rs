@@ -108,7 +108,8 @@ const DISCHARGED: [(&str, &str, &str); 6] = [
 /// against least L1) and DER-11021 (observer census) one each; DER-705 (fixture citation,
 /// #281) the next twenty, naming itself at the end of the statement; DER-706 through DER-709
 /// discharge OWE-3976 through OWE-3980, OWE-3977 by citation of the fixture lemmas.
-const LATER_DISCHARGED: [(&str, &str, &str); 34] = [
+const LATER_DISCHARGED: [(&str, &str, &str); 35] = [
+    ("OWE-6393", "DER-12601", "DER-12601"),
     ("OWE-3010", "DER-704", "DER-704"),
     ("OWE-3011", "DER-704", "DER-704"),
     ("OWE-3200", "DER-704", "DER-704"),
