@@ -548,7 +548,7 @@ fn explicit_refusal_paths_overflow_domain_and_witness_mismatches() {
 
     // 4. Unsorted / mismatched-tag `check_aut_group_coherence` and `FiniteHFamily` endpoint refusals
     assert!(check_aut_group_coherence(&[c1], 2, 2).is_err());
-    let swap_cell = CompactWPath::from_parts_checked(
+    let swap_cell = CompactWPath::new_checked(
         0,
         0,
         CompactBij::from_slice(&[1, 0]).expect("swap"),
