@@ -672,9 +672,9 @@
       ]
     },
     {
-      "module": "WitnessedDifference.PrimitiveAdmissionFloor",
-      "source": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+      "module": "WitnessedDifference.PrimitiveTermsFloor",
+      "source": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
       "theorems_checked": 8,
       "allowed_axioms": [
         "propext"
@@ -9300,12 +9300,12 @@
     },
     {
       "id": "DER-45",
-      "code": "WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION",
+      "code": "WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
-      "title": "Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses",
-      "statement": "In lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean, establishes the primitive admission floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires an explicit supply admission, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.",
+      "title": "Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses",
+      "statement": "In lean4/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.",
       "research_map_refs": [
         "N00",
         "N03",
@@ -9318,9 +9318,9 @@
         "S3_endomorphism_composition"
       ],
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-        "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+        "lean_file": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+        "lean_module": "WitnessedDifference.PrimitiveTermsFloor",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
         "lean_theorems": [
           "endpoints_apart",
           "no_cut_on_subsingleton",
@@ -9340,7 +9340,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
-          "dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md"
+          "dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
@@ -20422,7 +20422,7 @@
         "S0_lean_core_host"
       ],
       "defines_terms": [],
-      "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
+      "lean_module": "WitnessedDifference.PrimitiveTermsFloor",
       "lean_theorems": [
         "endpoints_apart",
         "no_cut_on_subsingleton",
@@ -20435,9 +20435,9 @@
       ],
       "rust_module": "code/rust/src/wdp_genesis_bridges/primitive_floor.rs",
       "artifacts": {
-        "lean_file": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-        "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+        "lean_file": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+        "lean_module": "WitnessedDifference.PrimitiveTermsFloor",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
         "lean_theorems": [
           "endpoints_apart",
           "no_cut_on_subsingleton",
@@ -124743,7 +124743,7 @@
       "from": "OWE-01",
       "to": "DER-45",
       "kind": "supplies_terms",
-      "note": "Uses Lean 4 core inductive types and propext for the primitive admission floor."
+      "note": "Uses Lean 4 core inductive types and propext for the primitive terms floor."
     },
     {
       "from": "OWE-02",
@@ -124761,13 +124761,13 @@
       "from": "DER-01",
       "to": "DER-45",
       "kind": "derives",
-      "note": "PrimitiveDifference irreflexivity and off-diagonal soundness ground the primitive admission floor."
+      "note": "PrimitiveDifference irreflexivity and off-diagonal soundness ground the primitive terms floor."
     },
     {
       "from": "DER-02",
       "to": "DER-45",
       "kind": "derives",
-      "note": "TorsorAndOperations offdiag_nonempty_iff pairs with the primitive admission floor."
+      "note": "TorsorAndOperations offdiag_nonempty_iff pairs with the primitive terms floor."
     },
     {
       "from": "DER-32",
@@ -124803,7 +124803,7 @@
       "from": "DER-45",
       "to": "DER-46",
       "kind": "derives",
-      "note": "PrimitiveAdmissionFloor supply requirements pair with context-floor separation admissions."
+      "note": "PrimitiveTermsFloor supply requirements pair with context-floor separation admissions."
     },
     {
       "from": "OWE-01",

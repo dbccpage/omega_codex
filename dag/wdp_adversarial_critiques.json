@@ -1171,12 +1171,12 @@
       "missing_mutation": "Mutation: Perturb invariant coefficients or sign guards in code/python/src/wdp/genesis_bridges/admission_count.py and verify fail-closed refusal."
     },
     "TFQ-0630": {
-      "soundness": "Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission Floor Subsingleton Refusal over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
-      "prose_vs_code": "Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveAdmissionFloor and executable Python checks in code/python/src/wdp/genesis_bridges/primitive_floor.py.",
+      "soundness": "Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission Floor Subsingleton Refusal over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
+      "prose_vs_code": "Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and executable Python checks in code/python/src/wdp/genesis_bridges/primitive_floor.py.",
       "boundaries_assumptions": "Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.",
-      "missing_unit": "Unit: (1) Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PrimitiveAdmissionFloor; (2) Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/genesis_bridges/primitive_floor.py.",
+      "missing_unit": "Unit: (1) Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PrimitiveTermsFloor; (2) Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/genesis_bridges/primitive_floor.py.",
       "missing_integration": "Integration: Seam test verifying composition between TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) and adjacent stage derivations.",
-      "missing_e2e": "End-to-End: Full pipeline replay from Lean receipt verification of WitnessedDifference.PrimitiveAdmissionFloor through code/python/src/wdp/genesis_bridges/primitive_floor.py.",
+      "missing_e2e": "End-to-End: Full pipeline replay from Lean receipt verification of WitnessedDifference.PrimitiveTermsFloor through code/python/src/wdp/genesis_bridges/primitive_floor.py.",
       "missing_mutation": "Mutation: Perturb invariant coefficients or sign guards in code/python/src/wdp/genesis_bridges/primitive_floor.py and verify fail-closed refusal."
     },
     "TFQ-0631": {
@@ -2020,7 +2020,7 @@
       "soundness": "Verified across 146 Lean theorems in WitnessedDifference.NineReadings under propext, no Classical.choice. The 72 off-diagonal cells are checked cell by cell through cell_sound with tally 17 implications, 51 countermodels and 4 cells left OPEN; the four implications into Bl are not settled here. Independent review FIXABLE for the wording of the OPEN cells, since reworded.",
       "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: Carriers Fin 1, Fin 2, Fin 3 replace Unit, Bool, Fin 3; String table matrixCells and string constants open_cell_* replaced by Reading/kind/CellSpec/cell_sound/kind_tally; OPEN cells carry the located-of-decidable statement instead of a string.",
       "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, Setting signature, chosen finite carriers Fin 1, Fin 2, Fin 3, locatedness is separate data (conjunct of Bl). Not carried or left open: Four cells A->Bl, Bs->Bl, Bc->Bl, F->Bl are OPEN: no decidable countermodel exists; no countermodel can be exhibited in Lean since each implication holds under excluded middle; status in core logic without excluded middle is not settled by this module; No theorem states a minimum carrier size over all settings.",
-      "missing_unit": "Unit: (1) Checked agreement statement between the local readings and PointedRelation, PrimitiveAdmissionFloor and PrimitiveDifference, where agreement is by inspection only; (2) Python enumeration of the 51 countermodel tables.",
+      "missing_unit": "Unit: (1) Checked agreement statement between the local readings and PointedRelation, PrimitiveTermsFloor and PrimitiveDifference, where agreement is by inspection only; (2) Python enumeration of the 51 countermodel tables.",
       "missing_integration": "Integration: Seam test connecting DER-01 and TFQ-0537 and DER-90 to DER-103.",
       "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json.",
       "missing_mutation": "Mutation: Extend the 12 statement mutants in tests/test_nine_readings_mutations.py with mutants that drop each hypothesis of the main theorem in turn."
@@ -9331,7 +9331,7 @@
       },
       "missing_unit_tests": [
         "Python unit tests exercising boundary and refusal paths in code/python/src/wdp/genesis_bridges/primitive_floor.py for TFQ-0630.",
-        "Cross-check unit tests matching 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor against Python oracle outputs."
+        "Cross-check unit tests matching 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor against Python oracle outputs."
       ],
       "missing_integration_tests": [
         "Upstream integration tests verifying parent node inputs into TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR).",
@@ -9343,7 +9343,7 @@
       ],
       "missing_mutation_tests": [
         "Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/genesis_bridges/primitive_floor.py for TFQ-0630.",
-        "Receipt hash mutation tests verifying TFQ-0630 fails closed when WitnessedDifference.PrimitiveAdmissionFloor source digest is altered."
+        "Receipt hash mutation tests verifying TFQ-0630 fails closed when WitnessedDifference.PrimitiveTermsFloor source digest is altered."
       ]
     },
     "TFQ-0631": {

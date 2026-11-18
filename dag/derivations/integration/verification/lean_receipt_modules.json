@@ -314,13 +314,13 @@
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_original_genesis_observer_verification.json"
     },
     {
-      "module": "WitnessedDifference.PrimitiveAdmissionFloor",
-      "namespace": "WitnessedDifference.PrimitiveAdmissionFloor.",
+      "module": "WitnessedDifference.PrimitiveTermsFloor",
+      "namespace": "WitnessedDifference.PrimitiveTermsFloor.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json"
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json"
     },
     {
       "module": "WitnessedDifference.PrimitiveContextFloor",

@@ -98,8 +98,8 @@
       "dag/derivations/06_wdp/lean_receipts/wdp_original_genesis_observer_verification.json"
     ],
     [
-      "WitnessedDifference.PrimitiveAdmissionFloor",
-      "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json"
+      "WitnessedDifference.PrimitiveTermsFloor",
+      "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json"
     ],
     [
       "WitnessedDifference.PrimitiveContextFloor",
@@ -2845,7 +2845,7 @@
       "code": "PGW-WDP-GB05-PRIMITIVE-FLOOR",
       "title": "Wdp Gb05 Primitive Admission Floor Subsingleton Refusal",
       "statement": "Discrete wdp gb05 primitive admission floor subsingleton refusal formalizes exact relations verified by Lean theorems endpoints_apart, no_cut_on_subsingleton over declared finite carriers.",
-      "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
+      "lean_module": "WitnessedDifference.PrimitiveTermsFloor",
       "python_oracle": "code/python/src/wdp/genesis_bridges/primitive_floor.py"
     },
     {

@@ -2299,7 +2299,7 @@ fn test_der44_original_genesis_observer_and_forgotten_history_context() {
 /// Two exhibited cuts on the booleans are valid, none is valid on a one-point carrier,
 /// and the two responses tie on item cost and differ on arity cost.
 #[test]
-fn test_der45_primitive_admission_floor_and_arity_cost_tiebreaker() {
+fn test_der45_primitive_terms_floor_and_arity_cost_tiebreaker() {
     let forward_rel = |x: &bool, y: &bool| !*x && *y;
     let reverse_rel = |x: &bool, y: &bool| *x && !*y;
     assert!(paf_exhibited_cut_valid(forward_rel, &false, &true, &[false, true]));

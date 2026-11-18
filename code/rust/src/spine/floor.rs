@@ -434,7 +434,7 @@ pub mod der_03 {
 }
 
 /// DER-45 and TFQ-0630 (both name
-/// `lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean`): the explicit
+/// `lean4/WitnessedDifference/PrimitiveTermsFloor.lean`): the explicit
 /// admission floor.
 ///
 /// Mirrored: all eight listed theorems. `endpoints_apart`,
@@ -443,7 +443,7 @@ pub mod der_03 {
 /// three points. The cost statements are about the declared two-response
 /// language only, as in the Lean comment; no cost theorem for another
 /// language is claimed.
-pub mod primitive_admission_floor {
+pub mod primitive_terms_floor {
     use super::Rel;
 
     /// `ExhibitedCut V` on a finite carrier: a relation, two points, the
