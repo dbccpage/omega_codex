@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Milestone 4.1: the diagonal retraction on Z[i] matrices
+
+[DER-12400](atlas_claim_ledger.md#der-12400), beside [DER-263](atlas_claim_ledger.md#der-263) and feeding [IMG-04](atlas_claim_ledger.md#img-04). [Derivation](../dag/derivations/10_quantum_intake/born_observer/der_12400_diagonal_retraction.md).
+
+Registered `lean4/BornObserver/DiagonalRetraction.lean` (27 theorems, core only, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/diagonal_retraction.rs`. Reading the diagonal after building a diagonal matrix gives the population back; the diagonal map is idempotent, additive, commutes with diagonal multiplication on both sides, is unchanged by diagonal unit phases and keeps positivity; the DER-263 phase sum equals its count |G|^n times the diagonal part, and determines it only for a nonempty phase list. Two fixtures mark the limits: the population report has no left inverse, and Hadamard conjugation descends to no map on populations. No Born reading is made; that is slice 4.2.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
