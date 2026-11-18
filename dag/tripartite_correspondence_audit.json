@@ -8784,10 +8784,10 @@
     },
     {
       "id": "DER-45",
-      "code": "WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION",
+      "code": "WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION",
       "bucket": "DERIVED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
-      "title": "Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses",
+      "title": "Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -8796,9 +8796,9 @@
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
-          "module": "WitnessedDifference.PrimitiveAdmissionFloor",
-          "source_file": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-          "receipt_file": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+          "module": "WitnessedDifference.PrimitiveTermsFloor",
+          "source_file": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+          "receipt_file": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
           "receipt_verified": true,
           "theorems_count": 8,
           "theorems": [
@@ -8854,7 +8854,7 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/README.md",
-            "dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md"
+            "dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md"
           ],
           "research_map_refs": [
             "N00",
@@ -23573,9 +23573,9 @@
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
-          "module": "WitnessedDifference.PrimitiveAdmissionFloor",
-          "source_file": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-          "receipt_file": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+          "module": "WitnessedDifference.PrimitiveTermsFloor",
+          "source_file": "lean4/WitnessedDifference/PrimitiveTermsFloor.lean",
+          "receipt_file": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
           "receipt_verified": true,
           "theorems_count": 8,
           "theorems": [

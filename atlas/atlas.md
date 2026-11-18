@@ -1907,7 +1907,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-42 · Witnessed-Difference Guarded History Coherence, Exact Boundary Annihilation, and Paid Defect Lower Bound](atlas_claim_ledger.md#der-42) | DERIVED | Identity of presentations | Yes |
 | [DER-43 · Witnessed-Difference Constrained Pointwise Observer Descent: Sheaf Condition Split, Unique Union Glue, and Admissibility Countermodel](atlas_claim_ledger.md#der-43) | DERIVED | Identity of presentations | Yes |
 | [DER-44 · Witnessed-Difference Six-Field Original Genesis Observer, Reachable-Memory Quotient Descent, and O1/O2 Grammar-Replacement Invariance](atlas_claim_ledger.md#der-44) | DERIVED | Presentation | Yes |
-| [DER-45 · Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses](atlas_claim_ledger.md#der-45) | DERIVED | Floor | Yes |
+| [DER-45 · Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses](atlas_claim_ledger.md#der-45) | DERIVED | Floor | Yes |
 | [DER-46 · Witnessed-Difference Primitive Context Floor, Context-Driven Separation, and Non-Collapsible Guarded Readings](atlas_claim_ledger.md#der-46) | DERIVED | Distinction | Yes |
 | [DER-47 · Witnessed-Difference Root-Star Gauge Normalization on Complete Integer Tables, Shift Invariance, and Finite Obstruction Certificate](atlas_claim_ledger.md#der-47) | DERIVED | Obstruction geometry | Yes |
 | [DER-48 · Sparse transport recurrence, coefficient-mass, and degree bounds](atlas_claim_ledger.md#der-48) | DERIVED | Obstruction geometry | Yes |
