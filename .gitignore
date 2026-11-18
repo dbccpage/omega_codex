@@ -237,3 +237,7 @@ __marimo__/
 **/.ruff_cache/
 **/.mypy_cache/
 **/target/
+
+# experiments/: run output and response caches stay local
+experiments/**/runs/
+experiments/**/cache/
