@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2609. Ready now: 2253. Second wave: 81. Still blocked: 275.
+Open obligations: 2613. Ready now: 2257. Second wave: 81. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -22,11 +22,11 @@ Open obligations: 2609. Ready now: 2253. Second wave: 81. Still blocked: 275.
 | R7 | 15 | 0 |
 | B-PHYS | 18 | 2 |
 | B-GEO | 9 | 0 |
-| B-GOV | 3 | 0 |
+| B-GOV | 6 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 72 | 0 |
+| NONE | 73 | 0 |
 | B-INTAKE | 2090 | 77 |
 
 ## R1
@@ -162,9 +162,12 @@ Open obligations: 2609. Ready now: 2253. Second wave: 81. Still blocked: 275.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
+| OWE-11002 | 0 | 2 | Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descend… |
 | OWE-121 | 0 | 1 | The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Aut… |
 | OWE-11000 | 0 | 1 | The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it re… |
 | OWE-11001 | 0 | 1 | When distinct origins are statistically independent: a declared joint error model and its test |
+| OWE-11003 | 0 | 1 | Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms |
+| OWE-11004 | 0 | 1 | Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count |
 
 ## B-AUDIT
 
@@ -230,7 +233,7 @@ Open obligations: 2609. Ready now: 2253. Second wave: 81. Still blocked: 275.
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
 | OWE-8003 | 0 | 1 | Real Lipschitz envelopes and real simplex certificates stay unreconstructed |
 
-32 more ready in NONE.
+33 more ready in NONE.
 
 ## B-INTAKE
 

@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean",
+  "source_sha256": "044a2c2af6950bd720f89852ca7eabf0acb541d9786ee2c1666b159bbe4a95a2",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "key_injective_unique": [
+      "propext"
+    ],
+    "key_partial_injection": [],
+    "reunion_terms_hold": [
+      "propext"
+    ],
+    "false_account_refused": [
+      "propext"
+    ],
+    "honest_account_accepted": [
+      "propext"
+    ],
+    "mistaken_identity": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
