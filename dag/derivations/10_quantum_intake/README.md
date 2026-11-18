@@ -7,6 +7,10 @@ This folder holds the results recovered by the full read of `dag/derivations` on
   TFQM paper QM_020 (Born normalization and conditional Hilbert lift).
 - `born_normalization_laws/`: DER-9701, the remaining finite statements of QM_020
   Theorems 1, 2a and 7 and the trace-form supplement.
+- `born_observer/`: Milestone 4 (Born weights and the observer). DER-12400, the diagonal
+  retraction on Z[i] matrices (slice 4.1): dephasing after inclusion is the identity, the
+  diagonal map is a phase-invariant positive conditional expectation, and the phase sum is
+  its count times the diagonal part.
 
 The claims that the audit found and that no node states are registered as OWED
 nodes under the hub OWE-3000, in the band "Recovered claims awaiting registration"

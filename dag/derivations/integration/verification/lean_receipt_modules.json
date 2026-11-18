@@ -6401,6 +6401,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json"
+    },
+    {
+      "module": "BornObserver.DiagonalRetraction",
+      "namespace": "BornObserver.DiagonalRetraction.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.ShadowPhaseBlindDescent"],
+      "receipt": "dag/derivations/10_quantum_intake/born_observer/lean.json"
     }
   ]
 }

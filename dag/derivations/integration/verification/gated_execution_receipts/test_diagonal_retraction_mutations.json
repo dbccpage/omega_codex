@@ -1,0 +1,42 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs",
+  "nodes": [
+    "DER-12400"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_diagonal_retraction_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "a1999ee88fc709154cc660927fac6491e4dd1ccf",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:32:16+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs": "9c5998b7ed42b117ee23d0c7d2540f69d86669a337de10f09f7d05f7545a7c6e",
+    "dag/derivations/10_quantum_intake/born_observer/lean.json": "42ff8fca3f80ad1047990445fb2163802c75a6e99d70cca347be7e6fce98f302",
+    "lean4/BornObserver/DiagonalRetraction.lean": "b9380ed95399d0aaa336c0c88505950b05a332026eacb6d742c77736f3f513a2",
+    "lean4/WitnessedDifference/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "lean4/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+    "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

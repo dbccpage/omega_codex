@@ -85,5 +85,6 @@ pub mod sequential_retention;
 pub mod harmonic_residual_l1;
 pub mod repair_pieces;
 pub mod disjoint_additive_gauge;
+pub mod diagonal_retraction;
 pub mod observation_identity;
 pub mod phase_kernels;

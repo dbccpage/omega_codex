@@ -11,6 +11,11 @@
 First slice toward a test civilization built from the cognitive warfare actors and institutions. It counts the distinct declared observers upstream of a belief along who-heard-from-whom; repeaters, outlets in uniform and circular citation add none. Lean `CognitiveWarfare.TestCiv.WitnessIndependence` (36 theorems, actors as `Fin size`) and the Rust twin in code/cognitive_warfare (checked constructor, 9 crate tests, local gate `cw_witness_independence`). The count is provenance deduplication; a union of origin sets is not a two-signal criterion. The note keeps PCIV's identity model and proposes kingdom-to-species labels only as a browsing vocabulary.
 
 
+## Milestone 4.1: the diagonal retraction on Z[i] matrices
+
+[DER-12400](atlas_claim_ledger.md#der-12400), beside [DER-263](atlas_claim_ledger.md#der-263) and feeding [IMG-04](atlas_claim_ledger.md#img-04). [Derivation](../dag/derivations/10_quantum_intake/born_observer/der_12400_diagonal_retraction.md).
+
+Registered `lean4/BornObserver/DiagonalRetraction.lean` (27 theorems, core only, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/diagonal_retraction.rs`. Reading the diagonal after building a diagonal matrix gives the population back; the diagonal map is idempotent, additive, commutes with diagonal multiplication on both sides, is unchanged by diagonal unit phases and keeps positivity; the DER-263 phase sum equals its count |G|^n times the diagonal part, and determines it only for a nonempty phase list. Two fixtures mark the limits: the population report has no left inverse, and Hadamard conjugation descends to no map on populations. No Born reading is made; that is slice 4.2.
 ## Count the same observation once (Milestone 10.2)
 
 [DER-13001](atlas_claim_ledger.md#der-13001), with [OWE-11001](atlas_claim_ledger.md#owe-11001). [Derivation](../dag/derivations/12_reasoning/der_13001_observation_identity.md).

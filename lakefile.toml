@@ -60,7 +60,9 @@ defaultTargets = [
   # Milestone 5 (DER-11500..11508): phase kernels, the Gauss-sum norm, site costs, the Cayley step and transfer sums; core only.
   "PhaseKernels",
   # Milestone 8 (finite black holes); core only, no Mathlib.
-  "BlackHoles"
+  "BlackHoles",
+  # Milestone 4 (Born weights and the observer); core only, no Mathlib.
+  "BornObserver"
 ]
 
 [[lean_lib]]
@@ -925,3 +927,11 @@ roots = [
 name = "BlackHoles"
 srcDir = "lean4"
 roots = ["BlackHoles.ReportFibre", "BlackHoles.HappyMincut"]
+
+[[lean_lib]]
+name = "BornObserver"
+srcDir = "lean4"
+roots = [
+  # Diagonal retraction on Z[i] matrices (DER-12400); core only.
+  "BornObserver.DiagonalRetraction"
+]

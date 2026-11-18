@@ -6395,6 +6395,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "BornObserver.DiagonalRetraction",
+      "source": "lean4/BornObserver/DiagonalRetraction.lean",
+      "receipt": "dag/derivations/10_quantum_intake/born_observer/lean.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -123284,6 +123294,68 @@
           "dag/derivations/03_finite_obstruction/gravity/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-12400",
+      "code": "BORN-OBSERVER-DIAGONAL-RETRACTION",
+      "title": "Diagonal retraction on Z[i] matrices: dephasing after inclusion is the identity, the diagonal map is a phase-invariant positive conditional expectation, and the phase sum is its count times the diagonal part",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "research_map_refs": [
+        "N31"
+      ],
+      "statement": "In lean4/BornObserver/DiagonalRetraction.lean (new core-only derivation for Milestone 4, slice 1, of dag/derivations/08_spine/milestones/top_ten_milestones.md; imports ShadowPhaseBlindDescent (DER-263) for Z[i], finite sums and the phase-sum identity; axioms within propext and Quot.sound; formal distinction on a stated carrier, no physical reading). Carrier: square matrices over the Gaussian integers Z[i] and population vectors over Z[i]; no division, every average is a sum with its count |G|^n kept beside it. dephase reads the diagonal, incl builds the diagonal matrix, cexp = incl after dephase. (1) Retraction: dephase (incl p) = p (dephase_incl); cexp keeps each diagonal entry (cexp_diag), fixes diagonal matrices (cexp_incl), is idempotent (cexp_idem), fixes exactly the diagonal matrices (cexp_eq_self_iff) and keeps Hermitian matrices Hermitian (cexp_hermitian; cexp_apply unfolds it). (2) Conditional-expectation laws: cexp is additive (cexp_add), commutes with diagonal multiplication on both sides, cexp (diag a rho diag b) = diag a (cexp rho) diag b (cexp_bimodule), and is unchanged by conjugation with any diagonal unitary of Z[i] (cexp_phase_invariant, from unit_conj_cancel). (3) Positivity: with quadRe rho v the real part of sum_jk conj(v_j) rho_jk v_k, the unit vectors read the diagonal (quadRe_unitVec), so a form nonnegative on all of Z[i]^n has nonnegative real diagonal parts (pos_diag_nonneg); quadRe (cexp rho) v = sum_j |v_j|^2 Re rho_jj (conj_mul_mul_re, quadRe_cexp), so cexp keeps that positivity (cexp_pos). (4) Normalization explicit: for a declared phase list G (unit entries summing to zero), the sum of D rho D* over the |G|^n diagonal unitaries is |G|^n times cexp rho entrywise (phase_sum_eq_scaled_cexp, from DER-263 phase_average_dephases); for a nonempty list the phase sums determine cexp rho (count_ne_zero, phase_sum_determines_cexp). The empty list also meets the PhaseList fields (emptyPhases); its phase sums are zero for every matrix (empty_phase_sum_zero), so two matrices with different cexp share them and the nonempty term cannot be dropped (empty_phase_list_loses_cexp). What is not given, each with a fixture: [[1,1],[1,1]] and I share the population (1,1) and differ (ones_id_same_population, ones_ne_id), so dephase has no left inverse on 2 x 2 matrices (dephase_no_left_inverse) and the amplitude-to-population report is not inverted; conjugation by the integer Hadamard [[1,1],[1,-1]] sends those two to populations (4,0) and (2,2) (adH_ones_population, adH_id_population), so it descends to no map on populations (hadamard_dynamics_not_descend) and arbitrary dynamics does not descend. Not carried: the Gaussian rationals and division by |G|^n, the Born reading of the diagonal (Milestone 4.2), measurement, and frame additivity (frame_additivity_terms stays with IMG-04). No minimum or bound is claimed. Rust mirrors the maps on i64 Gaussian integers and checks every 2 x 2 matrix with entries in {-1,0,1} + i{-1,0,1}, sampled matrices up to 4 x 4, every mu4 diagonal unitary up to n = 3, phase sums over mu4^n and mu2^n against |G|^n cexp, and positivity on Gram matrices A A*. Eight statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/BornObserver/DiagonalRetraction.lean",
+        "lean_module": "BornObserver.DiagonalRetraction",
+        "receipt_json": "dag/derivations/10_quantum_intake/born_observer/lean.json",
+        "lean_theorems": [
+          "cexp_apply",
+          "dephase_incl",
+          "cexp_diag",
+          "cexp_incl",
+          "cexp_idem",
+          "cexp_eq_self_iff",
+          "cexp_hermitian",
+          "cexp_add",
+          "cexp_bimodule",
+          "unit_conj_cancel",
+          "cexp_phase_invariant",
+          "quadRe_unitVec",
+          "pos_diag_nonneg",
+          "conj_mul_mul_re",
+          "quadRe_cexp",
+          "cexp_pos",
+          "phase_sum_eq_scaled_cexp",
+          "count_ne_zero",
+          "phase_sum_determines_cexp",
+          "empty_phase_sum_zero",
+          "empty_phase_list_loses_cexp",
+          "ones_id_same_population",
+          "ones_ne_id",
+          "dephase_no_left_inverse",
+          "adH_ones_population",
+          "adH_id_population",
+          "hadamard_dynamics_not_descend"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_diagonal_retraction.rs",
+          "code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/born_observer/der_12400_diagonal_retraction.md",
+          "dag/derivations/08_spine/milestones/top_ten_milestones.md"
+        ],
+        "rust_correspondence": "The Rust module stores Gaussian integers as i64 pairs and matrices as row-major vectors, and implements dephase, incl, cexp, sandwich, dconj, quadRe, the matrix product and the Hadamard conjugation as in the Lean module. The test checks the retraction, idempotence, additivity, the fixed-point set, the bimodule law against explicit products, invariance under every mu4 diagonal unitary, the phase sum enumerated term by term against the count times cexp, and positivity on Gram matrices; the empty list and a single phase are checked as the cases that do not dephase.",
+        "rust_modules": [
+          "code/rust/src/spine/information/diagonal_retraction.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -169180,6 +169252,24 @@
       "to": "IMG-08",
       "kind": "extends_to",
       "note": "A nontrivial transport class is the finite candidate for a ruler that varies; reading it as curvature stays open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12400",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-263",
+      "to": "DER-12400",
+      "kind": "extends_to",
+      "note": "The phase sum of DER-263 (phase_average_dephases) becomes the count times the diagonal map; the retraction and conditional-expectation laws listed there as not carried are checked here."
+    },
+    {
+      "from": "DER-12400",
+      "to": "IMG-04",
+      "kind": "extends_to",
+      "note": "A finite diagonal retraction on Z[i] matrices; it does not discharge frame_additivity_terms and is not a Born-rule result, so IMG-04 stays IMAGINED."
     }
   ],
   "terms_catalog": {
@@ -169289,7 +169379,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 795,
+      "count": 796,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -169302,9 +169392,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 795 derived results (checked by 15544 constructive Lean 4.33.0 theorems across 597 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 796 derived results (checked by 15571 constructive Lean 4.33.0 theorems across 598 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2599 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3459-node derivation DAG is explicitly typed as DERIVED (795), OWED (2654), or IMAGINED (10), all 15544 theorems across 597 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3460-node derivation DAG is explicitly typed as DERIVED (796), OWED (2654), or IMAGINED (10), all 15571 theorems across 598 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
