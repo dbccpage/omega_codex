@@ -314,13 +314,13 @@
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_original_genesis_observer_verification.json"
     },
     {
-      "module": "WitnessedDifference.PrimitiveAdmissionFloor",
-      "namespace": "WitnessedDifference.PrimitiveAdmissionFloor.",
+      "module": "WitnessedDifference.PrimitiveTermsFloor",
+      "namespace": "WitnessedDifference.PrimitiveTermsFloor.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json"
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json"
     },
     {
       "module": "WitnessedDifference.PrimitiveContextFloor",
@@ -5135,6 +5135,16 @@
       "receipt": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json"
     },
     {
+      "module": "WitnessedDifference.RulerTransport",
+      "namespace": "WitnessedDifference.RulerTransport.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json"
+    },
+    {
       "module": "BookedPhase.Kernel",
       "namespace": "BookedPhase.Kernel.",
       "allowed_axioms": [
@@ -6251,6 +6261,17 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/lean_receipts/proof_knowledge_obligations_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.TestCiv.WitnessIndependence",
+      "standalone": true,
+      "namespace": "CognitiveWarfare.TestCiv.WitnessIndependence.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json"
     },
     {
       "module": "CognitiveWarfare.Source.ReportFibers",

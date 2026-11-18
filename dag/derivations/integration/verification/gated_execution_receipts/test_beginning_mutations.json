@@ -1,25 +1,29 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_beginning_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g07/tests/test_beginning_mutations.rs",
   "nodes": [
     "DER-333"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_beginning_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g07/Cargo.toml",
+    "--test",
+    "test_beginning_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "2820eb75ea98888f717f9c6ef702dff19154bd3c",
+  "commit": "9bbdf173a6a1e8e71e83628652d3df1a13390170",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-12T06:33:06+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-17T23:49:19+00:00",
   "exit_code": 0,
   "tests_run": 9,
   "failures": 0,
@@ -27,13 +31,13 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_beginning_verification.json": "9985092abf0660621c6929788521386e5808d7983831b59c40efea559e76adbb",
+    "code/rust/checks/checks_g07/tests/test_beginning_mutations.rs": "b940f65d7597661328b839825dfacb951b6f7ac529a2499dd62f051c60be0e0b",
+    "dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json": "a201141e564685573abb14aeb2cec97686bc484786de28ebb910cc82200e2310",
     "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
     "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
     "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
     "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
-    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
-    "tests/test_beginning_mutations.py": "5d1b0cc92106c6878d155dc94aaf65fe28867b051f4a9b971165a445a257b2da"
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

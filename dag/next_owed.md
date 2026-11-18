@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2596. Ready now: 2242. Second wave: 80. Still blocked: 274.
+Open obligations: 2599. Ready now: 2244. Second wave: 80. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -21,12 +21,12 @@ Open obligations: 2596. Ready now: 2242. Second wave: 80. Still blocked: 274.
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
 | B-PHYS | 9 | 1 |
-| B-GEO | 8 | 0 |
+| B-GEO | 9 | 0 |
 | B-GOV | 3 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 71 | 0 |
+| NONE | 72 | 0 |
 | B-INTAKE | 2090 | 77 |
 
 ## R1
@@ -141,6 +141,7 @@ Open obligations: 2596. Ready now: 2242. Second wave: 80. Still blocked: 274.
 |---|---:|---:|---|
 | OWE-09 | 5 | 5 | Cross-Orbit Positive Cochain Weight Ratio Selection on Non-Transitive Quotients (OQ-07 / RT-11) |
 | OWE-10706 | 1 | 1 | Any limit: refinement of box or simplicial complexes toward a smooth geometry |
+| OWE-10708 | 0 | 2 | Loop readout over several steps: transport composed round a closed path of steps |
 | OWE-58 | 0 | 1 | Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes |
 | OWE-9030 | 0 | 1 | On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced … |
 | OWE-9301 | 0 | 1 | Least shift sum against Phi_1 for tables that are not antisymmetric |
@@ -220,7 +221,7 @@ Open obligations: 2596. Ready now: 2242. Second wave: 80. Still blocked: 274.
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
 | OWE-8003 | 0 | 1 | Real Lipschitz envelopes and real simplex certificates stay unreconstructed |
 
-31 more ready in NONE.
+32 more ready in NONE.
 
 ## B-INTAKE
 

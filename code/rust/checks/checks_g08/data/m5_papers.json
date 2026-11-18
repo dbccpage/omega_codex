@@ -275,10 +275,10 @@
   "filename": "tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md",
   "code": "PGW-WDP-GB05-PRIMITIVE-FLOOR",
   "title": "wdp-gb05-primitive-admission-floor-subsingleton-refusal",
-  "lean_module": "WitnessedDifference.PrimitiveAdmissionFloor",
+  "lean_module": "WitnessedDifference.PrimitiveTermsFloor",
   "lean_theorems": [
-   "WitnessedDifference.PrimitiveAdmissionFloor.endpoints_apart",
-   "WitnessedDifference.PrimitiveAdmissionFloor.no_cut_on_subsingleton"
+   "WitnessedDifference.PrimitiveTermsFloor.endpoints_apart",
+   "WitnessedDifference.PrimitiveTermsFloor.no_cut_on_subsingleton"
   ],
   "ledger_rows": [
    "GEN-WDP-01",

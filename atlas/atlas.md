@@ -82,6 +82,10 @@ The checked-archive numerals, the shifted fibre midpoint, the joint-stop and mem
 
 The synthetic trials are DER-10563 through DER-10567 in `CognitiveWarfare.SyntheticTrials`, with OWE-8031 for the parts not checked. M17 to M35 are DER-10568 through DER-10586, one node each. Source Lean modules that no milestone node carries are DER-10587 through DER-10602. Each node has host admission from OWE-01. Milestones with no Lean receipt and no admitted Rust check stay owed. OWE-8032 keeps the five core-Rat Lean files, OWE-8033 the Rust port of the three replays (done in code/cognitive_warfare and checked by its crate test, with no Lean node to discharge it), and OWE-8034 the Institution module. The note is [der_10568_bulk_registration.md](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
 
+## Test civilization
+
+The test civ builds the cognitive warfare actors and institutions up into a civilization of actors, institutions, claims and channels. Slice 1 is DER-10603 in `CognitiveWarfare.TestCiv.WitnessIndependence`: it counts the distinct declared observers upstream of a belief, so a thousand repeaters of one outlet that heard six sources go back to six observers. The count is provenance deduplication, not by itself signal independence; the general step budget is OWE-8035. Design note and proposed taxonomy: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.
@@ -1360,6 +1364,8 @@ A sum of deficits times hinge sizes can be varied once its terms are declared. O
 
 Two loop-gravity targets are kept as finite fixtures, not as a theory of gravity. On every weight of a spin ladder, with the squared raising coefficients supplied, the Casimir is one number, four times $j(j+1)$; its levels $n(n+2)$ are $0, 3, 8, 15, \dots$ and none past zero is a perfect square [DER-12701, OWE-10702]. SU(2) 6j symbols computed by the supplied Racah formula, kept exactly as a rational times a square root, meet their closed form, all 24 tetrahedral symmetries and orthogonality [DER-12702, OWE-10703]. Units, matter and any limit are owed, one line each, in the [gravity register](../dag/derivations/03_finite_obstruction/gravity/README.md) [OWE-10704, OWE-10705, OWE-10706].
 
+A step cost that is not a translation-invariant quadratic may still be only a coordinate change. Read the cost through its plaquettes, the mixed second differences over two sources and two targets; a bilinear cost $k\,\varphi(x)\psi(u)$ then carries a transport $T=\psi\circ\varphi^{-1}$, and its class in $\mathrm{Aff}(p)\backslash\mathrm{Sym}(p)/\mathrm{Aff}(p)$ cannot be moved by one site relabelling on both ends, onsite terms or a constant. Its trivial class is the coordinate changes; there are 1, 2 and 7 classes at $p=3,5,7$. At $p=5$ all 144 dephased mass keepers carry a transport, and every self-composer lies in the trivial class: the place-dependent costs self-composition allows there are coordinate changes [DER-12703, OWE-10707]. A loop over several steps is owed before any class is compared with a curvature [OWE-10708].
+
 For every finite 2-complex given by integer tables, with the declared unweighted inner product, $d_0$ and $d_1$ are adjoint to their transposes; $d_0 p$, a harmonic $h$ and $d_1^{\mathsf T} q$ are pairwise orthogonal; a split has square norm equal to the sum of its parts; and two splits of one load agree [DER-199]. On the filled triangle scaled by 3, $d_0 d_0^{\mathsf T} + d_1^{\mathsf T} d_1 = 3\,\mathrm{id}$ on $C^1$, so nothing harmonic survives; on a two-hole complex a rank certificate gives $b_1 = 2$ [DER-199]. Existence of a split is checked on fixtures only. This is a formal distinction on rational data with denominators cleared.
 
 ### One and two degrees up
@@ -1906,7 +1912,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-42 · Witnessed-Difference Guarded History Coherence, Exact Boundary Annihilation, and Paid Defect Lower Bound](atlas_claim_ledger.md#der-42) | DERIVED | Identity of presentations | Yes |
 | [DER-43 · Witnessed-Difference Constrained Pointwise Observer Descent: Sheaf Condition Split, Unique Union Glue, and Admissibility Countermodel](atlas_claim_ledger.md#der-43) | DERIVED | Identity of presentations | Yes |
 | [DER-44 · Witnessed-Difference Six-Field Original Genesis Observer, Reachable-Memory Quotient Descent, and O1/O2 Grammar-Replacement Invariance](atlas_claim_ledger.md#der-44) | DERIVED | Presentation | Yes |
-| [DER-45 · Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses](atlas_claim_ledger.md#der-45) | DERIVED | Floor | Yes |
+| [DER-45 · Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses](atlas_claim_ledger.md#der-45) | DERIVED | Floor | Yes |
 | [DER-46 · Witnessed-Difference Primitive Context Floor, Context-Driven Separation, and Non-Collapsible Guarded Readings](atlas_claim_ledger.md#der-46) | DERIVED | Distinction | Yes |
 | [DER-47 · Witnessed-Difference Root-Star Gauge Normalization on Complete Integer Tables, Shift Invariance, and Finite Obstruction Certificate](atlas_claim_ledger.md#der-47) | DERIVED | Obstruction geometry | Yes |
 | [DER-48 · Sparse transport recurrence, coefficient-mass, and degree bounds](atlas_claim_ledger.md#der-48) | DERIVED | Obstruction geometry | Yes |
@@ -2519,6 +2525,9 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [OWE-10704 · Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex](atlas_claim_ledger.md#owe-10704) | OWED | Obstruction geometry | Yes |
 | [OWE-10705 · Coupling to matter: no stress-energy source enters any finite gravity node](atlas_claim_ledger.md#owe-10705) | OWED | Obstruction geometry | Yes |
 | [OWE-10706 · Any limit: refinement of box or simplicial complexes toward a smooth geometry](atlas_claim_ledger.md#owe-10706) | OWED | Obstruction geometry | Yes |
+| [DER-12703 · A ruler that varies, or only a coordinate change: the transport class of a step cost, read from its plaquettes, separates the two; every p = 5 self-composer is only a coordinate change](atlas_claim_ledger.md#der-12703) | DERIVED | Obstruction geometry | Yes |
+| [OWE-10707 · Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same](atlas_claim_ledger.md#owe-10707) | OWED | Obstruction geometry | Yes |
+| [OWE-10708 · Loop readout over several steps: transport composed round a closed path of steps](atlas_claim_ledger.md#owe-10708) | OWED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

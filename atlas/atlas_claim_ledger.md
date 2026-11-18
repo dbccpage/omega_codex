@@ -1071,20 +1071,20 @@ In lean4/WitnessedDifference/OriginalGenesisObserver.lean, formalizes the six-fi
 
 <a id="der-45"></a>
 
-## DER-45 · Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
+## DER-45 · Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
 
-In lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean, establishes the primitive admission floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires an explicit supply admission, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.
+In lean4/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.
 
 - Terms: `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `S3_endomorphism_composition`
-- Derivation: [dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md](../dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md)
-- Lean: [lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean](../lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean) · `WitnessedDifference.PrimitiveAdmissionFloor`
+- Derivation: [dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md](../dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md)
+- Lean: [lean4/WitnessedDifference/PrimitiveTermsFloor.lean](../lean4/WitnessedDifference/PrimitiveTermsFloor.lean) · `WitnessedDifference.PrimitiveTermsFloor`
 - Lean declarations: `endpoints_apart`, `no_cut_on_subsingleton`, `identification_breaks_law`, `instance_without_law_allows_singleton`, `law_without_instance_allows_singleton`, `minimum_has_two_orientations`, `raw_item_cost_ties`, `declared_arity_cost_selects`
-- Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json)
+- Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g07/src/bin/check_admission_replay.rs](../code/rust/checks/checks_g07/src/bin/check_admission_replay.rs), [code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs](../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs), [code/rust/tests/spine/floor.rs](../code/rust/tests/spine/floor.rs)
 - Rust modules: [code/rust/src/spine/floor.rs](../code/rust/src/spine/floor.rs)
-- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md](../dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md)
+- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md](../dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md)
 
 <a id="der-46"></a>
 
@@ -3674,9 +3674,9 @@ Discrete wdp gb05 primitive admission floor subsingleton refusal formalizes exac
 
 - Terms: `S0_lean_core_host`
 - Derivation: [dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md](../dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md)
-- Lean: [lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean](../lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean) · `WitnessedDifference.PrimitiveAdmissionFloor`
+- Lean: [lean4/WitnessedDifference/PrimitiveTermsFloor.lean](../lean4/WitnessedDifference/PrimitiveTermsFloor.lean) · `WitnessedDifference.PrimitiveTermsFloor`
 - Lean declarations: `endpoints_apart`, `no_cut_on_subsingleton`, `identification_breaks_law`, `instance_without_law_allows_singleton`, `law_without_instance_allows_singleton`, `minimum_has_two_orientations`, `raw_item_cost_ties`, `declared_arity_cost_selects`
-- Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json)
+- Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/tests/spine/floor.rs](../code/rust/tests/spine/floor.rs)
 - Rust modules: [code/rust/src/spine/floor.rs](../code/rust/src/spine/floor.rs)
 - Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md](../dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md)
@@ -11342,6 +11342,40 @@ OWED: DER-12700 varies a vacuum action; no node adds a matter term to it, so not
 OWED: every gravity node is finite and fixed in size. No refinement sequence, convergence statement or limit toward a smooth metric is stated. Owed: a declared refinement of a box complex with a stated quantity whose change under refinement is checked; the smooth tier itself needs the real-analysis host of OWE-46.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/README.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-12703"></a>
+
+## DER-12703 · A ruler that varies, or only a coordinate change: the transport class of a step cost, read from its plaquettes, separates the two; every p = 5 self-composer is only a coordinate change
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Obstruction geometry
+
+In lean4/WitnessedDifference/RulerTransport.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integer tables, read mod p for a kernel z^{c(x,u)}; a formal identity, not a theory of gravity). Terms (ruler_presentation_terms, OWE-10707): the permitted presentation changes of a step cost c(x, u) are one relabelling sigma of the sites applied to both ends of the step, onsite terms f(x) and h(u), and a constant; that these and only these leave the dynamics the same is the term. Loop readout: plaq c x y u v = c(x,u) - c(x,v) - c(y,u) + c(y,v), the mixed second difference over two sources and two targets. (1) The readout does not see onsite terms or a constant (plaq_onsite), and under a relabelling sigma on both ends it is carried along, plaq of the relabelled cost at (x,y,u,v) being the old readout at (sigma x, sigma y, sigma u, sigma v) (plaq_relabel). (2) For c = k phi(x) psi(u) the readout is k (phi x - phi y)(psi u - psi v) (plaq_bilinear): source and target coordinates phi and psi may differ, and T = psi o phi^-1 is the transport data. The translation-invariant quadratic a(u - x)^2 + b(u - x) + e has readout -2a (x - y)(u - v), bilinear with phi = psi and T = 1 (plaq_quadratic). (3) Every permutation of Z/3 is affine (z3_all_affine); the PR #293 site permutation (0, 2, 1, 3, 4) on Z/5 is not (z5_witness_not_affine). Rust (code/rust/checks/checks_g02/src/ruler_transport.rs) shows that the class of T in the double cosets Aff(p) \ Sym(p) / Aff(p) is recovered from the readout alone and is unchanged by every permitted change (random checks at p = 5 and 7), counts the classes exactly (p = 3: one class of 6; p = 5: 20 and 100; p = 7: 42, 294, 588, 588, 882, 882, 1764), puts every relabelled quadratic in the trivial class and the PR #293 witness x sigma(y) in the other p = 5 class, and shows that relabelling source and target separately would erase the class (so the invariant exists only because one sigma acts on both ends). At p = 5 all 144 dephased mass-keeping tables of PR #293 are bilinear, so their transport is defined: 24 lie in the trivial class and 120 in the other. The 480 self-composing representatives of PR #293's census (k u(x)u(y) + c u(y)^2 + d u(y)) all lie in the trivial class, and their dephased parts are exactly those 24: on that census, self-composition at p = 5 admits only transported relabellings and onsite terms, and the place-dependent costs it allows are coordinate changes, not a varying ruler. Seven statement mutations fail to compile. Not claimed: that a nontrivial class is a gravitational field, a curvature or a metric; any readout over several steps (OWE-10708); a classification for primes above 7; that PR #293's census of self-composers is re-derived here (it is used as stated).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md) · [Lean](../lean4/WitnessedDifference/RulerTransport.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/ruler_transport.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_ruler_transport.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_ruler_transport_mutations.rs) · [Rust check 4](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `ruler_presentation_terms` (from [OWE-10707](#owe-10707))
+
+<a id="owe-10707"></a>
+
+## OWE-10707 · Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: DER-12703 takes as terms that the permitted presentation changes of a step cost are one relabelling of the sites acting on both ends, onsite terms on each end, and a constant. Owed: say from what the step is (a map from a space to itself, not between two spaces) why one relabelling must act on both ends, and whether diagonal gauge and onsite factors that change the dynamics (PR #293 separates these) are rightly merged here at the level of the readout.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `ruler_presentation_terms`
+
+<a id="owe-10708"></a>
+
+## OWE-10708 · Loop readout over several steps: transport composed round a closed path of steps
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: the readout of DER-12703 is a single plaquette of one step cost. Owed: a loop readout over several steps, composing transports round a closed path, with its behaviour under the permitted changes of OWE-10707 checked; only then may a nontrivial class be compared with a holonomy such as the corner turn of DER-11301, and the comparison with curvature stays with IMG-08.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-9700"></a>
@@ -42261,6 +42295,30 @@ In CognitiveWarfare.Source.ProofKnowledgeObligations, 5 theorems check the follo
 
 - Lean: `CognitiveWarfare.Source.ProofKnowledgeObligations`
 - Rust modules: [code/cognitive_warfare/src/proof_obligations.rs](../code/cognitive_warfare/src/proof_obligations.rs)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10603"></a>
+
+## DER-10603 · Test civ slice 1: repeaters add no witnesses
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In CognitiveWarfare.TestCiv.WitnessIndependence, 36 theorems check the following for a civ whose actors are the elements of Fin size, so that every hearing link and every query names an actor of the civ; each actor may have observed a claim, may have heard it from listed actors, and may wear an authority mark. The origins of a belief are the observing actors reached by walking back along heard within a stated step budget, and the count is their number: the distinct declared observing actors reachable through the supplied hearing graph. A relay that did not observe and heard from one actor has that actor's origins one step later. An actor that neither observed nor heard has no origins. If nobody observed, every belief has zero origins however the actors cite each other, so a ring of n+1 citing voices has none. Reach does not read the authority mark, so changing the marks of a civ leaves its origins unchanged. With one observer and n repeaters each repeater has exactly 1 origin at budget 2, for every n. With k observers, one outlet that heard from all of them, and n repeaters of the outlet, each repeater has exactly k origins at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 origins. No function of the number of voices returns the count. That budget size always suffices is owed as OWE-8035. The count is provenance deduplication; it does not by itself make two signals independent. Axioms used are within propext and Quot.sound. The Rust twin code/cognitive_warfare/src/witness_independence.rs is listed under rust_modules: its checked constructor refuses unequal tables and dangling hearing endpoints, and queries for unknown actors are refused. Its crate tests code/cognitive_warfare/tests/witness_independence.rs (9 tests, including all 1,048,576 civs on 4 actors with self-links, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree, and counterexamples showing that the size of a union of origin sets is not a two-signal criterion) passed on 2026-11-17 and are this node's Rust checks; the local gate cw_witness_independence runs them.
+
+- Lean: `CognitiveWarfare.TestCiv.WitnessIndependence`
+- Rust modules: [code/cognitive_warfare/src/witness_independence.rs](../code/cognitive_warfare/src/witness_independence.rs)
+- Derivation: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8035"></a>
+
+## OWE-8035 · Test civ: a step budget of size always suffices
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+On a civ of size n in CognitiveWarfare.TestCiv.WitnessIndependence, every observer that reach finds at some budget is found at budget n: every reachable origin has a path within n steps of this evaluator. DER-10603 states each count at the budget it uses (2 or 3); no Lean theorem checks this bound. The Rust crate test code/cognitive_warfare/tests/witness_independence.rs checks it on all civs of 4 actors only, which leaves larger civs open.
+
+- Derivation: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8032"></a>
