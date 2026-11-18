@@ -1,0 +1,57 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/InnerSeparability.lean",
+  "source_sha256": "f12a052d784db080bc96c211ad217d2c28748964b9462fe159977fc9314603f8",
+  "direct_imports": {
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "split_scale_two_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_mixing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_square_keeps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "m_law_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "m_law_counterexample": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mprime_law_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mprime_law_iff_quarter_turn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod3_certificate_without_background": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

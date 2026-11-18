@@ -330,3 +330,44 @@ pub fn cyclic_sampled_census(n: usize) -> (usize, usize) {
     }
     (passed, nonzero)
 }
+
+// ---------------------------------------------------------------------------------------------
+// DER-12304: inner separability (Lean `WitnessedDifference.InnerSeparability`).
+
+/// `M (m, n) = (m + n, m - n)` on one pair.
+pub fn m_map(z: P) -> P {
+    (z.0 + z.1, z.0 - z.1)
+}
+
+/// `M' (m, n) = (m - n, m + n)` on one pair.
+pub fn m_prime(z: P) -> P {
+    (z.0 - z.1, z.0 + z.1)
+}
+
+/// Does the form keep weight at scale 2 under `map` on the box?
+pub fn form_law_on_box(a: i64, d: i64, c: i64, map: fn(P) -> P, r: i64) -> bool {
+    gaussian_box(r).into_iter().all(|z| qf(a, d, c, map(z)) == 2 * qf(a, d, c, z))
+}
+
+/// Lean `q3`: split readout by residues mod 3.
+pub fn q3(z: P) -> i128 {
+    (if z.0.rem_euclid(3) == 0 { 0 } else { 1 }) + (if z.1.rem_euclid(3) == 0 { 0 } else { 1 })
+}
+
+/// Typed depth `k`: a state of `2^k` integers read in consecutive pairs by `3m² + 2mn + n²`
+/// (the form `I_{2^(k-1)} ⊗ Q*`), mixed by `M` on each pair. Returns whether the readout
+/// doubles on every state with entries in `-1..=1`.
+pub fn depth_block_keeps(k: u32) -> bool {
+    let len = 1usize << k;
+    let total = 3usize.pow(len as u32);
+    (0..total).all(|mut code| {
+        let mut x = vec![0i64; len];
+        for v in x.iter_mut() {
+            *v = (code % 3) as i64 - 1;
+            code /= 3;
+        }
+        let read = |y: &[i64]| -> i128 { y.chunks(2).map(|p| qf(3, 2, 1, (p[0], p[1]))).sum() };
+        let mixed: Vec<i64> = x.chunks(2).flat_map(|p| { let (u, v) = m_map((p[0], p[1])); [u, v] }).collect();
+        read(&mixed) == 2 * read(&x)
+    })
+}

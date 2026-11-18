@@ -199,3 +199,77 @@ mod sign_matrices {
         assert_eq!(rows, vec![(4, 2, 8), (8, 2, 16), (4, 3, 12), (8, 3, 24)]);
     }
 }
+
+// DER-12304 (`WitnessedDifference.InnerSeparability`):
+// - w(m^2 + n^2) is split and doubles under M for w in 0..=3 on the box -4..=4 (Lean
+//   `split_square_keeps`);
+// - for every integer triple in -3..=3 cubed on the box -3..=3: the M law holds iff C = A - D
+//   (Lean `m_law_iff`), the M' law iff A = C and D = 0 (Lean `mprime_law_iff`), the same set
+//   as quarter-turn invariance (Lean `mprime_law_iff_quarter_turn`), and the two-equality
+//   certificate picks exactly A = C, D = 0 (Lean `certificate`);
+// - the table for 3m^2 + 2mn + n^2 of the source (Lean `m_law_counterexample`);
+// - the mod-3 function passes the certificate and is split but q(2,0) = 1 (Lean
+//   `mod3_certificate_without_background`);
+// - typed depth k = 1, 2, 3 with the block form I ⊗ Q* keeps the M law on every state with
+//   entries in -1..=1, so depth does not force the square.
+
+mod inner_separability {
+    use omega_codex_kernels::spine::information::mixing_classification::{
+        depth_block_keeps, form_law_on_box, gaussian_box, m_map, m_prime, q3, qf, quarter_turn_on_box,
+    };
+
+    #[test]
+    fn split_square_doubles() {
+        for w in 0..=3i128 {
+            let q = |z: (i64, i64)| w * ((z.0 as i128).pow(2) + (z.1 as i128).pow(2));
+            for z in gaussian_box(4) {
+                assert_eq!(q(z), q((z.0, 0)) + q((0, z.1)));
+                assert_eq!(q(m_map(z)), 2 * q(z));
+            }
+        }
+    }
+
+    #[test]
+    fn the_two_conventions_and_the_certificate() {
+        for a in -3..=3 {
+            for d in -3..=3 {
+                for c in -3..=3 {
+                    assert_eq!(form_law_on_box(a, d, c, m_map, 3), c == a - d, "M at {a} {d} {c}");
+                    let mp = form_law_on_box(a, d, c, m_prime, 3);
+                    assert_eq!(mp, a == c && d == 0, "M' at {a} {d} {c}");
+                    assert_eq!(mp, quarter_turn_on_box(a, d, c, 3));
+                    let (q10, q01, q11) = (qf(a, d, c, (1, 0)), qf(a, d, c, (0, 1)), qf(a, d, c, (1, 1)));
+                    assert_eq!(q11 == 2 * q10 && q11 == q10 + q01, a == c && d == 0);
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn counterexample_table() {
+        let q = |z| qf(3, 2, 1, z);
+        let rows: Vec<_> = [(1, 0), (0, 1), (1, 1), (1, -1), (2, 1)]
+            .into_iter()
+            .map(|z| (z, q(z), q(m_map(z)), q(m_prime(z)), q(m_prime(z)) - 2 * q(z)))
+            .collect();
+        assert_eq!(
+            rows,
+            vec![
+                ((1, 0), 3, 6, 6, 0),
+                ((0, 1), 1, 2, 2, 0),
+                ((1, 1), 6, 12, 4, -8),
+                ((1, -1), 2, 4, 12, 8),
+                ((2, 1), 17, 34, 18, -16)
+            ]
+        );
+    }
+
+    #[test]
+    fn mod3_and_depth() {
+        assert_eq!((q3((0, 0)), q3((1, 0)), q3((0, 1)), q3((1, 1)), q3((2, 0))), (0, 1, 1, 2, 1));
+        assert!(gaussian_box(5).into_iter().all(|z| q3(z) == q3((z.0, 0)) + q3((0, z.1))));
+        for k in 1..=3 {
+            assert!(depth_block_keeps(k), "depth {k}");
+        }
+    }
+}

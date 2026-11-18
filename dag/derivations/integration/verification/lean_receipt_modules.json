@@ -6222,6 +6222,15 @@
         "WitnessedDifference.MixingClassification"
       ],
       "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_sign_matrix_mixing_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.InnerSeparability",
+      "namespace": "WitnessedDifference.InnerSeparability.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.MixingClassification"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_separability_verification.json"
     }
   ]
 }
