@@ -43427,3 +43427,39 @@ In lean4/WitnessedDifference/SuccessionTranslationTotals.lean (core-only derivat
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14200_code_universe_stage2.md) · [Lean](../lean4/WitnessedDifference/SuccessionTranslationTotals.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_succession_translation_totals_verification.json) · [Rust module](../code/rust/src/spine/information/code_universe_stage2.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `S5_additive_cost_target` (from [OWE-03](#owe-03)), `M3_step_history_dynamics` (from [OWE-04](#owe-04))
 - Built on: [DER-127](#der-127), [DER-144](#der-144), [DER-70](#der-70) · Bears on: [OWE-34](#owe-34) · Discharges: [OWE-35](#owe-35)
+
+<a id="der-14300"></a>
+
+## DER-14300 · Witnessed presentation 1-paths, 2-path homotopies, vertical and horizontal composition with interchange, and 0-truncation of 1-path spaces
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean (core-only derivation, imports PresentationIdentity, dependencies within Quot.sound): defines witnessed 1-paths WPath A B := PresIso A.obs B.obs and 2-path records WPath2 K L of pointwise forward homotopies on bundled presentations Pres, deriving backward homotopies bwd_car_htpy and bwd_res_htpy without funext, establishing vertical and horizontal 2-groupoid operations (refl2, symm2, trans2, hcomp2, whiskerL, whiskerR) with the interchange law and lifted 1-path laws, and constructing an explicit two-sided bijection between WPath2 K L and PLift (K = L) via PresIso.ext (wpath2_subsingleton, wpath2_nonempty_iff_eq) while retaining distinct parallel 1-paths on xorPres and offImagePres, retiring presentation_record_equality_terms on OWE-30 as DISCHARGED_BY DER-14300.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md) · [Lean](../lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_witnessed_identity_groupoid_verification.json) · [Rust module](../code/rust/src/spine/information/witnessed_identity_stage3.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_witnessed_identity_stage3_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-700](#der-700), [DER-701](#der-701) · Discharges: [OWE-30](#owe-30)
+
+<a id="der-14301"></a>
+
+## DER-14301 · Heterogeneous carrier-crossing readout and pair transport along witnessed paths, quotient descent, and finite orbit-report descent equivalence
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/WitnessedDifference/ReadoutPathDescent.lean (core-only derivation, imports WitnessedIdentityGroupoid and Reasoning.ReportDescent, dependencies within propext and Quot.sound): defines heterogeneous transport of carrier readouts, difference-symbol readouts, and NonZeroPair readouts along WPath A B across distinct carrier types (with functoriality over idPath, compPath, invPath, invariance across WPath2, and an explicit Bool-to-Fin-2 crossing retiring heterogeneous_crossing_carrier_terms on OWE-29 as DISCHARGED_BY DER-14301), shows valuations F : Pres -> Val factor uniquely through PresClass iff invariant along all WPath A B, and establishes for finite P : DiffObs (Fin n) R that self-path invariance of a : Fin n -> Int matches OmegaCodex.Reasoning.ReportDescent.Descends q a on any automorphism-orbit report q (citing DER-13002 descends_iff_fibre_constant).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md) · [Lean](../lean4/WitnessedDifference/ReadoutPathDescent.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_readout_path_descent_verification.json) · [Rust module](../code/rust/src/spine/information/witnessed_identity_stage3.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_witnessed_identity_stage3_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-14300](#der-14300), [DER-360](#der-360), [DER-13002](#der-13002) · Discharges: [OWE-29](#owe-29)
+
+<a id="der-14302"></a>
+
+## DER-14302 · Witnessed presentation h-levels, untruncated WPath univalence at zero extra host terms, exhaustive finite automorphism censuses, and the host-Eq univalence price
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/WitnessedDifference/WitnessedUnivalencePrice.lean (core-only derivation, imports WitnessedIdentityGroupoid, dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 census and univalence checks): characterizes witnessed sets IsSetPres A <-> forall K : PresIso A.obs A.obs, K = PresIso.refl A.obs, establishes operation-preserving Bij (WPath A B) (PresIso A.obs B.obs) at zero extra host terms (retaining both automorphisms on xorPres), and shows bundledOfEq : (A = B) -> WPath A B is injective and surjective onto WPath A A iff IsSetPres A, refuting host-Eq univalence on xorPres and offImagePres and retiring univalent_identity_host_terms on OWE-350 as NEEDED DER-14302 specifically for host-Eq untruncated univalence. Exhaustive Rust censuses enumerate 334,349 lawful DiffObs presentations across 12 cells (292,107 sets |Aut|=1, 42,242 non-sets |Aut|>1, 4,309 classes, max |Aut|=48) and 26,122 unary OmegaCodex.Presentation instances on 1<=n<=4, 1<=m<=3 (joint: 20,299 sets, 5,823 non-sets, 399 classes, max |Aut|=48; observe-fixed: 22,304 sets, 3,818 non-sets, 1,471 classes, max |Aut|=24).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md) · [Lean](../lean4/WitnessedDifference/WitnessedUnivalencePrice.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_witnessed_univalence_price_verification.json) · [Rust module](../code/rust/src/spine/information/witnessed_identity_stage3.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_witnessed_identity_stage3_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-14300](#der-14300), [DER-701](#der-701), [DER-600](#der-600) · Bears on: [OWE-350](#owe-350)

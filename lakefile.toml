@@ -1003,3 +1003,15 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "WitnessedDifference.SuccessionTranslationTotals"
 srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.WitnessedIdentityGroupoid"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.ReadoutPathDescent"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.WitnessedUnivalencePrice"
+srcDir = "lean4"

@@ -57,10 +57,10 @@
       "name": "Identity of presentations",
       "about": "Isomorphism, transport, natural sections, holonomy and gluing.",
       "exit_test": "A univalence statement for finite presentations, or a recorded obstruction to one.",
-      "status": "PARTLY_MET",
-      "forced": "A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701). Heterogeneous closures preserve naturality and free closure preserves loop actions (DER-360). With component data, loop-fixed values extend uniquely (DER-361). Incidence budgets encode graph colouring (DER-362).",
+      "status": "MET_FOR_FINITE",
+      "forced": "A natural section exists iff some admissible pair at each root is fixed by every closed walk there, with roots constant along arrows (DER-132; the one-object case is the fixed-pair criterion of DER-15); trivial holonomy and even holonomy are each not the criterion (DER-132: loop_moves_pair_yet_section, even_loop_no_fixed_pair); isomorphism invariance of readings (DER-105, DER-106, DER-135), groupoid coordinates (DER-256), record laws on presentation isomorphisms (DER-700), and the truncated univalence statement: isomorphic presentations are equal in the quotient, and readings factor through it (DER-701). Heterogeneous closures preserve naturality and free closure preserves loop actions (DER-360). With component data, loop-fixed values extend uniquely (DER-361). Incidence budgets encode graph colouring (DER-362). Bundled presentations form a witnessed 2-groupoid with 1-paths WPath A B := PresIso A.obs B.obs, 2-path homotopies WPath2 K L with vertical/horizontal composition and interchange, 0-truncated hom spaces WPath2 K L <-> K = L, and non-trivial 1-loops on xorPres and offImagePres (DER-14300, OWE-30). Carrier, readout, and NonZeroPair valuations transport functorially across heterogeneous carrier types along WPath, and finite self-path invariance matches report descent on the automorphism-orbit report (DER-14301, OWE-29, DER-13002). Witnessed paths satisfy untruncated presentation univalence Bij (WPath A B) (PresIso A.obs B.obs) at zero extra host-term cost, while built-in Lean equality A = B surjects onto WPath A A iff IsSetPres A holds, pricing non-UIP host identity for host-Eq univalence alongside exhaustive finite |Aut(P)| censuses across 334,349 DiffObs presentations and 26,122 unary presentations (DER-14302, OWE-350).",
       "admitted": "Per-arrow isomorphisms and parallel equations, with equality of interpretations for descent (DER-360). Component index, representatives and routes for unique gluing (DER-361).",
-      "missing": "The untruncated form, which keeps every isomorphism (OWE-350). With Lean's equality it holds only at presentations whose sole automorphism is the identity (DER-701); it is planned for a Cubical Agda track, and whether the Codex yields it on its own is open. Unrestricted holonomy gluing remains open and implies weak excluded middle (OWE-28, DER-361). Deciding finite presentation isomorphism is checked in two Rust censuses."
+      "missing": "For the exit test on finite presentations using witnessed paths WPath, nothing (DER-14300, DER-14301, DER-14302). Qualifications: if built-in host equality A = B rather than witnessed WPath is demanded to carry untruncated PresIso loops on non-set presentations, a non-UIP univalent host stays needed (OWE-350, DER-14302; nothing landed on the Cubical Agda comparison track). Unrestricted holonomy gluing without component data remains open and implies weak excluded middle (OWE-28, DER-361). Infinite presentations are not decided."
     },
     {
       "key": "R7",
@@ -3405,6 +3405,9 @@
     "DER-14102": "R2",
     "DER-14200": "R1",
     "DER-14201": "R3",
-    "DER-14202": "R3"
+    "DER-14202": "R3",
+    "DER-14300": "R6",
+    "DER-14301": "R6",
+    "DER-14302": "R6"
   }
 }
