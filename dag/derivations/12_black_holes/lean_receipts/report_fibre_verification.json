@@ -1,0 +1,50 @@
+{
+  "verified": true,
+  "source": "lean4/BlackHoles/ReportFibre.lean",
+  "source_sha256": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "readsBack_injective": [],
+    "no_readBack_of_merge": [],
+    "reversible_injective": [],
+    "readBack_after_step_iff": [],
+    "merge_keeps_mass": [
+      "propext"
+    ],
+    "merge_merges": [],
+    "merge_not_injective": [],
+    "mass_keeping_not_injective": [
+      "propext"
+    ],
+    "hadamard_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hadamard_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hadamard_no_integer_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tangle_tangle": [],
+    "outside_after_tangle_merges": [],
+    "outside_after_tangle_no_readBack": [],
+    "outside_no_readBack": [],
+    "allStates_complete": [
+      "propext"
+    ],
+    "fibres_after_tangle": [],
+    "full_report_readBack": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
