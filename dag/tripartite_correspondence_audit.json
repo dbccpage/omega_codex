@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3413 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2715 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3414 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 690 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2715 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 689 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 690 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2582 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 3413,
-    "perfected_count": 689,
+    "total_nodes": 3414,
+    "perfected_count": 690,
     "conditionally_perfected_count": 9,
     "non_perfected_count": 2715,
     "bucket_counts": {
-      "DERIVED": 771,
+      "DERIVED": 772,
       "OWED": 2632,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 761,
+      "lean_verified": 762,
       "lean_partial": 3,
       "lean_missing": 2649,
-      "checks_present": 799,
+      "checks_present": 800,
       "checks_missing": 2614,
-      "gated_nodes": 244,
-      "gated_execution_verified": 96,
+      "gated_nodes": 245,
+      "gated_execution_verified": 97,
       "gated_recorded_under_python": 139,
       "rust_mechanized": 309,
-      "prose_documented": 3413,
+      "prose_documented": 3414,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 784
+      "nodes_with_ungated_checks": 785
     },
-    "lean_formalized_total_theorems": 14437,
-    "lean_formalized_total_modules": 574,
-    "unique_rust_checks": 525,
-    "nodes_with_rust_checks_count": 799,
+    "lean_formalized_total_theorems": 14457,
+    "lean_formalized_total_modules": 575,
+    "unique_rust_checks": 527,
+    "nodes_with_rust_checks_count": 800,
     "rust_verified": true,
-    "rust_files_present": 1172,
+    "rust_files_present": 1174,
     "rust_mechanized_nodes_count": 309
   },
   "perfected_nodes": [
@@ -556,6 +556,7 @@
     "DER-9165",
     "DER-9166",
     "DER-11100",
+    "DER-12100",
     "DER-9700",
     "DER-9701",
     "DER-9703",
@@ -68252,6 +68253,114 @@
           "research_map_refs": [
             "N08",
             "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12100",
+      "code": "FORMER-CLOSURE-ENLARGED-GRAMMAR",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FormerClosure",
+          "source_file": "lean4/WitnessedDifference/FormerClosure.lean",
+          "receipt_file": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 20,
+          "theorems": [
+            "atMostOne_plift",
+            "atMostOne_w",
+            "formed_atMostOne",
+            "formed_no_floor",
+            "formed_not_two",
+            "code_formed",
+            "interp_atMostOne_again",
+            "bool_not_formed",
+            "prop_not_formed",
+            "sum_not_formed",
+            "option_not_formed",
+            "proof_formed",
+            "prop_roles_apart",
+            "sigma_index_needed",
+            "pi_fibres_needed",
+            "w_shape_reflected",
+            "wtype_shape_needed",
+            "fixtures_formed_when_conditions_hold",
+            "composite_atMostOne",
+            "atom_needs_hypothesis"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_former_closure.rs",
+            "code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs",
+              "commit": "c7ea00b100304be6f4c4e7aa85c3599c5e81e3d1",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_former_closure_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_former_closure.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md",
+            "dag/derivations/08_spine/milestones/top_ten_milestones.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
           ],
           "all_docs_exist": true
         }
