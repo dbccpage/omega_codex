@@ -124921,7 +124921,7 @@
         "doc_refs": [
           "dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md"
         ],
-        "rust_correspondence": "The Rust module checks the five-way operational equivalence (49 of 255 half-integer PSD triples have B = 0, 7 are isotropic via InnerDisjointAdditive + InnerSwap), explicit Archimedean escape witnesses when B != 0, universal Reciprocal satisfaction across PSD triples, the qStar upstream countermodel against OWE-10300/OWE-14/OWE-15, DER-11040 weighted-L1 scale conflict, and M_J vs M_{-J} vs real M sector norms.",
+        "rust_correspondence": "The Rust module checks the five-way operational equivalence (49 of 255 half-integer PSD triples have B = 0, 7 are isotropic via InnerDisjointAdditive + InnerSwap), explicit Archimedean escape witnesses when B != 0, Reciprocal satisfaction across all 255 PSD triples on the box, the qStar upstream countermodel against OWE-10300/OWE-14/OWE-15, DER-11040 weighted-L1 scale conflict, and M_J vs M_{-J} vs real M sector norms.",
         "rust_modules": [
           "code/rust/src/spine/information/operational_inner_splitting.rs"
         ]

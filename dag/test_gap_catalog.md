@@ -5721,7 +5721,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 919.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 922.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -41709,7 +41709,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 44, Outgoing edges: 2.
+- *Integration Seams*: Incoming edges: 46, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['parseval_l2_pairing_terms'].
 
 **Missing Unit Tests**:

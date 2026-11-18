@@ -20,16 +20,23 @@ pub const ZERO_GI: Gi = (0, 0);
 pub const ZERO_STATE: State = (ZERO_GI, ZERO_GI);
 pub const TEST_PAIR: State = ((1, 0), (0, 1));
 
+const OUT_OF_RANGE: &str =
+    "gaussian_readout: exact value out of the i64/usize range (no verdict)";
+
+fn ck<T>(x: Option<T>) -> T {
+    x.expect(OUT_OF_RANGE)
+}
+
 pub fn gi_add(a: Gi, b: Gi) -> Gi {
-    (a.0 + b.0, a.1 + b.1)
+    (ck(a.0.checked_add(b.0)), ck(a.1.checked_add(b.1)))
 }
 
 pub fn gi_sub(a: Gi, b: Gi) -> Gi {
-    (a.0 - b.0, a.1 - b.1)
+    (ck(a.0.checked_sub(b.0)), ck(a.1.checked_sub(b.1)))
 }
 
 pub fn gi_neg(a: Gi) -> Gi {
-    (-a.0, -a.1)
+    (ck(a.0.checked_neg()), ck(a.1.checked_neg()))
 }
 
 pub fn state_add(s: State, t: State) -> State {
@@ -61,7 +68,7 @@ pub fn iter_mix(mut n: usize, mut s: State) -> State {
 
 /// Congruence modulo `2 Z[i]`: `a.re === b.re (mod 2)` and `a.im === b.im (mod 2)`.
 pub fn eq_mod2(a: Gi, b: Gi) -> bool {
-    (a.0 - b.0).rem_euclid(2) == 0 && (a.1 - b.1).rem_euclid(2) == 0
+    (a.0 & 1) == (b.0 & 1) && (a.1 & 1) == (b.1 & 1)
 }
 
 /// Partial inverse `unmix(u, v) = ((u + v) / 2, (u - v) / 2)` when `u === v (mod 2)`.
@@ -69,9 +76,11 @@ pub fn unmix(s: State) -> Option<State> {
     if !eq_mod2(s.0, s.1) {
         return None;
     }
+    let (a0, a1) = (s.0 .0 as i128, s.0 .1 as i128);
+    let (b0, b1) = (s.1 .0 as i128, s.1 .1 as i128);
     Some((
-        ((s.0 .0 + s.1 .0) / 2, (s.0 .1 + s.1 .1) / 2),
-        ((s.0 .0 - s.1 .0) / 2, (s.0 .1 - s.1 .1) / 2),
+        (((a0 + b0) / 2) as i64, ((a1 + b1) / 2) as i64),
+        (((a0 - b0) / 2) as i64, ((a1 - b1) / 2) as i64),
     ))
 }
 
@@ -109,14 +118,15 @@ pub fn v_two(mut s: State) -> Option<usize> {
 /// Distinct `D_4` signed-permutation images `{ (eps1 a, eps2 b), (eps1 b, eps2 a) }`.
 pub fn signed_perm_orbit(s: State) -> Vec<State> {
     let signs = [1i64, -1i64];
+    let scale = |e: i64, z: Gi| -> Gi { (ck(e.checked_mul(z.0)), ck(e.checked_mul(z.1))) };
     let mut out = Vec::new();
     for &e1 in &signs {
         for &e2 in &signs {
-            let p1 = ((e1 * s.0 .0, e1 * s.0 .1), (e2 * s.1 .0, e2 * s.1 .1));
+            let p1 = (scale(e1, s.0), scale(e2, s.1));
             if !out.contains(&p1) {
                 out.push(p1);
             }
-            let p2 = ((e1 * s.1 .0, e1 * s.1 .1), (e2 * s.0 .0, e2 * s.0 .1));
+            let p2 = (scale(e1, s.1), scale(e2, s.0));
             if !out.contains(&p2) {
                 out.push(p2);
             }
@@ -125,22 +135,42 @@ pub fn signed_perm_orbit(s: State) -> Vec<State> {
     out
 }
 
+fn l1_bound_u128(s: State) -> u128 {
+    (s.0 .0.unsigned_abs() as u128)
+        + (s.0 .1.unsigned_abs() as u128)
+        + (s.1 .0.unsigned_abs() as u128)
+        + (s.1 .1.unsigned_abs() as u128)
+}
+
 /// `L1` coordinate bound `|a_1| + |a_2| + |b_1| + |b_2|`.
 pub fn l1_bound(s: State) -> usize {
-    (s.0 .0.unsigned_abs()
-        + s.0 .1.unsigned_abs()
-        + s.1 .0.unsigned_abs()
-        + s.1 .1.unsigned_abs()) as usize
+    ck(usize::try_from(l1_bound_u128(s)).ok())
 }
 
 /// Computable bounded search for membership in `testComponent` (`n <= l1_bound(s)`),
-/// mirroring Lean `testComponentBool`.
+/// mirroring Lean `testComponentBool` without overflowing on large `State` coordinates.
 pub fn test_component_bool(s: State) -> bool {
     let roots = signed_perm_orbit(TEST_PAIR);
-    let bound = l1_bound(s);
-    for n in 0..=bound {
-        for &p in &roots {
-            if iter_mix(n, p) == s {
+    // On Z[i]^2, M^n(p) for p in signed_perm_orbit(TEST_PAIR) leaves i64 range for all n >= 127.
+    let max_depth = l1_bound_u128(s).min(126) as usize;
+    let target = (
+        (s.0 .0 as i128, s.0 .1 as i128),
+        (s.1 .0 as i128, s.1 .1 as i128),
+    );
+    for &p in &roots {
+        let mut cur = (
+            (p.0 .0 as i128, p.0 .1 as i128),
+            (p.1 .0 as i128, p.1 .1 as i128),
+        );
+        if cur == target {
+            return true;
+        }
+        for _ in 0..max_depth {
+            cur = (
+                (cur.0 .0 + cur.1 .0, cur.0 .1 + cur.1 .1),
+                (cur.0 .0 - cur.1 .0, cur.0 .1 - cur.1 .1),
+            );
+            if cur == target {
                 return true;
             }
         }

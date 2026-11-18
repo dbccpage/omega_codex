@@ -145,3 +145,29 @@ fn bounded_cut_norm_and_weak_axis_counterexamples() {
         Ratio::from_integer(1)
     );
 }
+
+#[test]
+fn i64_boundary_unmix_ray_decomp_and_test_component() {
+    assert!(eq_mod2((i64::MAX, 0), (-1, 0)));
+    assert!(eq_mod2((i64::MIN, i64::MAX), (0, -1)));
+    assert_eq!(
+        unmix(((i64::MAX, 0), (i64::MAX, 0))),
+        Some(((i64::MAX, 0), ZERO_GI))
+    );
+    assert_eq!(
+        unmix(((i64::MAX, 0), (i64::MIN + 1, 0))),
+        Some((ZERO_GI, (i64::MAX, 0)))
+    );
+
+    // M^126((-1, 0), (0, -1)) == ((i64::MIN, 0), (0, i64::MIN)) is in testComponent at depth 126.
+    let deep = ((i64::MIN, 0), (0, i64::MIN));
+    assert_eq!(ray_decomp(deep), Some((126, ((-1, 0), (0, -1)))));
+    assert_eq!(v_two(deep), Some(63));
+    assert!(test_component_bool(deep));
+    assert_eq!(ex_re_im(deep), Q::zero());
+
+    // Large non-member coordinates finish in bounded steps without overflowing iter_mix or u64 L1 sum.
+    let non_member = ((i64::MIN, i64::MIN), (i64::MIN, i64::MAX));
+    assert!(!test_component_bool(non_member));
+    assert!(!test_component_bool(((0, 0), (0, 200))));
+}

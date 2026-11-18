@@ -10,11 +10,13 @@
 //! hypothesis breaks it on some case at every size n >= 2.
 
 fn reversing(iota: &[usize], f: &[i64]) -> bool {
-    (0..f.len()).all(|x| iota[iota[x]] == x && (iota[x] == x || f[iota[x]] == -f[x]))
+    (0..f.len()).all(|x| iota[iota[x]] == x && (iota[x] == x || (f[iota[x]] as i128) == -(f[x] as i128)))
 }
 
-fn fixed_sum(iota: &[usize], f: &[i64]) -> i64 {
-    (0..f.len()).filter(|&x| iota[x] == x).map(|x| f[x]).sum()
+fn fixed_sum(iota: &[usize], f: &[i64]) -> Option<i64> {
+    (0..f.len())
+        .filter(|&x| iota[x] == x)
+        .try_fold(0i64, |acc, x| acc.checked_add(f[x]))
 }
 
 fn involutions(n: usize) -> Vec<Vec<usize>> {
@@ -51,8 +53,11 @@ fn cubic_fixture_and_growing_cube() {
         assert!(reversing(&iota, &f));
         let s: i64 = f.iter().sum();
         assert_eq!(s, (size - size / 4) as i64);
-        assert_eq!(s, fixed_sum(&iota, &f));
-        assert_eq!(fixed_sum(&iota, &f), iota.iter().enumerate().filter(|(v, i)| *v == **i).count() as i64);
+        assert_eq!(Some(s), fixed_sum(&iota, &f));
+        assert_eq!(
+            fixed_sum(&iota, &f),
+            Some(iota.iter().enumerate().filter(|(v, i)| *v == **i).count() as i64)
+        );
         if n == 3 {
             assert_eq!(s, 6);
         }
@@ -71,12 +76,22 @@ fn every_involution_and_weight_up_to_seven_points() {
                 let f: Vec<i64> = (0..n).map(|k| (code / 3usize.pow(k as u32) % 3) as i64 - 1).collect();
                 let s: i64 = f.iter().sum();
                 if reversing(iota, &f) {
-                    assert_eq!(s, fixed_sum(iota, &f), "n {n} iota {iota:?} f {f:?}");
-                } else if s != fixed_sum(iota, &f) {
+                    assert_eq!(Some(s), fixed_sum(iota, &f), "n {n} iota {iota:?} f {f:?}");
+                } else if Some(s) != fixed_sum(iota, &f) {
                     broken = true;
                 }
             }
         }
         assert_eq!(broken, n >= 2, "n {n}");
     }
+}
+
+#[test]
+fn independent_reversing_and_fixed_sum_refuse_i64_min_and_overflow() {
+    assert!(!reversing(&[1, 0], &[i64::MIN, i64::MIN]));
+    assert!(!reversing(&[1, 0], &[i64::MIN, i64::MAX]));
+    assert!(reversing(&[1, 0], &[i64::MAX, -i64::MAX]));
+    assert_eq!(fixed_sum(&[1, 0], &[i64::MAX, -i64::MAX]), Some(0));
+    assert_eq!(fixed_sum(&[0, 1], &[i64::MAX, i64::MAX]), None);
+    assert_eq!(fixed_sum(&[], &[]), Some(0));
 }
