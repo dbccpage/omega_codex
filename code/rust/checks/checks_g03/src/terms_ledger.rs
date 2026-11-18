@@ -435,6 +435,79 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             rust_replay: "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
         }),
     },
+    RetirementReceipt {
+        term: "inner_separability_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14600",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "ee629dd86329f8509f73abf2245b78f242510bb6",
+            lean_file: "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+            lean_theorems: &[
+                "four_mul_qCoupled_sq_sum",
+                "qCoupled_eq_zero_iff",
+                "qCoupled_inner_mix",
+                "qCoupled_outer_keeps",
+                "qCoupled_coprimeCount",
+                "not_split_qCoupled",
+                "owe10304_coupled_countermodel",
+                "countOnce_incompatible_with_mixLaw",
+                "unconstrainedCountCoupled_keeps_mixLaw_not_split",
+                "slotDisjointAdd_iff_zero_and_split",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "capacity_conservation_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14600",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "ee629dd86329f8509f73abf2245b78f242510bb6",
+            lean_file: "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+            lean_theorems: &[
+                "not_l1Pair_capacityConservation",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "reciprocity_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14600",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "ee629dd86329f8509f73abf2245b78f242510bb6",
+            lean_file: "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+            lean_theorems: &[
+                "l1Pair_probeIndep_forward",
+                "not_l1Pair_probeIndep_reverse",
+                "not_l1Pair_reciprocity",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "coprime_counting_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14601",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "ee629dd86329f8509f73abf2245b78f242510bb6",
+            lean_file: "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+            lean_theorems: &[
+                "born_slot_characterization_iff",
+                "born_readout_characterization_iff",
+                "coprime_counting_pillar_needed",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+        }),
+    },
 ];
 
 /// Rendered fate of one catalog term row.

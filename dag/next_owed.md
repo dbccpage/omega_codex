@@ -125,8 +125,8 @@ Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
 | OWE-61 | 5 | 1 | Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices |
 | OWE-10302 | 5 | 1 | Which reversible integer-linear recodings take disjoint partitions to disjoint partitions, and a pair-carrier … |
 | OWE-10301 | 4 | 3 | Quarter-turn invariance of the sector readout, the term that selects the square of the modulus among the forms… |
+| OWE-10304 | 4 | 2 | Inner separability: the inner pair is read by the same additive rule as the outer pair |
 | OWE-10305 | 4 | 2 | Reading the weight w of the square readout as a probability |
-| OWE-10304 | 4 | 1 | Inner separability: the inner pair is read by the same additive rule as the outer pair |
 | OWE-10306 | 4 | 1 | Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but… |
 | OWE-10307 | 4 | 1 | Atomic shared unit: one atom reads the same under the square readout and the mark count |
 | OWE-10308 | 4 | 1 | Ratio-only observation: only ratios of square readouts are observed |
