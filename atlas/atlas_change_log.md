@@ -1,5 +1,11 @@
 # Atlas change log
 
+## A claim is a node with terms and a receipt (Milestone 10.1)
+
+[DER-13000](atlas_claim_ledger.md#der-13000), with [OWE-11000](atlas_claim_ledger.md#owe-11000). [Derivation](../dag/derivations/12_reasoning/der_13000_claim_terms.md).
+
+Registered `lean4/Reasoning/ClaimTerms.lean` (19 theorems, core only, axioms within propext and Quot.sound) and the Rust module `code/rust/checks/checks_g03/src/claim_terms.rs`. An engine claim carries its bucket, the terms it holds on and a receipt (check path and SHA-256 of the check's bytes); it is spliced into the DAG with its required `supplies_terms` links and checked by the DAG validator itself. Lean states the terms rules for one node and shows that, when no new link ends at a base node, the spliced DAG passes exactly when the new claims pass; a decided counterexample shows the side condition is needed. The Rust tests refuse unknown terms, missing or extra links, missing, changed or transplanted receipts, hygiene words, dangling ids and a claim counted twice. Their differential test found that the first Lean model asked links from imagined providers, which the validator does not; both rules were corrected. The engine port stays owed as OWE-11000.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

@@ -42208,3 +42208,25 @@ In lean4/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivatio
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/der_11040_disjoint_additive_gauge.md) · [Lean](../lean4/WitnessedDifference/DisjointAdditiveGauge.lean) · [Lean receipt](../dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json) · [Rust module](../code/rust/src/spine/information/disjoint_additive_gauge.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Stands beside: [TFQ-0357](#tfq-0357)
+
+<a id="der-13000"></a>
+
+## DER-13000 · A claim is a node with terms and a receipt: engine claims are checked by the DAG validator, and the terms check is local
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+In lean4/Reasoning/ClaimTerms.lean (new core-only derivation, Milestone 10.1; axioms within propext and Quot.sound; no imports; an operational specification of a check, not a performed witnessing). A claim is a node with a bucket, the list holdsOn of terms it holds on and an optional receipt digest; a catalog maps each term to its provider and supplies_terms links run from a provider to the node holding on its term. nodeOk is the terms part of the DAG validator for one node: non-empty holdsOn, a receipt on a derived node, every term resolved, every provider a node and, unless the node is imagined, owed, and the links ending at the node coming from exactly its owed providers other than itself. If the base passes and no new link ends at a base node, the spliced book passes exactly when every new claim passes (splice_ok_iff, splice_base_preserved, from bucketOf_splice, bucketOk_splice, filter_dst_nil, incoming_splice, nodeOk_splice); without that condition a passing base and a passing claim splice into a failing book (edge_into_base_breaks). Fixtures by decide: an accepted claim (base_ok, claim_accepted, withImagined_ok) and refusals for an unknown term, a missing link, an extra link, a derived claim with no receipt, a claim with no terms, an owed claim on an imagined provider and an absent provider (unknown_term_refused, missing_link_refused, extra_link_refused, derived_without_receipt_refused, no_terms_refused, owed_on_imagined_refused, absent_provider_refused); an imagined claim on an imagined provider passes with no link and fails with one (imagined_on_imagined_accepted). The Rust module code/rust/checks/checks_g03/src/claim_terms.rs gives the types Terms, Receipt and Claim, emits claims as DAG nodes with their required supplies_terms links, re-reads each receipt digest against the check's bytes, and runs the full validator on the canonical DAG with the claims spliced in; its tests admit derived, owed and imagined claims and refuse unknown terms, missing or extra links, missing, changed or transplanted receipts, Claim Hygiene words, dangling node ids and a claim counted twice, and the one-claim check agrees with the validator on eleven mutations. That differential test found that a first model asking a link from every provider differed from the validator, which asks links only from owed providers; the Lean and Rust rules were corrected. Seven statement mutations fail to compile. Not claimed: that a claim's statement is true, that nodeOk covers the validator's other rules, or that the Omega Engine emits claims this way (OWE-11000).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_reasoning/der_13000_claim_terms.md) · [Lean](../lean4/Reasoning/ClaimTerms.lean) · [Lean receipt](../dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json) · [Rust module](../code/rust/checks/checks_g03/src/claim_terms.rs) · [Rust check 1](../code/rust/checks/checks_g03/tests/test_claim_terms.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-11000"></a>
+
+## OWE-11000 · The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it reports
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Authority and receipts
+
+DER-13000 states the claim contract and checks it in omega_codex only. Owed: a port of Terms, Receipt, Claim and the one-claim terms check into the Omega Engine (anomalon omega_engine), a run on actual Woland output in which each reported result carries its terms and a receipt that is re-read before the report, and a local benchmark of refusals on missing, changed or transplanted receipts and on claims whose terms do not resolve. The port must keep the rule that an imagined provider owes no link. Nothing about the truth of engine claims is owed here; that needs the original-task checks of the later Milestone 10 slices.
+
+- [Derivation](../dag/derivations/12_reasoning/der_13000_claim_terms.md) · raised by [DER-13000](#der-13000)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))

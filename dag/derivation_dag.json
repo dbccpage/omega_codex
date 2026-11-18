@@ -6165,6 +6165,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.ClaimTerms",
+      "source": "lean4/Reasoning/ClaimTerms.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -120355,6 +120365,84 @@
           "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
         ]
       }
+    },
+    {
+      "id": "DER-13000",
+      "code": "ENGINE-CLAIM-TERMS",
+      "title": "A claim is a node with terms and a receipt: engine claims are checked by the DAG validator, and the terms check is local",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "In lean4/Reasoning/ClaimTerms.lean (new core-only derivation, Milestone 10.1; axioms within propext and Quot.sound; no imports; an operational specification of a check, not a performed witnessing). A claim is a node with a bucket, the list holdsOn of terms it holds on and an optional receipt digest; a catalog maps each term to its provider and supplies_terms links run from a provider to the node holding on its term. nodeOk is the terms part of the DAG validator for one node: non-empty holdsOn, a receipt on a derived node, every term resolved, every provider a node and, unless the node is imagined, owed, and the links ending at the node coming from exactly its owed providers other than itself. If the base passes and no new link ends at a base node, the spliced book passes exactly when every new claim passes (splice_ok_iff, splice_base_preserved, from bucketOf_splice, bucketOk_splice, filter_dst_nil, incoming_splice, nodeOk_splice); without that condition a passing base and a passing claim splice into a failing book (edge_into_base_breaks). Fixtures by decide: an accepted claim (base_ok, claim_accepted, withImagined_ok) and refusals for an unknown term, a missing link, an extra link, a derived claim with no receipt, a claim with no terms, an owed claim on an imagined provider and an absent provider (unknown_term_refused, missing_link_refused, extra_link_refused, derived_without_receipt_refused, no_terms_refused, owed_on_imagined_refused, absent_provider_refused); an imagined claim on an imagined provider passes with no link and fails with one (imagined_on_imagined_accepted). The Rust module code/rust/checks/checks_g03/src/claim_terms.rs gives the types Terms, Receipt and Claim, emits claims as DAG nodes with their required supplies_terms links, re-reads each receipt digest against the check's bytes, and runs the full validator on the canonical DAG with the claims spliced in; its tests admit derived, owed and imagined claims and refuse unknown terms, missing or extra links, missing, changed or transplanted receipts, Claim Hygiene words, dangling node ids and a claim counted twice, and the one-claim check agrees with the validator on eleven mutations. That differential test found that a first model asking a link from every provider differed from the validator, which asks links only from owed providers; the Lean and Rust rules were corrected. Seven statement mutations fail to compile. Not claimed: that a claim's statement is true, that nodeOk covers the validator's other rules, or that the Omega Engine emits claims this way (OWE-11000).",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ClaimTerms.lean",
+        "lean_module": "Reasoning.ClaimTerms",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json",
+        "lean_theorems": [
+          "bucketOf_splice",
+          "bucketOk_splice",
+          "filter_dst_nil",
+          "incoming_splice",
+          "nodeOk_splice",
+          "splice_base_preserved",
+          "splice_ok_iff",
+          "base_ok",
+          "claim_accepted",
+          "unknown_term_refused",
+          "missing_link_refused",
+          "extra_link_refused",
+          "derived_without_receipt_refused",
+          "no_terms_refused",
+          "withImagined_ok",
+          "owed_on_imagined_refused",
+          "imagined_on_imagined_accepted",
+          "absent_provider_refused",
+          "edge_into_base_breaks"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_claim_terms.rs",
+          "code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13000_claim_terms.md"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g03/src/claim_terms.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-11000",
+      "code": "ENGINE-CLAIM-TERMS-PORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it reports",
+      "statement": "DER-13000 states the claim contract and checks it in omega_codex only. Owed: a port of Terms, Receipt, Claim and the one-claim terms check into the Omega Engine (anomalon omega_engine), a run on actual Woland output in which each reported result carries its terms and a receipt that is re-read before the report, and a local benchmark of refusals on missing, changed or transplanted receipts and on claims whose terms do not resolve. The port must keep the rule that an imagined provider owes no link. Nothing about the truth of engine claims is owed here; that needs the original-task checks of the later Milestone 10 slices.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13000_claim_terms.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -165615,6 +165703,24 @@
       "to": "OWE-9301",
       "kind": "supplies_terms",
       "note": "Node OWE-9301 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13000",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-11000",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the engine port."
+    },
+    {
+      "from": "DER-13000",
+      "to": "OWE-11000",
+      "kind": "motivates_bridge",
+      "note": "The claim contract checked in the Codex is owed in the engine, run on its own output."
     }
   ],
   "terms_catalog": {
@@ -165718,11 +165824,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 771,
+      "count": 772,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2632,
+      "count": 2633,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -165731,9 +165837,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 771 derived results (checked by 14437 constructive Lean 4.33.0 theorems across 574 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3413-node derivation DAG is explicitly typed as DERIVED (771), OWED (2632), or IMAGINED (10), all 14437 theorems across 574 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14456 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2633 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2583 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3415-node derivation DAG is explicitly typed as DERIVED (772), OWED (2633), or IMAGINED (10), all 14456 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

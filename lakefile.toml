@@ -55,7 +55,8 @@ defaultTargets = [
   "CognitiveWarfareSource",
   "BookedPhase",
   "CheapPhases",
-  "UnnamedStructureC2"
+  "UnnamedStructureC2",
+  "Reasoning"
 ]
 
 [[lean_lib]]
@@ -885,3 +886,9 @@ roots = [
 name = "SnfRetirement"
 srcDir = "lean4"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
+
+# Milestone 10.1 (DER-13000): engine claims checked by the DAG terms rules; core only.
+[[lean_lib]]
+name = "Reasoning"
+srcDir = "lean4"
+roots = ["Reasoning.ClaimTerms"]
