@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Milestone 6, slice 1: rational boosts as a group
+
+[DER-12600](atlas_claim_ledger.md#der-12600) takes the rational boosts of DER-9708 as the object: they compose to a commutative group, the Doppler factor k = a + b multiplies, and every nonzero rational k gives exactly one normalized pair, so the boosts are the nonzero rationals under multiplication. The interval, the boost form and the normalization stay supplied terms, booked as [OWE-10600](atlas_claim_ledger.md#owe-10600). Axioms `propext` and `Quot.sound`; eight statement mutations fail to compile. Nothing was deleted.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

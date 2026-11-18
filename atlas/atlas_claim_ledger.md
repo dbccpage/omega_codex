@@ -11305,6 +11305,29 @@ In lean4/WitnessedDifference/RationalLorentzBoost.lean (imports FiniteHermitiani
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/11_registered_modules/rational_lorentz_boost/README.md) · [Lean](../lean4/WitnessedDifference/RationalLorentzBoost.lean) · [Lean receipt](../dag/derivations/11_registered_modules/rational_lorentz_boost/lean.json) · [Rust check](../code/rust/tests/rational_lorentz_boost.rs).
 
+<a id="der-12600"></a>
+
+## DER-12600 · Rational boosts form a commutative group, labelled faithfully by the Doppler factor k = a + b
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/RationalBoostGroup.lean (imports RationalLorentzBoost, DER-9708; constructive rationals of FiniteHermitianization; c = 1; Milestone 6 sub-derivation 1). With the boost form (t, x) -> (a t - b x, a x - b t) and the normalization a^2 - b^2 = 1 supplied as terms (OWE-10600): (1) applying (c, d) then (a, b) is the boost with coefficients (ac + bd, ad + bc) (boost_comp); the normalization factor multiplies, so normalized pairs are closed (compose_norm, normalized_compose); composition is commutative and associative, (1, 0) is the identity, and (a, -b) is normalized and undoes (a, b) on every displacement (compose_comm, compose_assoc, boost_identity, compose_inverse, boost_inverse). (2) The Doppler factor k = a + b multiplies under composition (doppler_compose); for a normalized pair k(a - b) = 1, so k is nonzero and a - b = 1/k (doppler_times_conjugate, doppler_ne_zero, conjugate_eq_inv). (3) Every nonzero rational k gives the normalized pair ((k + 1/k)/2, (k - 1/k)/2) with Doppler factor k, and every normalized pair is that pair for its own k (fromDoppler_normalized, fromDoppler_doppler, eq_fromDoppler, doppler_injective): the normalized rational boosts are the multiplicative group of nonzero rationals, with composition read as multiplication of k. (4) Positive k gives positive a (time direction kept) and positive factors are closed under composition (fromDoppler_time_positive, doppler_compose_pos). (5) The 3/5 boost of DER-9708 has k = 2, and composed with itself gives (17/8, 15/8), speed 15/17 (three_fifths_doppler, three_fifths_twice). A Rust mirror finds every normalized pair in lowest terms with denominator at most 24 and numerators at most 80 by integer search, independently of the k formula, and checks on it the faithful k label, the group laws, the composite map against applying both maps on a rational grid, exact velocity addition v12 (1 + v1 v2) = v1 + v2, and negative controls. Not derived here: the interval, the clock law, the value of c, or why boosts are linear; the converse (positive a forces positive k) is checked in Rust only; eight statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/rational_boost_group/README.md) · [Lean](../lean4/WitnessedDifference/RationalBoostGroup.lean) · [Lean receipt](../dag/derivations/09_information/rational_boost_group/lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/rational_boost_group.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_rational_boost_group.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `lorentzian_interval_terms` (from [OWE-10600](#owe-10600))
+
+<a id="owe-10600"></a>
+
+## OWE-10600 · Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Physics and quantum comparisons
+
+OWED: DER-9708 and DER-12600 hold on these terms: one spatial dimension, the interval t^2 - x^2 with c = 1, maps of the form (t, x) -> (a t - b x, a x - b t) over the rationals, and the normalization a^2 - b^2 = 1. None is derived from a step relation or a walk. Owed: a declared finite carrier and update (Milestone 6 sub-derivations 2 and 4) whose kept readout is this interval, or a decisive negative that no such walk in a stated class keeps it; until then the group of DER-12600 is a group of maps that keep a supplied cone.
+
+- [Derivation](../dag/derivations/09_information/rational_boost_group/README.md) · raised by [DER-12600](#der-12600)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `lorentzian_interval_terms`
+
 <a id="der-9709"></a>
 
 ## DER-9709 · Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test

@@ -4566,6 +4566,18 @@
       "receipt": "dag/derivations/11_registered_modules/rational_lorentz_boost/lean.json"
     },
     {
+      "module": "WitnessedDifference.RationalBoostGroup",
+      "namespace": "WitnessedDifference.RationalBoostGroup.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.RationalLorentzBoost"
+      ],
+      "receipt": "dag/derivations/09_information/rational_boost_group/lean.json"
+    },
+    {
       "module": "NumberTheory.FermatPrimes",
       "namespace": "NumberTheory.FermatPrimes.",
       "allowed_axioms": [
