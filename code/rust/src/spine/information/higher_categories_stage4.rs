@@ -278,6 +278,45 @@ impl CompactBij {
         Ok(CompactBij { size, fwd, bwd })
     }
 
+    /// Validate that `self` is a two-sided bijection on `0..size` (`size <= 6`)
+    /// with zeroed trailing slots `size..6`.
+    #[inline(always)]
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.size > 6 {
+            return Err(Refused::DomainBound {
+                param: "compact_bij_size",
+                given: self.size,
+                max: 6,
+            });
+        }
+        for i in 0..self.size {
+            let fi = slice_copy(&self.fwd, i, "CompactBij::validate fwd[i]")?;
+            let bi = slice_copy(&self.bwd, i, "CompactBij::validate bwd[i]")?;
+            if fi >= self.size || bi >= self.size {
+                return Err(Refused::InvalidModel {
+                    reason: "CompactBij image out of range",
+                });
+            }
+            if slice_copy(&self.bwd, fi, "CompactBij::validate bwd[fwd[i]]")? != i
+                || slice_copy(&self.fwd, bi, "CompactBij::validate fwd[bwd[i]]")? != i
+            {
+                return Err(Refused::InvalidModel {
+                    reason: "CompactBij fwd and bwd are not mutual inverses",
+                });
+            }
+        }
+        for i in self.size..6 {
+            if slice_copy(&self.fwd, i, "CompactBij::validate pad fwd")? != 0
+                || slice_copy(&self.bwd, i, "CompactBij::validate pad bwd")? != 0
+            {
+                return Err(Refused::InvalidModel {
+                    reason: "CompactBij trailing padding slots must be zero",
+                });
+            }
+        }
+        Ok(())
+    }
+
     /// Inverse bijection `Bij.symm`.
     #[inline(always)]
     pub fn symm(&self) -> CompactBij {
@@ -291,7 +330,9 @@ impl CompactBij {
     /// Composite bijection `Bij.trans` (first `self`, then `other`).
     #[inline(always)]
     pub fn trans(&self, other: &CompactBij) -> Result<CompactBij, Refused> {
-        if self.size != other.size || self.size > 6 {
+        self.validate()?;
+        other.validate()?;
+        if self.size != other.size {
             return Err(Refused::InvalidModel {
                 reason: "CompactBij::trans size mismatch",
             });
@@ -379,6 +420,10 @@ pub fn compact_wpath2_between(
     left: &CompactWPath,
     right: &CompactWPath,
 ) -> Result<Option<CompactWPath2>, Refused> {
+    left.car.validate()?;
+    left.res.validate()?;
+    right.car.validate()?;
+    right.res.validate()?;
     if left.src_tag != right.src_tag
         || left.tgt_tag != right.tgt_tag
         || left.car.size != right.car.size
@@ -545,6 +590,28 @@ pub fn check_aut_group_coherence(
         });
     }
     let id_cell = CompactWPath::id_cell(0, n, m)?;
+    for (idx, f) in auts.iter().enumerate() {
+        f.car.validate()?;
+        f.res.validate()?;
+        if f.src_tag != 0 || f.tgt_tag != 0 || f.car.size != n || f.res.size != m {
+            return Err(Refused::InvalidModel {
+                reason: "check_aut_group_coherence element has mismatched object tag or dimensions",
+            });
+        }
+        if idx > 0 {
+            let prev = slice_ref(auts, ck_sub(idx, 1, "auts prev idx")?, "auts prev")?;
+            if prev >= f {
+                return Err(Refused::InvalidModel {
+                    reason: "check_aut_group_coherence requires strictly sorted Aut(P) slice",
+                });
+            }
+        }
+    }
+    if auts.binary_search(&id_cell).is_err() {
+        return Err(Refused::InvalidModel {
+            reason: "check_aut_group_coherence requires identity 1-cell in Aut(P)",
+        });
+    }
     let mut failures: usize = 0;
 
     // 1. Check Eckmann-Hilton and unitor agreement at `id1`.
@@ -1261,6 +1328,7 @@ impl FiniteHFamily {
             }
         }
         for arr in &arrows {
+            arr.iso.validate()?;
             let src_obj = slice_ref(&objects, arr.src, "FiniteHFamily arrow src")?;
             let tgt_obj = slice_ref(&objects, arr.tgt, "FiniteHFamily arrow tgt")?;
             if arr.iso.src != src_obj.obs || arr.iso.tgt != tgt_obj.obs {

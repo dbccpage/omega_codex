@@ -724,12 +724,62 @@ fn stage5_checked_arithmetic_and_model_refusal_paths() {
         checked_mat_mul_i128(&[vec![1, 2]], 2, &[vec![1]], 1),
         Err(Refused::InvalidModel { .. })
     ));
+    // Ragged B must be refused even when A has zero rows or all-zero entries.
+    assert!(matches!(
+        checked_mat_mul_i128(&[], 1, &[vec![1, 2, 3]], 1),
+        Err(Refused::InvalidModel { .. })
+    ));
+    assert!(matches!(
+        checked_mat_mul_i128(&[vec![0]], 1, &[vec![1, 2, 3]], 1),
+        Err(Refused::InvalidModel { .. })
+    ));
     assert!(matches!(
         bareiss_rank_i128(&[vec![1, 2], vec![3]], 2),
         Err(Refused::InvalidModel { .. })
     ));
     assert!(matches!(
         smith_invariant_factors_i128(&[vec![1, 2], vec![3]], 2),
+        Err(Refused::InvalidModel { .. })
+    ));
+
+    // Struct-literal FiniteHFamily with non-homomorphism arrow must be refused by holonomy audit.
+    let xor = omega_codex_kernels::spine::information::witnessed_identity_stage3::stage3_xor_obs();
+    let forged_iso =
+        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath {
+            src: xor.clone(),
+            tgt: xor.clone(),
+            car: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+                vec![0, 1],
+            )
+            .expect("bij"),
+            res: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+                vec![1, 0],
+            )
+            .expect("flip"),
+        };
+    let forged_fam =
+        omega_codex_kernels::spine::information::higher_categories_stage4::FiniteHFamily {
+            objects: vec![
+                omega_codex_kernels::spine::information::higher_categories_stage4::HeteroFamilyObj {
+                    car_tag: omega_codex_kernels::spine::information::higher_categories_stage4::CarrierTypeTag::BoolType,
+                    res_tag: omega_codex_kernels::spine::information::higher_categories_stage4::ReadoutTypeTag::BoolReadout,
+                    obs: xor,
+                },
+            ],
+            arrows: vec![
+                omega_codex_kernels::spine::information::higher_categories_stage4::DeclaredFamilyArrow {
+                    src: 0,
+                    tgt: 0,
+                    iso: forged_iso,
+                },
+            ],
+        };
+    assert!(matches!(
+        omega_codex_kernels::spine::information::cohomology_stage5::audit_gauge_holonomy_instance(
+            "forged_holonomy",
+            &forged_fam,
+            2
+        ),
         Err(Refused::InvalidModel { .. })
     ));
 }
