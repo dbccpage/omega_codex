@@ -54,6 +54,9 @@ pub enum ClaimKind {
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Claim {
     pub id: String,
+    /// The claim's parameters by name (`n`, `m`, `d` for Z/n; `p`, `k`, `l`, `z` for
+    /// histograms), so that readers of a report need not parse `id`.
+    pub params: std::collections::BTreeMap<String, u64>,
     pub kind: ClaimKind,
     pub expect: Expect,
     pub lean_module: String,
@@ -354,19 +357,31 @@ pub fn run(p: &Packet) -> Result<Vec<ClaimReport>, String> {
     Ok(out)
 }
 
-/// The cyclic presentation `(Z/n, step, mod d)` of the Lean module (`cyc`).
-pub fn cyc(n: usize, d: u64) -> Pres {
-    Pres {
+/// The cyclic presentation `(Z/n, step, mod d)` of the Lean module (`cyc`). `None` when
+/// `n = 0` (Lean needs `0 < N`) or `d = 0` (no readout modulus).
+pub fn cyc(n: usize, d: u64) -> Option<Pres> {
+    if n == 0 || d == 0 {
+        return None;
+    }
+    Some(Pres {
         name: format!("Z/{n} step, readout mod {d}"),
         size: n,
         act: vec![(0..n).map(|x| (x + 1) % n).collect()],
         obs: (0..n as u64).map(|x| x % d).collect(),
-    }
+    })
 }
 
-/// The reduction table `x -> x mod m` on `0..n`.
-pub fn reduction(n: usize, m: usize) -> Vec<usize> {
-    (0..n).map(|x| x % m).collect()
+/// The reduction table `x -> x mod m` on `0..n`. `None` when `m = 0`.
+pub fn reduction(n: usize, m: usize) -> Option<Vec<usize>> {
+    if m == 0 {
+        return None;
+    }
+    Some((0..n).map(|x| x % m).collect())
+}
+
+/// `(name, value)` pairs as a claim's parameter map.
+pub fn params(kv: &[(&str, u64)]) -> std::collections::BTreeMap<String, u64> {
+    kv.iter().map(|(k, v)| (k.to_string(), *v)).collect()
 }
 
 /// Lean module the Z/N packet is bound to.
@@ -393,7 +408,7 @@ pub fn zmod_packet(n_max: usize, exists_max: usize, budget_per_claim: u64, gener
     let mut index = std::collections::BTreeMap::new();
     let mut pres_id = |n: usize, d: usize, pres: &mut Vec<Pres>| -> usize {
         *index.entry((n, d)).or_insert_with(|| {
-            pres.push(cyc(n, d as u64));
+            pres.push(cyc(n, d as u64).expect("n >= 1 and d >= 1 in the packet loops"));
             pres.len() - 1
         })
     };
@@ -404,7 +419,8 @@ pub fn zmod_packet(n_max: usize, exists_max: usize, budget_per_claim: u64, gener
             for d in 1..=n {
                 let src = pres_id(n, d, &mut pres);
                 let tgt = pres_id(m, d, &mut pres);
-                maps.push(CarrierMap { name: format!("Z/{n} -> Z/{m}"), from: src, to: tgt, table: reduction(n, m) });
+                maps.push(CarrierMap { name: format!("Z/{n} -> Z/{m}"), from: src, to: tgt, table: reduction(n, m).expect("m >= 1 in the packet loop") });
+                let ps = params(&[("n", n as u64), ("m", m as u64), ("d", d as u64)]);
                 let map = maps.len() - 1;
                 let in_terms = divides(m, n) && divides(d, n);
                 let expect = match (in_terms, divides(d, m)) {
@@ -420,6 +436,7 @@ pub fn zmod_packet(n_max: usize, exists_max: usize, budget_per_claim: u64, gener
                 };
                 claims.push(Claim {
                     id: format!("descent n={n} m={m} d={d}"),
+                    params: ps.clone(),
                     kind: ClaimKind::Descent { map },
                     expect: descent_expect,
                     lean_module: ZMOD_MODULE.into(),
@@ -428,6 +445,7 @@ pub fn zmod_packet(n_max: usize, exists_max: usize, budget_per_claim: u64, gener
                 if general && !in_terms && n <= exists_max {
                     claims.push(Claim {
                         id: format!("exists off terms n={n} m={m} d={d}"),
+                        params: ps.clone(),
                         kind: ClaimKind::ExistsCompression { from: src, to: tgt },
                         expect: Expect::NoPrediction,
                         lean_module: ZMOD_MODULE.into(),
@@ -437,6 +455,7 @@ pub fn zmod_packet(n_max: usize, exists_max: usize, budget_per_claim: u64, gener
                 if in_terms && n <= exists_max {
                     claims.push(Claim {
                         id: format!("reduction n={n} m={m} d={d}"),
+                        params: ps.clone(),
                         kind: ClaimKind::Compression { map },
                         expect,
                         lean_module: ZMOD_MODULE.into(),
@@ -444,6 +463,7 @@ pub fn zmod_packet(n_max: usize, exists_max: usize, budget_per_claim: u64, gener
                     });
                     claims.push(Claim {
                         id: format!("exists n={n} m={m} d={d}"),
+                        params: ps.clone(),
                         kind: ClaimKind::ExistsCompression { from: src, to: tgt },
                         expect,
                         lean_module: ZMOD_MODULE.into(),
@@ -480,24 +500,34 @@ fn is_prime(n: u64) -> bool {
     n >= 2 && (2..n).take_while(|d| d * d <= n).all(|d| n % d != 0)
 }
 
-/// `Φ_p(z) mod l = (1 + z + ... + z^(p-1)) mod l`.
-pub fn phi_mod(p: usize, z: u64, l: u64) -> u64 {
-    let (mut s, mut w) = (0u64, 1u64);
+/// `Φ_p(z) mod l = (1 + z + ... + z^(p-1)) mod l`. `None` when `l = 0`; every step stays
+/// below `l^2`, so no overflow for `l < 2^32`, and `None` above that.
+pub fn phi_mod(p: usize, z: u64, l: u64) -> Option<u64> {
+    if l == 0 || l > u64::from(u32::MAX) {
+        return None;
+    }
+    let (mut s, mut w) = (0u64, 1u64 % l);
+    let z = z % l;
     for _ in 0..p {
         s = (s + w) % l;
         w = (w * z) % l;
     }
-    s
+    Some(s)
 }
 
-/// `Σ c_j z^j mod l`, with `c_j` in `0..=k` (no negative entries on this carrier).
-pub fn ev_mod(c: &[u64], z: u64, l: u64) -> u64 {
-    let (mut s, mut w) = (0u64, 1u64);
+/// `Σ c_j z^j mod l`, with `c_j` in `0..=k` (no negative entries on this carrier). `None`
+/// when `l = 0` or `l >= 2^32` (the same bound as `phi_mod`).
+pub fn ev_mod(c: &[u64], z: u64, l: u64) -> Option<u64> {
+    if l == 0 || l > u64::from(u32::MAX) {
+        return None;
+    }
+    let (mut s, mut w) = (0u64, 1u64 % l);
+    let z = z % l;
     for &cj in c {
         s = (s + (cj % l) * w) % l;
         w = (w * z) % l;
     }
-    s
+    Some(s)
 }
 
 /// The histograms `0..=k` on `p` phases, in base-`k+1` order.
@@ -543,8 +573,9 @@ pub fn histogram_packet(l_max: u64, budget_per_claim: u64) -> Packet {
     let mut pres = Vec::new();
     let mut maps = Vec::new();
     let mut claims = Vec::new();
-    let claim = |id: String, kind, expect, thm: &str| Claim {
+    let claim = |id: String, ps: std::collections::BTreeMap<String, u64>, kind, expect, thm: &str| Claim {
         id,
+        params: ps,
         kind,
         expect,
         lean_module: HIST_MODULE.into(),
@@ -559,13 +590,14 @@ pub fn histogram_packet(l_max: u64, budget_per_claim: u64) -> Packet {
         let nf_pres = pres.len();
         pres.push(Pres { name: format!("nf p={p}"), size: nf_size, act: vec![], obs: vec![0; nf_size] });
         maps.push(CarrierMap { name: format!("nf p={p}"), from: src, to: nf_pres, table: nf.clone() });
-        claims.push(claim(format!("flat along nf p={p} k={k}"), ClaimKind::Descent { map: maps.len() - 1 }, Expect::Holds, "flat_descends_nf"));
+        claims.push(claim(format!("flat along nf p={p} k={k}"), params(&[("p", p as u64), ("k", k)]), ClaimKind::Descent { map: maps.len() - 1 }, Expect::Holds, "flat_descends_nf"));
         for l in (2..l_max).filter(|&l| is_prime(l)) {
             let lp = pres.len();
             pres.push(Pres { name: format!("F_{l}"), size: l as usize, act: vec![], obs: vec![0; l as usize] });
             for z in 2..l {
-                let ev: Vec<usize> = hs.iter().map(|c| ev_mod(c, z, l) as usize).collect();
-                let root = phi_mod(p, z, l) == 0;
+                let ev: Vec<usize> = hs.iter().map(|c| ev_mod(c, z, l).expect("prime l >= 2") as usize).collect();
+                let root = phi_mod(p, z, l) == Some(0);
+                let ps = params(&[("p", p as u64), ("k", k), ("l", l), ("z", z)]);
                 // ev mod l as the readout of the histogram carrier, along nf.
                 let evp = pres.len();
                 pres.push(Pres {
@@ -577,7 +609,7 @@ pub fn histogram_packet(l_max: u64, budget_per_claim: u64) -> Packet {
                 maps.push(CarrierMap { name: format!("nf p={p} (ev {z} mod {l})"), from: evp, to: nf_pres, table: nf.clone() });
                 let e = if root { Expect::Holds } else { Expect::Refuted };
                 let thm = "ev_factors_iff_root";
-                claims.push(claim(format!("ev along nf p={p} l={l} z={z} root={root}"), ClaimKind::Descent { map: maps.len() - 1 }, e, thm));
+                claims.push(claim(format!("ev along nf p={p} l={l} z={z} root={root}"), ps.clone(), ClaimKind::Descent { map: maps.len() - 1 }, e, thm));
                 if root {
                     maps.push(CarrierMap { name: format!("ev {z} mod {l}"), from: src, to: lp, table: ev });
                     let pinned = p == 5 && l == 11 && z == 3;
@@ -586,7 +618,7 @@ pub fn histogram_packet(l_max: u64, budget_per_claim: u64) -> Packet {
                     } else {
                         (Expect::NoPrediction, "reduction_loses_the_fibre")
                     };
-                    claims.push(claim(format!("flat along ev p={p} k={k} l={l} z={z}"), ClaimKind::Descent { map: maps.len() - 1 }, e, thm));
+                    claims.push(claim(format!("flat along ev p={p} k={k} l={l} z={z}"), ps.clone(), ClaimKind::Descent { map: maps.len() - 1 }, e, thm));
                 }
             }
         }

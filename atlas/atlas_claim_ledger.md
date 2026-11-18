@@ -11231,6 +11231,119 @@ OWED: the relation between the least shift sum (min over g of the shift sum of D
 - [Derivation](../dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md) · raised by [DER-11300](#der-11300)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
+<a id="der-12700"></a>
+
+## DER-12700 · A Regge action on box cells and its exact finite Euler-Lagrange step: one equation per zone, flat complexes fix no length, the four-cube boundary has no stationary geometry
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Obstruction geometry
+
+In lean4/WitnessedDifference/BoxReggeAction.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integers only; a structural statement on a declared finite variational problem, no physical reading). Terms declared before anything is varied: the complex is a finite list of hinges (edges of a three-dimensional complex of box cells), each with the number of cells around it and the zone whose length it carries; every cell is a rectangular box, so the four parallel edges of a cell carry one length and lengths live on zones; a geometry is a map from zones to integer lengths, nondegenerate when every length is positive; the hinge deficit in quarter turns is 4 minus the number of cells (that each box contributes one quarter turn at each edge whatever its sides is the box-angle term, OWE-10700; the integer part is checked: the two face normals at each edge direction of a box are coordinate axes independent of the sides with dot product zero, box_normals_orthogonal); the hinge measure is the edge length; the action is the sum over hinges of deficit times length; a variation adds integers to the lengths and zones marked fixed are boundary data. (1) The step is exact: action(L + delta) = action(L) + action(delta), with no second-order remainder and no Schlafli term, because no deficit reads a length (action_add). Moving one zone by e changes the action by exactly e times the zone total, the sum of the deficits in that zone (first_variation), and the action regroups by zone (action_regroup). (2) The finite Euler-Lagrange equation: the action is stationary under every variation that keeps the boundary zones fixed exactly when every free zone has zone total zero (stationary_iff); one equation per free zone, not one per hinge. (3) When every hinge has four cells the action is zero for every geometry and stationary for every boundary choice: the equation fixes no length (flat_action_zero, flat_stationary). (4) On a declared hinge table with deficits +1 and -1 in one zone (a table only; realisation by a closed box complex is not claimed) the action is stationary while no hinge is flat (per_zone_weaker): under box variations stationarity is weaker than flatness at every hinge. (5) Fixture, the boundary of the four-cube, generated from its 8 cubical facets: 32 hinges, each in 3 facets, zones taken by axis (the box condition holds by construction; Rust computes the zones from the cells and finds the same four), zone totals 8 each; the action is 8 (L0 + L1 + L2 + L3), positive on every nondegenerate geometry; shrinking a zone by 1 lowers it by 8; no geometry is stationary while any zone is free (tess_cells, tess_zone_totals, tess_action, tess_action_positive, tess_shrinks, tess_no_stationary_geometry). Rust builds complexes from their cells and computes the zones by union of parallel edges in each cell: on the four-cube boundary it reproduces 32 hinges, 4 zones, totals 8; on the cubical three-torus of n^3 cubes (n = 3, 4, 5) every hinge has 4 cells, there are 3n slab zones, the action is 0 and every geometry is stationary; on an open n x n x n block (n = 1..5) every slab zone meets the surface with total 8n + 4, so without a boundary term the equation is not met; the exact step and the first variation hold on 200 sampled integer geometries and moves. Eleven statement mutations fail to compile. Not claimed: the Einstein equations; a simplicial Regge step with angles that depend on lengths, which needs the Schlafli identity and a host for angles (OWE-10701); a boundary term (OWE-10701); a continuum limit, units, coupling to matter, or dynamical lengths in any physical sense (IMG-08, OWE-46).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md) · [Lean](../lean4/WitnessedDifference/BoxReggeAction.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/gravity/box_regge_action_lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/box_regge_action.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_box_regge_action.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs) · [Rust check 4](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `box_angle_terms` (from [OWE-10700](#owe-10700))
+
+<a id="owe-10700"></a>
+
+## OWE-10700 · Box-angle term: each box cell contributes one quarter turn at each of its edges, whatever its side lengths
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: DER-12700 takes as a term that the angle around an edge of a complex of box cells is counted in quarter turns, one per cell, so that the deficit is 4 minus the number of cells and does not depend on the lengths. Checked in DER-12700: the two face normals at each edge direction of a box are coordinate axes that do not read the side lengths and have integer dot product zero (box_normals_orthogonal). Owed: compute the quarter turn rather than read it from orthogonality, for example by carrying a frame around the edge through the cells with the fold rule of DER-11301 (itself booked against OWE-9300) one dimension up, and show that four cells bring it back unturned.
+
+- [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md) · raised by [DER-12700](#der-12700)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `box_angle_terms`
+
+<a id="owe-10701"></a>
+
+## OWE-10701 · Simplicial Regge step with length-dependent angles, and a boundary term
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: DER-12700 varies a Regge action whose deficits do not read the lengths (box cells), so its step is exact and has no Schlafli term. Owed, as two separate items: (a) on a declared triangulation with lengths that satisfy the triangle and simplex inequalities, the first variation of the sum of hinge deficits times hinge sizes equals the sum of deficits times the variations of the hinge sizes (the Schlafli identity), over a declared host for angles, which the integer core does not supply; (b) a boundary term for complexes with boundary such that fixing the boundary lengths makes the open block of DER-12700, whose slab zones meet the surface with total 8n + 4, a stationary point. Neither is a claim about the Einstein equations; physical readings stay with IMG-08.
+
+- [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md) · raised by [DER-12700](#der-12700)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-12701"></a>
+
+## DER-12701 · Area spectrum as a finite fixture: one Casimir n(n+2) on every weight of a spin ladder, smallest nonzero level 3 at spin one half, never a perfect square
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Obstruction geometry
+
+In lean4/WitnessedDifference/AreaSpectrumLadder.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integers only, spins doubled, n = 2j and k = 2m; a formal identity on integer tables kept as a finite fixture of the loop-quantum-gravity area spectrum, not a theory of gravity). Terms: the spin-j ladder with weights m = -j..j and squared raising coefficient (j - m)(j + m + 1), four times which is ladder n k = (n - k)(n + k + 2) (su2_ladder_terms, OWE-10702); the reading of the Casimir as an area and the factor 8 pi gamma l_P^2 are imported and not claimed. (1) On every weight the Casimir is the same: ladder n k + k^2 + 2k = n(n + 2), four times j(j + 1), for all integers n and k (casimir_on_ladder). (2) Consecutive coefficients differ by the weight: ladder n (k - 2) - ladder n k = 4k, the doubled form of [J+, J-] = 2 J_z (ladder_commutator). (3) The coefficient vanishes at the top weight and below the bottom one and is positive strictly inside, so the ladder has n + 1 weights (ladder_ends, ladder_positive_inside). (4) The squared levels n(n + 2) are 0, 3, 8, 15; the smallest nonzero is 3 at spin one half; they strictly increase with gap 2n + 3 (area2_values, area2_smallest, area2_gap, area2_strict_mono). (5) For n at least 1, n(n + 2) is never a perfect square, since n^2 < n(n + 2) < (n + 1)^2 (area2_not_square): no nonzero level is a rational multiple of the unit. Rust (code/rust/checks/checks_g02/src/six_j.rs) checks the ladder identities on every weight for n up to 40 and the non-square property and gap for n up to 10,000. Seven statement mutations fail to compile. Not claimed: that the Casimir is an area, the value of gamma or l_P (OWE-10704), the area of several punctures (a sum of square roots, not compared here), or any theory of gravity.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md) · [Lean](../lean4/WitnessedDifference/AreaSpectrumLadder.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json) · [Rust check 1](../code/rust/checks/checks_g02/src/six_j.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs) · [Rust check 3](../code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs) · [Rust check 4](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `su2_ladder_terms` (from [OWE-10702](#owe-10702))
+
+<a id="der-12702"></a>
+
+## DER-12702 · Exact SU(2) 6j symbols as finite fixtures: closed form at a zero entry, all 24 tetrahedral symmetries and orthogonality, checked exactly as a rational times a square root
+
+**DERIVED** · `RUST_VERIFIED` · Obstruction geometry
+
+FINITE_COMPUTATION, Rust only, no Lean. In code/rust/checks/checks_g02/src/six_j.rs (new), SU(2) 6j symbols are computed exactly, with spins doubled, by the Racah formula (su2_racah_terms, OWE-10703: the formula is supplied, not derived here from the recoupling of ladder representations): each symbol is kept as a rational Racah sum S times the square root of a rational D, the product of four squared triangle coefficients, so its square and sign are exact; no floats. code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs checks: the closed form {a b c; 0 c b} = (-1)^(a+b+c)/sqrt((2b+1)(2c+1)) for all admissible a, b, c up to spin 3; the values {1 1 1; 1 1 1} = 1/6 and {1/2 1/2 1; 1/2 1/2 0} = 1/2; all 24 tetrahedral symmetries, exactly, on every admissible symbol with spins up to 3; orthogonality, sum over x of (2x+1)(2p+1){a b x; c d p}{a b x; c d q} = delta_pq, exactly, for all a, b, c, d up to spin 2 (for p different from q the rational factor multiplying the common root is shown to be zero); and that inadmissible triads are refused. Kept as fixtures for TFQM's loop-quantum-gravity targets. Not claimed: a spin-foam amplitude, the Ponzano-Regge asymptotics (which relate 6j symbols to the Regge action of a tetrahedron and need a real host), or any theory of gravity.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md) · [Rust check 1](../code/rust/checks/checks_g02/src/six_j.rs) · [Rust check 2](../code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); `su2_racah_terms` (from [OWE-10703](#owe-10703))
+
+<a id="owe-10702"></a>
+
+## OWE-10702 · Spin ladder terms: weights -j..j with squared raising coefficient (j - m)(j + m + 1), and the area reading of the Casimir
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: DER-12701 takes the spin-j ladder and its squared raising coefficients (j - m)(j + m + 1) as terms, and does not claim that the Casimir is an area. Owed: (a) recover the coefficients from a declared finite carrier, for example the symmetric power of a two-state carrier with its exchange, rather than supply them; (b) state what, in the Codex's terms, makes the square root of the Casimir an area of a surface pierced by an edge. The factor 8 pi gamma l_P^2 belongs to OWE-10704.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `su2_ladder_terms`
+
+<a id="owe-10703"></a>
+
+## OWE-10703 · Racah formula for 6j symbols: supplied, not derived from recoupling
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: DER-12702 computes 6j symbols by the Racah formula, which it supplies. Owed: derive the 6j symbols as recoupling coefficients of three ladder representations on a declared finite carrier (from the ladder of OWE-10702), and check the Biedenharn-Elliott identity exactly; then, separately, the relation of 6j symbols to the Regge action of a tetrahedron (Ponzano-Regge), which needs a real host and stays with OWE-10701 and IMG-08.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Defines terms: `su2_racah_terms`
+
+<a id="owe-10704"></a>
+
+## OWE-10704 · Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: no node supplies a unit of length, Newton's constant, the Planck length or the Barbero-Immirzi parameter gamma. DER-12700 counts lengths in an unnamed integer unit and DER-12701 counts area levels in the unit of the square root of the Casimir. Owed: a declared unit with its terms, or a decisive negative that the finite chain fixes none (compare the hbar negative of PR #293, which forced a denominator and no physical size).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/README.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-10705"></a>
+
+## OWE-10705 · Coupling to matter: no stress-energy source enters any finite gravity node
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: DER-12700 varies a vacuum action; no node adds a matter term to it, so nothing yet plays the role of a source on the right side of a field equation. Owed: a declared finite matter term (for example a cost on cells or zones) added to the box Regge action, with the resulting one-equation-per-zone law stated and checked, and its terms listed.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/README.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-10706"></a>
+
+## OWE-10706 · Any limit: refinement of box or simplicial complexes toward a smooth geometry
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Obstruction geometry
+
+OWED: every gravity node is finite and fixed in size. No refinement sequence, convergence statement or limit toward a smooth metric is stated. Owed: a declared refinement of a box complex with a stated quantity whose change under refinement is checked; the smooth tier itself needs the real-analysis host of OWE-46.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/gravity/README.md).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
 <a id="der-9700"></a>
 
 ## DER-9700 · Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1
