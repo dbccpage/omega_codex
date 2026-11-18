@@ -1015,3 +1015,15 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "WitnessedDifference.WitnessedUnivalencePrice"
 srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.CoherentPresentation2Groupoid"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.RelatedFamily2Groupoid"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.MonoidalAssociatorObstruction"
+srcDir = "lean4"

@@ -348,6 +348,54 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             rust_replay: "code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs",
         }),
     },
+    RetirementReceipt {
+        term: "family_arrow_relations_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14401",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "c698e4be7b5227afaecfa07ea328c635990bcb15",
+            lean_file: "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+            lean_theorems: &[
+                "congruence_whiskerL",
+                "congruence_whiskerR",
+                "congruence_hcomp",
+                "relatedWalk_interchange",
+                "respectsEquations_iff_wpath2",
+                "congruence_walkIso_eq",
+                "relation_descent_iff_wpath2",
+                "relatedClosure_hom_loop_actions_iff",
+                "relatedClosure_closed_walk_actions_iff",
+                "not_respectsEquations_xorCollapseEq",
+                "xorCollapseEq_no_wpath2_and_no_descent",
+                "xorDoubleFlip_relatedClosure_no_section",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "heterogeneous_family_closure_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14401",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "c698e4be7b5227afaecfa07ea328c635990bcb15",
+            lean_file: "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+            lean_theorems: &[
+                "walkWPath_mapPair",
+                "walkWPath_single_fwd",
+                "walkWPath_append_eq",
+                "walkWPath_reverse_eq",
+                "freeClosure_natural_and_loops",
+                "relatedClosure_iso_mk_mapPair",
+                "relatedClosure_walk_to_base",
+                "relatedClosure_closed_walk_actions_iff",
+            ],
+            host_soundness_deps: &["Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs",
+        }),
+    },
 ];
 
 /// Rendered fate of one catalog term row.

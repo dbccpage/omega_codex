@@ -1,0 +1,102 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean",
+  "source_sha256": "ed4307e238d5bce350642375682f534a83789d66672c57925f1e82ef1dc8cf5d",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Z2Associator.lean": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108",
+    "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/PresentationIdentity.lean": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+    "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af",
+    "lean4/WitnessedDifference/Z2Associator.lean": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 33,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "isoOfBit_false": [],
+    "isoOfBit_true": [],
+    "bitOfIso_isoOfBit": [],
+    "isoOfBit_injective": [],
+    "isoOfBit_xor": [
+      "Quot.sound"
+    ],
+    "isoOfBit_inv": [
+      "Quot.sound"
+    ],
+    "bij_fwd_injective": [],
+    "every_wpath_xorPres_eq_isoOfBit": [
+      "Quot.sound"
+    ],
+    "bitOfIso_compPath": [
+      "Quot.sound"
+    ],
+    "compPath_xorPres_comm_and_self_inv": [
+      "Quot.sound"
+    ],
+    "every_associator_eq_isoAssociator": [
+      "Quot.sound"
+    ],
+    "tableOfAssociator_isoAssociator": [
+      "Quot.sound"
+    ],
+    "pentagonXor2_iff_pentagonXor": [
+      "Quot.sound"
+    ],
+    "pentagonXor_iff_diagram_order": [
+      "Quot.sound"
+    ],
+    "pentagonXor_isoAssociator_iff": [
+      "Quot.sound"
+    ],
+    "triangleXor_isoAssociator_iff": [],
+    "strictAssociator_pentagon_and_triangle": [
+      "Quot.sound"
+    ],
+    "xyzAssociator_pentagon_and_triangle": [
+      "Quot.sound"
+    ],
+    "coherent_and_normalized_vals": [],
+    "pentagonXor_and_triangleXor_iff_strict_or_xyz": [
+      "Quot.sound"
+    ],
+    "monoidalParityReadout_eq_inv": [],
+    "bool_hexagon_solve": [],
+    "monoidalRebracket_table_eq_xor_cob": [
+      "Quot.sound"
+    ],
+    "monoidalRebracket_to_strict_eq_cob": [
+      "Quot.sound"
+    ],
+    "strictifiable_isoAssociator_iff_isCoboundary": [
+      "Quot.sound"
+    ],
+    "monoidalParityReadout_strictAssociator": [],
+    "monoidalParityReadout_xyzAssociator": [],
+    "monoidalParityReadout_rebracket_eq": [
+      "Quot.sound"
+    ],
+    "monoidalParityReadout_rebracketAssociator_eq": [
+      "Quot.sound"
+    ],
+    "xyzAssociator_not_strictifiable": [
+      "Quot.sound"
+    ],
+    "strictification_must_change_readout": [
+      "Quot.sound"
+    ],
+    "pentagonXor_dichotomy": [
+      "Quot.sound"
+    ],
+    "ownNegAssociator_readout_false_not_pentagon_not_strictifiable": [
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -43463,3 +43463,39 @@ In lean4/WitnessedDifference/WitnessedUnivalencePrice.lean (core-only derivation
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md) · [Lean](../lean4/WitnessedDifference/WitnessedUnivalencePrice.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_witnessed_univalence_price_verification.json) · [Rust module](../code/rust/src/spine/information/witnessed_identity_stage3.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_witnessed_identity_stage3_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Built on: [DER-14300](#der-14300), [DER-701](#der-701), [DER-600](#der-600) · Bears on: [OWE-350](#owe-350)
+
+<a id="der-14400"></a>
+
+## DER-14400 · Coherent 2-groupoids, general Eckmann-Hilton on 2-loops, non-0-truncated Int model, and strictness on ungraded presentations
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean (core-only derivation, imports WitnessedIdentityGroupoid, dependencies within propext and Quot.sound): defines Coherent2Groupoid with Mac Lane pentagon and triangle laws without assuming 2-cell proof irrelevance, derives Eckmann-Hilton agreement and commutativity on 2-endomorphisms of id1 a (eckmann_hilton_hcomp_eq_vcomp, eckmann_hilton_hcomp_comm, eckmann_hilton_vcomp_comm), instantiates non-0-truncated int2Groupoid alongside nonAbelianInterchange_refuted on Fin 3 -> Fin 3, and establishes that ungraded presentations (Pres, WPath, WPath2) form a strict Coherent2Groupoid (pres2Groupoid), backed by exhaustive Rust pentagon, triangle, whiskering, interchange, and Eckmann-Hilton censuses across 88,154 DiffObs presentations (2,311 classes, 1,782,871 pentagon 4-tuples, 8,635 triangle pairs) and 26,122 unary OmegaCodex.Presentation instances (joint: 6,135,094 pentagon 4-tuples, 6,070 triangle pairs; carrier-only: 2,066,521 pentagon 4-tuples, 7,825 triangle pairs) with 0 failures.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14400_higher_categories_stage4.md) · [Lean](../lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_coherent_presentation_2groupoid_verification.json) · [Rust module](../code/rust/src/spine/information/higher_categories_stage4.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-14300](#der-14300), [DER-600](#der-600)
+
+<a id="der-14401"></a>
+
+## DER-14401 · Heterogeneous family path 2-groupoids, WPath2 equation soundness, closure section and loop-action preservation, and frustrated xorObs arrow relations
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/WitnessedDifference/RelatedFamily2Groupoid.lean (core-only derivation, imports FamilyRelations, WitnessedIdentityGroupoid, and CoherentPresentation2Groupoid, dependencies within propext and Quot.sound): lifts HFamily and Equations D to a non-strict syntactic path 2-groupoid familyPath2Groupoid D E : Coherent2Groupoid with whiskering and interchange on Congruence E and RelatedWalk E, characterizes RespectsEquations E and PresIso quotient descent via witnessed 2-paths WPath2 (walkWPath u) (walkWPath v) (respectsEquations_iff_wpath2, relation_descent_iff_wpath2), preserves natural sections and closed-walk NonZeroPair actions across freeClosure D and relatedClosure D E sound (retiring family_arrow_relations_terms on OWE-31 and heterogeneous_family_closure_terms on OWE-32 as DISCHARGED_BY DER-14401), and contrasts frustrated parallel-arrow collapse on xorObs (not_respectsEquations_xorCollapseEq, xorCollapseEq_no_wpath2_and_no_descent) with sound double-flip loop descent (respectsEquations_xorDoubleFlipEq, xorDoubleFlip_relatedClosure_no_section).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14400_higher_categories_stage4.md) · [Lean](../lean4/WitnessedDifference/RelatedFamily2Groupoid.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_related_family_2groupoid_verification.json) · [Rust module](../code/rust/src/spine/information/higher_categories_stage4.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-360](#der-360), [DER-14300](#der-14300), [DER-14400](#der-14400) · Discharges: [OWE-31](#owe-31), [OWE-32](#owe-32)
+
+<a id="der-14402"></a>
+
+## DER-14402 · Bool-graded monoidal presentation family over xorPres, Mac Lane pentagon and triangle 256-table classification, and readout-changing strictification obstruction
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean (core-only derivation, imports Z2Associator and WitnessedIdentityGroupoid, dependencies within Quot.sound; incorporates Sol 6.2 and Astra 6.2 census and obstruction cross-checks): establishes the group isomorphism (Bool, xor) <-> (WPath xorPres xorPres, compPath) via isoOfBit and bitOfIso (every_wpath_xorPres_eq_isoOfBit), equates PentagonXor (isoAssociator a) with Z2Associator.Coherent a and TriangleXor (isoAssociator a) with forall x z, a x false z = false, shows xyzAssociator := isoAssociator Z2Associator.xyz satisfies both pentagon and triangle and classifies PentagonXor /\ TriangleXor across all 256 3-tables as {strictAssociator, xyzAssociator} (pentagonXor_and_triangleXor_iff_strict_or_xyz), equates Strictifiable (isoAssociator a) with Z2Associator.IsCoboundary a, and shows monoidalParityReadout is invariant across all 4,096 rebracketing pairs with strictAssociator -> false and xyzAssociator -> true so every strictification of xyzAssociator alters monoidalParityReadout (xyzAssociator_not_strictifiable, strictification_must_change_readout). Exhaustive Rust census over all 256 3-tables and 16 rebracketings confirms 8 PentagonXor tables (4 coboundaries {0, 90, 170, 240} + 4 non-coboundaries {42, 112, 128, 218}), 16 TriangleXor tables, and 2 coherent normalized tables {0, 128} spanning 2 unit-normalized cohomology classes.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14400_higher_categories_stage4.md) · [Lean](../lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_monoidal_associator_obstruction_verification.json) · [Rust module](../code/rust/src/spine/information/higher_categories_stage4.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-206](#der-206), [DER-14300](#der-14300), [DER-14400](#der-14400)

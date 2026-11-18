@@ -6835,6 +6835,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.CoherentPresentation2Groupoid",
+      "source": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_coherent_presentation_2groupoid_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RelatedFamily2Groupoid",
+      "source": "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_related_family_2groupoid_verification.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.MonoidalAssociatorObstruction",
+      "source": "lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_monoidal_associator_obstruction_verification.json",
+      "theorems_checked": 33,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -33107,7 +33137,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure and naturality for a declared family with relations among its arrows",
-      "statement": "Discharged by DER-360 for a declared family and sound equations between parallel words. The congruence quotient carries the groupoid laws. The arrow interpretation descends exactly when every supplied equation preserves the full presentation isomorphism record, and then the quotient closure preserves naturality. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-360 and lifted to a coherent path 2-groupoid in DER-14401 (retiring family_arrow_relations_terms as DISCHARGED_BY DER-14401). DER-360 shows the congruence quotient carries the groupoid laws and arrow interpretation descends iff every supplied equation preserves the full presentation isomorphism record, and DER-14401 (WitnessedDifference.RelatedFamily2Groupoid) equips Walk D a b and Congruence E u v as an instance of Coherent2Groupoid with whiskering and interchange, equates RespectsEquations E and PresIso quotient descent with witnessed 2-paths WPath2 (walkWPath u) (walkWPath v) (respectsEquations_iff_wpath2, relation_descent_iff_wpath2), shows relatedClosure preserves natural sections and closed-walk NonZeroPair actions (relatedClosure_closed_walk_actions_iff), and contrasts frustrated xorObs parallel-arrow collapse with sound double-flip loop descent. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -33127,7 +33157,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_spine/der_14400_higher_categories_stage4.md"
         ]
       }
     },
@@ -33138,7 +33169,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Closure of a heterogeneous family and its naturality equivalence",
-      "statement": "Discharged by DER-360. Heterogeneous closure uses walks over the declared family and the original observer at each object. Naturality for the same section is equivalent before and after closure. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-360 and lifted to the witnessed 2-groupoid setting in DER-14401 (retiring heterogeneous_family_closure_terms as DISCHARGED_BY DER-14401). DER-360 establishes heterogeneous walk closure naturality equivalence and closed-walk pair-action preservation, and DER-14401 (WitnessedDifference.RelatedFamily2Groupoid) embeds Walk D a b into bundled WPath via walkWPath (walkWPath_append_eq, walkWPath_reverse_eq) and verifies natural-section and closed-walk NonZeroPair loop-action preservation across both freeClosure D (freeClosure_natural_and_loops) and relatedClosure D E sound (relatedClosure_closed_walk_actions_iff). Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -33158,7 +33189,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_spine/der_14400_higher_categories_stage4.md"
         ]
       }
     },
@@ -127194,6 +127226,192 @@
           "code/rust/src/spine/information/witnessed_identity_stage3.rs"
         ]
       }
+    },
+    {
+      "id": "DER-14400",
+      "code": "IDENTITY-STAGE4-COHERENT-PRESENTATION-2GROUPOID",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Coherent 2-groupoids, general Eckmann-Hilton on 2-loops, non-0-truncated Int model, and strictness on ungraded presentations",
+      "statement": "In lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean (formal distinction and structural obstruction; imports WitnessedIdentityGroupoid; dependencies within propext and Quot.sound): defines Coherent2Groupoid with 1-cells, 2-cells, associator, left and right unitors, horizontal-vertical interchange, naturality, Mac Lane pentagon and triangle laws, and lunitor_id1_eq_runitor_id1 without assuming 2-cell proof irrelevance. Derives whiskering laws (whiskerL_id2, whiskerR_id2, whiskerL_vcomp, whiskerR_vcomp, hcomp_eq_whiskerR_whiskerL, hcomp_eq_whiskerL_whiskerR, whisker_exchange, whiskerL_id1_conj, whiskerR_id1_conj, whiskerL_id1_eq_whiskerR_id1, hcomp_id1_eq_conj_vcomp) and general Eckmann-Hilton on 2-endomorphisms of id1 a (eckmann_hilton_hcomp_eq_vcomp, eckmann_hilton_hcomp_comm, eckmann_hilton_vcomp_comm, plus common_unit_interchange_forces_comm) with zero host soundness dependencies. Instantiates non-0-truncated int2Groupoid on Int 2-loops with (1 : Int) != 0 (int2Groupoid_non_subsingleton_loops), refutes common-unit interchange on non-abelian Fin 3 -> Fin 3 (nonAbelianInterchange_refuted), and instantiates pres2Groupoid on ungraded (Pres, WPath, WPath2) showing strict refl2 associators and unitors satisfy Mac Lane pentagon and triangle while retaining distinct 1-loops on xorPres (pres2Groupoid_strict_1cells_and_nontrivial_1loops, pres2Groupoid_eckmann_hilton). Exhaustive integer-only Rust censuses in code/rust/src/spine/information/higher_categories_stage4.rs check Mac Lane pentagon, Mac Lane triangle, whiskering, interchange, and Eckmann-Hilton with 0 failures across 88,154 lawful DiffObs presentations on 11 bounds (1,1)..(3,3), (4,1), (4,2) (2,311 canonical classes, 3,153 automorphisms, 1,782,871 pentagon 4-tuples, 8,635 triangle/whiskering/interchange pairs, 2,311 id1 loops), all 26,122 unary OmegaCodex.Presentation instances on 1 <= n <= 4, 1 <= m <= 3 (joint: 399 classes, 848 automorphisms, 6,135,094 pentagon 4-tuples, 6,070 triangle/whiskering/interchange pairs; carrier-only: 1,471 classes, 2,237 automorphisms, 2,066,521 pentagon 4-tuples, 7,825 triangle/whiskering/interchange pairs), a 5-presentation (2, 3) chain (16 pentagon 4-tuples, 4 triangle pairs), Z/m 2-loop bigroupoids for m = 2..=6 (90 loop pairs, 440 conjugated triples, 2,274 interchange 4-tuples), bounded Int [-3, 3] 2-loops (49 loop pairs, 2,401 interchange 4-tuples), and the S_3 negative control (18/36 non-commuting pairs, 648/1,296 interchange failures).",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+        "lean_module": "WitnessedDifference.CoherentPresentation2Groupoid",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_coherent_presentation_2groupoid_verification.json",
+        "lean_theorems": [
+          "whiskerL_id2",
+          "whiskerR_id2",
+          "whiskerL_vcomp",
+          "whiskerR_vcomp",
+          "hcomp_eq_whiskerR_whiskerL",
+          "hcomp_eq_whiskerL_whiskerR",
+          "whisker_exchange",
+          "whiskerL_id1_conj",
+          "whiskerR_id1_conj",
+          "whiskerL_id1_eq_whiskerR_id1",
+          "hcomp_id1_eq_conj_vcomp",
+          "eckmann_hilton_hcomp_eq_vcomp",
+          "eckmann_hilton_hcomp_comm",
+          "eckmann_hilton_vcomp_comm",
+          "int2Groupoid_non_subsingleton_loops",
+          "common_unit_interchange_forces_comm",
+          "nonAbelianInterchange_refuted",
+          "pres2Groupoid_strict_1cells_and_nontrivial_1loops",
+          "pres2Groupoid_eckmann_hilton"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs",
+          "code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14400_higher_categories_stage4.md"
+        ],
+        "rust_correspondence": "The integer-only Rust module checks 1,782,871 pentagon 4-tuples and 8,635 triangle/whiskering/interchange pairs on 88,154 DiffObs presentations, 6,135,094 joint and 2,066,521 carrier-only pentagon 4-tuples on 26,122 unary presentations, 16 multi-object pentagon 4-tuples, Z/2..=Z/6 and Int [-3, 3] Eckmann-Hilton bigroupoids (0 failures), and the S_3 non-abelian negative control (648/1,296 interchange failures).",
+        "rust_modules": [
+          "code/rust/src/spine/information/higher_categories_stage4.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14401",
+      "code": "IDENTITY-STAGE4-RELATED-FAMILY-2GROUPOID-CLOSURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Heterogeneous family path 2-groupoids, WPath2 equation soundness, closure section and loop-action preservation, and frustrated xorObs arrow relations",
+      "statement": "In lean4/WitnessedDifference/RelatedFamily2Groupoid.lean (formal distinction and structural obstruction; imports FamilyRelations, WitnessedIdentityGroupoid, and CoherentPresentation2Groupoid; dependencies within propext and Quot.sound): lifts heterogeneous families D : HFamily and walk equations E : Equations D to a non-strict syntactic path 2-groupoid familyPath2Groupoid D E : Coherent2Groupoid with whiskering and horizontal-vertical interchange on Congruence E and RelatedWalk E (congruence_whiskerL, congruence_whiskerR, congruence_hcomp, relatedWalk_whiskerL, relatedWalk_whiskerR, relatedWalk_interchange). Embeds walks into bundled WPath via walkWPath (walkWPath_mapPair, walkWPath_single_fwd, walkWPath_append_eq, symm_trans_rev, walkWPath_reverse_eq), characterizes RespectsEquations E and PresIso quotient descent via witnessed 2-paths WPath2 (walkWPath u) (walkWPath v) (respectsEquations_iff_wpath2, congruence_walkIso_eq, relation_descent_iff_wpath2), and shows both freeClosure D and relatedClosure D E sound preserve natural sections and closed-walk NonZeroPair actions (freeClosure_natural_and_loops, relatedClosure_iso_mk_mapPair, relatedClosure_hom_loop_actions_iff, relatedClosure_walk_to_base, relatedClosure_closed_walk_actions_iff), retiring family_arrow_relations_terms on OWE-31 and heterogeneous_family_closure_terms on OWE-32 as DISCHARGED_BY DER-14401. Exhibits frustrated parallel-arrow collapse on xorObs where negIso ~ refl violates RespectsEquations and blocks WPath2 and descent (walkIso_xorIdArrowWalk, walkIso_xorNegArrowWalk, not_respectsEquations_xorCollapseEq, xorCollapseEq_no_wpath2_and_no_descent) alongside sound double-flip loop descent retaining the negIso section obstruction (respectsEquations_xorDoubleFlipEq, xorNegPath_moves_pair, xorDoubleFlip_relatedClosure_no_section). Integer-only Rust replay checks a 4-object Bool/Fin 2 diamond (28 walks -> 18 classes, 2 natural sections), sound xor_obs double-flip loop (15 walks -> 2 classes), typed CarrierWitnessMismatch and ReadoutWitnessMismatch refusals, and a 58-candidate two-object parallel-crossing equation census (30 sound + 28 refused).",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+        "lean_module": "WitnessedDifference.RelatedFamily2Groupoid",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_related_family_2groupoid_verification.json",
+        "lean_theorems": [
+          "congruence_whiskerL",
+          "congruence_whiskerR",
+          "congruence_hcomp",
+          "relatedWalk_whiskerL",
+          "relatedWalk_whiskerR",
+          "relatedWalk_interchange",
+          "walkWPath_mapPair",
+          "walkWPath_single_fwd",
+          "walkWPath_append_eq",
+          "symm_trans_rev",
+          "walkWPath_reverse_eq",
+          "respectsEquations_iff_wpath2",
+          "congruence_walkIso_eq",
+          "relation_descent_iff_wpath2",
+          "freeClosure_natural_and_loops",
+          "relatedClosure_iso_mk_mapPair",
+          "relatedClosure_hom_loop_actions_iff",
+          "relatedClosure_walk_to_base",
+          "relatedClosure_closed_walk_actions_iff",
+          "walkIso_xorIdArrowWalk",
+          "walkIso_xorNegArrowWalk",
+          "not_respectsEquations_xorCollapseEq",
+          "xorCollapseEq_no_wpath2_and_no_descent",
+          "respectsEquations_xorDoubleFlipEq",
+          "xorNegPath_moves_pair",
+          "xorDoubleFlip_relatedClosure_no_section"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs",
+          "code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14400_higher_categories_stage4.md"
+        ],
+        "rust_correspondence": "The Rust module replays a consistent 4-object Bool/Fin 2 diamond (28 bounded walks collapsing to 18 RelatedWalk classes, preserving 2 natural sections and closed-walk NonZeroPair actions), the sound xor_obs double-flip loop (15 walks -> 2 classes), explicit CarrierWitnessMismatch and ReadoutWitnessMismatch refusals on frustrated parallel arrows, and all 58 two-object Bool -> Fin 2 crossing equations of walk length <= 2 (30 sound + 28 refused).",
+        "rust_modules": [
+          "code/rust/src/spine/information/higher_categories_stage4.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14402",
+      "code": "IDENTITY-STAGE4-MONOIDAL-Z2-ASSOCIATOR-OBSTRUCTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Bool-graded monoidal presentation family over xorPres, Mac Lane pentagon and triangle 256-table classification, and readout-changing strictification obstruction",
+      "statement": "In lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean (formal distinction and structural obstruction; imports Z2Associator and WitnessedIdentityGroupoid; dependencies within Quot.sound; incorporates Sol 6.2 and Astra 6.2 census and obstruction cross-checks): equips a Bool-graded monoidal presentation family with grade tensor xor, unit grade false, fiber xorPres at each grade, and rebracketing 1-paths alpha : Bool^3 -> WPath xorPres xorPres. Establishes the exhaustive group isomorphism (Bool, xor) <-> (WPath xorPres xorPres, compPath) via isoOfBit and bitOfIso (isoOfBit_false, isoOfBit_true, bitOfIso_isoOfBit, isoOfBit_injective, isoOfBit_xor, isoOfBit_inv, bij_fwd_injective, every_wpath_xorPres_eq_isoOfBit, bitOfIso_compPath, compPath_xorPres_comm_and_self_inv, every_associator_eq_isoAssociator, tableOfAssociator_isoAssociator). Equates PentagonXor (isoAssociator a) with Z2Associator.Coherent a (pentagonXor2_iff_pentagonXor, pentagonXor_iff_diagram_order, pentagonXor_isoAssociator_iff) and TriangleXor (isoAssociator a) with forall x z, a x false z = false (triangleXor_isoAssociator_iff), showing strictAssociator and xyzAssociator := isoAssociator Z2Associator.xyz satisfy both pentagon and triangle and exhaust PentagonXor /\\ TriangleXor across all 256 3-tables (strictAssociator_pentagon_and_triangle, xyzAssociator_pentagon_and_triangle, coherent_and_normalized_vals, pentagonXor_and_triangleXor_iff_strict_or_xyz). Equates monoidal rebracketing to strictAssociator with Z2Associator.cob (bool_hexagon_solve, monoidalRebracket_table_eq_xor_cob, monoidalRebracket_to_strict_eq_cob, strictifiable_isoAssociator_iff_isCoboundary), and shows monoidalParityReadout equals Z2Associator.inv (monoidalParityReadout_eq_inv), is invariant under all rebracketings (monoidalParityReadout_rebracket_eq, monoidalParityReadout_rebracketAssociator_eq), takes false on strictAssociator and true on xyzAssociator (monoidalParityReadout_strictAssociator, monoidalParityReadout_xyzAssociator), refuting Strictifiable xyzAssociator and forcing any strictifiable replacement to flip monoidalParityReadout (xyzAssociator_not_strictifiable, strictification_must_change_readout, pentagonXor_dichotomy, ownNegAssociator_readout_false_not_pentagon_not_strictifiable). Exhaustive integer-only Rust census over all 256 3-tables a : Bool^3 -> Bool and 16 rebracketings b : Bool^2 -> Bool confirms 8 PentagonXor tables (4 coboundaries {0, 90, 170, 240} with readout false + 4 non-coboundaries {42, 112, 128, 218} with readout true), 16 TriangleXor tables, and 2 coherent normalized tables {0, 128} spanning 2 unit-normalized cohomology classes across 4,096 checked rebracketing pairs (0 failures).",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean",
+        "lean_module": "WitnessedDifference.MonoidalAssociatorObstruction",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_monoidal_associator_obstruction_verification.json",
+        "lean_theorems": [
+          "isoOfBit_false",
+          "isoOfBit_true",
+          "bitOfIso_isoOfBit",
+          "isoOfBit_injective",
+          "isoOfBit_xor",
+          "isoOfBit_inv",
+          "bij_fwd_injective",
+          "every_wpath_xorPres_eq_isoOfBit",
+          "bitOfIso_compPath",
+          "compPath_xorPres_comm_and_self_inv",
+          "every_associator_eq_isoAssociator",
+          "tableOfAssociator_isoAssociator",
+          "pentagonXor2_iff_pentagonXor",
+          "pentagonXor_iff_diagram_order",
+          "pentagonXor_isoAssociator_iff",
+          "triangleXor_isoAssociator_iff",
+          "strictAssociator_pentagon_and_triangle",
+          "xyzAssociator_pentagon_and_triangle",
+          "coherent_and_normalized_vals",
+          "pentagonXor_and_triangleXor_iff_strict_or_xyz",
+          "monoidalParityReadout_eq_inv",
+          "bool_hexagon_solve",
+          "monoidalRebracket_table_eq_xor_cob",
+          "monoidalRebracket_to_strict_eq_cob",
+          "strictifiable_isoAssociator_iff_isCoboundary",
+          "monoidalParityReadout_strictAssociator",
+          "monoidalParityReadout_xyzAssociator",
+          "monoidalParityReadout_rebracket_eq",
+          "monoidalParityReadout_rebracketAssociator_eq",
+          "xyzAssociator_not_strictifiable",
+          "strictification_must_change_readout",
+          "pentagonXor_dichotomy",
+          "ownNegAssociator_readout_false_not_pentagon_not_strictifiable"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs",
+          "code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14400_higher_categories_stage4.md"
+        ],
+        "rust_correspondence": "The Rust module enumerates all 256 3-tables Bool^3 -> Bool and all 16 rebracketings Bool^2 -> Bool across 4,096 pairs (0 failures), confirming 8 PentagonXor tables (4 coboundaries {0, 90, 170, 240} with readout false and 4 non-coboundaries {42, 112, 128, 218} with readout true), 16 TriangleXor tables, 2 coherent normalized tables {strictAssociator = 0, xyzAssociator = 128}, 2 cohomology classes under both b(0,0)=0 and unit-normalized rebracketings, and 16/16 pentagon + 4/4 triangle checks on xyz.",
+        "rust_modules": [
+          "code/rust/src/spine/information/higher_categories_stage4.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -174380,6 +174598,84 @@
       "to": "OWE-350",
       "kind": "motivates_bridge",
       "note": "Establishes untruncated WPath univalence at zero extra host terms and HostEqUnivalentAt A A <-> IsSetPres A, retiring univalent_identity_host_terms as NEEDED DER-14302 specifically for host-Eq univalence."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14400",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core structures, functions, propositional equality, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-14300",
+      "to": "DER-14400",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.WitnessedIdentityGroupoid for Pres, WPath, WPath2, and strict 2-groupoid operations."
+    },
+    {
+      "from": "DER-600",
+      "to": "DER-14400",
+      "kind": "extends_to",
+      "note": "Exhaustive Rust pentagon, triangle, whiskering, interchange, and Eckmann-Hilton census checks all 26,122 unary OmegaCodex.Presentation instances alongside 88,154 DiffObs presentations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14401",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core inductive types, quotients, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-360",
+      "to": "DER-14401",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.FamilyRelations for Walk, Congruence, RelatedWalk, RespectsEquations, freeClosure, and relatedClosure."
+    },
+    {
+      "from": "DER-14300",
+      "to": "DER-14401",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.WitnessedIdentityGroupoid to embed family walks into WPath and characterize equation soundness via WPath2."
+    },
+    {
+      "from": "DER-14400",
+      "to": "DER-14401",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.CoherentPresentation2Groupoid to instantiate familyPath2Groupoid D E as a non-strict Coherent2Groupoid."
+    },
+    {
+      "from": "DER-14401",
+      "to": "OWE-31",
+      "kind": "extends_to",
+      "note": "Establishes RespectsEquations E <-> WPath2 soundness and closed-walk loop-action preservation on relatedClosure, retiring family_arrow_relations_terms as DISCHARGED_BY DER-14401."
+    },
+    {
+      "from": "DER-14401",
+      "to": "OWE-32",
+      "kind": "extends_to",
+      "note": "Lifts heterogeneous walk closure into WPath / Coherent2Groupoid with natural-section and closed-walk loop-action preservation, retiring heterogeneous_family_closure_terms as DISCHARGED_BY DER-14401."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14402",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core Booleans, functions, propositional equality, and Quot.sound."
+    },
+    {
+      "from": "DER-206",
+      "to": "DER-14402",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.Z2Associator for Coherent, cob, IsCoboundary, inv, and xyz."
+    },
+    {
+      "from": "DER-14300",
+      "to": "DER-14402",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.WitnessedIdentityGroupoid for xorPres, WPath, WPath2, idPath, and xorNegPath."
+    },
+    {
+      "from": "DER-14400",
+      "to": "DER-14402",
+      "kind": "extends_to",
+      "note": "Contrasts strict refl2 coherence on ungraded Pres with readout-obstructed weak associators on Bool-graded monoidal xorPres."
     }
   ],
   "terms_catalog": {
@@ -174500,7 +174796,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 844,
+      "count": 847,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -174513,9 +174809,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 844 derived results (checked by 16859 constructive Lean 4.33.0 theorems across 641 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 847 derived results (checked by 16937 constructive Lean 4.33.0 theorems across 644 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2596 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3524-node derivation DAG is explicitly typed as DERIVED (844), OWED (2670), or IMAGINED (10), all 16859 theorems across 641 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3527-node derivation DAG is explicitly typed as DERIVED (847), OWED (2670), or IMAGINED (10), all 16937 theorems across 644 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
