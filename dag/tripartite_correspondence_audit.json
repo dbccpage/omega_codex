@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3458 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 630 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2815 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3459 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 631 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2815 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 630 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 330 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 631 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 331 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2599 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3458,
-    "perfected_count": 630,
+    "total_nodes": 3459,
+    "perfected_count": 631,
     "conditionally_perfected_count": 13,
     "non_perfected_count": 2815,
     "bucket_counts": {
-      "DERIVED": 794,
+      "DERIVED": 795,
       "OWED": 2654,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 783,
+      "lean_verified": 784,
       "lean_partial": 3,
       "lean_missing": 2672,
-      "checks_present": 822,
+      "checks_present": 823,
       "checks_missing": 2636,
-      "gated_nodes": 265,
-      "gated_execution_verified": 83,
+      "gated_nodes": 266,
+      "gated_execution_verified": 84,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 330,
-      "prose_documented": 3458,
+      "rust_mechanized": 331,
+      "prose_documented": 3459,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 807
+      "nodes_with_ungated_checks": 808
     },
-    "lean_formalized_total_theorems": 15524,
-    "lean_formalized_total_modules": 596,
-    "unique_rust_checks": 569,
-    "nodes_with_rust_checks_count": 822,
+    "lean_formalized_total_theorems": 15551,
+    "lean_formalized_total_modules": 597,
+    "unique_rust_checks": 571,
+    "nodes_with_rust_checks_count": 823,
     "rust_verified": true,
-    "rust_files_present": 1238,
-    "rust_mechanized_nodes_count": 330
+    "rust_files_present": 1241,
+    "rust_mechanized_nodes_count": 331
   },
   "perfected_nodes": [
     "DER-52",
@@ -682,7 +682,8 @@
     "DER-12800",
     "DER-12801",
     "DER-13000",
-    "DER-13001"
+    "DER-13001",
+    "DER-12400"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -264099,6 +264100,124 @@
           "research_map_refs": [
             "N28",
             "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12400",
+      "code": "BORN-OBSERVER-DIAGONAL-RETRACTION",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Diagonal retraction on Z[i] matrices: dephasing after inclusion is the identity, the diagonal map is a phase-invariant positive conditional expectation, and the phase sum is its count times the diagonal part",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "BornObserver.DiagonalRetraction",
+          "source_file": "lean4/BornObserver/DiagonalRetraction.lean",
+          "receipt_file": "dag/derivations/10_quantum_intake/born_observer/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 27,
+          "theorems": [
+            "cexp_apply",
+            "dephase_incl",
+            "cexp_diag",
+            "cexp_incl",
+            "cexp_idem",
+            "cexp_eq_self_iff",
+            "cexp_hermitian",
+            "cexp_add",
+            "cexp_bimodule",
+            "unit_conj_cancel",
+            "cexp_phase_invariant",
+            "quadRe_unitVec",
+            "pos_diag_nonneg",
+            "conj_mul_mul_re",
+            "quadRe_cexp",
+            "cexp_pos",
+            "phase_sum_eq_scaled_cexp",
+            "count_ne_zero",
+            "phase_sum_determines_cexp",
+            "empty_phase_sum_zero",
+            "empty_phase_list_loses_cexp",
+            "ones_id_same_population",
+            "ones_ne_id",
+            "dephase_no_left_inverse",
+            "adH_ones_population",
+            "adH_id_population",
+            "hadamard_dynamics_not_descend"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_diagonal_retraction.rs",
+            "code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs",
+              "commit": "a1999ee88fc709154cc660927fac6491e4dd1ccf",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_diagonal_retraction_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_diagonal_retraction.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/diagonal_retraction.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/10_quantum_intake/born_observer/der_12400_diagonal_retraction.md",
+            "dag/derivations/08_spine/milestones/top_ten_milestones.md"
+          ],
+          "research_map_refs": [
+            "N31"
           ],
           "all_docs_exist": true
         }
