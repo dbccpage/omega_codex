@@ -1,0 +1,81 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/MyrheimMeyer.lean",
+  "source_sha256": "4b8bd856d67ffc19ac03b145f1c00e298432efef86368523747cc4e612d129e8",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "chainWeakCount_two_mul": [
+      "propext"
+    ],
+    "four_mul_diamondStrictCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_mul_diamondTotalPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_ordering_fraction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_classifier_regimes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_of_sub_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_bounds_of_ge4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "band_iff": [],
+    "bor_iff": [],
+    "hasse_sub_rel": [],
+    "walkGen_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walkGen_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasse_generates_poset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasse_minimal_subrelation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond2_mobius_values": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

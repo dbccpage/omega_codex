@@ -5952,6 +5952,19 @@
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_sign_cancellation_verification.json"
     },
     {
+      "module": "Computation.CertificateVerifier",
+      "namespace": "OmegaCodex.Computation.CertificateVerifier.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.CheckSearchCost",
+        "Computation.PolyTimeClasses"
+      ],
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_certificate_verifier_verification.json"
+    },
+    {
       "module": "SnfRetirement.BqnfSlice",
       "namespace": "SnfRetirement.BqnfSlice.",
       "allowed_axioms": [
@@ -6537,6 +6550,132 @@
         "WitnessedDifference.InnerBookkeeping"
       ],
       "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_operational_inner_splitting_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.FloorDependencyLedger",
+      "namespace": "WitnessedDifference.FloorDependencyLedger.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.TwonessSupply", "WitnessedDifference.FirstThings"],
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_floor_dependency_ledger_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.GaussianQuadraticSelector",
+      "namespace": "WitnessedDifference.GaussianQuadraticSelector.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_gaussian_quadratic_selector_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.BornPresentationBridge",
+      "namespace": "WitnessedDifference.BornPresentationBridge.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_born_presentation_bridge_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.TallyLadderFourRun",
+      "namespace": "WitnessedDifference.TallyLadderFourRun.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.TallyLadder"],
+      "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/four_run_lean.json"
+    },
+    {
+      "module": "WitnessedDifference.CausalOrder",
+      "namespace": "WitnessedDifference.CausalOrder.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.RationalBoostGroup"],
+      "receipt": "dag/derivations/09_information/causal_order/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.NoSignallingCore",
+      "namespace": "WitnessedDifference.NoSignallingCore.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/09_information/no_signalling_core/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.MyrheimMeyer",
+      "namespace": "WitnessedDifference.MyrheimMeyer.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "receipt": "dag/derivations/09_information/myrheim_meyer/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.FiniteGravityObstructions",
+      "namespace": "WitnessedDifference.FiniteGravityObstructions.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.BoxReggeAction", "WitnessedDifference.RulerTransport"],
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/finite_gravity_obstructions_lean.json"
+    },
+    {
+      "module": "PhaseKernels.RootOrderAllModuli",
+      "namespace": "PhaseKernels.RootOrderAllModuli.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["PhaseKernels.QuadraticMassKeeping"],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/root_order_all_moduli/lean.json"
+    },
+    {
+      "module": "PhaseKernels.PlaceQuadraticCalculus",
+      "namespace": "PhaseKernels.PlaceQuadraticCalculus.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["PhaseKernels.SiteCost"],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/place_quadratic_calculus/lean.json"
+    },
+    {
+      "module": "PhaseKernels.DestinationCost",
+      "namespace": "MassKeeping.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["PhaseKernels.SiteCost"],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/destination_cost/lean.json"
+    },
+    {
+      "module": "PhaseKernels.QiMatrixCayley",
+      "namespace": "PhaseKernels.QiMatrixCayley.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization", "PhaseKernels.CayleyStep"],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/qi_matrix_cayley/lean.json"
+    },
+    {
+      "module": "PhaseKernels.ClassicalBranchResidual",
+      "namespace": "PhaseKernels.ClassicalBranchResidual.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json"
+    },
+    {
+      "module": "BlackHoles.FibreSizeInvariance",
+      "namespace": "BlackHoles.FibreSizeInvariance.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BlackHoles.ReportFibre"],
+      "receipt": "dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json"
+    },
+    {
+      "module": "Computation.PhiOneDichotomyFixtures",
+      "namespace": "OmegaCodex.Computation.PhiOneDichotomyFixtures.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization", "Computation.PeelOneForm"],
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json"
+    },
+    {
+      "module": "Reasoning.SummarySufficiency",
+      "namespace": "OmegaCodex.Reasoning.SummarySufficiency.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json"
+    },
+    {
+      "module": "Reasoning.ContextualInconsistency",
+      "namespace": "OmegaCodex.Reasoning.ContextualInconsistency.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json"
+    },
+    {
+      "module": "Reasoning.JointErrorLineage",
+      "namespace": "OmegaCodex.Reasoning.JointErrorLineage.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization", "Reasoning.ObservationIdentity"],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json"
     },
     {
       "module": "WitnessedDifference.LeftTailMinimality",

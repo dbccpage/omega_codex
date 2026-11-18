@@ -1,0 +1,154 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/RootOrderAllModuli.lean",
+  "source_sha256": "08f8205c5c16593b6d1cda40c4d3384558923a3c9e21dc6cf6f6cc81b2b4fd02",
+  "direct_imports": {
+    "lean4/PhaseKernels/QuadraticMassKeeping.lean": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762"
+  },
+  "import_closure": {
+    "lean4/PhaseKernels/QuadraticMassKeeping.lean": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 42,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "pow_eq_one_iff_dvd": [
+      "propext"
+    ],
+    "neg_neg_S": [],
+    "neg_zero_S": [],
+    "sq_eq_one_dichotomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "n2_mass_keeping_iff_order_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "n2_self_compose_diag_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "choose_zero_right": [],
+    "choose_gt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "choose_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "succ_mul_choose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_dvd_choose_p": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_not_dvd_choose_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumTo_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natMulK_zero": [],
+    "natMulK_one": [],
+    "natMulK_succ": [],
+    "natMulK_add_nat": [],
+    "natMulK_add_val": [],
+    "natMulK_neg": [
+      "propext"
+    ],
+    "natMulK_eq_mul_one": [
+      "Quot.sound"
+    ],
+    "natMulK_dvd_zero": [
+      "Quot.sound"
+    ],
+    "natMulK_not_dvd_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fdiffIter_add_order": [
+      "propext"
+    ],
+    "const_of_fdiff_zero": [],
+    "fdiffIter_const_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fdiffIter_binom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fdiffIter_p_periodic_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "char_p_choose_pred_sign": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fdiffIter_pred_eq_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fdiffIter_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumTo_single_index": [
+      "propext"
+    ],
+    "reciprocal_shift_rigidity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stripPrime_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ringHom_sumTo": [
+      "propext"
+    ],
+    "ringHom_pow": [
+      "propext"
+    ],
+    "prime_to_p_eliminated": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_sum_nonneg_of": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_sum_eq_zero_of": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coset_quotient_single_spike": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_prime_cyclic_product_pins_subgroup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_prime_quadratic_realizes_every_multiple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "n4_even_modulus_rival": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

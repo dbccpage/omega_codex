@@ -12,19 +12,28 @@
 //! `-bound..=bound`, which is a finite check and not the property on all integer states.
 //! A mechanised mirror on finite instances, not a proof.
 
+const OUT_OF_RANGE: &str =
+    "power_chart_selector: exact value out of the i64/i128 range (no verdict)";
+
+fn ck<T>(x: Option<T>) -> T {
+    x.expect(OUT_OF_RANGE)
+}
+
 /// Lean `absPow`: `|x|^p`.
 pub fn abs_pow(x: i64, p: u32) -> i128 {
-    (x.unsigned_abs() as i128).pow(p)
+    ck((x.unsigned_abs() as i128).checked_pow(p))
 }
 
 /// Lean `G`: the weighted power gauge on two sectors.
 pub fn chart(w0: i64, w1: i64, p: u32, a: i64, b: i64) -> i128 {
-    (w0 as i128) * abs_pow(a, p) + (w1 as i128) * abs_pow(b, p)
+    let left = (w0 as i128).checked_mul(abs_pow(a, p));
+    let right = (w1 as i128).checked_mul(abs_pow(b, p));
+    ck(left.and_then(|l| l.checked_add(right?)))
 }
 
 /// The two-sector exchange `(a, b) -> (a + b, a - b)`.
 pub fn mix(a: i64, b: i64) -> (i64, i64) {
-    (a + b, a - b)
+    (ck(a.checked_add(b)), ck(a.checked_sub(b)))
 }
 
 /// The swap `(a, b) -> (b, a)`.
@@ -34,44 +43,58 @@ pub fn swap(a: i64, b: i64) -> (i64, i64) {
 
 /// Lean `KeepsWeightAt` for the map `m`, on the box `-bound..=bound` squared.
 pub fn keeps_weight_at(m: fn(i64, i64) -> (i64, i64), w0: i64, w1: i64, p: u32, c: i64, bound: i64) -> bool {
-    (-bound..=bound).all(|a| {
-        (-bound..=bound).all(|b| {
+    if bound < 0 {
+        return true;
+    }
+    let neg = -bound;
+    (neg..=bound).all(|a| {
+        (neg..=bound).all(|b| {
             let (x, y) = m(a, b);
-            chart(w0, w1, p, x, y) == (c as i128) * chart(w0, w1, p, a, b)
+            chart(w0, w1, p, x, y) == ck((c as i128).checked_mul(chart(w0, w1, p, a, b)))
         })
     })
 }
 
 /// The scales in `-cmax..=cmax` at which the chart keeps weight under `m` on the box.
 pub fn keeping_scales(m: fn(i64, i64) -> (i64, i64), w0: i64, w1: i64, p: u32, cmax: i64, bound: i64) -> Vec<i64> {
-    (-cmax..=cmax).filter(|&c| keeps_weight_at(m, w0, w1, p, c, bound)).collect()
+    if cmax < 0 {
+        return Vec::new();
+    }
+    let neg = -cmax;
+    (neg..=cmax).filter(|&c| keeps_weight_at(m, w0, w1, p, c, bound)).collect()
 }
 
 /// Lean `mix_not_onto`, on the box: no state maps to `(1, 0)`.
 pub fn unit_has_preimage(bound: i64) -> bool {
-    (-bound..=bound).any(|a| (-bound..=bound).any(|b| mix(a, b) == (1, 0)))
+    if bound < 0 {
+        return false;
+    }
+    let neg = -bound;
+    (neg..=bound).any(|a| (neg..=bound).any(|b| mix(a, b) == (1, 0)))
 }
 
 /// A Gaussian integer `(re, im)`.
 pub type Gi = (i64, i64);
 
 fn gi_add(x: Gi, y: Gi) -> Gi {
-    (x.0 + y.0, x.1 + y.1)
+    (ck(x.0.checked_add(y.0)), ck(x.1.checked_add(y.1)))
 }
 
 /// Multiplication by `i^k`.
 fn gi_rot(x: Gi, k: usize) -> Gi {
     match k % 4 {
         0 => x,
-        1 => (-x.1, x.0),
-        2 => (-x.0, -x.1),
-        _ => (x.1, -x.0),
+        1 => (ck(x.1.checked_neg()), x.0),
+        2 => (ck(x.0.checked_neg()), ck(x.1.checked_neg())),
+        _ => (x.1, ck(x.0.checked_neg())),
     }
 }
 
 /// Squared modulus.
 pub fn gi_norm(x: Gi) -> i128 {
-    (x.0 as i128) * (x.0 as i128) + (x.1 as i128) * (x.1 as i128)
+    let r2 = (x.0.unsigned_abs() as u128) * (x.0.unsigned_abs() as u128);
+    let i2 = (x.1.unsigned_abs() as u128) * (x.1.unsigned_abs() as u128);
+    ck(r2.checked_add(i2).and_then(|v| i128::try_from(v).ok()))
 }
 
 /// The four-point character transform with phase `i`: `F k = sum_j i^(j k) x_j`
@@ -88,7 +111,11 @@ pub fn c4_transform(x: [Gi; 4]) -> [Gi; 4] {
 
 /// Every four-point Gaussian state with real and imaginary parts in `-bound..=bound`.
 pub fn c4_box(bound: i64) -> Vec<[Gi; 4]> {
-    let r: Vec<i64> = (-bound..=bound).collect();
+    if bound < 0 {
+        return Vec::new();
+    }
+    let neg = -bound;
+    let r: Vec<i64> = (neg..=bound).collect();
     let mut gis = Vec::new();
     for &a in &r {
         for &b in &r {
@@ -110,7 +137,7 @@ pub fn c4_box(bound: i64) -> Vec<[Gi; 4]> {
 
 /// Sum of squared moduli.
 pub fn c4_norm(x: [Gi; 4]) -> i128 {
-    x.iter().map(|g| gi_norm(*g)).sum()
+    ck(x.iter().try_fold(0i128, |acc, g| acc.checked_add(gi_norm(*g))))
 }
 
 /// L1 of the real parts.

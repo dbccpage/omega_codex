@@ -1,37 +1,41 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_contextual_fraction_certificates_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs",
   "nodes": [
     "DER-201"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_contextual_fraction_certificates_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g08/Cargo.toml",
+    "--test",
+    "test_contextual_fraction_certificates_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-12T00:02:09+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T04:22:16+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_contextual_fraction_certificates_verification.json": "689b93c36ecac16a263575f84344b5622ded085961f038bd5f7ec1faaa431b0c",
+    "code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs": "56d53d1c9eccec7111ba5299eebd5446ddd3e1f6a58e02364a32c4f7b44a5a2c",
+    "dag/derivations/integration/lean_receipts/wdp_contextual_fraction_certificates_verification.json": "b3b8c5d8f63ffa2b7b885099a962bb32c0731b78a66db0aa945aaa00ffc799fc",
     "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "5732e958b856c492c4c1f001ba6e51b05a2732a24f078a108f3400650261d753",
     "lean4/WitnessedDifference/ContextualFractionCertificates.lean": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b",
-    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a",
-    "tests/test_contextual_fraction_certificates_mutations.py": "b1a173ac6eea011d6046a04a698d04fcc499d4e98ffd6dcbc97550a4e8210cc9"
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

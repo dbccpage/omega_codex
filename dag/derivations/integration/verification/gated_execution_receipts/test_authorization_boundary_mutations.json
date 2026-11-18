@@ -1,37 +1,41 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_authorization_boundary_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs",
   "nodes": [
     "DER-189"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_authorization_boundary_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g10/Cargo.toml",
+    "--test",
+    "test_authorization_boundary_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:36:28+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T05:07:26+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/computation_authorization_boundary_verification.json": "67e09fbe7654550040e01cbc267ac56888efe4ebbe4545ceb62aaea45582ec84",
+    "code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs": "811b6d3b3aaa549ad832072ce1340337a57d4e408d1c87e0c8d3368fecc507e9",
+    "dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json": "3b8d97390636f777f1a59256ec1b53dfb2fae0b2a430d7c583cbc3f706c491ce",
     "lean4/Computation/AuthorizationBoundary.lean": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
     "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
-    "tests/test_authorization_boundary_mutations.py": "8aff4abec966d2551a74c4efa90922cee7c34147b924b1fb86d69dd9bdbbada6"
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }
