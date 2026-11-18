@@ -23,13 +23,14 @@
 
 use omega_codex_kernels::spine::information::left_tail_stage1::{
     all_z2_sets, apart_census_all, apart_census_at, audit_left_tail_yardstick, bill_cost,
-    ck_add, ck_add_i64, ck_div, ck_i64_from_usize, ck_mul, ck_neg_i64, ck_pow, ck_rem,
-    ck_shl_u32, ck_shr_u32, ck_sub, ck_u32, ck_usize_from_u32, classify_unary_rewrite,
-    count_equivariant_selectors, count_same_fibres, cycle_descent_census, cycle_global_sections,
-    equivariant_choice_census, eval_former_card, former_ast_census, is_cotransitive,
-    is_ends_swap, is_one_closed_ast, is_tight, is_w0_prop, partner_census_all, partner_census_at,
-    rewrite_census, w0_type_bool_readout, FormerAst, LeftTailBill, Refused, RewriteClass,
-    RewriteMode, UnaryRule, Z2Set,
+    bill_field_size, bill_lean_constructor, bill_verdict, ck_add, ck_add_i64, ck_div,
+    ck_i64_from_usize, ck_mul, ck_neg_i64, ck_pow, ck_rem, ck_shl_u32, ck_shr_u32, ck_sub, ck_u32,
+    ck_usize_from_u32, classify_unary_rewrite, count_equivariant_selectors, count_same_fibres,
+    cycle_descent_census, cycle_global_sections, equivariant_choice_census, eval_former_card,
+    former_ast_census, former_ast_depth, is_cotransitive, is_ends_swap, is_one_closed_ast,
+    is_tight, is_w0_prop, partner_census_all, partner_census_at, rewrite_census,
+    w0_type_bool_readout, FormerAst, LeftTailBill, LeftTailVerdict, Refused, RewriteClass,
+    RewriteMode, UnaryRule, Z2Set, ALL_LEFT_TAIL_BILLS,
 };
 
 #[test]
@@ -271,13 +272,20 @@ fn candidate5_yardstick_minimality_and_owe201_owe200_checks() {
             LeftTailBill::BOneMarkStep,
         ]
     );
-    assert_eq!(yardstick.minimal_u0_interpreting_bills, vec![LeftTailBill::BU0]);
+    assert_eq!(
+        yardstick.minimal_u0_interpreting_bills,
+        vec![LeftTailBill::BU0, LeftTailBill::BU0FieldEliminated]
+    );
     assert_eq!(bill_cost(LeftTailBill::BU0), (1, 0));
+    assert_eq!(bill_cost(LeftTailBill::BU0FieldEliminated), (1, 0));
     assert!(bill_cost(LeftTailBill::BOriented).1 > bill_cost(LeftTailBill::BU0).1);
 
-    // 2. OWE-201: OneClosed former AST evaluator stays in {0, 1}; >= 2 requires two-ness entry.
+    // 2. OWE-201: OneClosed former AST evaluator stays in {0, 1}; >= 2 requires two-ness entry,
+    //    with genuine depth-3 trees exercised.
     let formers = former_ast_census().expect("former AST census");
     assert!(formers.total_asts_evaluated >= 1_000);
+    assert_eq!(formers.max_depth_evaluated, 3);
+    assert!(formers.depth_three_asts >= 400);
     assert!(formers.one_closed_asts >= 100);
     assert_eq!(formers.one_closed_exceeding_one, 0);
     assert!(formers.twoness_asts_reaching_two_or_more > 0);
@@ -420,12 +428,17 @@ fn explicit_refusal_paths_overflow_domain_and_arity() {
         })
     );
 
-    // Build a binary Prod tower of BoolCarrier of height 64 (`2^(2^6)` -> overflows usize)
+    // Build a binary Prod tower of BoolCarrier of height 7 (`2^(2^7)` -> overflows usize)
     let mut big = FormerAst::BoolCarrier;
     for _ in 0..7 {
         big = FormerAst::Prod(Box::new(big.clone()), Box::new(big));
     }
+    assert_eq!(former_ast_depth(&big), Ok(7));
     assert_eq!(eval_former_card(&big), Err(Refused::Overflow { op: "eval_former_card Prod" }));
+    assert_eq!(
+        ck_shl_u32(0x8000_0000, 1, "review probe"),
+        Err(Refused::Overflow { op: "review probe" })
+    );
 
     // Non-square / ragged apart tables and malformed Z2Set / relation shapes are refused
     let ragged = vec![vec![false, false], vec![false]];
@@ -464,4 +477,86 @@ fn explicit_refusal_paths_overflow_domain_and_arity() {
             reason: "relation column count mismatch in count_equivariant_selectors"
         })
     );
+}
+
+#[test]
+fn candidate5_lean_and_rust_bill_tables_match_row_for_row() {
+    let root = std::env::var("OMEGA_CODEX_ROOT").unwrap_or_else(|_| {
+        std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("../../../..")
+            .to_string_lossy()
+            .into_owned()
+    });
+    let lean_path = std::path::Path::new(&root).join("lean4/WitnessedDifference/LeftTailMinimality.lean");
+    let lean_src = std::fs::read_to_string(&lean_path)
+        .unwrap_or_else(|e| panic!("failed to read {}: {e}", lean_path.display()));
+
+    fn parse_match_block<'a>(src: &'a str, header: &str) -> Vec<(&'a str, &'a str)> {
+        let start = src
+            .find(header)
+            .unwrap_or_else(|| panic!("missing Lean block `{header}`"));
+        let rest = &src[start + header.len()..];
+        let mut out = Vec::new();
+        for line in rest.lines() {
+            let trimmed = line.trim();
+            if trimmed.is_empty() && !out.is_empty() {
+                break;
+            }
+            if let Some(arm) = trimmed.strip_prefix("| .") {
+                let (ctor, rhs) = arm
+                    .split_once("=>")
+                    .unwrap_or_else(|| panic!("malformed match arm `{trimmed}`"));
+                out.push((ctor.trim(), rhs.trim()));
+            } else if !out.is_empty() {
+                break;
+            }
+        }
+        out
+    }
+
+    // 1. Parse `inductive LeftTailCandidate where` constructors
+    let ind_start = lean_src
+        .find("inductive LeftTailCandidate where")
+        .expect("LeftTailCandidate declaration");
+    let mut lean_ctors: Vec<&str> = Vec::new();
+    for line in lean_src[ind_start..].lines().skip(1) {
+        let t = line.trim();
+        if let Some(c) = t.strip_prefix("| ") {
+            lean_ctors.push(c.trim());
+        } else {
+            break;
+        }
+    }
+    assert_eq!(lean_ctors.len(), ALL_LEFT_TAIL_BILLS.len());
+
+    let field_sizes = parse_match_block(&lean_src, "def LeftTailCandidate.fieldSize : LeftTailCandidate → Nat");
+    let twoness_ranks = parse_match_block(&lean_src, "def LeftTailCandidate.twonessRank : LeftTailCandidate → Nat");
+    let extra_prices = parse_match_block(&lean_src, "def LeftTailCandidate.extraPrice : LeftTailCandidate → Nat");
+    let verdicts = parse_match_block(&lean_src, "def LeftTailCandidate.verdict : LeftTailCandidate → LeftTailVerdict");
+
+    assert_eq!(field_sizes.len(), 14);
+    assert_eq!(twoness_ranks.len(), 14);
+    assert_eq!(extra_prices.len(), 14);
+    assert_eq!(verdicts.len(), 14);
+
+    for (idx, &bill) in ALL_LEFT_TAIL_BILLS.iter().enumerate() {
+        let ctor = bill_lean_constructor(bill);
+        assert_eq!(lean_ctors[idx], ctor, "constructor order mismatch at row {idx}");
+        assert_eq!(field_sizes[idx].0, ctor);
+        assert_eq!(field_sizes[idx].1.parse::<usize>().unwrap(), bill_field_size(bill));
+
+        let (k, m) = bill_cost(bill);
+        assert_eq!(twoness_ranks[idx].0, ctor);
+        assert_eq!(twoness_ranks[idx].1.parse::<usize>().unwrap(), k, "twonessRank mismatch on {ctor}");
+        assert_eq!(extra_prices[idx].0, ctor);
+        assert_eq!(extra_prices[idx].1.parse::<usize>().unwrap(), m, "extraPrice mismatch on {ctor}");
+
+        let expected_lean_verdict = match bill_verdict(bill) {
+            LeftTailVerdict::RefutedCountermodel => ".refutedCountermodel",
+            LeftTailVerdict::RequiresChoicePrice => ".requiresChoicePrice",
+            LeftTailVerdict::ConstructivelyInterprets => ".constructivelyInterprets",
+        };
+        assert_eq!(verdicts[idx].0, ctor);
+        assert_eq!(verdicts[idx].1, expected_lean_verdict, "verdict mismatch on {ctor}");
+    }
 }

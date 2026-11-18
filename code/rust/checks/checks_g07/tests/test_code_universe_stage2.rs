@@ -24,10 +24,10 @@ use omega_codex_kernels::spine::information::code_universe_stage2::{
     eval_ucode_witnesses, glue_term, is_aggregate_step, is_valid_bijection,
     is_valid_monotone_host, is_valid_sim, no_floor, no_floor_strict, quotient_representatives,
     record_totals_census, replay_owe34_translation_checks, rst_is_wf, rst_mass, rst_potential,
-    step_rec, succ_w, totals_mass, totals_of_rst, totals_potential, trace_visited_cores,
-    translate_history, ucode_arrow, ucode_prod, wtree_from_usize, wtree_to_usize, zero_w,
-    AggregateTotals, Atom16, CodeBijection, FiniteMonotoneHost, FiniteSim, FiniteStepSystem, RSt16,
-    Refused, Rel16, Step16Kind, UCode, WTree,
+    run_finite_sys, step_rec, succ_w, totals_mass, totals_of_rst, totals_potential,
+    trace_visited_cores, translate_history, ucode_arrow, ucode_prod, wtree_from_usize,
+    wtree_to_usize, zero_w, AggregateTotals, Atom16, CodeBijection, FiniteMonotoneHost, FiniteSim,
+    FiniteStepSystem, RSt16, Refused, Rel16, Step16Kind, UCode, WTree,
 };
 
 #[test]
@@ -212,6 +212,37 @@ fn der14202_owe34_commuting_translation_non_uniqueness_and_occ_uniqueness() {
         ),
         Ok(false)
     );
+
+    // Sufficient-not-necessary witness for `RunInjectiveOnImage`:
+    // 1-event source `s0 -> s1 -> s1`, target `0 -> 1 -> 2 -> 2`, fixed `enc = [0, 1]`.
+    // Target is NOT run-injective from `enc(s1) = 1` (`run([0], 1) == 2 == run([0, 0], 1)`),
+    // yet among all candidate event lists of length 0..=4 the commuting translation
+    // `tr(s0, 0) = [0], tr(s1, 0) = []` is uniquely forced.
+    let src_1ev = FiniteStepSystem {
+        num_states: 2,
+        num_events: 1,
+        step_table: vec![vec![1], vec![1]],
+    };
+    let tgt_3st = FiniteStepSystem {
+        num_states: 3,
+        num_events: 1,
+        step_table: vec![vec![1], vec![2], vec![2]],
+    };
+    assert_eq!(run_finite_sys(&tgt_3st, &[0], 1), Ok(2));
+    assert_eq!(run_finite_sys(&tgt_3st, &[0, 0], 1), Ok(2));
+    let mut valid_sims = Vec::new();
+    for len0 in 0..=4usize {
+        for len1 in 0..=4usize {
+            let cand = FiniteSim {
+                enc: vec![0, 1],
+                tr: vec![vec![vec![0; len0]], vec![vec![0; len1]]],
+            };
+            if is_valid_sim(&src_1ev, &tgt_3st, &cand).expect("is_valid_sim 1ev") {
+                valid_sims.push((len0, len1));
+            }
+        }
+    }
+    assert_eq!(valid_sims, vec![(1, 0)]);
 }
 
 #[test]
@@ -449,5 +480,9 @@ fn explicit_refusal_paths_overflow_domain_and_invalid_models() {
     assert_eq!(
         translate_history(&sys2, &ragged_sim, 0, &[]),
         Err(Refused::InvalidModel { reason: "FiniteSim tr event length mismatch" })
+    );
+    assert_eq!(
+        ck_shl_u32(0x8000_0000, 1, "review probe"),
+        Err(Refused::Overflow { op: "review probe" })
     );
 }

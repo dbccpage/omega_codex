@@ -28,7 +28,8 @@ use omega_codex_kernels::spine::information::witnessed_identity_stage3::{
     stage3_proper_zero_rigid_obs, stage3_rigid_asym_obs, stage3_xor_obs, symm2, trans2,
     transport_carrier_readout, transport_pair_readout, transport_res_readout,
     verify_is_orbit_report, whisker_left, whisker_right, wpath2_between, FiniteBij, FiniteWPath,
-    Refused, Stage3DiffObs, UnaryPresentation, ZeroMaskFilter, REVIEWED_DIFF_OBS_BOUNDS,
+    FiniteWPath2, Refused, Stage3DiffObs, UnaryPresentation, ZeroMaskFilter,
+    REVIEWED_DIFF_OBS_BOUNDS,
 };
 
 fn hist(entries: &[(usize, usize)]) -> BTreeMap<usize, usize> {
@@ -415,4 +416,38 @@ fn explicit_refusal_paths_overflow_domain_and_malformed_models() {
     assert!(transport_pair_readout(&id_xor, &BTreeMap::new()).is_err());
     assert!(is_aut_invariant_readout(&xor, &[1]).is_err());
     assert!(is_fibre_constant(&[0, 0], &[1]).is_err());
+
+    // Corrupted `bwd` maps, non-transporting bijections, mismatched 2-path homotopies,
+    // and nonzero high-bit `ck_shl_u32` truncation are refused by checked constructors:
+    assert_eq!(
+        ck_shl_u32(0x8000_0000, 1, "review probe"),
+        Err(Refused::Overflow { op: "review probe" })
+    );
+    assert!(FiniteBij::from_parts_checked(2, vec![0, 1], vec![0, 0]).is_err());
+    assert!(FiniteBij::from_parts_checked(2, vec![1, 0], vec![0, 0]).is_err());
+    assert!(FiniteBij::from_parts_checked(2, vec![0, 0], vec![0, 0]).is_err());
+
+    let ok_bij2 = FiniteBij::from_parts_checked(2, vec![0, 1], vec![0, 1]).expect("ok bij2");
+    assert_eq!((ok_bij2.size(), ok_bij2.fwd(), ok_bij2.bwd()), (2, &[0, 1][..], &[0, 1][..]));
+    assert!(FiniteWPath::from_parts_checked(
+        xor.clone(),
+        flat.clone(),
+        ok_bij2.clone(),
+        ok_bij2,
+    )
+    .is_err());
+    assert!(FiniteWPath2::from_parts_checked(
+        id_xor.clone(),
+        neg_xor.clone(),
+        vec![0, 1],
+        vec![0, 1],
+    )
+    .is_err());
+    assert!(FiniteWPath2::from_parts_checked(
+        id_xor.clone(),
+        id_xor.clone(),
+        vec![1, 0],
+        vec![0, 1],
+    )
+    .is_err());
 }

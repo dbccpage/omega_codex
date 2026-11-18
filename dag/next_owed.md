@@ -9,13 +9,13 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
+Open obligations: 2596. Ready now: 2240. Second wave: 80. Still blocked: 276.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
 | R1 | 1 | 0 |
-| R2 | 5 | 0 |
-| R3 | 11 | 0 |
+| R2 | 4 | 0 |
+| R3 | 12 | 0 |
 | R4 | 9 | 0 |
 | R5 | 3 | 2 |
 | R6 | 10 | 0 |
@@ -27,7 +27,7 @@ Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 73 | 0 |
-| B-INTAKE | 2083 | 77 |
+| B-INTAKE | 2083 | 76 |
 
 ## R1
 
@@ -39,7 +39,6 @@ Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-45 | 1 | 3 | Converse of the above-point identification for Horn clause sets without decidable equality |
 | OWE-200 | 0 | 4 | Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and uniqu… |
 | OWE-44 | 0 | 3 | The four implications into the located reading Bl of the nine readings, in core logic |
 | OWE-20 | 0 | 1 | Two-occupant exchange matrix is diagonally sign-rephasable iff every component is a path or isolated vertex |
@@ -58,6 +57,7 @@ Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
 | OWE-26 | 0 | 3 | Sufficiency of the carrying criterion for reachability between feedback record states |
 | OWE-34 | 0 | 2 | Selection Rule or Canonicity for the Target Event Lists of a Commuting Translation Between Step Systems |
 | OWE-41 | 0 | 2 | Attainment of the unobstructed change-count bound for every loop-free well-formed target |
+| OWE-251 | 0 | 2 | Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations |
 | OWE-40 | 0 | 1 | Exhaustion and distinguishing kept by supply, requirement, form and rule events on rung regimes |
 | OWE-42 | 0 | 1 | Additivity of change cost per relation on states with two given names, and reachability by the r part |
 

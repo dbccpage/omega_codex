@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 3527 | 100.0% |
-| Unconditionally Perfected Nodes | 731 | 20.7% |
+| Unconditionally Perfected Nodes | 728 | 20.6% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 18 | 0.5% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2778 | 78.8% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2781 | 78.8% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 204 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 202 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 201 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 205 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -5841,7 +5841,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 954.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 957.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -7049,10 +7049,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `DER-14100` — LEFT-TAIL-STAGE1-U0-MINIMALITY: Floor minimality of U0 inside the pre-frozen R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites
+#### `DER-14100` — LEFT-TAIL-STAGE1-U0-MINIMALITY: Floor minimality of U0 inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 34 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs', 'code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs']`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs', 'code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -7061,7 +7061,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-14101` — LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY: Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry
 
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 22 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs', 'code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -12209,8 +12209,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission decidable_carrier_equ...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-112 and no ou...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['decidable_carrier_equality_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission decidable_carrier_equality_terms stays a named hypothesis until the discharge condition is met.
@@ -12218,9 +12216,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: Decidable equality on the carrier, supplied as an explicit instance argument. Discharge: A core-only Lean theorem of the converse without a DecidableEq instance, or a carried reduction of it to a named principle with carried status.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['decidable_carrier_equality_terms'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -13475,6 +13473,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open obligation, no Lean statement. DER-500 shows Corr and Plus total and single-valued as relations and defines no function on an abstract carrier. The reason ...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. On the concrete carriers of DER-500 (Nat, Fin, List Unit) the functions e...
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open obligation, no Lean statement. DER-500 shows Corr and Plus total and single-valued as relations and defines no function on an abstract carrier. The reason given, that core Lean without Classical.choice has no unique choice from Prop to Type, is prose: no Lean statement records that the Prop-valued minimality clause cannot yield the function.
@@ -13482,9 +13482,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: S0_lean_core_host. Two routes are named and neither is taken: a Type-valued eliminator as a further clause with its price, or a recorded proof that the Prop-valued clause cannot do it. Classical.choice or an added axiom of unique choice does not discharge it under the repository's axiom rule.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) A Type-valued recursion clause as a structure field, with Nat and List Unit as instances.
@@ -45990,7 +45990,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `DER-14202` — UNIVERSES-STAGE2-R3-TRANSLATION-AND-RECORD-TOTALS: Commuting-translation event-list non-uniqueness vs run-injective uniqueness and all-states leftover-record to aggregate-totals step/potential homomorphism
+#### `DER-14202` — UNIVERSES-STAGE2-R3-TRANSLATION-AND-RECORD-TOTALS: Commuting-translation event-list non-uniqueness vs run-injective sufficient uniqueness and all-states leftover-record to aggregate-totals step/potential homomorphism
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs', 'code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs']`
@@ -58940,9 +58940,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ### Layer: 2_SYMMETRY_QUOTIENT_AND_LOGIC (1 Nodes)
 
-#### `DER-14102` — LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES: Choice, decidable equality, and excluded-middle prices on U0 families and global Z/2-equivariant selector separations
+#### `DER-14102` — LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES: Choice, global decidable-equality, and generic RelUndone schema prices on U0 families and global Z/2-equivariant selector separations
 
-- **Layer**: `2_SYMMETRY_QUOTIENT_AND_LOGIC` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `2_SYMMETRY_QUOTIENT_AND_LOGIC` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 32 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs', 'code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -62469,9 +62469,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-13011` | `REASONING-CONTEXTUAL-INCONSISTENCY-AND-OBSTRUCTION-REFUSAL` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-13012` | `REASONING-JOINT-ERROR-COVARIANCE-AND-CUSTODY-LINEAGE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-13013` | `REASONING-OMEGA-SOLVERS-NONLYING-TERMS-GATE-BENCHMARK` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-14100` | `LEFT-TAIL-STAGE1-U0-MINIMALITY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 34 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-14101` | `LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-14102` | `LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES` | `2_SYMMETRY_QUOTIENT_AND_LOGIC` | `PERFECTED` | 32 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14100` | `LEFT-TAIL-STAGE1-U0-MINIMALITY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14101` | `LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14102` | `LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES` | `2_SYMMETRY_QUOTIENT_AND_LOGIC` | `NON_PERFECTED` | 32 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14200` | `UNIVERSES-STAGE2-TARSKI-CODE-UNIVERSE-TWONESS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14201` | `UNIVERSES-STAGE2-W-CODE-SUCCESSION-AND-STEP-RECURSION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 46 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14202` | `UNIVERSES-STAGE2-R3-TRANSLATION-AND-RECORD-TOTALS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 28 | NO | 0 | 0 | 0 | 0 | **0** |

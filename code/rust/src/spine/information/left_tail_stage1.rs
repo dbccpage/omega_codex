@@ -80,8 +80,12 @@ pub fn ck_i64_from_usize(val: usize, op: &'static str) -> Result<i64, Refused> {
     i64::try_from(val).map_err(|_| Refused::Overflow { op })
 }
 
-/// Checked `u32` left shift with explicit refusal tag.
+/// Checked `u32` left shift with explicit refusal tag (rejecting both shift-width
+/// overflow and nonzero high-bit truncation).
 pub fn ck_shl_u32(val: u32, shift: u32, op: &'static str) -> Result<u32, Refused> {
+    if shift >= u32::BITS || (val != 0 && shift > val.leading_zeros()) {
+        return Err(Refused::Overflow { op });
+    }
     val.checked_shl(shift).ok_or(Refused::Overflow { op })
 }
 
@@ -1137,7 +1141,7 @@ pub fn rewrite_census() -> Result<RewriteCensusSummary, Refused> {
 // Candidate 5 (`C_left_tail`): finite bill table & yardstick minimality of `U0`
 // ============================================================================
 
-/// Bills in the pre-frozen master comparison class `C_left_tail`.
+/// Bills in the 14-entry comparison class `C_left_tail` (matching `LeftTailCandidate` in Lean).
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum LeftTailBill {
     BTrivial,
@@ -1152,7 +1156,16 @@ pub enum LeftTailBill {
     BOneMarkStep,
     BTwoWordOrbit,
     BU0,
+    BU0FieldEliminated,
     BOriented,
+}
+
+/// Constructive classification verdict matching `LeftTailVerdict` in `LeftTailMinimality.lean`.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum LeftTailVerdict {
+    RefutedCountermodel,
+    RequiresChoicePrice,
+    ConstructivelyInterprets,
 }
 
 /// Canonical finite fixtures separating the bills in `C_left_tail`.
@@ -1168,7 +1181,7 @@ pub enum LeftTailFixture {
     PointedD2,
 }
 
-pub const ALL_LEFT_TAIL_BILLS: [LeftTailBill; 13] = [
+pub const ALL_LEFT_TAIL_BILLS: [LeftTailBill; 14] = [
     LeftTailBill::BTrivial,
     LeftTailBill::BApartProp,
     LeftTailBill::BApartType,
@@ -1181,6 +1194,7 @@ pub const ALL_LEFT_TAIL_BILLS: [LeftTailBill; 13] = [
     LeftTailBill::BOneMarkStep,
     LeftTailBill::BTwoWordOrbit,
     LeftTailBill::BU0,
+    LeftTailBill::BU0FieldEliminated,
     LeftTailBill::BOriented,
 ];
 
@@ -1194,6 +1208,46 @@ pub const ALL_LEFT_TAIL_FIXTURES: [LeftTailFixture; 8] = [
     LeftTailFixture::OneMarkGrowing,
     LeftTailFixture::PointedD2,
 ];
+
+/// Exact constructor name in `LeftTailMinimality.LeftTailCandidate`.
+pub fn bill_lean_constructor(bill: LeftTailBill) -> &'static str {
+    match bill {
+        LeftTailBill::BTrivial => "trivial",
+        LeftTailBill::BApartProp => "cand1ApartProp",
+        LeftTailBill::BApartType => "cand1ApartType",
+        LeftTailBill::BApartTight => "cand1ApartTight",
+        LeftTailBill::BPartnerRel => "cand2PartnerRel",
+        LeftTailBill::BPartnerUnique => "cand2PartnerUnique",
+        LeftTailBill::BPartnerFunc => "cand2PartnerFunc",
+        LeftTailBill::BLocalBundle => "cand3LocalBundle",
+        LeftTailBill::BLocalTrivialHolonomy => "cand3LocalTrivialHolonomy",
+        LeftTailBill::BOneMarkStep => "cand4OneMarkRewrite",
+        LeftTailBill::BTwoWordOrbit => "cand4TwoWordOrbit",
+        LeftTailBill::BU0 => "u0Floor",
+        LeftTailBill::BU0FieldEliminated => "u0FieldEliminated",
+        LeftTailBill::BOriented => "orientedInitial",
+    }
+}
+
+/// Raw syntactic field count matching `LeftTailCandidate.fieldSize` in `LeftTailMinimality.lean`.
+pub fn bill_field_size(bill: LeftTailBill) -> usize {
+    match bill {
+        LeftTailBill::BTrivial => 1,
+        LeftTailBill::BApartProp => 7,
+        LeftTailBill::BApartType => 8,
+        LeftTailBill::BApartTight => 8,
+        LeftTailBill::BPartnerRel => 5,
+        LeftTailBill::BPartnerUnique => 6,
+        LeftTailBill::BPartnerFunc => 7,
+        LeftTailBill::BLocalBundle => 11,
+        LeftTailBill::BLocalTrivialHolonomy => 12,
+        LeftTailBill::BOneMarkStep => 2,
+        LeftTailBill::BTwoWordOrbit => 4,
+        LeftTailBill::BU0 => 4,
+        LeftTailBill::BU0FieldEliminated => 3,
+        LeftTailBill::BOriented => 5,
+    }
+}
 
 /// Pre-frozen two-component cost `(twoness_rank, extra_price_count)` on `C_left_tail`.
 /// `twoness_rank` is `0` when satisfiable on `Unit`, `1` when every model embeds `Bool`.
@@ -1212,27 +1266,34 @@ pub fn bill_cost(bill: LeftTailBill) -> (usize, usize) {
         LeftTailBill::BOneMarkStep => (1, 2),
         LeftTailBill::BTwoWordOrbit => (1, 2),
         LeftTailBill::BU0 => (1, 0),
+        LeftTailBill::BU0FieldEliminated => (1, 0),
         LeftTailBill::BOriented => (1, 2),
     }
 }
 
-/// Whether `bill` interprets `BU0` in Lean core without extra unbilled choice or quotienting.
-pub fn bill_interprets_u0_in_core(bill: LeftTailBill) -> bool {
+/// Constructive classification verdict matching `LeftTailCandidate.verdict` in Lean.
+pub fn bill_verdict(bill: LeftTailBill) -> LeftTailVerdict {
     match bill {
         LeftTailBill::BTrivial
         | LeftTailBill::BApartProp
         | LeftTailBill::BApartType
         | LeftTailBill::BPartnerRel
-        | LeftTailBill::BPartnerUnique
         | LeftTailBill::BLocalBundle
-        | LeftTailBill::BOneMarkStep => false,
+        | LeftTailBill::BOneMarkStep => LeftTailVerdict::RefutedCountermodel,
+        LeftTailBill::BPartnerUnique => LeftTailVerdict::RequiresChoicePrice,
         LeftTailBill::BApartTight
         | LeftTailBill::BPartnerFunc
         | LeftTailBill::BLocalTrivialHolonomy
         | LeftTailBill::BTwoWordOrbit
         | LeftTailBill::BU0
-        | LeftTailBill::BOriented => true,
+        | LeftTailBill::BU0FieldEliminated
+        | LeftTailBill::BOriented => LeftTailVerdict::ConstructivelyInterprets,
     }
+}
+
+/// Whether `bill` constructively interprets `BU0` in Lean core without extra unbilled choice.
+pub fn bill_interprets_u0_in_core(bill: LeftTailBill) -> bool {
+    bill_verdict(bill) == LeftTailVerdict::ConstructivelyInterprets
 }
 
 /// Model-satisfaction matrix across the canonical finite Stage 1 fixtures.
@@ -1280,7 +1341,7 @@ pub fn fixture_satisfies_bill(fixture: LeftTailFixture, bill: LeftTailBill) -> b
         LeftTailBill::BTwoWordOrbit => {
             matches!(fixture, LeftTailFixture::BoolEnds | LeftTailFixture::PointedD2)
         }
-        LeftTailBill::BU0 => {
+        LeftTailBill::BU0 | LeftTailBill::BU0FieldEliminated => {
             matches!(fixture, LeftTailFixture::BoolEnds | LeftTailFixture::PointedD2)
         }
         LeftTailBill::BOriented => matches!(fixture, LeftTailFixture::PointedD2),
@@ -1474,10 +1535,54 @@ pub fn eval_former_card(ast: &FormerAst) -> Result<usize, Refused> {
     }
 }
 
+/// Exact tree height of `ast` using checked integer addition (`0` at leaves).
+pub fn former_ast_depth(ast: &FormerAst) -> Result<usize, Refused> {
+    match ast {
+        FormerAst::Empty
+        | FormerAst::Unit
+        | FormerAst::PliftProp(_)
+        | FormerAst::PairWitness
+        | FormerAst::BoolCarrier => Ok(0),
+        FormerAst::OptionFormer(a)
+        | FormerAst::Subtype { base: a, .. }
+        | FormerAst::Quot { base: a, .. } => {
+            let d = former_ast_depth(a)?;
+            ck_add(d, 1, "former_ast_depth unary")
+        }
+        FormerAst::Prod(a, b) | FormerAst::SumFormer(a, b) => {
+            let da = former_ast_depth(a)?;
+            let db = former_ast_depth(b)?;
+            ck_add(da.max(db), 1, "former_ast_depth binary")
+        }
+        FormerAst::Sigma { base, fibres } => {
+            let mut m = former_ast_depth(base)?;
+            for f in fibres {
+                let df = former_ast_depth(f)?;
+                if df > m {
+                    m = df;
+                }
+            }
+            ck_add(m, 1, "former_ast_depth Sigma")
+        }
+        FormerAst::Pi { fibres, .. } => {
+            let mut m: usize = 0;
+            for f in fibres {
+                let df = former_ast_depth(f)?;
+                if df > m {
+                    m = df;
+                }
+            }
+            ck_add(m, 1, "former_ast_depth Pi")
+        }
+    }
+}
+
 /// Summary of the bounded `OWE-201` former-AST census up to depth `3`.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct FormerCensusSummary {
     pub total_asts_evaluated: usize,
+    pub max_depth_evaluated: usize,
+    pub depth_three_asts: usize,
     pub one_closed_asts: usize,
     pub one_closed_exceeding_one: usize,
     pub twoness_asts_reaching_two_or_more: usize,
@@ -1539,25 +1644,58 @@ pub fn former_ast_census() -> Result<FormerCensusSummary, Refused> {
     };
 
     let depth1 = expand_step(&depth0)?;
-    // Take a representative deduplicated slice from depth1 to build depth2 & depth3 trees
-    // while keeping evaluation fast and deterministic.
+    // Take 4 depth-0 anchors plus 14 distinct depth-1 trees so `depth2` creates rich depth-2 trees.
     let mut reps1: Vec<FormerAst> = Vec::new();
+    for ast in &depth1 {
+        if reps1.len() >= 4 {
+            break;
+        }
+        if former_ast_depth(ast)? == 0 && !reps1.contains(ast) {
+            reps1.push(ast.clone());
+        }
+    }
     for ast in &depth1 {
         if reps1.len() >= 18 {
             break;
         }
-        if !reps1.contains(ast) {
+        if former_ast_depth(ast)? == 1 && !reps1.contains(ast) {
             reps1.push(ast.clone());
         }
     }
     let depth2 = expand_step(&reps1)?;
+    // Select 4 shallow anchors (`depth <= 1`) plus 5 `OneClosed` depth-2 trees and 5 non-`OneClosed`
+    // depth-2 trees (with cardinality `<= 2`) so `expand_step(&reps2)` builds genuine depth-3 trees.
     let mut reps2: Vec<FormerAst> = Vec::new();
     for ast in &depth2 {
-        if reps2.len() >= 14 {
+        if reps2.len() >= 4 {
             break;
         }
-        if !reps2.contains(ast) {
+        if former_ast_depth(ast)? <= 1 && !reps2.contains(ast) {
             reps2.push(ast.clone());
+        }
+    }
+    let mut closed_d2: usize = 0;
+    for ast in &depth2 {
+        if closed_d2 >= 5 {
+            break;
+        }
+        if former_ast_depth(ast)? == 2 && is_one_closed_ast(ast) && !reps2.contains(ast) {
+            reps2.push(ast.clone());
+            closed_d2 = ck_add(closed_d2, 1, "former closed_d2")?;
+        }
+    }
+    let mut open_d2: usize = 0;
+    for ast in &depth2 {
+        if open_d2 >= 5 {
+            break;
+        }
+        if former_ast_depth(ast)? == 2
+            && !is_one_closed_ast(ast)
+            && eval_former_card(ast)? <= 2
+            && !reps2.contains(ast)
+        {
+            reps2.push(ast.clone());
+            open_d2 = ck_add(open_d2, 1, "former open_d2")?;
         }
     }
     let depth3 = expand_step(&reps2)?;
@@ -1567,12 +1705,21 @@ pub fn former_ast_census() -> Result<FormerCensusSummary, Refused> {
     all_asts.extend(depth2);
     all_asts.extend(depth3);
 
+    let mut max_depth_evaluated: usize = 0;
+    let mut depth_three_asts: usize = 0;
     let mut one_closed_asts: usize = 0;
     let mut one_closed_exceeding_one: usize = 0;
     let mut twoness_asts_reaching_two_or_more: usize = 0;
     let mut all_two_or_more_outside_one_closed = true;
 
     for ast in &all_asts {
+        let d = former_ast_depth(ast)?;
+        if d > max_depth_evaluated {
+            max_depth_evaluated = d;
+        }
+        if d == 3 {
+            depth_three_asts = ck_add(depth_three_asts, 1, "former depth_three_asts")?;
+        }
         let card = eval_former_card(ast)?;
         let closed = is_one_closed_ast(ast);
         if closed {
@@ -1593,6 +1740,8 @@ pub fn former_ast_census() -> Result<FormerCensusSummary, Refused> {
 
     Ok(FormerCensusSummary {
         total_asts_evaluated: all_asts.len(),
+        max_depth_evaluated,
+        depth_three_asts,
         one_closed_asts,
         one_closed_exceeding_one,
         twoness_asts_reaching_two_or_more,

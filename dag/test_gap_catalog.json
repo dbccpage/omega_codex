@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3527 Derivation DAG Nodes",
-  "generated_at": "2026-11-18T21:49:51.363183+00:00",
+  "generated_at": "2026-11-18T22:27:57.880792+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 3527,
-    "perfected_nodes": 731,
+    "perfected_nodes": 728,
     "conditionally_perfected_nodes": 18,
-    "non_perfected_nodes": 2778,
+    "non_perfected_nodes": 2781,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 204,
-    "existing_tests_with_insufficient_execution_evidence": 202
+    "existing_tests_with_sufficient_execution_evidence": 201,
+    "existing_tests_with_insufficient_execution_evidence": 205
   },
   "nodes": {
     "DER-52": {
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 954.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 957.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -25288,14 +25288,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Converse of the above-point identification for Horn clause sets without decidable equality",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 3,
+        "incoming_edge_count": 2,
         "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
@@ -25306,15 +25306,13 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "mechanization_assessment": "The checked discharge carries the relevant mechanization.",
         "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['decidable_carrier_equality_terms']."
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission decidable_carrier_equ...",
-        "Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-112 and no ou...",
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['decidable_carrier_equality_terms']."
+        "Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-112 and no ou..."
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance",
@@ -31804,7 +31802,7 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
       "title": "Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations",
       "current_coverage": {
         "lean_theorems_count": 0,
@@ -31822,13 +31820,15 @@
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "The checked discharge carries the relevant mechanization.",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
         "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Historical admission identifiers are retained for traceability."
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Open obligation, no Lean statement. DER-500 shows Corr and Plus total and single-valued as relations and defines no function on an abstract carrier. The reason ...",
-        "Prose vs code gap: Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. On the concrete carriers of DER-500 (Nat, Fin, List Unit) the functions e..."
+        "Prose vs code gap: Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. On the concrete carriers of DER-500 (Nat, Fin, List Unit) the functions e...",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] (1) A Type-valued recursion clause as a structure field, with Nat and List Unit as instances.",
@@ -152882,11 +152882,11 @@
       "code": "LEFT-TAIL-STAGE1-U0-MINIMALITY",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "PERFECTED",
+      "tripartite_status": "NON_PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Floor minimality of U0 inside the pre-frozen R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites",
+      "title": "Floor minimality of U0 inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites",
       "current_coverage": {
-        "lean_theorems_count": 34,
+        "lean_theorems_count": 35,
         "rust_checks": [
           "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
           "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs"
@@ -152919,8 +152919,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "MUTATION_EXECUTION_VERIFIED",
-          "sufficient": true
+          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "sufficient": false
         }
       ],
       "adversarial_review": "PENDING"
@@ -152930,7 +152930,7 @@
       "code": "LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "PERFECTED",
+      "tripartite_status": "NON_PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry",
       "current_coverage": {
@@ -152967,8 +152967,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "MUTATION_EXECUTION_VERIFIED",
-          "sufficient": true
+          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "sufficient": false
         }
       ],
       "adversarial_review": "PENDING"
@@ -152978,9 +152978,9 @@
       "code": "LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES",
       "layer": "2_SYMMETRY_QUOTIENT_AND_LOGIC",
       "bucket": "DERIVED",
-      "tripartite_status": "PERFECTED",
+      "tripartite_status": "NON_PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Choice, decidable equality, and excluded-middle prices on U0 families and global Z/2-equivariant selector separations",
+      "title": "Choice, global decidable-equality, and generic RelUndone schema prices on U0 families and global Z/2-equivariant selector separations",
       "current_coverage": {
         "lean_theorems_count": 32,
         "rust_checks": [
@@ -152990,7 +152990,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -153001,7 +153001,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 3.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -153015,8 +153015,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "MUTATION_EXECUTION_VERIFIED",
-          "sufficient": true
+          "execution_status": "GATED_RECEIPT_MALFORMED",
+          "sufficient": false
         }
       ],
       "adversarial_review": "PENDING"
@@ -153124,7 +153124,7 @@
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Commuting-translation event-list non-uniqueness vs run-injective uniqueness and all-states leftover-record to aggregate-totals step/potential homomorphism",
+      "title": "Commuting-translation event-list non-uniqueness vs run-injective sufficient uniqueness and all-states leftover-record to aggregate-totals step/potential homomorphism",
       "current_coverage": {
         "lean_theorems_count": 28,
         "rust_checks": [
