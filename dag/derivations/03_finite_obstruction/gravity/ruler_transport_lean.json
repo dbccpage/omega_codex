@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RulerTransport.lean",
+  "source_sha256": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "plaq_onsite": [
+      "propext",
+      "Quot.sound"
+    ],
+    "plaq_relabel": [],
+    "plaq_bilinear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "plaq_quadratic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z3_all_affine": [
+      "propext"
+    ],
+    "z5_witness_not_affine": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

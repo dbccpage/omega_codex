@@ -5123,6 +5123,16 @@
       "receipt": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json"
     },
     {
+      "module": "WitnessedDifference.RulerTransport",
+      "namespace": "WitnessedDifference.RulerTransport.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json"
+    },
+    {
       "module": "BookedPhase.Kernel",
       "namespace": "BookedPhase.Kernel.",
       "allowed_axioms": [

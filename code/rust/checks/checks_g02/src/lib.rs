@@ -14,6 +14,7 @@ pub mod cone_dilation;
 pub mod scalar_walk_no_mixing;
 pub mod shift_sum_phi_one;
 pub mod six_j;
+pub mod ruler_transport;
 pub mod unordered_pointing;
 pub mod one_way_reading;
 pub mod rebuild_oneway;
