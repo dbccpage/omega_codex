@@ -20,10 +20,29 @@ const KEYS: [&str; 3] = ["status", "reviewed", "note"];
 
 fn is_date(s: &str) -> bool {
     let b = s.as_bytes();
-    b.len() == 10
-        && b[4] == b'-'
-        && b[7] == b'-'
-        && b.iter().enumerate().all(|(i, c)| i == 4 || i == 7 || c.is_ascii_digit())
+    if b.len() != 10
+        || b[4] != b'-'
+        || b[7] != b'-'
+        || !b.iter().enumerate().all(|(i, c)| i == 4 || i == 7 || c.is_ascii_digit())
+    {
+        return false;
+    }
+    let (Ok(year), Ok(month), Ok(day)) = (
+        s[0..4].parse::<u16>(),
+        s[5..7].parse::<u8>(),
+        s[8..10].parse::<u8>(),
+    ) else {
+        return false;
+    };
+    let leap = year % 4 == 0 && (year % 100 != 0 || year % 400 == 0);
+    let days = match month {
+        1 | 3 | 5 | 7 | 8 | 10 | 12 => 31,
+        4 | 6 | 9 | 11 => 30,
+        2 if leap => 29,
+        2 => 28,
+        _ => return false,
+    };
+    year != 0 && day >= 1 && day <= days
 }
 
 /// The node's alignment status: the declared one, or `UNREVIEWED` when the field is absent.
@@ -102,6 +121,16 @@ mod tests {
         }
         let n = node(", \"claim_alignment\": {\"status\": \"UNREVIEWED\"}");
         assert!(problems(&n).is_empty());
+    }
+
+    #[test]
+    fn comparison_dates_must_be_calendar_dates() {
+        for valid in ["2024-02-29", "2000-02-29", "2026-11-17"] {
+            assert!(is_date(valid), "{valid}");
+        }
+        for invalid in ["0000-01-01", "1900-02-29", "2026-02-29", "2026-04-31", "2026-13-01", "2026-00-01", "2026-01-00", "2026-11-32", "2026-2-1"] {
+            assert!(!is_date(invalid), "{invalid}");
+        }
     }
 
     #[test]

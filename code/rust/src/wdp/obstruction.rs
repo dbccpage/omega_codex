@@ -152,7 +152,8 @@ fn run_phase(
 /// dropped. Phase 2 then runs on original columns only. Before this cleanup a basic
 /// artificial could survive into Phase 2 with its column removed, and later pivots
 /// could leave its row violated (review of 2026-11-17, cases in
-/// tests/port/wdp/cochains_obstruction.rs).
+/// tests/port/wdp/cochains_obstruction.rs). Cleanup pivots are charged to the
+/// same max_pivots budget as both optimization phases.
 pub fn solve_standard_lp(
     costs: &[Rat],
     matrix: &[Vec<Rat>],
@@ -250,8 +251,17 @@ pub fn solve_standard_lp(
         }
         match (0..n).find(|&j| !tab[i][j].is_zero()) {
             Some(j) => {
+                // Cleanup is a real simplex pivot and consumes the same shared budget
+                // as Phase 1 and Phase 2. A zero-cost Phase 1 can still need it.
+                if pivots >= max_pivots {
+                    return Err(Refused::new(
+                        RefusalCode::BudgetExhausted,
+                        format!("Phase 1 cleanup LP pivot budget {max_pivots} exhausted"),
+                    ));
+                }
                 pivot(&mut tab, i, j);
                 basis[i] = j;
+                pivots += 1;
             }
             None => keep[i] = false,
         }

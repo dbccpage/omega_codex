@@ -101,6 +101,26 @@ fn standard_lp_refusals() {
     assert_eq!(r.code, RefusalCode::InvalidInput);
 }
 
+
+#[test]
+fn standard_lp_cleanup_pivots_obey_budget() {
+    // A has two dependent zero-RHS rows with cancelling column sums.
+    // Phase 1 is already optimal with both artificial variables basic.
+    // Cleanup still needs one genuine pivot to replace the first artificial.
+    let costs = v(&[0]);
+    let a = vec![v(&[1]), v(&[-1])];
+    let b = v(&[0, 0]);
+    assert_eq!(
+        solve_standard_lp(&costs, &a, &b, 0).unwrap_err().code,
+        RefusalCode::BudgetExhausted
+    );
+    let sol = solve_standard_lp(&costs, &a, &b, 1).unwrap();
+    assert_eq!(sol.pivots, 1, "the artificial-basis cleanup pivot must be charged");
+    assert_eq!(sol.primal, v(&[0]));
+    assert_eq!(sol.value, rint(0));
+    assert!(verify_standard_lp(&costs, &a, &b, &sol));
+}
+
 #[test]
 fn quotient_of_coboundary_is_zero_and_verifies() {
     let cert = exact_quotient_l1(&triangle(), &v(&[2, 3, 5]), None).unwrap();

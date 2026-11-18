@@ -600,6 +600,19 @@ fn node_id(n: &J) -> &str {
     n.g("id").as_str().unwrap_or("")
 }
 
+/// A statement/evidence review applies to the rebuilt node only if the reviewed
+/// claim and its declared terms, status and referenced artifacts are unchanged.
+/// This is a metadata comparison; underlying source/receipt bytes are checked
+/// separately by DAG validation and still need a new review when semantics move.
+fn same_reviewed_claim(previous: &J, rebuilt: &J) -> bool {
+    [
+        "code", "bucket", "status_detail", "layer", "title", "statement",
+        "holds_on", "defines_terms", "evidence_class", "artifacts",
+    ]
+    .iter()
+    .all(|field| previous.g(field) == rebuilt.g(field))
+}
+
 /// The rebuilt DAG data (nothing is written).
 pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
     let mut data = data.clone();
@@ -634,16 +647,6 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
         .iter()
         .filter_map(|n| Some((node_id(n).to_string(), n.g("artifacts").get("rust_modules")?.clone())))
         .collect();
-    // claim_alignment is a review record, not a rebuilt field: keep it on rebuilt nodes
-    let alignments: HashMap<String, J> = old_nodes
-        .iter()
-        .filter_map(|n| Some((node_id(n).to_string(), n.get("claim_alignment")?.clone())))
-        .collect();
-    for node in new_nodes.iter_mut() {
-        if let Some(a) = alignments.get(node_id(node)) {
-            node.set("claim_alignment", a.clone());
-        }
-    }
     for node in new_nodes.iter_mut() {
         if let Some(mods) = rust_modules.get(node_id(node)) {
             if node.get("artifacts").is_none() {
@@ -695,6 +698,30 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
         if let Some(refs) = artifacts.get_mut("doc_refs").and_then(J::as_arr_mut) {
             if !refs.iter().any(|r| r.as_str() == Some(der_doc.as_str())) {
                 refs.push(J::Str(der_doc));
+            }
+        }
+    }
+
+    // An old review is not an authorization for a newly generated claim.
+    // Restore it only if every material comparison field is unchanged, after
+    // both the rust-module and derivation-doc references have been finalized.
+    let reviewed: HashMap<String, &J> = old_nodes
+        .iter()
+        .filter(|n| n.get("claim_alignment").is_some())
+        .map(|n| (node_id(n).to_string(), n))
+        .collect();
+    for node in nodes.iter_mut() {
+        if node.get("claim_alignment").is_some() {
+            continue; // an explicit new record is not an inherited review
+        }
+        if let Some(previous) = reviewed.get(node_id(node)) {
+            if same_reviewed_claim(previous, node) {
+                node.set("claim_alignment", previous.g("claim_alignment").clone());
+            } else {
+                node.set("claim_alignment", J::obj(vec![
+                    ("status", J::s("UNREVIEWED")),
+                    ("note", J::s("Previous claim_alignment no longer covers the rebuilt statement, terms or evidence references; previous review remains in Git history.")),
+                ]));
             }
         }
     }
@@ -776,6 +803,23 @@ pub fn summary(data: &J) -> J {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn rebuilt_claim_review_does_not_follow_changed_statement_or_receipt() {
+        let old = J::parse(r#"{"id":"DER-1","code":"x","bucket":"DERIVED","status_detail":"LEAN4_AND_RUST_VERIFIED","statement":"A","holds_on":["S0"],"artifacts":{"receipt_json":"r1"},"claim_alignment":{"status":"MATCHED","reviewed":"2026-11-17","note":"Compared A with r1"}}"#).unwrap();
+        let mut new = old.clone();
+        new.remove("claim_alignment");
+        assert!(same_reviewed_claim(&old, &new));
+        new.set("statement", J::s("B"));
+        assert!(!same_reviewed_claim(&old, &new));
+        new.set("statement", J::s("A"));
+        assert!(same_reviewed_claim(&old, &new));
+        new.set("artifacts", J::obj(vec![("receipt_json", J::s("r2"))]));
+        assert!(!same_reviewed_claim(&old, &new));
+        new.set("artifacts", old.g("artifacts").clone());
+        new.set("holds_on", J::strs(&["S0", "S1"]));
+        assert!(!same_reviewed_claim(&old, &new));
+    }
 
     #[test]
     fn slugs_and_titles() {
