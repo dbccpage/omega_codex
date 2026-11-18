@@ -1803,6 +1803,23 @@ pub fn audit_gauge_holonomy_instance(
             max: 6,
         });
     }
+    for obj in &fam.objects {
+        if !obj.obs.is_lawful()? {
+            return Err(Refused::InvalidModel {
+                reason: "audit_gauge_holonomy_instance object observer is not lawful",
+            });
+        }
+    }
+    for arr in &fam.arrows {
+        arr.iso.validate_checked()?;
+        let src_obj = slice_ref(&fam.objects, arr.src, "holonomy validate arrow src")?;
+        let tgt_obj = slice_ref(&fam.objects, arr.tgt, "holonomy validate arrow tgt")?;
+        if *arr.iso.src() != src_obj.obs || *arr.iso.tgt() != tgt_obj.obs {
+            return Err(Refused::InvalidModel {
+                reason: "audit_gauge_holonomy_instance arrow endpoints do not match objects",
+            });
+        }
+    }
 
     let mut pairs_per_obj: Vec<Vec<(usize, usize)>> = Vec::with_capacity(n_obj);
     let mut local_counts = Vec::with_capacity(n_obj);
@@ -2745,26 +2762,30 @@ pub fn checked_mat_mul_i128(
             reason: "checked_mat_mul_i128 inner dimension mismatch",
         });
     }
-    let r_count = a.len();
-    let mut out = vec![vec![0_i128; b_cols]; r_count];
-    for i in 0..r_count {
-        let a_row = slice_ref(a, i, "mat_mul a_row")?;
+    for a_row in a {
         if a_row.len() != a_cols {
             return Err(Refused::InvalidModel {
                 reason: "checked_mat_mul_i128 malformed row in A",
             });
         }
+    }
+    for b_row in b {
+        if b_row.len() != b_cols {
+            return Err(Refused::InvalidModel {
+                reason: "checked_mat_mul_i128 malformed row in B",
+            });
+        }
+    }
+    let r_count = a.len();
+    let mut out = vec![vec![0_i128; b_cols]; r_count];
+    for i in 0..r_count {
+        let a_row = slice_ref(a, i, "mat_mul a_row")?;
         for k in 0..a_cols {
             let aik = slice_copy(a_row, k, "mat_mul aik")?;
             if aik == 0 {
                 continue;
             }
             let b_row = slice_ref(b, k, "mat_mul b_row")?;
-            if b_row.len() != b_cols {
-                return Err(Refused::InvalidModel {
-                    reason: "checked_mat_mul_i128 malformed row in B",
-                });
-            }
             for j in 0..b_cols {
                 let bkj = slice_copy(b_row, j, "mat_mul bkj")?;
                 if bkj != 0 {

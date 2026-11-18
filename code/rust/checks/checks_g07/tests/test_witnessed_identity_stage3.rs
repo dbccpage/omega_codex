@@ -410,10 +410,16 @@ fn explicit_refusal_paths_overflow_domain_and_malformed_models() {
         FiniteWPath::new_checked(xor.clone(), xor.clone(), vec![1, 0], vec![0, 1]).expect("neg");
     assert!(trans2(&refl2(&id_xor), &refl2(&neg_xor)).is_err());
 
-    // Readout transport wrong-length refusals
+    // Readout transport wrong-length and extra-key refusals
     assert!(transport_carrier_readout(&id_xor, &[1]).is_err());
     assert!(transport_res_readout(&id_xor, &[1, 2, 3]).is_err());
     assert!(transport_pair_readout(&id_xor, &BTreeMap::new()).is_err());
+    let mut extra_pairs = BTreeMap::new();
+    extra_pairs.insert((0, 1), 10);
+    extra_pairs.insert((1, 0), 20);
+    assert!(transport_pair_readout(&id_xor, &extra_pairs).is_ok());
+    extra_pairs.insert((0, 0), 30);
+    assert!(transport_pair_readout(&id_xor, &extra_pairs).is_err());
     assert!(is_aut_invariant_readout(&xor, &[1]).is_err());
     assert!(is_fibre_constant(&[0, 0], &[1]).is_err());
 
@@ -428,7 +434,15 @@ fn explicit_refusal_paths_overflow_domain_and_malformed_models() {
     assert!(FiniteBij::from_parts_checked(2, vec![0, 0], vec![0, 0]).is_err());
 
     let ok_bij2 = FiniteBij::from_parts_checked(2, vec![0, 1], vec![0, 1]).expect("ok bij2");
+    let flip_bij2 = FiniteBij::from_fwd(vec![1, 0]).expect("flip zero/nonzero");
     assert_eq!((ok_bij2.size(), ok_bij2.fwd(), ok_bij2.bwd()), (2, &[0, 1][..], &[0, 1][..]));
+    assert!(FiniteWPath::from_parts_checked(
+        xor.clone(),
+        xor.clone(),
+        ok_bij2.clone(),
+        flip_bij2,
+    )
+    .is_err());
     assert!(FiniteWPath::from_parts_checked(
         xor.clone(),
         flat.clone(),

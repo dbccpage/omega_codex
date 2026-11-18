@@ -2001,6 +2001,11 @@ pub fn transport_pair_readout(
         })?;
         out.insert((y1, y2), val);
     }
+    if g.len() != out.len() {
+        return Err(Refused::InvalidModel {
+            reason: "transport_pair_readout source map contains non-admissible pair keys",
+        });
+    }
     Ok(out)
 }
 
