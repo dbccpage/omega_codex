@@ -39,6 +39,7 @@ pub mod report_fibers;
 pub mod report_grounded_ranking;
 pub mod shared_report_ranking;
 pub mod whole_fiber;
+pub mod witness_independence;
 
 use std::collections::{hash_map::Entry, HashMap, HashSet};
 use std::fmt;
