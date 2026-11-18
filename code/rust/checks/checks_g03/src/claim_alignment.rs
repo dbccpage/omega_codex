@@ -83,7 +83,7 @@ pub fn problems(node: &J) -> Vec<String> {
             return out;
         }
     };
-    if matches!(st, MATCHED | MISMATCH) {
+    if st == MATCHED || st == MISMATCH {
         match field.get("reviewed").and_then(J::as_str) {
             Some(d) if is_date(d) => {}
             _ => out.push(format!("{nid}: claim_alignment {st} needs a reviewed date YYYY-MM-DD")),
