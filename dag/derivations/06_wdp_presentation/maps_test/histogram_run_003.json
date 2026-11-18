@@ -1,0 +1,88 @@
+{
+  "checker": "omega_codex_kernels::presentation::maps_test",
+  "claims": 933,
+  "counts": {
+    "ev along nf / expect holds / outcome holds": 36,
+    "ev along nf / expect refuted / outcome refuted": 858,
+    "flat along ev / expect no_prediction / outcome holds": 8,
+    "flat along ev / expect no_prediction / outcome refuted": 27,
+    "flat along ev / expect refuted / outcome refuted": 1,
+    "flat along nf / expect holds / outcome holds": 3
+  },
+  "disagreements": [],
+  "domain": {
+    "budget_per_claim_lookups": 1000000,
+    "phases_and_count_bound": [
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "primes_below": 50
+  },
+  "ev_factors_through_nf_without_root_relation": [],
+  "family": "histograms on p = 3, 5, 7 phases; Z[x]/(1+...+x^(p-1)) and F_l for primes l < 50",
+  "flat_holds_along_ev_within_bound": [
+    "flat along ev p=3 k=4 l=19 z=7",
+    "flat along ev p=3 k=4 l=19 z=11",
+    "flat along ev p=3 k=4 l=31 z=5",
+    "flat along ev p=3 k=4 l=31 z=25",
+    "flat along ev p=3 k=4 l=37 z=10",
+    "flat along ev p=3 k=4 l=37 z=26",
+    "flat along ev p=3 k=4 l=43 z=6",
+    "flat along ev p=3 k=4 l=43 z=36"
+  ],
+  "flat_refuted_along_ev": [
+    "flat along ev p=3 k=4 l=7 z=2: [0, 0, 0] and [3, 2, 0] share report 0",
+    "flat along ev p=3 k=4 l=7 z=4: [0, 0, 0] and [3, 1, 0] share report 0",
+    "flat along ev p=3 k=4 l=13 z=3: [0, 0, 0] and [4, 3, 0] share report 0",
+    "flat along ev p=3 k=4 l=13 z=9: [0, 0, 0] and [4, 1, 0] share report 0",
+    "flat along ev p=5 k=3 l=11 z=3: [0, 0, 0, 0, 0] and [2, 3, 0, 0, 0] share report 0",
+    "flat along ev p=5 k=3 l=11 z=4: [0, 0, 0, 0, 0] and [3, 2, 0, 0, 0] share report 0",
+    "flat along ev p=5 k=3 l=11 z=5: [0, 0, 0, 0, 0] and [1, 2, 0, 0, 0] share report 0",
+    "flat along ev p=5 k=3 l=11 z=9: [0, 0, 0, 0, 0] and [2, 1, 0, 0, 0] share report 0",
+    "flat along ev p=5 k=3 l=31 z=2: [0, 0, 0, 0, 0] and [3, 2, 2, 2, 0] share report 0",
+    "flat along ev p=5 k=3 l=31 z=4: [0, 0, 0, 0, 0] and [3, 3, 1, 0, 0] share report 0",
+    "flat along ev p=5 k=3 l=31 z=8: [0, 0, 0, 0, 0] and [3, 3, 2, 0, 0] share report 0",
+    "flat along ev p=5 k=3 l=31 z=16: [0, 0, 0, 0, 0] and [3, 1, 1, 1, 0] share report 0",
+    "flat along ev p=5 k=3 l=41 z=10: [0, 0, 0, 0, 0] and [3, 2, 1, 0, 0] share report 0",
+    "flat along ev p=5 k=3 l=41 z=16: [0, 0, 0, 0, 0] and [3, 2, 1, 1, 0] share report 0",
+    "flat along ev p=5 k=3 l=41 z=18: [0, 0, 0, 0, 0] and [3, 2, 2, 1, 0] share report 0",
+    "flat along ev p=5 k=3 l=41 z=37: [0, 0, 0, 0, 0] and [1, 2, 3, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=29 z=7: [0, 0, 0, 0, 0, 0, 0] and [2, 1, 1, 0, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=29 z=16: [0, 0, 0, 0, 0, 0, 0] and [2, 2, 1, 0, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=29 z=20: [0, 0, 0, 0, 0, 0, 0] and [1, 2, 2, 0, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=29 z=23: [0, 0, 0, 0, 0, 0, 0] and [2, 2, 1, 2, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=29 z=24: [0, 0, 0, 0, 0, 0, 0] and [2, 1, 2, 2, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=29 z=25: [0, 0, 0, 0, 0, 0, 0] and [1, 1, 2, 0, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=43 z=4: [0, 0, 0, 0, 0, 0, 0] and [2, 1, 1, 1, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=43 z=11: [0, 0, 0, 0, 0, 0, 0] and [2, 0, 0, 1, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=43 z=16: [0, 0, 0, 0, 0, 0, 0] and [2, 0, 1, 0, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=43 z=21: [0, 0, 0, 0, 0, 0, 0] and [1, 2, 0, 0, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=43 z=35: [0, 0, 0, 0, 0, 0, 0] and [1, 0, 2, 0, 0, 0, 0] share report 0",
+    "flat along ev p=7 k=2 l=43 z=41: [0, 0, 0, 0, 0, 0, 0] and [2, 1, 0, 0, 0, 0, 0] share report 0"
+  ],
+  "lean_module": "OmegaCodex.HistogramDescent",
+  "maps": 933,
+  "node": "DER-12201",
+  "not_claimed": "Only these phases, count bounds and primes. A descent that holds within the count bound is not claimed beyond it. Not a verdict on the working hypothesis that the world is nothing but maps.",
+  "presentations": 945,
+  "run": "003",
+  "terms": [
+    "finite carrier: count vectors on p phases with entries 0..=k (k = 4, 3, 2 for p = 3, 5, 7)",
+    "readout Flat: every count equals the first",
+    "characteristic-zero report nf c = (c_j - c_{p-1})_j, read as Z[x]/(1+x+...+x^(p-1))",
+    "finite-field report: sum c_j z^j mod l; root relation Phi_p(z) = 0 mod l where predicted",
+    "no actions: the presentations here carry readouts only",
+    "resource model: table lookups per claim, capped by budget_per_claim"
+  ],
+  "total_lookups": 1019314
+}
