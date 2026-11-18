@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3527 Derivation DAG Nodes",
-  "generated_at": "2026-11-18T22:27:57.880792+00:00",
+  "generated_at": "2026-11-18T22:37:46.028455+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 3527,
-    "perfected_nodes": 728,
+    "perfected_nodes": 731,
     "conditionally_perfected_nodes": 18,
-    "non_perfected_nodes": 2781,
+    "non_perfected_nodes": 2778,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 201,
-    "existing_tests_with_insufficient_execution_evidence": 205
+    "existing_tests_with_sufficient_execution_evidence": 204,
+    "existing_tests_with_insufficient_execution_evidence": 202
   },
   "nodes": {
     "DER-52": {
@@ -152882,7 +152882,7 @@
       "code": "LEFT-TAIL-STAGE1-U0-MINIMALITY",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Floor minimality of U0 inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites",
       "current_coverage": {
@@ -152919,8 +152919,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -152930,7 +152930,7 @@
       "code": "LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry",
       "current_coverage": {
@@ -152967,8 +152967,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -152978,7 +152978,7 @@
       "code": "LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES",
       "layer": "2_SYMMETRY_QUOTIENT_AND_LOGIC",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Choice, global decidable-equality, and generic RelUndone schema prices on U0 families and global Z/2-equivariant selector separations",
       "current_coverage": {
@@ -153015,8 +153015,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"

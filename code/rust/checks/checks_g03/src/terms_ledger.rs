@@ -213,10 +213,10 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             lean_file: "lean4/WitnessedDifference/HornAbovePointConverse.lean",
             lean_theorems: &[
                 "transfers_above_point_imp_entails_forces_singleton",
-                "transfers_above_point_iff",
+                "transfers_above_point_iff_entails_forces_singleton",
             ],
             host_soundness_deps: &["propext", "Quot.sound"],
-            rust_replay: "code/rust/src/spine/distinction/horn_converse.rs",
+            rust_replay: "code/rust/tests/spine/supply.rs",
         }),
     },
     RetirementReceipt {

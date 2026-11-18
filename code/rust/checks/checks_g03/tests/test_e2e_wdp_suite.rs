@@ -977,7 +977,7 @@ fn tier1_f10_admission_edges_exact_count() {
 
 #[test]
 fn tier1_f10_total_edges_exact_count() {
-    assert_eq!(dag().g("edges").items().len(), 7877);
+    assert_eq!(dag().g("edges").items().len(), 7876);
 }
 
 // F11: Lean sources and receipts
@@ -1006,7 +1006,7 @@ fn tier1_f11_allowed_axioms_within_propext_and_quot_sound() {
 
 #[test]
 fn tier1_f11_theorem_census_exact_enumeration() {
-    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 16937);
+    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 16938);
 }
 
 #[test]
@@ -1134,7 +1134,7 @@ fn tier1_f13_module_receipt_census() {
 
 #[test]
 fn tier1_f13_audit_theorem_total() {
-    assert_eq!(summary("lean_formalized_total_theorems"), Some(16937));
+    assert_eq!(summary("lean_formalized_total_theorems"), Some(16938));
 }
 
 #[test]
@@ -1622,7 +1622,7 @@ fn tier4_scenario01_dag_and_tripartite_audit_census() {
     assert_eq!(dag_order().len(), 3527);
     assert_eq!(bucket_counts(), (847, 2670, 10));
     assert_eq!(admission_edges(), 3671);
-    assert_eq!(dag().g("edges").items().len(), 7877);
+    assert_eq!(dag().g("edges").items().len(), 7876);
     assert_eq!(summary("perfected_count"), Some(731));
     assert_eq!(summary("conditionally_perfected_count"), Some(18));
     assert_eq!(summary("non_perfected_count"), Some(2778));
