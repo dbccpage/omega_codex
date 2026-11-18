@@ -1,0 +1,24 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+    Finished `test` profile [unoptimized] target(s) in 3.65s
+     Running tests\spine\information.rs (code\rust\target\debug\deps\spine_information-a4aa3826588ac7a5.exe)
+
+running 6 tests
+test lggr_evaluator_residual::tests::d2_arithmetic_refusals_are_explicit ... ok
+test lggr_evaluator_residual::tests::d2_cancellation_and_zero_weight_do_not_erase_defects ... ok
+test lggr_evaluator_residual::tests::d2_g2_is_required_but_g3_is_measured ... ok
+test lggr_evaluator_residual::tests::d2_g1_refusals_preserve_independent_corpus_requirement ... ok
+test lggr_evaluator_residual::tests::d2_all_independent_masks_and_orderings ... ok
+test lggr_evaluator_residual::tests::d2_actual_lean_rust_comparison ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 188 filtered out; finished in 2.72s
+

@@ -1,0 +1,31 @@
+{
+  "schema": "omega_codex.lggr_e1_numerical_execution/1",
+  "date": "2026-11-14",
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e1_ -- --include-ignored",
+  "exit_code": 0,
+  "tests_passed": 6,
+  "tests_ignored": 0,
+  "cases": {
+    "samples": 4681,
+    "nonempty_samples": 4680,
+    "raw_scalar_cases": 245,
+    "mode_domain_decisions": 2205,
+    "comparison_rows": 4926,
+    "corrupted_comparison_tables_rejected": 7
+  },
+  "separate_lean_mutation_tests": {
+    "tests_passed": 4,
+    "false_variants_rejected": 9,
+    "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_metric_definitions -- --nocapture"
+  },
+  "source_sha256_lf": {
+    "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+    "code/rust/src/spine/information/lggr_metric_definitions.rs": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872",
+    "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs": "5f0743a0e18e1b05af5a112e9ee635bf1a239cd0d392363289df7ae462b5db31",
+    "dag/derivations/09_information/der_9105/evidence/E1Oracle.lean": "f0cece3c656959f18cc4c77b7c4097a5e8f2f0abcdb23a0921732182110aa268",
+    "dag/derivations/09_information/der_9105/evidence/comparison.tsv": "085c729253283e9db442ea960794dda7728da90f09f54e3e1badbde29b4cc780",
+    "dag/derivations/09_information/der_9105/evidence/theorem_types.txt": "cfcb8024b4edd13c85d7b00dc7b677eea087c1577fe637df5e807071189d3525"
+  },
+  "log_sha256": "53322442a44f506b90daa0aeaba2fd1481fd82a027c8dc4167c5ec77b626adf5",
+  "scope": "Actual Lean quotient-value comparisons against fresh independent Rust rows, including all counts/rates, RKE, nRKE, normalization denominators and mode/domain admissions. Seven semantically corrupted tables are rejected. Exact mathematical rational formulas, not binary64 emulation or exponential realization."
+}

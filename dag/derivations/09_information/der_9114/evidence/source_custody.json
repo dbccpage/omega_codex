@@ -126,7 +126,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_cancellation.rs",
-      "sha256_lf": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+      "sha256_lf": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
       "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
       "pr": "https://github.com/dbccpage/omega_codex/pull/147"
     },

@@ -205,14 +205,14 @@
    "variants": [
     {
      "label": "remove_obs",
-     "theorems_checked": 30,
+     "theorems_checked": "reviewed_minus_1",
      "edit": "replace_first",
      "target": "theorem observer_exact_class_stays_exact {Q R : Type}\n    (O : Q → R) (Φ : Q → Int) (ΦO : R → Int)\n    (lower : ∀ y r, O r = y → ΦO y ≤ Φ r)\n    (glb : ∀ y b, (∀ r, O r = y → b ≤ Φ r) → b ≤ ΦO y)\n    (Φ_nonneg : ∀ r, 0 ≤ Φ r) (q : Q) (hexact : Φ q = 0) :\n    ΦO (O q) = 0 := by\n  have hupper := lower (O q) q rfl\n  have hlower : 0 ≤ ΦO (O q) := glb (O q) 0 (fun r _ => Φ_nonneg r)\n  omega\n",
      "replacement": ""
     },
     {
      "label": "weaken_obs",
-     "theorems_checked": 31,
+     "theorems_checked": "reviewed",
      "edit": "replace_first",
      "target": "theorem observer_exact_class_stays_exact {Q R : Type}\n    (O : Q → R) (Φ : Q → Int) (ΦO : R → Int)\n    (lower : ∀ y r, O r = y → ΦO y ≤ Φ r)\n    (glb : ∀ y b, (∀ r, O r = y → b ≤ Φ r) → b ≤ ΦO y)\n    (Φ_nonneg : ∀ r, 0 ≤ Φ r) (q : Q) (hexact : Φ q = 0) :\n    ΦO (O q) = 0 := by\n  have hupper := lower (O q) q rfl\n  have hlower : 0 ≤ ΦO (O q) := glb (O q) 0 (fun r _ => Φ_nonneg r)\n  omega\n",
      "replacement": "theorem observer_exact_class_stays_exact : True := True.intro\n"
@@ -268,14 +268,14 @@
    "variants": [
     {
      "label": "remove_gst",
-     "theorems_checked": 28,
+     "theorems_checked": "reviewed_minus_1",
      "edit": "replace_first",
      "target": "/-- With `active` tasks already open, a block is legal in every refinement\nexactly when `active + starts ≤ capacity`. The premise prevents truncated\nsubtraction from misrepresenting an already over-capacity source. -/\ntheorem block_capacity_iff (capacity active : Nat) (block : List Bool)\n    (admitted : active ≤ capacity) :\n    (∀ order, order.Perm block →\n      ∃ result, run countStep (capacity - active) order = some result) ↔\n        active + starts block ≤ capacity := by\n  constructor\n  · intro all\n    have bound := (all_refinements_replay_iff (capacity - active) block).mp all\n    clear all\n    omega\n  · intro bound\n    apply (all_refinements_replay_iff (capacity - active) block).mpr\n    omega\n",
      "replacement": ""
     },
     {
      "label": "weaken_gst_to_true",
-     "theorems_checked": 29,
+     "theorems_checked": "reviewed",
      "edit": "replace_first",
      "target": "/-- With `active` tasks already open, a block is legal in every refinement\nexactly when `active + starts ≤ capacity`. The premise prevents truncated\nsubtraction from misrepresenting an already over-capacity source. -/\ntheorem block_capacity_iff (capacity active : Nat) (block : List Bool)\n    (admitted : active ≤ capacity) :\n    (∀ order, order.Perm block →\n      ∃ result, run countStep (capacity - active) order = some result) ↔\n        active + starts block ≤ capacity := by\n  constructor\n  · intro all\n    have bound := (all_refinements_replay_iff (capacity - active) block).mp all\n    clear all\n    omega\n  · intro bound\n    apply (all_refinements_replay_iff (capacity - active) block).mpr\n    omega\n",
      "replacement": "theorem block_capacity_iff : True := True.intro\n",
@@ -393,14 +393,14 @@
    "variants": [
     {
      "label": "remove_sctb",
-     "theorems_checked": 44,
+     "theorems_checked": "reviewed_minus_1",
      "edit": "replace_first",
      "target": "theorem geometricSum_eq_powerSum (D r : Nat) : geometricSum D r = powerSum D r := by\n  induction r with\n  | zero => rfl\n  | succ r ih =>\n    change 1 + D * geometricSum D r = powerSum D r + D ^ r\n    rw [← ih, Nat.add_comm 1]\n    exact geometricSum_balance D r\n",
      "replacement": ""
     },
     {
      "label": "weaken_sctb_omega",
-     "theorems_checked": 45,
+     "theorems_checked": "reviewed",
      "edit": "replace_first",
      "target": "theorem geometricSum_eq_powerSum (D r : Nat) : geometricSum D r = powerSum D r := by\n  induction r with\n  | zero => rfl\n  | succ r ih =>\n    change 1 + D * geometricSum D r = powerSum D r + D ^ r\n    rw [← ih, Nat.add_comm 1]\n    exact geometricSum_balance D r\n",
      "replacement": "theorem geometricSum_eq_powerSum : (0 : Nat) < 1 := by omega\n"
@@ -488,14 +488,14 @@
    "variants": [
     {
      "label": "remove_tm",
-     "theorems_checked": 8,
+     "theorems_checked": "reviewed_minus_1",
      "edit": "truncate_at_marker",
      "marker": "/-- Under the two moves, the polarised pairing",
      "tail": "end WitnessedDifference.TwoMoves\n"
     },
     {
      "label": "weaken_tm_to_true",
-     "theorems_checked": 9,
+     "theorems_checked": "reviewed",
      "edit": "truncate_at_marker",
      "marker": "/-- Under the two moves, the polarised pairing",
      "tail": "theorem polar_is_the_readout : True := True.intro\n\nend WitnessedDifference.TwoMoves\n",

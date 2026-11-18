@@ -56,6 +56,9 @@ defaultTargets = [
   "BookedPhase",
   "CheapPhases",
   "UnnamedStructureC2",
+  "Reasoning",
+  # Milestone 5 (DER-11500..11508): phase kernels, the Gauss-sum norm, site costs, the Cayley step and transfer sums; core only.
+  "PhaseKernels",
   # Milestone 8 (finite black holes); core only, no Mathlib.
   "BlackHoles"
 ]
@@ -896,6 +899,27 @@ name = "SnfRetirement"
 srcDir = "lean4"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
 
+# Milestone 10.1 (DER-13000): engine claims checked by the DAG terms rules; core only.
+[[lean_lib]]
+name = "Reasoning"
+srcDir = "lean4"
+roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity"]
+
+# Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
+[[lean_lib]]
+name = "PhaseKernels"
+srcDir = "lean4"
+roots = [
+  "PhaseKernels.QuadraticMassKeeping",
+  "PhaseKernels.GaussNorm",
+  "PhaseKernels.QuadraticCycle",
+  "PhaseKernels.RootOrderForced",
+  "PhaseKernels.HbarTurnQuantum",
+  "PhaseKernels.PlaceCostP5",
+  "PhaseKernels.SiteCost",
+  "PhaseKernels.CayleyStep",
+  "PhaseKernels.TransferSums"
+]
 [[lean_lib]]
 name = "BlackHoles"
 srcDir = "lean4"

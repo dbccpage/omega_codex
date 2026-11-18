@@ -21,13 +21,21 @@
     "lean4/WitnessedDifference/SignedCycleWeightBlocks.lean": "78fd2bed2649401010271de154501cb92f16ad7f60d35671364a76e3a517e466"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 22,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 38,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "closed_hol": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_cost": [
+      "propext",
+      "Quot.sound"
+    ],
     "arc_boundary_lower": [
       "propext",
       "Quot.sound"
@@ -37,6 +45,38 @@
       "Quot.sound"
     ],
     "split_boundary_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_strict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positive_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_of_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_of_nonpos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_flip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distance_ordered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_distance": [
       "propext",
       "Quot.sound"
     ],
@@ -67,11 +107,19 @@
       "propext",
       "Quot.sound"
     ],
+    "total_append": [
+      "propext",
+      "Quot.sound"
+    ],
     "aggregate_disjoint_total": [
       "propext",
       "Quot.sound"
     ],
     "aggregate_disjoint_normalization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fraction_add": [
       "propext",
       "Quot.sound"
     ],
@@ -91,6 +139,17 @@
       "propext",
       "Quot.sound"
     ],
+    "sum_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "glued_left": [
+      "propext"
+    ],
+    "glued_right": [
+      "propext",
+      "Quot.sound"
+    ],
     "split_circulation": [
       "propext",
       "Quot.sound"
@@ -100,6 +159,10 @@
       "Quot.sound"
     ],
     "split_sector_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_from_sector_potential": [
       "propext",
       "Quot.sound"
     ],

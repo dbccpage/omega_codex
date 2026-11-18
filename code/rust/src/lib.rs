@@ -55,14 +55,39 @@ pub const fn i128_mul_wide(a: i128, b: i128) -> (i128, u128) {
     }
 }
 
-/// Exact reduced rational number `num / den` with `den > 0`.
+/// Exact reduced rational number `num / den` with `den > 0` and `gcd(num, den) = 1`.
+///
+/// The fields are private to this crate, so outside it every value comes from
+/// [`ExactRat::new`] (which reduces and refuses a zero denominator), [`ExactRat::new_reduced`]
+/// or the integer constructors; derived `Eq` and `Hash` on the fields then agree with the
+/// cross-multiplied `Ord`. Read the parts with [`ExactRat::num`] and [`ExactRat::den`]. Code
+/// inside the crate can still build a raw value; its tests do so on purpose to exercise the
+/// validators that refuse malformed values.
 #[derive(Clone, Copy, PartialEq, Eq, Hash)]
 pub struct ExactRat {
-    pub num: i128,
-    pub den: i128,
+    num: i128,
+    den: i128,
 }
 
 impl ExactRat {
+    /// The numerator of the reduced form.
+    pub const fn num(&self) -> i128 {
+        self.num
+    }
+
+    /// The denominator of the reduced form; always positive.
+    pub const fn den(&self) -> i128 {
+        self.den
+    }
+
+    /// A literal already in lowest terms with a positive denominator, for constants. Panics
+    /// (a compile error when evaluated in a `const`) if `den <= 0`, `num == i128::MIN` or
+    /// `gcd(num, den) != 1`.
+    pub const fn new_reduced(num: i128, den: i128) -> Self {
+        assert!(den > 0 && num != i128::MIN && gcd_i128(num, den) == 1, "ExactRat::new_reduced needs lowest terms and den > 0");
+        Self { num, den }
+    }
+
     pub fn new(num: i128, den: i128) -> Result<Self, &'static str> {
         if den == 0 {
             return Err("zero denominator refused");

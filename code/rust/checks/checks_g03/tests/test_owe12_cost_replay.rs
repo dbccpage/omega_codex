@@ -613,7 +613,7 @@ fn lean_multi_ledger_formalization_receipt_and_axiom_custody() {
     let lean = src.read_text("lean4/AdmissionReplay.lean").unwrap();
     let receipt = J::parse(&src.read_text("dag/derivations/06_wdp/lean_receipts/admission_replay_verification.json").unwrap()).unwrap();
     assert!(receipt.g("verified").truthy());
-    assert_eq!(receipt.g("theorems_checked").as_i64(), Some(41));
+    assert_eq!(receipt.g("theorems_checked").as_i64(), Some(51));
     for def_name in [
         "structure GateCosts",
         "structure MultiLedgerWDPWorld",

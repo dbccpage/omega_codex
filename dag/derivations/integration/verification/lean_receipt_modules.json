@@ -5739,6 +5739,100 @@
       "receipt": "dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json"
     },
     {
+      "module": "PhaseKernels.QuadraticMassKeeping",
+      "namespace": "MassKeeping.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/quadratic_mass_keeping/lean.json"
+    },
+    {
+      "module": "PhaseKernels.GaussNorm",
+      "namespace": "MassKeeping.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.QuadraticMassKeeping"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/gauss_norm/lean.json"
+    },
+    {
+      "module": "PhaseKernels.QuadraticCycle",
+      "namespace": "QuadraticCycle.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/quadratic_cycle/lean.json"
+    },
+    {
+      "module": "PhaseKernels.RootOrderForced",
+      "namespace": "RootOrderForced.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/root_order_forced/lean.json"
+    },
+    {
+      "module": "PhaseKernels.HbarTurnQuantum",
+      "namespace": "HbarTurnQuantum.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/hbar_turn_quantum/lean.json"
+    },
+    {
+      "module": "PhaseKernels.PlaceCostP5",
+      "namespace": "PlaceCostP5.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/place_cost_p5/lean.json"
+    },
+    {
+      "module": "PhaseKernels.SiteCost",
+      "namespace": "MassKeeping.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.GaussNorm"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/site_cost/lean.json"
+    },
+    {
+      "module": "PhaseKernels.CayleyStep",
+      "namespace": "CayleyStep.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/cayley_step/lean.json"
+    },
+    {
+      "module": "PhaseKernels.TransferSums",
+      "namespace": "TransferSums.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/lean.json"
+    },
+    {
       "module": "CognitiveWarfare.Paper000Relational",
       "standalone": true,
       "namespace": "Paper000Relational.",
@@ -6244,6 +6338,20 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json"
+    },
+    {
+      "module": "Reasoning.ClaimTerms",
+      "namespace": "OmegaCodex.Reasoning.ClaimTerms.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json"
+    },
+    {
+      "module": "Reasoning.ObservationIdentity",
+      "namespace": "OmegaCodex.Reasoning.ObservationIdentity.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json"
     },
     {
       "module": "OmegaCodex.ReadoutDescent",

@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_e5_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e5_ -- --include-ignored",
   "exit_code": 0,
   "tests_passed": 3,
@@ -30,9 +30,9 @@
     "dag/derivations/09_information/der_9109/evidence/theorem_types.txt": "b1ea7083b6f74909c5c30b4f735c2c077e657e8674059bd466fed669a3ba253e",
     "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
-  "log_sha256": "b3a9da4fd7953dd448787eefbe20d3d4bf9eec7dc56135f5fb55454796ab3b2f",
+  "log_sha256": "1d21973477b197bfc3de8cd5f0e34d145f80c366b57a2633301826f1afdc724c",
   "scope": "All eight Boolean triples; arithmetic classes, Boolean normal forms and source/current Omega predicates agree with fresh Rust. No non-Boolean, empirical evaluator adequacy or complete publication migration claim."
 }

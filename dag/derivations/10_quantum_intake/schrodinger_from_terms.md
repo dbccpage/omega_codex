@@ -59,10 +59,10 @@ appendix), not on main; **imagined** / **owed** = no Lean; **none** = no node.
 | 7 Phase | phase of a path = z^(action); costs add, phases multiply | DER-343, DER-176, DER-262 | L+R; a root of exact order N is a term (DER-176); every dyadic order owed (OWE-49); the circle owed (OWE-48) |
 | 8 Amplitudes add | sum over middle configurations; composition of path sums | DER-344 `amp_compose` | L+R on the term OWE-118 (amplitudes add) |
 | 9 Quadratic kernel composes | two steps of cost a(Δx)² = one step of cost a·2⁻¹(Δx)² times an end-free factor at odd N = 2h + 1 (2⁻¹ = h + 1 mod N); at N = 2 the endpoint coefficient is a itself; DER-345 gives an explicit N = 4 counterexample (z = i) to the composition rule | DER-347 `quadratic_middle_sum` (odd N), `two_units_middle_sum` (N = 2), DER-345 `fourth_period_obstruction` | L+R; the factor (a Gauss sum) is not evaluated |
-| 10 Mass keeping | which step costs give a kernel K with K K† = N·I (scaled; read in Z[ζ_p] with ζ* = ζ⁻¹) | this note | scratch (p = 3, 5, 7); Gauss-sum modulus owed (OWE-3123) |
+| 10 Mass keeping | which step costs give a kernel K with K K† = N·I (scaled; read in Z[ζ_p] with ζ* = ζ⁻¹) | DER-11500, DER-11501 | L+R for the quadratic cost; the converse is a census at p = 3, 5, 7 (OWE-9500); the prime Gauss-sum norm is DER-11501, the rest of OWE-3123 owed |
 | 11 Plane waves | characters of Z/N | DER-174 | L |
 | 12 Quadratic in momentum | K e_k = G(a) z^(−k²/(4a)) e_k on Z/p, i.e. (K e_k)(x) = G(a) z^(kx − k²/(4a)) | this note | scratch (p = 3, 5, 7, 11) |
-| 13 Potential | a site phase z^(−V(x)) inside the sum | DER-345 gauge covariance covers end factors only | none |
+| 13 Potential | a site phase z^(−V(x)) inside the sum | DER-11506: at one step V drops out of every row pair, so mass keeping does not select it; a site-dependent quadratic coefficient breaks mass keeping, the drift may vary only by a permutation; DER-345 covers end factors | L+R for one step; a potential between steps not claimed |
 | 14 Limit | finite path sum → integral, difference → derivative, i ħ ∂ψ/∂t = … | OWE-120 (items 1–4), OWE-46 | owed |
 | 15 ħ, m | units per turn and the cost coefficient as physical constants | none | none |
 | 16 Born rule | weights = squared amplitudes in general | IMG-04 | imagined |
@@ -116,7 +116,7 @@ G(a) = Σ_d z^(a d²): K e_k = G(a) · z^(e − (k + b)²/(4a)) · e_k, or in co
 (K e_k)(x) = G(a) · z^(kx + e − (k + b)²/(4a)). With b = e = 0 the eigenvalue is
 G(a) · z^(−k²/(4a)), and the eigenphase is quadratic in the momentum index k. Checked
 exactly as count vectors for every a ≠ 0, b, e, k and site x at p = 3, 5, 7
-(`plane_wave_law_general_cost_p3_p5_p7` in `phase_kernels_swarm/quadratic_mass_keeping.rs`;
+(`plane_wave_law_general_cost_p3_p5_p7` in `checks_g07/tests/test_quadratic_mass_keeping.rs`;
 b = e = 0 also at p = 11); `doubled_spatial_factor_is_wrong` guards the formula an
 earlier draft printed. Completing the square is the finite trace of the Legendre
 transform: over the reals with a > 0 the maximum of kv − av² is k²/(4a); over Z/p there
@@ -150,12 +150,21 @@ common Gauss phase and need not give period p. The L2 form
 (DER-9700) is on main; the conjugate pairing that makes K† meaningful is IMG-03
 (imagined). The chatbot is right that this is not forced by L1 plus L2 alone.
 
+A time step from a generator, not a kernel: for self-adjoint `H` the Euler step
+`I − iτH` has `U* U = I + τ² H²`, so it keeps the norm only when `H² = 0`; the Cayley
+(implicit midpoint) step `(I + iτH/2)⁻¹ (I − iτH/2)` is unitary and keeps `⟨H⟩` exactly,
+given the stated inverse (DER-11507; the inverse over `Q(i)` is OWE-9504). For
+`H = (3/2) Z + 2 X` at `τ = 4/5` it is `−i(3Z + 4X)/5`. Signed closed-path sums of an Euler
+transfer are bounded by the absolute ones, and on the two-fermion triangle the gap comes from
+six negative paths of 27 (DER-11508).
+
 ### (4) Why this particular action
 
 Free part: within the census, given translation invariance and mass keeping on Z/p,
 the step cost is forced up to a, b, e (p ≤ 7 checked). The potential V is not forced:
-nothing on main puts a site-dependent phase inside the sum (Step 13). The chatbot's
-claim holds for V, and is sharper than it said for the kinetic part.
+at one step it drops out of every row pair (DER-11506, Step 13), while a quadratic
+coefficient that changes from site to site breaks mass keeping. The chatbot's claim holds
+for V, and is sharper than it said for the kinetic part.
 
 ## 4. What a functional is
 
@@ -194,14 +203,15 @@ evolution with a dispersion quadratic in momentum: the finite shape of W4, which
 whiteboard had to put in by hand.
 
 **Not yet:** the differential equation (OWE-120), ħ and m (none), the potential
-(none), the conjugate pairing (IMG-03), the Born rule (IMG-04). Superposition (W5) and
+between steps (DER-11506 covers one step), the conjugate pairing (IMG-03), the Born rule (IMG-04). Superposition (W5) and
 mass keeping are terms we hold, not results.
 
 **Shortest next obligation.** Register one node, "Mass-keeping shift-invariant phase
 kernels on Z/p are the quadratic ones": (a) Lean core-only for every odd prime p, the
 easy direction (quadratic ⇒ c(x+a) − c(x) is a bijection ⇒ K K† = p·I, using the
 character sum of DER-176) and the plane-wave law by the shift reindexing already in
-DER-347; this also gives |G(a)|² = p and discharges OWE-3123 for prime p; (b) the Rust
+DER-347; this also gives |G(a)|² = p for prime p (now DER-11501; OWE-3123 stays open for
+prime powers and the sign law); (b) the Rust
 census of the appendix for p = 3, 5, 7 as the check of the hard direction, with the
 general prime case recorded as a cited theorem. Before OWE-120 item 2 (the limit),
 specify a family of finite kernels, maps between their state spaces, compatible
@@ -228,9 +238,9 @@ K(x, y) = ζ^(x σ(y)), c(x, d) = x σ(x + d) mod 5. K is a column-permuted Four
 so K K† = 5·I. Every member of the family above has W(x, y) = c(x, y − x) of the form
 P(x) + Q(y) − 2axy, whose mixed difference is the constant −2a; this W has mixed
 differences (2, 4, 2, 1, 1) along y, and second differences in d at d = 0 of
-(0, 3, 3, 0, 4), varying with the site. Lean `phase_kernels_swarm/PlaceCostP5.lean`
+(0, 3, 3, 0, 4), varying with the site. Lean `lean4/PhaseKernels/PlaceCostP5.lean`
 (`rows_flat`, `rep_mixed`, `not_rep`; core-only, axioms within propext and Quot.sound)
-and Rust `place_cost_p5.rs` (original suite: 8 tests; review regressions below).
+and Rust `checks_g07/tests/test_place_cost_p5.rs` (original suite: 8 tests; review regressions below; DER-11505).
 
 Why p = 3 closed: every K = ζ^(x σ(y)) keeps mass, and its mixed differences are
 σ(y + 1) − σ(y), constant iff σ is affine. All 6 permutations of Z/3 are affine; of the
@@ -308,9 +318,9 @@ Four proposers, one adversary each, one refine round (12 agents). All four survi
 the attack in a narrowed form. Each has a core-only Lean file (imports only `Init`,
 axioms within propext and Quot.sound, no sorry, no native_decide) and a Rust test file
 (integers only); both were re-run by the adversary and again by the thread on
-2026-11-17. The files sit in [`phase_kernels_swarm/`](phase_kernels_swarm/) next to
-this write-up, **unregistered**: no DAG node, no lake target, no cargo target yet (see
-"Next"). All five Lean files and five Rust files, with the review regressions, were
+2026-11-17. On 2026-11-18 the files were registered as DER-11500 to DER-11505, with
+the Lean in `lean4/PhaseKernels/` and the Rust in the kernels crate (see "Next" and
+[`phase_kernels/`](phase_kernels/README.md)). All five Lean files and five Rust files, with the review regressions, were
 rerun on 2026-11-17 (Lean 4.33.0, axioms within propext and Quot.sound; rustc 1.97.0):
 Rust tests 5 (ħ), 12 (place cost), 5 (cycle), 8 (mass keeping), 6 (root order) pass.
 The test counts named below are the original suites. Each paragraph gives its bounds
@@ -382,11 +392,12 @@ period p for K, period p for U = K/G(a)). The reduced denominator of the quadrat
 coefficient is D(N), while its reduced numerator remains free. A cost-unit change
 does not determine a physical ħ. The number of sites N is still not fixed here.
 
-**Next.** Register these as DAG nodes, moving their Lean from `phase_kernels_swarm/`
-into `lean4/` and their Rust into `code/rust`, as its own change. That waited on the
-terms rename of the DAG schema (#288), which landed on main as a76e3013, so it is now
-unblocked. `PlaceCostP5.lean` and `place_cost_p5.rs` (§6) came from the review, not the
-swarm, and go with them. Section 6 now
+**Next.** Registered on 2026-11-18 (milestone 5.1 and 5.2): DER-11500 mass keeping,
+DER-11501 the Gauss-sum norm `G · G⁻ = p` at every odd prime (new, Lean), DER-11502 the
+cycle, DER-11503 the root order, DER-11504 the turn units, DER-11505 the place cost at
+p = 5, with OWE-9500 (the converse for every odd prime), OWE-9501 (every modulus M) and
+OWE-9502 (place cost beyond p = 5) owed; see [`phase_kernels/`](phase_kernels/README.md).
+`PlaceCostP5.lean` (§6) came from the review, not the swarm. Section 6 now
 answers the fixed-coordinate question negatively and records the full p = 5
 canonical census. `experiments/swarm3/problems/phase_kernels_place_cost.md` fixes the broader
 family and asks what survives beyond that checked finite scope.
@@ -429,9 +440,9 @@ fn main() {
 
 Output: `p=3: 18, 18, 0`; `p=5: 100, 100, 0`; `p=7: 294, 294, 0`. This program does not
 check the plane-wave law; the executable check is in
-`phase_kernels_swarm/quadratic_mass_keeping.rs` (`plane_wave_law_p3_p5_p7_p11`,
+`checks_g07/tests/test_quadratic_mass_keeping.rs` (`plane_wave_law_p3_p5_p7_p11`,
 `plane_wave_law_general_cost_p3_p5_p7`, `doubled_spatial_factor_is_wrong`), run with
-`rustc --edition 2021 --test quadratic_mass_keeping.rs -o t && ./t`: 8 passed.
+`cargo test --offline -p checks_g07 --test test_quadratic_mass_keeping`: 9 passed.
 
 ### Place-dependent census (p = 3)
 
