@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Which power chart keeps weight under two-sector mixing (Milestone 3.6)
+
+[DER-12300](atlas_claim_ledger.md#der-12300), with [OWE-10300](atlas_claim_ledger.md#owe-10300); bears on [IMG-03](atlas_claim_ledger.md#img-03). [Derivation](../dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md).
+
+Registered `lean4/WitnessedDifference/PowerChartSelector.lean` (27 theorems, core only, imports WitnessedDifference.TwoMoves, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/power_chart_selector.rs`. For exponent p >= 1 and positive weights, the chart w0 |a|^p + w1 |b|^p keeps weight under (a, b) to (a + b, a - b) exactly when the weights are equal and p = 2, at scale 2. L1, unequal weights, exponent 0, zero weights and the swap are recorded as countermodels. Inside this class the laws OWE-15 and OWE-14 name hold; OWE-16 does not follow. Four-point Parseval on Gaussian integers is checked. IMG-03 now also holds on `mixing_weight_keeping_terms`, owed by OWE-10300. No obligation is discharged.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

@@ -556,6 +556,8 @@ roots = [
   "WitnessedDifference.RepairPieces",
   # Gauges additive on disjoint supports are weighted L1 (DER-11040); core only.
   "WitnessedDifference.DisjointAdditiveGauge",
+  # Power chart kept by two-sector mixing: the conditional selector (DER-12300); core only.
+  "WitnessedDifference.PowerChartSelector",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",

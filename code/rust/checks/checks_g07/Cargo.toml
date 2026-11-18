@@ -341,3 +341,8 @@ required-features = ["grp_c"]
 name = "test_disjoint_additive_gauge"
 path = "tests/test_disjoint_additive_gauge.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_power_chart_selector"
+path = "tests/test_power_chart_selector.rs"
+required-features = ["grp_c"]
