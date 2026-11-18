@@ -6597,6 +6597,34 @@
         "WitnessedDifference.AdmissionCount"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_succession_translation_totals_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WitnessedIdentityGroupoid",
+      "namespace": "WitnessedDifference.WitnessedIdentityGroupoid.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.PresentationIdentity"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_witnessed_identity_groupoid_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ReadoutPathDescent",
+      "namespace": "WitnessedDifference.ReadoutPathDescent.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.WitnessedIdentityGroupoid",
+        "Reasoning.ReportDescent"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_readout_path_descent_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WitnessedUnivalencePrice",
+      "namespace": "WitnessedDifference.WitnessedUnivalencePrice.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.WitnessedIdentityGroupoid"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_witnessed_univalence_price_verification.json"
     }
   ]
 }
