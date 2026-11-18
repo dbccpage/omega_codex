@@ -1,8 +1,10 @@
 //! Run the actual Lean walk and check its declared corpus with the finite oracle (former
 //! tests/test_admission_replay.py).
 //!
-//! These tests need `lake` on PATH; without it each prints a line beginning `skipped` and
-//! passes, as the Python tests were skipped. The build and the walk have a 60 second limit
+//! These tests need `lake` on PATH. Without it they fail, so a passing run means the Lean
+//! comparison executed. Set `OMEGA_ALLOW_LEAN_SKIP=1` to let a machine without Lean skip them;
+//! each then prints a line beginning `SKIPPED (not executed)` and returns (review of
+//! 2026-11-17, finding 7: a skipped comparison must not read as an executed one). The build and the walk have a 60 second limit
 //! each, so the Lean library must already be built.
 
 use checks_g07::check_admission_replay::{run, run_walk};
@@ -19,8 +21,11 @@ fn lake_on_path() -> bool {
 fn walk(test: &str) -> Option<&'static J> {
     static WALKED: OnceLock<J> = OnceLock::new();
     if !lake_on_path() {
-        eprintln!("skipped {test}: Live replay checks require the pinned Lean toolchain");
-        return None;
+        if std::env::var("OMEGA_ALLOW_LEAN_SKIP").as_deref() == Ok("1") {
+            eprintln!("SKIPPED (not executed) {test}: live replay checks require the pinned Lean toolchain");
+            return None;
+        }
+        panic!("{test}: lake is not on PATH, so the Lean replay comparison cannot run; install the pinned toolchain or set OMEGA_ALLOW_LEAN_SKIP=1 to skip explicitly");
     }
     Some(WALKED.get_or_init(|| {
         // Build is explicit so stale oleans cannot stand in for current source.

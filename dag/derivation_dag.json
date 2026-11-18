@@ -557,7 +557,7 @@
       "module": "AdmissionReplay",
       "source": "lean4/AdmissionReplay.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/admission_replay_verification.json",
-      "theorems_checked": 41,
+      "theorems_checked": 51,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -703,7 +703,7 @@
       "module": "WitnessedDifference.SparseChainTransportBounds",
       "source": "lean4/WitnessedDifference/SparseChainTransportBounds.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json",
-      "theorems_checked": 45,
+      "theorems_checked": 53,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -732,7 +732,7 @@
       "module": "WitnessedDifference.Obstruction",
       "source": "lean4/WitnessedDifference/Obstruction.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_obstruction_verification.json",
-      "theorems_checked": 31,
+      "theorems_checked": 33,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -972,7 +972,7 @@
       "module": "WitnessedDifference.GuardedScheduleTopology",
       "source": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_guarded_schedule_topology_verification.json",
-      "theorems_checked": 29,
+      "theorems_checked": 37,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -982,7 +982,7 @@
       "module": "WitnessedDifference.CountingCost",
       "source": "lean4/WitnessedDifference/CountingCost.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_counting_cost_verification.json",
-      "theorems_checked": 6,
+      "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1012,7 +1012,7 @@
       "module": "WitnessedDifference.BookkeepingObstruction",
       "source": "lean4/WitnessedDifference/BookkeepingObstruction.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_bookkeeping_obstruction_verification.json",
-      "theorems_checked": 3,
+      "theorems_checked": 4,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1022,7 +1022,7 @@
       "module": "WitnessedDifference.TwoMoves",
       "source": "lean4/WitnessedDifference/TwoMoves.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_two_moves_verification.json",
-      "theorems_checked": 9,
+      "theorems_checked": 24,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1062,7 +1062,7 @@
       "module": "WitnessedDifference.Observer",
       "source": "lean4/WitnessedDifference/Observer.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_observer_verification.json",
-      "theorems_checked": 4,
+      "theorems_checked": 8,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1436,7 +1436,7 @@
       "module": "WitnessedDifference.AmplitudeBridge",
       "source": "lean4/WitnessedDifference/AmplitudeBridge.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_amplitude_bridge_verification.json",
-      "theorems_checked": 48,
+      "theorems_checked": 49,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1486,7 +1486,7 @@
       "module": "WitnessedDifference.ClassicalCorner",
       "source": "lean4/WitnessedDifference/ClassicalCorner.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_classical_corner_verification.json",
-      "theorems_checked": 29,
+      "theorems_checked": 31,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1506,7 +1506,7 @@
       "module": "WitnessedDifference.ComplexGrowth",
       "source": "lean4/WitnessedDifference/ComplexGrowth.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_complex_growth_verification.json",
-      "theorems_checked": 12,
+      "theorems_checked": 14,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1556,7 +1556,7 @@
       "module": "WitnessedDifference.Composition",
       "source": "lean4/WitnessedDifference/Composition.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_composition_verification.json",
-      "theorems_checked": 15,
+      "theorems_checked": 16,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1566,7 +1566,7 @@
       "module": "WitnessedDifference.Core",
       "source": "lean4/WitnessedDifference/Core.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_core_verification.json",
-      "theorems_checked": 6,
+      "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1686,7 +1686,7 @@
       "module": "WitnessedDifference.GuardedChainTransport",
       "source": "lean4/WitnessedDifference/GuardedChainTransport.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_guarded_chain_transport_verification.json",
-      "theorems_checked": 40,
+      "theorems_checked": 46,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1706,7 +1706,7 @@
       "module": "WitnessedDifference.InstrumentAdapter",
       "source": "lean4/WitnessedDifference/InstrumentAdapter.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_instrument_adapter_verification.json",
-      "theorems_checked": 16,
+      "theorems_checked": 19,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1886,7 +1886,7 @@
       "module": "WitnessedDifference.Routing",
       "source": "lean4/WitnessedDifference/Routing.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_routing_verification.json",
-      "theorems_checked": 2,
+      "theorems_checked": 4,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1906,7 +1906,7 @@
       "module": "WitnessedDifference.ToleranceAdapter",
       "source": "lean4/WitnessedDifference/ToleranceAdapter.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_tolerance_adapter_verification.json",
-      "theorems_checked": 25,
+      "theorems_checked": 26,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1946,7 +1946,7 @@
       "module": "WitnessedDifference.WdpBatch2",
       "source": "lean4/WitnessedDifference/WdpBatch2.lean",
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch2_verification.json",
-      "theorems_checked": 27,
+      "theorems_checked": 29,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -2055,7 +2055,7 @@
       "module": "WitnessedDifference.PairExcessCost",
       "source": "lean4/WitnessedDifference/PairExcessCost.lean",
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_pair_excess_cost_verification.json",
-      "theorems_checked": 94,
+      "theorems_checked": 96,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3456,7 +3456,7 @@
       "module": "WitnessedDifference.DropOneImports",
       "source": "lean4/WitnessedDifference/DropOneImports.lean",
       "receipt": "dag/derivations/integration/lean_receipts/wdp_drop_one_imports_verification.json",
-      "theorems_checked": 52,
+      "theorems_checked": 76,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3595,7 +3595,7 @@
       "module": "WitnessedDifference.EditableChordSquare",
       "source": "lean4/WitnessedDifference/EditableChordSquare.lean",
       "receipt": "dag/derivations/03_finite_obstruction/lean_receipts/EditableChordSquare.verification.json",
-      "theorems_checked": 9,
+      "theorems_checked": 23,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3605,7 +3605,7 @@
       "module": "WitnessedDifference.HiddenChordSquare",
       "source": "lean4/WitnessedDifference/HiddenChordSquare.lean",
       "receipt": "dag/derivations/03_finite_obstruction/lean_receipts/HiddenChordSquare.verification.json",
-      "theorems_checked": 7,
+      "theorems_checked": 9,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3615,7 +3615,7 @@
       "module": "WitnessedDifference.PricedHiddenChordSquare",
       "source": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
       "receipt": "dag/derivations/03_finite_obstruction/lean_receipts/PricedHiddenChordSquare.verification.json",
-      "theorems_checked": 9,
+      "theorems_checked": 21,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3674,7 +3674,7 @@
       "module": "WitnessedDifference.PathSumExtensions",
       "source": "lean4/WitnessedDifference/PathSumExtensions.lean",
       "receipt": "dag/derivations/integration/lean_receipts/wdp_path_sum_extensions_verification.json",
-      "theorems_checked": 7,
+      "theorems_checked": 14,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3684,7 +3684,7 @@
       "module": "IncidenceBudgets",
       "source": "lean4/IncidenceBudgets.lean",
       "receipt": "dag/derivations/integration/lean_receipts/incidence_budgets_verification.json",
-      "theorems_checked": 3,
+      "theorems_checked": 6,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3694,7 +3694,7 @@
       "module": "WitnessedDifference.FamilyRelations",
       "source": "lean4/WitnessedDifference/FamilyRelations.lean",
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_family_relations_verification.json",
-      "theorems_checked": 7,
+      "theorems_checked": 14,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3704,7 +3704,7 @@
       "module": "WitnessedDifference.ComponentHolonomy",
       "source": "lean4/WitnessedDifference/ComponentHolonomy.lean",
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_component_holonomy_verification.json",
-      "theorems_checked": 3,
+      "theorems_checked": 10,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -3714,7 +3714,7 @@
       "module": "IncidenceGraphBudgets",
       "source": "lean4/IncidenceGraphBudgets.lean",
       "receipt": "dag/derivations/08_spine/lean_receipts/incidence_graph_budgets_verification.json",
-      "theorems_checked": 2,
+      "theorems_checked": 4,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4228,7 +4228,7 @@
       "module": "WitnessedDifference.ClockComparison",
       "source": "lean4/WitnessedDifference/ClockComparison.lean",
       "receipt": "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json",
-      "theorems_checked": 18,
+      "theorems_checked": 28,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4500,7 +4500,7 @@
       "module": "WitnessedDifference.PairedPartnerReturn",
       "source": "lean4/WitnessedDifference/PairedPartnerReturn.lean",
       "receipt": "dag/derivations/06_wdp/paired_partner_return/lean.json",
-      "theorems_checked": 10,
+      "theorems_checked": 17,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4510,7 +4510,7 @@
       "module": "WitnessedDifference.RepairMassBridge",
       "source": "lean4/WitnessedDifference/RepairMassBridge.lean",
       "receipt": "dag/derivations/06_wdp/repair_mass_bridge/lean.json",
-      "theorems_checked": 22,
+      "theorems_checked": 38,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4520,7 +4520,7 @@
       "module": "WitnessedDifference.ReturnPairingBridge",
       "source": "lean4/WitnessedDifference/ReturnPairingBridge.lean",
       "receipt": "dag/derivations/06_wdp/return_pairing_bridge/lean.json",
-      "theorems_checked": 11,
+      "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4530,7 +4530,7 @@
       "module": "WitnessedDifference.ConditionalCoordinateLift",
       "source": "lean4/WitnessedDifference/ConditionalCoordinateLift.lean",
       "receipt": "dag/derivations/06_wdp/conditional_coordinate_lift/lean.json",
-      "theorems_checked": 12,
+      "theorems_checked": 14,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4540,7 +4540,7 @@
       "module": "WitnessedDifference.SignedBellReconstruction",
       "source": "lean4/WitnessedDifference/SignedBellReconstruction.lean",
       "receipt": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/lean.json",
-      "theorems_checked": 7,
+      "theorems_checked": 14,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4550,7 +4550,7 @@
       "module": "WitnessedDifference.NoisyTriangleMarginals",
       "source": "lean4/WitnessedDifference/NoisyTriangleMarginals.lean",
       "receipt": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json",
-      "theorems_checked": 4,
+      "theorems_checked": 9,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4740,7 +4740,7 @@
       "module": "WitnessedDifference.IncrementalF2Repair",
       "source": "lean4/WitnessedDifference/IncrementalF2Repair.lean",
       "receipt": "dag/derivations/11_registered_modules/incremental_f2_repair/lean.json",
-      "theorems_checked": 47,
+      "theorems_checked": 66,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4760,7 +4760,7 @@
       "module": "NumberTheory.FermatPrimes",
       "source": "lean4/NumberTheory/FermatPrimes.lean",
       "receipt": "dag/derivations/11_registered_modules/fermat_primes/lean.json",
-      "theorems_checked": 59,
+      "theorems_checked": 86,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4770,7 +4770,7 @@
       "module": "OmegaCodex.WitnessedPackageComposition",
       "source": "lean4/OmegaCodex/WitnessedPackageComposition.lean",
       "receipt": "dag/derivations/11_registered_modules/witnessed_package_composition/lean.json",
-      "theorems_checked": 156,
+      "theorems_checked": 354,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5520,7 +5520,7 @@
       "module": "WitnessedDifference.H3SeedBaseSecond",
       "source": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_base_second.json",
-      "theorems_checked": 32,
+      "theorems_checked": 162,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5540,7 +5540,7 @@
       "module": "WitnessedDifference.H3SeedSeventeenFamily",
       "source": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeen_family.json",
-      "theorems_checked": 25,
+      "theorems_checked": 57,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5880,7 +5880,7 @@
       "module": "CognitiveWarfare.Source.BoundedLoss",
       "source": "lean4/CognitiveWarfare/Source/BoundedLoss.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/bounded_loss_verification.json",
-      "theorems_checked": 135,
+      "theorems_checked": 151,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5900,7 +5900,7 @@
       "module": "CognitiveWarfare.Source.ContextGraphBoundary",
       "source": "lean4/CognitiveWarfare/Source/ContextGraphBoundary.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/context_graph_boundary_verification.json",
-      "theorems_checked": 18,
+      "theorems_checked": 36,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5910,7 +5910,7 @@
       "module": "CognitiveWarfare.Source.JointReportStopping",
       "source": "lean4/CognitiveWarfare/Source/JointReportStopping.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/joint_report_stopping_verification.json",
-      "theorems_checked": 8,
+      "theorems_checked": 14,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5930,7 +5930,7 @@
       "module": "CognitiveWarfare.Source.CapBoundedElimination",
       "source": "lean4/CognitiveWarfare/Source/CapBoundedElimination.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/cap_bounded_elimination_verification.json",
-      "theorems_checked": 3,
+      "theorems_checked": 5,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5950,7 +5950,7 @@
       "module": "CognitiveWarfare.Source.CheckedArchive",
       "source": "lean4/CognitiveWarfare/Source/CheckedArchive.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/checked_archive_verification.json",
-      "theorems_checked": 2,
+      "theorems_checked": 5,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5970,7 +5970,7 @@
       "module": "CognitiveWarfare.Source.InterventionPlanning",
       "source": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/intervention_planning_verification.json",
-      "theorems_checked": 43,
+      "theorems_checked": 47,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -5990,7 +5990,7 @@
       "module": "CognitiveWarfare.Source.FiniteSupportGluing",
       "source": "lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/finite_support_gluing_verification.json",
-      "theorems_checked": 18,
+      "theorems_checked": 21,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -6000,7 +6000,7 @@
       "module": "CognitiveWarfare.Source.LatencyEndpoints",
       "source": "lean4/CognitiveWarfare/Source/LatencyEndpoints.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/latency_endpoints_verification.json",
-      "theorems_checked": 62,
+      "theorems_checked": 76,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -6010,7 +6010,7 @@
       "module": "CognitiveWarfare.Source.ReportFibers",
       "source": "lean4/CognitiveWarfare/Source/ReportFibers.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/report_fibers_verification.json",
-      "theorems_checked": 19,
+      "theorems_checked": 28,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -6020,7 +6020,7 @@
       "module": "CognitiveWarfare.Source.ReportGroundedRanking",
       "source": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/report_grounded_ranking_verification.json",
-      "theorems_checked": 33,
+      "theorems_checked": 40,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -6030,7 +6030,7 @@
       "module": "CognitiveWarfare.Source.SharedReportRanking",
       "source": "lean4/CognitiveWarfare/Source/SharedReportRanking.lean",
       "receipt": "dag/derivations/cw_migration/lean_receipts/shared_report_ranking_verification.json",
-      "theorems_checked": 6,
+      "theorems_checked": 20,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -7076,7 +7076,12 @@
         "S0_lean_core_host",
         "S2_symmetric_closure"
       ],
-      "defines_terms": []
+      "defines_terms": [],
+      "claim_alignment": {
+        "status": "MISMATCH",
+        "reviewed": "2026-11-17",
+        "note": "The statement says internal observation-only procedures give identical outputs on both slots. The recorded theorems compare two supplied models of one presentation pair, one referent or two (atlas, Gaps in the evidence). Not restated in this pass."
+      }
     },
     {
       "id": "DER-05",
@@ -7381,7 +7386,7 @@
         "OQ-03",
         "RT-02"
       ],
-      "statement": "Out of 2^10 = 1024 truth tables for (x', m') = F(x, m, e), 16 satisfy two-step retention (8 state updates x 2 output readouts), and 4 satisfy idle drift-freeness and slot symmetry; a law in the 16\\4 slice that flips m on idle steps loses retention at 2 idle steps, whereas drift-free laws preserve memory across arbitrary idle horizons k >= 0.",
+      "statement": "Over the 1024 packets (16 updates x 4 readouts x 16 comparison relations, each a bit mask) enumerated in RetentionAndRefusal, exactly 16 retain the distinction over two steps (oq03_retaining_count_eq_16), the same 16 as the four-condition characterization (oq03_char_four_count_eq_16, oq03_retains_iff_four_conditions), and exactly 4 are idle drift-free and slot symmetric (oq03_drift_free_symmetric_count_eq_4), each of which retains (oq03_drift_free_implies_retains). The retaining packet (9, 2, 9) reads differently after one and after two idle steps (rt02_idle_drift_flips_on_two_steps), while an idle-identity update keeps m for any number of idle steps (rt02_drift_free_all_idle_steps). The packets are not all Boolean maps F : Bool^3 -> Bool^2 (there are 4^8 = 65536 of those); no encoding of such maps as packets is stated.",
       "artifacts": {
         "lean_file": "lean4/RetentionAndRefusal.lean",
         "lean_theorems": [
@@ -7412,7 +7417,12 @@
         "S4_retention_state_bit",
         "M3_step_history_dynamics"
       ],
-      "defines_terms": []
+      "defines_terms": [],
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: 1024 = 2^10 truth tables for (x', m') = F(x, m, e). The Lean census is of 16 x 4 x 16 packets; restated to name that class."
+      }
     },
     {
       "id": "DER-11",
@@ -8541,7 +8551,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Omega Regime4-to-WitnessedDifference Admission Replay Adapter, Occurrence Pricing, and 365-Case Bounded Corpus",
-      "statement": "In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and separation retention across composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in code/rust/checks/checks_g07/src/bin/check_admission_replay.rs.",
+      "statement": "In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and endpoint readouts of composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation; the last takes separation at the final regime as a premise and returns it at the replayed endpoint, so it carries no separation from the initial regime forward, and an accepted event can collapse a separated pair: newInst 0 [2] takes R3_round1, where 0 and 2 are separable, to R3_round2_recollapse, where they are collapsed, rt09_unrequested_pair_recollapse_witness in MinimalSeparation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in code/rust/checks/checks_g07/src/bin/check_admission_replay.rs.",
       "research_map_refs": [
         "N16",
         "N18",
@@ -8615,7 +8625,12 @@
           "dag/derivations/06_wdp/der_33_omega_admission_replay_wdp_bridge.md"
         ]
       },
-      "defines_terms": []
+      "defines_terms": [],
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: separation retention across composed histories. history_keeps_separation assumes separation at the final state; restated to endpoint readout, with the recollapse counterexample named. A guarded persistence theorem is not stated in Lean."
+      }
     },
     {
       "id": "DER-34",
@@ -10836,7 +10851,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Constructive Dyadic Refinement Towers, Binary Restriction Fibers, and Compatible Projective Cochains",
-      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.DyadicPresentation (15 theorems, zero sorry, zero Classical.choice): formalizes dyadic cell refinement towers, two-branch binary extension fibers 2*k and 2*k+1, and projective restriction compatibility relating to OWE-10.",
+      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.DyadicPresentation (15 theorems, zero sorry, zero Classical.choice): dyadic cell orders with inclusion and restriction maps and their composition and pairing compatibility, and the binary restriction fibre: for a < N and b < 2N, b mod N = a iff b = a or b = a + N (restriction_fiber), the two extensions a and a + N being distinct and both restricting to a (lower_extension_restricts, upper_extension_restricts, extensions_distinct), with no unique adjacent extension (no_unique_adjacent_extension); projective restriction compatibility relates to OWE-10. Not established here: the fibre {2a, 2a + 1} of the interleaved binary convention, or a reindexing between the two conventions.",
       "research_map_refs": [
         "N23",
         "N25",
@@ -10883,7 +10898,12 @@
           "code/rust/src/presentation/completions/dyadic.rs"
         ]
       },
-      "defines_terms": []
+      "defines_terms": [],
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: extension fibres 2k and 2k+1. restriction_fiber gives the fibre a, a + N; restated to that fibre."
+      }
     },
     {
       "id": "DER-68",
@@ -11710,7 +11730,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Bare Counting with Disjoint Additivity Forces an l1 Cost on a Declared Window",
-      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 6 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 12 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
       "research_map_refs": [
         "N14",
         "OQ-07",
@@ -11731,7 +11751,13 @@
           "iabs_neg",
           "cost_nonneg",
           "counting_cost_forced",
-          "counting_cost_forced_weighted"
+          "counting_cost_forced_weighted",
+          "single_sector_int",
+          "single_sector_nat",
+          "single_sector_zero",
+          "weighted_sector_int",
+          "weighted_sector_nat",
+          "weighted_sector_zero"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -11928,7 +11954,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Self-Dual Nonnegative Cone Reducibility and Order-8 Counting Symmetry Obstruction",
-      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 3 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 4 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).",
       "research_map_refs": [
         "N20",
         "RT-11"
@@ -11945,7 +11971,8 @@
         "lean_theorems": [
           "nonneg_pairs_self_dual",
           "nonneg_splits_with_zero_pairing",
-          "cost_preserving_is_signed_permutation"
+          "cost_preserving_is_signed_permutation",
+          "iabs_add_eq_one"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -11969,7 +11996,7 @@
       "bucket": "DERIVED",
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "Conditional Closure Under the Two Moves: Polar Bi-Additivity, Integer Homogeneity, Capacity Bound, Reciprocity, and Readout Uniqueness",
-      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 9 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 <= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 24 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 <= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).",
       "research_map_refs": [
         "N20",
         "N29",
@@ -11996,7 +12023,22 @@
           "four_N_linear_comb",
           "law_implies_capacity_bound",
           "law_implies_reciprocity",
-          "polar_is_the_readout"
+          "polar_is_the_readout",
+          "N_double",
+          "N_neg",
+          "N_nonneg",
+          "N_zero",
+          "add_sub_add_sub",
+          "add_sub_rearrange_neg",
+          "add_sub_rearrange_pos",
+          "polar_diag",
+          "polar_nat_homogeneous",
+          "polar_neg_left",
+          "polar_sum_diff",
+          "polar_symm",
+          "polar_zero_left",
+          "sub_add_sub",
+          "sub_self"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -12411,6 +12453,8 @@
         "closure_charge_le_opnorm_mul_phi",
         "closure_ratio_bound_of_infimum",
         "closure_ratio_signature",
+        "sumOver_nil",
+        "sumOver_cons",
         "sumOver_add",
         "sumOver_le",
         "mul_le_weight_mul_qabs",
@@ -12449,6 +12493,8 @@
           "closure_charge_le_opnorm_mul_phi",
           "closure_ratio_bound_of_infimum",
           "closure_ratio_signature",
+          "sumOver_nil",
+          "sumOver_cons",
           "sumOver_add",
           "sumOver_le",
           "mul_le_weight_mul_qabs",
@@ -12518,6 +12564,8 @@
         "closure_charge_le_opnorm_mul_phi",
         "closure_ratio_bound_of_infimum",
         "closure_ratio_signature",
+        "sumOver_nil",
+        "sumOver_cons",
         "sumOver_add",
         "sumOver_le",
         "mul_le_weight_mul_qabs",
@@ -12556,6 +12604,8 @@
           "closure_charge_le_opnorm_mul_phi",
           "closure_ratio_bound_of_infimum",
           "closure_ratio_signature",
+          "sumOver_nil",
+          "sumOver_cons",
           "sumOver_add",
           "sumOver_le",
           "mul_le_weight_mul_qabs",
@@ -12625,6 +12675,8 @@
         "closure_charge_le_opnorm_mul_phi",
         "closure_ratio_bound_of_infimum",
         "closure_ratio_signature",
+        "sumOver_nil",
+        "sumOver_cons",
         "sumOver_add",
         "sumOver_le",
         "mul_le_weight_mul_qabs",
@@ -12663,6 +12715,8 @@
           "closure_charge_le_opnorm_mul_phi",
           "closure_ratio_bound_of_infimum",
           "closure_ratio_signature",
+          "sumOver_nil",
+          "sumOver_cons",
           "sumOver_add",
           "sumOver_le",
           "mul_le_weight_mul_qabs",
@@ -12732,6 +12786,8 @@
         "closure_charge_le_opnorm_mul_phi",
         "closure_ratio_bound_of_infimum",
         "closure_ratio_signature",
+        "sumOver_nil",
+        "sumOver_cons",
         "sumOver_add",
         "sumOver_le",
         "mul_le_weight_mul_qabs",
@@ -12770,6 +12826,8 @@
           "closure_charge_le_opnorm_mul_phi",
           "closure_ratio_bound_of_infimum",
           "closure_ratio_signature",
+          "sumOver_nil",
+          "sumOver_cons",
           "sumOver_add",
           "sumOver_le",
           "mul_le_weight_mul_qabs",
@@ -13207,6 +13265,10 @@
       "defines_terms": [],
       "lean_module": "WitnessedDifference.Observer",
       "lean_theorems": [
+        "encode_retain",
+        "retain_idempotent",
+        "WitnessedDifference.ObserverPacket.report_reaccessible",
+        "WitnessedDifference.ObservationReceipt.report_reaccessible",
         "status_ne_refuse",
         "status_ne_reject",
         "acceptance_does_not_entail_authority",
@@ -13218,6 +13280,10 @@
         "lean_module": "WitnessedDifference.Observer",
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_observer_verification.json",
         "lean_theorems": [
+          "encode_retain",
+          "retain_idempotent",
+          "WitnessedDifference.ObserverPacket.report_reaccessible",
+          "WitnessedDifference.ObservationReceipt.report_reaccessible",
           "status_ne_refuse",
           "status_ne_reject",
           "acceptance_does_not_entail_authority",
@@ -13313,6 +13379,10 @@
       "defines_terms": [],
       "lean_module": "WitnessedDifference.Observer",
       "lean_theorems": [
+        "encode_retain",
+        "retain_idempotent",
+        "WitnessedDifference.ObserverPacket.report_reaccessible",
+        "WitnessedDifference.ObservationReceipt.report_reaccessible",
         "status_ne_refuse",
         "status_ne_reject",
         "acceptance_does_not_entail_authority",
@@ -13324,6 +13394,10 @@
         "lean_module": "WitnessedDifference.Observer",
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_observer_verification.json",
         "lean_theorems": [
+          "encode_retain",
+          "retain_idempotent",
+          "WitnessedDifference.ObserverPacket.report_reaccessible",
+          "WitnessedDifference.ObservationReceipt.report_reaccessible",
           "status_ne_refuse",
           "status_ne_reject",
           "acceptance_does_not_entail_authority",
@@ -13881,6 +13955,11 @@
         "same_endpoint_different_occurrences",
         "accepted_idle_not_refusal",
         "fresh_response_has_history",
+        "mul_div_cancel_pos",
+        "le_mul_iff_pos_right",
+        "mul_pred_eq_mul_sub",
+        "mul_sub_div_pos",
+        "decide_le_mul_eq_decide_pos",
         "multi_ledger_scaled_budget_arithmetic",
         "step_multi_ledger_wdp_world_admit_commutes_of_funded",
         "step_multi_ledger_wdp_world_require_commutes_of_funded",
@@ -13889,11 +13968,16 @@
         "multi_ledger_prevents_intra_auxiliary_cross_subsidization",
         "multi_ledger_residual_boundaries_cEv_zero_and_underfunded",
         "multi_locus_co_membership_collapses_pair",
+        "mem_decide_eq_of_all_singleton_sepB_false",
         "sepB_multi_locus_false_of_all_singletons_false",
+        "sepB_cons_of_ne",
         "sepB_multi_locus_implies_exists_singleton_sepB",
         "increaseB_false_of_constituent_singletons_present",
         "multi_locus_mark_refinement_protocol_and_obstruction",
         "proj_replenish_aux_pools_invariant",
+        "step_admitTok_budget",
+        "step_require_budget",
+        "step_refuse_budget",
         "step_replenished_multi_ledger_commutes_all_events",
         "replay_replenished_multi_ledger_commutes",
         "unreplenished_aux_pools_monotone_and_exhaustion_boundary"
@@ -13929,6 +14013,11 @@
           "same_endpoint_different_occurrences",
           "accepted_idle_not_refusal",
           "fresh_response_has_history",
+          "mul_div_cancel_pos",
+          "le_mul_iff_pos_right",
+          "mul_pred_eq_mul_sub",
+          "mul_sub_div_pos",
+          "decide_le_mul_eq_decide_pos",
           "multi_ledger_scaled_budget_arithmetic",
           "step_multi_ledger_wdp_world_admit_commutes_of_funded",
           "step_multi_ledger_wdp_world_require_commutes_of_funded",
@@ -13937,11 +14026,16 @@
           "multi_ledger_prevents_intra_auxiliary_cross_subsidization",
           "multi_ledger_residual_boundaries_cEv_zero_and_underfunded",
           "multi_locus_co_membership_collapses_pair",
+          "mem_decide_eq_of_all_singleton_sepB_false",
           "sepB_multi_locus_false_of_all_singletons_false",
+          "sepB_cons_of_ne",
           "sepB_multi_locus_implies_exists_singleton_sepB",
           "increaseB_false_of_constituent_singletons_present",
           "multi_locus_mark_refinement_protocol_and_obstruction",
           "proj_replenish_aux_pools_invariant",
+          "step_admitTok_budget",
+          "step_require_budget",
+          "step_refuse_budget",
           "step_replenished_multi_ledger_commutes_all_events",
           "replay_replenished_multi_ledger_commutes",
           "unreplenished_aux_pools_monotone_and_exhaustion_boundary"
@@ -14008,7 +14102,9 @@
         "sharp_joint_gap_identity",
         "sharp_observer_completion_formula_gen_wdp_70",
         "equal_image_regime_reduction",
-        "native_repair_realization_iff_preimage"
+        "native_repair_realization_iff_preimage",
+        "sumOverQ_cons",
+        "sumOverQ_nil"
       ],
       "rust_module": "code/rust/src/wdp/sameness_and_refinement.rs",
       "artifacts": {
@@ -14041,7 +14137,9 @@
           "sharp_joint_gap_identity",
           "sharp_observer_completion_formula_gen_wdp_70",
           "equal_image_regime_reduction",
-          "native_repair_realization_iff_preimage"
+          "native_repair_realization_iff_preimage",
+          "sumOverQ_cons",
+          "sumOverQ_nil"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -16185,7 +16283,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Bridge O01 Carrier Cut Genesis",
-      "statement": "Creating an admissible distinction from the inert collapsed base requires a minimal energetic or informational cost floor. Irreflexive cuts require cost at least 2; inert seeds require external supply to generate distinctions.",
+      "statement": "For a carrier V with observers obs : I -> V -> B, an irreflexive SeedCut whose related pairs are all separated by some observer exists iff some observer separates two points (carrier_cut_challenge_floor_iff), so an inert observer family admits no such cut (inert_seed_cannot_generate_irreflexive_cut); round 1 of the unary seed tells 0 from 1 and 1 from 2 while 0 and 2 keep one profile (seed_round1_cut_and_residual_collapse). The other theorems recorded with this node are separate WdpBatch6 results (thickened affine cells, meron and toric syndrome adapters, the guarded 3-cube, punctured 2-face holonomy, one asymmetric step cost, receipt verification). Not established here: any energetic or informational cost of a cut, or a cost floor of 2 for irreflexive cuts.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -16256,6 +16354,11 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0566_wdp_bridge_o01_carrier_cut_genesis.md"
         ]
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: a cost floor of 2 for irreflexive cuts and external supply for inert seeds. No recorded theorem has a cost in it; restated to the carrier-cut and inert-seed theorems, with the cost floor named as not established."
       }
     },
     {
@@ -17257,6 +17360,11 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md"
         ]
+      },
+      "claim_alignment": {
+        "status": "MISMATCH",
+        "reviewed": "2026-11-17",
+        "note": "The statement gives Phi_1 = 2 on the triangle with H = (1,1,0). The recorded module ZeroGap works the unit defect (1,0,0) on the cyclically oriented triangle with circulation 1 (atlas, Gaps in the evidence). Not restated in this pass."
       }
     },
     {
@@ -18117,7 +18225,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Po033 Certified Adaptive Quantum Dynamics",
-      "statement": "Under operator space Holder duality and contractive dual propagators, the cumulative observable error is bounded by B_O(K) = ||O||_infinity * sum ||R_k||_1.",
+      "statement": "In an abstract OperatorSpace (natural-number scaled norms, integer trace pairing), the NormZero conjunction gives op_norm 0 = 0 and trace_norm 0 = 0 (op_norm_zero_of_normZero, trace_norm_zero_of_normZero). Not established here: the cumulative observable error bound B_O(K) = ||O||_infinity * sum ||R_k||_1. Its nearest Lean form is duhamel_observable_bound in ProjectionObstruction.CAQD.Duhamel (TFQ-0610), which bounds the defined sum stepPairing; identifying that sum with the error of an actual trajectory is not stated in Lean.",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -18148,6 +18256,11 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0606_po033_certified_adaptive_quantum_dynamics.md"
         ]
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: a Holder bound on cumulative observable error. The two recorded theorems are the components of a supplied zero-norm conjunction; restated to them, with the error bound named as not established here."
       }
     },
     {
@@ -18472,7 +18585,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Po000 Tdvp Duhamel Lieb Robinson Bound",
-      "statement": "Observable error under TDVP projection decomposes across cut edges with Pythagorean rate law nu_{global}^2 = sum nu_e^2.",
+      "statement": "For a DiscreteTrajectory over an abstract OperatorSpace whose pairing satisfies the Holder property and whose adjoint propagators are contractive, |stepPairing K| <= op_norm(O) * sum_k trace_norm(R_k) (duhamel_observable_bound, from abs_stepPairing_le_sumAbs, single_step_holder_bound and sumAbsPairing_le_bound), where stepPairing is the defined sum of Tr(T_adj(O) R_k). Not established here: the Pythagorean rate law nu_global^2 = sum nu_e^2, any decomposition across cuts, or the identification of stepPairing with a TDVP projection error.",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -18507,6 +18620,11 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0610_po000_tdvp_duhamel_lieb_robinson_bound.md"
         ]
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: observable error under TDVP projection with a Pythagorean rate law. The recorded theorems bound an explicitly defined sum of pairings; restated to that bound."
       }
     },
     {
@@ -18523,7 +18641,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Po000 Graph State Minimax Visibility Gap",
-      "statement": "At optimal cluster time t_*, all 2-site reduced states are unentangled (Local Green D_e=0), while the global state possesses a non-zero obstruction distance r_2 > 0.",
+      "statement": "Integer CHSH facts: the two marginal sums of a four-entry table agree (presheaf_marginalization_commutes); every deterministic +-1 assignment has -2 <= S <= 2 (bell_chsh_deterministic_bound); the PR-box correlator table has S = 4 (pr_box_chsh_parameter), so no deterministic +-1 assignment reproduces it (pr_box_violates_classical_bound, pr_box_non_lhv). Not established here: any graph state, cluster time, two-site reduced state, entanglement or obstruction distance r_2.",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -18564,6 +18682,11 @@
           "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md",
           "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/release_review.md"
         ]
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: a graph-state local/global visibility gap at optimal cluster time. The recorded theorems are deterministic CHSH and PR-box facts; restated to them."
       }
     },
     {
@@ -18580,7 +18703,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Po000 Jordan Lie Algebra And Trace Geometry",
-      "statement": "The space A_1 carries a symmetric Jordan product A o B = (AB + BA)/2 and Lie bracket [A, B] = -i(AB - BA), with tangent space T_rho consisting of traceless operators.",
+      "statement": "In a two-Boolean-field state model, the retraction that clears the leftover bit is idempotent and lands on the slice, the ambient step leaves the slice while its retraction is the identity there (retract_idempotent, retract_lands_on_slice, orbit_leaves, projected_identity, leftover_with_still_picture); an engine can see a positive residual without authorizing, and reading the residual as authorization disagrees with that engine (residual_does_not_entail_authorization, collapse_disagrees_with_legal_engine); a residual is not a coboundary without an adapter (residual_not_coboundary_without_adapter). Not established here: any Hermitian operator, Jordan product, Lie bracket or trace geometry. In the written derivation those products act on the ambient Hermitian space, not on the trace-one slice A_1, which is not closed under them.",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -18623,6 +18746,11 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0612_po000_jordan_lie_algebra_and_trace_geometry.md"
         ]
+      },
+      "claim_alignment": {
+        "status": "MATCHED",
+        "reviewed": "2026-11-17",
+        "note": "Earlier statement: A_1 (trace-one Hermitian operators) carries the Jordan product and Lie bracket. That is false as written (A = B = I/2 gives trace 1/2 and 0), and the recorded theorems concern a Boolean retraction model; restated to them and the derivation corrected."
       }
     },
     {
@@ -18842,6 +18970,7 @@
       "lean_theorems": [
         "int_mul_pos",
         "int_eq_of_pos_mul_eq",
+        "ext",
         "eqRat_refl",
         "eqRat_symm",
         "eqRat_trans",
@@ -18897,6 +19026,7 @@
         "lean_theorems": [
           "int_mul_pos",
           "int_eq_of_pos_mul_eq",
+          "ext",
           "eqRat_refl",
           "eqRat_symm",
           "eqRat_trans",
@@ -20917,11 +21047,16 @@
       "defines_terms": [],
       "lean_module": "WitnessedDifference.GuardedChainTransport",
       "lean_theorems": [
+        "addVec_zero",
+        "zeroVec_add",
+        "scaleVec_zero",
         "subVec_as_add",
+        "subVec_zero_zero",
         "addVec_subVec_cancel",
         "empty_vector_eq_zero",
         "embedTail_basis",
         "vector_head_tail",
+        "WitnessedDifference.GuardedChainTransport.LinearMap.map_zero",
         "map_sub",
         "equal_of_equal_basis",
         "checkEqualOnBasis_sound",
@@ -20946,6 +21081,7 @@
         "report_fiber_preserves_bounds",
         "report_fiber_cannot_mix_answers",
         "sound_boundary_checker",
+        "WitnessedDifference.GuardedChainTransport.Cochain.map_zero",
         "exact_is_closed",
         "closed_zero_on_boundary",
         "exact_zero_on_cycle",
@@ -20964,11 +21100,16 @@
         "lean_module": "WitnessedDifference.GuardedChainTransport",
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_guarded_chain_transport_verification.json",
         "lean_theorems": [
+          "addVec_zero",
+          "zeroVec_add",
+          "scaleVec_zero",
           "subVec_as_add",
+          "subVec_zero_zero",
           "addVec_subVec_cancel",
           "empty_vector_eq_zero",
           "embedTail_basis",
           "vector_head_tail",
+          "WitnessedDifference.GuardedChainTransport.LinearMap.map_zero",
           "map_sub",
           "equal_of_equal_basis",
           "checkEqualOnBasis_sound",
@@ -20993,6 +21134,7 @@
           "report_fiber_preserves_bounds",
           "report_fiber_cannot_mix_answers",
           "sound_boundary_checker",
+          "WitnessedDifference.GuardedChainTransport.Cochain.map_zero",
           "exact_is_closed",
           "closed_zero_on_boundary",
           "exact_zero_on_cycle",
@@ -21108,6 +21250,14 @@
       "defines_terms": [],
       "lean_module": "WitnessedDifference.GuardedScheduleTopology",
       "lean_theorems": [
+        "starts_nil",
+        "finishes_nil",
+        "starts_start",
+        "starts_finish",
+        "finishes_start",
+        "finishes_finish",
+        "starts_append",
+        "finishes_append",
         "prefixSafe_nil",
         "prefixSafe_start",
         "prefixSafe_finish",
@@ -21144,6 +21294,14 @@
         "lean_module": "WitnessedDifference.GuardedScheduleTopology",
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_guarded_schedule_topology_verification.json",
         "lean_theorems": [
+          "starts_nil",
+          "finishes_nil",
+          "starts_start",
+          "starts_finish",
+          "finishes_start",
+          "finishes_finish",
+          "starts_append",
+          "finishes_append",
           "prefixSafe_nil",
           "prefixSafe_start",
           "prefixSafe_finish",
@@ -23152,12 +23310,16 @@
       "defines_terms": [],
       "lean_module": "WitnessedDifference.SparseChainTransportBounds",
       "lean_theorems": [
+        "geometricSum_zero",
+        "geometricSum_succ",
         "geometricSum_balance",
         "geometricSum_eq_powerSum",
         "geometricSum_add_term",
         "geometricSum_step_le",
         "geometricSum_mono_depth",
         "geometricSum_mono_branch",
+        "geometricSum_one",
+        "geometricSum_zero_branch",
         "geometricSum_positive",
         "positive_base_power",
         "geometricSum_le_successor_power",
@@ -23179,6 +23341,10 @@
         "binary_envelope",
         "binary_envelope_strict",
         "coefficient_binary_bound",
+        "facetMajorant_zero",
+        "branchingMajorant_zero",
+        "rankMajorant_zero",
+        "rankMajorant_one",
         "branchingMajorant_at_least_two",
         "sparse_transport_bound",
         "sparse_transport_exponential_bound",
@@ -23204,12 +23370,16 @@
         "lean_module": "WitnessedDifference.SparseChainTransportBounds",
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json",
         "lean_theorems": [
+          "geometricSum_zero",
+          "geometricSum_succ",
           "geometricSum_balance",
           "geometricSum_eq_powerSum",
           "geometricSum_add_term",
           "geometricSum_step_le",
           "geometricSum_mono_depth",
           "geometricSum_mono_branch",
+          "geometricSum_one",
+          "geometricSum_zero_branch",
           "geometricSum_positive",
           "positive_base_power",
           "geometricSum_le_successor_power",
@@ -23231,6 +23401,10 @@
           "binary_envelope",
           "binary_envelope_strict",
           "coefficient_binary_bound",
+          "facetMajorant_zero",
+          "branchingMajorant_zero",
+          "rankMajorant_zero",
+          "rankMajorant_one",
           "branchingMajorant_at_least_two",
           "sparse_transport_bound",
           "sparse_transport_exponential_bound",
@@ -23663,6 +23837,8 @@
       "defines_terms": [],
       "lean_module": "WitnessedDifference.ComplexGrowth",
       "lean_theorems": [
+        "sumOver_nil",
+        "sumOver_cons",
         "sumOver_append",
         "sumOver_nonneg",
         "sumOver_le_of_sublist",
@@ -23682,6 +23858,8 @@
         "lean_module": "WitnessedDifference.ComplexGrowth",
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_complex_growth_verification.json",
         "lean_theorems": [
+          "sumOver_nil",
+          "sumOver_cons",
           "sumOver_append",
           "sumOver_nonneg",
           "sumOver_le_of_sublist",
@@ -24562,7 +24740,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Classical Corner Stochastic Preservation And Signed Witness",
-      "statement": "Equivalence between column-stochastic matrices and probability simplex preservation, contrasted with signed quasi-bistochastic kernels. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalCorner across 29 checked declaration(s).",
+      "statement": "Equivalence between column-stochastic matrices and probability simplex preservation, contrasted with signed quasi-bistochastic kernels. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalCorner across 31 checked declaration(s).",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -24573,6 +24751,8 @@
       "defines_terms": [],
       "lean_module": "WitnessedDifference.ClassicalCorner",
       "lean_theorems": [
+        "Vec2Q.ext",
+        "Mat2Q.ext",
         "mulVec_single_apply",
         "stochastic_of_preservesStates",
         "preservesStates_of_stochastic",
@@ -24609,6 +24789,8 @@
         "lean_module": "WitnessedDifference.ClassicalCorner",
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_classical_corner_verification.json",
         "lean_theorems": [
+          "Vec2Q.ext",
+          "Mat2Q.ext",
           "mulVec_single_apply",
           "stochastic_of_preservesStates",
           "preservesStates_of_stochastic",
@@ -24752,7 +24934,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Composition Local Recoverability And Witness Non Transitivity",
-      "statement": "Equivalence of local recoverability and injectivity on finite presentations, alongside explicit countermodels for composition preservation. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Composition across 15 checked declaration(s).",
+      "statement": "Equivalence of local recoverability and injectivity on finite presentations, alongside explicit countermodels for composition preservation. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Composition across 16 checked declaration(s).",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -24767,6 +24949,7 @@
         "locallyRecoverable_of_injective",
         "locallyRecoverable_iff_injective",
         "dumpRight_not_recoverable",
+        "JointDist.ext",
         "noSignalling_right",
         "noSignalling_left",
         "marginal_independent_of_choice",
@@ -24789,6 +24972,7 @@
           "locallyRecoverable_of_injective",
           "locallyRecoverable_iff_injective",
           "dumpRight_not_recoverable",
+          "JointDist.ext",
           "noSignalling_right",
           "noSignalling_left",
           "marginal_independent_of_choice",
@@ -24844,7 +25028,13 @@
         "sumUniv_div",
         "count_div_nonneg",
         "div_self",
-        "List.sum_append"
+        "List.sum_append",
+        "List.sum_cons",
+        "List.sum_nil",
+        "mem_empty_iff_false",
+        "mem_univ",
+        "swap_apply_left",
+        "swap_apply_right"
       ],
       "rust_module": "code/rust/src/wdp/core_types.rs",
       "artifacts": {
@@ -24857,7 +25047,13 @@
           "sumUniv_div",
           "count_div_nonneg",
           "div_self",
-          "List.sum_append"
+          "List.sum_append",
+          "List.sum_cons",
+          "List.sum_nil",
+          "mem_empty_iff_false",
+          "mem_univ",
+          "swap_apply_left",
+          "swap_apply_right"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -25211,7 +25407,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Instrument Adapter Quadratic Variation And Calibration Bounds",
-      "statement": "Non-negative quadratic variation norms and subadditive error propagation across composed instrument adapters. Constructively formalized in Lean 4.33.0 module WitnessedDifference.InstrumentAdapter across 16 checked declaration(s).",
+      "statement": "Non-negative quadratic variation norms and subadditive error propagation across composed instrument adapters. Constructively formalized in Lean 4.33.0 module WitnessedDifference.InstrumentAdapter across 19 checked declaration(s).",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -25222,8 +25418,11 @@
       "defines_terms": [],
       "lean_module": "WitnessedDifference.InstrumentAdapter",
       "lean_theorems": [
+        "ext",
         "algebraMap_inj",
         "rat_sq_nonneg",
+        "V2.ext",
+        "Mat2G.ext",
         "vnorm_nonneg",
         "algebraMap_vnorm",
         "gram",
@@ -25245,8 +25444,11 @@
         "lean_module": "WitnessedDifference.InstrumentAdapter",
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_instrument_adapter_verification.json",
         "lean_theorems": [
+          "ext",
           "algebraMap_inj",
           "rat_sq_nonneg",
+          "V2.ext",
+          "Mat2G.ext",
           "vnorm_nonneg",
           "algebraMap_vnorm",
           "gram",
@@ -25530,7 +25732,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Routing Profile Compatibility And Refuted Route Separation",
-      "statement": "Separation between unprofiled routes and refuted routes under declared routing profile predicates. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Routing across 2 checked declaration(s).",
+      "statement": "Separation between unprofiled routes and refuted routes under declared routing profile predicates. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Routing across 4 checked declaration(s).",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -25542,6 +25744,8 @@
       "lean_module": "WitnessedDifference.Routing",
       "lean_theorems": [
         "outside_profile_ne_refuted",
+        "route_outside_profile",
+        "route_refuted",
         "refuted_route_requires_profile"
       ],
       "rust_module": "code/rust/src/wdp_standalone_calculi/prime_triad_router.rs",
@@ -25551,6 +25755,8 @@
         "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_routing_verification.json",
         "lean_theorems": [
           "outside_profile_ne_refuted",
+          "route_outside_profile",
+          "route_refuted",
           "refuted_route_requires_profile"
         ],
         "rust_checks": [
@@ -25669,7 +25875,8 @@
         "adaptTol_succeeds_iff",
         "adaptTol_mono",
         "adaptTol_zero_iff_adapt",
-        "tolerant_adapter_signature"
+        "tolerant_adapter_signature",
+        "Dist2.ext"
       ],
       "rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
       "artifacts": {
@@ -25701,7 +25908,8 @@
           "adaptTol_succeeds_iff",
           "adaptTol_mono",
           "adaptTol_zero_iff_adapt",
-          "tolerant_adapter_signature"
+          "tolerant_adapter_signature",
+          "Dist2.ext"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -26119,7 +26327,9 @@
           "addReach_atoms",
           "reach_clear",
           "reach_collapse",
-          "reach_grow"
+          "reach_grow",
+          "Atom.partner_partner",
+          "Rel.other_other"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -38629,7 +38839,31 @@
           "noncommuting_root_of_minus_one",
           "commutes_J_iff_cx",
           "realify_laws",
-          "realify_image"
+          "realify_image",
+          "M2.ext_iff'",
+          "census_core",
+          "condConj_of_bal",
+          "condConj_of_not",
+          "condConj_orth_forward",
+          "condConj_zero",
+          "gadd_def",
+          "gi_ext",
+          "gi_ext_iff",
+          "gmul_def",
+          "gneg_def",
+          "gnorm_conj",
+          "gnorm_neg",
+          "gsub_def",
+          "int_sq_eq_sq",
+          "int_sq_eq_zero",
+          "int_sq_sum_zero",
+          "m2add_def",
+          "m2mul_def",
+          "m2sub_def",
+          "phi_int",
+          "phi_nat",
+          "phi_zero",
+          "zero_of_balanced_zero"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -40014,7 +40248,9 @@
           "no_common_edit",
           "observation_resolves_iff",
           "one_bit_observations",
-          "isMinimumEdit_spec"
+          "isMinimumEdit_spec",
+          "cost_table",
+          "exists_minimum_edit"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
@@ -40054,7 +40290,19 @@
           "every_repair_policy_pays",
           "cheapest_adaptive_policy",
           "adaptiveOpt_eq_cheapest",
-          "equal_unit_total_optimum"
+          "equal_unit_total_optimum",
+          "both_mem",
+          "cheapest_attained",
+          "cheapest_le",
+          "common_edit_forces_equal",
+          "fiber_eq_both",
+          "instrument_cases",
+          "minimum_choices",
+          "price_le_path",
+          "read_injective",
+          "state_cases",
+          "states_eq_both",
+          "strategy_cost_eq_wc"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
@@ -40268,7 +40516,21 @@
           "minimumCost_spec",
           "locallyRepairable_iff_separate_edits",
           "local_false_green_iff",
-          "repair_requires_breaking_flat_face"
+          "repair_requires_breaking_flat_face",
+          "bit_xor_le",
+          "can_flatten_face",
+          "edited_defect_zero_iff",
+          "face_edit",
+          "local_false_green_table",
+          "pair_permission",
+          "profile_cost_le",
+          "profile_permitted",
+          "realize_cost",
+          "realize_permitted",
+          "realize_profile",
+          "reduced_attains",
+          "reduced_lower_bound",
+          "xor_zero_iff"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
@@ -40519,7 +40781,14 @@
           "amp_prune_zero_incoming",
           "odd_midpoint_exists_unique_mod",
           "odd_quadratic_path_sum",
-          "fourth_period_obstruction"
+          "fourth_period_obstruction",
+          "completed_square",
+          "gauss_periodic",
+          "phase_add",
+          "residueSum_shift",
+          "residueSum_shift_one",
+          "sum_filter_zero",
+          "sum_perm"
         ],
         "rust_checks": [
           "code/rust/tests/spine/succession.rs"
@@ -40552,7 +40821,10 @@
         "lean_theorems": [
           "occupant_budget_iff_coloring",
           "two_occupants_iff_no_odd_closed_walk",
-          "unlinked_realizes_every_budget"
+          "unlinked_realizes_every_budget",
+          "link_parity",
+          "oriented",
+          "walk_parity"
         ],
         "rust_checks": [
           "code/rust/tests/spine/distinction.rs"
@@ -40591,7 +40863,14 @@
           "related_closure_naturality",
           "closed_walk_actions_iff",
           "heterogeneous_crossing_decided",
-          "closure_exposes_undeclared_obstruction"
+          "closure_exposes_undeclared_obstruction",
+          "congruence_sound",
+          "flatten_transport",
+          "one_iso",
+          "symm_trans_rev",
+          "walkIso_append",
+          "walkIso_pair",
+          "walkIso_reverse"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
@@ -40625,7 +40904,14 @@
         "lean_theorems": [
           "root_loop_pairs_iff",
           "component_values_iff_unique_section",
-          "unrestricted_gluing_implies_weak_excluded_middle"
+          "unrestricted_gluing_implies_weak_excluded_middle",
+          "based_at",
+          "based_natural",
+          "loop_fixes_with_sign",
+          "sign_family_local",
+          "signed_iso_eq",
+          "transport_across_arrow",
+          "transport_to_representative"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs"
@@ -40657,7 +40943,9 @@
         "receipt_json": "dag/derivations/08_spine/lean_receipts/incidence_graph_budgets_verification.json",
         "lean_theorems": [
           "graph_coloring_iff_incidence_budget",
-          "clique_budget_iff"
+          "clique_budget_iff",
+          "color_ne_spare",
+          "coloring_of_filling"
         ],
         "rust_checks": [
           "code/rust/tests/spine/distinction.rs"
@@ -43736,7 +44024,17 @@
           "exactness_shiftOrigin_iff",
           "triangle_cycle_sum",
           "each_pair_satisfiable",
-          "triangle_inconsistent"
+          "triangle_inconsistent",
+          "add_differences",
+          "add_right_cancel",
+          "add_sub_cancel",
+          "neg_sub",
+          "rat_add_right_comm",
+          "rat_telescope",
+          "select_fin_walks",
+          "sub_add_cancel",
+          "sum_append",
+          "sum_reverse"
         ],
         "rust_checks": [
           "code/rust/tests/port/wdp.rs"
@@ -44886,7 +45184,14 @@
           "two_even_arrivals_embed_eight",
           "exact_four_intertwines_cyclic_product",
           "double_arrival_can_survive_without_fourth_closure",
-          "dropping_freeness_allows_four_positions"
+          "dropping_freeness_allows_four_positions",
+          "eightIndex_injective",
+          "injective_of_involution",
+          "partner_outside_cycle",
+          "reverse_advance",
+          "reverse_step",
+          "swapped_right_inverse",
+          "twoRows_injective"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_paired_partner_return.rs"
@@ -44938,7 +45243,23 @@
           "split_sector_minimum",
           "split_sector_cost",
           "sector_joint_attainment_iff_intersection",
-          "reoptimized_pair_minimum"
+          "reoptimized_pair_minimum",
+          "closed_cost",
+          "closed_hol",
+          "distance_ordered",
+          "fraction_add",
+          "glued_left",
+          "glued_right",
+          "pair_lower",
+          "pair_strict",
+          "positive_pair",
+          "qabs_flip",
+          "qabs_of_nonneg",
+          "qabs_of_nonpos",
+          "split_distance",
+          "split_from_sector_potential",
+          "sum_split",
+          "total_append"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs"
@@ -44979,7 +45300,8 @@
           "shifting_both_return_seeds_preserves_pairing",
           "independent_anchor_shift_can_change_pairing",
           "finite_entries_admit_common_denominator",
-          "rational_norm_descent_iff_row_sparse"
+          "rational_norm_descent_iff_row_sparse",
+          "common_quarter_turn_preserves_product"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs"
@@ -45021,7 +45343,9 @@
           "pairing_conjugate_symmetric",
           "supplied_coordinate_agrees_with_refined_mass",
           "joint_repair_normalized_readout",
-          "closed_return_uses_coordinate_quarter_turn"
+          "closed_return_uses_coordinate_quarter_turn",
+          "pairTotal_permuted",
+          "scale_total"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs"
@@ -45201,7 +45525,14 @@
           "chsh_from_report",
           "isotropic_minimum",
           "isotropic_positive_iff",
-          "section_negativity_need_not_be_minimal"
+          "section_negativity_need_not_be_minimal",
+          "bound",
+          "cost_nonneg",
+          "cost_zero_iff",
+          "isotropic_section_exact",
+          "optimal_negative_mass",
+          "section_cost",
+          "section_reports"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_signed_bell_reconstruction.rs",
@@ -45237,7 +45568,12 @@
           "triangle_glues_iff",
           "even_vertex_parity",
           "positive_joint_iff",
-          "full_support_does_not_imply_positive_lift"
+          "full_support_does_not_imply_positive_lift",
+          "canonical_reports",
+          "distribution_facets",
+          "expanded_positive",
+          "expanded_reports",
+          "reports_determine_atoms"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs"
@@ -46431,7 +46767,26 @@
           "stepCoupledEdit_preserves_valid",
           "runCoupledTrace_preserves_valid",
           "diamondInitState_valid",
-          "diamond_shears_noncommuting"
+          "diamond_shears_noncommuting",
+          "and_assoc_f",
+          "and_false_f",
+          "and_xor_left_f",
+          "and_xor_right_f",
+          "bool_and_xorFin",
+          "bsum_ite_eq",
+          "coupled_entry_decomp",
+          "false_and_f",
+          "false_xor_l",
+          "fin_bne_ne",
+          "xorFin_add",
+          "xorFin_and_bool",
+          "xorFin_comm_double",
+          "xorFin_single",
+          "xorFin_zero",
+          "xor_assoc_f",
+          "xor_comm_f",
+          "xor_false_r",
+          "xor_self_f"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g04/tests/test_bench_incremental_repair.rs",
@@ -46554,7 +46909,34 @@
           "fermatNum_mod_12",
           "pepin_necessary",
           "pepin_iff",
-          "pepin_fermat_1"
+          "pepin_fermat_1",
+          "count1_append",
+          "count1_eq_one_of_nodup1_mem",
+          "count1_eq_zero_of_not_mem",
+          "count1_erase1",
+          "count1_range1",
+          "flipCount_append",
+          "flipCount_range1_high",
+          "flipCount_range1_low",
+          "flipCount_range1_mid",
+          "flipCount_range1_top",
+          "gaussInv3_bounds",
+          "gaussInv3_gaussMap3",
+          "gaussMap3_bounds",
+          "gaussMap3_gaussInv3",
+          "listProd_eq_of_count1_eq",
+          "listProd_erase1",
+          "listProd_map_gaussMap3",
+          "mem_of_count1_pos",
+          "mem_range1",
+          "mod_eq_of_add_mod_zero",
+          "nodup1_append",
+          "nodup1_map",
+          "nodup1_range1",
+          "not_dvd_listProd_range1",
+          "pow_two_two_pow_mod_12",
+          "prod_gaussMap3_mod",
+          "range1_length"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/tests/test_fermat_witness.rs",
@@ -46743,7 +47125,205 @@
           "information_mergeClasses_ge",
           "information_range_id",
           "information_freeActor_ge",
-          "atMostTwo_acquisition_cost_exact"
+          "atMostTwo_acquisition_cost_exact",
+          "allNone_blankEq",
+          "allNone_cons_none",
+          "allNone_eq_replicate",
+          "allNone_nil_list",
+          "allNone_tail",
+          "allTrueBool_eq_true_iff",
+          "allTrueMach_rewind",
+          "allTrueMach_run_cons",
+          "allTrueMach_run_nil",
+          "allTrueMach_scan",
+          "allTrue_replicate",
+          "applyTapeOp_congr",
+          "applyTapeOp_countSome_le",
+          "applyTapeOp_prefix_agree",
+          "applyTapeOp_work1",
+          "applyTapeOp_work3",
+          "applyTapeOp_wrapWorks",
+          "atMostTwo_const",
+          "atMostTwo_const_or_split",
+          "blankCleanTM0_handoff",
+          "blankEq_encodeRight_decomp",
+          "blankEq_nil_allNone",
+          "blankEq_refl_list",
+          "blankEq_replicate_none_nil",
+          "blankEq_trans_list",
+          "cfgEq_refl_work",
+          "cfgEq_symm_work",
+          "cfgEq_trans",
+          "cfgPrefixAgree_mono_add",
+          "cfg_with_q_cfgEq_init",
+          "cfg_with_q_eq_init",
+          "cleanTM0_handoff",
+          "clean_liftR",
+          "clean_liftR_cfgEq",
+          "cmpGuard1Steps_le",
+          "cmpGuard1_cmpLoop",
+          "cmpGuard1_copyInY",
+          "cmpGuard1_emitRest",
+          "cmpGuard1_readM",
+          "cmpGuard1_readRest_bound",
+          "cmpGuard1_stepPairEq",
+          "cmpGuard1_stepPairNeq",
+          "cmpGuard1_trace",
+          "countSomeCfg_initCfg",
+          "countSomeCfg_initWorkTape",
+          "countSomeList_encodeRight",
+          "crumbHead_cons_crumbLeft",
+          "dbl_append_list",
+          "dd_of_nodup",
+          "decide_eq_comm_bool",
+          "decodeCfg_initWorkTape",
+          "decodeCfg_length_le_countSome",
+          "decodeCfg_replicate_none",
+          "del_not_mem_of_nodup",
+          "drop_headD_mem_of_length_eq",
+          "encodeRight_append",
+          "encodeRight_append_list",
+          "encodeRight_cons",
+          "encodeRight_headD_tail",
+          "encodeRight_length",
+          "encodeRight_nil",
+          "expClock_carry_trues",
+          "expClock_phase1",
+          "expClock_rewind",
+          "expClock_sweep",
+          "expClock_trace",
+          "fstMultiMach_copyBack",
+          "fstMultiMach_eraseTail",
+          "fstMultiMach_init_eq",
+          "fstMultiMach_scan",
+          "initWorkTape_eq_ioReading",
+          "ioBefore_moveRight_cfgEq",
+          "liftL_initCfg",
+          "liftMultiCfg0_init",
+          "liftMultiL_init",
+          "liftR_cfgEq",
+          "liftR_initCfg",
+          "list_take_append_left",
+          "list_take_pred",
+          "moveLeft_ioWritten",
+          "moveLeft_map_some",
+          "moveLeft_someFalse_w0",
+          "moveLeft_unaryCmpTape",
+          "moveLeft_unaryWorkTape",
+          "moveLeft_unaryWorkTape_to_cmp",
+          "moveLeft_w0Active_cons",
+          "moveLeft_w0InnerLeft",
+          "moveLeft_w2Pre",
+          "moveRight_ioBlank",
+          "moveRight_ioBlank_cons",
+          "moveRight_ioBlank_tail",
+          "moveRight_map_some_end",
+          "moveRight_map_some_unary",
+          "moveRight_w0InnerLeft_zero",
+          "moveRight_w0Rewind",
+          "mulByXSuccSteps_le",
+          "mulByXSucc_copyTail",
+          "mulByXSucc_emitRest",
+          "mulByXSucc_innerLeftLoop",
+          "mulByXSucc_innerW0",
+          "mulByXSucc_outerW2",
+          "mulByXSucc_readM",
+          "mulByXSucc_readRest",
+          "mulByXSucc_rewindW0",
+          "mulByXSucc_trace",
+          "multiCfgPrefixAgree_mono_add",
+          "multiTapeTM0_handoff",
+          "nodup_del_self",
+          "nodup_map_inj_mem",
+          "nodup_map_of_inj",
+          "not_allTrue_append_false",
+          "odomOnesSteps_pow_le",
+          "pmapMultiTapeTM0_trace",
+          "pmap_lift_h",
+          "pmap_phase1_aux",
+          "pmap_phase1_copyY",
+          "pmap_phase2",
+          "pmap_phase3",
+          "pmap_phase4_copyY",
+          "pmap_phase4_dblZ",
+          "prependBit_phase1",
+          "prependBit_phase2",
+          "prependBit_trace",
+          "readBits_append_replicate_none",
+          "readBits_blankEq",
+          "readBits_encodeRight",
+          "readBits_encodeRight_append_blank",
+          "repeatPrependTrue_out",
+          "repeatPrependTrue_poly",
+          "replicate_default_add",
+          "replicate_false_append_cons",
+          "replicate_none_headD",
+          "replicate_none_tail",
+          "replicate_reverse_false",
+          "replicate_true_add",
+          "replicate_true_append_cons",
+          "resolve_stage_within",
+          "runClocked_countSome_le",
+          "runClocked_halt_mono",
+          "runClocked_prefix_agree",
+          "runClocked_prefix_agree_none",
+          "runClocked_seqMachine_liftL",
+          "runClocked_seqMachine_liftR",
+          "runIfTrue_eraseFalse",
+          "runIfTrue_lift_e",
+          "runIfTrue_trace_true",
+          "runMultiClocked_blankCleanToMulti",
+          "runMultiClocked_chain",
+          "runMultiClocked_finish",
+          "runMultiClocked_halt_mono",
+          "runMultiClocked_halted_const",
+          "runMultiClocked_io_countSome_le",
+          "runMultiClocked_prefix_agree",
+          "runMultiClocked_prefix_agree_none",
+          "runMultiClocked_seqMultiMach_liftL",
+          "runMultiClocked_seqMultiMach_liftR",
+          "runMultiClocked_step",
+          "runMultiClocked_step_eq",
+          "runMultiClocked_succ",
+          "seqBlankCleanTM0_run_eq",
+          "seqCleanTM0_run_eq",
+          "seqMultiTapeTM0_run_eq",
+          "splitLeadingTrues_encGuard1",
+          "splitLeadingTrues_le",
+          "splitLeadingTrues_some_length",
+          "stepMulti_blankCleanToMulti",
+          "stepMulti_eq_none_iff",
+          "stepMulti_io_countSome_le",
+          "stepMulti_prefix_agree",
+          "stepMulti_seqMultiMach_liftL_none",
+          "stepMulti_seqMultiMach_liftL_some",
+          "stepMulti_seqMultiMach_liftR",
+          "step_eq_none_iff",
+          "step_prefix_agree",
+          "step_seqMachine_liftL_none",
+          "step_seqMachine_liftL_some",
+          "step_seqMachine_liftR",
+          "step_singleTapeMach_some",
+          "trState_cands_length_le",
+          "trState_runP_none_preserved",
+          "two_mul_stageBudget_le",
+          "unaryCmpTape_head_succ",
+          "unaryWorkTape_empty",
+          "unaskedCount_append_mono",
+          "validStage_step",
+          "withQ_cfgEq",
+          "work3_all_empty",
+          "work3_one",
+          "work3_one_head",
+          "work3_two",
+          "work3_two_head",
+          "work3_zero",
+          "work3_zero_head",
+          "wrapWorks_all_empty",
+          "wrapWorks_one",
+          "wrapWorks_readHeads",
+          "wrapWorks_two",
+          "wrapWorks_zero"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
@@ -110280,7 +110860,137 @@
           "carrying_only_if",
           "carrying_map_converse",
           "givenA_to_givenB",
-          "givenB_to_givenA"
+          "givenB_to_givenA",
+          "add_cell",
+          "additions_b",
+          "additions_s",
+          "any_two",
+          "band_left",
+          "bool_eq_false_of_ne_true",
+          "breach_costA",
+          "breach_costB",
+          "bstep_costA",
+          "bstep_costB",
+          "c_ne_zero",
+          "carries_after_identify",
+          "carries_comp",
+          "carries_id",
+          "carries_legal",
+          "cnt2_add",
+          "cnt2_add3",
+          "cnt2_add4",
+          "cnt2_as_cnt",
+          "cnt2_cell",
+          "cnt2_img_le",
+          "cnt2_row",
+          "cnt2_zero",
+          "cnt_add",
+          "cnt_below",
+          "cnt_lt_self",
+          "cnt_one",
+          "cnt_pad",
+          "cnt_pick",
+          "cnt_two",
+          "cnt_zero",
+          "collapse_exists",
+          "collide_pair",
+          "contains_cleared",
+          "contains_givenA",
+          "contains_givenB",
+          "contains_one",
+          "contains_only",
+          "contains_renamed_A",
+          "contains_renamed_B",
+          "dedup_cons_fresh",
+          "ends_ne_of_wf",
+          "filter_drop_head",
+          "filter_skip_absent",
+          "fixed_map",
+          "givenA_arb",
+          "givenA_start",
+          "givenB_both",
+          "givenB_start",
+          "given_costA",
+          "given_costB",
+          "identify_cleared_one",
+          "identify_legal",
+          "identify_size_le",
+          "identify_wf",
+          "idreach_carries",
+          "idstep_carries",
+          "img_from_col",
+          "img_from_loop",
+          "img_from_off",
+          "img_from_row",
+          "img_of_asserted",
+          "ind_add_excl",
+          "ind_guard",
+          "ind_img_le",
+          "ind_or_le",
+          "ind_split",
+          "lostA_addAssertion",
+          "lostA_addTerm",
+          "lostA_form",
+          "lostA_id_form",
+          "lostA_identify",
+          "lostA_remove",
+          "lostA_values",
+          "lostB_addAssertion",
+          "lostB_addTerm",
+          "lostB_form",
+          "lostB_id_form",
+          "lostB_identify",
+          "lostB_remove",
+          "lostB_values",
+          "map_id_of",
+          "mem_remove_of_ne",
+          "merge_agrees",
+          "merge_fixes_pair",
+          "merge_lands_on",
+          "name_ne_of_wf",
+          "not_collide_injective",
+          "not_mem_remove_absent",
+          "not_mem_remove_self",
+          "or_id_true",
+          "pair_to_uu",
+          "place_one",
+          "place_pres",
+          "place_unplace",
+          "place_zero",
+          "push_contains",
+          "reach_of_contains_b",
+          "reach_of_contains_s",
+          "remove_cell",
+          "remove_givenA_cleared",
+          "remove_givenB_givenA",
+          "remove_givenB_only",
+          "remove_only_cleared",
+          "remove_size",
+          "rename_givenB_size",
+          "rename_given_assert",
+          "rename_given_size",
+          "rename_given_term",
+          "renamed_givenA_ok",
+          "renamed_givenB_ok",
+          "size_cleared",
+          "size_givenA",
+          "size_givenB",
+          "size_one",
+          "size_onlyBa",
+          "sreach_keeps",
+          "sreach_keeps_A",
+          "sreach_size",
+          "sstep_carries",
+          "sstep_keeps",
+          "sstep_size",
+          "swap_invol",
+          "swap_left",
+          "swap_lt",
+          "swap_of_ne",
+          "swap_right",
+          "term_count_pos",
+          "term_drop",
+          "unplace_place"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -110451,7 +111161,39 @@
           "identify_given_refused",
           "refusal_continues_by_a_term",
           "refusal_continues_by_removal",
-          "reachRefusing_iff_reach17"
+          "reachRefusing_iff_reach17",
+          "actS2_mul",
+          "decide_eq_false_of_not",
+          "div_eq_witness",
+          "falling_next_mul",
+          "falling_pos",
+          "falling_succ_le",
+          "fiber_length_eq_stab",
+          "left_inj",
+          "length_by_fibers",
+          "length_eq_of_mutual",
+          "length_erase1_of_mem",
+          "length_filter_split",
+          "lt_of_mul_lt_mul_right",
+          "map_id_list",
+          "map_id_pairs",
+          "mem_erase1_of_ne",
+          "mem_expand",
+          "mem_of_mem_erase1",
+          "mem_oneCopy",
+          "mul_ne_zero_pos",
+          "nodup_erase1",
+          "nodup_filter",
+          "nodup_map_injOn",
+          "not_mem_erase1_self",
+          "not_of_decide_false",
+          "oneCopy_nodup",
+          "pos_of_mul_pos_left",
+          "rename_comp",
+          "rename_id",
+          "rename_pointwise",
+          "rename_swap_invol",
+          "swap01_invol"
         ],
         "rust_checks": [],
         "doc_refs": [
@@ -118502,7 +119244,23 @@
           "recovery_perturbation_bracket",
           "recovery_payoff_oscillation",
           "recovery_report_optimum_change",
-          "recovery_directional_gap_bound"
+          "recovery_directional_gap_bound",
+          "classification_indicator_sum",
+          "dite_eq_left",
+          "ite_eq_left",
+          "ite_eq_right",
+          "positiveMass_add_scaled_le",
+          "positiveMass_scale",
+          "positive_sub_negative",
+          "simulation_sum",
+          "total_add",
+          "total_mono",
+          "total_nonnegative_zero_at",
+          "total_scale",
+          "total_sub",
+          "total_swap",
+          "total_zero",
+          "weighted_simulation_sum"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/bounded_loss.rs",
@@ -118604,7 +119362,25 @@
           "archived_ones_not_a_boundary",
           "even_star_ones_are_boundary",
           "one_click_implies_boundary_ones",
-          "even_star_no_one_click"
+          "even_star_no_one_click",
+          "archived_vertex_coverage",
+          "count_xor_point",
+          "parity_append",
+          "parity_congr",
+          "parity_point",
+          "parity_xor",
+          "parity_zero",
+          "route_chain_boundary",
+          "syndrome_single",
+          "syndrome_weight_le",
+          "syndrome_xor",
+          "walk_preserves_dual",
+          "walk_supported",
+          "xor_cancel",
+          "xor_cancel_rev",
+          "xor_mask",
+          "xor_swap",
+          "xor_zero_iff"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/context_graph_boundary.rs"
@@ -118645,7 +119421,13 @@
           "joint_stopping_exists",
           "no_continuation_past_joint_bound",
           "joint_stopping_bound",
-          "joint_stopping_bound_attained"
+          "joint_stopping_bound_attained",
+          "list_pigeonhole",
+          "prefix_length",
+          "prefix_mem",
+          "prefix_nodup",
+          "prefix_pair",
+          "split_members"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/joint_report_stopping.rs"
@@ -118895,7 +119677,9 @@
         "lean_theorems": [
           "mem_orders_iff_perm",
           "capSearch_some",
-          "capSearch_none_iff"
+          "capSearch_none_iff",
+          "insert_perm",
+          "insert_split"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/probabilistic_gluing.rs"
@@ -118968,7 +119752,10 @@
         "receipt_json": "dag/derivations/cw_migration/lean_receipts/checked_archive_verification.json",
         "lean_theorems": [
           "append_checked_iff",
-          "recall_checked_iff"
+          "recall_checked_iff",
+          "dite_eq_left",
+          "ite_eq_left",
+          "ite_eq_right"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/checked_archive.rs"
@@ -119079,7 +119866,11 @@
           "first_deadline_iff_adjacent",
           "deadline_ceiling_refuses",
           "bisect_deadline_correct",
-          "earliest_enclosed_plan"
+          "earliest_enclosed_plan",
+          "branch_table",
+          "dite_eq_left",
+          "ite_eq_left",
+          "ite_eq_right"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/intervention_planning.rs"
@@ -119168,7 +119959,10 @@
           "append_row",
           "extend_child",
           "join_supported",
-          "join_minimum_zero"
+          "join_minimum_zero",
+          "cheapest_correct",
+          "countP_eq_zero_local",
+          "incident_zero_iff"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/finite_support_gluing.rs"
@@ -119263,7 +120057,21 @@
           "waive_exactly_mismatching_probes",
           "finite_joint_defect_budget_iff",
           "finite_joint_zero_iff",
-          "pairwise_zero_can_force_joint_defect"
+          "pairwise_zero_can_force_joint_defect",
+          "binary_walk_connected",
+          "binary_walk_exists",
+          "dite_eq_left",
+          "erased_palette_nodup",
+          "exists_differs_of_ne",
+          "ite_eq_left",
+          "ite_eq_right",
+          "leastUpTo_spec",
+          "least_unique",
+          "mem_split_out",
+          "merged_path_cases",
+          "nodup_length_le_local",
+          "path_agrees_or_breaks",
+          "report_in_palette_product"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/latency_endpoints.rs"
@@ -119315,7 +120123,16 @@
           "reversed_pair_reads_after_word",
           "first_bit_fails_after_swap",
           "future_classes_require_memory",
-          "stable_partition_realizes_memory"
+          "stable_partition_realizes_memory",
+          "dite_eq_left",
+          "exists_not_of_not_forall_mem",
+          "ite_eq_left",
+          "ite_eq_right",
+          "mem_remOne",
+          "nodup_len_le",
+          "remOne_length",
+          "runWord_append",
+          "split_has_short_word"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/distinguishing_update_words.rs",
@@ -119388,7 +120205,14 @@
           "uniform_sync_skip_bound_attained",
           "uniform_sync_clipped_first_failure",
           "uniform_sync_refusal_routes",
-          "uniform_sync_order_can_fail_before_lag"
+          "uniform_sync_order_can_fail_before_lag",
+          "all_or_fail",
+          "first_fail",
+          "list_pigeonhole",
+          "nodup_length_le",
+          "split_members",
+          "test_fails_before_capacity",
+          "uncharged_after"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/report_grounded_ranking.rs"
@@ -119427,7 +120251,21 @@
           "acyclic_has_bounded_rank",
           "shared_rank_iff_acyclic",
           "trace_family_rank_iff_acyclic",
-          "pairwise_rankings_can_fail_jointly"
+          "pairwise_rankings_can_fail_jointly",
+          "adjacentB_iff",
+          "bestBelow_cases",
+          "bestBelow_ge",
+          "chain_snoc",
+          "chain_split",
+          "dropFirst_keeps",
+          "dropFirst_length",
+          "height_dominates",
+          "height_outside",
+          "height_pos",
+          "height_witness",
+          "nodup_length_le",
+          "reaches_member",
+          "tail_covered"
         ],
         "rust_checks": [
           "code/cognitive_warfare/tests/shared_report_ranking.rs"
@@ -167888,9 +168726,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 790 derived results (checked by 14735 constructive Lean 4.33.0 theorems across 592 modules with 100% theorem coverage and Rust check programs), 2649 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 790 derived results (checked by 15445 constructive Lean 4.33.0 theorems across 592 modules with 100% theorem coverage and Rust check programs), 2649 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2594 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3449-node derivation DAG is explicitly typed as DERIVED (790), OWED (2649), or IMAGINED (10), all 14735 theorems across 592 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3449-node derivation DAG is explicitly typed as DERIVED (790), OWED (2649), or IMAGINED (10), all 15445 theorems across 592 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

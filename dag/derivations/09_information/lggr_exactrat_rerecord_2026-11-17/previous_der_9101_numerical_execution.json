@@ -1,0 +1,21 @@
+{
+  "schema": "omega_codex.lggr_c1_numerical_execution/1",
+  "date": "2026-11-14",
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information c1_ -- --include-ignored",
+  "exit_code": 0,
+  "tests_passed": 5,
+  "tests_ignored": 0,
+  "cases": {
+    "integer": 128,
+    "rational": 128
+  },
+  "source_sha256_lf": {
+    "lean4/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
+    "code/rust/src/spine/information/lggr_kernel_composition.rs": "082f9d5834e2450994f78399cc2ee79002c17280c41ecdf813de16e83e00b5f1",
+    "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs": "ae6016c04d21bc6a2459cf7be55e59ee36fc3f62d79db5d032150fccdb8bc532",
+    "dag/derivations/09_information/der_9101/evidence/C1Oracle.lean": "1d5e6855669775921cb624fbb6c32bf9216f2d026777df7db9bdb06ed4eac0d8",
+    "dag/derivations/09_information/der_9101/evidence/comparison.tsv": "ab561f9ddef0de7816a2787a0c1e59566b22d65c583105ab2eca730a3b202656"
+  },
+  "log_sha256": "57bfc4d779cf5e49e0e1af359a908543cdc0fd19d7ee26ac8738b2c2af364fae",
+  "scope": "One execution of the independent Lean oracle and Rust validator on the declared six-path fixture, plus malformed G1/G2/G3 and arithmetic controls; not a general real-analysis proof."
+}

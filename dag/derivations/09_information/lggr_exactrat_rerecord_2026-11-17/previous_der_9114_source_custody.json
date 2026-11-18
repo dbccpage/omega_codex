@@ -1,0 +1,254 @@
+{
+  "schema": "omega_codex.lggr_e10_source_custody/1",
+  "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "bytes": 3314
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "bytes": 24773
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
+      "bytes": 3951
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
+      "bytes": 5729
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
+      "bytes": 1872
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
+      "bytes": 2746
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
+      "bytes": 2488
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
+      "bytes": 3891
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
+      "bytes": 2333
+    }
+  ],
+  "earlier_omega_root": {
+    "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "unchanged": true
+  },
+  "reused_source_blocks": [
+    {
+      "id": "complete_source_leaf_four_proofs",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "text_lf": "theorem egd_plus_delta_eq_twice_pgd_count (samples : List EvalTriple) :\n    (egdCount samples : Int) + deltaSum samples =\n      2 * (classCount isPGDTriple samples : Int) := by\n  have hE := egd_count_eq_ngd_plus_pgd samples\n  have hD := delta_sum_eq_pgd_count_minus_ngd_count samples\n  omega\n\ntheorem egd_minus_delta_eq_twice_ngd_count (samples : List EvalTriple) :\n    (egdCount samples : Int) - deltaSum samples =\n      2 * (classCount isNGDTriple samples : Int) := by\n  have hE := egd_count_eq_ngd_plus_pgd samples\n  have hD := delta_sum_eq_pgd_count_minus_ngd_count samples\n  omega\n\ntheorem same_egd_and_delta_sum_imply_same_ngd_pgd_counts\n    (xs ys : List EvalTriple)\n    (hE : egdCount xs = egdCount ys)\n    (hD : deltaSum xs = deltaSum ys) :\n    classCount isNGDTriple xs = classCount isNGDTriple ys ∧\n      classCount isPGDTriple xs = classCount isPGDTriple ys := by\n  have hPxs := egd_plus_delta_eq_twice_pgd_count xs\n  have hPys := egd_plus_delta_eq_twice_pgd_count ys\n  have hNxs := egd_minus_delta_eq_twice_ngd_count xs\n  have hNys := egd_minus_delta_eq_twice_ngd_count ys\n  constructor <;> omega\n\ntheorem same_length_egd_and_delta_sum_imply_same_defect_partition\n    (xs ys : List EvalTriple)\n    (hLen : xs.length = ys.length)\n    (hE : egdCount xs = egdCount ys)\n    (hD : deltaSum xs = deltaSum ys) :\n    classCount isNGDTriple xs = classCount isNGDTriple ys ∧\n      classCount isPGDTriple xs = classCount isPGDTriple ys ∧\n      classCount isZDRTriple xs = classCount isZDRTriple ys := by\n  have hNP := same_egd_and_delta_sum_imply_same_ngd_pgd_counts xs ys hE hD\n  have hZxs := egd_zdr_count_partition xs\n  have hZys := egd_zdr_count_partition ys\n  constructor\n  · exact hNP.left\n  · constructor\n    · exact hNP.right\n    · omega",
+      "sha256_lf": "c325f085429b7343364e1e29a308dc553e822be9213210a5c352c7ae2ce3cc0b"
+    },
+    {
+      "id": "complete_source_e10_root",
+      "source_destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "text_lf": "theorem E10_defect_moment_reconstruction (samples : List EvalTriple) :\n    (classCount isEGDTriple samples : Int) + deltaSum samples = 2 * (classCount isPGDTriple samples : Int) ∧\n    (classCount isEGDTriple samples : Int) - deltaSum samples = 2 * (classCount isNGDTriple samples : Int) :=\n  ⟨egd_plus_delta_eq_twice_pgd_count samples, egd_minus_delta_eq_twice_ngd_count samples⟩",
+      "sha256_lf": "7b70632040674d93dd428b67cacf559957b2b2caa48ac6dd54fc5f7a6c09c024"
+    }
+  ],
+  "omega_proof_reuse": [
+    "WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta",
+    "WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta",
+    "WitnessedDifference.LggrIZeroGate.source_egd_count",
+    "WitnessedDifference.LggrICountGap.source_delta_sum",
+    "WitnessedDifference.LggrIMetricDefinitions.source_class_count"
+  ],
+  "remote_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+    }
+  ],
+  "bridge_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "sha256_lf": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+      "sha256_lf": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "sha256_lf": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "sha256_lf": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "sha256_lf": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "sha256_lf": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+      "sha256_lf": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+      "sha256_lf": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+      "sha256_lf": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119",
+      "remote_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/147"
+    }
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIDefectMoments.lean",
+      "sha256_lf": "18036948506bf014241a0d436514bbcf66550406d4abf11d39b116633ec51d4e"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_defect_moments.rs",
+      "sha256_lf": "22685ecea56991aad3323528db5d43f5f83074d2e241b8b434258dfe4d6883fe"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs",
+      "sha256_lf": "a19677cfd9431bfa5f6a370a1c49fd715bd4cef5b0bc0c72384fd9c27aaee49e"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9114/evidence/E10Oracle.lean",
+      "sha256_lf": "ec0541c28c2c05d0686e92c7547efd32f2295cce848a7319544bca5b3ace921c"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9114/evidence/theorem_types.txt",
+      "sha256_lf": "052269371498912124bfbabbc70830bff242bff349485283135736ba2260c9eb"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9114/evidence/LegacyProofAudit.lean",
+      "sha256_lf": "8882f5f47cb5f24955163f9ace97c694b6889fadcf206056eb7c3d17e438105a"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9114/evidence/legacy_proof_audit.txt",
+      "sha256_lf": "46ca42df7eaf10559f392009cb65e9bf56a074834a4712f4b00bdbe2a5c39b97"
+    }
+  ],
+  "comparison_fixtures": [
+    {
+      "path": "dag/derivations/09_information/der_9110/evidence/comparison.tsv",
+      "sha256_raw": "1f3357760b6a4502c469b5d04151892a1093524a72648e8110d2ed162e4ae2f9",
+      "git_blob_sha": "0fe2ea52c47d574be9405830ddaf86097624d16a",
+      "parent_commit": "dbb3de44e10a7f222ae2a6e6297e0e21ad9e7da4",
+      "rows": 37449,
+      "min_length": 0,
+      "max_length": 5,
+      "producer": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "scope": "Preserved shared E6 fixture; freshly regenerated and checked against independent Boolean classes and E10 moment reconstruction before actual Lean source/Omega replay."
+    }
+  ],
+  "archived_source_audit": {
+    "replay_source": "dag/derivations/09_information/der_9114/evidence/LegacyProofAudit.lean",
+    "log": "dag/derivations/09_information/der_9114/evidence/legacy_proof_audit.txt",
+    "theorems": 5,
+    "axiom_free": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "preserved_blocks": [
+      {
+        "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+        "text_lf": "theorem pointwise_egd_iff_ngd_or_pgd (t : EvalTriple) :\n    isEGDTriple t = true ↔ isNGDTriple t = true ∨ isPGDTriple t = true := by\n  rcases t with ⟨e1, e2, eg⟩\n  cases e1 <;> cases e2 <;> cases eg <;> decide\n\ntheorem egd_count_eq_ngd_plus_pgd (samples : List EvalTriple) :\n    egdCount samples =\n      classCount isNGDTriple samples + classCount isPGDTriple samples := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons x xs ih =>\n      have ih' : classCount isEGDTriple xs =\n          classCount isNGDTriple xs + classCount isPGDTriple xs := by\n        simpa [egdCount] using ih\n      rcases x with ⟨e1, e2, eg⟩\n      cases e1 <;> cases e2 <;> cases eg <;>\n        simp [\n          egdCount,\n          classCount,\n          isEGDTriple,\n          isNGDTriple,\n          isPGDTriple,\n          isNGD,\n          isPGD,\n          deltaEval,\n          localProduct,\n          b2i,\n          Nat.add_assoc,\n          Nat.add_left_comm\n        ]\n      all_goals omega\n\ntheorem egd_zdr_count_partition (samples : List EvalTriple) :\n    egdCount samples + classCount isZDRTriple samples = samples.length := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons x xs ih =>\n      have ih' :\n          classCount isEGDTriple xs + classCount isZDRTriple xs = xs.length := by\n        simpa [egdCount] using ih\n      rcases x with ⟨e1, e2, eg⟩\n      cases e1 <;> cases e2 <;> cases eg <;>\n        simp [\n          egdCount,\n          classCount,\n          isEGDTriple,\n          isNGDTriple,\n          isPGDTriple,\n          isZDRTriple,\n          isNGD,\n          isPGD,\n          isZDR,\n          deltaEval,\n          localProduct,\n          b2i,\n          Nat.add_assoc,\n          Nat.add_left_comm\n        ]\n      all_goals omega\n\ntheorem egd_count_eq_length_minus_zdr_count (samples : List EvalTriple) :\n    egdCount samples = samples.length - classCount isZDRTriple samples := by\n  have h := egd_zdr_count_partition samples\n  omega",
+        "sha256_lf": "d3b5019c45ec6e82e0f85b2ab96c0f78f655f2be680c991e8fa44723de32a941"
+      },
+      {
+        "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+        "text_lf": "theorem deltaSum_cons (x : EvalTriple) (xs : List EvalTriple) :\n    deltaSum (x :: xs) = deltaEval x.e1 x.e2 x.eg + deltaSum xs := by\n  rfl\n\ntheorem localPassCount_cons (x : EvalTriple) (xs : List EvalTriple) :\n    localPassCount (x :: xs) =\n      (if isLocalGreenTriple x then 1 else 0) + localPassCount xs := by\n  rfl\n\ntheorem globalPassCount_cons (x : EvalTriple) (xs : List EvalTriple) :\n    globalPassCount (x :: xs) =\n      (if isGlobalGreenTriple x then 1 else 0) + globalPassCount xs := by\n  rfl\n\ntheorem pointwise_delta_eq_pgd_minus_ngd_indicator (t : EvalTriple) :\n    deltaEval t.e1 t.e2 t.eg =\n      (if isPGDTriple t then (1 : Int) else 0) -\n        (if isNGDTriple t then (1 : Int) else 0) := by\n  rcases t with ⟨e1, e2, eg⟩\n  cases e1 <;> cases e2 <;> cases eg <;> decide\n\ntheorem pointwise_global_minus_local_indicator_eq_delta (t : EvalTriple) :\n    (if isGlobalGreenTriple t then (1 : Int) else 0) -\n        (if isLocalGreenTriple t then (1 : Int) else 0) =\n      deltaEval t.e1 t.e2 t.eg := by\n  rcases t with ⟨e1, e2, eg⟩\n  cases e1 <;> cases e2 <;> cases eg <;> decide\n\ntheorem delta_sum_eq_pgd_count_minus_ngd_count\n    (samples : List EvalTriple) :\n    deltaSum samples =\n      (classCount isPGDTriple samples : Int) -\n        (classCount isNGDTriple samples : Int) := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons x xs ih =>\n      calc\n        deltaSum (x :: xs)\n            = deltaEval x.e1 x.e2 x.eg + deltaSum xs := by\n              rw [deltaSum_cons]\n        _ = ((if isPGDTriple x then (1 : Int) else 0) -\n                (if isNGDTriple x then (1 : Int) else 0)) +\n              ((classCount isPGDTriple xs : Int) -\n                (classCount isNGDTriple xs : Int)) := by\n              rw [pointwise_delta_eq_pgd_minus_ngd_indicator, ih]\n        _ = (classCount isPGDTriple (x :: xs) : Int) -\n              (classCount isNGDTriple (x :: xs) : Int) := by\n              rcases x with ⟨e1, e2, eg⟩\n              cases e1 <;> cases e2 <;> cases eg <;>\n                simp [\n                  classCount,\n                  isNGDTriple,\n                  isPGDTriple,\n                  isNGD,\n                  isPGD,\n                  deltaEval,\n                  localProduct,\n                  b2i\n                ]\n              all_goals omega\n\ntheorem global_minus_local_count_eq_delta_sum\n    (samples : List EvalTriple) :\n    (globalPassCount samples : Int) - (localPassCount samples : Int) =\n      deltaSum samples := by\n  induction samples with\n  | nil =>\n      rfl\n  | cons x xs ih =>\n      calc\n        (globalPassCount (x :: xs) : Int) -\n            (localPassCount (x :: xs) : Int)\n            =\n              ((if isGlobalGreenTriple x then (1 : Int) else 0) +\n                  (globalPassCount xs : Int)) -\n                ((if isLocalGreenTriple x then (1 : Int) else 0) +\n                  (localPassCount xs : Int)) := by\n              rw [globalPassCount_cons, localPassCount_cons]\n              rcases x with ⟨e1, e2, eg⟩\n              cases e1 <;> cases e2 <;> cases eg <;>\n                simp [isGlobalGreenTriple, isLocalGreenTriple, localProduct, b2i]\n        _ = ((if isGlobalGreenTriple x then (1 : Int) else 0) -\n                (if isLocalGreenTriple x then (1 : Int) else 0)) +\n              ((globalPassCount xs : Int) - (localPassCount xs : Int)) := by\n              omega\n        _ = deltaEval x.e1 x.e2 x.eg + deltaSum xs := by\n              rw [pointwise_global_minus_local_indicator_eq_delta, ih]\n        _ = deltaSum (x :: xs) := by\n              rw [deltaSum_cons]\n\ntheorem global_minus_local_count_eq_pgd_minus_ngd\n    (samples : List EvalTriple) :\n    (globalPassCount samples : Int) - (localPassCount samples : Int) =\n      (classCount isPGDTriple samples : Int) -\n        (classCount isNGDTriple samples : Int) := by\n  rw [\n    global_minus_local_count_eq_delta_sum,\n    delta_sum_eq_pgd_count_minus_ngd_count\n  ]\n\ntheorem zero_signed_delta_iff_ngd_pgd_counts_balance\n    (samples : List EvalTriple) :\n    deltaSum samples = 0 ↔\n      classCount isNGDTriple samples = classCount isPGDTriple samples := by\n  rw [delta_sum_eq_pgd_count_minus_ngd_count]\n  constructor <;> intro h <;> omega\n\ntheorem global_count_eq_local_count_iff_ngd_pgd_counts_balance\n    (samples : List EvalTriple) :\n    globalPassCount samples = localPassCount samples ↔\n      classCount isNGDTriple samples = classCount isPGDTriple samples := by\n  have hbalance := global_minus_local_count_eq_pgd_minus_ngd samples\n  constructor\n  · intro h\n    have hzero :\n        (globalPassCount samples : Int) - (localPassCount samples : Int) = 0 := by\n      omega\n    rw [hbalance] at hzero\n    omega\n  · intro h\n    have hzero :\n        (classCount isPGDTriple samples : Int) -\n            (classCount isNGDTriple samples : Int) = 0 := by\n      omega\n    rw [← hbalance] at hzero\n    omega",
+        "sha256_lf": "3490008ff2fd9e1dbbbcc2f8c93b8a529660ff85c8cf4b8258684183257fe913"
+      },
+      {
+        "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+        "text_lf": "theorem egd_plus_delta_eq_twice_pgd_count (samples : List EvalTriple) :\n    (egdCount samples : Int) + deltaSum samples =\n      2 * (classCount isPGDTriple samples : Int) := by\n  have hE := egd_count_eq_ngd_plus_pgd samples\n  have hD := delta_sum_eq_pgd_count_minus_ngd_count samples\n  omega\n\ntheorem egd_minus_delta_eq_twice_ngd_count (samples : List EvalTriple) :\n    (egdCount samples : Int) - deltaSum samples =\n      2 * (classCount isNGDTriple samples : Int) := by\n  have hE := egd_count_eq_ngd_plus_pgd samples\n  have hD := delta_sum_eq_pgd_count_minus_ngd_count samples\n  omega\n\ntheorem same_egd_and_delta_sum_imply_same_ngd_pgd_counts\n    (xs ys : List EvalTriple)\n    (hE : egdCount xs = egdCount ys)\n    (hD : deltaSum xs = deltaSum ys) :\n    classCount isNGDTriple xs = classCount isNGDTriple ys ∧\n      classCount isPGDTriple xs = classCount isPGDTriple ys := by\n  have hPxs := egd_plus_delta_eq_twice_pgd_count xs\n  have hPys := egd_plus_delta_eq_twice_pgd_count ys\n  have hNxs := egd_minus_delta_eq_twice_ngd_count xs\n  have hNys := egd_minus_delta_eq_twice_ngd_count ys\n  constructor <;> omega\n\ntheorem same_length_egd_and_delta_sum_imply_same_defect_partition\n    (xs ys : List EvalTriple)\n    (hLen : xs.length = ys.length)\n    (hE : egdCount xs = egdCount ys)\n    (hD : deltaSum xs = deltaSum ys) :\n    classCount isNGDTriple xs = classCount isNGDTriple ys ∧\n      classCount isPGDTriple xs = classCount isPGDTriple ys ∧\n      classCount isZDRTriple xs = classCount isZDRTriple ys := by\n  have hNP := same_egd_and_delta_sum_imply_same_ngd_pgd_counts xs ys hE hD\n  have hZxs := egd_zdr_count_partition xs\n  have hZys := egd_zdr_count_partition ys\n  constructor\n  · exact hNP.left\n  · constructor\n    · exact hNP.right\n    · omega",
+        "sha256_lf": "c325f085429b7343364e1e29a308dc553e822be9213210a5c352c7ae2ce3cc0b"
+      },
+      {
+        "source_destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+        "text_lf": "theorem E10_defect_moment_reconstruction (samples : List EvalTriple) :\n    (classCount isEGDTriple samples : Int) + deltaSum samples = 2 * (classCount isPGDTriple samples : Int) ∧\n    (classCount isEGDTriple samples : Int) - deltaSum samples = 2 * (classCount isNGDTriple samples : Int) :=\n  ⟨egd_plus_delta_eq_twice_pgd_count samples, egd_minus_delta_eq_twice_ngd_count samples⟩",
+        "sha256_lf": "7b70632040674d93dd428b67cacf559957b2b2caa48ac6dd54fc5f7a6c09c024"
+      }
+    ]
+  },
+  "lggr_deletion_eligible": false,
+  "scope": "Complete E10 moment reconstruction for arbitrary finite occurrence lists: EGD plus signed sum equals twice PGD, and EGD minus signed sum equals twice NGD. The four original leaf proof terms and complete root delegation are reused unchanged after LF normalization with constructive E7/E8 dependencies; original proofs with their historical dependencies are preserved and replayed separately. A second bridge reuses both current Omega moment identities through exact E1/E2/E6 adapters. Half recovery, source bounds/parity and guarded partition reconstruction are explicit. All nine active declarations use only propext and Quot.sound. Rust rejects length, signed-range and parity violations, handles signed and machine-boundary values, and independently checks 822 integer packets against partition enumeration. Actual Lean source/Omega replay reuses the exact E6 occurrence table on all 37449 lists through length five, preserving multiplicity and both uniqueness conclusions. The bounded census and machine implementation remain separate from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim."
+}

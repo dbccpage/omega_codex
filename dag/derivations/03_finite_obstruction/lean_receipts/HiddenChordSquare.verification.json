@@ -12,8 +12,8 @@
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 7,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -21,11 +21,18 @@
   "dependencies": {
     "completion_defect": [],
     "outer_parity_same": [],
+    "cost_table": [
+      "propext"
+    ],
     "equal_finite_cost_iff": [
       "propext"
     ],
     "no_common_edit": [
       "propext"
+    ],
+    "exists_minimum_edit": [
+      "propext",
+      "Quot.sound"
     ],
     "observation_resolves_iff": [
       "propext",
