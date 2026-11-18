@@ -351,3 +351,11 @@ required-features = ["grp_c"]
 name = "test_maps_test"
 path = "tests/test_maps_test.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_report_fibre"
+path = "tests/test_report_fibre.rs"
+
+[[test]]
+name = "test_happy_mincut"
+path = "tests/test_happy_mincut.rs"
