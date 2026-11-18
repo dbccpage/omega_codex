@@ -43126,3 +43126,39 @@ In lean4/WitnessedDifference/ChoicePrinciplePrices.lean (core-only derivation, i
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14100_left_tail_stage1.md) · [Lean](../lean4/WitnessedDifference/ChoicePrinciplePrices.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_choice_principle_prices_verification.json) · [Rust module](../code/rust/src/spine/information/left_tail_stage1.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Built on: [DER-800](#der-800), [DER-802](#der-802), [DER-803](#der-803), [DER-90](#der-90) · Bears on: [OWE-200](#owe-200), [OWE-45](#owe-45), [OWE-36](#owe-36)
+
+<a id="der-14200"></a>
+
+## DER-14200 · Reflected Tarski code universe U F with decoding El : U F -> Type, choice-free host former equivalences, NoFloor closure, and exact internal floor two-ness entry
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+In lean4/WitnessedDifference/CodeUniverse.lean (core-only derivation, imports FormerTwonessBoundary, dependencies within Quot.sound): defines well-founded trees WTree, choice-free two-sided equivalences CodeEquiv, and an indexed Tarski derivation grammar UCode (F : Type) : Type -> Type 1 bundled into U F with decoding El : U F -> Type closed under empty, unit, floor, sigma, pi, subtype, quot, quotient, and wType, plus derived prod and arrow. Every former carries an explicit CodeEquiv (El c) HostCarrier record, and any decidable Ends F floor carries CodeEquiv (El U.floor) Bool. Structural induction over UCode F embeds FibreNoFloor and NoFloor codes into OneClosed and Formed, establishing noFloor_atMostOne and atMostOne_of_floor_atMostOne, while across U F non-subsingleton and Two codes match floor two-ness at active floor positions and guarded floor occurrences in pi domains and wType arities stay AtMostOne, addressing OWE-201 across U F while external metatheoretic quantification over arbitrary multi-constructor user inductives outside U F stays open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14200_code_universe_stage2.md) · [Lean](../lean4/WitnessedDifference/CodeUniverse.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_code_universe_verification.json) · [Rust module](../code/rust/src/spine/information/code_universe_stage2.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-401](#der-401), [DER-12100](#der-12100), [DER-14101](#der-14101) · Bears on: [OWE-201](#owe-201)
+
+<a id="der-14201"></a>
+
+## DER-14201 · W-code succession naturals and occurrence histories without host Nat or List, Type-valued step recursion and commutative cancellative addition, and cyclic non-initial obstruction
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Succession
+
+In lean4/WitnessedDifference/WCodeSuccession.lean (core-only derivation, imports CodeUniverse and SuccessionNaturals, dependencies within Quot.sound): constructs SuccCode := U.wType U.floor succArity, NCode := El SuccCode, zeroC, succC, SuccCodeU0 over any decidable Ends floor, and coded occurrence histories OccHistCode / OccHist / appendH / countH in Sections 1 through 5 with zero mention of host Nat or host List, discharging OWE-250 over S0_lean_core_host while ungenerated step supply remains tracked in OWE-07. Defines computable Type-valued step recursion stepRec and iterRec on NCode, computable predC and eqbC, and functional addition addC satisfying commutative cancellative monoid laws and countH_append / countH_unique, while z2_swap_no_stepRec, z2_swap_no_hom_to_ncode, and boolRho_no_hom_to_ncode show that Prop-valued Minimal plus StepInjective does not yield Type-valued step elimination without OriginFresh, discharging OWE-251. Separated Section 6 checks ncodePointed_isSuccession, CodeEquiv NCode Nat, and addC_iff_plus.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14200_code_universe_stage2.md) · [Lean](../lean4/WitnessedDifference/WCodeSuccession.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_w_code_succession_verification.json) · [Rust module](../code/rust/src/spine/information/code_universe_stage2.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-14200](#der-14200), [DER-500](#der-500) · Discharges: [OWE-250](#owe-250), [OWE-251](#owe-251)
+
+<a id="der-14202"></a>
+
+## DER-14202 · Commuting-translation event-list non-uniqueness vs run-injective uniqueness and all-states leftover-record to aggregate-totals step/potential homomorphism
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Succession
+
+In lean4/WitnessedDifference/SuccessionTranslationTotals.lean (core-only derivation, imports SimulationCycleCollapse, FeedbackRecordCost, and AdmissionCount, dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 classification findings): Part A (OWE-34) establishes endpoint state readout agreement for fixed encoding enc across all source histories, constructs a 5-state MonotoneHost branchHost where two commuting translations sharing enc diverge on tr, step count, intermediate core values, and off-image core values (retiring translation_event_list_selection_terms as NEEDED DER-14202), and establishes unique tr determination whenever the target step function is run-injective on the encoded image (including occStep). Part B (OWE-35) defines totals : RSt -> Totals across all RSt states with zero well-formedness precondition, establishing totals_empty16, totals_potential, totals_mass, totals_swap, step16_to_totals_step across all five Step16 constructors including identify, reach16_to_totals_run, owe35_totals_homomorphism, and rst_lower_and_mass_via_totals (discharging OWE-35 as DISCHARGED_BY DER-14202), while totals_step_oneTerm_identify_gap and totals_step_pair_fibre_gap show that aggregate Step does not lift back to Step16 on reachable well-formed states.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14200_code_universe_stage2.md) · [Lean](../lean4/WitnessedDifference/SuccessionTranslationTotals.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_succession_translation_totals_verification.json) · [Rust module](../code/rust/src/spine/information/code_universe_stage2.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `S5_additive_cost_target` (from [OWE-03](#owe-03)), `M3_step_history_dynamics` (from [OWE-04](#owe-04))
+- Built on: [DER-127](#der-127), [DER-144](#der-144), [DER-70](#der-70) · Bears on: [OWE-34](#owe-34) · Discharges: [OWE-35](#owe-35)
