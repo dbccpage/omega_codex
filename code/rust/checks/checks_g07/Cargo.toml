@@ -418,3 +418,8 @@ required-features = ["grp_c"]
 name = "test_mixing_classification"
 path = "tests/test_mixing_classification.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_left_tail_stage1"
+path = "tests/test_left_tail_stage1.rs"
+required-features = ["grp_c"]

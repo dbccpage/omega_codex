@@ -90,4 +90,5 @@ pub mod observation_identity;
 pub mod phase_kernels;
 pub mod power_chart_selector;
 pub mod mixing_classification;
+pub mod left_tail_stage1;
 pub mod report_descent;

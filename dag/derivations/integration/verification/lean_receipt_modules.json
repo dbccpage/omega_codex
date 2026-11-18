@@ -6502,6 +6502,36 @@
         "WitnessedDifference.InnerSeparability"
       ],
       "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_unit_calibration_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.LeftTailMinimality",
+      "namespace": "WitnessedDifference.LeftTailMinimality.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "research.unnamed_structure.C6.OrientationPrice",
+        "research.unnamed_structure.C3.ApartnessFibres",
+        "WitnessedDifference.FirstThings"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_left_tail_minimality_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.FormerTwonessBoundary",
+      "namespace": "WitnessedDifference.FormerTwonessBoundary.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.FormerClosure",
+        "research.unnamed_structure.C2.UnnamedStructure"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_former_twoness_boundary_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ChoicePrinciplePrices",
+      "namespace": "WitnessedDifference.ChoicePrinciplePrices.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "research.unnamed_structure.C6.OrientationPrice"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_choice_principle_prices_verification.json"
     }
   ]
 }

@@ -43021,3 +43021,39 @@ OWED term: DER-12305 fixes w only relative to a chosen count. Calling the count 
 
 - [Derivation](../dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md) · raised by [DER-12305](#der-12305)
 - Defines terms: `physical_unit_identification_terms` · bears on [IMG-03](#img-03)
+
+<a id="der-14100"></a>
+
+## DER-14100 · Floor minimality of U0 inside the pre-frozen R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+In lean4/WitnessedDifference/LeftTailMinimality.lean (core-only derivation, imports OrientationPrice, ApartnessFibres, and FirstThings, dependencies within propext and Quot.sound): extends DER-804's yardstick to a nine-candidate R1 comparison class C_left_tail ordered by (twonessRank, extraPriceCount). Candidate 1 (Type-witnessed apartness without carrier Eq in the object bill): W0Prop X plus TypeTight matches Nonempty (Ends X), while finite models on Tri (size 3) and Bool x Bool (size 4) satisfy W0Prop and W0Type yet refute TypeTight and Nonempty (Ends X); W0Type induces an unchosen Bool readout and implies UniqueChoiceBool when given on every U0. Candidate 2 (symmetric partner relation without function form): RelPartner X plus PartnerUnique and FunctionalPartner recovers Ends X, while K_{1,2} on Tri and K_{2,2} on Bool x Bool refute PartnerUnique and Ends X. Candidate 3 (local two-place bundle over Cycle3): GlobalSection carries Ends iff cycle flip holonomy has even parity, and (false, false, true) has zero global sections. Candidate 4 (unary word rewrites): Unit has at most one mark, List Unit embeds Bool yet lacks Ends, absorbing/growing/full-swap rules fail freeness or two-word orbit coverage, and an invariant two-word pair recovers Ends. Candidate 5: u0Floor and u0FieldEliminated achieve minimal cost (1, 0) among candidates interpreting U0 in C_left_tail, pricing U0_free_single_orbit on OWE-203 as needed inside C_left_tail while OWE-05 remains open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14100_left_tail_stage1.md) · [Lean](../lean4/WitnessedDifference/LeftTailMinimality.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_left_tail_minimality_verification.json) · [Rust module](../code/rust/src/spine/information/left_tail_stage1.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-800](#der-800), [DER-801](#der-801), [DER-802](#der-802), [DER-803](#der-803), [DER-804](#der-804), [DER-805](#der-805), [DER-806](#der-806), [DER-9143](#der-9143) · Bears on: [OWE-203](#owe-203), [OWE-05](#owe-05)
+
+<a id="der-14101"></a>
+
+## DER-14101 · Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+In lean4/WitnessedDifference/FormerTwonessBoundary.lean (core-only derivation, imports FormerClosure and UnnamedStructure, dependencies within Quot.sound): defines parameter-free OneClosed : Type -> Prop closed under Empty, PEmpty, Unit, PUnit, ULift, PLift P, Prod, PProd, Sigma, PSigma, Pi (arbitrary domain, OneClosed fibres), Subtype, Quot, Quotient, single-constructor W trees with OneClosed shape sort, onto images, and SingleFieldWrapper retracts. Every OneClosed A satisfies AtMostOne A, embeds DER-12100's Formed X when OneClosed X holds, and supports zero off-diagonal pairs, zero injective Bool -> A maps, and zero Ends A structures. Across A : Type, OffDiagonalPair A (term S1_off_diagonal_pair_witness on OWE-02), BoolEmbeds A, SumUnitEmbeds A, and OptionUnitEmbeds A are mutually equivalent without choice and match SubcarrierEnds A under DecidableEq A, while promoting not (AtMostOne A) to OffDiagonalPair A across all A : Type matches DNE. External metatheoretic closure over arbitrary user-declared inductives stays open in OWE-201.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14100_left_tail_stage1.md) · [Lean](../lean4/WitnessedDifference/FormerTwonessBoundary.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_former_twoness_boundary_verification.json) · [Rust module](../code/rust/src/spine/information/left_tail_stage1.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-401](#der-401), [DER-12100](#der-12100), [DER-800](#der-800) · Bears on: [OWE-02](#owe-02), [OWE-201](#owe-201)
+
+<a id="der-14102"></a>
+
+## DER-14102 · Choice, decidable equality, and excluded-middle prices on U0 families and global Z/2-equivariant selector separations
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Distinction
+
+In lean4/WitnessedDifference/ChoicePrinciplePrices.lean (core-only derivation, imports OrientationPrice, dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 classification findings): BinarySelection implies UniqueChoice and UniqueChoiceBool, and U0FamilySection directly implies UniqueChoice by padding {y : Y // R i y} with a Bool flip coordinate, collapsing BinarySelection <-> UniqueChoice and U0FamilySection to BinarySelection <-> U0FamilySection and matching pointed FamilyOrientation. UniqueChoiceBool matches PartialTests and supplies an EM-free two-fibre Bool equality test. Pointed initiality Initial (orient p a) matches Nonempty (DecidableEq p.H) (pricing decidable_carrier_equality_terms on OWE-45 alongside u0_decidableEq_schema_iff_uniqueChoiceBool and carrier_decidableEq_schema_iff_boolComp), observer cotransitivity matches WLEM, observer zero-stability matches DNE, and unrestricted RelUndone totality matches EM (pricing undone_excluded_middle_terms on OWE-36, with enumerated finite reachability decidable). For Z/2-actions, equivariant single-valued graphs yield unique equivariant selectors unconditionally on Fin n while arbitrary triv X sources into finite target Bool cost UniqueChoiceBool, and global equivariant selectors fail on triv Unit -> flip Bool and Quot SameFlip -> flip Bool while Kripke-Joyal cover lifting holds. External soundness transfer stays open in OWE-200.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14100_left_tail_stage1.md) · [Lean](../lean4/WitnessedDifference/ChoicePrinciplePrices.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_choice_principle_prices_verification.json) · [Rust module](../code/rust/src/spine/information/left_tail_stage1.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-800](#der-800), [DER-802](#der-802), [DER-803](#der-803), [DER-90](#der-90) · Bears on: [OWE-200](#owe-200), [OWE-45](#owe-45), [OWE-36](#owe-36)

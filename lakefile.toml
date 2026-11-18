@@ -658,6 +658,10 @@ roots = [
   "WitnessedDifference.EffectAckCrash",
   "WitnessedDifference.EngineEvidence",
   "ObserverReadoutCensus",
+  # Stage 1 R1/R2 left-tail minimality, former two-ness boundary, and choice prices; core only.
+  "WitnessedDifference.LeftTailMinimality",
+  "WitnessedDifference.FormerTwonessBoundary",
+  "WitnessedDifference.ChoicePrinciplePrices",
 ]
 
 [[lean_lib]]
