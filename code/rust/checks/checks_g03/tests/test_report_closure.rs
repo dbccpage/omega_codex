@@ -2,7 +2,9 @@
 //! integers against `lean4/Reasoning/ReportClosure.lean`, with the `n - |q(X)|`
 //! refinement bound checked exhaustively and its sharpness on indicators.
 
-use omega_codex_kernels::spine::information::report_closure::{closure_check, image_size, refine, Residue};
+use omega_codex_kernels::spine::information::report_closure::{
+    closure_check, image_size, refine, ClosureRefusal, ReportLengthMismatch, Residue,
+};
 
 #[test]
 fn lean_fixtures() {
@@ -10,20 +12,55 @@ fn lean_fixtures() {
     let r1 = [0u32, 0, 1];
     let r2 = [0u32, 1, 1];
     let a = [0i64, 1, 0];
-    assert_eq!(closure_check(&[&r1], &a), Err(Residue { first: 0, second: 1 }));
-    assert_eq!(closure_check(&[&r2], &a), Err(Residue { first: 1, second: 2 }));
+    assert_eq!(
+        closure_check(&[&r1], &a),
+        Err(ClosureRefusal::Residue(Residue { first: 0, second: 1 }))
+    );
+    assert_eq!(
+        closure_check(&[&r2], &a),
+        Err(ClosureRefusal::Residue(Residue { first: 1, second: 2 }))
+    );
     assert!(closure_check(&[&r1, &r2], &a).is_ok());
     // copy_protocol: arrangement returns, relative count changes by 1, yet each
     // tally descends through the copy the other holds.
     let arrangement = [0u32, 0];
     let (ca, cb) = ([0i64, 2], [0i64, 1]);
     let rel: Vec<i64> = ca.iter().zip(&cb).map(|(x, y)| x - y).collect();
-    assert!(closure_check(&[&arrangement], &rel).is_err());
+    assert!(matches!(closure_check(&[&arrangement], &rel), Err(ClosureRefusal::Residue(_))));
     let r_b: Vec<u32> = ca.iter().map(|&v| v as u32).collect();
     let r_a: Vec<u32> = cb.iter().map(|&v| v as u32).collect();
     assert!(closure_check(&[&arrangement, &r_b], &ca).is_ok());
     assert!(closure_check(&[&arrangement, &r_a], &cb).is_ok());
     assert!(closure_check(&[&r_a, &r_b], &rel).is_ok());
+}
+
+/// Tables that break the common-record-domain term are refused as `Shape`,
+/// never panicking on short reports and never truncating long reports.
+#[test]
+fn unequal_tables_refused() {
+    assert_eq!(
+        closure_check(&[&[0u32]], &[0, 1]),
+        Err(ClosureRefusal::Shape(ReportLengthMismatch { report_index: 0, report: 1, readout: 2 }))
+    );
+    assert_eq!(
+        closure_check(&[&[0u32, 1, 99]], &[0, 1]),
+        Err(ClosureRefusal::Shape(ReportLengthMismatch { report_index: 0, report: 3, readout: 2 }))
+    );
+    assert_eq!(
+        closure_check(&[&[0u32]], &[]),
+        Err(ClosureRefusal::Shape(ReportLengthMismatch { report_index: 0, report: 1, readout: 0 }))
+    );
+    assert_eq!(
+        refine(&[0u32], &[&[0u32, 1]], &[0, 1]),
+        Err(ClosureRefusal::Shape(ReportLengthMismatch { report_index: 0, report: 1, readout: 2 }))
+    );
+    // Even when `start` alone separates every record, a malformed available table is refused.
+    assert_eq!(
+        refine(&[0u32, 1], &[&[0u32]], &[10, 20]),
+        Err(ClosureRefusal::Shape(ReportLengthMismatch { report_index: 1, report: 1, readout: 2 }))
+    );
+    assert!(closure_check(&[&[]], &[]).is_ok());
+    assert_eq!(refine(&[], &[&[]], &[]), Ok(vec![]));
 }
 
 /// Every start report and pair of available reports on up to 3 records with
@@ -48,7 +85,8 @@ fn exhaustive_refinement_bound() {
                                 assert!(whole);
                                 assert!(added.len() <= n as usize - image_size(&qv));
                             }
-                            Err(_) => assert!(!whole),
+                            Err(ClosureRefusal::Residue(_)) => assert!(!whole),
+                            Err(ClosureRefusal::Shape(m)) => panic!("unexpected shape refusal: {m:?}"),
                         }
                         cases += 1;
                     }
@@ -71,7 +109,10 @@ fn indicator_sharpness() {
         assert_eq!(refine(&zero, &refs, &a).unwrap().len(), n - 1);
         for drop in 0..n - 1 {
             let fam: Vec<&[u32]> = refs.iter().enumerate().filter(|(i, _)| *i != drop).map(|(_, v)| *v).collect();
-            assert_eq!(closure_check(&fam, &a), Err(Residue { first: 0, second: drop + 1 }));
+            assert_eq!(
+                closure_check(&fam, &a),
+                Err(ClosureRefusal::Residue(Residue { first: 0, second: drop + 1 }))
+            );
         }
     }
 }
