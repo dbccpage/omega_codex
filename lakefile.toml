@@ -784,7 +784,9 @@ name = "OmegaCodexPresentation"
 srcDir = "lean4"
 roots = [
   "OmegaCodex.Presentation",
-  "OmegaCodex.WitnessedPackageComposition"
+  "OmegaCodex.WitnessedPackageComposition",
+  "OmegaCodex.ReadoutDescent",
+  "OmegaCodex.HistogramDescent"
 ]
 
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
