@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3469 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3491 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3469 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3491 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3469 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3491 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3469 | 100.0% |
-| Unconditionally Perfected Nodes | 639 | 18.4% |
+| Total Derivation DAG Nodes Audited | 3491 | 100.0% |
+| Unconditionally Perfected Nodes | 648 | 18.6% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 13 | 0.4% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2817 | 81.2% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2830 | 81.1% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 110 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 115 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 278 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (188 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (193 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -4757,6 +4757,56 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-12301` — SEPARABLE-READOUTS-KEPT-BY-MIXING-ARE-PSD-QUADRATIC-FORMS: On Gaussian-integer sectors, the separable nonnegative readouts kept by mixing are the positive semidefinite quadratic forms at scale 2, and the square of the modulus needs quarter-turn invariance
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_mixing_classification.rs', 'code/rust/checks/checks_g09/tests/test_mixing_classification_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12302` — FINITE-BOOKKEEPING-DOES-NOT-FORCE-WEIGHT-KEEPING-UNDER-MIXING: Finite carriers, disjoint additivity, reversible recoding and normalisation do not force weight keeping under two-sector mixing
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_mixing_classification.rs', 'code/rust/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12303` — HADAMARD-MIXING-KEEPS-PSD-FORMS-CYCLIC-MIXING-KEEPS-NOTHING: With more sectors, Hadamard mixing keeps the same quadratic family at scale N and the cyclic sum map I + S keeps no nonzero nonnegative, zero-normalised, separable readout
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_mixing_classification.rs', 'code/rust/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12304` — INNER-SEPARABILITY-AND-MIXING-FORCE-THE-SQUARE: Inner separability and weight keeping under mixing force the square of the modulus, with no quadratic shape assumed
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_mixing_classification.rs', 'code/rust/checks/checks_g09/tests/test_inner_separability_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12305` — UNIT-OF-THE-SQUARE-READOUT: No rescaling-invariant law fixes the weight of the square readout; coprime counting or one-atom agreement with the mark count fixes it at 1
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_mixing_classification.rs', 'code/rust/checks/checks_g09/tests/test_unit_calibration_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 #### `DER-12306` — GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY: Nonnegative rational readouts on Gaussian-integer pairs under mixing, swap, parallelogram, and axis separability
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
@@ -4787,7 +4837,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (19 Nodes)
+### Layer: 5_INTERNAL_METATHEORY (25 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -5589,6 +5639,69 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-13002` — REPORT-DESCENT: Report descent: a readout follows from a report exactly when no two records with that report differ in it, and what memory that costs
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_report_descent.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-11002` — REPORT-DESCENT-ENGINE-GATE: Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descends
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-13003` — WALK-HOLONOMY: Additive transport on a finite graph: a common tally is exact exactly when every closed walk tallies zero; the reunion scream witness 38
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_report_descent.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-11003` — WALK-HOLONOMY-CALIBRATION: Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-13004` — REPORT-CLOSURE: Holonomy does not force a point of view: a readout is recoverable from shared reports exactly when no pair identified by all of them differs
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g03/tests/test_report_closure.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-11004` — REPORT-CLOSURE-PHENOMENAL: Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 0_HOST_AND_ADMISSIONS (5 Nodes)
 
 #### `OWE-01` — S0-HOST-SUBSTRATE: Constructive Type-Theoretic Host Substrate (S0)
@@ -5608,7 +5721,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 908.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 919.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -7087,7 +7200,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (135 Nodes)
+### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (137 Nodes)
 
 #### `DER-06` — WDP-CH01-MINIMAL-SEPARATION-REGIME4: Pruned 4-Tuple Regime4, Mention Irrelevance, Permutation Invariance, and Kernel Bridge
 
@@ -10126,7 +10239,28 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 6_OWED_BRIDGES (2594 Nodes)
+#### `DER-10604` — CIV-02-IDENTITY-ACROSS-PRESENTATIONS: Test civ slice 2: identity across presentations is a claim with listed terms
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/cognitive_warfare/tests/identity_across_presentations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8036` — CIV-02-IDENTITY-EVIDENCE: Which identity keys and update relations a civ adopts, and the evidence that supports an update
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+### Layer: 6_OWED_BRIDGES (2603 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -41347,6 +41481,105 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `OWE-10301` — QUARTER-TURN-INVARIANCE-TERMS: Quarter-turn invariance of the sector readout, the term that selects the square of the modulus among the forms kept by mixing
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['quarter_turn_invariance_terms'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10302` — PARTITION-PRESERVING-RECODING-TERMS: Which reversible integer-linear recodings take disjoint partitions to disjoint partitions, and a pair-carrier refinement for the quadratic chart
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['partition_preserving_recoding_terms'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10303` — SIGN-MATRIX-MIXING-GENERAL-THEOREM: The general sign-matrix theorem in Lean: a nonzero separable readout kept by a square sign matrix exists iff its columns are orthogonal
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10304` — INNER-SEPARABILITY-TERMS: Inner separability: the inner pair is read by the same additive rule as the outer pair
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['inner_separability_terms'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10305` — WEIGHT-AS-PROBABILITY-TERMS: Reading the weight w of the square readout as a probability
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['weight_as_probability_terms'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10306` — COPRIME-COUNTING-TERMS: Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but units
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['coprime_counting_terms'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10307` — ATOMIC-SHARED-UNIT-TERMS: Atomic shared unit: one atom reads the same under the square readout and the mark count
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['atomic_shared_unit_terms'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10308` — RATIO-ONLY-OBSERVATION-TERMS: Ratio-only observation: only ratios of square readouts are observed
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['ratio_only_observation_terms'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10309` — PHYSICAL-UNIT-IDENTIFICATION-TERMS: Identifying the readout unit with a physical unit, a probability scale or hbar
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['physical_unit_identification_terms'].
+
+**Independent adversarial review pending.**
+
 #### `OWE-10310` — INNER-SLOT-INDEPENDENCE-TERMS: Inner-slot independence on two-slot sector records: any of five equivalent non-complex operational terms supplies q(1, 1) = q(1, 0) + q(0, 1), while OWE-10300, OWE-14, and OWE-15 do not
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
@@ -41476,7 +41709,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 38, Outgoing edges: 2.
+- *Integration Seams*: Incoming edges: 44, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['parseval_l2_pairing_terms'].
 
 **Missing Unit Tests**:
@@ -61844,6 +62077,28 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-12901` | `M9-SIGN-REVERSING-INVOLUTION` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12300` | `POWER-CHART-KEPT-BY-TWO-SECTOR-MIXING-IS-EQUAL-WEIGHT-SQUARE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10300` | `READOUT-KEEPS-WEIGHT-UNDER-MIXING-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12301` | `SEPARABLE-READOUTS-KEPT-BY-MIXING-ARE-PSD-QUADRATIC-FORMS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 43 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12302` | `FINITE-BOOKKEEPING-DOES-NOT-FORCE-WEIGHT-KEEPING-UNDER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12303` | `HADAMARD-MIXING-KEEPS-PSD-FORMS-CYCLIC-MIXING-KEEPS-NOTHING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10301` | `QUARTER-TURN-INVARIANCE-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10302` | `PARTITION-PRESERVING-RECODING-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10303` | `SIGN-MATRIX-MIXING-GENERAL-THEOREM` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12304` | `INNER-SEPARABILITY-AND-MIXING-FORCE-THE-SQUARE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10304` | `INNER-SEPARABILITY-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10305` | `WEIGHT-AS-PROBABILITY-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12305` | `UNIT-OF-THE-SQUARE-READOUT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10306` | `COPRIME-COUNTING-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10307` | `ATOMIC-SHARED-UNIT-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10308` | `RATIO-ONLY-OBSERVATION-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10309` | `PHYSICAL-UNIT-IDENTIFICATION-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-13002` | `REPORT-DESCENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-11002` | `REPORT-DESCENT-ENGINE-GATE` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-13003` | `WALK-HOLONOMY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-11003` | `WALK-HOLONOMY-CALIBRATION` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-10604` | `CIV-02-IDENTITY-ACROSS-PRESENTATIONS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8036` | `CIV-02-IDENTITY-EVIDENCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-13004` | `REPORT-CLOSURE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-11004` | `REPORT-CLOSURE-PHENOMENAL` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12306` | `GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 179 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12307` | `INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12308` | `OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |

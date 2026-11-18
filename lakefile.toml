@@ -569,6 +569,16 @@ roots = [
   "WitnessedDifference.DisjointAdditiveGauge",
   # Power chart kept by two-sector mixing: the conditional selector (DER-12300); core only.
   "WitnessedDifference.PowerChartSelector",
+  # Separable readouts kept by mixing on Gaussian integers are PSD forms (DER-12301); core only.
+  "WitnessedDifference.MixingClassification",
+  # Finite bookkeeping does not force weight keeping under mixing (DER-12302); core only.
+  "WitnessedDifference.WeightKeepingNotForced",
+  # Hadamard mixing keeps the PSD forms, cyclic mixing keeps nothing (DER-12303); core only.
+  "WitnessedDifference.SignMatrixMixing",
+  # Inner separability with mixing forces the square of the modulus (DER-12304); core only.
+  "WitnessedDifference.InnerSeparability",
+  # Where the unit of the square readout comes from (DER-12305)
+  "WitnessedDifference.UnitCalibration",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",
@@ -832,7 +842,7 @@ roots = [
 [[lean_lib]]
 name = "CognitiveWarfare"
 srcDir = "lean4"
-roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.TestCiv.WitnessIndependence", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery", "CognitiveWarfare.ReportFibers", "CognitiveWarfare.SyntheticTrials"]
+roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.TestCiv.WitnessIndependence", "CognitiveWarfare.TestCiv.IdentityAcrossPresentations", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery", "CognitiveWarfare.ReportFibers", "CognitiveWarfare.SyntheticTrials"]
 
 # Cognitive warfare M19-M29 source modules, copied from cognitive_warfare@75e7487a and ported
 # from Lean 4.35 to 4.33 (shims only). Core only; axioms within propext and Quot.sound.
@@ -915,7 +925,7 @@ roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
 [[lean_lib]]
 name = "Reasoning"
 srcDir = "lean4"
-roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity"]
+roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity", "Reasoning.ReportDescent", "Reasoning.WalkHolonomy", "Reasoning.ReportClosure"]
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
 [[lean_lib]]

@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
+Open obligations: 2613. Ready now: 2257. Second wave: 81. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,13 +20,13 @@ Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 | R5 | 3 | 2 |
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
-| B-PHYS | 11 | 1 |
+| B-PHYS | 19 | 2 |
 | B-GEO | 9 | 0 |
-| B-GOV | 3 | 0 |
+| B-GOV | 6 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 72 | 0 |
+| NONE | 73 | 0 |
 | B-INTAKE | 2090 | 77 |
 
 ## R1
@@ -125,7 +125,14 @@ Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-61 | 5 | 1 | Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices |
-| OWE-10300 | 4 | 2 | Why a readout should keep weight, up to one scale, under the two-sector mixing map for every state |
+| OWE-10302 | 5 | 1 | Which reversible integer-linear recodings take disjoint partitions to disjoint partitions, and a pair-carrier … |
+| OWE-10301 | 4 | 2 | Quarter-turn invariance of the sector readout, the term that selects the square of the modulus among the forms… |
+| OWE-10305 | 4 | 2 | Reading the weight w of the square readout as a probability |
+| OWE-10304 | 4 | 1 | Inner separability: the inner pair is read by the same additive rule as the outer pair |
+| OWE-10306 | 4 | 1 | Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but… |
+| OWE-10307 | 4 | 1 | Atomic shared unit: one atom reads the same under the square readout and the mark count |
+| OWE-10308 | 4 | 1 | Ratio-only observation: only ratios of square readouts are observed |
+| OWE-10309 | 4 | 1 | Identifying the readout unit with a physical unit, a probability scale or hbar |
 | OWE-10310 | 4 | 1 | Inner-slot independence on two-slot sector records: any of five equivalent non-complex operational terms suppl… |
 | OWE-60 | 2 | 1 | Uniform quantum circuits and BQP as a conditional branch |
 | OWE-9000 | 0 | 1 | Candidate count for peeling: trial points, contraction rank, and a row in the annihilator |
@@ -134,6 +141,7 @@ Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 | OWE-9502 | 0 | 1 | Place-dependent kernels that keep mass and self-compose, beyond p = 5, with the equivalence fixed |
 | OWE-9503 | 0 | 1 | A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime |
 | OWE-9504 | 0 | 1 | For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms |
+| OWE-10303 | 0 | 1 | The general sign-matrix theorem in Lean: a nonzero separable readout kept by a square sign matrix exists iff i… |
 | OWE-10800 | 0 | 1 | Fibre sizes of a report are kept by a reversible step on every finite carrier |
 
 ## B-GEO
@@ -154,9 +162,12 @@ Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
+| OWE-11002 | 0 | 2 | Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descend… |
 | OWE-121 | 0 | 1 | The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Aut… |
 | OWE-11000 | 0 | 1 | The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it re… |
 | OWE-11001 | 0 | 1 | When distinct origins are statistically independent: a declared joint error model and its test |
+| OWE-11003 | 0 | 1 | Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms |
+| OWE-11004 | 0 | 1 | Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count |
 
 ## B-AUDIT
 
@@ -222,7 +233,7 @@ Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
 | OWE-8003 | 0 | 1 | Real Lipschitz envelopes and real simplex certificates stay unreconstructed |
 
-32 more ready in NONE.
+33 more ready in NONE.
 
 ## B-INTAKE
 

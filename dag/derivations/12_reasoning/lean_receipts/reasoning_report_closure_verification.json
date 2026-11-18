@@ -1,0 +1,62 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/ReportClosure.lean",
+  "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+  "direct_imports": {
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+  },
+  "import_closure": {
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "findJoint_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closure_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residue_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indicator_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "combined_reports": [
+      "propext",
+      "Quot.sound"
+    ],
+    "faithful_report": [],
+    "copy_protocol": [
+      "propext"
+    ],
+    "relative_offset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counter_lift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tagged_catalogue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ambiguity_flag_descends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fresh_predicate_free": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

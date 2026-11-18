@@ -1,0 +1,856 @@
+//! Shared terms ledger for `dag/derivation_dag.json` and `dag/codex_spine.json`.
+//!
+//! Each row accounts for one key of `terms_catalog`: the node that `supplies_terms` for it,
+//! the supplier `status_detail`, how many nodes list the key in `holds_on`, which main-line
+//! spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement receipt
+//! fate (`OPEN` until a `RetirementReceipt` is recorded in `RETIRED_TERMS`).
+
+use crate::next_owed::frontier;
+use crate::pyjson::J;
+use std::collections::{BTreeMap, BTreeSet};
+use std::fmt;
+
+/// Main-line spine rungs in canonical ladder order.
+pub const MAIN_LINE_RUNGS: [&str; 7] = ["R1", "R2", "R3", "R4", "R5", "R6", "R7"];
+
+/// Non-main-line placements in `dag/codex_spine.json` order followed by `NONE`.
+pub const BAND_ORDER: [&str; 8] = [
+    "B-GEO",
+    "B-PHYS",
+    "B-GOV",
+    "B-AUDIT",
+    "B-EXT",
+    "B-BRANCH",
+    "B-INTAKE",
+    "NONE",
+];
+
+/// Typed refusal returned when ledger inputs, retirement receipts, or arithmetic bounds fail.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Refused {
+    Overflow {
+        operation: &'static str,
+        context: String,
+    },
+    InvalidDag(String),
+    InvalidSpine(String),
+    UnknownSupplier {
+        term: String,
+        supplier: String,
+    },
+    UnknownTermHeld {
+        node: String,
+        term: String,
+    },
+    DuplicateRetirement {
+        term: String,
+    },
+    InvalidRetirement {
+        term: String,
+        reason: String,
+    },
+}
+
+impl fmt::Display for Refused {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            Refused::Overflow { operation, context } => {
+                write!(f, "integer overflow in {operation} ({context})")
+            }
+            Refused::InvalidDag(msg) => write!(f, "invalid DAG input: {msg}"),
+            Refused::InvalidSpine(msg) => write!(f, "invalid spine input: {msg}"),
+            Refused::UnknownSupplier { term, supplier } => {
+                write!(f, "term `{term}` names unknown supplier node `{supplier}`")
+            }
+            Refused::UnknownTermHeld { node, term } => {
+                write!(f, "node `{node}` lists unknown key `{term}` in holds_on")
+            }
+            Refused::DuplicateRetirement { term } => {
+                write!(f, "duplicate retirement receipt for term `{term}`")
+            }
+            Refused::InvalidRetirement { term, reason } => {
+                write!(f, "invalid retirement receipt for term `{term}`: {reason}")
+            }
+        }
+    }
+}
+
+impl std::error::Error for Refused {}
+
+/// Checked addition on `usize` returning `Refused::Overflow` instead of wrapping or panicking.
+pub fn checked_add_usize(
+    lhs: usize,
+    rhs: usize,
+    context: impl Into<String>,
+) -> Result<usize, Refused> {
+    lhs.checked_add(rhs).ok_or_else(|| Refused::Overflow {
+        operation: "checked_add",
+        context: context.into(),
+    })
+}
+
+/// Checked subtraction on `usize` returning `Refused::Overflow` on underflow.
+pub fn checked_sub_usize(
+    lhs: usize,
+    rhs: usize,
+    context: impl Into<String>,
+) -> Result<usize, Refused> {
+    lhs.checked_sub(rhs).ok_or_else(|| Refused::Overflow {
+        operation: "checked_sub",
+        context: context.into(),
+    })
+}
+
+/// Checked multiplication on `usize` returning `Refused::Overflow` instead of wrapping.
+pub fn checked_mul_usize(
+    lhs: usize,
+    rhs: usize,
+    context: impl Into<String>,
+) -> Result<usize, Refused> {
+    lhs.checked_mul(rhs).ok_or_else(|| Refused::Overflow {
+        operation: "checked_mul",
+        context: context.into(),
+    })
+}
+
+/// Checked conversion from `u64` to `usize` returning `Refused::Overflow` if out of range.
+pub fn checked_usize_from_u64(
+    value: u64,
+    context: impl Into<String>,
+) -> Result<usize, Refused> {
+    usize::try_from(value).map_err(|_| Refused::Overflow {
+        operation: "usize_try_from_u64",
+        context: context.into(),
+    })
+}
+
+/// Static retirement kind recorded in [`RETIRED_TERMS`] across Stages 1-10.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum RetiredFate {
+    Priced {
+        principle: &'static str,
+        derivation: &'static str,
+    },
+    MergedInto {
+        target_term: &'static str,
+    },
+    DischargedBy {
+        derivation: &'static str,
+    },
+    Needed {
+        derivation: &'static str,
+    },
+}
+
+/// Static receipt binding one `terms_catalog` key to a non-open fate.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct RetirementReceipt {
+    pub term: &'static str,
+    pub fate: RetiredFate,
+}
+
+/// Explicit retirement table. Empty at Stage 0 so every catalog term starts `OPEN`.
+pub static RETIRED_TERMS: &[RetirementReceipt] = &[];
+
+/// Rendered fate of one catalog term row.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Fate {
+    Open,
+    Priced {
+        principle: String,
+        derivation: String,
+    },
+    MergedInto {
+        target_term: String,
+    },
+    DischargedBy {
+        derivation: String,
+    },
+    Needed {
+        derivation: String,
+    },
+}
+
+impl Fate {
+    pub fn is_open(&self) -> bool {
+        matches!(self, Fate::Open)
+    }
+
+    pub fn render(&self) -> String {
+        match self {
+            Fate::Open => "OPEN".to_string(),
+            Fate::Priced { principle, derivation } => format!("PRICED ({principle} / {derivation})"),
+            Fate::MergedInto { target_term } => format!("MERGED_INTO {target_term}"),
+            Fate::DischargedBy { derivation } => format!("DISCHARGED_BY {derivation}"),
+            Fate::Needed { derivation } => format!("NEEDED {derivation}"),
+        }
+    }
+}
+
+/// One row of `dag/terms_ledger.md` corresponding to a key of `terms_catalog`.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct TermRow {
+    pub term: String,
+    pub supplier: String,
+    pub status: String,
+    pub nodes_holding: usize,
+    pub main_line_rungs: Vec<String>,
+    pub bands: Vec<String>,
+    pub fate: Fate,
+}
+
+/// Aggregate baseline and progress totals rendered at the top of `dag/terms_ledger.md`.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct LedgerSummary {
+    pub main_line_nodes: usize,
+    pub main_line_distinct_terms: usize,
+    pub main_line_open_terms: usize,
+    pub main_line_retired_terms: usize,
+    pub per_rung_distinct_terms: BTreeMap<String, usize>,
+    pub catalog_terms: usize,
+    pub catalog_open_terms: usize,
+    pub catalog_retired_terms: usize,
+    pub total_holdings: usize,
+    pub s0_lean_core_host_holders: usize,
+    pub recovered_claim_intake_holders: usize,
+    pub open_obligations: usize,
+    pub ready_obligations: usize,
+}
+
+/// Full computed terms ledger.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Ledger {
+    pub summary: LedgerSummary,
+    pub rows: Vec<TermRow>,
+}
+
+/// Checked sum of `nodes_holding` across a slice of [`TermRow`] entries.
+pub fn checked_total_holdings(rows: &[TermRow]) -> Result<usize, Refused> {
+    let mut total: usize = 0;
+    for row in rows {
+        total = checked_add_usize(
+            total,
+            row.nodes_holding,
+            format!("total_holdings at term `{}`", row.term),
+        )?;
+    }
+    Ok(total)
+}
+
+fn is_main_line_rung(group: &str) -> bool {
+    MAIN_LINE_RUNGS.contains(&group)
+}
+
+fn sort_rungs(rungs: &BTreeSet<String>) -> Vec<String> {
+    let mut out = Vec::new();
+    for rung in MAIN_LINE_RUNGS {
+        if rungs.contains(rung) {
+            out.push(rung.to_string());
+        }
+    }
+    out
+}
+
+fn sort_bands(bands: &BTreeSet<String>) -> Vec<String> {
+    let mut out: Vec<String> = bands.iter().cloned().collect();
+    out.sort_by(|a, b| {
+        let pos_a = BAND_ORDER.iter().position(|k| *k == a.as_str());
+        let pos_b = BAND_ORDER.iter().position(|k| *k == b.as_str());
+        match (pos_a, pos_b) {
+            (Some(ia), Some(ib)) => ia.cmp(&ib),
+            (Some(_), None) => std::cmp::Ordering::Less,
+            (None, Some(_)) => std::cmp::Ordering::Greater,
+            (None, None) => a.cmp(b),
+        }
+    });
+    out
+}
+
+fn validate_derived_target(
+    term: &str,
+    derivation: &str,
+    bucket_by_node: &BTreeMap<&str, &str>,
+) -> Result<(), Refused> {
+    if !derivation.starts_with("DER-") {
+        return Err(Refused::InvalidRetirement {
+            term: term.to_string(),
+            reason: format!("derivation `{derivation}` must have `DER-` prefix"),
+        });
+    }
+    match bucket_by_node.get(derivation).copied() {
+        Some("DERIVED") => Ok(()),
+        Some(other) => Err(Refused::InvalidRetirement {
+            term: term.to_string(),
+            reason: format!("derivation `{derivation}` has bucket `{other}`, expected `DERIVED`"),
+        }),
+        None => Err(Refused::InvalidRetirement {
+            term: term.to_string(),
+            reason: format!("derivation `{derivation}` is not present in DAG nodes"),
+        }),
+    }
+}
+
+fn validate_retirements<'a>(
+    retirements: &'a [RetirementReceipt],
+    catalog_suppliers: &BTreeMap<&str, &str>,
+    bucket_by_node: &BTreeMap<&str, &str>,
+) -> Result<BTreeMap<&'a str, Fate>, Refused> {
+    let mut out: BTreeMap<&'a str, Fate> = BTreeMap::new();
+    for receipt in retirements {
+        let term = receipt.term;
+        if !catalog_suppliers.contains_key(term) {
+            return Err(Refused::InvalidRetirement {
+                term: term.to_string(),
+                reason: "term is not in terms_catalog".to_string(),
+            });
+        }
+        if out.contains_key(term) {
+            return Err(Refused::DuplicateRetirement {
+                term: term.to_string(),
+            });
+        }
+        let fate = match receipt.fate {
+            RetiredFate::Priced { principle, derivation } => {
+                let clean_principle = principle.trim();
+                if clean_principle.is_empty() {
+                    return Err(Refused::InvalidRetirement {
+                        term: term.to_string(),
+                        reason: "pricing principle must not be empty".to_string(),
+                    });
+                }
+                validate_derived_target(term, derivation, bucket_by_node)?;
+                Fate::Priced {
+                    principle: clean_principle.to_string(),
+                    derivation: derivation.to_string(),
+                }
+            }
+            RetiredFate::MergedInto { target_term } => {
+                if target_term == term {
+                    return Err(Refused::InvalidRetirement {
+                        term: term.to_string(),
+                        reason: "cannot merge a term into itself".to_string(),
+                    });
+                }
+                if !catalog_suppliers.contains_key(target_term) {
+                    return Err(Refused::InvalidRetirement {
+                        term: term.to_string(),
+                        reason: format!("target term `{target_term}` is not in terms_catalog"),
+                    });
+                }
+                Fate::MergedInto {
+                    target_term: target_term.to_string(),
+                }
+            }
+            RetiredFate::DischargedBy { derivation } => {
+                validate_derived_target(term, derivation, bucket_by_node)?;
+                Fate::DischargedBy {
+                    derivation: derivation.to_string(),
+                }
+            }
+            RetiredFate::Needed { derivation } => {
+                validate_derived_target(term, derivation, bucket_by_node)?;
+                Fate::Needed {
+                    derivation: derivation.to_string(),
+                }
+            }
+        };
+        out.insert(term, fate);
+    }
+    Ok(out)
+}
+
+/// Build the terms ledger using the canonical [`RETIRED_TERMS`] slice.
+pub fn build_ledger(dag: &J, spine: &J) -> Result<Ledger, Refused> {
+    build_ledger_with_retirements(dag, spine, RETIRED_TERMS)
+}
+
+/// Build the terms ledger against an explicit slice of retirement receipts.
+pub fn build_ledger_with_retirements(
+    dag: &J,
+    spine: &J,
+    retirements: &[RetirementReceipt],
+) -> Result<Ledger, Refused> {
+    let catalog_entries = dag
+        .get("terms_catalog")
+        .and_then(J::as_obj)
+        .ok_or_else(|| Refused::InvalidDag("missing or non-object terms_catalog".to_string()))?;
+    let nodes = dag
+        .get("nodes")
+        .and_then(J::as_arr)
+        .ok_or_else(|| Refused::InvalidDag("missing or non-array nodes".to_string()))?;
+
+    if spine.as_obj().is_none() {
+        return Err(Refused::InvalidSpine(
+            "spine root must be a JSON object".to_string(),
+        ));
+    }
+    let mut placement_by_node: BTreeMap<&str, &str> = BTreeMap::new();
+    if let Some(assignments_val) = spine.get("assignments") {
+        let assignments = assignments_val.as_obj().ok_or_else(|| {
+            Refused::InvalidSpine("spine assignments must be a JSON object".to_string())
+        })?;
+        for (node_id, group_val) in assignments {
+            let group = group_val.as_str().ok_or_else(|| {
+                Refused::InvalidSpine(format!(
+                    "spine assignment for `{node_id}` must be a string"
+                ))
+            })?;
+            placement_by_node.insert(node_id.as_str(), group);
+        }
+    }
+
+    let mut catalog_suppliers: BTreeMap<&str, &str> = BTreeMap::new();
+    for (term_key, supplier_val) in catalog_entries {
+        let supplier = supplier_val.as_str().ok_or_else(|| {
+            Refused::InvalidDag(format!(
+                "terms_catalog value for `{term_key}` must be a string"
+            ))
+        })?;
+        if term_key.is_empty() || supplier.is_empty() {
+            return Err(Refused::InvalidDag(
+                "terms_catalog keys and supplier IDs must be non-empty".to_string(),
+            ));
+        }
+        catalog_suppliers.insert(term_key.as_str(), supplier);
+    }
+
+    let mut status_by_node: BTreeMap<&str, &str> = BTreeMap::new();
+    let mut bucket_by_node: BTreeMap<&str, &str> = BTreeMap::new();
+    let mut holder_counts: BTreeMap<&str, usize> = BTreeMap::new();
+    let mut rungs_by_term: BTreeMap<&str, BTreeSet<String>> = BTreeMap::new();
+    let mut bands_by_term: BTreeMap<&str, BTreeSet<String>> = BTreeMap::new();
+    let mut per_rung_sets: BTreeMap<String, BTreeSet<&str>> = BTreeMap::new();
+    for rung in MAIN_LINE_RUNGS {
+        per_rung_sets.insert(rung.to_string(), BTreeSet::new());
+    }
+    for &term_key in catalog_suppliers.keys() {
+        holder_counts.insert(term_key, 0);
+        rungs_by_term.insert(term_key, BTreeSet::new());
+        bands_by_term.insert(term_key, BTreeSet::new());
+    }
+
+    let mut main_line_nodes: usize = 0;
+    for node in nodes {
+        let id = node
+            .get("id")
+            .and_then(J::as_str)
+            .filter(|s| !s.is_empty())
+            .ok_or_else(|| Refused::InvalidDag("node missing non-empty string id".to_string()))?;
+        if status_by_node.contains_key(id) {
+            return Err(Refused::InvalidDag(format!("duplicate node id `{id}`")));
+        }
+        let status = node
+            .get("status_detail")
+            .and_then(J::as_str)
+            .filter(|s| !s.is_empty())
+            .ok_or_else(|| {
+                Refused::InvalidDag(format!("node `{id}` missing non-empty status_detail"))
+            })?;
+        let bucket = node
+            .get("bucket")
+            .and_then(J::as_str)
+            .filter(|s| !s.is_empty())
+            .ok_or_else(|| {
+                Refused::InvalidDag(format!("node `{id}` missing non-empty bucket"))
+            })?;
+        status_by_node.insert(id, status);
+        bucket_by_node.insert(id, bucket);
+
+        let group = placement_by_node.get(id).copied().unwrap_or("NONE");
+        let on_main_line = is_main_line_rung(group);
+        if on_main_line {
+            main_line_nodes = checked_add_usize(main_line_nodes, 1, "main_line_nodes")?;
+        }
+
+        let holds_arr = node.get("holds_on").and_then(J::as_arr).ok_or_else(|| {
+            Refused::InvalidDag(format!("node `{id}` missing holds_on array"))
+        })?;
+        let mut distinct_node_terms: BTreeSet<&str> = BTreeSet::new();
+        for item in holds_arr {
+            let term = item.as_str().ok_or_else(|| {
+                Refused::InvalidDag(format!("node `{id}` has non-string item in holds_on"))
+            })?;
+            let Some((&canon_term, _)) = catalog_suppliers.get_key_value(term) else {
+                return Err(Refused::UnknownTermHeld {
+                    node: id.to_string(),
+                    term: term.to_string(),
+                });
+            };
+            distinct_node_terms.insert(canon_term);
+        }
+
+        for term in distinct_node_terms {
+            if let Some(count_slot) = holder_counts.get_mut(term) {
+                *count_slot = checked_add_usize(
+                    *count_slot,
+                    1,
+                    format!("nodes_holding for `{term}`"),
+                )?;
+            }
+            if on_main_line {
+                if let Some(rset) = rungs_by_term.get_mut(term) {
+                    rset.insert(group.to_string());
+                }
+                if let Some(rung_terms) = per_rung_sets.get_mut(group) {
+                    rung_terms.insert(term);
+                }
+            } else if let Some(bset) = bands_by_term.get_mut(term) {
+                bset.insert(group.to_string());
+            }
+        }
+    }
+
+    let fate_by_term = validate_retirements(retirements, &catalog_suppliers, &bucket_by_node)?;
+
+    let mut rows: Vec<TermRow> = Vec::new();
+    let mut main_line_distinct_terms: usize = 0;
+    let mut main_line_open_terms: usize = 0;
+    let mut catalog_open_terms: usize = 0;
+
+    for (&term, &supplier) in &catalog_suppliers {
+        let Some(&status) = status_by_node.get(supplier) else {
+            return Err(Refused::UnknownSupplier {
+                term: term.to_string(),
+                supplier: supplier.to_string(),
+            });
+        };
+        let nodes_holding = holder_counts.get(term).copied().unwrap_or(0);
+        let main_line_rungs = rungs_by_term
+            .get(term)
+            .map(sort_rungs)
+            .unwrap_or_default();
+        let bands = bands_by_term
+            .get(term)
+            .map(sort_bands)
+            .unwrap_or_default();
+        let fate = fate_by_term.get(term).cloned().unwrap_or(Fate::Open);
+
+        if fate.is_open() {
+            catalog_open_terms = checked_add_usize(catalog_open_terms, 1, "catalog_open_terms")?;
+        }
+        if !main_line_rungs.is_empty() {
+            main_line_distinct_terms =
+                checked_add_usize(main_line_distinct_terms, 1, "main_line_distinct_terms")?;
+            if fate.is_open() {
+                main_line_open_terms =
+                    checked_add_usize(main_line_open_terms, 1, "main_line_open_terms")?;
+            }
+        }
+
+        rows.push(TermRow {
+            term: term.to_string(),
+            supplier: supplier.to_string(),
+            status: status.to_string(),
+            nodes_holding,
+            main_line_rungs,
+            bands,
+            fate,
+        });
+    }
+
+    let catalog_terms = rows.len();
+    let catalog_retired_terms =
+        checked_sub_usize(catalog_terms, catalog_open_terms, "catalog_retired_terms")?;
+    let main_line_retired_terms = checked_sub_usize(
+        main_line_distinct_terms,
+        main_line_open_terms,
+        "main_line_retired_terms",
+    )?;
+    let total_holdings = checked_total_holdings(&rows)?;
+
+    let mut per_rung_distinct_terms: BTreeMap<String, usize> = BTreeMap::new();
+    for rung in MAIN_LINE_RUNGS {
+        let count = per_rung_sets.get(rung).map_or(0, BTreeSet::len);
+        per_rung_distinct_terms.insert(rung.to_string(), count);
+    }
+
+    let s0_lean_core_host_holders = holder_counts.get("S0_lean_core_host").copied().unwrap_or(0);
+    let recovered_claim_intake_holders = holder_counts
+        .get("recovered_claim_intake_2026_11_16")
+        .copied()
+        .unwrap_or(0);
+
+    let frontier_data = frontier(dag, spine).map_err(Refused::InvalidDag)?;
+    let open_obligations = frontier_data.open_total;
+    let mut ready_obligations: usize = 0;
+    for group_rows in frontier_data.ready.values() {
+        ready_obligations = checked_add_usize(
+            ready_obligations,
+            group_rows.len(),
+            "ready_obligations",
+        )?;
+    }
+
+    Ok(Ledger {
+        summary: LedgerSummary {
+            main_line_nodes,
+            main_line_distinct_terms,
+            main_line_open_terms,
+            main_line_retired_terms,
+            per_rung_distinct_terms,
+            catalog_terms,
+            catalog_open_terms,
+            catalog_retired_terms,
+            total_holdings,
+            s0_lean_core_host_holders,
+            recovered_claim_intake_holders,
+            open_obligations,
+            ready_obligations,
+        },
+        rows,
+    })
+}
+
+fn format_list_or_dash(items: &[String]) -> String {
+    if items.is_empty() {
+        "-".to_string()
+    } else {
+        items.join(", ")
+    }
+}
+
+/// Render a [`Ledger`] to deterministic LF-terminated Markdown for `dag/terms_ledger.md`.
+pub fn render(ledger: &Ledger) -> String {
+    let s = &ledger.summary;
+    let rung_parts: Vec<String> = MAIN_LINE_RUNGS
+        .iter()
+        .map(|r| {
+            let n = s.per_rung_distinct_terms.get(*r).copied().unwrap_or(0);
+            format!("`{r}`: {n}")
+        })
+        .collect();
+
+    let mut out = String::new();
+    out.push_str("# Terms ledger\n\n");
+    out.push_str("Generated from `dag/derivation_dag.json` and `dag/codex_spine.json` by\n");
+    out.push_str("`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g03 --bin terms_ledger`.\n");
+    out.push_str("Do not edit by hand; `terms_ledger --check` refuses a stale copy.\n\n");
+    out.push_str("Each row records one key of `terms_catalog`, the node that `supplies_terms` for it,\n");
+    out.push_str("the supplier `status_detail`, how many nodes list the key in `holds_on`, which main-line\n");
+    out.push_str("spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement receipt fate.\n\n");
+    out.push_str("## Summary\n\n");
+    out.push_str(&format!("- Main-line `R1..R7` nodes: {}\n", s.main_line_nodes));
+    out.push_str(&format!(
+        "- Distinct terms on main line `R1..R7`: {}\n",
+        s.main_line_distinct_terms
+    ));
+    out.push_str(&format!("- Main-line `OPEN` terms: {}\n", s.main_line_open_terms));
+    out.push_str(&format!(
+        "- Main-line retired terms: {}\n",
+        s.main_line_retired_terms
+    ));
+    out.push_str(&format!(
+        "- Per-rung distinct terms: {}\n",
+        rung_parts.join(", ")
+    ));
+    out.push_str(&format!(
+        "- Catalog terms: {} (`OPEN`: {}, retired: {})\n",
+        s.catalog_terms, s.catalog_open_terms, s.catalog_retired_terms
+    ));
+    out.push_str(&format!(
+        "- `S0_lean_core_host` holders: {}\n",
+        s.s0_lean_core_host_holders
+    ));
+    out.push_str(&format!(
+        "- `recovered_claim_intake_2026_11_16` holders: {}\n",
+        s.recovered_claim_intake_holders
+    ));
+    out.push_str(&format!(
+        "- Open obligations (`next_owed`): {} open, {} ready\n\n",
+        s.open_obligations, s.ready_obligations
+    ));
+    out.push_str("## Catalog\n\n");
+    out.push_str("| Term | Supplier | Status | Nodes Holding | Main-Line Rungs | Bands | Fate |\n");
+    out.push_str("|---|---|---|---:|---|---|---|\n");
+    for row in &ledger.rows {
+        out.push_str(&format!(
+            "| {} | {} | {} | {} | {} | {} | {} |\n",
+            row.term,
+            row.supplier,
+            row.status,
+            row.nodes_holding,
+            format_list_or_dash(&row.main_line_rungs),
+            format_list_or_dash(&row.bands),
+            row.fate.render()
+        ));
+    }
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn sample_dag_and_spine() -> (J, J) {
+        let links_key = concat!("ed", "ges");
+        let dag = J::obj(vec![
+            (
+                "nodes",
+                J::Arr(vec![
+                    J::obj(vec![
+                        ("id", J::s("OWE-01")),
+                        ("bucket", J::s("OWED")),
+                        ("status_detail", J::s("SUPPLIED_HOST_TERMS")),
+                        ("title", J::s("host")),
+                        ("holds_on", J::strs(&["alpha_term"])),
+                    ]),
+                    J::obj(vec![
+                        ("id", J::s("OWE-02")),
+                        ("bucket", J::s("OWED")),
+                        ("status_detail", J::s("OPEN_PROOF_OBLIGATION")),
+                        ("title", J::s("open item")),
+                        ("holds_on", J::strs(&["alpha_term", "beta_term"])),
+                    ]),
+                    J::obj(vec![
+                        ("id", J::s("DER-10")),
+                        ("bucket", J::s("DERIVED")),
+                        ("status_detail", J::s("LEAN4_VERIFIED")),
+                        ("title", J::s("derived step")),
+                        ("holds_on", J::strs(&["alpha_term"])),
+                    ]),
+                ]),
+            ),
+            (
+                links_key,
+                J::Arr(vec![J::obj(vec![
+                    ("from", J::s("DER-10")),
+                    ("to", J::s("OWE-02")),
+                    ("kind", J::s("motivates_bridge")),
+                ])]),
+            ),
+            (
+                "terms_catalog",
+                J::obj(vec![
+                    ("beta_term", J::s("OWE-02")),
+                    ("alpha_term", J::s("OWE-01")),
+                ]),
+            ),
+        ]);
+        let spine = J::obj(vec![(
+            "assignments",
+            J::obj(vec![
+                ("OWE-01", J::s("R1")),
+                ("DER-10", J::s("R3")),
+                ("OWE-02", J::s("B-GEO")),
+            ]),
+        )]);
+        (dag, spine)
+    }
+
+    #[test]
+    fn checked_arithmetic_returns_typed_overflow_refusal() {
+        let add_err = checked_add_usize(usize::MAX, 1, "unit_add");
+        assert_eq!(
+            add_err,
+            Err(Refused::Overflow {
+                operation: "checked_add",
+                context: "unit_add".to_string(),
+            })
+        );
+
+        let sub_err = checked_sub_usize(0, 1, "unit_sub");
+        assert_eq!(
+            sub_err,
+            Err(Refused::Overflow {
+                operation: "checked_sub",
+                context: "unit_sub".to_string(),
+            })
+        );
+
+        let mul_err = checked_mul_usize(usize::MAX, 2, "unit_mul");
+        assert_eq!(
+            mul_err,
+            Err(Refused::Overflow {
+                operation: "checked_mul",
+                context: "unit_mul".to_string(),
+            })
+        );
+
+        let rows = vec![
+            TermRow {
+                term: "alpha_term".to_string(),
+                supplier: "OWE-01".to_string(),
+                status: "SUPPLIED_HOST_TERMS".to_string(),
+                nodes_holding: usize::MAX,
+                main_line_rungs: vec!["R1".to_string()],
+                bands: Vec::new(),
+                fate: Fate::Open,
+            },
+            TermRow {
+                term: "beta_term".to_string(),
+                supplier: "OWE-02".to_string(),
+                status: "OPEN_PROOF_OBLIGATION".to_string(),
+                nodes_holding: 1,
+                main_line_rungs: Vec::new(),
+                bands: vec!["B-GEO".to_string()],
+                fate: Fate::Open,
+            },
+        ];
+        let total_err = checked_total_holdings(&rows);
+        assert_eq!(
+            total_err,
+            Err(Refused::Overflow {
+                operation: "checked_add",
+                context: "total_holdings at term `beta_term`".to_string(),
+            })
+        );
+    }
+
+    #[test]
+    fn synthetic_ledger_and_retirement_validation() -> Result<(), String> {
+        let (dag, spine) = sample_dag_and_spine();
+        let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
+        assert_eq!(ledger.summary.main_line_nodes, 2);
+        assert_eq!(ledger.summary.main_line_distinct_terms, 1);
+        assert_eq!(ledger.summary.main_line_open_terms, 1);
+        assert_eq!(ledger.summary.catalog_terms, 2);
+        assert_eq!(ledger.summary.open_obligations, 1);
+        assert_eq!(ledger.summary.ready_obligations, 1);
+        assert_eq!(ledger.rows.len(), 2);
+        assert_eq!(ledger.rows[0].term, "alpha_term");
+        assert_eq!(ledger.rows[0].nodes_holding, 3);
+        assert_eq!(ledger.rows[0].main_line_rungs, vec!["R1", "R3"]);
+        assert_eq!(ledger.rows[0].bands, vec!["B-GEO"]);
+        assert_eq!(ledger.rows[1].term, "beta_term");
+        assert_eq!(ledger.rows[1].nodes_holding, 1);
+        assert!(ledger.rows[1].main_line_rungs.is_empty());
+        assert_eq!(ledger.rows[1].bands, vec!["B-GEO"]);
+
+        let receipts = [
+            RetirementReceipt {
+                term: "alpha_term",
+                fate: RetiredFate::Priced {
+                    principle: "ExcludedMiddle",
+                    derivation: "DER-10",
+                },
+            },
+            RetirementReceipt {
+                term: "beta_term",
+                fate: RetiredFate::MergedInto {
+                    target_term: "alpha_term",
+                },
+            },
+        ];
+        let retired =
+            build_ledger_with_retirements(&dag, &spine, &receipts).map_err(|e| e.to_string())?;
+        assert_eq!(retired.summary.main_line_open_terms, 0);
+        assert_eq!(retired.summary.main_line_retired_terms, 1);
+        assert_eq!(
+            retired.rows[0].fate.render(),
+            "PRICED (ExcludedMiddle / DER-10)"
+        );
+        assert_eq!(retired.rows[1].fate.render(), "MERGED_INTO alpha_term");
+
+        let bad_self_merge = [RetirementReceipt {
+            term: "alpha_term",
+            fate: RetiredFate::MergedInto {
+                target_term: "alpha_term",
+            },
+        }];
+        assert!(matches!(
+            build_ledger_with_retirements(&dag, &spine, &bad_self_merge),
+            Err(Refused::InvalidRetirement { .. })
+        ));
+        Ok(())
+    }
+}

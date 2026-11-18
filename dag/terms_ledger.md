@@ -1,0 +1,139 @@
+# Terms ledger
+
+Generated from `dag/derivation_dag.json` and `dag/codex_spine.json` by
+`cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g03 --bin terms_ledger`.
+Do not edit by hand; `terms_ledger --check` refuses a stale copy.
+
+Each row records one key of `terms_catalog`, the node that `supplies_terms` for it,
+the supplier `status_detail`, how many nodes list the key in `holds_on`, which main-line
+spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement receipt fate.
+
+## Summary
+
+- Main-line `R1..R7` nodes: 396
+- Distinct terms on main line `R1..R7`: 74
+- Main-line `OPEN` terms: 74
+- Main-line retired terms: 0
+- Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 22, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 20
+- Catalog terms: 113 (`OPEN`: 113, retired: 0)
+- `S0_lean_core_host` holders: 922
+- `recovered_claim_intake_2026_11_16` holders: 2401
+- Open obligations (`next_owed`): 2613 open, 2257 ready
+
+## Catalog
+
+| Term | Supplier | Status | Nodes Holding | Main-Line Rungs | Bands | Fate |
+|---|---|---|---:|---|---|---|
+| M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 39 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
+| M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 29 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
+| M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 61 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 922 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | OPEN |
+| S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
+| S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
+| S4_retention_state_bit | OWE-03 | SUPPLIED_HOST_TERMS | 18 | R1, R2, R3, R4, R5, R6 | B-AUDIT | OPEN |
+| S5_additive_cost_target | OWE-03 | SUPPLIED_HOST_TERMS | 80 | R2, R3, R4, R5, R6 | B-GEO, B-PHYS, B-GOV, B-AUDIT, NONE | OPEN |
+| U0_free_single_orbit | OWE-203 | SUPPLIED_HOST_TERMS | 12 | R1 | B-PHYS, B-BRANCH | OPEN |
+| accountability_operational_binding_terms | OWE-121 | OPEN_PROOF_OBLIGATION | 1 | - | B-GOV | OPEN |
+| action_continuum_bridge_terms | OWE-120 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| at_most_n_probe_count_terms | OWE-19 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| atomic_shared_unit_terms | OWE-10307 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| bath_partition_terms | IMG-09 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| box_angle_terms | OWE-10700 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| canonical_admissibility_pricing_functional_terms | OWE-09 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| capacity_conservation_terms | OWE-15 | OPEN_PROOF_OBLIGATION | 2 | R4 | - | OPEN |
+| carrying_criterion_sufficiency_terms | OWE-26 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| causal_poset_window_terms | IMG-02 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| circle_haar_integral_terms | OWE-48 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
+| class_count_representative_length_terms | OWE-27 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| complex_matrix_host_terms | OWE-61 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| composite_tensor_pairing_terms | IMG-05 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| computable_decider_class_bridge | OWE-63 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| cook_levin_import | OWE-52 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| coprime_counting_terms | OWE-10306 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| cost_bound_attainment_terms | OWE-41 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| de_bruijn_window_sequence_terms | OWE-43 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| decidable_carrier_equality_terms | OWE-45 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
+| declared_regularity_constant_terms | OWE-50 | OPEN_PROOF_OBLIGATION | 1 | - | B-EXT | OPEN |
+| declared_scalar_walk_terms | OWE-10601 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| demand_decidability_terms | OWE-21 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| discrete_fisher_form_open_items | OWE-116 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| discrete_variational_stationarity_terms | IMG-06 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| dyadic_integer_thread_selection_terms | OWE-47 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
+| eighth_seed_named_forms_terms | OWE-42 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| engine_simulation_morphism_terms | OWE-24 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| exchange_linear_forest_terms | OWE-20 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
+| exchange_observation_character_connector | OWE-110 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
+| exhaustion_step_keep_terms | OWE-40 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| external_witness_selD | OWE-117 | OPEN_PROOF_OBLIGATION | 1 | - | B-BRANCH | OPEN |
+| f3_mean_value_witness_terms | OWE-204 | OPEN_PROOF_OBLIGATION | 1 | - | B-EXT | OPEN |
+| f4_real_gibbs_weight_terms | OWE-205 | OPEN_PROOF_OBLIGATION | 1 | - | B-EXT | OPEN |
+| family_arrow_relations_terms | OWE-31 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| finite_quantum_gate_model | OWE-60 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| fixed_interpreter_in_rewriting_model | OWE-55 | OPEN_PROOF_OBLIGATION | 4 | R7 | - | OPEN |
+| fold_transport_receipt | OWE-9300 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| frame_additivity_terms | IMG-04 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| gauge_group_fiber_terms | IMG-07 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| heterogeneous_crossing_carrier_terms | OWE-29 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| heterogeneous_family_closure_terms | OWE-32 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| higher_simplicial_carrier_terms | IMG-01 | PLANNED_STAGE | 1 | - | B-GEO | OPEN |
+| holonomy_root_choice_terms | OWE-28 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| infinite_completion_terms | OWE-10 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
+| inner_separability_terms | OWE-10304 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| inner_slot_independence_terms | OWE-10310 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| integer_thread_discrete_topology_terms | OWE-47 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
+| internal_syntax_encoding_terms | IMG-10 | PLANNED_STAGE | 1 | R7 | - | OPEN |
+| karp_np_completeness | OWE-53 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| located_relation_terms | OWE-44 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
+| lorentzian_interval_terms | OWE-10600 | OPEN_PROOF_OBLIGATION | 2 | - | B-PHYS | OPEN |
+| marked_neighbourhood_graph_behavioural_quotient | OWE-114 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| marked_neighbourhood_graph_large_n_variety | OWE-115 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| marked_neighbourhood_graph_not_connected | OWE-113 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| marked_neighbourhood_graph_open_items | OWE-111 | OPEN_PROOF_OBLIGATION | 0 | - | - | OPEN |
+| marked_neighbourhood_graph_source_text | OWE-111 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| marked_neighbourhood_graph_step_bound | OWE-112 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| mixing_weight_keeping_terms | OWE-10300 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| multi_round_law_and_repair_persistence_terms | OWE-13 | OPEN_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
+| obstruction_witness_under_closure_terms | OWE-33 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| operational_witness_acquisition_invocation_terms | OWE-07 | OPEN_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
+| ordered_pair_edge_cochain_translation_terms | OWE-37 | DISCHARGED_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| p_versus_np_open_question | OWE-51 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| parseval_l2_pairing_terms | IMG-03 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| partition_preserving_recoding_terms | OWE-10302 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| path_amplitude_carrier | OWE-118 | SUPPLIED_HOST_TERMS | 7 | R3, R4 | - | OPEN |
+| pg_r_gap_diamond_to_root_terms | OWE-05 | OPEN_PROOF_OBLIGATION | 1 | R1 | - | OPEN |
+| pg_r_gap_genesis_to_window_terms | OWE-06 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| phi1_coefficient_dichotomy | OWE-58 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| physical_unit_identification_terms | OWE-10309 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| presentation_family_search_hardness_open_question | OWE-119 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| presentation_record_equality_terms | OWE-30 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| primitive_dyadic_root_tower_terms | OWE-49 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
+| quarter_turn_invariance_terms | OWE-10301 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| ratio_only_observation_terms | OWE-10308 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| real_analysis_host_terms | OWE-46 | OPEN_PROOF_OBLIGATION | 4 | R4 | B-PHYS, B-EXT | OPEN |
+| reciprocity_terms | OWE-14 | OPEN_PROOF_OBLIGATION | 2 | R4 | - | OPEN |
+| record_totals_map_terms | OWE-35 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| recovered_claim_intake_2026_11_16 | OWE-3000 | OPEN_PROOF_OBLIGATION | 2401 | - | B-INTAKE | OPEN |
+| rule_label_map_capability_terms | OWE-25 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| ruler_presentation_terms | OWE-10707 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| simplicial_metric_edge_terms | IMG-08 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| snf_retirement_intake_2026_11_17 | OWE-7999 | OPEN_PROOF_OBLIGATION | 72 | - | B-INTAKE | OPEN |
+| split_colouring_domain_terms | OWE-38 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| sqrt2_homogeneity_terms | OWE-17 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| sqrt2_scalar_action_terms | OWE-16 | OPEN_PROOF_OBLIGATION | 2 | R4 | - | OPEN |
+| stake_rule_readings_terms | OWE-23 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| stake_weaker_than_uniform_terms | OWE-39 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| standard_complexity_class_equivalence | OWE-62 | OPEN_PROOF_OBLIGATION | 2 | R7 | - | OPEN |
+| su2_ladder_terms | OWE-10702 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| su2_racah_terms | OWE-10703 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| ten_stick_carrier_and_period_four_necessity_terms | OWE-08 | OPEN_PROOF_OBLIGATION | 2 | R6 | - | OPEN |
+| tm0_output_form_open | OWE-57 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| tm_cost_model_laws | OWE-54 | OPEN_PROOF_OBLIGATION | 4 | R7 | - | OPEN |
+| transcript_evaluator_converse_terms | OWE-18 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| translation_event_list_selection_terms | OWE-34 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| unary_check_converse_terms | OWE-22 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| unbounded_fresh_mark_supply | OWE-56 | SUPPLIED_HOST_TERMS | 1 | R7 | - | OPEN |
+| undone_excluded_middle_terms | OWE-36 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| univalent_identity_host_terms | OWE-350 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| wdp_ch01_d03_full_represented_world_bridge_terms | OWE-12 | OPEN_PROOF_OBLIGATION | 2 | R6 | B-AUDIT | OPEN |
+| weight_as_probability_terms | OWE-10305 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
