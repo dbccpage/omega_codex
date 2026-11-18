@@ -6235,6 +6235,26 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "PhaseKernels.CayleyStep",
+      "source": "lean4/PhaseKernels/CayleyStep.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/cayley_step/lean.json",
+      "theorems_checked": 41,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.TransferSums",
+      "source": "lean4/PhaseKernels/TransferSums.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/lean.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -90595,10 +90615,10 @@
       "id": "OWE-4699",
       "code": "INTAKE-4699",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives …",
-      "statement": "Recovered claim (low value): Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives -i(3Z+4X)/5, flip weight 16/25 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_10.md (sha256 0ab29fbe6062), row quantum_hamiltonian.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11507. Recovered claim (low value): Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives -i(3Z+4X)/5, flip weight 16/25 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_10.md (sha256 0ab29fbe6062), row quantum_hamiltonian.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -90745,10 +90765,10 @@
       "id": "OWE-4705",
       "code": "INTAKE-4705",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path …",
-      "statement": "Recovered claim (low value): Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path transfer sums Tr(T^m), Tr(|T|^m) behind the ERRATA Euler-transfer entry. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), signed_sampling.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11507 and DER-11508. Recovered claim (low value): Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path transfer sums Tr(T^m), Tr(|T|^m) behind the ERRATA Euler-transfer entry. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), signed_sampling.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -93345,10 +93365,10 @@
       "id": "OWE-4809",
       "code": "INTAKE-4809",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T …",
-      "statement": "Recovered claim (low value): Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T - T* = 2i T*T Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row s_matrix.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11507. Recovered claim (low value): Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T - T* = 2i T*T Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row s_matrix.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -96720,10 +96740,10 @@
       "id": "OWE-4944",
       "code": "INTAKE-4944",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term.",
-      "statement": "Recovered claim (low value): Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11508. Recovered claim (low value): Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -120878,6 +120898,163 @@
       "layer": "6_OWED_BRIDGES",
       "title": "A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime",
       "statement": "OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11507",
+      "code": "PHASE-KERNELS-CAYLEY-STEP",
+      "title": "Euler step against Cayley step: the Euler defect is h h, the Cayley step is unitary and keeps h, and the S-matrix satisfies T - T* = 2i T* T",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/CayleyStep.lean (new, milestone 5.6; standalone, core only, axioms within propext and Quot.sound). The coefficient host is a StarAlg: a ring with one, not assumed commutative, with an involution star that adds, reverses products and fixes one, and an element i that commutes with everything, with i i = -1 and star i = -i (all twenty-two laws are stated as terms). For self-adjoint h (star h = h): the Euler step U = 1 - i h has U* U = 1 + h h (euler_defect), so with h = tau H for a self-adjoint scalar tau commuting with H, U* U - 1 = tau^2 H^2, and U* U = 1 forces h h = 0 (euler_not_unitary). Given a stated two-sided inverse b^-1 of b = 1 + i h (a further term), the Cayley (implicit midpoint) step U = b^-1 (1 - i h) is unitary on both sides (cayley_unitary, from pair_unitary: star a = b, a b = b a and a two-sided inverse of b) and keeps h, U* h U = h (cayley_conserves), so with h = (tau/2) H every expectation of H is kept exactly. Given a stated inverse of 1 - i K for self-adjoint K, S = (1 + i K)(1 - i K)^-1 is unitary (smatrix_unitary); with S = 1 + D, D* D + D + D* = 0 (smatrix_defect); with S = 1 + 2i T and two cancelling (u + u = v + v gives u = v), T - T* = 2i T* T (smatrix_identity, smatrix_from_K). The terms can be met: every StarAlg law holds in F9 = (Z/3)[i] by decide (F9Model), where the Euler step at h = 1 has U* U = 2 and the Cayley step with (1 + i)^-1 = 2 + i keeps mass. Fixture GI2 (2 x 2 matrices over the Gaussian integers, by decide): for H = (3/2) Z + 2 X (H2 = 2H, H2 H2 = 25 I), the Cayley step at tau = 4/5 solves (5 I + i H2) V = 5 (5 I - i H2) with V = 5 U = -i H2, so U = -i(3Z + 4X)/5; V* V = V V* = 25 I, the flip weight is |V10|^2/25 = 16/25, V* H2 V = 25 H2; the spectral form sum_l (-i)^(2 l s) P_l at s = 1/5 (eigenvalues l = +-5/2, 2 l s = +-1) is the same U; the Euler step at the same tau has U* U = 5 I. The existence of the inverse for self-adjoint matrices over Q(i), and the matrix model itself in Lean, are owed (OWE-9504). Rust: on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 (625 matrices) and d = 1..4, exactly: W* W = d^2 I + H^2 for W = d I - i H; the Cayley numerator adj(b) a is unitary up to |det b|^2, keeps H and is undone by the step at -tau; the S-matrix is unitary and satisfies the identity; det(d I + i H) is never zero there; the fixture, the projectors and the refusal of s = 1/3. Seven statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/CayleyStep.lean",
+        "lean_module": "PhaseKernels.CayleyStep",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/cayley_step/lean.json",
+        "lean_theorems": [
+          "zero_add",
+          "add_left_cancel",
+          "neg_unique",
+          "mul_zero",
+          "zero_mul",
+          "mul_neg",
+          "neg_mul",
+          "neg_neg",
+          "neg_add",
+          "star_zero",
+          "star_neg",
+          "star_ih",
+          "ih_sq",
+          "one_add_mul_one_sub",
+          "one_sub_mul_one_add",
+          "euler_defect",
+          "euler_not_unitary",
+          "inv_comm",
+          "pair_unitary",
+          "sub_add_comm",
+          "cayley_unitary",
+          "comm_add",
+          "ih_comm",
+          "cayley_conserves",
+          "smatrix_unitary",
+          "smatrix_defect",
+          "j_central",
+          "star_j",
+          "smatrix_identity",
+          "smatrix_from_K",
+          "euler_at_one",
+          "cayley_at_one",
+          "two_cancels",
+          "H2_self_adjoint",
+          "H2_sq",
+          "cayley_solves",
+          "cayley_mass",
+          "flip_weight",
+          "cayley_energy",
+          "quarter_turn",
+          "euler_defect_fixture"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cayley_step.rs",
+          "code/rust/checks/checks_g09/tests/test_cayley_step_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module works in exact 2 x 2 matrices over Z[i] with h = H/d: the Euler step is W = d I - i H, the Cayley step is adj(b) a / det(b) with a = d I - i H and b = d I + i H, the S-matrix is (d I + i K) adj(c) / det(c); unitarity, conservation and T - T* = 2i T* T are checked with the denominators carried by hand, against the Lean statements and the GI2 fixture.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/cayley_step.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11508",
+      "code": "PHASE-KERNELS-TRANSFER-SUMS",
+      "title": "Signed closed-path sums are bounded by absolute ones, |Tr T^m| <= Tr |T|^m, and the Euler transfer on the triangle has negative paths",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/TransferSums.lean (new, milestone 5.6; standalone, core only, axioms within propext). For an integer matrix T on n sites (a rational transfer scaled by a common denominator) and every length m: |(T^m) i j| <= (|T|^m) i j entry by entry, with |T| the entry-by-entry absolute value (entry_bound), so the signed closed-path sum is bounded by the absolute one, |Tr T^m| <= Tr |T|^m (trace_bound); with no negative entry the two agree entry by entry (nonneg_equal, nonneg_trace). Fixture Triangle (by decide): the Euler transfer T = I - (2/3) H of two free fermions on the triangle, H with eigenvalues -1, -1, 2 in the occupation basis, kept as T3 = 3T = 3I - 2A. T3 (1, 1, 1) = -(1, 1, 1), so T has eigenvalue -1/3, and 5/3 twice; the 27 closed paths of length 3 split as 3 of weight 1, 18 of weight 4/9 and 6 of weight -8/27; the census sums to the signed trace 27 Tr T^3 = 249 = (-1)^3 + 5^3 + 5^3, against the absolute 345 (83/9 against 115/9, the gap 2 x 6 x 8 from the six paths round the triangle); at length 2 both are 51. Only the finite sums are claimed: exp(-beta H) and the partition function are not. Rust: |Tr T^m| <= Tr |T|^m and the entry bound on every 2 x 2 matrix with entries in -2..2 and every 3 x 3 with entries in -1..1, m = 1..4; equality for nonnegative entries; the closed-path census equals both traces, and the inequality is strict exactly when the census has a positive and a negative weight; the triangle fixture. Six statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/TransferSums.lean",
+        "lean_module": "PhaseKernels.TransferSums",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/lean.json",
+        "lean_theorems": [
+          "natAbs_sum_le",
+          "nsum_mono",
+          "entry_bound",
+          "trace_bound",
+          "sumTo_congr",
+          "cast_nsum",
+          "nonneg_equal",
+          "nonneg_trace",
+          "eigen_minus",
+          "eigen_five",
+          "length_three",
+          "length_three_spectral",
+          "length_two",
+          "census",
+          "census_sum",
+          "strict"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_transfer_sums.rs",
+          "code/rust/checks/checks_g09/tests/test_transfer_sums_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module computes Tr T^m and Tr |T|^m by integer matrix products and lists every closed path of length m with its weight; the tests compare the census with the products, the bound and the equality case on full boxes of matrices, and the triangle fixture of the Lean module.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/transfer_sums.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9504",
+      "code": "PHASE-KERNELS-CAYLEY-INVERSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms",
+      "statement": "OWED (milestone 5.6): DER-11507 takes the inverse of b = 1 + i h as a stated term and holds the Cayley and S-matrix results on any StarAlg. Owed: in Lean core, build n x n matrices over Q(i) with the conjugate transpose as a StarAlg, and show I + i H has a two-sided inverse for every self-adjoint H (for example: (I + i H) v = 0 gives v* v + i v* H v = 0 with both terms rational, so v = 0). Rust checks det(d I + i H) is nonzero on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 and d = 1..4 only.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -166307,6 +166484,78 @@
       "to": "OWE-9503",
       "kind": "motivates_bridge",
       "note": "The destination-indexed coefficient stays owed beside the row-indexed classification of DER-11506."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11507",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11508",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9504",
+      "kind": "supplies_terms",
+      "note": "Lean core host for the owed statement."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-11507",
+      "kind": "extends_to",
+      "note": "DER-11500 keeps mass for the shift-invariant quadratic kernel; DER-11507 keeps it for the Cayley step of any self-adjoint generator and shows the Euler step does not."
+    },
+    {
+      "from": "DER-262",
+      "to": "DER-11507",
+      "kind": "extends_to",
+      "note": "DER-262 gives the Gaussian half steps of the toggle over Q(i); DER-11507 gives the exact unitary step for any self-adjoint generator once the stated inverse is held."
+    },
+    {
+      "from": "DER-156",
+      "to": "DER-11508",
+      "kind": "extends_to",
+      "note": "DER-156 cancels a signed sum by a sign-reversing involution; DER-11508 bounds the signed closed-path sum of a transfer by its absolute sum and exhibits the strict gap on the triangle."
+    },
+    {
+      "from": "DER-11507",
+      "to": "OWE-9504",
+      "kind": "motivates_bridge",
+      "note": "The inverse of I + i H over Q(i) and the matrix model stay owed beside the StarAlg results of DER-11507."
+    },
+    {
+      "from": "DER-11507",
+      "to": "OWE-4699",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-11507",
+      "to": "OWE-4809",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-11507",
+      "to": "OWE-4705",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-11508",
+      "to": "OWE-4705",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-11508",
+      "to": "OWE-4944",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
     }
   ],
   "terms_catalog": {
@@ -166410,11 +166659,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 778,
+      "count": 780,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2636,
+      "count": 2637,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -166423,9 +166672,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 778 derived results (checked by 14538 constructive Lean 4.33.0 theorems across 581 modules with 100% theorem coverage and Rust check programs), 2636 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2586 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3424-node derivation DAG is explicitly typed as DERIVED (778), OWED (2636), or IMAGINED (10), all 14538 theorems across 581 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 780 derived results (checked by 14595 constructive Lean 4.33.0 theorems across 583 modules with 100% theorem coverage and Rust check programs), 2637 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2583 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3427-node derivation DAG is explicitly typed as DERIVED (780), OWED (2637), or IMAGINED (10), all 14595 theorems across 583 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

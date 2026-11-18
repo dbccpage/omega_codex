@@ -56,7 +56,7 @@ defaultTargets = [
   "BookedPhase",
   "CheapPhases",
   "UnnamedStructureC2",
-  # Milestone 5 (DER-11500..11506): phase kernels, the Gauss-sum norm and site costs; core only.
+  # Milestone 5 (DER-11500..11508): phase kernels, the Gauss-sum norm, site costs, the Cayley step and transfer sums; core only.
   "PhaseKernels"
 ]
 
@@ -899,5 +899,7 @@ roots = [
   "PhaseKernels.RootOrderForced",
   "PhaseKernels.HbarTurnQuantum",
   "PhaseKernels.PlaceCostP5",
-  "PhaseKernels.SiteCost"
+  "PhaseKernels.SiteCost",
+  "PhaseKernels.CayleyStep",
+  "PhaseKernels.TransferSums"
 ]

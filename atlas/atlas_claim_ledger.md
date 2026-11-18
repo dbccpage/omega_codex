@@ -31675,9 +31675,9 @@ Recovered claim (low value): Cubic hypercharge anomaly sum equals (3 - N_c)/4 (0
 
 ## OWE-4699 · Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives -i(3Z+4X)/5, flip weight 16/25 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_10.md (sha256 0ab29fbe6062), row quantum_hamiltonian.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-11507. Recovered claim (low value): Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives -i(3Z+4X)/5, flip weight 16/25 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_10.md (sha256 0ab29fbe6062), row quantum_hamiltonian.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-262](#der-262)
@@ -31747,9 +31747,9 @@ Recovered claim (low value): Phase damping with Pythagorean Kraus entries multip
 
 ## OWE-4705 · Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path transfer sums Tr(T^m), Tr(|T|^m) behind the ERRATA Euler-transfer entry. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), signed_sampling.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-11507 and DER-11508. Recovered claim (low value): Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path transfer sums Tr(T^m), Tr(|T|^m) behind the ERRATA Euler-transfer entry. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), signed_sampling.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-156](#der-156)
@@ -32995,9 +32995,9 @@ Recovered claim (low value): In d=6 the Kronecker product of d=2 and d=3 MUB fam
 
 ## OWE-4809 · Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T - T* = 2i T*T Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row s_matrix.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-11507. Recovered claim (low value): Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T - T* = 2i T*T Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row s_matrix.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [IMG-05](#img-05)
@@ -34615,9 +34615,9 @@ Recovered claim (low value): has_y_junction_exchange_cycle is False on K_{1,3}. 
 
 ## OWE-4944 · Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-11508. Recovered claim (low value): Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-250](#der-250)
@@ -42328,4 +42328,37 @@ In lean4/PhaseKernels/SiteCost.lean (new, milestone 5.4; core only, axioms withi
 OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.
 
 - [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · raised by [DER-11506](#der-11506)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11507"></a>
+
+## DER-11507 · Euler step against Cayley step: the Euler defect is h h, the Cayley step is unitary and keeps h, and the S-matrix satisfies T - T* = 2i T* T
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/CayleyStep.lean (new, milestone 5.6; standalone, core only, axioms within propext and Quot.sound). The coefficient host is a StarAlg: a ring with one, not assumed commutative, with an involution star that adds, reverses products and fixes one, and an element i that commutes with everything, with i i = -1 and star i = -i (all twenty-two laws are stated as terms). For self-adjoint h (star h = h): the Euler step U = 1 - i h has U* U = 1 + h h (euler_defect), so with h = tau H for a self-adjoint scalar tau commuting with H, U* U - 1 = tau^2 H^2, and U* U = 1 forces h h = 0 (euler_not_unitary). Given a stated two-sided inverse b^-1 of b = 1 + i h (a further term), the Cayley (implicit midpoint) step U = b^-1 (1 - i h) is unitary on both sides (cayley_unitary, from pair_unitary: star a = b, a b = b a and a two-sided inverse of b) and keeps h, U* h U = h (cayley_conserves), so with h = (tau/2) H every expectation of H is kept exactly. Given a stated inverse of 1 - i K for self-adjoint K, S = (1 + i K)(1 - i K)^-1 is unitary (smatrix_unitary); with S = 1 + D, D* D + D + D* = 0 (smatrix_defect); with S = 1 + 2i T and two cancelling (u + u = v + v gives u = v), T - T* = 2i T* T (smatrix_identity, smatrix_from_K). The terms can be met: every StarAlg law holds in F9 = (Z/3)[i] by decide (F9Model), where the Euler step at h = 1 has U* U = 2 and the Cayley step with (1 + i)^-1 = 2 + i keeps mass. Fixture GI2 (2 x 2 matrices over the Gaussian integers, by decide): for H = (3/2) Z + 2 X (H2 = 2H, H2 H2 = 25 I), the Cayley step at tau = 4/5 solves (5 I + i H2) V = 5 (5 I - i H2) with V = 5 U = -i H2, so U = -i(3Z + 4X)/5; V* V = V V* = 25 I, the flip weight is |V10|^2/25 = 16/25, V* H2 V = 25 H2; the spectral form sum_l (-i)^(2 l s) P_l at s = 1/5 (eigenvalues l = +-5/2, 2 l s = +-1) is the same U; the Euler step at the same tau has U* U = 5 I. The existence of the inverse for self-adjoint matrices over Q(i), and the matrix model itself in Lean, are owed (OWE-9504). Rust: on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 (625 matrices) and d = 1..4, exactly: W* W = d^2 I + H^2 for W = d I - i H; the Cayley numerator adj(b) a is unitary up to |det b|^2, keeps H and is undone by the step at -tau; the S-matrix is unitary and satisfies the identity; det(d I + i H) is never zero there; the fixture, the projectors and the refusal of s = 1/3. Seven statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/CayleyStep.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/cayley_step/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/cayley_step.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cayley_step.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cayley_step_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11508"></a>
+
+## DER-11508 · Signed closed-path sums are bounded by absolute ones, |Tr T^m| <= Tr |T|^m, and the Euler transfer on the triangle has negative paths
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/TransferSums.lean (new, milestone 5.6; standalone, core only, axioms within propext). For an integer matrix T on n sites (a rational transfer scaled by a common denominator) and every length m: |(T^m) i j| <= (|T|^m) i j entry by entry, with |T| the entry-by-entry absolute value (entry_bound), so the signed closed-path sum is bounded by the absolute one, |Tr T^m| <= Tr |T|^m (trace_bound); with no negative entry the two agree entry by entry (nonneg_equal, nonneg_trace). Fixture Triangle (by decide): the Euler transfer T = I - (2/3) H of two free fermions on the triangle, H with eigenvalues -1, -1, 2 in the occupation basis, kept as T3 = 3T = 3I - 2A. T3 (1, 1, 1) = -(1, 1, 1), so T has eigenvalue -1/3, and 5/3 twice; the 27 closed paths of length 3 split as 3 of weight 1, 18 of weight 4/9 and 6 of weight -8/27; the census sums to the signed trace 27 Tr T^3 = 249 = (-1)^3 + 5^3 + 5^3, against the absolute 345 (83/9 against 115/9, the gap 2 x 6 x 8 from the six paths round the triangle); at length 2 both are 51. Only the finite sums are claimed: exp(-beta H) and the partition function are not. Rust: |Tr T^m| <= Tr |T|^m and the entry bound on every 2 x 2 matrix with entries in -2..2 and every 3 x 3 with entries in -1..1, m = 1..4; equality for nonnegative entries; the closed-path census equals both traces, and the inequality is strict exactly when the census has a positive and a negative weight; the triangle fixture. Six statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/TransferSums.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/transfer_sums.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_transfer_sums.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_transfer_sums_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-9504"></a>
+
+## OWE-9504 · For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+OWED (milestone 5.6): DER-11507 takes the inverse of b = 1 + i h as a stated term and holds the Cayley and S-matrix results on any StarAlg. Owed: in Lean core, build n x n matrices over Q(i) with the conjugate transpose as a StarAlg, and show I + i H has a two-sided inverse for every self-adjoint H (for example: (I + i H) v = 0 gives v* v + i v* H v = 0 with both terms rational, so v = 0). Rust checks det(d I + i H) is nonzero on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 and d = 1..4 only.
+
+- [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · raised by [DER-11507](#der-11507)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))

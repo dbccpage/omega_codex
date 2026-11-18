@@ -5745,6 +5745,26 @@
       "receipt": "dag/derivations/10_quantum_intake/phase_kernels/site_cost/lean.json"
     },
     {
+      "module": "PhaseKernels.CayleyStep",
+      "namespace": "CayleyStep.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/cayley_step/lean.json"
+    },
+    {
+      "module": "PhaseKernels.TransferSums",
+      "namespace": "TransferSums.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/lean.json"
+    },
+    {
       "module": "CognitiveWarfare.Paper000Relational",
       "standalone": true,
       "namespace": "Paper000Relational.",

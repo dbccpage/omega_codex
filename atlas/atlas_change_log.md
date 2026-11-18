@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Milestone 5.6: Euler step against Cayley step
+
+[DER-11507](atlas_claim_ledger.md#der-11507) and [DER-11508](atlas_claim_ledger.md#der-11508), with [OWE-9504](atlas_claim_ledger.md#owe-9504); discharges [OWE-4699](atlas_claim_ledger.md#owe-4699), [OWE-4705](atlas_claim_ledger.md#owe-4705), [OWE-4809](atlas_claim_ledger.md#owe-4809) and [OWE-4944](atlas_claim_ledger.md#owe-4944). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+
+Registered `lean4/PhaseKernels/CayleyStep.lean` (41 core theorems, axioms within propext and Quot.sound) and `lean4/PhaseKernels/TransferSums.lean` (16 core theorems, axioms within propext), with the Rust modules `cayley_step.rs` and `transfer_sums.rs` under `code/rust/src/spine/information/phase_kernels/`, 11 checks and 13 statement mutations. On a ring with an involution and a central i (the coefficient host, as terms): the Euler step 1 - i h has U* U = 1 + h h, so it keeps mass only when h h = 0; the Cayley step, given the stated inverse of 1 + i h, is unitary and keeps h exactly; the S-matrix satisfies T - T* = 2i T* T. The terms are met in F9 = (Z/3)[i]. For H = (3/2) Z + 2 X the Cayley step gives -i(3Z + 4X)/5 with flip weight 16/25. Signed closed-path sums are bounded by absolute ones, |Tr T^m| <= Tr |T|^m; the Euler transfer of two fermions on the triangle has eigenvalue -1/3 and six negative paths of 27. The inverse over Q(i) and the matrix model stay owed (OWE-9504). Known results; no novelty is claimed.
+
 ## Milestone 5.4: a potential and site-dependent costs
 
 [DER-11506](atlas_claim_ledger.md#der-11506), with [OWE-9503](atlas_claim_ledger.md#owe-9503). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).

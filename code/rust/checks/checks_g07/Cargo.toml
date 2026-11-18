@@ -376,3 +376,13 @@ required-features = ["grp_c"]
 name = "test_site_cost"
 path = "tests/test_site_cost.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_cayley_step"
+path = "tests/test_cayley_step.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_transfer_sums"
+path = "tests/test_transfer_sums.rs"
+required-features = ["grp_c"]

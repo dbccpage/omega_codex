@@ -108,7 +108,7 @@ const DISCHARGED: [(&str, &str, &str); 6] = [
 /// against least L1) and DER-11021 (observer census) one each; DER-705 (fixture citation,
 /// #281) the next twenty, naming itself at the end of the statement; DER-706 through DER-709
 /// discharge OWE-3976 through OWE-3980, OWE-3977 by citation of the fixture lemmas.
-const LATER_DISCHARGED: [(&str, &str, &str); 30] = [
+const LATER_DISCHARGED: [(&str, &str, &str); 34] = [
     ("OWE-3010", "DER-704", "DER-704"),
     ("OWE-3011", "DER-704", "DER-704"),
     ("OWE-3200", "DER-704", "DER-704"),
@@ -139,6 +139,10 @@ const LATER_DISCHARGED: [(&str, &str, &str); 30] = [
     ("OWE-3978", "DER-707", "DER-707"),
     ("OWE-3979", "DER-708", "DER-708"),
     ("OWE-3980", "DER-709", "DER-709"),
+    ("OWE-4699", "DER-11507", "DER-11507"),
+    ("OWE-4705", "DER-11507", "DER-11507 and DER-11508"),
+    ("OWE-4809", "DER-11507", "DER-11507"),
+    ("OWE-4944", "DER-11508", "DER-11508"),
 ];
 
 /// Frozen nodes whose statement a later merge from main restated; their title, bucket, code

@@ -150,6 +150,14 @@ common Gauss phase and need not give period p. The L2 form
 (DER-9700) is on main; the conjugate pairing that makes K† meaningful is IMG-03
 (imagined). The chatbot is right that this is not forced by L1 plus L2 alone.
 
+A time step from a generator, not a kernel: for self-adjoint `H` the Euler step
+`I − iτH` has `U* U = I + τ² H²`, so it keeps the norm only when `H² = 0`; the Cayley
+(implicit midpoint) step `(I + iτH/2)⁻¹ (I − iτH/2)` is unitary and keeps `⟨H⟩` exactly,
+given the stated inverse (DER-11507; the inverse over `Q(i)` is OWE-9504). For
+`H = (3/2) Z + 2 X` at `τ = 4/5` it is `−i(3Z + 4X)/5`. Signed closed-path sums of an Euler
+transfer are bounded by the absolute ones, and on the two-fermion triangle the gap comes from
+six negative paths of 27 (DER-11508).
+
 ### (4) Why this particular action
 
 Free part: within the census, given translation invariance and mass keeping on Z/p,
