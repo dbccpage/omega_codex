@@ -342,6 +342,50 @@ name = "test_disjoint_additive_gauge"
 path = "tests/test_disjoint_additive_gauge.rs"
 required-features = ["grp_c"]
 
+[[test]]
+name = "test_quadratic_mass_keeping"
+path = "tests/test_quadratic_mass_keeping.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_gauss_norm"
+path = "tests/test_gauss_norm.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_quadratic_cycle"
+path = "tests/test_quadratic_cycle.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_root_order_forced"
+path = "tests/test_root_order_forced.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_hbar_turn_quantum"
+path = "tests/test_hbar_turn_quantum.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_place_cost_p5"
+path = "tests/test_place_cost_p5.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_site_cost"
+path = "tests/test_site_cost.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_cayley_step"
+path = "tests/test_cayley_step.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_transfer_sums"
+path = "tests/test_transfer_sums.rs"
+required-features = ["grp_c"]
 [[bin]]
 name = "run_maps_test"
 path = "src/bin/run_maps_test.rs"

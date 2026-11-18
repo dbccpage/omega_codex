@@ -6167,6 +6167,96 @@
       ]
     },
     {
+      "module": "PhaseKernels.QuadraticMassKeeping",
+      "source": "lean4/PhaseKernels/QuadraticMassKeeping.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/quadratic_mass_keeping/lean.json",
+      "theorems_checked": 31,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.GaussNorm",
+      "source": "lean4/PhaseKernels/GaussNorm.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/gauss_norm/lean.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.QuadraticCycle",
+      "source": "lean4/PhaseKernels/QuadraticCycle.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/quadratic_cycle/lean.json",
+      "theorems_checked": 22,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.RootOrderForced",
+      "source": "lean4/PhaseKernels/RootOrderForced.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/root_order_forced/lean.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.HbarTurnQuantum",
+      "source": "lean4/PhaseKernels/HbarTurnQuantum.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/hbar_turn_quantum/lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.PlaceCostP5",
+      "source": "lean4/PhaseKernels/PlaceCostP5.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/place_cost_p5/lean.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.SiteCost",
+      "source": "lean4/PhaseKernels/SiteCost.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/site_cost/lean.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.CayleyStep",
+      "source": "lean4/PhaseKernels/CayleyStep.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/cayley_step/lean.json",
+      "theorems_checked": 41,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.TransferSums",
+      "source": "lean4/PhaseKernels/TransferSums.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/lean.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "OmegaCodex.ReadoutDescent",
       "source": "lean4/OmegaCodex/ReadoutDescent.lean",
       "receipt": "dag/derivations/06_wdp_presentation/maps_test/lean.json",
@@ -91195,10 +91285,10 @@
       "id": "OWE-4699",
       "code": "INTAKE-4699",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives …",
-      "statement": "Recovered claim (low value): Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives -i(3Z+4X)/5, flip weight 16/25 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_10.md (sha256 0ab29fbe6062), row quantum_hamiltonian.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11507. Recovered claim (low value): Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives -i(3Z+4X)/5, flip weight 16/25 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_10.md (sha256 0ab29fbe6062), row quantum_hamiltonian.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -91345,10 +91435,10 @@
       "id": "OWE-4705",
       "code": "INTAKE-4705",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path …",
-      "statement": "Recovered claim (low value): Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path transfer sums Tr(T^m), Tr(|T|^m) behind the ERRATA Euler-transfer entry. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), signed_sampling.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11507 and DER-11508. Recovered claim (low value): Euler step U=I-i tau H satisfies U*U-I = tau^2 H^2 exactly (not unitary); signed vs absolute closed-path transfer sums Tr(T^m), Tr(|T|^m) behind the ERRATA Euler-transfer entry. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), signed_sampling.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -93945,10 +94035,10 @@
       "id": "OWE-4809",
       "code": "INTAKE-4809",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T …",
-      "statement": "Recovered claim (low value): Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T - T* = 2i T*T Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row s_matrix.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11507. Recovered claim (low value): Matrix Cayley transform S=(I+iK)(I-iK)^-1 is unitary for Hermitian K over Q(i) and T=(S-I)/2i satisfies T - T* = 2i T*T Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row s_matrix.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -97320,10 +97410,10 @@
       "id": "OWE-4944",
       "code": "INTAKE-4944",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term.",
-      "statement": "Recovered claim (low value): Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11508. Recovered claim (low value): Euler transfer of the 27-path census has eigenvalue -1/3, so its sum has a negative term. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -121284,6 +121374,635 @@
       }
     },
     {
+      "id": "DER-11500",
+      "code": "PHASE-KERNELS-QUADRATIC-MASS-KEEPING",
+      "title": "The quadratic step cost keeps mass at every odd prime, and plane waves are its eigenvectors",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/QuadraticMassKeeping.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound; restates the Scalars, sumTo and pow toolkit of DER-176). Terms: S is a commutative ring with one and no zero divisors, z has exact order p, p is an odd prime given as Euclid's property over Int and p not dividing 2, and the phase of an integer k is zp k = z^(k mod p). For c(d) = alpha d^2 + beta d + gamma with p not dividing alpha and y, y' distinct mod p, the rows of K(y, x) = z^(c(x - y)) pair to zero: the sum over x < p of z^(c(x - y) - c(x - y')) is 0 (row_orth); each row pairs with itself to p ones (row_diag). Read with conj z = z^(-1), these say K K* = p I; that reading is a further term (the pairing of IMG-03). If p divides 4 a w - 1, the sum over x of z^(a (x - y)^2 + k x) is G(a) z^(k y - w k^2) with G(a) the sum over x of z^(a x^2) (plane_wave, which needs only z^p = 1). Fixture: Z/7 with z = 2 of order 3. Rust, integers only, zero in Z[z] read in characteristic zero: over all p^p cost tables at p = 3, 5, 7 exactly the quadratic tables keep mass (18, 100 and 294 of them); the reading 'all counts equal' agrees with reduction modulo Phi_5 on all 3125 tables at p = 5; the plane-wave law holds as an identity of count vectors to p = 11, and for the general cost to p = 7. Controls: the cubic d^3 fails at p = 7, the doubled spatial factor of an earlier draft fails exactly when p does not divide k y, and at the composite modulus 9 mass keeping holds exactly when 3 does not divide alpha. The converse for every odd prime (mass keeping forces a quadratic cost) is a cited theorem on planar functions and stays owed as OWE-9500. Known results; no novelty is claimed. Five statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/QuadraticMassKeeping.lean",
+        "lean_module": "PhaseKernels.QuadraticMassKeeping",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/quadratic_mass_keeping/lean.json",
+        "lean_theorems": [
+          "zero_add",
+          "add_right_cancel",
+          "mul_zero",
+          "neg_unique",
+          "mul_neg_one",
+          "shift_sum",
+          "periodic_shift",
+          "mul_sum",
+          "pow_add",
+          "one_pow",
+          "pow_mul",
+          "pow_mod",
+          "zp_congr",
+          "zp_zero",
+          "zp_nat",
+          "toNat_emod",
+          "zp_add",
+          "zp_mul_nat",
+          "geom_zero",
+          "zp_ne_one",
+          "cost_diff",
+          "row_orth",
+          "row_diag",
+          "shift_invariant",
+          "quad_sub",
+          "sq_periodic",
+          "plane_wave",
+          "nzd",
+          "ord3",
+          "euclid3",
+          "not2"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_quadratic_mass_keeping.rs",
+          "code/rust/checks/checks_g09/tests/test_quadratic_mass_keeping_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module decides mass keeping of a cost table on Z/p by row-pairing count vectors (zero read as all counts equal, and separately as divisibility by Phi_n), enumerates the quadratic tables, and evaluates both sides of the plane-wave law as count vectors; the test compares them exhaustively at the stated primes and runs the controls.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/quadratic_mass_keeping.rs",
+          "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11501",
+      "code": "PHASE-KERNELS-GAUSS-NORM",
+      "title": "Gauss-sum norm: a quadratic Gauss sum times its partner sum is p at every odd prime",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/GaussNorm.lean (new; core only, axioms within propext and Quot.sound; imports PhaseKernels.QuadraticMassKeeping, DER-11500). On the terms of DER-11500, for c(d) = alpha d^2 + beta d + gamma with p not dividing alpha, G, the sum over x < p of z^(c(x)), and its partner G-, the sum over x < p of z^(-c(x)), satisfy G G- = p ones (gauss_norm). Route: expand the product into a double sum of z^(c(x) - c(y)), shift the inner sum by y (shift_invariant), exchange the sums (sum_comm), and apply row_orth to every nonzero shift and row_diag to shift 0 (sum_first). Read with conj z = z^(-1), so that G- = conj G, this is |G(alpha, beta)|^2 = p, the prime-field part of OWE-3123; that reading is a term. Fixture: the terms are met together by Z/7, z = 2, p = 3, where G G- = 3 by decide. Rust: G G- = p in Z[z] for every odd prime p up to 31, every alpha not 0 mod p and every beta, with Phi_p computed by exact division. Controls for each term: alpha = 0 gives p^2 or 0, p = 2 gives 0 (G = 1 + z = 0), and the composite modulus 9 with alpha = 3 gives G = 3 + 6 z^3 and the product 27. Checked in Rust only, for p up to 31 and not in Lean: the sign law g_p^2 = (-1)^((p-1)/2) p. The prime-power fields of OWE-3123 and the sign law for every p stay owed there. Known result (Gauss); no novelty is claimed. Four statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/GaussNorm.lean",
+        "lean_module": "PhaseKernels.GaussNorm",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/gauss_norm/lean.json",
+        "lean_theorems": [
+          "sum_zero",
+          "sum_add",
+          "sum_comm",
+          "sum_first",
+          "cost_sub",
+          "gauss_norm"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_gauss_norm.rs",
+          "code/rust/checks/checks_g09/tests/test_gauss_norm_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module forms G and G- as count vectors and their cyclic product; the test reduces the product minus p modulo the cyclotomic polynomial, for every odd prime to 31 and every coefficient pair, and runs one control per term plus the sign law.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+          "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11502",
+      "code": "PHASE-KERNELS-QUADRATIC-CYCLE",
+      "title": "The quadratic step returns after exactly p steps, up to the Gauss scalar",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/QuadraticCycle.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound). For an odd prime p (IsPrime) and p not dividing a, with the eigenphase e of mode k given by p dividing 4 a e + t k^2: mode k is in step with mode 0 after t ticks exactly when p divides t k^2 (realign_iff); for p not dividing k, exactly when p divides t (mode_period); all modes at once exactly when p divides t (all_modes_period), so no 0 < t < p works (least_period), and a sets the phases, not the period. Shift eigenvectors are exactly the multiples f(0) lam^x of the waves lam^x with lam^p = 1, when f(0) cancels (eigen_is_wave, eigen_root, wave_is_eigen). Decided on the kernel itself: K^t is a scalar at t = p and at no 0 < t < p for p = 3, 5 (every a) and p = 7 (a = 1, 3, 6), and at no t up to 2p for a = p at p = 3, 5, nor up to 8 for a = 1 at p = 2 (p3_a1 to p2_a1_never). So p is the projective period: K^p = G(a)^p I, not I, and U = K / G(a) has period p. Rust: the least scalar power is p for p up to 13 and every a; no scalar power for a a multiple of p (to t = p + 1) or at p = 2; plane waves are eigenvectors with eigenvalue z^e G(a), 4 a e + k^2 = 0 mod p; every lam with coefficients in [-2, 2] and lam^p = 1 is a power of z (p = 3, 5, 7); G G* = p and K^p = G(a)^p I for p up to 11 (p = 3: K^3 = (-3 - 6 z) I); with a linear term b the mode -2b stays in step with mode 0. Known results; no novelty is claimed. Four statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/QuadraticCycle.lean",
+        "lean_module": "PhaseKernels.QuadraticCycle",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/quadratic_cycle/lean.json",
+        "lean_theorems": [
+          "coprime_of_not_dvd",
+          "euclid",
+          "odd_prime_not_dvd_four",
+          "realign_iff",
+          "mode_period",
+          "all_modes_period",
+          "least_period",
+          "eigen_is_wave",
+          "eigen_root",
+          "wave_is_eigen",
+          "p3_a1",
+          "p3_a2",
+          "p5_a1",
+          "p5_a2",
+          "p5_a3",
+          "p5_a4",
+          "p7_a1",
+          "p7_a3",
+          "p7_a6",
+          "p3_a3_never",
+          "p5_a5_never",
+          "p2_a1_never"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_quadratic_cycle.rs",
+          "code/rust/checks/checks_g09/tests/test_quadratic_cycle_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module composes circulant rows with entries in Z[z] as p by p count arrays, finds the least scalar power, and evaluates eigenvalues and eigenphases; the test compares them with p, with z^e G(a), and with the census of p-th roots of unity, and runs the controls.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/quadratic_cycle.rs",
+          "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11503",
+      "code": "PHASE-KERNELS-ROOT-ORDER",
+      "title": "Which root order mass keeping forces on few sites, within bounded censuses",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/RootOrderForced.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext; the censuses are decided by decide +kernel). Shift-invariant kernels K(x, y) = z^(c(y - x)) on Z/N with c(0) = 0 and z of exact order M; mass keeping is decided as divisibility of every row-pairing count polynomial by Phi_M (characteristic-zero terms). Decided: Phi_12, Phi_8 and Phi_6 (phi_checks); N = 2, M up to 16: keepers exist exactly when 4 divides M, two of them, inside the order-4 subgroup, none self-composing; N = 3, M up to 12: exactly when 3 divides M, six of them, all self-composing, all inside order 3; N = 5, M up to 6: only M = 5, twenty, all self-composing, inside order 5; five sixth roots can sum to zero; N = 4, M up to 8: keepers at every even M, none self-composing, with the rival circ(1, 1, 1, -1). Rust replays the larger ranges, N = 2 to M = 24, N = 3 to 30, N = 5 to 20 and N = 7 to 14 (Rust only); the p = 5 keepers are exactly a d^2 + b d; N = 4, 6, 8 keep mass without self-composing, and their phases leave the small subgroups as M grows (N = 8, M = 8: 32 of 64 use order 8). These are bounded censuses: no reduction from an arbitrary M to the tested bounds is given, and that stays owed as OWE-9501. Four statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/RootOrderForced.lean",
+        "lean_module": "PhaseKernels.RootOrderForced",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/root_order_forced/lean.json",
+        "lean_theorems": [
+          "phi_checks",
+          "two_sites_force_quarter_turn",
+          "three_sites_force_order_three",
+          "five_sites_force_order_five",
+          "five_sixth_roots_can_vanish",
+          "four_sites_no_self_composition",
+          "four_sites_real_rival"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_root_order_forced.rs",
+          "code/rust/checks/checks_g09/tests/test_root_order_forced_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module computes cyclotomic polynomials by exact division, decides mass keeping and self-composition of each cost table by reduction modulo Phi_M, and counts the keepers; the test compares the counts with the Lean censuses on their ranges and runs the larger ranges.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/root_order_forced.rs",
+          "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11504",
+      "code": "PHASE-KERNELS-TURN-UNITS",
+      "title": "The least number of phase units per turn is forced on Z/N; the coefficient phase is not",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/HbarTurnQuantum.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound). For the cost A d^2 on Z/N with phases of order M: if the cost is a function of d mod N (WD: M divides 2 A N and A N^2) and the arithmetic orthogonality test holds (Orth: M does not divide 2 A u for 0 < u < N), then the reduced denominator M / gcd(A, M) is D(N), which is N for odd N and 2N for even N (core_force, forced_denominator); D(N) divides M (least_units) and is reached at A = 1 (attained). Relabelling (M, A) to (k M, k A) keeps both tests and every readout (relabel_WD, relabel_Orth, relabel_readout, units_not_forced), so M depends on the cost-unit convention; at N = M = 5 both A = 1 and A = 2 pass, with readouts 1/5 and 2/5 of a turn at displacement 1 (coefficient_phase_not_forced). The denominator is forced on these terms, the numerator is not, and no physical value of hbar is claimed. At N = 4 four units per turn fail (the z = i kernel of DER-345) and eight are needed. Rust: exact mass keeping in Z[zeta_M] (reduction modulo Phi_M) agrees with Orth for every well-defined (N, M, A) with N up to 8 and M up to 24; every keeper has reduced denominator D(N), and the least M is D(N) = 1, 4, 3, 8, 5, 12, 7, 16. In Lean the step from Orth to K K* = N I is a term; Rust checks both directions on the stated range only. Four statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/HbarTurnQuantum.lean",
+        "lean_module": "PhaseKernels.HbarTurnQuantum",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/hbar_turn_quantum/lean.json",
+        "lean_theorems": [
+          "core_force",
+          "forced_denominator",
+          "least_units",
+          "attained",
+          "relabel_WD",
+          "relabel_Orth",
+          "relabel_readout",
+          "units_not_forced",
+          "coefficient_phase_not_forced"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_hbar_turn_quantum.rs",
+          "code/rust/checks/checks_g09/tests/test_hbar_turn_quantum_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module decides WD and Orth arithmetically and mass keeping exactly by reduction modulo Phi_M; the test compares the two on every well-defined triple to N = 8, M = 24, checks the forced denominator and the relabelled readouts, and runs the coefficient-phase control.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/hbar_turn_quantum.rs",
+          "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11505",
+      "code": "PHASE-KERNELS-PLACE-COST-P5",
+      "title": "Place-dependent costs at p = 5: kernels that keep mass outside the fixed-coordinate quadratic family",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/PlaceCostP5.lean (moved from the review of PR #293; standalone, core only, axioms within propext and Quot.sound). At p = 5 the kernel W(x, y) = x sigma(y), with sigma exchanging 1 and 2, keeps mass: every pair of rows hits each difference residue once (rows_flat). Its mixed differences (2, 4, 2, 1, 1) are not constant (mixed_W, second_c), while every member a (y - x)^2 + b (y - x) + f(y) - f(x) + g(x) of the fixed-coordinate family has constant mixed difference -2a (rep_mixed), so W is outside the family already on six points (Wz_eq_W, not_rep). The site-permuted quadratic (sigma(y) - sigma(x))^2 keeps mass (conjugated_rows_flat), squares to G(2) times a phase kernel as an exact count identity (conjugated_square_count_identity, with G(2) not zero: gauss_two_counts_not_flat), and is also outside the family (conjugated_mixed_differences, conjugatedQuadraticZ_eq, conjugated_not_rep); it does not refute equivalence classes that allow an arbitrary simultaneous site relabelling. Rust: p = 3 has no permutation kernel outside the family and p = 5 has 100 of 120; no sigma kernel self-composes; at p = 3, of all 3^9 place-dependent tables 486 keep mass, 324 of those self-compose and 18 are translation invariant; the complete p = 5 census modulo diagonal conjugacy and global phase has 144 dephased tables, 90,000 profiles and 480 accepted, matching a finite classification. Controls: onsite phases change the spectrum, the finite field F_11 breaks the histogram converse, and at p = 7 W = x y + 2 y^2 self-composes once while its factor K' squares to 7 J, so self-composition is not closed under repeated squaring. The p = 5 census is Rust only; the classification beyond p = 5 and the class that contains all iterates stay owed as OWE-9502. Five statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/PlaceCostP5.lean",
+        "lean_module": "PhaseKernels.PlaceCostP5",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/place_cost_p5/lean.json",
+        "lean_theorems": [
+          "rows_flat",
+          "mixed_W",
+          "second_c",
+          "rep_mixed",
+          "Wz_eq_W",
+          "not_rep",
+          "conjugated_rows_flat",
+          "gauss_two_counts_not_flat",
+          "conjugated_square_count_identity",
+          "conjugated_mixed_differences",
+          "conjugatedQuadraticZ_eq",
+          "conjugated_not_rep"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_place_cost_p5.rs",
+          "code/rust/checks/checks_g09/tests/test_place_cost_p5_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module decides mass keeping, mixed differences and self-composition of a place-dependent table by exact count vectors, enumerates permutations and the dephased p = 5 tables; the test runs the censuses, compares the p = 5 census with the finite classification, and runs the controls.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs",
+          "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9500",
+      "code": "PHASE-KERNELS-PLANAR-CONVERSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500)",
+      "statement": "OWED: for every odd prime p and every function c on Z/p, if the shift-invariant kernel z^(c(y - x)) keeps mass in Z[zeta_p] (characteristic zero), then c(d) = a d^2 + b d + e with a not 0 mod p. DER-11500 carries the forward direction in Lean and checks the converse by census at p = 3, 5, 7 only. The converse is a known theorem on planar functions over prime fields (Gluck 1990; Ronyai and Szonyi 1989; Hiramine 1989; Theorem 2.2 of Minami and Nakagawa 2008), cited and not checked here. Reading mass keeping as 'all counts equal' needs Phi_p to be the minimal polynomial of zeta_p, which fails in a finite field (F_11, z = 3). Owed: a Lean statement, or a record of why the cited theorem is enough for the dynamics milestone.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9501",
+      "code": "PHASE-KERNELS-ROOT-ORDER-EVERY-M",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Root order forced for every modulus M, not only within the tested bounds",
+      "statement": "OWED: DER-11503 decides which root orders M admit shift-invariant mass-keeping kernels on Z/N only for bounded M (N = 2 to M = 16 in Lean and 24 in Rust; N = 3 to 12 and 30; N = 5 to 6 and 20; N = 7 to 14 in Rust only). Owed: for N = 2 and for every odd prime N, keepers exist exactly when D(N) divides M and every phase lies in the subgroup of order D(N), for every M; or a reduction from an arbitrary M to a bounded census. DER-11504 forces the reduced denominator of the quadratic coefficient for every M; this asks the same for every cost table, with the even-site rivals (N = 4, 6, 8) kept apart.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9502",
+      "code": "PHASE-KERNELS-PLACE-COST-BEYOND-P5",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Place-dependent kernels that keep mass and self-compose, beyond p = 5, with the equivalence fixed",
+      "statement": "OWED (milestone 5.3): classify the place-dependent kernels K(x, y) = z^(W(x, y)) on Z/p that keep mass and self-compose (K K is a nonzero scalar times a phase kernel), beyond the complete p = 5 census of DER-11505, with the equivalence stated: diagonal gauge, global phase and simultaneous site relabelling, with onsite phases kept apart. State the larger class that contains the iterates: at p = 7, W = x y + 2 y^2 self-composes once while its factor K' squares to 7 J, outside the all-entry-phase class. The p = 5 census is checked in Rust only; a Lean statement of it is also owed. The swarm3 problem experiments/swarm3/problems/phase_kernels_place_cost.md poses the question.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11506",
+      "code": "PHASE-KERNELS-SITE-COST",
+      "title": "Site-dependent step costs on Z/p: a site potential is free, the quadratic coefficient must be uniform, the drift may vary only by a permutation",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/SiteCost.lean (new, milestone 5.4; core only, axioms within propext and Quot.sound; imports PhaseKernels.GaussNorm, DER-11501). On the terms of DER-11500, plus p ones not zero (the scalars do not have characteristic p; kept here as a term), row y carries its own cost c_y(d) = alpha(y) d^2 + beta(y) d + gamma(y) and site x a potential phase z^(-V(x)), so K(y, x) = z^(c_y(x - y) - V(x)). A quadratic phase sum over x < p of z^(A x^2 + L x + C) is zero iff p divides A and p does not divide L (quad_sum_zero_iff; the nonzero side is gauss_norm of DER-11501 with p ones not zero, gauss_ne_zero). The potential V drops out of every row pair (potential_free) and every row pairs with itself to p ones (row_self). Rows y and y' pair to zero iff p divides alpha(y) - alpha(y') and p does not divide pi(y) - pi(y'), with the shifted drift pi(y) = beta(y) - 2 alpha(y) y (row_pair_zero_iff). So all distinct rows on 0..p-1 pair to zero iff alpha is constant mod p there and pi is a bijection of Z/p (site_mass_keeping_iff); mass keeping forces one quadratic coefficient at every site (uniform_coefficient), while gamma and V are free. Constant alpha not divisible by p with constant beta is the shift-invariant case of DER-11500 (recovers_shift_invariant); alpha = 0 with beta(y) = y gives K(y, x) = z^(y(x - y)), which keeps mass with no quadratic cost and is not shift invariant (linear_site_cost). Reading the row pairs as K K-dagger = p I uses conj z = z^(-1), a further term (IMG-03). At one step the potential is a diagonal end factor in the sense of DER-345; a potential between two steps and the continuum reading are not claimed. Rust: the criterion matches the kernel on all 729 (alpha, beta) tables at p = 3 (two choices of gamma and V; 18 keep mass) and at p = 5 on every alpha with five drifts and every drift with each constant alpha; every V at p = 3 and 5 leaves each pairing unchanged; row-indexed alpha keeps mass only when constant and nonzero (p - 1 of p^p at p = 3, 5, 7); with alpha constant p! drifts keep mass (p = 3, 5); the destination-indexed alpha(x)(x - y)^2 also gives p - 1 at p = 3, 5, 7 (Rust only, OWE-9503). Five statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/SiteCost.lean",
+        "lean_module": "PhaseKernels.SiteCost",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/site_cost/lean.json",
+        "lean_theorems": [
+          "site_cost_diff",
+          "site_exp_diff",
+          "sum_const",
+          "one_ne_zero",
+          "zp_ne_zero",
+          "gauss_ne_zero",
+          "quad_sum_zero_iff",
+          "potential_free",
+          "row_self",
+          "row_pair_zero_iff",
+          "site_mass_keeping_iff",
+          "uniform_coefficient",
+          "recovers_shift_invariant",
+          "linear_site_cost"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_site_cost.rs",
+          "code/rust/checks/checks_g09/tests/test_site_cost_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module builds the site table e[y][x] = alpha(y)(x - y)^2 + beta(y)(x - y) + gamma(y) - V(x) mod p, decides mass keeping by exact count vectors (a count vector is zero in Z[z] exactly when it is constant), and evaluates the Lean criterion (alpha constant, drift injective); the test compares the two on every stated table, runs the censuses and the controls (a one-site bump in alpha, a constant drift).",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/site_cost.rs",
+          "code/rust/src/spine/information/phase_kernels/ring.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9503",
+      "code": "PHASE-KERNELS-DESTINATION-COEFFICIENT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime",
+      "statement": "OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11507",
+      "code": "PHASE-KERNELS-CAYLEY-STEP",
+      "title": "Euler step against Cayley step: the Euler defect is h h, the Cayley step is unitary and keeps h, and the S-matrix satisfies T - T* = 2i T* T",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/CayleyStep.lean (new, milestone 5.6; standalone, core only, axioms within propext and Quot.sound). The coefficient host is a StarAlg: a ring with one, not assumed commutative, with an involution star that adds, reverses products and fixes one, and an element i that commutes with everything, with i i = -1 and star i = -i (all twenty-two laws are stated as terms). For self-adjoint h (star h = h): the Euler step U = 1 - i h has U* U = 1 + h h (euler_defect), so with h = tau H for a self-adjoint scalar tau commuting with H, U* U - 1 = tau^2 H^2, and U* U = 1 forces h h = 0 (euler_not_unitary). Given a stated two-sided inverse b^-1 of b = 1 + i h (a further term), the Cayley (implicit midpoint) step U = b^-1 (1 - i h) is unitary on both sides (cayley_unitary, from pair_unitary: star a = b, a b = b a and a two-sided inverse of b) and keeps h, U* h U = h (cayley_conserves), so with h = (tau/2) H every expectation of H is kept exactly. Given a stated inverse of 1 - i K for self-adjoint K, S = (1 + i K)(1 - i K)^-1 is unitary (smatrix_unitary); with S = 1 + D, D* D + D + D* = 0 (smatrix_defect); with S = 1 + 2i T and two cancelling (u + u = v + v gives u = v), T - T* = 2i T* T (smatrix_identity, smatrix_from_K). The terms can be met: every StarAlg law holds in F9 = (Z/3)[i] by decide (F9Model), where the Euler step at h = 1 has U* U = 2 and the Cayley step with (1 + i)^-1 = 2 + i keeps mass. Fixture GI2 (2 x 2 matrices over the Gaussian integers, by decide): for H = (3/2) Z + 2 X (H2 = 2H, H2 H2 = 25 I), the Cayley step at tau = 4/5 solves (5 I + i H2) V = 5 (5 I - i H2) with V = 5 U = -i H2, so U = -i(3Z + 4X)/5; V* V = V V* = 25 I, the flip weight is |V10|^2/25 = 16/25, V* H2 V = 25 H2; the spectral form sum_l (-i)^(2 l s) P_l at s = 1/5 (eigenvalues l = +-5/2, 2 l s = +-1) is the same U; the Euler step at the same tau has U* U = 5 I. The existence of the inverse for self-adjoint matrices over Q(i), and the matrix model itself in Lean, are owed (OWE-9504). Rust: on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 (625 matrices) and d = 1..4, exactly: W* W = d^2 I + H^2 for W = d I - i H; the Cayley numerator adj(b) a is unitary up to |det b|^2, keeps H and is undone by the step at -tau; the S-matrix is unitary and satisfies the identity; det(d I + i H) is never zero there; the fixture, the projectors and the refusal of s = 1/3. Seven statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/CayleyStep.lean",
+        "lean_module": "PhaseKernels.CayleyStep",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/cayley_step/lean.json",
+        "lean_theorems": [
+          "zero_add",
+          "add_left_cancel",
+          "neg_unique",
+          "mul_zero",
+          "zero_mul",
+          "mul_neg",
+          "neg_mul",
+          "neg_neg",
+          "neg_add",
+          "star_zero",
+          "star_neg",
+          "star_ih",
+          "ih_sq",
+          "one_add_mul_one_sub",
+          "one_sub_mul_one_add",
+          "euler_defect",
+          "euler_not_unitary",
+          "inv_comm",
+          "pair_unitary",
+          "sub_add_comm",
+          "cayley_unitary",
+          "comm_add",
+          "ih_comm",
+          "cayley_conserves",
+          "smatrix_unitary",
+          "smatrix_defect",
+          "j_central",
+          "star_j",
+          "smatrix_identity",
+          "smatrix_from_K",
+          "euler_at_one",
+          "cayley_at_one",
+          "two_cancels",
+          "H2_self_adjoint",
+          "H2_sq",
+          "cayley_solves",
+          "cayley_mass",
+          "flip_weight",
+          "cayley_energy",
+          "quarter_turn",
+          "euler_defect_fixture"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cayley_step.rs",
+          "code/rust/checks/checks_g09/tests/test_cayley_step_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module works in exact 2 x 2 matrices over Z[i] with h = H/d: the Euler step is W = d I - i H, the Cayley step is adj(b) a / det(b) with a = d I - i H and b = d I + i H, the S-matrix is (d I + i K) adj(c) / det(c); unitarity, conservation and T - T* = 2i T* T are checked with the denominators carried by hand, against the Lean statements and the GI2 fixture.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/cayley_step.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11508",
+      "code": "PHASE-KERNELS-TRANSFER-SUMS",
+      "title": "Signed closed-path sums are bounded by absolute ones, |Tr T^m| <= Tr |T|^m, and the Euler transfer on the triangle has negative paths",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "statement": "In lean4/PhaseKernels/TransferSums.lean (new, milestone 5.6; standalone, core only, axioms within propext). For an integer matrix T on n sites (a rational transfer scaled by a common denominator) and every length m: |(T^m) i j| <= (|T|^m) i j entry by entry, with |T| the entry-by-entry absolute value (entry_bound), so the signed closed-path sum is bounded by the absolute one, |Tr T^m| <= Tr |T|^m (trace_bound); with no negative entry the two agree entry by entry (nonneg_equal, nonneg_trace). Fixture Triangle (by decide): the Euler transfer T = I - (2/3) H of two free fermions on the triangle, H with eigenvalues -1, -1, 2 in the occupation basis, kept as T3 = 3T = 3I - 2A. T3 (1, 1, 1) = -(1, 1, 1), so T has eigenvalue -1/3, and 5/3 twice; the 27 closed paths of length 3 split as 3 of weight 1, 18 of weight 4/9 and 6 of weight -8/27; the census sums to the signed trace 27 Tr T^3 = 249 = (-1)^3 + 5^3 + 5^3, against the absolute 345 (83/9 against 115/9, the gap 2 x 6 x 8 from the six paths round the triangle); at length 2 both are 51. Only the finite sums are claimed: exp(-beta H) and the partition function are not. Rust: |Tr T^m| <= Tr |T|^m and the entry bound on every 2 x 2 matrix with entries in -2..2 and every 3 x 3 with entries in -1..1, m = 1..4; equality for nonnegative entries; the closed-path census equals both traces, and the inequality is strict exactly when the census has a positive and a negative weight; the triangle fixture. Six statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/TransferSums.lean",
+        "lean_module": "PhaseKernels.TransferSums",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/lean.json",
+        "lean_theorems": [
+          "natAbs_sum_le",
+          "nsum_mono",
+          "entry_bound",
+          "trace_bound",
+          "sumTo_congr",
+          "cast_nsum",
+          "nonneg_equal",
+          "nonneg_trace",
+          "eigen_minus",
+          "eigen_five",
+          "length_three",
+          "length_three_spectral",
+          "length_two",
+          "census",
+          "census_sum",
+          "strict"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_transfer_sums.rs",
+          "code/rust/checks/checks_g09/tests/test_transfer_sums_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "dag/derivations/10_quantum_intake/schrodinger_from_terms.md"
+        ],
+        "rust_correspondence": "The Rust module computes Tr T^m and Tr |T|^m by integer matrix products and lists every closed path of length m with its weight; the tests compare the census with the products, the bound and the equality case on full boxes of matrices, and the triangle fixture of the Lean module.",
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/transfer_sums.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9504",
+      "code": "PHASE-KERNELS-CAYLEY-INVERSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms",
+      "statement": "OWED (milestone 5.6): DER-11507 takes the inverse of b = 1 + i h as a stated term and holds the Cayley and S-matrix results on any StarAlg. Owed: in Lean core, build n x n matrices over Q(i) with the conjugate transpose as a StarAlg, and show I + i H has a two-sided inverse for every self-adjoint H (for example: (I + i H) v = 0 gives v* v + i v* H v = 0 with both terms rational, so v = 0). Rust checks det(d I + i H) is nonzero on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 and d = 1..4 only.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/README.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
       "id": "DER-12200",
       "code": "MAPS-TEST-ZMOD-READOUT-DESCENT",
       "title": "Maps test, first run: which readouts descend along which reductions in the Z/n family",
@@ -121435,7 +122154,7 @@
         "doc_refs": [
           "dag/derivations/06_wdp_presentation/maps_test/README.md",
           "dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json",
-          "dag/derivations/10_quantum_intake/phase_kernels_swarm/place_cost_p5.rs"
+          "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs"
         ],
         "rust_correspondence": "The Rust checker builds every histogram for (p, k) = (3, 4), (5, 3), (7, 2), the normal-form report, and ev_z mod l for every prime l < 50 and z in 2..l, and decides each descent claim from the tables; the test re-derives every claim by direct all-pairs evaluation without the packet's tables, checks ev_factors_iff_root against Phi_p(z) mod l on every (p, l, z), verifies every refuting pair, checks PR #293's pair directly, binds each claim to a theorem of the module and compares the receipt with a fresh run byte for byte. Eight statement mutations of the Lean module fail to compile."
       }
@@ -167373,6 +168092,228 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-11500",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11501",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11502",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11503",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11504",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11505",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9500",
+      "kind": "supplies_terms",
+      "note": "Lean core host for the owed statement."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9501",
+      "kind": "supplies_terms",
+      "note": "Lean core host for the owed statement."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9502",
+      "kind": "supplies_terms",
+      "note": "Lean core host for the owed statement."
+    },
+    {
+      "from": "DER-176",
+      "to": "DER-11500",
+      "kind": "extends_to",
+      "note": "The character sum of DER-176 is the row pairing of DER-11500; the Scalars toolkit is restated standalone, not imported."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-11501",
+      "kind": "derives",
+      "note": "PhaseKernels.GaussNorm imports PhaseKernels.QuadraticMassKeeping."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-11502",
+      "kind": "extends_to",
+      "note": "The plane-wave eigenphase of DER-11500 is the input of the cycle period."
+    },
+    {
+      "from": "DER-347",
+      "to": "DER-11502",
+      "kind": "extends_to",
+      "note": "DER-347 composes two quadratic steps; DER-11502 counts the steps until the kernel is a scalar."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-11503",
+      "kind": "extends_to",
+      "note": "DER-11503 asks which root order mass keeping needs on few sites, for every cost table."
+    },
+    {
+      "from": "DER-345",
+      "to": "DER-11504",
+      "kind": "extends_to",
+      "note": "The z = i kernel of DER-345 at N = 4 fails the forced count of eight units per turn."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-11505",
+      "kind": "extends_to",
+      "note": "DER-11505 drops the shift invariance of DER-11500 at p = 5."
+    },
+    {
+      "from": "DER-11500",
+      "to": "OWE-9500",
+      "kind": "motivates_bridge",
+      "note": "The converse for every odd prime stays owed beside the census at p = 3, 5, 7 of DER-11500."
+    },
+    {
+      "from": "DER-11503",
+      "to": "OWE-9501",
+      "kind": "motivates_bridge",
+      "note": "Every modulus M stays owed beside the bounded censuses of DER-11503."
+    },
+    {
+      "from": "DER-11505",
+      "to": "OWE-9502",
+      "kind": "motivates_bridge",
+      "note": "The classification beyond p = 5 stays owed beside the complete p = 5 census of DER-11505."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11506",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9503",
+      "kind": "supplies_terms",
+      "note": "Lean core host for the owed statement."
+    },
+    {
+      "from": "DER-11501",
+      "to": "DER-11506",
+      "kind": "derives",
+      "note": "The nonzero side of quad_sum_zero_iff is gauss_norm of DER-11501 with p ones not zero."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-11506",
+      "kind": "extends_to",
+      "note": "DER-11506 lets the cost depend on the row and adds a site potential; constant coefficients return DER-11500."
+    },
+    {
+      "from": "DER-345",
+      "to": "DER-11506",
+      "kind": "extends_to",
+      "note": "At one step the site potential is a diagonal end factor in the sense of DER-345 and drops out of every row pair."
+    },
+    {
+      "from": "DER-11506",
+      "to": "OWE-9503",
+      "kind": "motivates_bridge",
+      "note": "The destination-indexed coefficient stays owed beside the row-indexed classification of DER-11506."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11507",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11508",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9504",
+      "kind": "supplies_terms",
+      "note": "Lean core host for the owed statement."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-11507",
+      "kind": "extends_to",
+      "note": "DER-11500 keeps mass for the shift-invariant quadratic kernel; DER-11507 keeps it for the Cayley step of any self-adjoint generator and shows the Euler step does not."
+    },
+    {
+      "from": "DER-262",
+      "to": "DER-11507",
+      "kind": "extends_to",
+      "note": "DER-262 gives the Gaussian half steps of the toggle over Q(i); DER-11507 gives the exact unitary step for any self-adjoint generator once the stated inverse is held."
+    },
+    {
+      "from": "DER-156",
+      "to": "DER-11508",
+      "kind": "extends_to",
+      "note": "DER-156 cancels a signed sum by a sign-reversing involution; DER-11508 bounds the signed closed-path sum of a transfer by its absolute sum and exhibits the strict gap on the triangle."
+    },
+    {
+      "from": "DER-11507",
+      "to": "OWE-9504",
+      "kind": "motivates_bridge",
+      "note": "The inverse of I + i H over Q(i) and the matrix model stay owed beside the StarAlg results of DER-11507."
+    },
+    {
+      "from": "DER-11507",
+      "to": "OWE-4699",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-11507",
+      "to": "OWE-4809",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-11507",
+      "to": "OWE-4705",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-11508",
+      "to": "OWE-4705",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "DER-11508",
+      "to": "OWE-4944",
+      "kind": "extends_to",
+      "note": "The receipt on the derived result discharges this historical obligation."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-12200",
       "kind": "supplies_terms",
       "note": "Uses the constructive host, the supplied finite carriers, step, report and readout tables, and the divisibility terms m | N and d | N where stated."
@@ -167772,11 +168713,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 781,
+      "count": 790,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2644,
+      "count": 2649,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -167785,9 +168726,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 781 derived results (checked by 15287 constructive Lean 4.33.0 theorems across 583 modules with 100% theorem coverage and Rust check programs), 2644 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2593 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3435-node derivation DAG is explicitly typed as DERIVED (781), OWED (2644), or IMAGINED (10), all 15287 theorems across 583 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 790 derived results (checked by 15445 constructive Lean 4.33.0 theorems across 592 modules with 100% theorem coverage and Rust check programs), 2649 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2594 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3449-node derivation DAG is explicitly typed as DERIVED (790), OWED (2649), or IMAGINED (10), all 15445 theorems across 592 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
