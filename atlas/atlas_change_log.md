@@ -4,7 +4,7 @@
 
 [DER-13004](atlas_claim_ledger.md#der-13004), with [OWE-11004](atlas_claim_ledger.md#owe-11004). [Derivation](../dag/derivations/12_reasoning/der_13004_report_closure.md).
 
-Registered `lean4/Reasoning/ReportClosure.lean` (12 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/information/report_closure.rs`. Refused: that a nonzero relative tally forces a private inner side ("to know it, be him" is not a theorem). A readout is recoverable from jointly used reports exactly when no pair identified by all of them differs; a residue is relative to the declared reports, refinement adds at most n - |q(X)| of them, and on indicators all n - 1 can be needed. Copying counts across at the reunion makes each tally descend through the other's report. Any phenomenal reading stays owed.
+Registered `lean4/Reasoning/ReportClosure.lean` (12 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/information/report_closure.rs`. Refused: that a nonzero relative tally forces a private inner side ("to know it, be him" is not a theorem). A readout is recoverable from jointly used reports exactly when no pair identified by all of them differs; a residue is relative to the declared reports, refinement adds at most n - |q(X)| of them, and on indicators the Rust check shows all n - 1 can be needed. At the reunion the arrangement returns and the relative count changes by 1; each self-tally is a function of itself. The Rust replay also checks closure through the copy sent across. Any phenomenal reading stays owed.
 
 ## Report descent, its memory cost, and identity across presentations (Milestone 10.3, test civ slice 2)
 

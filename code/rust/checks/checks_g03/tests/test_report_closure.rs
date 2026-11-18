@@ -21,8 +21,9 @@ fn lean_fixtures() {
         Err(ClosureRefusal::Residue(Residue { first: 1, second: 2 }))
     );
     assert!(closure_check(&[&r1, &r2], &a).is_ok());
-    // copy_protocol: arrangement returns, relative count changes by 1, yet each
-    // tally descends through the copy the other holds.
+    // copy_protocol: arrangement returns, relative count changes by 1, and each
+    // tally is a function of itself. This replay also checks closure through
+    // the copy sent across.
     let arrangement = [0u32, 0];
     let (ca, cb) = ([0i64, 2], [0i64, 1]);
     let rel: Vec<i64> = ca.iter().zip(&cb).map(|(x, y)| x - y).collect();
