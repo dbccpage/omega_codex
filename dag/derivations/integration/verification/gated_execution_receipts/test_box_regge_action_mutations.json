@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "66fc180ab42f2dc92b316d9e43ec95dbd891d90b",
+  "commit": "3d040f35ac3770f3c4a8ac12465857b3834ce61a",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.97.0",
   "platform": "linux-x86_64",
-  "recorded_at": "2026-11-18T00:19:26+00:00",
+  "recorded_at": "2026-11-18T01:04:06+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -32,8 +32,8 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs": "e0ef2613eaf77a142984dc01bca970b379df768b651d76715fdca6a44ad56ea2",
-    "dag/derivations/03_finite_obstruction/gravity/box_regge_action_lean.json": "aec483250b7745fa06126537d1f0fafd6bcbcb4201055aa5a5288d5fdcc00d1b",
-    "lean4/WitnessedDifference/BoxReggeAction.lean": "009a12a99db431cec6308cd5d983077c259dcdc9003a9c505d462a2c003dd800"
+    "dag/derivations/03_finite_obstruction/gravity/box_regge_action_lean.json": "91e617fedabb84deddc16b57a46eebf4ed8e1cbb30427b0950c26ba2c0c3ecdc",
+    "lean4/WitnessedDifference/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

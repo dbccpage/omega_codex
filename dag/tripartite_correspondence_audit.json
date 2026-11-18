@@ -259911,7 +259911,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs",
-              "commit": "66fc180ab42f2dc92b316d9e43ec95dbd891d90b",
+              "commit": "3d040f35ac3770f3c4a8ac12465857b3834ce61a",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
