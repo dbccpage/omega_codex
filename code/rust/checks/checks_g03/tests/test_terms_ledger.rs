@@ -358,6 +358,21 @@ fn overflow_and_retirement_refusal_paths() -> Result<(), String> {
         Err(Refused::InvalidRetirement { .. })
     ));
 
+    let mutual_merge_cycle = [
+        RetirementReceipt {
+            term: "t_a",
+            fate: RetiredFate::MergedInto { target_term: "t_b" },
+        },
+        RetirementReceipt {
+            term: "t_b",
+            fate: RetiredFate::MergedInto { target_term: "t_a" },
+        },
+    ];
+    assert!(matches!(
+        build_ledger_with_retirements(&dag, &spine, &mutual_merge_cycle),
+        Err(Refused::InvalidRetirement { .. })
+    ));
+
     let bad_dag = J::obj(vec![
         (
             "nodes",

@@ -20,19 +20,26 @@ use crate::spine::information::inner_bookkeeping::{d_op, j_op, k_op, Pair, Q, q_
 
 pub type State2 = (Pair, Pair);
 
+const OUT_OF_RANGE: &str =
+    "operational_inner_splitting: exact value out of the i64/i128 range (no verdict)";
+
+fn ck<T>(x: Option<T>) -> T {
+    x.expect(OUT_OF_RANGE)
+}
+
 /// Componentwise addition on `Z^2`.
 pub fn add_pair(u: Pair, v: Pair) -> Pair {
-    (u.0 + v.0, u.1 + v.1)
+    (ck(u.0.checked_add(v.0)), ck(u.1.checked_add(v.1)))
 }
 
 /// Componentwise subtraction on `Z^2`.
 pub fn sub_pair(u: Pair, v: Pair) -> Pair {
-    (u.0 - v.0, u.1 - v.1)
+    (ck(u.0.checked_sub(v.0)), ck(u.1.checked_sub(v.1)))
 }
 
 /// Integer scalar multiplication on `Z^2`.
 pub fn smul_pair(r: i64, u: Pair) -> Pair {
-    (r * u.0, r * u.1)
+    (ck(r.checked_mul(u.0)), ck(r.checked_mul(u.1)))
 }
 
 /// Slot-disjoint predicate (`DER-11040` support disjointness on `Z^2`).
@@ -55,15 +62,16 @@ pub fn q_bilin(a: Q, b: Q, c: Q, u: Pair, v: Pair) -> Q {
 }
 
 /// Constructive Archimedean escape witness `(p, r)` with `r > 0` and `p in {-1, 1}`
-/// such that `2 r p beta + p^2 gamma < 0` whenever `beta != 0`.
+/// such that `2 r p beta + p^2 gamma < 0` whenever `beta != 0` and `r` fits in `i64`.
 pub fn archimedean_escape_witness(beta: Q, gamma: Q) -> Option<(i64, i64)> {
     let zero = Ratio::from_integer(0);
     if beta == zero {
         return None;
     }
-    let bd = *beta.denom() as i64;
-    let gn_abs = gamma.numer().abs() as i64;
-    let r = (gn_abs + 1) * bd;
+    let bd = u128::try_from(*beta.denom()).ok()?;
+    let gn_plus_1 = gamma.numer().unsigned_abs().checked_add(1)?;
+    let r_u128 = gn_plus_1.checked_mul(bd)?;
+    let r = i64::try_from(r_u128).ok()?;
     let p = if beta.is_positive() { -1 } else { 1 };
     Some((p, r))
 }
@@ -72,7 +80,7 @@ pub fn archimedean_escape_witness(beta: Q, gamma: Q) -> Option<(i64, i64)> {
 pub fn probe_indep_on_box(a: Q, b: Q, c: Q, u: Pair, v: Pair, bound: i64) -> bool {
     let qu = q_form(a, b, c, u);
     for r in 1..=bound {
-        let rr = Ratio::from_integer((r * r) as i128);
+        let rr = Ratio::from_integer(ck((r as i128).checked_mul(r as i128)));
         for p in -bound..=bound {
             let comb = add_pair(smul_pair(r, u), smul_pair(p, v));
             if rr * qu > q_form(a, b, c, comb) {
@@ -128,5 +136,8 @@ pub fn mix_phase_neg(s: State2) -> State2 {
 
 /// Squared Euclidean / Gaussian modulus `m^2 + n^2` on `Z^2`.
 pub fn norm_sq_pair(z: Pair) -> i64 {
-    z.0 * z.0 + z.1 * z.1
+    let sum = (z.0 as i128)
+        .checked_mul(z.0 as i128)
+        .and_then(|x| x.checked_add((z.1 as i128).checked_mul(z.1 as i128)?));
+    ck(sum.and_then(|v| i64::try_from(v).ok()))
 }

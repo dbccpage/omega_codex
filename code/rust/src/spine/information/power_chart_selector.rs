@@ -12,19 +12,28 @@
 //! `-bound..=bound`, which is a finite check and not the property on all integer states.
 //! A mechanised mirror on finite instances, not a proof.
 
+const OUT_OF_RANGE: &str =
+    "power_chart_selector: exact value out of the i64/i128 range (no verdict)";
+
+fn ck<T>(x: Option<T>) -> T {
+    x.expect(OUT_OF_RANGE)
+}
+
 /// Lean `absPow`: `|x|^p`.
 pub fn abs_pow(x: i64, p: u32) -> i128 {
-    (x.unsigned_abs() as i128).pow(p)
+    ck((x.unsigned_abs() as i128).checked_pow(p))
 }
 
 /// Lean `G`: the weighted power gauge on two sectors.
 pub fn chart(w0: i64, w1: i64, p: u32, a: i64, b: i64) -> i128 {
-    (w0 as i128) * abs_pow(a, p) + (w1 as i128) * abs_pow(b, p)
+    let left = (w0 as i128).checked_mul(abs_pow(a, p));
+    let right = (w1 as i128).checked_mul(abs_pow(b, p));
+    ck(left.and_then(|l| l.checked_add(right?)))
 }
 
 /// The two-sector exchange `(a, b) -> (a + b, a - b)`.
 pub fn mix(a: i64, b: i64) -> (i64, i64) {
-    (a + b, a - b)
+    (ck(a.checked_add(b)), ck(a.checked_sub(b)))
 }
 
 /// The swap `(a, b) -> (b, a)`.
@@ -37,7 +46,7 @@ pub fn keeps_weight_at(m: fn(i64, i64) -> (i64, i64), w0: i64, w1: i64, p: u32, 
     (-bound..=bound).all(|a| {
         (-bound..=bound).all(|b| {
             let (x, y) = m(a, b);
-            chart(w0, w1, p, x, y) == (c as i128) * chart(w0, w1, p, a, b)
+            chart(w0, w1, p, x, y) == ck((c as i128).checked_mul(chart(w0, w1, p, a, b)))
         })
     })
 }
@@ -56,16 +65,16 @@ pub fn unit_has_preimage(bound: i64) -> bool {
 pub type Gi = (i64, i64);
 
 fn gi_add(x: Gi, y: Gi) -> Gi {
-    (x.0 + y.0, x.1 + y.1)
+    (ck(x.0.checked_add(y.0)), ck(x.1.checked_add(y.1)))
 }
 
 /// Multiplication by `i^k`.
 fn gi_rot(x: Gi, k: usize) -> Gi {
     match k % 4 {
         0 => x,
-        1 => (-x.1, x.0),
-        2 => (-x.0, -x.1),
-        _ => (x.1, -x.0),
+        1 => (ck(x.1.checked_neg()), x.0),
+        2 => (ck(x.0.checked_neg()), ck(x.1.checked_neg())),
+        _ => (x.1, ck(x.0.checked_neg())),
     }
 }
 

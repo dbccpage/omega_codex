@@ -13,6 +13,16 @@
 
 use super::own_language::{Move, Rules, Word};
 
+const OUT_OF_RANGE: &str = "check_search_cost: exact value out of the u64 range (no verdict)";
+
+fn add_cost(a: u64, b: u64) -> u64 {
+    a.checked_add(b).expect(OUT_OF_RANGE)
+}
+
+fn mul_cost(a: u64, b: u64) -> u64 {
+    a.checked_mul(b).expect(OUT_OF_RANGE)
+}
+
 /// `stripC`: strip `l` from the front of `w`, one unit per mark compared.
 pub fn strip_counted<'a>(l: &[u32], w: &'a [u32]) -> (Option<&'a [u32]>, u64) {
     let mut cost = 0u64;
@@ -47,12 +57,12 @@ pub fn apply_move_counted(rules: &Rules, w: &[u32], m: Move) -> (Option<Word>, u
     let k = (m.1 as usize).min(w.len());
     let d = k as u64;
     let (rest, s) = strip_counted(l, &w[k..]);
-    let Some(rest) = rest else { return (None, g + d + s) };
+    let Some(rest) = rest else { return (None, add_cost(add_cost(g, d), s)) };
     let mut out = w[..k].to_vec();
     out.extend_from_slice(r);
     out.extend_from_slice(rest);
     let written = out.len() as u64;
-    (Some(out), g + d + s + written)
+    (Some(out), add_cost(add_cost(add_cost(g, d), s), written))
 }
 
 /// `eqC`: compare two words, one unit per mark compared plus one for the end.
@@ -61,7 +71,7 @@ pub fn eq_counted(x: &[u32], y: &[u32]) -> (bool, u64) {
     for i in 0.. {
         match (x.get(i), y.get(i)) {
             (None, None) => return (true, cost),
-            (Some(a), Some(b)) if a == b => cost += 1,
+            (Some(a), Some(b)) if a == b => cost = add_cost(cost, 1),
             _ => return (false, cost),
         }
     }
@@ -74,19 +84,23 @@ pub fn check_counted(rules: &Rules, s: &[u32], t: &[u32], cert: &[Move]) -> (boo
     let mut cost = 0u64;
     for &m in cert {
         let (next, c) = apply_move_counted(rules, &w, m);
-        cost += c;
+        cost = add_cost(cost, c);
         match next {
             Some(x) => w = x,
             None => return (false, cost),
         }
     }
     let (ok, c) = eq_counted(&w, t);
-    (ok, cost + c)
+    (ok, add_cost(cost, c))
 }
 
 /// `checkBudget R L s t n`.
 pub fn check_budget(r: u64, l: u64, s: u64, t: u64, n: u64) -> u64 {
-    n * (r + 1 + 2 * (s + n * l) + 2 * l) + t + 1
+    let nl = mul_cost(n, l);
+    let two_s_nl = mul_cost(2, add_cost(s, nl));
+    let two_l = mul_cost(2, l);
+    let inner = add_cost(add_cost(add_cost(r, 1), two_s_nl), two_l);
+    add_cost(add_cost(mul_cost(n, inner), t), 1)
 }
 
 /// `movesUpTo R B`, in the Lean order.

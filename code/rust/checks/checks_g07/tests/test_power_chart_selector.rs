@@ -91,3 +91,9 @@ fn four_point_parseval_and_l1() {
     assert_eq!(c4_re_l1(constant), 4);
     assert_eq!(constant, [(4, 0), (0, 0), (0, 0), (0, 0)]);
 }
+
+#[test]
+#[should_panic(expected = "power_chart_selector: exact value out of the i64/i128 range")]
+fn abs_pow_overflow_stops_instead_of_wrapping() {
+    let _ = omega_codex_kernels::spine::information::power_chart_selector::abs_pow(i64::MIN, 3);
+}
