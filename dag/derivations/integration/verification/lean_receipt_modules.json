@@ -5091,6 +5091,26 @@
       "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json"
     },
     {
+      "module": "WitnessedDifference.BoxReggeAction",
+      "namespace": "WitnessedDifference.BoxReggeAction.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/box_regge_action_lean.json"
+    },
+    {
+      "module": "WitnessedDifference.AreaSpectrumLadder",
+      "namespace": "WitnessedDifference.AreaSpectrumLadder.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json"
+    },
+    {
       "module": "BookedPhase.Kernel",
       "namespace": "BookedPhase.Kernel.",
       "allowed_axioms": [

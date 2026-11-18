@@ -173,6 +173,8 @@ roots = [
   "WitnessedDifference.TallyLadder",
   "WitnessedDifference.ShiftSumPhiOne",
   "WitnessedDifference.CornerHolonomy",
+  "WitnessedDifference.BoxReggeAction",
+  "WitnessedDifference.AreaSpectrumLadder",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
   "WitnessedDifference.ReconstructionCertificate",
