@@ -342,29 +342,29 @@
   ],
   "published_source_comparison": [
     {
-      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
-      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
       "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "omega_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "matches": true
     },
     {
-      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "source_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "omega_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "matches": true
     },
     {
-      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
-      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "omega_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
       "source_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "omega_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "matches": true
     },
     {
-      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "omega_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "source_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "omega_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "matches": true
@@ -375,22 +375,22 @@
     "sha256": "10bbc0c516efb5b6d1f12e750240ba4799400a5960295f1bf07722304badb94b",
     "inputs": [
       {
-        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+        "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
         "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
         "committed_match": true
       },
       {
-        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+        "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
         "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
         "committed_match": true
       },
       {
-        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+        "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
         "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
         "committed_match": true
       },
       {
-        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "committed_match": true
       },
@@ -488,29 +488,29 @@
       "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
       "published_source_comparison": [
         {
-          "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
-          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "omega_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
           "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
           "omega_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
           "matches": true
         },
         {
-          "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "omega_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
           "source_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
           "omega_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
           "matches": true
         },
         {
-          "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
-          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "omega_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
           "source_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
           "omega_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
           "matches": true
         },
         {
-          "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "omega_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
           "source_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
           "omega_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
           "matches": true
@@ -518,22 +518,22 @@
       ],
       "source_inputs": [
         {
-          "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
           "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
           "committed_match": true
         },
         {
-          "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
           "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
           "committed_match": true
         },
         {
-          "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
           "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
           "committed_match": true
         },
         {
-          "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
           "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
           "committed_match": true
         },

@@ -2553,11 +2553,11 @@
         }
       },
       {
-        "ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean:28",
+        "ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/020_lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean:28",
         "theorem": "PaperAE005.weak_boundary_sufficiency_does_not_force_factorization",
         "axioms": [],
         "evidence_tag": "ran",
-        "axiom_ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/lggr_ii_organizational_gluing/lean4/axiom_report.txt:10",
+        "axiom_ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/020_lggr_ii_organizational_gluing/lean4/axiom_report.txt:10",
         "signature_excerpt": "theorem weak_boundary_sufficiency_does_not_force_factorization :\n    ∃ b : BooleanBoundary,\n      weakBoundarySufficiency b ∧\n      b.gAuth = true ∧\n      b.gTime = true ∧\n      ¬ evaluatorFactorization b",
         "replay_scope": "leanprover/lean4:v4.35.0; 1 exact pinned module compiled into an isolated import tree. #check and #print axioms exited 0.",
         "axiom_output": "'PaperAE005.weak_boundary_sufficiency_does_not_force_factorization' does not depend on any axioms",
@@ -2583,7 +2583,7 @@
         }
       },
       {
-        "ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean:41",
+        "ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:papers/020_lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean:41",
         "theorem": "PaperAE005.product_sufficiency_iff_evaluator_factorization",
         "axioms": [],
         "evidence_tag": "ran",

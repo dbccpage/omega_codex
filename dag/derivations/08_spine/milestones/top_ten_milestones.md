@@ -490,7 +490,7 @@ P versus NP stays open (OWE-51). The milestone is what the maps reading says abo
 **Maps test:** not run. Freeze encoding, family, requested answer and resource measure;
 checking a finite witness does not settle search hardness or OWE-51.
 **TFQM feeds:** `29_computation` (genesis to Turing computation, the TM0 output-form
-gap), `26_fsp` (finite lemmas only), `atlas/computation_complexity_pvnp`.
+gap), `26_fsp` (finite lemmas only), `atlas/archive/090_computation_complexity_pvnp`.
 **Move first:** `MeronCharacter.lean` (core-only, no `Classical`) and the
 `29_computation` C1 separation replay nodes.
 

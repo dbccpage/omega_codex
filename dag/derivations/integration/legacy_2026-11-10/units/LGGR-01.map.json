@@ -9,7 +9,7 @@
    "statement": "In Terminal := AuthEvidence ⊕ ResidualOutcome, no residual value Sum.inr r satisfies IsAuth (∃e, t = Sum.inl e); universal authority extractor is empty given one residual.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:residual_not_auth, nat_residual_auth_empty, authExtractor_empty",
+   "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:residual_not_auth, nat_residual_auth_empty, authExtractor_empty",
    "admissions": [
     "String-payload records",
     "IsAuth defined as summand membership"
@@ -26,7 +26,7 @@
    "statement": "IsAuth_S (inl with seven Bool guards all true) implies summand membership IsGuardedAuth; diagnostic residuals satisfy neither.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:is_auth_s_factors_through_is_auth, diagnostic_not_auth_s",
+   "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:is_auth_s_factors_through_is_auth, diagnostic_not_auth_s",
    "admissions": [
     "seven Bool guard fields supplied, not computed"
    ],
@@ -42,7 +42,7 @@
    "statement": "If c ∉ im d0 (C1/im d0 obstruction) and deltaZero=true → c ∈ im d0 (truthful guard), then the seven guards cannot all pass.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:obstruction_cannot_pass_truthful_guards",
+   "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:obstruction_cannot_pass_truthful_guards",
    "admissions": [
     "truthfulness hypothesis DeltaGuardTruthful supplied",
     "Int-valued cochains on arbitrary graph"
@@ -59,7 +59,7 @@
    "statement": "AF-03 lemma no_formal_to_authority_when_no_terminalizer assumes TerminalizerEvidence → False, but the record is inhabited by ⟨\"\",\"\",false⟩, so the lemma is vacuous.",
    "kind": "audit",
    "status": "prose_only",
-   "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-03",
+   "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-03",
    "admissions": [],
    "omega_counterpart": {
     "kind": "none",
@@ -73,7 +73,7 @@
    "statement": "Section 4 case: all seven guards passed on hard-coded search_exhaustive=True while the answer was wrong; replayability does not supply detector adequacy.",
    "kind": "audit",
    "status": "prose_only",
-   "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-22",
+   "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-22",
    "admissions": [
     "asserted inputs"
    ],
@@ -89,7 +89,7 @@
    "statement": "Kaggle clause 1/4 refutations (233 missing truth tables, evaluator delegating to enumerator) are claimed without attached artifacts.",
    "kind": "claim",
    "status": "open",
-   "source": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-10,AF-11",
+   "source": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-10,AF-11",
    "admissions": [],
    "omega_counterpart": {
     "kind": "none",
@@ -103,7 +103,7 @@
    "statement": "On indices < n: if the local color is constant on rel and the joint (color,verdict) is not, some related i,j have equal color and different verdict.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/028_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:lggr_has_global_split",
+   "source": "papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:lggr_has_global_split",
    "admissions": [
     "Nat-indexed Bool relation",
     "enumerated Color/Verdict types"
@@ -120,7 +120,7 @@
    "statement": "For nonempty verdict fibers, Σ_fibers #distinct(G on fiber) = #fibers + Σ(#distinct − 1).",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/028_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:increase_formula",
+   "source": "papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:increase_formula",
    "admissions": [
     "fibers as List (List Nat)"
    ],
@@ -136,7 +136,7 @@
    "statement": "evalHalt/evalCounterfeit flag machines: halted without gates → nonAuthorityHalt; gates without witness → checklistCertified; positive residual with surface signs → counterfeitRefusal.",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "papers/028_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:halt_alone_not_authority, residual_surface_counterfeit",
+   "source": "papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:halt_alone_not_authority, residual_surface_counterfeit",
    "admissions": [
     "finite enumerations; HaltStatus.authority is a constructor, not Authority_D"
    ],
@@ -152,7 +152,7 @@
    "statement": "Paper C1–C8 gate stack and Lean DescentGateVector are different 8-tuples (4/8 correspond); the conjunction ∧C_i is not mechanized.",
    "kind": "audit",
    "status": "prose_only",
-   "source": "papers/028_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation_claim_ledger.md:FA-D3A",
+   "source": "papers/170_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation_claim_ledger.md:FA-D3A",
    "admissions": [],
    "omega_counterpart": {
     "kind": "none",
@@ -166,7 +166,7 @@
    "statement": "On the hollow triangle, (1,1,1) is closed and not d0 of any (a,b,c) ∈ Int^3; on the filled triangle d1∘d0 = 0 and d1(1,0,0) = 1.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/029_the_anomalon_boundary/lean4/FiniteBoundary.lean:c3_cycle_not_exact, filled_triangle_comp, filled_triangle_curvature",
+   "source": "papers/180_the_anomalon_boundary/lean4/FiniteBoundary.lean:c3_cycle_not_exact, filled_triangle_comp, filled_triangle_curvature",
    "admissions": [
     "Int coefficients",
     "fixed orientation"
@@ -183,7 +183,7 @@
    "statement": "classify(isExact,isClosed): exact∧closed vanishes, unclosed active, closed∧non-exact survives.",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "papers/029_the_anomalon_boundary/lean4/FiniteBoundary.lean:classify",
+   "source": "papers/180_the_anomalon_boundary/lean4/FiniteBoundary.lean:classify",
    "admissions": [
     "Bool flags"
    ],
@@ -199,7 +199,7 @@
    "statement": "Real_0 := PrimitiveDifference ⊔ Structure; HasAuthority definitionally includes DescendsToReal0 (no_authority_without_descent is a conjunct projection).",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "papers/029_the_anomalon_boundary/lean4/OntologyBasic.lean:no_authority_without_descent",
+   "source": "papers/180_the_anomalon_boundary/lean4/OntologyBasic.lean:no_authority_without_descent",
    "admissions": [
     "axioms carried as structure data"
    ],
@@ -215,7 +215,7 @@
    "statement": "Working hypothesis: Structure is residual from failed/stabilized obstruction removal (difference ontologically prior).",
    "kind": "open",
    "status": "open",
-   "source": "papers/029_the_anomalon_boundary/the_anomalon_boundary_claim_ledger.md:C7",
+   "source": "papers/180_the_anomalon_boundary/the_anomalon_boundary_claim_ledger.md:C7",
    "admissions": [],
    "omega_counterpart": {
     "kind": "none",
@@ -229,7 +229,7 @@
    "statement": "Boundary continuation is refusal/lift/restart; lift authorized only for positive metric; ten Boolean knowable roles complete iff all true.",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "papers/029_the_anomalon_boundary/lean4/FiniteBoundary.lean:authorize_positive, full_roles_complete",
+   "source": "papers/180_the_anomalon_boundary/lean4/FiniteBoundary.lean:authorize_positive, full_roles_complete",
    "admissions": [
     "Bool role flags"
    ],
@@ -245,7 +245,7 @@
    "statement": "If spec and det are constant on each class of a finite partition and reps hit every class, then spec = det on the carrier iff they agree on reps.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/030_authority_firewall_and_verification_limits/lean4/Calibration.lean:calibration_from_representatives, representatives_from_calibration",
+   "source": "papers/190_authority_firewall_and_verification_limits/lean4/Calibration.lean:calibration_from_representatives, representatives_from_calibration",
    "admissions": [
     "classes as List (List Nat)",
     "Bool-valued spec/det"
@@ -262,7 +262,7 @@
    "statement": "If classes are disjoint and some class receives no representative, flipping spec on that class gives a class-constant detector agreeing on all reps yet wrong on the omitted class.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/030_authority_firewall_and_verification_limits/lean4/Calibration.lean:sharpness, example_sharpness",
+   "source": "papers/190_authority_firewall_and_verification_limits/lean4/Calibration.lean:sharpness, example_sharpness",
    "admissions": [
     "disjointness hypothesis",
     "Bool flip"
@@ -279,7 +279,7 @@
    "statement": "Constant terminalizer T(x)=ExactRepair fails the negative and collision calibration cases; four calibration cases do not certify adequacy on an unbounded class.",
    "kind": "check",
    "status": "python_checked",
-   "source": "papers/030_authority_firewall_and_verification_limits/code/tests/test_verification_limits.py:test_minimum_calibration_record_execution",
+   "source": "papers/190_authority_firewall_and_verification_limits/code/tests/test_verification_limits.py:test_minimum_calibration_record_execution",
    "admissions": [],
    "omega_counterpart": {
     "kind": "none",
@@ -293,7 +293,7 @@
    "statement": "Python object-capability gate: untrusted results cannot construct AuthorityCapability; HMAC-bound sovereign witnesses; fabricated witnesses refuse.",
    "kind": "check",
    "status": "python_checked",
-   "source": "papers/030_authority_firewall_and_verification_limits/code/mod_verification_limits_core.py:StructuralVerificationGate",
+   "source": "papers/190_authority_firewall_and_verification_limits/code/mod_verification_limits_core.py:StructuralVerificationGate",
    "admissions": [
     "HMAC secret",
     "Python runtime sealing"
@@ -310,7 +310,7 @@
    "statement": "For Booleans e1,e2,eg, Δ_E = eg − e1·e2 ∈ {−1,0,1}; (1,1,0) gives Δ=−1; exactly one of NGD/PGD/ZDR holds per triple.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:exactly_one_defect_class; 01_local_green_counterexample.lean:local_green_global_red_counterexample",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:exactly_one_defect_class; 01_local_green_counterexample.lean:local_green_global_red_counterexample",
    "admissions": [
     "Bool→Int embedding",
     "two local evaluators"
@@ -327,7 +327,7 @@
    "statement": "On any finite sample, #global passes − #local passes = Σ Δ_E = #PGD − #NGD; Σ Δ = 0 iff NGD and PGD counts balance.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean:global_minus_local_count_eq_pgd_minus_ngd, zero_signed_delta_iff_ngd_pgd_counts_balance",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean:global_minus_local_count_eq_pgd_minus_ngd, zero_signed_delta_iff_ngd_pgd_counts_balance",
    "admissions": [
     "List EvalTriple sample"
    ],
@@ -343,7 +343,7 @@
    "statement": "EGD = NGD + PGD = n − ZDR; EGD=0 iff all ZDR; EGD+ΣΔ = 2·PGD and EGD−ΣΔ = 2·NGD, so (EGD,ΣΔ) reconstruct the partition.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean:egd_plus_delta_eq_twice_pgd_count; 11_egd_decomposition.lean:egd_count_eq_ngd_plus_pgd",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean:egd_plus_delta_eq_twice_pgd_count; 11_egd_decomposition.lean:egd_count_eq_ngd_plus_pgd",
    "admissions": [
     "List sample"
    ],
@@ -359,7 +359,7 @@
    "statement": "One NGD and one PGD triple give ΣΔ=0 with nonzero pointwise defects; zero mean defect does not force EGD=0.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:cancellation_not_pointwise_zero; 10_egd_zero_gate.lean:zero_mean_delta_does_not_force_zero_egd",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:cancellation_not_pointwise_zero; 10_egd_zero_gate.lean:zero_mean_delta_does_not_force_zero_egd",
    "admissions": [
     "two explicit triples"
    ],
@@ -375,7 +375,7 @@
    "statement": "NGD ≤ #local passes; #global failures = NGD + LRGR, so NGD < failures iff some local-red/global-red trace exists.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean:ngd_count_le_local_pass_count; 22_detector_adequacy.lean:global_failure_count_eq_ngd_add_lrgr, ngd_strictly_below_global_failure_iff_lrgr_positive",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean:ngd_count_le_local_pass_count; 22_detector_adequacy.lean:global_failure_count_eq_ngd_add_lrgr, ngd_strictly_below_global_failure_iff_lrgr_positive",
    "admissions": [
     "List sample"
    ],
@@ -391,7 +391,7 @@
    "statement": "Local pass count (and LPR,GPR,ΣΔ jointly) do not determine global passes, NGD or the defect partition: explicit sample pairs.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean:local_pass_count_does_not_determine_global_pass_count; 13_two_rate_dashboard_insufficiency.lean:pass_rates_do_not_determine_defect_partition",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean:local_pass_count_does_not_determine_global_pass_count; 13_two_rate_dashboard_insufficiency.lean:pass_rates_do_not_determine_defect_partition",
    "admissions": [
     "fixed finite samples"
    ],
@@ -407,7 +407,7 @@
    "statement": "Global verdict and Δ_E are not invariant on the local-dashboard zero relation (all-green vs LGGR triple), so cannot factor through it.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean:global_classifier_no_factor_through_local_dashboard_quotient",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean:global_classifier_no_factor_through_local_dashboard_quotient",
    "admissions": [
     "local PrimitiveDifference copy"
    ],
@@ -423,7 +423,7 @@
    "statement": "(L,Eg) dashboard determines Δ; Δ alone determines neither verdict; Δ plus either verdict determines the other; packet equality iff defect-kind equality.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean:defect_packet_factors_through_diagnostic_dashboard_quotient; 18_defect_packet_one_bit_reconstruction.lean:defect_packet_plus_local_determines_global",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean:defect_packet_factors_through_diagnostic_dashboard_quotient; 18_defect_packet_one_bit_reconstruction.lean:defect_packet_plus_local_determines_global",
    "admissions": [
     "EvalTriple carrier"
    ],
@@ -439,7 +439,7 @@
    "statement": "No f : EvalTriple → Bool has f x = f y ↔ same (L,Eg) class: three pairwise-distinct diagnostic classes need a non-Bool key.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean:bool_dashboard_cannot_be_exact_diagnostic_dashboard, exact_diagnostic_dashboard_needs_non_bool_key",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean:bool_dashboard_cannot_be_exact_diagnostic_dashboard, exact_diagnostic_dashboard_needs_non_bool_key",
    "admissions": [
     "comparison class: keys EvalTriple→Bool"
    ],
@@ -455,7 +455,7 @@
    "statement": "An evaluator factors through a carrier π iff it is constant on π-fibers; a verdict varying within a fiber cannot factor (verdict ceiling); post-composition cannot separate collided records.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean:carrier_bounded_iff_invariant, verdict_ceiling, no_downstream_refinement",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean:carrier_bounded_iff_invariant, verdict_ceiling, no_downstream_refinement",
    "admissions": [
     "carrier π arbitrary type map"
    ],
@@ -471,7 +471,7 @@
    "statement": "Carrier-local evaluators; two composed traces in one joint-carrier class, one locally green, global verdicts differ: one has Δ_E = −1 and global passes < local passes on the pair.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean:green_mixed_forces_negative_defect, green_mixed_strict_pass_gap",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean:green_mixed_forces_negative_defect, green_mixed_strict_pass_gap",
    "admissions": [
     "e1,e2 factor through carriers π1,π2"
    ],
@@ -487,7 +487,7 @@
    "statement": "If w(concat r l) = wR r · wL l, the sum of w over all listed concatenations equals Σ_b (Σ wR)(Σ wL) (integer path-kernel product of sums).",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean:raw_kernel_composition_under_G1_G2_G3; 03b_product_of_sums.lean:kernel_composition_under_G1_G2_G3",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean:raw_kernel_composition_under_G1_G2_G3; 03b_product_of_sums.lean:kernel_composition_under_G1_G2_G3",
    "admissions": [
     "Int weights",
     "paths supplied as lists",
@@ -505,7 +505,7 @@
    "statement": "Z with evaluator E_loc+δ equals Z with E_loc plus the residual Σ δ·w; four-term expansion with weight defect.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean:defect_corrected_kernel_identity, fully_corrected_kernel_identity",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean:defect_corrected_kernel_identity, fully_corrected_kernel_identity",
    "admissions": [
     "Int weights"
    ],
@@ -521,7 +521,7 @@
    "statement": "Under DetectorStructuralGuard, NGD count < global-failure count.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean:structural_guard_implies_ngd_strictly_below_global_failure",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean:structural_guard_implies_ngd_strictly_below_global_failure",
    "admissions": [
     "guard field lrgrWitness assumes the conclusion's key fact; nine Prop claim fields unused"
    ],
@@ -537,7 +537,7 @@
    "statement": "Integer shadow of S=C(1−D): S' = C'(1−D) − CD'; single-crossing sign implication.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean:activation_derivative_formula",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean:activation_derivative_formula",
    "admissions": [
     "integer algebra in place of real differentiation"
    ],
@@ -553,7 +553,7 @@
    "statement": "Local copy of PrimitiveDifference zero relation, ResidualQuotient, deltaFactor iff DeltaCongruent.",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
@@ -567,7 +567,7 @@
    "statement": "Five-trace phone test: LPR 3/5, GPR 1/5, mean defect −2/5, NGD 2/5.",
    "kind": "check",
    "status": "lean_proved",
-   "source": "papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean:phone_identity_global_minus_local",
+   "source": "papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean:phone_identity_global_minus_local",
    "admissions": [
     "fixed 5 traces"
    ],
@@ -583,7 +583,7 @@
    "statement": "A boundary record recovering E_G with gAuth=gTime=true need not satisfy E_G = E1∧E2; given recovery, product sufficiency ⇔ factorization.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean:weak_boundary_sufficiency_does_not_force_factorization, product_sufficiency_iff_evaluator_factorization",
+   "source": "papers/020_lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean:weak_boundary_sufficiency_does_not_force_factorization, product_sufficiency_iff_evaluator_factorization",
    "admissions": [
     "Bool record with governance flags"
    ],
@@ -599,7 +599,7 @@
    "statement": "Three legal defects in {−1,0,1} can sum outside {−1,0,1}; Δ=0 does not imply all pass.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/lggr_ii_organizational_gluing/lean4/03_non_additivity.lean:three_binary_defects_sum_can_leave_binary_range; 05_detector_adequacy.lean:zero_defect_does_not_imply_all_pass",
+   "source": "papers/020_lggr_ii_organizational_gluing/lean4/03_non_additivity.lean:three_binary_defects_sum_can_leave_binary_range; 05_detector_adequacy.lean:zero_defect_does_not_imply_all_pass",
    "admissions": [
     "Int values"
    ],
@@ -615,7 +615,7 @@
    "statement": "If the complete local product equals E_G, Δ ≡ 0 (collapsing detector); a copied validator with failing peer need not collapse.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_ii_organizational_gluing/lean4/05_detector_adequacy.lean:aligned_local_product_forces_zero_defect, aligned_validator_proxy_collapsing_detector",
+   "source": "papers/020_lggr_ii_organizational_gluing/lean4/05_detector_adequacy.lean:aligned_local_product_forces_zero_defect, aligned_validator_proxy_collapsing_detector",
    "admissions": [
     "Bool evaluators"
    ],
@@ -631,7 +631,7 @@
    "statement": "Org version: same joint carrier, mixed global verdict, one locally green ⇒ a trace with Δ=−1; E_G cannot factor through the carrier.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean:boundary_carrier_mixing_forces_lggr",
+   "source": "papers/020_lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean:boundary_carrier_mixing_forces_lggr",
    "admissions": [
     "carrier-local evaluators"
    ],
@@ -647,7 +647,7 @@
    "statement": "certifiedClosurePossible = gRep ∧ gAuth ∧ gTime; any missing flag blocks closure.",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "papers/lggr_ii_organizational_gluing/lean4/01_certified_closure.lean:any_missing_blocks_closure",
+   "source": "papers/020_lggr_ii_organizational_gluing/lean4/01_certified_closure.lean:any_missing_blocks_closure",
    "admissions": [
     "Bool flags"
    ],
@@ -663,7 +663,7 @@
    "statement": "Σ eg − Σ e1e2 = Σ Δ_E on integer triple lists; quotient evaluator constant on classes; mixed class obstructs descent; fixed observation preserves Δ.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_iii_epk_gtla_overlay/lean4/Core.lean:global_sub_local_eq_defect_sum, quotient_evaluator_obstruction",
+   "source": "papers/030_lggr_iii_epk_gtla_overlay/lean4/Core.lean:global_sub_local_eq_defect_sum, quotient_evaluator_obstruction",
    "admissions": [
     "Int triples"
    ],
@@ -679,7 +679,7 @@
    "statement": "Six named roles over one defect record; Lean proves only list length 6.",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "papers/lggr_iii_epk_gtla_overlay/lean4/Core.lean:six_roles",
+   "source": "papers/030_lggr_iii_epk_gtla_overlay/lean4/Core.lean:six_roles",
    "admissions": [],
    "omega_counterpart": {
     "kind": "none",
@@ -693,7 +693,7 @@
    "statement": "For a complete finite state list and stage maps proj i : X → Nat, ¬FinDesc(D) iff every stage i has x,y with proj i x = proj i y and D x ≠ D y.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_notFinDesc_iff_collisions, finite_stage_collision_iff",
+   "source": "papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_notFinDesc_iff_collisions, finite_stage_collision_iff",
    "admissions": [
     "complete enumeration xs",
     "default output y0",
@@ -711,7 +711,7 @@
    "statement": "x_n = −Σ_{k<n}(−2)^k gives 3x_n+1 = (−2)^n, so 2^n | 3x_n+1 and x_{n+1} ≡ x_n mod 2^n, yet no z ∈ Int has 2^n | 3z+1 for all n.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_stage_identity, thread_compatibility, no_integral_global_solution",
+   "source": "papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_stage_identity, thread_compatibility, no_integral_global_solution",
    "admissions": [
     "Int carrier",
     "2-adic convergence to −1/3 prose only"
@@ -728,7 +728,7 @@
    "statement": "Pulling one top element back along a finite list of transition maps yields a compatible thread ending at it.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_chain_limit_nonempty",
+   "source": "papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_chain_limit_nonempty",
    "admissions": [
     "finite chain only; cofiltered case cited (Stacks 086J)"
    ],
@@ -744,7 +744,7 @@
    "statement": "A completed witness descends iff it is in im(η) — rfl from the definition.",
    "kind": "definition",
    "status": "lean_proved",
-   "source": "papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:reflection_descent_criterion",
+   "source": "papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean:reflection_descent_criterion",
    "admissions": [],
    "omega_counterpart": {
     "kind": "lean_decl",
@@ -758,7 +758,7 @@
    "statement": "For B families with max common overlap k*, the stated primal J = 2(B−k*) equals μ − Σα and is positive when k* < B; k* = B gives a common point.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:overlap_dual_residual",
+   "source": "papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean:overlap_dual_residual",
    "admissions": [
     "J, μ, α defined by closed formulas, not as LP optima"
    ],
@@ -774,7 +774,7 @@
    "statement": "Local-stage or completion solvability does not establish original-carrier solvability.",
    "kind": "claim",
    "status": "prose_only",
-   "source": "papers/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md:P1",
+   "source": "papers/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md:P1",
    "admissions": [],
    "omega_counterpart": {
     "kind": "dag_node",

@@ -34,7 +34,7 @@ Authorization Incompleteness Theorem.
 ## PO-000 authorization boundary
 
 **Source:**
-`coda_university/coda_research/002_projection_obstruction/000_projection_obstruction/lean4/po000_authorization_boundary.lean`
+`coda_university/coda_research/002_projection_obstruction/010_projection_obstruction/lean4/po000_authorization_boundary.lean`
 
 The source proves the report/fiber obstruction in Bool-valued form:
 if `p x = p y` and independently supplied `valid x != valid y`, then no
@@ -83,7 +83,7 @@ claim that a richer terminal defeats undecidability.
 ## FOC-028 authority-and-computation scope fence
 
 **Source:**
-`coda_university/coda_research/001_finite_obstruction_calculus/028_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation.md`
+`coda_university/coda_research/001_finite_obstruction_calculus/170_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation.md`
 
 FOC-028 explicitly audits its own `halting_does_not_imply_authority`
 Lean name: the cited result is an inhabitation fact over a Boolean record
@@ -143,7 +143,7 @@ goals, and its sealed figures are not replayed here.
 ## Authority firewall
 
 **Source:**
-`coda_university/coda_research/001_finite_obstruction_calculus/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/`
+`coda_university/coda_research/001_finite_obstruction_calculus/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/`
 
 The paper gives a type-design separation between residual evidence and
 authority terminals. Its own scope ledger leaves verifier soundness as

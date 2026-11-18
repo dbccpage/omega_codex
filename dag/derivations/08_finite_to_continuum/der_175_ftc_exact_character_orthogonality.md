@@ -80,7 +80,7 @@ Keep the 17 theorems of `FiniteToContinuum.CharacterOrthogonality` (`lean4/Finit
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.CharacterOrthogonality`
 - **Source File**: `lean4/FiniteToContinuum/CharacterOrthogonality.lean`
-- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json` (`verified`: true; `theorems_checked`: 17; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc`)
+- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json` (`verified`: true; `theorems_checked`: 17; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: Per the node statement and the Lean header, a core-only port, for Z/N, of the three lemmas of `atlas/finite_to_continuum/lean4/CharacterOrthogonality.lean`, which state them for any finite abelian group with Mathlib and `Classical.propDecidable`. The field there is replaced by `Scalars`, and the legacy single statement with an `if` is split in two. That legacy file is not present at this path in this checkout, so the comparison is taken from the node statement and the Lean header.
 

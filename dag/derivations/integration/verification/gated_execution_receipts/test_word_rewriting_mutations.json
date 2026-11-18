@@ -29,7 +29,7 @@
   "bound_sha256": {
     "docs/computation_word_rewriting_verification.json": "599a73c0cf10140794592ca4b87158dbeb7079b3e8d63f4a96f677bfebe1bc73",
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
-    "lean4/Computation/WordRewriting.lean": "61bbca2a7efbda1d82d9c136c21bef2950da7f6e6bdf894d296703835c9b3cd6",
+    "lean4/Computation/WordRewriting.lean": "e880fbb9757dd672f5bbf0113a01b5cd8664c6918250f2688afd9fd8858f131b",
     "tests/test_word_rewriting_mutations.py": "cac61a243b63acd7d939965f37c6c8bb99cba5a80e07c5755d4c855ef0991740"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

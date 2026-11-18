@@ -2,8 +2,8 @@
   "schema": "omega_codex.lggr_e16_claim_correction/1",
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "source_ledger": {
-    "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-    "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+    "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+    "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
     "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
     "bytes": 14519
   },

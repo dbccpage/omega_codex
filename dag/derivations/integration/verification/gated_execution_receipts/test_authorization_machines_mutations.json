@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/computation_authorization_machines_verification.json": "95bafdf7f9f09cf32ef5cf666fdc5237d74530da16c29e0a68a4399369ad4788",
-    "lean4/Computation/AuthorizationMachines.lean": "6e8312fbc804530b2c0b65f00e9e3196c8c12a226099b77316d466f6e36a5b13",
+    "lean4/Computation/AuthorizationMachines.lean": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be",
     "tests/test_authorization_machines_mutations.py": "9903b7bfc06d0841bfe46254c4c19efb8e1f3775a5a41edf91b10ec1f4cc5a0f"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -6,7 +6,7 @@ import ProfilePreorderAndGenerator
 Source: TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d `lean4/GenesisComputation.lean` (COMP-C8:
 `codeWidth`, `bits`, `bits_injective`, `enc`, `encodeWord`, `decode_encode`, `encodeWord_injective`,
 `encodeMarks`, `encodeMarks_injective`) and the COMP-C8 minimality fence; atlas
-`computation_complexity_pvnp/computation_proofs.md` section 1.9 at omega_codex main 416cd75994001b7f4e0c30de1b728c6dbdd88215.
+`090_computation_complexity_pvnp/computation_proofs.md` section 1.9 at omega_codex main 416cd75994001b7f4e0c30de1b728c6dbdd88215.
 
 Layer: operational specification (encoder, decoder) and structural obstruction (width floor).
 

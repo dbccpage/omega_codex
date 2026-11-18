@@ -3,7 +3,7 @@
 
 Source: LGGR (github.com/dbccpage/local_green_global_red_lggr) at revision
 `0b026fac77076df047bcc77f2dfd6533d9e91f11`, folder
-`papers/019_observer_robust_control_of_obstruction_diagnostics`:
+`papers/140_observer_robust_control_of_obstruction_diagnostics`:
 `lean4/ObserverRobustControlCore.lean` (`weightedNorm`, `BundleAdmissible`,
 `coord_le_weightedNorm`, `observer_bounds_coordinate`), `lean4/JointDetectorAdequacy.lean`
 (`JointlyAdequate`, `bundle_relative_non_tearing`, `bundle_non_tearing_unit_bound`,

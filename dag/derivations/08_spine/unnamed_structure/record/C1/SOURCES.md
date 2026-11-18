@@ -23,7 +23,7 @@ C1 changes no existing source, archive, manifest, DAG node, or spine rung.
   The scripts were read as historical text and were not executed.
 - The archived Genesis files `PrimDiff.lean`, `Apartness.lean`,
   `Breaking.lean`, and `PrimitiveCats.lean`, in
-  `atlas/archive/000_finite_obstruction_calculus/002_genesis/lean4/Derivation/`,
+  `atlas/archive/020_finite_obstruction_calculus/030_genesis/lean4/Derivation/`,
   were read in full.
 - The locally supplied `research/unnamed_structure/PRIMITIVE_VERDICT.md`
   and the C1 task prompt were read. They are review inputs, not theorem evidence.

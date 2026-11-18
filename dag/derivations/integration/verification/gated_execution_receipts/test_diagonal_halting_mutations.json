@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/computation_diagonal_halting_verification.json": "9bef802094aee784ee1d9abf93ebb881a2262b3f3b13b7460a8d19ca35f34c78",
-    "lean4/Computation/DiagonalHalting.lean": "934605299c5ee6849b49cb634dec9aea78e1b6b5305ac7cabaf440be003429ac",
+    "lean4/Computation/DiagonalHalting.lean": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab",
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
     "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
     "tests/test_diagonal_halting_mutations.py": "afd0689459f8d0926560f9cc8be882890941aaf72855e0b349ba46bb1bec0be0"

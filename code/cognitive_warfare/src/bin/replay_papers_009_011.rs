@@ -22,10 +22,10 @@ use inquiry_boundary::papers_009_011::{
 use serde_json::{json, Map, Value};
 use std::{fs, path::Path, process::ExitCode};
 
-const ARCHIVE: &str = "atlas/archive/002_cognitive_warfare";
-const P9: &str = "009_compressed_assertions_and_epistemic_integrity";
-const P10: &str = "010_situated_inquiry_coupling_feedback_and_retained_distinctions";
-const P11: &str = "011_institutions_shared_warrant_and_suppression_of_correction";
+const ARCHIVE: &str = "atlas/archive/100_cognitive_warfare";
+const P9: &str = "100_compressed_assertions_and_epistemic_integrity";
+const P10: &str = "110_situated_inquiry_coupling_feedback_and_retained_distinctions";
+const P11: &str = "120_institutions_shared_warrant_and_suppression_of_correction";
 const CLASSICAL_OK: [&str; 2] = [
     "SituatedInquiry.proxy_positive_while_objective_declines",
     "SituatedInquiry.persistent_proxy_loop_after_steps",

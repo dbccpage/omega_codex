@@ -31,7 +31,7 @@ const MUST_ABSENT: [&str; 6] = [
 /// gained a normal-form contracts section in #273 and on the port branch.
 const KEPT: [&str; 3] = [".gitattributes", ".gitignore", "LICENSE"];
 /// Links the root README.md must carry to the moved contract tree and the Python archive.
-const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/checks/normal_forms)", "](atlas/archive/simplex_normal_forms_python)"];
+const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/checks/normal_forms)", "](atlas/archive/110_simplex_normal_forms_python)"];
 
 struct Expect {
     path: &'static str,
