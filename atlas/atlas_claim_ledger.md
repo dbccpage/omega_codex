@@ -42563,6 +42563,28 @@ DER-13003 compares integer tallies on passages. Owed: the terms under which a pa
 - [Derivation](../dag/derivations/12_reasoning/der_13002_report_descent.md) · raised by [DER-13003](#der-13003)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
+<a id="der-13004"></a>
+
+## DER-13004 · Holonomy does not force a point of view: a readout is recoverable from shared reports exactly when no pair identified by all of them differs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Recorded negative, with its finite theorems, in lean4/Reasoning/ReportClosure.lean (core only, axioms within propext and Quot.sound; imports Reasoning.WalkHolonomy). Claim refused: a nonzero relative tally at a returning report (DER-13002, DER-13003) forces a point of view, an intrinsically private tally, or a report of an inner side ('to know it, be him'). That is not a theorem: the inference fails at the step from 'this report omits a distinction' to 'every report must omit it'. Replacements: for a finite family of jointly used reports, a readout is recoverable from the joint report exactly when no two records identified by every report differ in it (closure_iff, with the factor built by search, findJoint_spec); failure of closure is exactly such a residue pair (residue_iff), a residue relative to the declared family and not one that survives every enlargement of it. With indicator reports only, dropping any one leaves a residue (indicator_sharp). The Rust check shows that all n - 1 of them can be needed; two reports each insufficient can be jointly sufficient (combined_reports). A readout descends through a faithful copy of itself (faithful_report). At a reunion the arrangement returns and the relative count changes by 1 (tallies 2 and 1), and each self-tally is a function of itself (copy_protocol). The Rust replay also checks that each tally is recoverable from the arrangement together with the copy sent to the other. Tallies known only through differences along links are fixed up to one constant on everything a root reaches (relative_offset); a full state carrying its counter has every closed walk tally zero, so a returning coarse report is not a returning full state (counter_lift). Passages tagged by participant (the sigma type, a neutral catalogue) give an indexed decoder where the report alone fails (tagged_catalogue). The flag 'this report is ambiguous for this readout' is itself a function of the report (ambiguity_flag_descends). Terms that do not mention a fresh predicate are met by its empty and its full expansion (fresh_predicate_free). The Rust kernel code/rust/src/spine/information/report_closure.rs returns the joint decoder or the residue pair, refuses tables that do not share one record domain, and refines a start report q by adding reports that split a residue; its test checks on every start report, pair of available reports and readout on up to 3 records (160,434 cases) that refinement succeeds exactly when closure holds and adds at most n - |q(X)| reports, and that on indicators all n - 1 are needed for n up to 7. Verdict of the source (an external write-up, 'finite mind', 2026-11-18): passage bookkeeping removes the need for an extra container where the unmatched count happened; it leaves phenomenal experience untouched and does not derive the dynamics producing the count. Any phenomenal reading of a tally or predicate is owed as OWE-11004.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_reasoning/der_13004_report_closure.md) · [Lean](../lean4/Reasoning/ReportClosure.lean) · [Lean receipt](../dag/derivations/12_reasoning/lean_receipts/reasoning_report_closure_verification.json) · [Rust module](../code/rust/src/spine/information/report_closure.rs) · [Rust check](../code/rust/checks/checks_g03/tests/test_report_closure.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-11004"></a>
+
+## OWE-11004 · Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Authority and receipts
+
+DER-13004 shows that a nonzero relative tally forces no private side: the tally is recoverable once suitable reports are shared, and a residue is relative to a declared family of reports. Owed: any reading of a tally, an ambiguity flag or a fresh predicate as experience, stated as terms both parties can check, with a test that distinguishes it from a residue that a further report removes. 'To know it, be him' is not a theorem and is not assumed.
+
+- [Derivation](../dag/derivations/12_reasoning/der_13004_report_closure.md) · raised by [DER-13004](#der-13004)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
 <a id="der-11500"></a>
 
 ## DER-11500 · The quadratic step cost keeps mass at every odd prime, and plane waves are its eigenvectors

@@ -926,7 +926,7 @@ roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
 [[lean_lib]]
 name = "Reasoning"
 srcDir = "lean4"
-roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity", "Reasoning.ReportDescent", "Reasoning.WalkHolonomy"]
+roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity", "Reasoning.ReportDescent", "Reasoning.WalkHolonomy", "Reasoning.ReportClosure"]
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
 [[lean_lib]]

@@ -6411,6 +6411,13 @@
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_walk_holonomy_verification.json"
     },
     {
+      "module": "Reasoning.ReportClosure",
+      "namespace": "OmegaCodex.Reasoning.ReportClosure.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["Reasoning.WalkHolonomy"],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_closure_verification.json"
+    },
+    {
       "module": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations",
       "standalone": true,
       "namespace": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations.",

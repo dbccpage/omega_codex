@@ -159,10 +159,10 @@ fn stage_1_numbers_retirements_and_row_invariants() -> Result<(), String> {
     assert_eq!(s.catalog_terms, 112);
     assert_eq!(s.catalog_open_terms, 108);
     assert_eq!(s.catalog_retired_terms, 4);
-    assert_eq!(s.s0_lean_core_host_holders, 920);
+    assert_eq!(s.s0_lean_core_host_holders, 922);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2611);
-    assert_eq!(s.ready_obligations, 2255);
+    assert_eq!(s.open_obligations, 2612);
+    assert_eq!(s.ready_obligations, 2256);
 
     assert_eq!(ledger.rows.len(), 112);
     let mut main_line_row_count: usize = 0;

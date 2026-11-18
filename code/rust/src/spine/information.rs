@@ -92,3 +92,4 @@ pub mod power_chart_selector;
 pub mod mixing_classification;
 pub mod left_tail_stage1;
 pub mod report_descent;
+pub mod report_closure;
