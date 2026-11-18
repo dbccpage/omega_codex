@@ -3,11 +3,12 @@
 //! The module table (namespace prefix, allowed axioms, expected direct imports, receipt
 //! path) is data: `docs/lean_receipt_modules.json`.
 //!
-//! [`check`] builds Lake targets first, then elaborates a copy of the source followed by
-//! one `#print axioms` per theorem, and returns the receipt. [`verify_receipt`] compares a
-//! receipt with a reviewed one. A matching receipt says the source bytes, import closure,
-//! theorem names and per-theorem axiom sets are the reviewed ones; it does not say that a
-//! changed statement keeps its former strength.
+//! [`check`] checks the current compiled Lean module by importing it into an independent,
+//! nonce-tagged census file. It enumerates theorem constants from Lean's environment,
+//! compares declared source names with the environment, and checks theorem and auxiliary
+//! axiom dependencies. [`verify_receipt`] compares the result with a reviewed receipt.
+//! A matching receipt binds source bytes, import closure, theorem names and dependency
+//! sets; it does not establish that a changed statement preserves its former strength.
 
 use crate::pyjson::J;
 use crate::tempdir::TempDir;
@@ -27,7 +28,7 @@ const SCOPE: &str = "Lean core module and theorem dependency census; no legacy p
 #[derive(Clone, Debug, PartialEq)]
 pub struct ModuleConfig {
     pub module: String,
-    /// Prefix of a theorem's full name when the source opens no `namespace`.
+    /// Historical module-table field, retained for compatibility; Lean resolves theorem names.
     pub namespace: String,
     pub allowed_axioms: BTreeSet<String>,
     /// Expected direct imports, in source order.
