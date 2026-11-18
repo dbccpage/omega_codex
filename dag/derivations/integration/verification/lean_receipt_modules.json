@@ -6183,6 +6183,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json"
+    },
+    {
+      "module": "Reasoning.ObservationIdentity",
+      "namespace": "OmegaCodex.Reasoning.ObservationIdentity.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json"
     }
   ]
 }

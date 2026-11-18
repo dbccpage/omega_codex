@@ -3303,6 +3303,8 @@
     "OWE-9300": "B-GEO",
     "OWE-9301": "B-GEO",
     "DER-13000": "B-GOV",
-    "OWE-11000": "B-GOV"
+    "OWE-11000": "B-GOV",
+    "DER-13001": "B-GOV",
+    "OWE-11001": "B-GOV"
   }
 }

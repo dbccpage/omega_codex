@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Count the same observation once (Milestone 10.2)
+
+[DER-13001](atlas_claim_ledger.md#der-13001), with [OWE-11001](atlas_claim_ledger.md#owe-11001). [Derivation](../dag/derivations/12_reasoning/der_13001_observation_identity.md).
+
+Registered `lean4/Reasoning/ObservationIdentity.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/information/observation_identity.rs`. A report is bound to a subject, a predicate, an evidence span and a lineage; the witness count is the number of distinct origins. Names, digests and sessions do not count, a duplicate adds nothing, and relaying a bound report keeps the count. A decided counterexample shows a report without lineage, once relayed, would make the relay its origin. The Rust test checks 112,945 report lists against an independent oracle. The independence counted is evidential; statistical independence stays owed as OWE-11001.
+
 ## A claim is a node with terms and a receipt (Milestone 10.1)
 
 [DER-13000](atlas_claim_ledger.md#der-13000), with [OWE-11000](atlas_claim_ledger.md#owe-11000). [Derivation](../dag/derivations/12_reasoning/der_13000_claim_terms.md).

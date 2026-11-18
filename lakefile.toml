@@ -891,4 +891,4 @@ roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
 [[lean_lib]]
 name = "Reasoning"
 srcDir = "lean4"
-roots = ["Reasoning.ClaimTerms"]
+roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity"]
