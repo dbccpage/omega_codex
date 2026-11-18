@@ -254,7 +254,7 @@ fn test_m12_root_files_add_no_node() {
     // m12 note, no node is pinned to a root or script path, and the ledger does
     // not cite the note.
     let dag = parsed("dag/derivation_dag.json");
-    assert_eq!(ids_of(&dag).len(), 3423, "node count");
+    assert_eq!(ids_of(&dag).len(), 3427, "node count");
     for n in dag.g("nodes").items() {
         let id = n.g("id").as_str().unwrap_or("");
         assert!(!strings(n.g("artifacts").g("rust_checks")).iter().any(|c| c == CHECK), "{id} cites the m12 check");

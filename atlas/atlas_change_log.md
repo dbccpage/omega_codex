@@ -1,12 +1,12 @@
 # Atlas change log
 
-## Area spectrum, 6j fixtures and the gravity register (Milestone 7.6, 7.7)
+## Maps test, first run (Milestone 2)
 
-[DER-12701](atlas_claim_ledger.md#der-12701) keeps the area spectrum as an integer fixture: one Casimir on every ladder weight, levels never squares. [DER-12702](atlas_claim_ledger.md#der-12702) checks exact 6j symbols. The gravity register lists what is missing: units [OWE-10704](atlas_claim_ledger.md#owe-10704), matter [OWE-10705](atlas_claim_ledger.md#owe-10705), any limit [OWE-10706](atlas_claim_ledger.md#owe-10706). Nothing was deleted.
+[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
 
-## A Regge action on box cells (Milestone 7.3)
+Added the Lean module OmegaCodex.ReadoutDescent (16 theorems, propext only), the Rust checker code/rust/src/presentation/maps_test.rs and its runner, and two run receipts. Run 001 checked 5,146 claims on Z/n, n <= 24, with no disagreement; off the terms all 216 descents with d not dividing m had m = n, which led to the general theorem mod_descends_iff_general, checked in run 002 (5,673 claims, no disagreement). Nothing was deleted.
 
-[DER-12700](atlas_claim_ledger.md#der-12700) varies a Regge action on a declared complex of box cells with integer zone lengths: the step is exact, the Euler–Lagrange equation is one equation per free zone, a flat complex fixes no length, and the four-cube boundary has no stationary geometry. The box-angle term is [OWE-10700](atlas_claim_ledger.md#owe-10700); the simplicial step with length-dependent angles and a boundary term are [OWE-10701](atlas_claim_ledger.md#owe-10701). Nothing was deleted.
+[DER-12201](atlas_claim_ledger.md#der-12201) adds run 003 on phase histograms (Lean module OmegaCodex.HistogramDescent, 10 theorems): Flat descends to Z[x]/(Phi_p) and not to F_11, and the F_l report factors through the characteristic-zero one iff Phi_p(z) = 0 mod l, the converse found by the run. [OWE-10200](atlas_claim_ledger.md#owe-10200) is narrowed to the families still owed.
 
 ## Cognitive warfare M16 to M35
 
