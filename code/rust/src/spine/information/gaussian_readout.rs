@@ -1,0 +1,259 @@
+//! DER-12306. Gaussian-integer pair readouts under mixing, swap, parallelogram, and axis separability.
+//!
+//! Lean module mirrored: `WitnessedDifference.GaussianReadout`
+//! (`lean4/WitnessedDifference/GaussianReadout.lean`): `m`, `unmix`, `isRoot`, `decomp`, `vTwo`,
+//! `depth_sum`, `root_class_sizes`, `orbit_class`, `par_readout`, `rational_squares`,
+//! `mix_swap_par`, `mix_add`, `testComponent_depth_le_l1Bound`, `testComponentBool_iff`,
+//! `weak_axis_re_im_counterexample`, `weak_real_axes_counterexample`.
+//!
+//! Exact integer and `Ratio<i128>` rational arithmetic only (zero floating point).
+//! Finite checks on bounded boxes mirror the Lean definitions on finite state sets.
+
+use num_rational::Ratio;
+use num_traits::Zero;
+
+pub type Q = Ratio<i128>;
+pub type Gi = (i64, i64);
+pub type State = (Gi, Gi);
+
+pub const ZERO_GI: Gi = (0, 0);
+pub const ZERO_STATE: State = (ZERO_GI, ZERO_GI);
+pub const TEST_PAIR: State = ((1, 0), (0, 1));
+
+pub fn gi_add(a: Gi, b: Gi) -> Gi {
+    (a.0 + b.0, a.1 + b.1)
+}
+
+pub fn gi_sub(a: Gi, b: Gi) -> Gi {
+    (a.0 - b.0, a.1 - b.1)
+}
+
+pub fn gi_neg(a: Gi) -> Gi {
+    (-a.0, -a.1)
+}
+
+pub fn state_add(s: State, t: State) -> State {
+    (gi_add(s.0, t.0), gi_add(s.1, t.1))
+}
+
+pub fn state_sub(s: State, t: State) -> State {
+    (gi_sub(s.0, t.0), gi_sub(s.1, t.1))
+}
+
+/// Mixing map `M(a, b) = (a + b, a - b)` on `Z[i]^2`.
+pub fn mix(s: State) -> State {
+    (gi_add(s.0, s.1), gi_sub(s.0, s.1))
+}
+
+/// Coordinate swap `(a, b) -> (b, a)` on `Z[i]^2`.
+pub fn swap(s: State) -> State {
+    (s.1, s.0)
+}
+
+/// Iterated mixing `M^n(s)`.
+pub fn iter_mix(mut n: usize, mut s: State) -> State {
+    while n > 0 {
+        s = mix(s);
+        n -= 1;
+    }
+    s
+}
+
+/// Congruence modulo `2 Z[i]`: `a.re === b.re (mod 2)` and `a.im === b.im (mod 2)`.
+pub fn eq_mod2(a: Gi, b: Gi) -> bool {
+    (a.0 - b.0).rem_euclid(2) == 0 && (a.1 - b.1).rem_euclid(2) == 0
+}
+
+/// Partial inverse `unmix(u, v) = ((u + v) / 2, (u - v) / 2)` when `u === v (mod 2)`.
+pub fn unmix(s: State) -> Option<State> {
+    if !eq_mod2(s.0, s.1) {
+        return None;
+    }
+    Some((
+        ((s.0 .0 + s.1 .0) / 2, (s.0 .1 + s.1 .1) / 2),
+        ((s.0 .0 - s.1 .0) / 2, (s.0 .1 - s.1 .1) / 2),
+    ))
+}
+
+/// Root predicate `s != (0, 0)` and `a !== b (mod 2 Z[i])`.
+pub fn is_root(s: State) -> bool {
+    s != ZERO_STATE && !eq_mod2(s.0, s.1)
+}
+
+/// Ray decomposition `s = M^n(p)` with `is_root(p)` for `s != (0, 0)`.
+pub fn ray_decomp(mut s: State) -> Option<(usize, State)> {
+    if s == ZERO_STATE {
+        return None;
+    }
+    let mut n = 0usize;
+    while let Some(prev) = unmix(s) {
+        s = prev;
+        n += 1;
+    }
+    Some((n, s))
+}
+
+/// Exact 2-adic valuation `v_2(s)` on `Z[i]^2 \ {(0, 0)}`: largest `d` with `2^d | s`.
+pub fn v_two(mut s: State) -> Option<usize> {
+    if s == ZERO_STATE {
+        return None;
+    }
+    let mut d = 0usize;
+    while eq_mod2(s.0, ZERO_GI) && eq_mod2(s.1, ZERO_GI) {
+        s = ((s.0 .0 / 2, s.0 .1 / 2), (s.1 .0 / 2, s.1 .1 / 2));
+        d += 1;
+    }
+    Some(d)
+}
+
+/// Distinct `D_4` signed-permutation images `{ (eps1 a, eps2 b), (eps1 b, eps2 a) }`.
+pub fn signed_perm_orbit(s: State) -> Vec<State> {
+    let signs = [1i64, -1i64];
+    let mut out = Vec::new();
+    for &e1 in &signs {
+        for &e2 in &signs {
+            let p1 = ((e1 * s.0 .0, e1 * s.0 .1), (e2 * s.1 .0, e2 * s.1 .1));
+            if !out.contains(&p1) {
+                out.push(p1);
+            }
+            let p2 = ((e1 * s.1 .0, e1 * s.1 .1), (e2 * s.0 .0, e2 * s.0 .1));
+            if !out.contains(&p2) {
+                out.push(p2);
+            }
+        }
+    }
+    out
+}
+
+/// `L1` coordinate bound `|a_1| + |a_2| + |b_1| + |b_2|`.
+pub fn l1_bound(s: State) -> usize {
+    (s.0 .0.unsigned_abs()
+        + s.0 .1.unsigned_abs()
+        + s.1 .0.unsigned_abs()
+        + s.1 .1.unsigned_abs()) as usize
+}
+
+/// Computable bounded search for membership in `testComponent` (`n <= l1_bound(s)`),
+/// mirroring Lean `testComponentBool`.
+pub fn test_component_bool(s: State) -> bool {
+    let roots = signed_perm_orbit(TEST_PAIR);
+    let bound = l1_bound(s);
+    for n in 0..=bound {
+        for &p in &roots {
+            if iter_mix(n, p) == s {
+                return true;
+            }
+        }
+    }
+    false
+}
+
+/// Squared Gaussian norm `|a|^2 + |b|^2` as `Q`.
+pub fn norm4_q(s: State) -> Q {
+    let v = (s.0 .0 as i128).pow(2)
+        + (s.0 .1 as i128).pow(2)
+        + (s.1 .0 as i128).pow(2)
+        + (s.1 .1 as i128).pow(2);
+    Ratio::from_integer(v)
+}
+
+/// Counterexample `exReIm` (`cutNorm`): `|a|^2 + |b|^2` outside `testComponent`, `0` on `testComponent`.
+pub fn ex_re_im(s: State) -> Q {
+    if test_component_bool(s) {
+        Q::zero()
+    } else {
+        norm4_q(s)
+    }
+}
+
+/// Counterexample `exReal`: `|a|^2 + |b|^2` when `Im(a) = Im(b) = 0`, `0` otherwise.
+pub fn ex_real_axes(s: State) -> Q {
+    if s.0 .1 == 0 && s.1 .1 == 0 {
+        norm4_q(s)
+    } else {
+        Q::zero()
+    }
+}
+
+/// Separable binary quadratic readout `axisSum(d, e, f)(a, b) = q(a) + q(b)`.
+pub fn axis_sum(d: Q, e: Q, f: Q, s: State) -> Q {
+    let bin_q = |z: Gi| -> Q {
+        let x = Ratio::from_integer(z.0 as i128);
+        let y = Ratio::from_integer(z.1 as i128);
+        d * x * x + Ratio::from_integer(2) * e * x * y + f * y * y
+    };
+    bin_q(s.0) + bin_q(s.1)
+}
+
+/// Polarized symmetric `4 x 4` rational matrix `B(e_i, e_j) = (R(e_i + e_j) - R(e_i - e_j)) / 4`.
+pub fn polarize_mat4<F: Fn(State) -> Q>(r: &F) -> [[Q; 4]; 4] {
+    let basis: [State; 4] = [
+        ((1, 0), (0, 0)),
+        ((0, 1), (0, 0)),
+        ((0, 0), (1, 0)),
+        ((0, 0), (0, 1)),
+    ];
+    let four = Ratio::from_integer(4);
+    let mut a = [[Q::zero(); 4]; 4];
+    for i in 0..4 {
+        for j in 0..4 {
+            a[i][j] = (r(state_add(basis[i], basis[j])) - r(state_sub(basis[i], basis[j]))) / four;
+        }
+    }
+    a
+}
+
+/// Evaluate `v^T A v` on a 4-slot state `s`.
+pub fn eval_mat4(a: &[[Q; 4]; 4], s: State) -> Q {
+    let v = [
+        Ratio::from_integer(s.0 .0 as i128),
+        Ratio::from_integer(s.0 .1 as i128),
+        Ratio::from_integer(s.1 .0 as i128),
+        Ratio::from_integer(s.1 .1 as i128),
+    ];
+    let mut sum = Q::zero();
+    for i in 0..4 {
+        for j in 0..4 {
+            sum += v[i] * a[i][j] * v[j];
+        }
+    }
+    sum
+}
+
+/// Constructive 4-step rational Lagrange square peeling `A = sum_{k=0}^3 d_k (b_k . v)^2`
+/// mirroring `peelMat` and `rational_squares`.
+pub fn lagrange_peel4(mut a: [[Q; 4]; 4]) -> ([Q; 4], [[Q; 4]; 4]) {
+    let mut d = [Q::zero(); 4];
+    let mut b = [[Q::zero(); 4]; 4];
+    for k in 0..4 {
+        let diag = a[k][k];
+        d[k] = diag;
+        if !diag.is_zero() {
+            for j in 0..4 {
+                b[k][j] = a[k][j] / diag;
+            }
+            let row = b[k];
+            for i in 0..4 {
+                for j in 0..4 {
+                    a[i][j] -= diag * row[i] * row[j];
+                }
+            }
+        }
+    }
+    (d, b)
+}
+
+/// Enumerate all states in `Z[i]^2` with coordinates in `-bound..=bound`.
+pub fn state_box(bound: i64) -> Vec<State> {
+    let mut out = Vec::new();
+    for a1 in -bound..=bound {
+        for a2 in -bound..=bound {
+            for b1 in -bound..=bound {
+                for b2 in -bound..=bound {
+                    out.push(((a1, a2), (b1, b2)));
+                }
+            }
+        }
+    }
+    out
+}

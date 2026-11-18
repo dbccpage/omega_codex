@@ -6525,6 +6525,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.GaussianReadout",
+      "source": "lean4/WitnessedDifference/GaussianReadout.lean",
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_gaussian_readout_verification.json",
+      "theorems_checked": 179,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.InnerBookkeeping",
+      "source": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_bookkeeping_verification.json",
+      "theorems_checked": 41,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.OperationalInnerSplitting",
+      "source": "lean4/WitnessedDifference/OperationalInnerSplitting.lean",
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_operational_inner_splitting_verification.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -124546,6 +124576,385 @@
           "dag/derivations/12_reasoning/der_13004_report_closure.md"
         ]
       }
+    },
+    {
+      "id": "DER-12306",
+      "code": "GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY",
+      "title": "Nonnegative rational readouts on Gaussian-integer pairs under mixing, swap, parallelogram, and axis separability",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/GaussianReadout.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.ConstructiveRationalHost; Milestone 3, sub-derivation 3.6 follow-up to DER-12300; formal distinction on Gaussian-integer pairs over constructive rationals, no reading of any physical system). Let G = Z[i] as an additive group, L = G^2, and M(a, b) = (a + b, a - b). Part 1 (Orbit structure): s = (u, v) lies in M(L) exactly when u == v mod 2 Z[i] (image_m), M^(2k) s = 2^k s and M^(2k+1) s = 2^k M s (even_odd_levels), every nonzero s factors uniquely as M^n p with isRoot p (ray_decomposition), carries a unique 2-adic valuation k = v_2(s) (unique_vTwo), satisfies the closed-form depth identity n(s) = v_2(s) + v_2(M s) (depth_and_root, depth_sum), and has D_4 signed-permutation root-class size 4 on axes and 8 off axes (root_class_sizes). Part 2 (Mix and Swap): readouts R : L -> Q>=0 with R(0, 0) = 0 satisfying Mix at scale c > 0 are freely parameterized on roots P = L \\ M(L) by nonnegative functions f : P -> Q>=0 via R(M^n p) = c^n f(p) (mix_alone_class, free_mix_data); adding Swap restricts f to D_4-invariant root data (orbit_class, free_data), leaving every positive rational c realizable by nonzero readouts (possible_scales). Part 3 (Parallelogram and Lagrange squares): Par alone characterizes homogeneous symmetric rational quadratic forms on Z^4 via lattice polarization (par_alone), nonnegativity on Z^4 matches positive semidefiniteness on Q^4 (par_readout), 4-step rational pivot peeling decomposes every 4 x 4 rational PSD matrix into at most four nonnegative weighted squares of rational linear forms (rational_squares), and Mix + Swap + Par selects R = 0 or c = 2 with R(a, b) = q(a) + q(b) for one binary rational PSD quadratic form q (mix_swap_par, mix_swap_par_separable). Part 4 (Axis additivity and bounded cutNorm): with R(0, 0) = 0, AddAxes matches full separability (add_iff_separable) and Mix + AddAxes selects the same separable binary PSD family at c = 2 (mix_add, mix_add_separable). Membership in testComponent has mixing depth bounded by |a_1| + |a_2| + |b_1| + |b_2| (testComponent_depth_le_l1Bound, task: decide membership in testComponent; comparison class: nonnegative mixing depths from the 8 signed-permutation roots of ((1, 0), (0, 1)); cost measure: depth horizon n), giving computable bounded search testComponentBool (testComponentBool_iff) and certifying the two non-separable counterexamples exReIm and exReal under WeakReIm and WeakReal (weak_axis_re_im_counterexample, weak_real_axes_counterexample). Eight statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GaussianReadout.lean",
+        "lean_module": "WitnessedDifference.GaussianReadout",
+        "receipt_json": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_gaussian_readout_verification.json",
+        "lean_theorems": [
+          "unmix_m",
+          "m_injective",
+          "iterM_injective",
+          "m_unmix",
+          "image_m",
+          "m_sq",
+          "m_la",
+          "m_dblPow",
+          "even_odd_levels",
+          "int_natAbs_sq",
+          "norm4_pos_of_ne_zl",
+          "int_parseval_pair",
+          "norm4_m",
+          "norm4_la_self",
+          "decompAux_spec",
+          "decomp_isRoot",
+          "decomp_iterM",
+          "iterM_unique",
+          "ray_decomposition",
+          "la_div2L",
+          "dblPow_la_comm",
+          "dblPow_succ_right",
+          "depth_and_root",
+          "vTwoAux_spec",
+          "la_injective",
+          "dblPow_injective",
+          "dblPow_succ_in_twoL",
+          "vTwoIs_unique",
+          "unique_vTwo",
+          "depth_sum",
+          "negG_involutive",
+          "negG_ne_self",
+          "pm_iff_eq_or_negG",
+          "pm_zg_iff",
+          "not_eqMod2_ne_pm",
+          "enumAxis_inj",
+          "enumAxis_iff",
+          "enumOffAxis_inj",
+          "enumOffAxis_iff",
+          "signedPerm_swap_left",
+          "root_class_sizes",
+          "powQ_nonneg",
+          "iterM_zl",
+          "iterM_root_ne_zl",
+          "buildReadout_levels",
+          "levels_unique",
+          "levels_gives_ok_mix",
+          "mix_gives_levels",
+          "vanishes_ok_mix_swap",
+          "mix_alone_class",
+          "free_mix_data",
+          "sw_m",
+          "sw_la",
+          "sw_dblPow",
+          "sw_iterM_even",
+          "sw_iterM_odd",
+          "isRoot_sw",
+          "isRoot_negB",
+          "signedPerm_sw",
+          "signedPerm_negB",
+          "levels_swap_of_dataOK",
+          "rat_mul_left_cancel",
+          "mix_swap_negB",
+          "mix_swap_signedPerm",
+          "orbit_class",
+          "free_data",
+          "possible_scales",
+          "nRat_eq_ofInt",
+          "zRat_eq_ofInt",
+          "ofInt_sub",
+          "ofInt_mul",
+          "zRat_zero",
+          "zRat_one",
+          "zRat_add",
+          "zRat_sub",
+          "zRat_neg",
+          "zRat_mul",
+          "coords_la",
+          "coords_ls",
+          "sum4_add",
+          "sum4_sub",
+          "sum4_mul_const",
+          "sum4_const_mul",
+          "term_par",
+          "form4_par",
+          "two_pos_rat",
+          "four_pos_rat",
+          "two_ne_zero_rat",
+          "four_ne_zero_rat",
+          "par_zero",
+          "par_even",
+          "ls_zl_ls",
+          "par_ls_comm",
+          "par_double",
+          "polarB_diag",
+          "la_comm",
+          "polarB_symm",
+          "polarB_zl_left",
+          "polarB_neg_left",
+          "polarB_mid",
+          "polarB_add_left",
+          "polarB_nScale_left",
+          "polarB_zScale_left",
+          "polarB_add_right",
+          "polarB_zScale_right",
+          "nScale_basis0",
+          "zScale_basis0",
+          "nScale_basis1",
+          "zScale_basis1",
+          "nScale_basis2",
+          "zScale_basis2",
+          "nScale_basis3",
+          "zScale_basis3",
+          "state_basis_decomp",
+          "par_alone",
+          "eval4_scale",
+          "fin4_cases",
+          "mul_four_rat",
+          "polarB_form4",
+          "mk_mul_ofInt_den",
+          "zRat_pos_of_pos",
+          "par_readout",
+          "eval4_unitVec",
+          "eval4_vec2",
+          "matOK_zero_diag_kills_row",
+          "eval4_peel",
+          "peelMat_sym",
+          "peelMat_zero_at",
+          "peelMat_preserves_zero",
+          "eval4_update_zero_row",
+          "lin4_cancel_at",
+          "peelMat_matOK",
+          "rational_squares",
+          "sq_nonneg_rat",
+          "binQ_nonneg",
+          "rat_parseval_pair",
+          "rat_parseval_cross",
+          "add3_rearrange",
+          "binQ_diag_par",
+          "binQ_cross_par",
+          "binQ_par",
+          "binQ_zg",
+          "axisSum_laws",
+          "psd2_of_matOK",
+          "mix_swap_par",
+          "listed_separable",
+          "mix_swap_par_separable",
+          "la_axes",
+          "add_iff_separable",
+          "nonneg_sum_eq_zero",
+          "mix_add",
+          "mix_add_separable",
+          "natAbs_double",
+          "l1Bound_la_self",
+          "l1Bound_dblPow",
+          "pow2_pos",
+          "two_mul_le_two_pow2",
+          "odd_le_four_pow2",
+          "fin8_cases",
+          "l1Bound_testOrbit",
+          "testComponent_depth_le_l1Bound",
+          "hasOrbitHitAt_iff",
+          "anyUpTo_iff",
+          "testComponentBool_iff",
+          "psd2_one_zero_one",
+          "dblPow_eq_zg_iff",
+          "dblPow_snd_eq_zg_iff",
+          "testOrbit_entries_nonzero",
+          "testComponent_not_on_axes",
+          "signedPerm_symm",
+          "signedPerm_trans",
+          "isRoot_testOrbit",
+          "testComponent_m_iff",
+          "testComponent_sw",
+          "testComponent_sw_iff",
+          "weak_axis_re_im_counterexample",
+          "realState_m_iff",
+          "realState_sw_iff",
+          "weak_real_axes_counterexample"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_gaussian_readout.rs",
+          "code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12306_gaussian_readout.md"
+        ],
+        "rust_correspondence": "The Rust module checks unique M-ray decomposition, 2-adic valuation v_2(s), n(s) = v_2(s) + v_2(M s), and D_4 root-class cardinalities across [-2, 2]^4, 4-variable polarization and exact rational Lagrange 4-square peeling, separable binary PSD axis sums under Mix + Swap + Par, and bounded decidable cutNorm counterexamples exReIm and exReal.",
+        "rust_modules": [
+          "code/rust/src/spine/information/gaussian_readout.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12307",
+      "code": "INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE",
+      "title": "Inner bookkeeping, quarter-turn symmetry, and isotropic norm selection on Z[i] and Z[i]^2",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/InnerBookkeeping.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.GaussianReadout and WitnessedDifference.GaussianIntQuantumReadout; Milestone 3, sub-derivation 3.6 follow-up to DER-12306; formal distinction on Z[i] and Z[i]^2 readouts over constructive rationals, no reading of any physical system). Part 1 (M vs M' and rational boundary): on q_{A, B, C}(m, n) = A m^2 + 2 B m n + C n^2, M(m, n) = (m + n, m - n) covariance holds iff C = A - 2 B (single_M_classification), leaving nonsquare positive-definite q_*(m, n) = 3 m^2 + 2 m n + n^2 with M'-defect -8 at (1, 1) (qStar_nonsquare_certificate); t^2 = 2 b^2 has only the zero rational solution (rat_sq_ne_two_sq), so every nonzero rational member of Q = t I + b M with t >= 0 and 2 b^2 <= t^2 is strictly positive definite (rational_boundary_pos_def); M'(m, n) = (m - n, m + n) covariance, joint (M, M') covariance, and quarter-turn J(m, n) = (-n, m) invariance all match Isotropic A B C (A = C and B = 0) (single_Mprime_classification, quarter_turn_on_qForm, mprime_iff_both_iff_quarter_turn). Part 2 (Operator walk): M' = K M = M D, M^2 = 2 I, M'^2 = 2 J, M M' = 2 D, M' M = 2 K (operator_identities), and applying M' twice followed by two parity-checked halvings I_in executes J z on integer pairs (integral_quarter_turn_walk). Part 3 (Intrinsic split and finite certificate): without prior quadraticity, IntrinsicSplit q plus q(M z) = c q(z) (c > 0, q >= 0) holds iff q = 0 or c = 2 with q(m, n) = w(m^2 + n^2) (intrinsic_split_eigen_classification); within qForm A B C, q(1, 1) = 2 q(1, 0) and q(1, 1) = q(1, 0) + q(0, 1) select A = C and B = 0 (finite_bookkeeping_certificate); fixed-readout label equality q(M z) = q(M' z) gives A = C (output_label_classification); four-slot middle exchange selects A = C and B = 0 (middle_exchange_iff_common_scalar, four_slot_exchange_classification); for separating isotropic triples from anisotropic strictly positive-definite triples within single homogeneous linear constraints l_A A + l_B B + l_C C = 0 satisfied by (1, 0, 1) (cost measure: number of linear constraints), one constraint does not suffice (one_linear_probe_is_insufficient). Part 4 (Depth-k trees, mod-3 witness, and G^2 selectors): q_* lifts across PairTree k at every depth k (depth_k_nonsquare_survives), qMod3 satisfies M, M', J, and the 3-value certificate while failing Par (mod3_nonquadratic_counterexample), QuarterTurnG2 under OK + Mix + Swap + Par and InnerSplitAxisG2 + InnerMixAxisG2 under OK + Mix + AddAxes each select R = 0 or c = 2 with alpha(|a|^2 + |b|^2) (quarter_turn_selects_isotropic_on_G2, inner_split_and_inner_mix_selects_isotropic_on_G2), while outer Mix + InnerSplitAxisG2 alone allows axisSum 1 0 2 (outer_mix_and_inner_split_allows_anisotropy). Eight statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+        "lean_module": "WitnessedDifference.InnerBookkeeping",
+        "receipt_json": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_bookkeeping_verification.json",
+        "lean_theorems": [
+          "qForm_eq_binQ",
+          "qForm_one_zero",
+          "qForm_zero_one",
+          "qForm_one_one",
+          "qForm_one_neg_one",
+          "qForm_neg_one_one",
+          "qForm_M_poly",
+          "single_M_classification",
+          "qForm_Mprime_iso_poly",
+          "single_Mprime_classification",
+          "quarter_turn_on_qForm",
+          "mprime_iff_both_iff_quarter_turn",
+          "rat_sq_ne_two_sq",
+          "rational_boundary_pos_def",
+          "qStar_nonsquare_certificate",
+          "operator_identities",
+          "integral_quarter_turn_walk",
+          "split_at_zero",
+          "one_dim_par_quadratic",
+          "intrinsic_split_eigen_classification",
+          "finite_bookkeeping_certificate",
+          "qForm_label_poly",
+          "output_label_classification",
+          "middle_exchange_iff_common_scalar",
+          "four_slot_exchange_classification",
+          "absQ_nonneg",
+          "absQ_sq",
+          "le_absQ",
+          "pos_of_pos_mul_pos",
+          "probe_add_id",
+          "probe_sub_id",
+          "probe_diff_id",
+          "one_linear_probe_is_insufficient",
+          "depth_k_nonsquare_survives",
+          "bothMod3Zero_M",
+          "bothMod3Zero_Mprime",
+          "bothMod3Zero_J",
+          "mod3_nonquadratic_counterexample",
+          "quarter_turn_selects_isotropic_on_G2",
+          "inner_split_and_inner_mix_selects_isotropic_on_G2",
+          "outer_mix_and_inner_split_allows_anisotropy"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_inner_bookkeeping.rs",
+          "code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12307_inner_bookkeeping.md"
+        ],
+        "rust_correspondence": "The Rust module checks all 255 half-integer PSD triples on [0, 3] x [-3, 3] x [0, 3] against single-M, single-M', quarter-turn, 3-value certificate, label equality, and 4-slot exchange predicates, verifies the integral quarter-turn walk and forward monoid determinant growth 2^L for L in 1..=4, constructs explicit rational strictly PD anisotropic counterexamples to single linear probes, and checks qMod3 and axisSum 1 0 2.",
+        "rust_modules": [
+          "code/rust/src/spine/information/inner_bookkeeping.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12308",
+      "code": "OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE",
+      "title": "Five non-complex operational record equivalences for inner splitting, upstream non-derivation from OWE-10300/OWE-14/OWE-15, and phase-coupled orientation separation",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "statement": "In lean4/WitnessedDifference/OperationalInnerSplitting.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.InnerBookkeeping; Milestone 3, sub-derivation 3.6 follow-up testing OWE-10300, DER-11040, OWE-14, OWE-15, DER-262, and IMG-03; formal distinction on two-slot integer records over constructive rationals, no reading of any physical system). Part 1 (DER-11040 disjoint additivity vs mixing): for any map q : Z^2 -> Rat without prior quadraticity, slot-disjoint additivity InnerDisjointAdditive q holds iff q(0, 0) = 0 and IntrinsicSplit q (inner_disjoint_additive_iff_split), whereas full DER-11040 (InnerDisjointAdditive together with degree-1 InnerAxisHomogeneous) combined with outer OWE-10300 mixing weight keeping at any positive rational scale c > 0 forces q = 0 (der11040_full_incompatible_with_outer_mixing). Part 2 (Five-way non-complex operational equivalence): under inner Par1 alone, 2 * (q(1, 1) - (q(1, 0) + q(0, 1))) = PolarPair q (1, 0) (0, 1) (par1_unit_split_polar_identity). Via constructive rational Archimedean escape (rat_archimedean_linear_escape), TwoMoves operational probe independence ProbeIndep (qForm A B C) u v on any rational PSD binary quadratic form holds iff the symmetric bilinear cross-term qBilin A B C u v vanishes (qForm_probeIndep_iff_bilin_zero). Consequently five operational record conditions without complex multiplication or J_op — unit inner splitting q(1, 1) = q(1, 0) + q(0, 1), full InnerDisjointAdditive, independent single-slot sign reversal SlotSignFlip, TwoMoves polar orthogonality PolarPair q (1, 0) (0, 1) = 0, and TwoMoves one-sided operational probe independence ProbeIndep q (1, 0) (0, 1) — are mutually equivalent to B = 0 on psd2 A B C (five_way_operational_equivalence). Part 3 (Upstream non-derivation): every rational PSD binary quadratic form satisfies TwoMoves presentation-observation reciprocity Reciprocal (OWE-14) by symmetry of qBilin (qForm_reciprocal); in particular RStar(a, b) = qStar(a) + qStar(b) with qStar(m, n) = 3 m^2 + 2 m n + n^2 satisfies OK, outer Mix at c = 2 (OWE-10300), outer Swap, outer and inner Par (OWE-15), outer AddAxes, inner M-covariance, and inner Reciprocal (OWE-14), while failing both directions of unit ProbeIndep and violating q(1, 1) = q(1, 0) + q(0, 1) (6 != 4) (qStar_upstream_countermodel). Thus none of OWE-10300, OWE-14, or OWE-15 supplies inner-slot independence (OWE-10310). Part 4 (Non-complex isotropy vs phase-coupled mixing): InnerDisjointAdditive plus InnerSwap (q(0, 1) = q(1, 0)) selects Isotropic A B C without complex multiplication or inner M-mixing (inner_disjoint_and_inner_swap_selects_isotropic), while InnerSwap alone leaves (m + n)^2 (inner_swap_alone_allows_nonsquare); phase-coupled two-sector mixing M_J(a, b) = (a + J b, a - J b) at scale 2 selects Isotropic A B C directly (phase_mix_selects_isotropic) and separates +J, -J, and real M at ((1, 0), (0, 1)) via output squared-modulus pairs (0, 4), (4, 0), and (2, 2) (phase_mix_distinguishes_orientation). Eight statement mutations fail to compile.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/OperationalInnerSplitting.lean",
+        "lean_module": "WitnessedDifference.OperationalInnerSplitting",
+        "receipt_json": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_operational_inner_splitting_verification.json",
+        "lean_theorems": [
+          "innerDisjoint_zero",
+          "innerDisjoint_implies_split",
+          "split_implies_innerDisjoint",
+          "inner_disjoint_additive_iff_split",
+          "der11040_full_incompatible_with_outer_mixing",
+          "par1_unit_split_polar_identity",
+          "qBilin_symm",
+          "qForm_lin_comb_poly",
+          "qForm_lin_comb",
+          "rat_archimedean_linear_escape",
+          "qForm_probeIndep_iff_bilin_zero",
+          "qForm_reciprocal",
+          "qBilin_units",
+          "unit_split_iff_B_zero",
+          "inner_disjoint_iff_B_zero",
+          "slot_sign_flip_iff_B_zero",
+          "polar_units_zero_iff_B_zero",
+          "five_way_operational_equivalence",
+          "qStar_par1",
+          "qStar_upstream_countermodel",
+          "inner_disjoint_and_inner_swap_selects_isotropic",
+          "inner_swap_alone_allows_nonsquare",
+          "qForm_mixPhasePos_iso",
+          "phase_mix_selects_isotropic",
+          "phase_mix_distinguishes_orientation"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_operational_inner_splitting.rs",
+          "code/rust/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md"
+        ],
+        "rust_correspondence": "The Rust module checks the five-way operational equivalence (49 of 255 half-integer PSD triples have B = 0, 7 are isotropic via InnerDisjointAdditive + InnerSwap), explicit Archimedean escape witnesses when B != 0, universal Reciprocal satisfaction across PSD triples, the qStar upstream countermodel against OWE-10300/OWE-14/OWE-15, DER-11040 weighted-L1 scale conflict, and M_J vs M_{-J} vs real M sector norms.",
+        "rust_modules": [
+          "code/rust/src/spine/information/operational_inner_splitting.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10310",
+      "code": "INNER-SLOT-INDEPENDENCE-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Inner-slot independence on two-slot sector records: any of five equivalent non-complex operational terms supplies q(1, 1) = q(1, 0) + q(0, 1), while OWE-10300, OWE-14, and OWE-15 do not",
+      "statement": "OWED term: DER-12308 checks in Lean that within outer-kept separable rational PSD readouts R(a, b) = q(a) + q(b), the unit inner-splitting equality q(1, 1) = q(1, 0) + q(0, 1) (B = 0) does not require assuming complex multiplication or quarter-turn J_op: it is supplied equivalently by (i) unit inner splitting itself, (ii) inner support-disjoint additivity (DER-11040 DisjointAdditive on Z^2 with degree-1 AxisHomogeneous dropped), (iii) independent single-slot sign reversal q(m, -n) = q(m, n), (iv) TwoMoves polar orthogonality q(1, 1) - q(1, -1) = 0, or (v) TwoMoves one-sided operational probe independence of (1, 0) from (0, 1). At the same time, DER-12308 shows that q_*(m, n) = 3 m^2 + 2 m n + n^2 satisfies outer Mix at scale 2 (OWE-10300), inner M-covariance, outer and inner CapacityConservation (OWE-15), and TwoMoves Reciprocity (OWE-14) while violating q(1, 1) = q(1, 0) + q(0, 1). Owed: derive one of the five equivalent operational inner-slot terms from an upstream multi-slot record construction, or record inner_slot_independence_terms (together with InnerSwap or inner mixing for A = C) among the terms IMG-03 holds on.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "inner_slot_independence_terms"
+      ],
+      "defines_terms": [
+        "inner_slot_independence_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -170844,6 +171253,90 @@
       "to": "OWE-11004",
       "kind": "motivates_bridge",
       "note": "No private side is forced; any phenomenal reading stays owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12306",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-9124",
+      "to": "DER-12306",
+      "kind": "derives",
+      "note": "DER-12306 imports WitnessedDifference.ConstructiveRationalHost."
+    },
+    {
+      "from": "DER-12300",
+      "to": "DER-12306",
+      "kind": "extends_to",
+      "note": "DER-12306 extends DER-12300 from integer power charts to general nonnegative rational readouts on Z[i]^2 under Mix, Swap, Par, and AddAxes."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12307",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12306",
+      "to": "DER-12307",
+      "kind": "derives",
+      "note": "DER-12307 imports WitnessedDifference.GaussianReadout."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-12307",
+      "kind": "derives",
+      "note": "DER-12307 imports WitnessedDifference.GaussianIntQuantumReadout (int_two_mul_sq_ne_sq)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12308",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12307",
+      "to": "DER-12308",
+      "kind": "derives",
+      "note": "DER-12308 imports WitnessedDifference.InnerBookkeeping."
+    },
+    {
+      "from": "DER-11040",
+      "to": "DER-12308",
+      "kind": "extends_to",
+      "note": "DER-12308 tests DER-11040 disjoint-support additivity on the inner two-slot record, showing equivalence with IntrinsicSplit once degree-1 axis homogeneity is dropped."
+    },
+    {
+      "from": "DER-262",
+      "to": "DER-12308",
+      "kind": "extends_to",
+      "note": "DER-12308 compares non-complex inner-slot isotropic selection with phase-coupled two-sector mixing M_J vs M_{-J} and real Hadamard M."
+    },
+    {
+      "from": "DER-12308",
+      "to": "OWE-10300",
+      "kind": "motivates_bridge",
+      "note": "qStar satisfies OWE-10300 outer mixing weight keeping and inner M-covariance while failing q(1, 1) = q(1, 0) + q(0, 1); full DER-11040 conflicts with OWE-10300."
+    },
+    {
+      "from": "DER-12308",
+      "to": "OWE-10310",
+      "kind": "motivates_bridge",
+      "note": "Identifies five mutually equivalent non-complex operational record terms for B = 0 and shows upstream OWE-10300, OWE-14, and OWE-15 do not supply them."
+    },
+    {
+      "from": "DER-12307",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Classifies quarter-turn vs inner-bookkeeping selection of alpha(|a|^2 + |b|^2) on Z[i]^2; IMG-03 stays IMAGINED."
+    },
+    {
+      "from": "OWE-10310",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Without complex multiplication, isotropic L2 sector readouts hold on inner_slot_independence_terms together with InnerSwap or inner mixing; IMG-03 stays IMAGINED."
     }
   ],
   "terms_catalog": {
@@ -170958,15 +171451,16 @@
     "coprime_counting_terms": "OWE-10306",
     "atomic_shared_unit_terms": "OWE-10307",
     "ratio_only_observation_terms": "OWE-10308",
-    "physical_unit_identification_terms": "OWE-10309"
+    "physical_unit_identification_terms": "OWE-10309",
+    "inner_slot_independence_terms": "OWE-10310"
   },
   "buckets": {
     "DERIVED": {
-      "count": 809,
+      "count": 812,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2668,
+      "count": 2669,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -170975,9 +171469,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 809 derived results (checked by 15804 constructive Lean 4.33.0 theorems across 610 modules with 100% theorem coverage and Rust check programs), 2668 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2612 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3487-node derivation DAG is explicitly typed as DERIVED (809), OWED (2668), or IMAGINED (10), all 15804 theorems across 610 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 812 derived results (checked by 16049 constructive Lean 4.33.0 theorems across 613 modules with 100% theorem coverage and Rust check programs), 2669 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2613 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3491-node derivation DAG is explicitly typed as DERIVED (812), OWED (2669), or IMAGINED (10), all 16049 theorems across 613 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

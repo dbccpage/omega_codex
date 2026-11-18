@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2612. Ready now: 2256. Second wave: 81. Still blocked: 275.
+Open obligations: 2613. Ready now: 2257. Second wave: 81. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Open obligations: 2612. Ready now: 2256. Second wave: 81. Still blocked: 275.
 | R5 | 3 | 2 |
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
-| B-PHYS | 18 | 2 |
+| B-PHYS | 19 | 2 |
 | B-GEO | 9 | 0 |
 | B-GOV | 6 | 0 |
 | B-AUDIT | 1 | 0 |
@@ -133,6 +133,7 @@ Open obligations: 2612. Ready now: 2256. Second wave: 81. Still blocked: 275.
 | OWE-10307 | 4 | 1 | Atomic shared unit: one atom reads the same under the square readout and the mark count |
 | OWE-10308 | 4 | 1 | Ratio-only observation: only ratios of square readouts are observed |
 | OWE-10309 | 4 | 1 | Identifying the readout unit with a physical unit, a probability scale or hbar |
+| OWE-10310 | 4 | 1 | Inner-slot independence on two-slot sector records: any of five equivalent non-complex operational terms suppl… |
 | OWE-60 | 2 | 1 | Uniform quantum circuits and BQP as a conditional branch |
 | OWE-9000 | 0 | 1 | Candidate count for peeling: trial points, contraction rank, and a row in the annihilator |
 | OWE-9500 | 0 | 1 | Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500) |

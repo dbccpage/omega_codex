@@ -1,0 +1,191 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+  "source_sha256": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GaussianReadout.lean": "28c59e9fb0316c82de1c46246044af27ae44e2c79ef7f5bf536c8dcaf00ad887",
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
+    "lean4/WitnessedDifference/GaussianReadout.lean": "28c59e9fb0316c82de1c46246044af27ae44e2c79ef7f5bf536c8dcaf00ad887"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 41,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "qForm_eq_binQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_one_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_zero_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_one_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_one_neg_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_neg_one_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_M_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "single_M_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_Mprime_iso_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "single_Mprime_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quarter_turn_on_qForm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mprime_iff_both_iff_quarter_turn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rat_sq_ne_two_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rational_boundary_pos_def": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qStar_nonsquare_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "operator_identities": [
+      "propext",
+      "Quot.sound"
+    ],
+    "integral_quarter_turn_walk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_at_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_dim_par_quadratic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intrinsic_split_eigen_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_bookkeeping_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qForm_label_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "output_label_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "middle_exchange_iff_common_scalar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_slot_exchange_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absQ_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absQ_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_absQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_of_pos_mul_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probe_add_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probe_sub_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probe_diff_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_linear_probe_is_insufficient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "depth_k_nonsquare_survives": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bothMod3Zero_M": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bothMod3Zero_Mprime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bothMod3Zero_J": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod3_nonquadratic_counterexample": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quarter_turn_selects_isotropic_on_G2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inner_split_and_inner_mix_selects_isotropic_on_G2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "outer_mix_and_inner_split_allows_anisotropy": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
