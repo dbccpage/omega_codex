@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3413 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3429 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3413 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3429 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3413 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3429 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3413 | 100.0% |
-| Unconditionally Perfected Nodes | 689 | 20.2% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 9 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2715 | 79.5% |
+| Total Derivation DAG Nodes Audited | 3429 | 100.0% |
+| Unconditionally Perfected Nodes | 692 | 20.2% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 11 | 0.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2726 | 79.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 197 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 161 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 199 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 164 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (180 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (183 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -172,7 +172,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 6, Outgoing edges: 16.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 17.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Missing Unit Tests**:
@@ -4707,6 +4707,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-12700` — BOX-REGGE-EXACT-STEP: A Regge action on box cells and its exact finite Euler-Lagrange step: one equation per zone, flat complexes fix no length, the four-cube boundary has no stationary geometry
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 23 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/box_regge_action.rs', 'code/rust/checks/checks_g02/tests/test_box_regge_action.rs', 'code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'box_angle_terms'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12701` — AREA-SPECTRUM-LADDER: Area spectrum as a finite fixture: one Casimir n(n+2) on every weight of a spin ladder, smallest nonzero level 3 at spin one half, never a perfect square
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/six_j.rs', 'code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs', 'code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'su2_ladder_terms'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12702` — SIX-J-EXACT-FIXTURES: Exact SU(2) 6j symbols as finite fixtures: closed form at a zero entry, all 24 tetrahedral symmetries and orthogonality, checked exactly as a rational times a square root
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'su2_racah_terms'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 5_INTERNAL_METATHEORY (17 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
@@ -5508,7 +5538,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 854.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 868.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -5972,18 +6002,18 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-45` — WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION: Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
+#### `DER-45` — WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION: Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs', 'code/rust/tests/spine/floor.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal dis...
+- Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal...
 - Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveTermsFloor. Establishes that primitive admissions cannot be eliminated without losing formal distinguishability. Vulnerability: This module has zero dedicated Python tests in tests/; it relies entirely on check_primitive_difference.py.
+- *Soundness*: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal distinguishability. Vulnerability: This module has zero dedicated Python tests in tests/; it relies entirely on check_primitive_difference.py.
 - *Prose vs Code*: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanization leaves evaluation unexercised in Python.
 - *Boundaries & Assumptions*: Boundary conditions: Zero admissions (complete collapse of distinction); singleton admission sets. Unstated assumption: admissions are discrete propositions.
 
@@ -5993,9 +6023,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] Dedicated Python unit test suite in tests/ for PrimitiveTermsFloor
+- [Adversary 1 - Formal Soundness] Dedicated Python unit test suite in tests/ for PrimitiveAdmissionFloor
 - [Adversary 1 - Formal Soundness] Lean boundary theorem for zero-admission reduction.
-- [Adversary 2 - Mechanization] Dedicated standalone Python unit tests mechanizing the mathematical structures of WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION (currently binds only to Lean meta-validation scripts).
+- [Adversary 2 - Mechanization] Dedicated standalone Python unit tests mechanizing the mathematical structures of WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION (currently binds only to Lean meta-validation scripts).
 - [Adversary 2 - Mechanization] Input validation unit tests for edge-case carriers (empty sets, singletons, boundary dimensions) in DER-45.
 - [Adversary 2 - Mechanization] Direct computation unit tests checking theorem invariants (8 theorems) in an executable Python engine.
 
@@ -6008,12 +6038,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Replay test checking that stripping S1 or S2 from the dependency graph blocks all downstream builds.
 - [Adversary 2 - Mechanization] Full chain multi-stage execution tests tracing from initial mark '<>' through 1_PRE_SEAL_MARK_AND_TORSOR including DER-45.
-- [Adversary 2 - Mechanization] Multi-round replay tests evaluating WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION across repeated update cycles under non-zero admission and retention costs.
+- [Adversary 2 - Mechanization] Multi-round replay tests evaluating WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION across repeated update cycles under non-zero admission and retention costs.
 - [Adversary 2 - Mechanization] Cross-facet correspondence e2e tests asserting that Lean theorem outputs, Python execution states, and prose bounds for DER-45 yield identical numerical results.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Mutate admission floor condition by omitting one required admission witness; verify that the proof fails closed.
-- [Adversary 2 - Mechanization] Operator inversion mutation tests (flipping equality, order relations, or boolean connectives in WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION checks).
+- [Adversary 2 - Mechanization] Operator inversion mutation tests (flipping equality, order relations, or boolean connectives in WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION checks).
 - [Adversary 2 - Mechanization] Constant perturbation mutation tests (incrementing/decrementing carrier sizes, dimension bounds, or budget thresholds in DER-45).
 - [Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-45 inputs).
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-45 causes check failure).
@@ -6091,7 +6121,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] Checked agreement statement between the local readings and PointedRelation, PrimitiveTermsFloor and PrimitiveDifference, where agreement is by inspection only
+- [Adversary 1 - Formal Soundness] Checked agreement statement between the local readings and PointedRelation, PrimitiveAdmissionFloor and PrimitiveDifference, where agreement is by inspection only
 - [Adversary 1 - Formal Soundness] Python enumeration of the 51 countermodel tables.
 - [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of NineReadings in Python.
 - [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
@@ -6116,7 +6146,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -6298,7 +6328,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PointingFloor.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -6392,7 +6422,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.Beginning.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
 
 ---
 
@@ -6977,7 +7007,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (125 Nodes)
+### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (131 Nodes)
 
 #### `DER-06` — WDP-CH01-MINIMAL-SEPARATION-REGIME4: Pruned 4-Tuple Regime4, Mention Irrelevance, Permutation Invariance, and Kernel Bridge
 
@@ -9913,7 +9943,70 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 6_OWED_BRIDGES (2574 Nodes)
+#### `DER-12200` — MAPS-TEST-ZMOD-READOUT-DESCENT: Maps test, first run: which readouts descend along which reductions in the Z/n family
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_maps_test.rs', 'code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10200` — MAPS-TEST-OTHER-NUMBER-FAMILIES: Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10201` — MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS: Existence of a compression of the cyclic presentation without the divisibility terms
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12201` — MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD: Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_maps_test.rs', 'code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-12800` — FINITE-HORIZON-REPORT-FIBRE: Finite horizon: a reversible step moves report loss along unchanged, and mass keeping does not give injectivity
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_report_fibre.rs', 'code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10800` — FINITE-HORIZON-FIBRE-SIZES: Fibre sizes of a report are kept by a reversible step on every finite carrier
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+### Layer: 6_OWED_BRIDGES (2581 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -40930,6 +41023,83 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `OWE-10700` — BOX-ANGLE-TERMS: Box-angle term: each box cell contributes one quarter turn at each of its edges, whatever its side lengths
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10701` — SIMPLICIAL-REGGE-STEP-AND-BOUNDARY-TERM: Simplicial Regge step with length-dependent angles, and a boundary term
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10702` — SU2-LADDER-TERMS: Spin ladder terms: weights -j..j with squared raising coefficient (j - m)(j + m + 1), and the area reading of the Casimir
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10703` — SU2-RACAH-TERMS: Racah formula for 6j symbols: supplied, not derived from recoupling
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10704` — GRAVITY-UNITS: Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10705` — GRAVITY-MATTER-COUPLING: Coupling to matter: no stress-energy source enters any finite gravity node
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-10706` — GRAVITY-CONTINUUM-LIMIT: Any limit: refinement of box or simplicial complexes toward a smooth geometry
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -41293,7 +41463,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['simplicial_metric_edge_terms'].
 
 **Missing Unit Tests**:
@@ -48526,13 +48696,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/tests/spine/floor.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission ...
-- Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and e...
+- Formal limitation: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admiss...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveAdmissionFloor a...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission Floor Subsingleton Refusal over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
-- *Prose vs Code*: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveTermsFloor and executable Python checks in code/python/src/wdp/genesis_bridges/primitive_floor.py.
+- *Soundness*: Verified across 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor with zero sorry and zero Classical.choice. Formalizes Wdp Gb05 Primitive Admission Floor Subsingleton Refusal over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) aligns with constructive declarations in WitnessedDifference.PrimitiveAdmissionFloor and executable Python checks in code/python/src/wdp/genesis_bridges/primitive_floor.py.
 - *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -48541,10 +48711,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PrimitiveTermsFloor
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PrimitiveAdmissionFloor
 - [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/genesis_bridges/primitive_floor.py.
 - [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/genesis_bridges/primitive_floor.py for TFQ-0630.
-- [Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in WitnessedDifference.PrimitiveTermsFloor against Python oracle outputs.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in WitnessedDifference.PrimitiveAdmissionFloor against Python oracle outputs.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0630 (PGW-WDP-GB05-PRIMITIVE-FLOOR) and adjacent stage derivations.
@@ -48552,14 +48722,14 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0630.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.PrimitiveTermsFloor through code/python/src/wdp/genesis_bridges/primitive_floor.py.
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.PrimitiveAdmissionFloor through code/python/src/wdp/genesis_bridges/primitive_floor.py.
 - [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0630 from Lean receipt check to Python oracle evaluation.
 - [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0630 achieves PERFECTED correspondence.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/genesis_bridges/primitive_floor.py and verify fail-closed refusal.
 - [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/genesis_bridges/primitive_floor.py for TFQ-0630.
-- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0630 fails closed when WitnessedDifference.PrimitiveTermsFloor source digest is altered.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0630 fails closed when WitnessedDifference.PrimitiveAdmissionFloor source digest is altered.
 
 ---
 
@@ -57854,7 +58024,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 5 | **18** |
-| `DER-45` | `WDP-PRIMITIVE-TERMS-FLOOR-NO-PHANTOM-REDUCTION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 8 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 8 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 5 | **18** |
@@ -61214,6 +61384,22 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-707` | `LABEL-EXCHANGE-SAT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-708` | `LINK-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-709` | `TAGGED-CARRIER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12200` | `MAPS-TEST-ZMOD-READOUT-DESCENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10200` | `MAPS-TEST-OTHER-NUMBER-FAMILIES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10201` | `MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12201` | `MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12700` | `BOX-REGGE-EXACT-STEP` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 23 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10700` | `BOX-ANGLE-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10701` | `SIMPLICIAL-REGGE-STEP-AND-BOUNDARY-TERM` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12701` | `AREA-SPECTRUM-LADDER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12702` | `SIX-J-EXACT-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10702` | `SU2-LADDER-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10703` | `SU2-RACAH-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10704` | `GRAVITY-UNITS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10705` | `GRAVITY-MATTER-COUPLING` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10706` | `GRAVITY-CONTINUUM-LIMIT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12800` | `FINITE-HORIZON-REPORT-FIBRE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10800` | `FINITE-HORIZON-FIBRE-SIZES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

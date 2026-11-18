@@ -341,3 +341,17 @@ required-features = ["grp_c"]
 name = "test_disjoint_additive_gauge"
 path = "tests/test_disjoint_additive_gauge.rs"
 required-features = ["grp_c"]
+
+[[bin]]
+name = "run_maps_test"
+path = "src/bin/run_maps_test.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_maps_test"
+path = "tests/test_maps_test.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_report_fibre"
+path = "tests/test_report_fibre.rs"

@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
+  "nodes": [
+    "DER-12701"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_area_spectrum_ladder_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "910e2b10445fcf19b239fdf8905a76198dd03856",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:36:35+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs": "03bad7718239c63bc5270723d1c3e96fe4359458155dbee58b2a7d260d4599f4",
+    "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json": "b44e68ec4589085faa4d30246f66f9d670179cbab9cabc90d9cf82807c33b786",
+    "lean4/WitnessedDifference/AreaSpectrumLadder.lean": "efd95db2533c677db5a742e4b5f36dd27f38fd79dbf47709aa70a4850d63cf9f"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
