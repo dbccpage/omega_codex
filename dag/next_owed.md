@@ -88,7 +88,7 @@ Open obligations: 2610. Ready now: 2254. Second wave: 81. Still blocked: 275.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-08 | 3 | 3 | Endogenous Sheet-Flip Holonomy Forcing and Ten-Stick Carrier Selection Beyond Minimal n = 3 (N19-N20) |
-| OWE-28 | 0 | 2 | Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced) |
+| OWE-28 | 0 | 3 | Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced) |
 | OWE-350 | 0 | 2 | Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises… |
 | OWE-23 | 0 | 1 | Readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism |
 | OWE-39 | 0 | 1 | Whether two-way demand transport along every rung isomorphism forces a uniform stake |

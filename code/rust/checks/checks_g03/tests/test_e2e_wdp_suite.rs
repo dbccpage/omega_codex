@@ -961,23 +961,23 @@ fn tier1_f09_transport_norm_contraction_bound() {
 #[test]
 fn tier1_f10_canonical_dag_is_acyclic() {
     let order = dag_order();
-    assert_eq!(order.len(), 3503);
-    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3503);
+    assert_eq!(order.len(), 3507);
+    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3507);
 }
 
 #[test]
 fn tier1_f10_bucket_counts_exact_partition() {
-    assert_eq!(bucket_counts(), (824, 2669, 10));
+    assert_eq!(bucket_counts(), (828, 2669, 10));
 }
 
 #[test]
 fn tier1_f10_admission_edges_exact_count() {
-    assert_eq!(admission_edges(), 3644);
+    assert_eq!(admission_edges(), 3648);
 }
 
 #[test]
 fn tier1_f10_total_edges_exact_count() {
-    assert_eq!(dag().g("edges").items().len(), 7798);
+    assert_eq!(dag().g("edges").items().len(), 7818);
 }
 
 // F11: Lean sources and receipts
@@ -1006,7 +1006,7 @@ fn tier1_f11_allowed_axioms_within_propext_and_quot_sound() {
 
 #[test]
 fn tier1_f11_theorem_census_exact_enumeration() {
-    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 16389);
+    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 16580);
 }
 
 #[test]
@@ -1020,12 +1020,12 @@ fn tier1_f11_every_inventory_receipt_is_marked_verified() {
 #[test]
 fn tier1_f12_dag_and_audit_hold_the_same_nodes() {
     assert_eq!(id_set(dag().g("nodes")), id_set(audit().g("nodes")));
-    assert_eq!(id_set(dag().g("nodes")).len(), 3503);
+    assert_eq!(id_set(dag().g("nodes")).len(), 3507);
 }
 
 #[test]
 fn tier1_f12_perfected_nodes_exact_count() {
-    assert_eq!(summary("perfected_count"), Some(660));
+    assert_eq!(summary("perfected_count"), Some(664));
 }
 
 #[test]
@@ -1129,12 +1129,12 @@ fn tier1_f12_intake_bridge_census() {
 // F13: receipts and axiom dependencies
 #[test]
 fn tier1_f13_module_receipt_census() {
-    assert_eq!(inventory().len(), 625);
+    assert_eq!(inventory().len(), 629);
 }
 
 #[test]
 fn tier1_f13_audit_theorem_total() {
-    assert_eq!(summary("lean_formalized_total_theorems"), Some(16389));
+    assert_eq!(summary("lean_formalized_total_theorems"), Some(16580));
 }
 
 #[test]
@@ -1485,7 +1485,7 @@ fn tier2_f12_boundary_terms_catalog_providers_are_owe_or_img() {
 
 #[test]
 fn tier2_f12_boundary_audit_summary_total() {
-    assert_eq!(summary("total_nodes"), Some(3503));
+    assert_eq!(summary("total_nodes"), Some(3507));
 }
 
 #[test]
@@ -1619,11 +1619,11 @@ fn tier3_cross10_scope_says_constructive_and_refuses_the_continuum() {
 
 #[test]
 fn tier4_scenario01_dag_and_tripartite_audit_census() {
-    assert_eq!(dag_order().len(), 3503);
-    assert_eq!(bucket_counts(), (824, 2669, 10));
-    assert_eq!(admission_edges(), 3644);
-    assert_eq!(dag().g("edges").items().len(), 7798);
-    assert_eq!(summary("perfected_count"), Some(660));
+    assert_eq!(dag_order().len(), 3507);
+    assert_eq!(bucket_counts(), (828, 2669, 10));
+    assert_eq!(admission_edges(), 3648);
+    assert_eq!(dag().g("edges").items().len(), 7818);
+    assert_eq!(summary("perfected_count"), Some(664));
     assert_eq!(summary("conditionally_perfected_count"), Some(13));
     assert_eq!(summary("non_perfected_count"), Some(2830));
 }
@@ -1686,7 +1686,7 @@ fn tier4_scenario05_claim_hygiene_and_receipt_gate() {
             assert!(!axioms.items().iter().any(|a| matches!(a.as_str(), Some("sorryAx") | Some("Classical.choice"))));
         }
     }
-    assert_eq!((inventory().len(), total), (625, 16389));
+    assert_eq!((inventory().len(), total), (629, 16580));
     // 3. open bridge obligations are not perfected
     for id in ["OWE-05", "OWE-06", "OWE-07", "OWE-08", "OWE-09", "OWE-10", "OWE-12", "OWE-13", "OWE-14", "OWE-15", "OWE-16", "OWE-17"] {
         assert_ne!(classification(id), "PERFECTED", "{id}");
@@ -1699,7 +1699,7 @@ fn tier4_scenario06_wdp_lean_files_and_education_levels() {
     // 1. every registered lean4/WitnessedDifference file exists and is bound to a DAG node
     let wdp_files: BTreeSet<&str> =
         inventory().iter().map(|e| text(e.g("source"))).filter(|f| f.starts_with("lean4/WitnessedDifference/")).collect();
-    assert_eq!(wdp_files.len(), 438);
+    assert_eq!(wdp_files.len(), 442);
     let mut bound: BTreeSet<&str> = BTreeSet::new();
     for n in dag().g("nodes").items() {
         let artifacts = n.g("artifacts");
