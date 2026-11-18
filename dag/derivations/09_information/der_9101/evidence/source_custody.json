@@ -5,26 +5,26 @@
   "omega_base_commit": "156b9733b32a613d63dbfe57baf9b8bf7d449198",
   "preserved_files": [
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
       "sha256": "330d286aefd956358a0a059d3781f9f80815440f62216d9b91ec0af561bc9aa5",
       "bytes": 9530
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921
     },
     {
-      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519
     }
   ],
   "source_reuse": {
-    "source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+    "source": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
     "target": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
     "start_marker": "/-- Explicit type-level",
     "end_marker": "/-- Flat Cartesian",
@@ -49,7 +49,7 @@
     },
     {
       "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
-      "sha256_lf": "082f9d5834e2450994f78399cc2ee79002c17280c41ecdf813de16e83e00b5f1"
+      "sha256_lf": "19b6fec34ca993b983fe190991d6c58aaf178332ca366bd9e4b887ef716cd1fd"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",

@@ -9,8 +9,8 @@
     "lean4/IncidenceIdentity.lean": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 3,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -18,6 +18,13 @@
   "dependencies": {
     "occupant_budget_iff_coloring": [
       "Quot.sound"
+    ],
+    "oriented": [
+      "propext"
+    ],
+    "link_parity": [],
+    "walk_parity": [
+      "propext"
     ],
     "two_occupants_iff_no_odd_closed_walk": [
       "propext"

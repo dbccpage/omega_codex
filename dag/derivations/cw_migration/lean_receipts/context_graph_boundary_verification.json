@@ -6,21 +6,54 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 18,
+  "theorems_checked": 36,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "xor_cancel": [],
+    "xor_cancel_rev": [],
+    "xor_swap": [],
+    "xor_mask": [],
+    "xor_zero_iff": [],
+    "parity_append": [
+      "propext"
+    ],
+    "parity_xor": [
+      "propext"
+    ],
+    "parity_congr": [],
+    "parity_zero": [
+      "propext"
+    ],
     "parity_counts_odd": [
       "propext",
       "Quot.sound"
+    ],
+    "parity_point": [
+      "propext"
     ],
     "walk_boundary": [
       "propext",
       "Quot.sound"
     ],
+    "walk_supported": [
+      "propext",
+      "Quot.sound"
+    ],
+    "syndrome_xor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "syndrome_single": [
+      "propext"
+    ],
     "boundary_has_zero_syndrome": [
+      "propext",
+      "Quot.sound"
+    ],
+    "route_chain_boundary": [
       "propext",
       "Quot.sound"
     ],
@@ -32,6 +65,7 @@
       "propext",
       "Quot.sound"
     ],
+    "walk_preserves_dual": [],
     "dual_null_iff_constant_on_components": [],
     "boundary_iff_orthogonal_to_dual_null": [
       "propext",
@@ -48,6 +82,14 @@
     "syndrome_zero_off_roots": [
       "propext"
     ],
+    "count_xor_point": [
+      "propext",
+      "Quot.sound"
+    ],
+    "syndrome_weight_le": [
+      "propext",
+      "Quot.sound"
+    ],
     "minimum_boundary_distance": [
       "propext",
       "Quot.sound"
@@ -55,6 +97,9 @@
     "archived_context_connected": [
       "propext",
       "Quot.sound"
+    ],
+    "archived_vertex_coverage": [
+      "propext"
     ],
     "archived_boundary_iff_even": [
       "propext",

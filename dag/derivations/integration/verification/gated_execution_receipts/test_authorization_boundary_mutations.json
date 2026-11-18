@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/computation_authorization_boundary_verification.json": "67e09fbe7654550040e01cbc267ac56888efe4ebbe4545ceb62aaea45582ec84",
-    "lean4/Computation/AuthorizationBoundary.lean": "45dc8ba72558dcf09be396d390ab15e83d4e9d7cb287bd9b85e20a0291973516",
+    "lean4/Computation/AuthorizationBoundary.lean": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
     "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "tests/test_authorization_boundary_mutations.py": "8aff4abec966d2551a74c4efa90922cee7c34147b924b1fb86d69dd9bdbbada6"

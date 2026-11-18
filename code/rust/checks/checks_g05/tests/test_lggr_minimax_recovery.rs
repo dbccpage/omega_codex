@@ -14,7 +14,7 @@ use std::{
 #[path = "../../../../../dag/derivations/09_information/lggr_minimax_recovery/source/rust/minimax.rs"]
 mod source;
 const DIR: &str = "dag/derivations/09_information/lggr_minimax_recovery";
-const INPUTS_SHA: &str = "e8c262e5dbdd6edb1b4baa840b87be682a9fda837c9bf21d6ceb79ed0ed9c570";
+const INPUTS_SHA: &str = "8e17b554e01b579c06f274722a2cdc1d03bc459acaa6a7ea3a7158e18467fa47";
 fn q(n: i64, d: i64) -> Q {
     Q::new(n.into(), d.into())
 }

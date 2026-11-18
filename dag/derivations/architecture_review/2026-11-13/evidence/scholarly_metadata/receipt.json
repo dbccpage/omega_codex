@@ -83,7 +83,7 @@
       "items": [
         {
           "repo": "proposal_fidelity_protocol_pfp",
-          "path": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/CITATION.cff",
+          "path": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/CITATION.cff",
           "blob": "33044e8eb12d865830c208dddac7a07af69aa7ae",
           "sha256": "66bebae72db5784b9c427c9e01b0f5c2e5ce22bbee9e0ef75b26f32588af27d9",
           "nonblank_lines": 12,
@@ -95,7 +95,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/CITATION.cff",
+          "path": "papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/CITATION.cff",
           "blob": "33044e8eb12d865830c208dddac7a07af69aa7ae",
           "sha256": "66bebae72db5784b9c427c9e01b0f5c2e5ce22bbee9e0ef75b26f32588af27d9",
           "nonblank_lines": 12,
@@ -125,7 +125,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/019_observer_robust_control_of_obstruction_diagnostics/CITATION.cff",
+          "path": "papers/140_observer_robust_control_of_obstruction_diagnostics/CITATION.cff",
           "blob": "b8eec9c96af66bc74d11824ffde4435212a3d156",
           "sha256": "590de1f3ea216ac09f26b7369e18a1e12b0d97260d4581524504f3d93ea106ad",
           "nonblank_lines": 12,
@@ -143,7 +143,7 @@
       "items": [
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff",
           "blob": "283b50a8256c4db56d032c200b892edad2c0f8f6",
           "sha256": "369d97c66bf0b434ae2dd49a2d3a1c7f2d10fa5cba0086c80a4c5900bb068635",
           "nonblank_lines": 12,
@@ -167,7 +167,7 @@
         },
         {
           "repo": "theory_of_finite_quantum_mechanics",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff",
           "blob": "283b50a8256c4db56d032c200b892edad2c0f8f6",
           "sha256": "369d97c66bf0b434ae2dd49a2d3a1c7f2d10fa5cba0086c80a4c5900bb068635",
           "nonblank_lines": 12,
@@ -350,7 +350,7 @@
         },
         {
           "repo": "omega_codex",
-          "path": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/zenodo_metadata.json",
+          "path": "atlas/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/zenodo_metadata.json",
           "blob": "4210e1a8de8986838486d3dcd078ddc800a86e00",
           "sha256": "d4742a4be68144f636d2f982abefb7f5bfc2744c89de725582133bccc1828e52",
           "lines": 49,
@@ -389,7 +389,7 @@
           },
           "second": {
             "repo": "omega_codex",
-            "root": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves",
+            "root": "atlas/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves",
             "tracked_files": 106
           },
           "same_relative_path_bytes": 91,
@@ -526,7 +526,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/013_operator_lifts_trace_metrics_and_representation_limits/zenodo_metadata.json",
+          "path": "papers/120_operator_lifts_trace_metrics_and_representation_limits/zenodo_metadata.json",
           "blob": "4a93a82958a376643004d68ee718a062a3b33ed7",
           "sha256": "3e4916eedceebb9a643e5846cea8a7af9ab0a9e5324280daf11770e0bd81cba2",
           "lines": 35,
@@ -545,7 +545,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/013_operator_lifts_trace_metrics_and_representation_limits",
+            "root": "papers/120_operator_lifts_trace_metrics_and_representation_limits",
             "tracked_files": 45
           },
           "same_relative_path_bytes": 33,
@@ -576,7 +576,7 @@
       "items": [
         {
           "repo": "proposal_fidelity_protocol_pfp",
-          "path": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/zenodo_metadata.json",
+          "path": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/zenodo_metadata.json",
           "blob": "5a18c8fafed26dc8c901840895206bfd0a45a1df",
           "sha256": "a0f2eb0972372cb8b826577d918b569927658312bfd18dd166f63b6521fb5495",
           "lines": 49,
@@ -586,7 +586,7 @@
         },
         {
           "repo": "proposal_fidelity_protocol_pfp",
-          "path": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/zenodo_metadata.json",
+          "path": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/zenodo_metadata.json",
           "blob": "479caa611b86020a45c3af6a6b11d5c72dc89001",
           "sha256": "ef57df821ba2ed956e29698a1b0bab584433dc607a5d37ed7d7acb45c67b2227",
           "lines": 50,
@@ -596,7 +596,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/zenodo_metadata.json",
+          "path": "papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/zenodo_metadata.json",
           "blob": "5a18c8fafed26dc8c901840895206bfd0a45a1df",
           "sha256": "a0f2eb0972372cb8b826577d918b569927658312bfd18dd166f63b6521fb5495",
           "lines": 49,
@@ -606,7 +606,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/zenodo_metadata.json",
+          "path": "papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/zenodo_metadata.json",
           "blob": "479caa611b86020a45c3af6a6b11d5c72dc89001",
           "sha256": "ef57df821ba2ed956e29698a1b0bab584433dc607a5d37ed7d7acb45c67b2227",
           "lines": 50,
@@ -620,12 +620,12 @@
         {
           "first": {
             "repo": "proposal_fidelity_protocol_pfp",
-            "root": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems",
+            "root": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems",
             "tracked_files": 70
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems",
+            "root": "papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems",
             "tracked_files": 78
           },
           "same_relative_path_bytes": 63,
@@ -712,7 +712,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/zenodo_metadata.json",
+          "path": "papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/zenodo_metadata.json",
           "blob": "8c982f8bbfcc78bcc18be3ac1d0e0794c6ce525d",
           "sha256": "8e819238bb222181352e3ee6dfa6fb0d3e3600bebcac3e570bcd7520c6178b5a",
           "lines": 49,
@@ -731,7 +731,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
+            "root": "papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
             "tracked_files": 49
           },
           "same_relative_path_bytes": 43,
@@ -776,7 +776,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/019_observer_robust_control_of_obstruction_diagnostics/_support/doi_assignment_2026_10_23_23604797/before/zenodo_metadata.json",
+          "path": "papers/140_observer_robust_control_of_obstruction_diagnostics/_support/doi_assignment_2026_10_23_23604797/before/zenodo_metadata.json",
           "blob": "bef7f3b8c156ed1ba9b5ada6235a22d391b706ad",
           "sha256": "052d27d9e8bbfa4143cfa0764d4fdbbcc2d76d34a55432f3b12bee50f7a47b97",
           "lines": 51,
@@ -786,7 +786,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/019_observer_robust_control_of_obstruction_diagnostics/zenodo_metadata.json",
+          "path": "papers/140_observer_robust_control_of_obstruction_diagnostics/zenodo_metadata.json",
           "blob": "d1bda5e4d684745c96a56a50a180ba43bbdd2611",
           "sha256": "e3ed728f1d7ad887076e57600b5f44218f74afb156621c78f156e194ad9c2e64",
           "lines": 46,
@@ -805,7 +805,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/019_observer_robust_control_of_obstruction_diagnostics",
+            "root": "papers/140_observer_robust_control_of_obstruction_diagnostics",
             "tracked_files": 78
           },
           "same_relative_path_bytes": 64,
@@ -891,7 +891,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/zenodo_metadata.json",
+          "path": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/zenodo_metadata.json",
           "blob": "8da0c1dc12ecaa90b4f8b1e40a20df910fcf0815",
           "sha256": "19e915f2f9ee70382839e1a587a1b85368e58aa71eca89acad0aef2b18ccb25e",
           "lines": 28,
@@ -910,7 +910,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems",
+            "root": "papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems",
             "tracked_files": 36
           },
           "same_relative_path_bytes": 24,
@@ -976,7 +976,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/030_authority_firewall_and_verification_limits/zenodo_metadata.json",
+          "path": "papers/190_authority_firewall_and_verification_limits/zenodo_metadata.json",
           "blob": "08dab34b7d6f87406efefc126bb81f3818381fee",
           "sha256": "9ee103265809e1fde2557da04cf6d4d12fdc3ed77979c871995d4eda11848540",
           "lines": 29,
@@ -995,7 +995,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/030_authority_firewall_and_verification_limits",
+            "root": "papers/190_authority_firewall_and_verification_limits",
             "tracked_files": 26
           },
           "same_relative_path_bytes": 21,
@@ -1029,7 +1029,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/004_role_non_impersonation_and_authority_preservation/zenodo_metadata.json",
+          "path": "papers/100_role_non_impersonation_and_authority_preservation/zenodo_metadata.json",
           "blob": "e10be7d2d181cecbc75a197f481439a803ebb584",
           "sha256": "6ba5b421afa63f318dfc25cfbea593537167e55778629d2ab8f02401d4e375c5",
           "lines": 39,
@@ -1048,7 +1048,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/004_role_non_impersonation_and_authority_preservation",
+            "root": "papers/100_role_non_impersonation_and_authority_preservation",
             "tracked_files": 62
           },
           "same_relative_path_bytes": 51,
@@ -1088,7 +1088,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/028_finite_authority_and_non_terminal_computation/zenodo_metadata.json",
+          "path": "papers/170_finite_authority_and_non_terminal_computation/zenodo_metadata.json",
           "blob": "c92138b3ca1546cc249d561aa42334a856736f7c",
           "sha256": "ce9bdaa07ade0d70a0b2eabb564a0b63f0c34aa866958a52805ed9a7731bc060",
           "lines": 28,
@@ -1107,7 +1107,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/028_finite_authority_and_non_terminal_computation",
+            "root": "papers/170_finite_authority_and_non_terminal_computation",
             "tracked_files": 36
           },
           "same_relative_path_bytes": 23,
@@ -1176,7 +1176,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/003_representation_abundance_is_not_physical_authority/zenodo_metadata.json",
+          "path": "papers/090_representation_abundance_is_not_physical_authority/zenodo_metadata.json",
           "blob": "ded30cf5d760b5d55f855f367077fb06cc1f0cd1",
           "sha256": "957572d93ca97ddf74db6cfc868af84cedfb8de9adff3b419deb66c91b27adc7",
           "lines": 35,
@@ -1195,7 +1195,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/003_representation_abundance_is_not_physical_authority",
+            "root": "papers/090_representation_abundance_is_not_physical_authority",
             "tracked_files": 46
           },
           "same_relative_path_bytes": 35,
@@ -1235,7 +1235,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/029_the_anomalon_boundary/zenodo_metadata.json",
+          "path": "papers/180_the_anomalon_boundary/zenodo_metadata.json",
           "blob": "efc38c6e3ada71dcb25d27f18f7db9507458d68f",
           "sha256": "81e7fc05ee31d5311a6d4fab7ae9b9b69fbe9335a3fa392faf743b909214d6a5",
           "lines": 28,
@@ -1254,7 +1254,7 @@
           },
           "second": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/029_the_anomalon_boundary",
+            "root": "papers/180_the_anomalon_boundary",
             "tracked_files": 37
           },
           "same_relative_path_bytes": 23,
@@ -1314,7 +1314,7 @@
       "items": [
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/zenodo_metadata.json",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/zenodo_metadata.json",
           "blob": "5d20d4050687c1dd910cedea4f149fe5e46379f9",
           "sha256": "476e7640198d13b9b0a962b33e628918dc0ad08a99e6066c3474c9bf42d3a933",
           "lines": 49,
@@ -1324,7 +1324,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json",
           "blob": "3ca1f49124b225faa0c680c60534c37cfa3aee2c",
           "sha256": "21e559feec27a273be63b45ec279a3f3fe0813db303e7a5afc3273cff1ae61b8",
           "lines": 50,
@@ -1354,7 +1354,7 @@
         },
         {
           "repo": "theory_of_finite_quantum_mechanics",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json",
           "blob": "3ca1f49124b225faa0c680c60534c37cfa3aee2c",
           "sha256": "21e559feec27a273be63b45ec279a3f3fe0813db303e7a5afc3273cff1ae61b8",
           "lines": 50,
@@ -1368,7 +1368,7 @@
         {
           "first": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+            "root": "papers/110_conditional_density_lift_and_dual_witness_xi_functional",
             "tracked_files": 79
           },
           "second": {
@@ -1450,12 +1450,12 @@
         {
           "first": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+            "root": "papers/110_conditional_density_lift_and_dual_witness_xi_functional",
             "tracked_files": 79
           },
           "second": {
             "repo": "theory_of_finite_quantum_mechanics",
-            "root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+            "root": "papers/110_conditional_density_lift_and_dual_witness_xi_functional",
             "tracked_files": 49
           },
           "same_relative_path_bytes": 41,
@@ -1560,7 +1560,7 @@
           },
           "second": {
             "repo": "theory_of_finite_quantum_mechanics",
-            "root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+            "root": "papers/110_conditional_density_lift_and_dual_witness_xi_functional",
             "tracked_files": 49
           },
           "same_relative_path_bytes": 49,
@@ -1602,7 +1602,7 @@
       "items": [
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/lggr_i_evaluated_path_kernels/zenodo_metadata.json",
+          "path": "papers/010_lggr_i_evaluated_path_kernels/zenodo_metadata.json",
           "blob": "3874e5a85177f96c9738cf11f97dd650d209c091",
           "sha256": "a3f4bfd4774bf850aa9ded3810386d8b939ec0362d79840b833ac5f072cf311d",
           "lines": 36,
@@ -1612,7 +1612,7 @@
         },
         {
           "repo": "omega_codex",
-          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/zenodo_metadata.json",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/010_lggr_i_evaluated_path_kernels/zenodo_metadata.json",
           "blob": "3874e5a85177f96c9738cf11f97dd650d209c091",
           "sha256": "a3f4bfd4774bf850aa9ded3810386d8b939ec0362d79840b833ac5f072cf311d",
           "lines": 36,
@@ -1626,12 +1626,12 @@
         {
           "first": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/lggr_i_evaluated_path_kernels",
+            "root": "papers/010_lggr_i_evaluated_path_kernels",
             "tracked_files": 87
           },
           "second": {
             "repo": "omega_codex",
-            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/010_lggr_i_evaluated_path_kernels",
             "tracked_files": 87
           },
           "same_relative_path_bytes": 80,
@@ -1699,7 +1699,7 @@
       "items": [
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/lggr_ii_organizational_gluing/zenodo_metadata.json",
+          "path": "papers/020_lggr_ii_organizational_gluing/zenodo_metadata.json",
           "blob": "dcaf2caa3dfcabcadf58579f108939592f7a451a",
           "sha256": "82061279f8178591d5abeb7735e9674ea0f91b0fff55eb5f6b8eb009052b33cf",
           "lines": 30,
@@ -1709,7 +1709,7 @@
         },
         {
           "repo": "omega_codex",
-          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing/zenodo_metadata.json",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/020_lggr_ii_organizational_gluing/zenodo_metadata.json",
           "blob": "dcaf2caa3dfcabcadf58579f108939592f7a451a",
           "sha256": "82061279f8178591d5abeb7735e9674ea0f91b0fff55eb5f6b8eb009052b33cf",
           "lines": 30,
@@ -1723,12 +1723,12 @@
         {
           "first": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/lggr_ii_organizational_gluing",
+            "root": "papers/020_lggr_ii_organizational_gluing",
             "tracked_files": 50
           },
           "second": {
             "repo": "omega_codex",
-            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/020_lggr_ii_organizational_gluing",
             "tracked_files": 50
           },
           "same_relative_path_bytes": 49,
@@ -1754,7 +1754,7 @@
       "items": [
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/lggr_iii_epk_gtla_overlay/zenodo_metadata.json",
+          "path": "papers/030_lggr_iii_epk_gtla_overlay/zenodo_metadata.json",
           "blob": "090f4a60282e696cfe3df37b149dfda299928080",
           "sha256": "0ce6a5be38b4d38b69c3cd405e823ce8e53d9382f9faca293e22650bfa3d7be6",
           "lines": 38,
@@ -1764,7 +1764,7 @@
         },
         {
           "repo": "omega_codex",
-          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_iii_epk_gtla_overlay/zenodo_metadata.json",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/030_lggr_iii_epk_gtla_overlay/zenodo_metadata.json",
           "blob": "090f4a60282e696cfe3df37b149dfda299928080",
           "sha256": "0ce6a5be38b4d38b69c3cd405e823ce8e53d9382f9faca293e22650bfa3d7be6",
           "lines": 38,
@@ -1778,12 +1778,12 @@
         {
           "first": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/lggr_iii_epk_gtla_overlay",
+            "root": "papers/030_lggr_iii_epk_gtla_overlay",
             "tracked_files": 53
           },
           "second": {
             "repo": "omega_codex",
-            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_iii_epk_gtla_overlay",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/030_lggr_iii_epk_gtla_overlay",
             "tracked_files": 53
           },
           "same_relative_path_bytes": 53,
@@ -1801,7 +1801,7 @@
       "items": [
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
+          "path": "papers/040_lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
           "blob": "bfe692d7ab3cda8aed83caec1247adc831f9732d",
           "sha256": "8e159ff6bb8d9c9d59a9ca1b4385150b49d4966cfb6a79ab06387574e5f0e68b",
           "lines": 39,
@@ -1811,7 +1811,7 @@
         },
         {
           "repo": "omega_codex",
-          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/040_lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
           "blob": "febe1e4c35d7b84948a0bc2cbca6100d00b5a5e9",
           "sha256": "971b5c4d5301ace670e9218ae4062544dd8ff2b2780da577a0b674369c1221e3",
           "lines": 39,
@@ -1845,12 +1845,12 @@
         {
           "first": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/lggr_iv_finite_presentations_completion_relative",
+            "root": "papers/040_lggr_iv_finite_presentations_completion_relative",
             "tracked_files": 40
           },
           "second": {
             "repo": "omega_codex",
-            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/040_lggr_iv_finite_presentations_completion_relative",
             "tracked_files": 40
           },
           "same_relative_path_bytes": 38,
@@ -1883,7 +1883,7 @@
       "items": [
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/lggr_v_local_green_global_red/.zenodo.json",
+          "path": "papers/050_lggr_v_local_green_global_red/.zenodo.json",
           "blob": "23e09bde6b43c1838ef625644a7e2f2d8006709e",
           "sha256": "f2bc70fee3148b62a69a20a5e86eefe0a64f8c387c148fbcff213bf5616636fb",
           "lines": 48,
@@ -1893,7 +1893,7 @@
         },
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/lggr_v_local_green_global_red/zenodo_metadata.json",
+          "path": "papers/050_lggr_v_local_green_global_red/zenodo_metadata.json",
           "blob": "23e09bde6b43c1838ef625644a7e2f2d8006709e",
           "sha256": "f2bc70fee3148b62a69a20a5e86eefe0a64f8c387c148fbcff213bf5616636fb",
           "lines": 48,
@@ -1903,7 +1903,7 @@
         },
         {
           "repo": "omega_codex",
-          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/.zenodo.json",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/050_lggr_v_local_green_global_red/.zenodo.json",
           "blob": "23e09bde6b43c1838ef625644a7e2f2d8006709e",
           "sha256": "f2bc70fee3148b62a69a20a5e86eefe0a64f8c387c148fbcff213bf5616636fb",
           "lines": 48,
@@ -1913,7 +1913,7 @@
         },
         {
           "repo": "omega_codex",
-          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/zenodo_metadata.json",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/050_lggr_v_local_green_global_red/zenodo_metadata.json",
           "blob": "23e09bde6b43c1838ef625644a7e2f2d8006709e",
           "sha256": "f2bc70fee3148b62a69a20a5e86eefe0a64f8c387c148fbcff213bf5616636fb",
           "lines": 48,
@@ -1927,12 +1927,12 @@
         {
           "first": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/lggr_v_local_green_global_red",
+            "root": "papers/050_lggr_v_local_green_global_red",
             "tracked_files": 56
           },
           "second": {
             "repo": "omega_codex",
-            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/050_lggr_v_local_green_global_red",
             "tracked_files": 56
           },
           "same_relative_path_bytes": 51,
@@ -1986,7 +1986,7 @@
       "items": [
         {
           "repo": "local_green_global_red_lggr",
-          "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/zenodo_metadata.json",
+          "path": "papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/zenodo_metadata.json",
           "blob": "cc5d29b5c9860d042de65ed7ee3ab69b900ab38b",
           "sha256": "521298c9e66d4d6fcd20901159a1e9c04834af3595ccb3c9f96c1c4355785091",
           "lines": 26,
@@ -1996,7 +1996,7 @@
         },
         {
           "repo": "omega_codex",
-          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/zenodo_metadata.json",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/zenodo_metadata.json",
           "blob": "cc5d29b5c9860d042de65ed7ee3ab69b900ab38b",
           "sha256": "521298c9e66d4d6fcd20901159a1e9c04834af3595ccb3c9f96c1c4355785091",
           "lines": 26,
@@ -2010,12 +2010,12 @@
         {
           "first": {
             "repo": "local_green_global_red_lggr",
-            "root": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+            "root": "papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing",
             "tracked_files": 45
           },
           "second": {
             "repo": "omega_codex",
-            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing",
             "tracked_files": 45
           },
           "same_relative_path_bytes": 44,
@@ -2048,7 +2048,7 @@
     },
     {
       "repo": "local_green_global_red_lggr",
-      "path": "papers/030_authority_firewall_and_verification_limits/zenodo_metadata.json",
+      "path": "papers/190_authority_firewall_and_verification_limits/zenodo_metadata.json",
       "blob": "08dab34b7d6f87406efefc126bb81f3818381fee",
       "sha256": "9ee103265809e1fde2557da04cf6d4d12fdc3ed77979c871995d4eda11848540",
       "title": "The Authority Firewall and Verification Limits: Structural Verification, Detector Adequacy, and Capability Non-Constructibility",

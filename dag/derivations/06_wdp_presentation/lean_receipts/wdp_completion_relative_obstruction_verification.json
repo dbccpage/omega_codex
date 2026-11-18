@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/CompletionRelativeObstruction.lean",
-  "source_sha256": "534a6cfc8128ae6a23be0bc67d1001529f78435d64a72277470ab764ded2f552",
+  "source_sha256": "d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

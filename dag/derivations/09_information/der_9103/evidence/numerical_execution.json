@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_d3_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information d3_ -- --include-ignored",
   "exit_code": 0,
   "tests_passed": 8,
@@ -12,7 +12,7 @@
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIFullResidual.lean": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820",
-    "code/rust/src/spine/information/lggr_full_residual.rs": "efa88258cc3e515cf163c310f8c01b6ec1e8d79ce1010c24a7e9c3e2a6ce0150",
+    "code/rust/src/spine/information/lggr_full_residual.rs": "2000f78036e5fff7767801debd79c2b4f49af7b5d67005c6fcb8e8d76e4b9e89",
     "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs": "4b44bd88d965ac867b6f0b64994899ee3f6540115dafbb84e3e6549da9ebcec9",
     "dag/derivations/09_information/der_9103/evidence/D3Oracle.lean": "ffcd78f89aec4b182f8be169af6a71d5cb37e8f638432f5bfc0471ce17ffbdfe",
     "dag/derivations/09_information/der_9103/evidence/comparison.tsv": "ddad0f09543788af1b1e898d41a21ef0ea4b3d031dcabb8861c79aad341abb96",
@@ -20,6 +20,6 @@
     "dag/derivations/09_information/der_9103/evidence/signed_comparison.tsv": "74f1dc85c5386e38090923dfc078b02ac67fa28d7582f900f0800976b2b37988",
     "dag/derivations/09_information/der_9103/evidence/theorem_types.txt": "e6c4bcc582236911caa573e4b1a66d986fc2c1ec260092efd6d0b3282652c820"
   },
-  "log_sha256": "ba73db891ef3b72a874a2d35591eb70a95c36190e01ec98858ff0586c830af7b",
+  "log_sha256": "88a872912297712ecc3a64bb162d7b512d205f370368b576cf1ad9fac0e55ae1",
   "scope": "One execution comparing all four terms and oriented defect counts on 65536 nonnegative and 1000 signed rational cases with actual Lean, plus G1, weight-domain, normalization and arithmetic controls."
 }

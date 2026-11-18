@@ -259,7 +259,7 @@ fn two_point_always_coboundary() -> bool {
 }
 
 fn same_assertion_receipt(root: &PathBuf) -> Value {
-    let base = root.join(PAPERS).join("013_same_assertion_benchmark").join("fixtures");
+    let base = root.join(PAPERS).join("140_same_assertion_benchmark").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -309,7 +309,7 @@ fn evaluate_packet(packet: &Value) -> Value {
 }
 
 fn evaluation_receipt(root: &PathBuf) -> Value {
-    let base = root.join(PAPERS).join("014_evaluation_authority_separation").join("fixtures");
+    let base = root.join(PAPERS).join("150_evaluation_authority_separation").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -346,7 +346,7 @@ fn evaluate_process(record: &Value) -> Value {
 }
 
 fn process_receipt(root: &PathBuf) -> Value {
-    let base = root.join(PAPERS).join("009_compressed_assertions_and_epistemic_integrity/editions/0.2").join("fixtures");
+    let base = root.join(PAPERS).join("100_compressed_assertions_and_epistemic_integrity/editions/0.2").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -393,7 +393,7 @@ fn evaluate_suppression(attempt: &Value) -> Value {
 }
 
 fn suppression_receipt(root: &PathBuf) -> Value {
-    let base = root.join(PAPERS).join("011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2").join("fixtures");
+    let base = root.join(PAPERS).join("120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -411,7 +411,23 @@ fn receipt(root: &PathBuf) -> Value {
     })
 }
 
-const PAPERS: &str = "atlas/archive/002_cognitive_warfare";
+const PAPERS: &str = "atlas/archive/100_cognitive_warfare";
+
+/// On-disk paper folder. `edition.paper` stays the historical name used by the migration copies.
+fn live_paper(paper: &str) -> &str {
+    match paper {
+        "013_same_assertion_benchmark" => "140_same_assertion_benchmark",
+        "014_evaluation_authority_separation" => "150_evaluation_authority_separation",
+        "009_compressed_assertions_and_epistemic_integrity/editions/0.2" => {
+            "100_compressed_assertions_and_epistemic_integrity/editions/0.2"
+        }
+        "011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2" => {
+            "120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2"
+        }
+        _ => paper,
+    }
+}
+
 /// Migration copies of the fixtures; they must stay byte-identical to the papers' own.
 const MIGRATED_FIXTURES: &str = "dag/derivations/cw_migration/source/atlas/archive";
 const TOOLCHAIN: &str = "leanprover/lean4:v4.35.0";
@@ -516,7 +532,7 @@ fn read_text(path: &Path) -> Result<String, String> {
 
 /// Compile one module and audit its axioms against the committed receipt.
 fn replay_lean(lean: &[String], root: &Path, build: &Path, edition: &Edition) -> Result<Value, String> {
-    let paper = root.join(PAPERS).join(edition.paper);
+    let paper = root.join(PAPERS).join(live_paper(edition.paper));
     let source = paper.join(edition.module);
     let mut argv = lean.to_vec();
     argv.extend([
@@ -561,7 +577,7 @@ fn replay_lean(lean: &[String], root: &Path, build: &Path, edition: &Edition) ->
 /// migration copy must be byte-identical.
 fn check_fixture_roles(root: &Path, edition: &Edition, fresh: &Value) -> Result<(), String> {
     for role in ["positive", "negative"] {
-        let fixture = root.join(PAPERS).join(edition.paper).join("fixtures").join(format!("{role}.json"));
+        let fixture = root.join(PAPERS).join(live_paper(edition.paper)).join("fixtures").join(format!("{role}.json"));
         let migrated = root.join(MIGRATED_FIXTURES).join(edition.paper).join("fixtures").join(format!("{role}.json"));
         let read_bytes = |path: &Path| fs::read(path).map_err(|error| format!("{}: {error}", path.display()));
         if read_bytes(&fixture)? != read_bytes(&migrated)? {
@@ -612,7 +628,7 @@ fn replay(root: &Path) -> Result<Value, String> {
     for edition in &EDITIONS {
         let part = &fresh[edition.key];
         check_fixture_roles(root, edition, part)?;
-        let committed_path = root.join(PAPERS).join(edition.paper).join(edition.json_receipt);
+        let committed_path = root.join(PAPERS).join(live_paper(edition.paper)).join(edition.json_receipt);
         if !committed_path.is_file() {
             return Err(format!("{}: missing receipt {}", edition.name, committed_path.display()));
         }

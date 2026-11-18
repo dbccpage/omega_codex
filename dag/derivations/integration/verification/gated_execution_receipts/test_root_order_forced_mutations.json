@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_root_order_forced_mutations.rs",
+  "nodes": [
+    "DER-11503"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_root_order_forced_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "bb7480a0f078ac452abc5fbfe85b82f3f87b5182",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:41:57+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_root_order_forced_mutations.rs": "60b800291357f3f3d6b56fe15b23b0894fff7d7f896eccd8ad2f5c62d171e657",
+    "dag/derivations/10_quantum_intake/phase_kernels/root_order_forced/lean.json": "4771595fc6598add6f365c0ca4d9a1b5688ff196f5034e1614a728df459760f3",
+    "lean4/PhaseKernels/RootOrderForced.lean": "afb2fc4e5f4ff1c9fd26800879c8e949786e0755011350c0932c81aa033a4f57"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

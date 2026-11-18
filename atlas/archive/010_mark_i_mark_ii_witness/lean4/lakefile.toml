@@ -1,0 +1,9 @@
+name = "markWitness"
+version = "0.1.0"
+defaultTargets = ["MarkWitnessFinite", "ConditionalBookkeeping"]
+
+[[lean_lib]]
+name = "MarkWitnessFinite"
+
+[[lean_lib]]
+name = "ConditionalBookkeeping"

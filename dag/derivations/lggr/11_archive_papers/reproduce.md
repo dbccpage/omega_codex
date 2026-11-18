@@ -16,9 +16,9 @@ unchanged once you `cd atlas/archive/papers/<package>`.
 
 | Package | Archived command | Current command |
 |---|---|---|
-| LGGR VII | `python -m unittest discover -s papers/lggr_vii_projection_residuals_and_witness_composition/code/tests` | `python -m unittest discover -s atlas/archive/papers/lggr_vii_projection_residuals_and_witness_composition/code/tests` |
-| LGGR VIII | `python -m unittest papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/code/tests/test_lggr_viii_core.py` | `python -m unittest atlas/archive/papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/code/tests/test_lggr_viii_core.py` |
-| LGGR VIII | `cd papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4 && lake build` | `cd atlas/archive/papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4 && lake build` |
+| LGGR VII | `python -m unittest discover -s papers/070_lggr_vii_projection_residuals_and_witness_composition/code/tests` | `python -m unittest discover -s atlas/archive/papers/070_lggr_vii_projection_residuals_and_witness_composition/code/tests` |
+| LGGR VIII | `python -m unittest papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/code/tests/test_lggr_viii_core.py` | `python -m unittest atlas/archive/papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/code/tests/test_lggr_viii_core.py` |
+| LGGR VIII | `cd papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4 && lake build` | `cd atlas/archive/papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4 && lake build` |
 
 All three current commands were run on 2026-11-14 and pass (Python 3.13, Lean 4.35.0).
 

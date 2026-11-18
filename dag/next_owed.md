@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
+Open obligations: 2600. Ready now: 2245. Second wave: 80. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -17,23 +17,23 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 | R2 | 5 | 0 |
 | R3 | 14 | 0 |
 | R4 | 9 | 0 |
-| R5 | 2 | 2 |
+| R5 | 4 | 2 |
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
-| B-PHYS | 4 | 0 |
-| B-GEO | 4 | 0 |
-| B-GOV | 1 | 0 |
+| B-PHYS | 10 | 1 |
+| B-GEO | 9 | 0 |
+| B-GOV | 3 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 54 | 0 |
-| B-INTAKE | 2119 | 77 |
+| NONE | 72 | 0 |
+| B-INTAKE | 2090 | 77 |
 
 ## R1
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-201 | 0 | 2 | Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a on… |
+| OWE-201 | 0 | 3 | Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a on… |
 
 ## R2
 
@@ -84,6 +84,8 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 |---|---:|---:|---|
 | OWE-47 | 4 | 1 | Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Tw… |
 | OWE-49 | 2 | 4 | A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n |
+| OWE-10200 | 0 | 2 | Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower |
+| OWE-10201 | 0 | 1 | Existence of a compression of the cyclic presentation without the divisibility terms |
 
 ## R6
 
@@ -105,43 +107,56 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-21 | 2 | 2 | Decision procedure for a stake demand at a rung regime over its finitely many well-formed contexts |
+| OWE-51 | 0 | 3 | P versus NP relative to a Turing cost model: open |
 | OWE-25 | 0 | 2 | Label-map capability separating stake rules that read one observable (finer capability count) |
 | OWE-27 | 0 | 2 | Class count of a rung regime as a number: equal length of any two representative lists |
 | OWE-52 | 0 | 2 | Cook-Levin: SAT is NP-complete under the Turing cost model (imported) |
+| OWE-119 | 0 | 2 | Hardness of the search over an admitted family of presentations against the unpresented problem: open |
 | OWE-22 | 0 | 1 | Converse of the unary Boolean separation check for rung regimes whose forms all have arity one |
 | OWE-24 | 0 | 1 | Behavioural simulation between engine declarations and whether the 144-member class has an initial member |
-| OWE-51 | 0 | 1 | P versus NP relative to a Turing cost model: open |
 | OWE-53 | 0 | 1 | q-colouring (q at least 3) and MAX-CUT are NP-complete (imported) |
 | OWE-54 | 0 | 1 | Turing step counts satisfy the declared cost-model laws with polynomial overhead |
 | OWE-55 | 0 | 1 | A fixed interpreter machine in the rewriting model (host import) |
 | OWE-57 | 0 | 1 | Output decoding of the fixed interpreter at the TM0 level: open |
 | OWE-62 | 0 | 1 | InP and NP over the Turing cost model coincide with the standard classes P and NP |
 | OWE-63 | 0 | 1 | Halting obstruction for computable deciders: the allowed class is the class of computable predicates |
-| OWE-119 | 0 | 1 | Hardness of the search over an admitted family of presentations against the unpresented problem: open |
 
 ## B-PHYS
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-61 | 5 | 1 | Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices |
+| OWE-10300 | 4 | 1 | Why a readout should keep weight, up to one scale, under the two-sector mixing map for every state |
 | OWE-60 | 2 | 1 | Uniform quantum circuits and BQP as a conditional branch |
-| OWE-46 | 0 | 2 | Smooth tier of the Noether ladder: invariance and stationarity over real configurations |
 | OWE-9000 | 0 | 1 | Candidate count for peeling: trial points, contraction rank, and a row in the annihilator |
+| OWE-9500 | 0 | 1 | Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500) |
+| OWE-9501 | 0 | 1 | Root order forced for every modulus M, not only within the tested bounds |
+| OWE-9502 | 0 | 1 | Place-dependent kernels that keep mass and self-compose, beyond p = 5, with the equivalence fixed |
+| OWE-9503 | 0 | 1 | A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime |
+| OWE-9504 | 0 | 1 | For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms |
+| OWE-10800 | 0 | 1 | Fibre sizes of a report are kept by a reversible step on every finite carrier |
 
 ## B-GEO
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-09 | 5 | 5 | Cross-Orbit Positive Cochain Weight Ratio Selection on Non-Transitive Quotients (OQ-07 / RT-11) |
+| OWE-10706 | 1 | 1 | Any limit: refinement of box or simplicial complexes toward a smooth geometry |
+| OWE-10708 | 0 | 2 | Loop readout over several steps: transport composed round a closed path of steps |
 | OWE-58 | 0 | 1 | Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes |
 | OWE-9030 | 0 | 1 | On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced … |
 | OWE-9301 | 0 | 1 | Least shift sum against Phi_1 for tables that are not antisymmetric |
+| OWE-10701 | 0 | 1 | Simplicial Regge step with length-dependent angles, and a boundary term |
+| OWE-10704 | 0 | 1 | Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex |
+| OWE-10705 | 0 | 1 | Coupling to matter: no stress-energy source enters any finite gravity node |
 
 ## B-GOV
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-121 | 0 | 1 | The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Aut… |
+| OWE-11000 | 0 | 1 | The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it re… |
+| OWE-11001 | 0 | 1 | When distinct origins are statistically independent: a declared joint error model and its test |
 
 ## B-AUDIT
 
@@ -189,25 +204,25 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 | OWE-5007 | 0 | 2 | Unrestated helpers of the eighth seed |
 | OWE-5019 | 0 | 2 | Unrestated helpers of the twentysecond seed |
 | OWE-5020 | 0 | 2 | Unrestated helpers of the twentythird seed |
+| DER-10568 | 0 | 1 | Derivation-unit catalogue copied, no check binds it yet |
+| DER-10569 | 0 | 1 | Observer editions, Bell replay, and obligation fixtures copied |
+| DER-10570 | 0 | 1 | Report memory, admission, and comparison-horizon notes copied |
+| DER-10571 | 0 | 1 | Query and intervention planning notes copied |
+| DER-10572 | 0 | 1 | Deficiency and recovery certificate notes copied |
+| DER-10573 | 0 | 1 | Gluing, cycle, and cochain repair notes copied |
+| DER-10574 | 0 | 1 | Programme claim ledger and experiment protocols copied, no check binds them yet |
+| DER-10581 | 0 | 1 | Observer-context replay fixtures copied, no check binds them yet |
+| DER-10582 | 0 | 1 | Institution replay fixtures copied, no check binds them yet |
+| DER-10583 | 0 | 1 | Deception-correction replay fixtures copied, no check binds them yet |
+| DER-10584 | 0 | 1 | Situated-practice replay fixtures copied, no check binds them yet |
+| DER-10585 | 0 | 1 | Finite-cover replay fixtures copied, no check binds them yet |
+| DER-10586 | 0 | 1 | Archive reading and owed-node census copied, no check binds it yet |
 | OWE-8000 | 0 | 1 | Contextual fraction against half an L1 distance stays unreconstructed |
 | OWE-8001 | 0 | 1 | Live-memory trials and native logs are host observations |
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
 | OWE-8003 | 0 | 1 | Real Lipschitz envelopes and real simplex certificates stay unreconstructed |
-| OWE-8004 | 0 | 1 | Paper 001 host trial logs are observations |
-| OWE-8005 | 0 | 1 | Statistical readings of the fibre and query files stay owed |
-| OWE-8006 | 0 | 1 | Variance and institutional hypotheses stay unformalized |
-| OWE-8007 | 0 | 1 | Paper 002 host logs are observations |
-| OWE-8008 | 0 | 1 | The choice-bearing image decoder stays unported |
-| OWE-8009 | 0 | 1 | Operator bounds and continuum shadows stay unformalized |
-| OWE-8010 | 0 | 1 | Paper 003 host logs are observations |
-| OWE-8011 | 0 | 1 | Choice-bearing source proofs stay unported |
-| OWE-8012 | 0 | 1 | Campaign, dating, and institutional prose stay unformalized |
-| OWE-8013 | 0 | 1 | Host logs and the remaining search tables stay observations |
-| OWE-8014 | 0 | 1 | The choice-bearing transport direction stays unported |
-| OWE-8015 | 0 | 1 | Repair prose and pedagogy stay unformalized |
-| OWE-8016 | 0 | 1 | Host logs for papers 009 through 014 stay observations |
 
-14 more ready in NONE.
+32 more ready in NONE.
 
 ## B-INTAKE
 
@@ -239,4 +254,4 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 | OWE-3023 | 0 | 1 | Tsirelson bound (legacy CW form) |
 | OWE-3024 | 0 | 1 | CF <= (160/17) N_min for n >= 64 |
 
-2094 more ready in B-INTAKE.
+2065 more ready in B-INTAKE.

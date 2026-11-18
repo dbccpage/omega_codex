@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/FiniteToContinuum/FiniteCyclicDuality.lean",
-  "source_sha256": "a8d3d416a99a75d5eda2f15e3970f84e095380dcb4305db9e3fa0f96f972d696",
+  "source_sha256": "afd55be5b7fa846cd15327326f8c985352fb953b5de922ed4b6132ee400bca5f",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

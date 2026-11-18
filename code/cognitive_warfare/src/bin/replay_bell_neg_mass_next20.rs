@@ -7,7 +7,7 @@
 //!
 //! The receipt's `source` and `command` fields record the archived identity of
 //! the replay: the source path inside the archived Cognitive Warfare repository
-//! (now under `atlas/archive/002_cognitive_warfare/`) and the archived replay
+//! (now under `atlas/archive/100_cognitive_warfare/`) and the archived replay
 //! command. They are compared as recorded.
 
 use inquiry_boundary::archived_lean::{execute, repository_root, split_lines, Scratch, PROCESS_TIMEOUT};
@@ -25,7 +25,9 @@ use std::{
 /// The source path relative to the archive root of either repository.
 const PAPER_PATH: &str =
     "003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/BellNegMass.lean";
-const ARCHIVE: &str = "atlas/archive/002_cognitive_warfare";
+const PAPER_ON_DISK: &str =
+    "040_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/BellNegMass.lean";
+const ARCHIVE: &str = "atlas/archive/100_cognitive_warfare";
 const RECORDED_ARCHIVE: &str = "atlas/archive";
 const RECORDED_COMMAND: &str = "python dag/derivations/bell_neg_mass_next20/replay_next20.py";
 const RECEIPT: &str = "dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json";
@@ -80,7 +82,7 @@ fn render(source: &str, digest: &str, reports: &BTreeMap<&str, String>) -> Strin
 
 fn run(write_receipt: bool) -> Result<bool, String> {
     let root = repository_root()?;
-    let source_path = root.join(ARCHIVE).join(PAPER_PATH);
+    let source_path = root.join(ARCHIVE).join(PAPER_ON_DISK);
     let source = fs::read(&source_path).map_err(|error| format!("{}: {error}", source_path.display()))?;
     let digest = format!("{:x}", Sha256::digest(&source));
     if digest != SOURCE_SHA256 {

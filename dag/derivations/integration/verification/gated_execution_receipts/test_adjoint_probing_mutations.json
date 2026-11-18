@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_adjoint_probing_verification.json": "ac2164da1c4ca63153009e718c6d87036662bb398e05d82ade733ed03725ba61",
-    "lean4/WitnessedDifference/AdjointProbing.lean": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f",
+    "lean4/WitnessedDifference/AdjointProbing.lean": "0259bcd1df3760294ad60f1f1dcb5a2e317f4ad6aa48c83d5eddb4de869824cc",
     "tests/test_adjoint_probing_mutations.py": "b29234925a1f1b11699c6be77339e9d28406cdc26cbdd4ab0815474c3e8c6c9d"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
