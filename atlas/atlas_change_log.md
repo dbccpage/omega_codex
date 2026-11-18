@@ -6,6 +6,14 @@
 
 Registered `lean4/WitnessedDifference/PowerChartSelector.lean` (27 theorems, core only, imports WitnessedDifference.TwoMoves, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/power_chart_selector.rs`. For exponent p >= 1 and positive weights, the chart w0 |a|^p + w1 |b|^p keeps weight under (a, b) to (a + b, a - b) exactly when the weights are equal and p = 2, at scale 2. L1, unequal weights, exponent 0, zero weights and the swap are recorded as countermodels. Inside this class the laws OWE-15 and OWE-14 name hold; OWE-16 does not follow. Four-point Parseval on Gaussian integers is checked. The term the selector rests on, `mixing_weight_keeping_terms`, is owed by OWE-10300, which bears on IMG-03. No obligation is discharged.
 
+## Maps test, first run (Milestone 2)
+
+[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+
+Added the Lean module OmegaCodex.ReadoutDescent (16 theorems, propext only), the Rust checker code/rust/src/presentation/maps_test.rs and its runner, and two run receipts. Run 001 checked 5,146 claims on Z/n, n <= 24, with no disagreement; off the terms all 216 descents with d not dividing m had m = n, which led to the general theorem mod_descends_iff_general, checked in run 002 (5,673 claims, no disagreement). Nothing was deleted.
+
+[DER-12201](atlas_claim_ledger.md#der-12201) adds run 003 on phase histograms (Lean module OmegaCodex.HistogramDescent, 10 theorems): Flat descends to Z[x]/(Phi_p) and not to F_11, and the F_l report factors through the characteristic-zero one iff Phi_p(z) = 0 mod l, the converse found by the run. [OWE-10200](atlas_claim_ledger.md#owe-10200) is narrowed to the families still owed.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
