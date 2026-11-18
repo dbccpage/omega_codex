@@ -24,13 +24,13 @@ fn dec_nat(bits: &[bool]) -> Option<(u32, usize)> {
         if *b {
             return Some((n, i + 1));
         }
-        n += 1;
+        n = n.checked_add(1)?;
     }
     None
 }
 
 fn enc_list(w: &[u32]) -> Vec<bool> {
-    let mut v = enc_nat(w.len() as u32);
+    let mut v = enc_nat(u32::try_from(w.len()).expect("word length fits u32"));
     for &a in w {
         v.extend(enc_nat(a));
     }
@@ -49,7 +49,7 @@ fn dec_list(bits: &[bool]) -> Option<(Word, usize)> {
 }
 
 fn enc_rules(rules: &Rules) -> Vec<bool> {
-    let mut v = enc_nat(rules.len() as u32);
+    let mut v = enc_nat(u32::try_from(rules.len()).expect("rules length fits u32"));
     for (l, r) in rules {
         v.extend(enc_list(l));
         v.extend(enc_list(r));
@@ -71,7 +71,7 @@ fn dec_rules(bits: &[bool]) -> Option<(Rules, usize)> {
 }
 
 fn enc_cert(c: &[Move]) -> Vec<bool> {
-    let mut v = enc_nat(c.len() as u32);
+    let mut v = enc_nat(u32::try_from(c.len()).expect("certificate length fits u32"));
     for &(i, k) in c {
         v.extend(enc_nat(i));
         v.extend(enc_nat(k));
@@ -163,8 +163,14 @@ fn verify(bits: &[bool]) -> (bool, u64) {
 }
 
 fn budget(n: usize) -> u64 {
-    let m = n as u64 + 1;
-    5 * m * m * m
+    let m = u64::try_from(n)
+        .ok()
+        .and_then(|v| v.checked_add(1))
+        .expect("budget length fits u64");
+    m.checked_mul(m)
+        .and_then(|m2| m2.checked_mul(m))
+        .and_then(|m3| 5u64.checked_mul(m3))
+        .expect("budget fits u64")
 }
 
 #[test]
