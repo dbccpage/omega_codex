@@ -55,7 +55,9 @@ defaultTargets = [
   "CognitiveWarfareSource",
   "BookedPhase",
   "CheapPhases",
-  "UnnamedStructureC2"
+  "UnnamedStructureC2",
+  # Milestone 5 (DER-11500..11505): phase kernels and the Gauss-sum norm; core only.
+  "PhaseKernels"
 ]
 
 [[lean_lib]]
@@ -885,3 +887,16 @@ roots = [
 name = "SnfRetirement"
 srcDir = "lean4"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
+
+# Milestone 5, Dynamics (DER-11500..11505): phase kernels on Z/p and the Gauss-sum norm; core only.
+[[lean_lib]]
+name = "PhaseKernels"
+srcDir = "lean4"
+roots = [
+  "PhaseKernels.QuadraticMassKeeping",
+  "PhaseKernels.GaussNorm",
+  "PhaseKernels.QuadraticCycle",
+  "PhaseKernels.RootOrderForced",
+  "PhaseKernels.HbarTurnQuantum",
+  "PhaseKernels.PlaceCostP5"
+]

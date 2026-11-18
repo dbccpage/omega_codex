@@ -32,6 +32,8 @@
     or physical value of hbar is forced.
 -/
 
+namespace HbarTurnQuantum
+
 def D (N : Nat) : Nat := if N % 2 = 1 then N else 2 * N
 
 def WD (N M A : Nat) : Prop := M ∣ 2 * A * N ∧ M ∣ A * N * N
@@ -222,3 +224,5 @@ theorem coefficient_phase_not_forced :
     rcases h with rfl | rfl | rfl | rfl <;> decide
 
 #print axioms coefficient_phase_not_forced
+
+end HbarTurnQuantum

@@ -42208,3 +42208,102 @@ In lean4/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivatio
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/der_11040_disjoint_additive_gauge.md) · [Lean](../lean4/WitnessedDifference/DisjointAdditiveGauge.lean) · [Lean receipt](../dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json) · [Rust module](../code/rust/src/spine/information/disjoint_additive_gauge.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Stands beside: [TFQ-0357](#tfq-0357)
+
+<a id="der-11500"></a>
+
+## DER-11500 · The quadratic step cost keeps mass at every odd prime, and plane waves are its eigenvectors
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/QuadraticMassKeeping.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound; restates the Scalars, sumTo and pow toolkit of DER-176). Terms: S is a commutative ring with one and no zero divisors, z has exact order p, p is an odd prime given as Euclid's property over Int and p not dividing 2, and the phase of an integer k is zp k = z^(k mod p). For c(d) = alpha d^2 + beta d + gamma with p not dividing alpha and y, y' distinct mod p, the rows of K(y, x) = z^(c(x - y)) pair to zero: the sum over x < p of z^(c(x - y) - c(x - y')) is 0 (row_orth); each row pairs with itself to p ones (row_diag). Read with conj z = z^(-1), these say K K* = p I; that reading is a further term (the pairing of IMG-03). If p divides 4 a w - 1, the sum over x of z^(a (x - y)^2 + k x) is G(a) z^(k y - w k^2) with G(a) the sum over x of z^(a x^2) (plane_wave, which needs only z^p = 1). Fixture: Z/7 with z = 2 of order 3. Rust, integers only, zero in Z[z] read in characteristic zero: over all p^p cost tables at p = 3, 5, 7 exactly the quadratic tables keep mass (18, 100 and 294 of them); the reading 'all counts equal' agrees with reduction modulo Phi_5 on all 3125 tables at p = 5; the plane-wave law holds as an identity of count vectors to p = 11, and for the general cost to p = 7. Controls: the cubic d^3 fails at p = 7, the doubled spatial factor of an earlier draft fails exactly when p does not divide k y, and at the composite modulus 9 mass keeping holds exactly when 3 does not divide alpha. The converse for every odd prime (mass keeping forces a quadratic cost) is a cited theorem on planar functions and stays owed as OWE-9500. Known results; no novelty is claimed. Five statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/QuadraticMassKeeping.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/quadratic_mass_keeping/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/quadratic_mass_keeping.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_quadratic_mass_keeping.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_quadratic_mass_keeping_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11501"></a>
+
+## DER-11501 · Gauss-sum norm: a quadratic Gauss sum times its partner sum is p at every odd prime
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/GaussNorm.lean (new; core only, axioms within propext and Quot.sound; imports PhaseKernels.QuadraticMassKeeping, DER-11500). On the terms of DER-11500, for c(d) = alpha d^2 + beta d + gamma with p not dividing alpha, G, the sum over x < p of z^(c(x)), and its partner G-, the sum over x < p of z^(-c(x)), satisfy G G- = p ones (gauss_norm). Route: expand the product into a double sum of z^(c(x) - c(y)), shift the inner sum by y (shift_invariant), exchange the sums (sum_comm), and apply row_orth to every nonzero shift and row_diag to shift 0 (sum_first). Read with conj z = z^(-1), so that G- = conj G, this is |G(alpha, beta)|^2 = p, the prime-field part of OWE-3123; that reading is a term. Fixture: the terms are met together by Z/7, z = 2, p = 3, where G G- = 3 by decide. Rust: G G- = p in Z[z] for every odd prime p up to 31, every alpha not 0 mod p and every beta, with Phi_p computed by exact division. Controls for each term: alpha = 0 gives p^2 or 0, p = 2 gives 0 (G = 1 + z = 0), and the composite modulus 9 with alpha = 3 gives G = 3 + 6 z^3 and the product 27. Checked in Rust only, for p up to 31 and not in Lean: the sign law g_p^2 = (-1)^((p-1)/2) p. The prime-power fields of OWE-3123 and the sign law for every p stay owed there. Known result (Gauss); no novelty is claimed. Four statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/GaussNorm.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/gauss_norm/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/gauss_norm.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_gauss_norm.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_gauss_norm_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11502"></a>
+
+## DER-11502 · The quadratic step returns after exactly p steps, up to the Gauss scalar
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/QuadraticCycle.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound). For an odd prime p (IsPrime) and p not dividing a, with the eigenphase e of mode k given by p dividing 4 a e + t k^2: mode k is in step with mode 0 after t ticks exactly when p divides t k^2 (realign_iff); for p not dividing k, exactly when p divides t (mode_period); all modes at once exactly when p divides t (all_modes_period), so no 0 < t < p works (least_period), and a sets the phases, not the period. Shift eigenvectors are exactly the multiples f(0) lam^x of the waves lam^x with lam^p = 1, when f(0) cancels (eigen_is_wave, eigen_root, wave_is_eigen). Decided on the kernel itself: K^t is a scalar at t = p and at no 0 < t < p for p = 3, 5 (every a) and p = 7 (a = 1, 3, 6), and at no t up to 2p for a = p at p = 3, 5, nor up to 8 for a = 1 at p = 2 (p3_a1 to p2_a1_never). So p is the projective period: K^p = G(a)^p I, not I, and U = K / G(a) has period p. Rust: the least scalar power is p for p up to 13 and every a; no scalar power for a a multiple of p (to t = p + 1) or at p = 2; plane waves are eigenvectors with eigenvalue z^e G(a), 4 a e + k^2 = 0 mod p; every lam with coefficients in [-2, 2] and lam^p = 1 is a power of z (p = 3, 5, 7); G G* = p and K^p = G(a)^p I for p up to 11 (p = 3: K^3 = (-3 - 6 z) I); with a linear term b the mode -2b stays in step with mode 0. Known results; no novelty is claimed. Four statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/QuadraticCycle.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/quadratic_cycle/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/quadratic_cycle.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_quadratic_cycle.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_quadratic_cycle_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11503"></a>
+
+## DER-11503 · Which root order mass keeping forces on few sites, within bounded censuses
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/RootOrderForced.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext; the censuses are decided by decide +kernel). Shift-invariant kernels K(x, y) = z^(c(y - x)) on Z/N with c(0) = 0 and z of exact order M; mass keeping is decided as divisibility of every row-pairing count polynomial by Phi_M (characteristic-zero terms). Decided: Phi_12, Phi_8 and Phi_6 (phi_checks); N = 2, M up to 16: keepers exist exactly when 4 divides M, two of them, inside the order-4 subgroup, none self-composing; N = 3, M up to 12: exactly when 3 divides M, six of them, all self-composing, all inside order 3; N = 5, M up to 6: only M = 5, twenty, all self-composing, inside order 5; five sixth roots can sum to zero; N = 4, M up to 8: keepers at every even M, none self-composing, with the rival circ(1, 1, 1, -1). Rust replays the larger ranges, N = 2 to M = 24, N = 3 to 30, N = 5 to 20 and N = 7 to 14 (Rust only); the p = 5 keepers are exactly a d^2 + b d; N = 4, 6, 8 keep mass without self-composing, and their phases leave the small subgroups as M grows (N = 8, M = 8: 32 of 64 use order 8). These are bounded censuses: no reduction from an arbitrary M to the tested bounds is given, and that stays owed as OWE-9501. Four statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/RootOrderForced.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/root_order_forced/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/root_order_forced.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_root_order_forced.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_root_order_forced_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11504"></a>
+
+## DER-11504 · The least number of phase units per turn is forced on Z/N; the coefficient phase is not
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/HbarTurnQuantum.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound). For the cost A d^2 on Z/N with phases of order M: if the cost is a function of d mod N (WD: M divides 2 A N and A N^2) and the arithmetic orthogonality test holds (Orth: M does not divide 2 A u for 0 < u < N), then the reduced denominator M / gcd(A, M) is D(N), which is N for odd N and 2N for even N (core_force, forced_denominator); D(N) divides M (least_units) and is reached at A = 1 (attained). Relabelling (M, A) to (k M, k A) keeps both tests and every readout (relabel_WD, relabel_Orth, relabel_readout, units_not_forced), so M depends on the cost-unit convention; at N = M = 5 both A = 1 and A = 2 pass, with readouts 1/5 and 2/5 of a turn at displacement 1 (coefficient_phase_not_forced). The denominator is forced on these terms, the numerator is not, and no physical value of hbar is claimed. At N = 4 four units per turn fail (the z = i kernel of DER-345) and eight are needed. Rust: exact mass keeping in Z[zeta_M] (reduction modulo Phi_M) agrees with Orth for every well-defined (N, M, A) with N up to 8 and M up to 24; every keeper has reduced denominator D(N), and the least M is D(N) = 1, 4, 3, 8, 5, 12, 7, 16. In Lean the step from Orth to K K* = N I is a term; Rust checks both directions on the stated range only. Four statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/HbarTurnQuantum.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/hbar_turn_quantum/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/hbar_turn_quantum.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_hbar_turn_quantum.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_hbar_turn_quantum_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11505"></a>
+
+## DER-11505 · Place-dependent costs at p = 5: kernels that keep mass outside the fixed-coordinate quadratic family
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/PhaseKernels/PlaceCostP5.lean (moved from the review of PR #293; standalone, core only, axioms within propext and Quot.sound). At p = 5 the kernel W(x, y) = x sigma(y), with sigma exchanging 1 and 2, keeps mass: every pair of rows hits each difference residue once (rows_flat). Its mixed differences (2, 4, 2, 1, 1) are not constant (mixed_W, second_c), while every member a (y - x)^2 + b (y - x) + f(y) - f(x) + g(x) of the fixed-coordinate family has constant mixed difference -2a (rep_mixed), so W is outside the family already on six points (Wz_eq_W, not_rep). The site-permuted quadratic (sigma(y) - sigma(x))^2 keeps mass (conjugated_rows_flat), squares to G(2) times a phase kernel as an exact count identity (conjugated_square_count_identity, with G(2) not zero: gauss_two_counts_not_flat), and is also outside the family (conjugated_mixed_differences, conjugatedQuadraticZ_eq, conjugated_not_rep); it does not refute equivalence classes that allow an arbitrary simultaneous site relabelling. Rust: p = 3 has no permutation kernel outside the family and p = 5 has 100 of 120; no sigma kernel self-composes; at p = 3, of all 3^9 place-dependent tables 486 keep mass, 324 of those self-compose and 18 are translation invariant; the complete p = 5 census modulo diagonal conjugacy and global phase has 144 dephased tables, 90,000 profiles and 480 accepted, matching a finite classification. Controls: onsite phases change the spectrum, the finite field F_11 breaks the histogram converse, and at p = 7 W = x y + 2 y^2 self-composes once while its factor K' squares to 7 J, so self-composition is not closed under repeated squaring. The p = 5 census is Rust only; the classification beyond p = 5 and the class that contains all iterates stay owed as OWE-9502. Five statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · [Lean](../lean4/PhaseKernels/PlaceCostP5.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/phase_kernels/place_cost_p5/lean.json) · [Rust module](../code/rust/src/spine/information/phase_kernels/place_cost_p5.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_place_cost_p5.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_place_cost_p5_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-9500"></a>
+
+## OWE-9500 · Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500)
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+OWED: for every odd prime p and every function c on Z/p, if the shift-invariant kernel z^(c(y - x)) keeps mass in Z[zeta_p] (characteristic zero), then c(d) = a d^2 + b d + e with a not 0 mod p. DER-11500 carries the forward direction in Lean and checks the converse by census at p = 3, 5, 7 only. The converse is a known theorem on planar functions over prime fields (Gluck 1990; Ronyai and Szonyi 1989; Hiramine 1989; Theorem 2.2 of Minami and Nakagawa 2008), cited and not checked here. Reading mass keeping as 'all counts equal' needs Phi_p to be the minimal polynomial of zeta_p, which fails in a finite field (F_11, z = 3). Owed: a Lean statement, or a record of why the cited theorem is enough for the dynamics milestone.
+
+- [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · raised by [DER-11500](#der-11500)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-9501"></a>
+
+## OWE-9501 · Root order forced for every modulus M, not only within the tested bounds
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+OWED: DER-11503 decides which root orders M admit shift-invariant mass-keeping kernels on Z/N only for bounded M (N = 2 to M = 16 in Lean and 24 in Rust; N = 3 to 12 and 30; N = 5 to 6 and 20; N = 7 to 14 in Rust only). Owed: for N = 2 and for every odd prime N, keepers exist exactly when D(N) divides M and every phase lies in the subgroup of order D(N), for every M; or a reduction from an arbitrary M to a bounded census. DER-11504 forces the reduced denominator of the quadratic coefficient for every M; this asks the same for every cost table, with the even-site rivals (N = 4, 6, 8) kept apart.
+
+- [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · raised by [DER-11503](#der-11503)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-9502"></a>
+
+## OWE-9502 · Place-dependent kernels that keep mass and self-compose, beyond p = 5, with the equivalence fixed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+OWED (milestone 5.3): classify the place-dependent kernels K(x, y) = z^(W(x, y)) on Z/p that keep mass and self-compose (K K is a nonzero scalar times a phase kernel), beyond the complete p = 5 census of DER-11505, with the equivalence stated: diagonal gauge, global phase and simultaneous site relabelling, with onsite phases kept apart. State the larger class that contains the iterates: at p = 7, W = x y + 2 y^2 self-composes once while its factor K' squares to 7 J, outside the all-entry-phase class. The p = 5 census is checked in Rust only; a Lean statement of it is also owed. The swarm3 problem experiments/swarm3/problems/phase_kernels_place_cost.md poses the question.
+
+- [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md) · raised by [DER-11505](#der-11505)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))

@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Milestone 5: phase kernels and the Gauss-sum norm
+
+[DER-11500](atlas_claim_ledger.md#der-11500) through [DER-11505](atlas_claim_ledger.md#der-11505), with [OWE-9500](atlas_claim_ledger.md#owe-9500) through [OWE-9502](atlas_claim_ledger.md#owe-9502). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+
+Registered the phase-kernel results of PR #293 (moved from `phase_kernels_swarm/` to `lean4/PhaseKernels/`) and the new Gauss-sum norm, six core Lean modules with 87 theorems, axioms within propext and Quot.sound, and the Rust module `code/rust/src/spine/information/phase_kernels/` with 44 checks and 25 statement mutations. Lean checks that the quadratic step cost keeps mass at every odd prime and that a quadratic Gauss sum times its partner sum is p; the cycle period p; the reduced denominator of the phase per turn; bounded root-order censuses; and a p = 5 kernel that keeps mass outside the fixed-coordinate quadratic family. The converse for every odd prime, every modulus M, and place-dependent kernels beyond p = 5 stay owed. OWE-3123 stays open for prime powers and the sign law. Known results; no novelty is claimed.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
