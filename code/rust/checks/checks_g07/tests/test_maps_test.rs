@@ -296,3 +296,68 @@ fn every_claim_carries_its_parameters() {
         }
     }
 }
+
+// ---- DER-12202: existence of a compression off the terms (run 004) ----
+
+use checks_g07::run_maps_test::{exists_receipt, EXISTS_N_MAX, EXISTS_RECEIPT};
+use omega_codex_kernels::presentation::maps_test::zmod_exists_packet;
+
+#[test]
+fn exists_receipt_on_disk_matches_a_fresh_run_and_pinned_counts() {
+    let v = exists_receipt();
+    let on_disk = std::fs::read_to_string(repo_root().join(EXISTS_RECEIPT)).expect("receipt present");
+    assert_eq!(on_disk, render(&v), "{EXISTS_RECEIPT} is stale: rerun run_maps_test --write-all");
+    assert_eq!(v["claims"], 4900);
+    assert_eq!(v["disagreements"].as_array().unwrap().len(), 0);
+    assert_eq!(v["counts"]["m does not divide n / expect refuted / outcome refuted"], 3704);
+    assert_eq!(v["counts"]["m | n, m < n, d does not divide m / expect refuted / outcome refuted"], 777);
+    assert_eq!(v["counts"]["m | n, d | m / expect holds / outcome holds"], 203);
+    assert_eq!(v["counts"]["m = n, d does not divide m / expect holds / outcome holds"], 216);
+    let found = v["first_compression_found_with_d_not_dividing_m"].as_array().unwrap();
+    assert_eq!(found.len(), 216);
+    assert!(found.iter().all(|s| s.as_str().unwrap().ends_with(": the identity")));
+}
+
+/// Independent existence: a step-commuting map is `x -> x + c mod m` (it is fixed by f(0)),
+/// and it must commute at the wrap `n - 1 -> 0` and keep the readout.
+fn exists_by_offsets(n: usize, m: usize, d: usize) -> bool {
+    (0..m).any(|c| {
+        let f: Vec<usize> = (0..n).map(|x| (x + c) % m).collect();
+        (0..n).all(|x| f[(x + 1) % n] == (f[x] + 1) % m && f[x] % d == x % d)
+    })
+}
+
+#[test]
+fn run_004_matches_offset_enumeration_and_the_general_theorem() {
+    let p = zmod_exists_packet(EXISTS_N_MAX, BUDGET);
+    let reports = run(&p).unwrap();
+    assert_eq!(p.claims.len(), (1..=EXISTS_N_MAX).map(|n| n * n).sum::<usize>());
+    for (c, r) in p.claims.iter().zip(reports.iter()) {
+        let (n, m, d) = (c.params["n"] as usize, c.params["m"] as usize, c.params["d"] as usize);
+        let by_offsets = exists_by_offsets(n, m, d);
+        assert_eq!(by_offsets, n % m == 0 && (m % d == 0 || m == n), "general theorem at {}", c.id);
+        match &r.outcome {
+            Outcome::Holds { found, .. } => {
+                assert!(by_offsets, "{}", c.id);
+                for x in 0..n {
+                    assert_eq!(found[(x + 1) % n], (found[x] + 1) % m, "action square at {}", c.id);
+                    assert_eq!(found[x] % d, x % d, "observer square at {}", c.id);
+                }
+            }
+            Outcome::Refuted(Witness::NoCarrierMap { .. }) => assert!(!by_offsets, "{}", c.id),
+            other => panic!("{}: {other:?}", c.id),
+        }
+        assert_eq!(r.agrees, Some(true), "{}", c.id);
+    }
+}
+
+#[test]
+fn run_004_binding_and_parameters() {
+    let lean = std::fs::read_to_string(repo_root().join("lean4/OmegaCodex/ReadoutDescent.lean")).unwrap();
+    assert!(lean.contains("theorem compression_exists_iff_general "));
+    for c in &zmod_exists_packet(EXISTS_N_MAX, BUDGET).claims {
+        assert_eq!(c.lean_theorem, "compression_exists_iff_general");
+        let (n, m, d) = (c.params["n"], c.params["m"], c.params["d"]);
+        assert!(c.id.ends_with(&format!("n={n} m={m} d={d}")), "{}", c.id);
+    }
+}

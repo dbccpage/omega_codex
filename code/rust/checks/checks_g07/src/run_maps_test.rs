@@ -161,6 +161,7 @@ pub fn main() {
             std::fs::write(root.join(path), render(&receipt(general))).expect("write receipt");
         }
         std::fs::write(root.join(HIST_RECEIPT), render(&hist_receipt())).expect("write receipt");
+        std::fs::write(root.join(EXISTS_RECEIPT), render(&exists_receipt())).expect("write receipt");
     } else {
         print!("{}", render(&receipt(true)));
     }
@@ -231,5 +232,66 @@ pub fn hist_receipt() -> Value {
         "flat_holds_along_ev_within_bound": flat_holds,
         "ev_factors_through_nf_without_root_relation": factor_without_root,
         "not_claimed": "Only these phases, count bounds and primes. A descent that holds within the count bound is not claimed beyond it. Not a verdict on the working hypothesis that the world is nothing but maps."
+    })
+}
+
+/// Run 004: existence of a compression off the terms (OWE-10201, `compression_exists_iff_general`).
+pub const EXISTS_RECEIPT: &str = "dag/derivations/06_wdp_presentation/maps_test/zmod_run_004.json";
+pub const EXISTS_N_MAX: usize = 24;
+
+pub fn exists_receipt() -> Value {
+    use omega_codex_kernels::presentation::maps_test::zmod_exists_packet;
+    let packet = zmod_exists_packet(EXISTS_N_MAX, BUDGET);
+    let reports = run(&packet).expect("the existence packet validates");
+    let mut counts: BTreeMap<String, u64> = BTreeMap::new();
+    let mut disagreements = Vec::new();
+    let mut identity_only = Vec::new();
+    let mut without_m_dividing_n: u64 = 0;
+    let mut total_lookups: u64 = 0;
+    for (c, r) in packet.claims.iter().zip(reports.iter()) {
+        total_lookups = total_lookups.saturating_add(r.lookups);
+        let (n, m, d) = (c.params["n"], c.params["m"], c.params["d"]);
+        let case = if n % m != 0 {
+            "m does not divide n"
+        } else if m % d == 0 {
+            "m | n, d | m"
+        } else if m == n {
+            "m = n, d does not divide m"
+        } else {
+            "m | n, m < n, d does not divide m"
+        };
+        let key = format!("{case} / expect {} / outcome {}", expect_name(c.expect), outcome_name(&r.outcome));
+        *counts.entry(key).or_insert(0) += 1;
+        if r.agrees == Some(false) {
+            disagreements.push(json!(format!("{}: {}", c.id, compact(&r.outcome))));
+        }
+        if n % m != 0 && matches!(r.outcome, Outcome::Refuted(_)) {
+            without_m_dividing_n += 1;
+        }
+        // The first compression the search finds when d does not divide m, and what map it is.
+        if m % d != 0 {
+            if let Outcome::Holds { found, .. } = &r.outcome {
+                let is_identity = found.iter().enumerate().all(|(i, &v)| i == v);
+                identity_only.push(json!(if is_identity { format!("{}: the identity", c.id) } else { format!("{}: map {:?}", c.id, found) }));
+            }
+        }
+    }
+    json!({
+        "node": "DER-12202",
+        "run": "004",
+        "lean_module": "OmegaCodex.ReadoutDescent",
+        "lean_theorem": "compression_exists_iff_general",
+        "checker": "omega_codex_kernels::presentation::maps_test",
+        "family": packet.family,
+        "domain": {"n_max": EXISTS_N_MAX, "budget_per_claim_lookups": packet.budget_per_claim},
+        "terms": packet.terms,
+        "claims": packet.claims.len(),
+        "presentations": packet.pres.len(),
+        "total_lookups": total_lookups,
+        "counts": counts,
+        "disagreements": disagreements,
+        "refuted_with_m_not_dividing_n": without_m_dividing_n,
+        "first_compression_found_with_d_not_dividing_m": identity_only,
+        "not_claimed": "Only this family and n <= 24 in the run; the Lean statement covers every n. Not a verdict on the working hypothesis that the world is nothing but maps."
     })
 }
