@@ -11,7 +11,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 47,
+  "theorems_checked": 66,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -50,6 +50,10 @@
       "Quot.sound"
     ],
     "runSteps_maintains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bsum_ite_eq": [
       "propext",
       "Quot.sound"
     ],
@@ -95,6 +99,23 @@
       "propext",
       "Quot.sound"
     ],
+    "xor_false_r": [],
+    "false_xor_l": [],
+    "xor_self_f": [],
+    "xor_comm_f": [],
+    "xor_assoc_f": [],
+    "and_xor_left_f": [],
+    "and_xor_right_f": [],
+    "xorFin_add": [
+      "propext"
+    ],
+    "xorFin_zero": [
+      "propext"
+    ],
+    "xorFin_single": [
+      "propext",
+      "Quot.sound"
+    ],
     "colAdd_self_cancel": [
       "Quot.sound"
     ],
@@ -102,6 +123,10 @@
       "Quot.sound"
     ],
     "rowAdd_self_cancel": [
+      "Quot.sound"
+    ],
+    "coupled_entry_decomp": [
+      "propext",
       "Quot.sound"
     ],
     "coupled_colAdd_rowAdd_mul": [
@@ -136,6 +161,12 @@
       "propext",
       "Quot.sound"
     ],
+    "and_assoc_f": [],
+    "and_false_f": [],
+    "false_and_f": [],
+    "fin_bne_ne": [
+      "propext"
+    ],
     "vaddVec_zeroVec_left": [
       "Quot.sound"
     ],
@@ -150,6 +181,15 @@
     "matVec_vaddVec": [
       "propext",
       "Quot.sound"
+    ],
+    "bool_and_xorFin": [
+      "propext"
+    ],
+    "xorFin_and_bool": [
+      "propext"
+    ],
+    "xorFin_comm_double": [
+      "propext"
     ],
     "matVec_matMul": [
       "propext",

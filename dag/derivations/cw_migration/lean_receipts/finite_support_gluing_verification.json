@@ -6,14 +6,21 @@
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 18,
+  "theorems_checked": 21,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "countP_eq_zero_local": [
+      "propext"
+    ],
     "overlap_zero_iff": [
       "propext"
+    ],
+    "incident_zero_iff": [
+      "propext",
+      "Quot.sound"
     ],
     "defect_zero_iff_pairwise": [
       "propext",
@@ -35,6 +42,10 @@
       "Quot.sound"
     ],
     "supported_iff_family_extension": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cheapest_correct": [
       "propext",
       "Quot.sound"
     ],

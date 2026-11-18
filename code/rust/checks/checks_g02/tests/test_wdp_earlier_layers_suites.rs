@@ -104,7 +104,7 @@ fn strings(items: &[&str]) -> Vec<String> {
     items.iter().map(|s| s.to_string()).collect()
 }
 
-// --- DER-45: PrimitiveAdmissionFloor ---
+// --- DER-45: PrimitiveTermsFloor ---
 struct ExhibitedCut<T> {
     carrier: Vec<T>,
     relation: Box<dyn Fn(&T, &T) -> bool>,
@@ -1429,7 +1429,7 @@ fn test_host_substrate_negative_controls_and_mutations() {
     assert!(!ok_mem);
 }
 
-// ---- DER-45 (PrimitiveAdmissionFloor) ----
+// ---- DER-45 (PrimitiveTermsFloor) ----
 
 #[test]
 fn test_endpoints_apart_and_subsingleton_refusal() {

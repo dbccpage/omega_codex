@@ -1,5 +1,41 @@
 # Atlas change log
 
+## Test civ slice 1: independence of witnesses
+
+[DER-10603](atlas_claim_ledger.md#der-10603), with [OWE-8035](atlas_claim_ledger.md#owe-8035) for the general step budget. Derivation and design note: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
+
+First slice toward a test civilization built from the cognitive warfare actors and institutions. It counts the distinct declared observers upstream of a belief along who-heard-from-whom; repeaters, outlets in uniform and circular citation add none. Lean `CognitiveWarfare.TestCiv.WitnessIndependence` (36 theorems, actors as `Fin size`) and the Rust twin in code/cognitive_warfare (checked constructor, 9 crate tests, local gate `cw_witness_independence`). The count is provenance deduplication; a union of origin sets is not a two-signal criterion. The note keeps PCIV's identity model and proposes kingdom-to-species labels only as a browsing vocabulary.
+
+
+## Count the same observation once (Milestone 10.2)
+
+[DER-13001](atlas_claim_ledger.md#der-13001), with [OWE-11001](atlas_claim_ledger.md#owe-11001). [Derivation](../dag/derivations/12_reasoning/der_13001_observation_identity.md).
+
+Registered `lean4/Reasoning/ObservationIdentity.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/information/observation_identity.rs`. A report is bound to a subject, a predicate, an evidence span and a lineage; the witness count is the number of distinct origins. Names, digests and sessions do not count, a duplicate adds nothing, and relaying a bound report keeps the count. A decided counterexample shows a report without lineage, once relayed, would make the relay its origin. The Rust test checks 112,945 report lists against an independent oracle. The independence counted is evidential; statistical independence stays owed as OWE-11001.
+
+## A claim is a node with terms and a receipt (Milestone 10.1)
+
+[DER-13000](atlas_claim_ledger.md#der-13000), with [OWE-11000](atlas_claim_ledger.md#owe-11000). [Derivation](../dag/derivations/12_reasoning/der_13000_claim_terms.md).
+
+Registered `lean4/Reasoning/ClaimTerms.lean` (19 theorems, core only, axioms within propext and Quot.sound) and the Rust module `code/rust/checks/checks_g03/src/claim_terms.rs`. An engine claim carries its bucket, the terms it holds on and a receipt (check path and SHA-256 of the check's bytes); it is spliced into the DAG with its required `supplies_terms` links and checked by the DAG validator itself. Lean states the terms rules for one node and shows that, when no new link ends at a base node, the spliced DAG passes exactly when the new claims pass; a decided counterexample shows the side condition is needed. The Rust tests refuse unknown terms, missing or extra links, missing, changed or transplanted receipts, hygiene words, dangling ids and a claim counted twice. Their differential test found that the first Lean model asked links from imagined providers, which the validator does not; both rules were corrected. The engine port stays owed as OWE-11000.
+
+## Milestone 5.6: Euler step against Cayley step
+
+[DER-11507](atlas_claim_ledger.md#der-11507) and [DER-11508](atlas_claim_ledger.md#der-11508), with [OWE-9504](atlas_claim_ledger.md#owe-9504); discharges [OWE-4699](atlas_claim_ledger.md#owe-4699), [OWE-4705](atlas_claim_ledger.md#owe-4705), [OWE-4809](atlas_claim_ledger.md#owe-4809) and [OWE-4944](atlas_claim_ledger.md#owe-4944). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+
+Registered `lean4/PhaseKernels/CayleyStep.lean` (41 core theorems, axioms within propext and Quot.sound) and `lean4/PhaseKernels/TransferSums.lean` (16 core theorems, axioms within propext), with the Rust modules `cayley_step.rs` and `transfer_sums.rs` under `code/rust/src/spine/information/phase_kernels/`, 11 checks and 13 statement mutations. On a ring with an involution and a central i (the coefficient host, as terms): the Euler step 1 - i h has U* U = 1 + h h, so it keeps mass only when h h = 0; the Cayley step, given the stated inverse of 1 + i h, is unitary and keeps h exactly; the S-matrix satisfies T - T* = 2i T* T. The terms are met in F9 = (Z/3)[i]. For H = (3/2) Z + 2 X the Cayley step gives -i(3Z + 4X)/5 with flip weight 16/25. Signed closed-path sums are bounded by absolute ones, |Tr T^m| <= Tr |T|^m; the Euler transfer of two fermions on the triangle has eigenvalue -1/3 and six negative paths of 27. The inverse over Q(i) and the matrix model stay owed (OWE-9504). Known results; no novelty is claimed.
+
+## Milestone 5.4: a potential and site-dependent costs
+
+[DER-11506](atlas_claim_ledger.md#der-11506), with [OWE-9503](atlas_claim_ledger.md#owe-9503). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+
+Registered `lean4/PhaseKernels/SiteCost.lean` (14 core theorems, axioms within propext and Quot.sound) with the Rust module `code/rust/src/spine/information/phase_kernels/site_cost.rs`, 8 checks and 5 statement mutations. When each row carries its own quadratic cost and each site a potential phase, distinct rows pair to zero exactly when the quadratic coefficient is the same mod p at every site and the shifted drift is a bijection of Z/p; the potential and the constant term drop out, so mass keeping does not select a potential. The destination-indexed coefficient is checked by census to p = 7 and stays owed. Known results; no novelty is claimed.
+
+## Milestone 5: phase kernels and the Gauss-sum norm
+
+[DER-11500](atlas_claim_ledger.md#der-11500) through [DER-11505](atlas_claim_ledger.md#der-11505), with [OWE-9500](atlas_claim_ledger.md#owe-9500) through [OWE-9502](atlas_claim_ledger.md#owe-9502). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+
+Registered the phase-kernel results of PR #293 (moved from `phase_kernels_swarm/` to `lean4/PhaseKernels/`) and the new Gauss-sum norm, six core Lean modules with 87 theorems, axioms within propext and Quot.sound, and the Rust module `code/rust/src/spine/information/phase_kernels/` with 44 checks and 25 statement mutations. Lean checks that the quadratic step cost keeps mass at every odd prime and that a quadratic Gauss sum times its partner sum is p; the cycle period p; the reduced denominator of the phase per turn; bounded root-order censuses; and a p = 5 kernel that keeps mass outside the fixed-coordinate quadratic family. The converse for every odd prime, every modulus M, and place-dependent kernels beyond p = 5 stay owed. OWE-3123 stays open for prime powers and the sign law. Known results; no novelty is claimed.
 ## Milestone 6, slice 4: a one-component walk cannot mix
 
 [DER-12602](atlas_claim_ledger.md#der-12602): on one Gaussian-rational amplitude per site of Z/p with a nearest-neighbour update, propagation is finite for any taps, and for p >= 5 unitarity leaves only a phase times shift, stay or shift back; Z/3 and Z/4 mix, and two components spread. The walk is declared as terms in [OWE-10601](atlas_claim_ledger.md#owe-10601). Derivation: [scalar walk](../dag/derivations/09_information/scalar_walk_no_mixing/README.md).
@@ -23,6 +59,10 @@ Moved TFQM's `FrontierHappyMincut.lean` unchanged to `lean4/BlackHoles/HappyMinc
 [DER-12800](atlas_claim_ledger.md#der-12800), with [OWE-10800](atlas_claim_ledger.md#owe-10800). [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md).
 
 Registered `lean4/BlackHoles/ReportFibre.lean` (18 theorems, core only, axioms within propext and Quot.sound) and `code/rust/src/spine/information/report_fibre.rs`. A horizon here is only a report with no read-back. Lean checks that a reversible step neither creates nor removes report loss, that keeping total mass does not give injectivity (`[[1,1],[0,0]]`), and that an injective integer map with `K K = 2 I` has no integer inverse. Rust checks every bijection of up to 5 states against every report into up to 3 values, and every small count matrix. Fibre sizes for every finite carrier stay owed. Finite only; nothing is claimed about astrophysical black holes.
+
+## External review fixes 2026-11-17
+
+An external review at fd79b734 named statements that say something other than their recorded Lean theorems. Eight are restated to what the theorems carry: [TFQ-0566](atlas_claim_ledger.md#tfq-0566), [TFQ-0606](atlas_claim_ledger.md#tfq-0606), [TFQ-0610](atlas_claim_ledger.md#tfq-0610), [TFQ-0611](atlas_claim_ledger.md#tfq-0611), [TFQ-0612](atlas_claim_ledger.md#tfq-0612), [DER-10](atlas_claim_ledger.md#der-10), [DER-33](atlas_claim_ledger.md#der-33) and [DER-67](atlas_claim_ledger.md#der-67). The TFQ-0612 derivation now puts the Jordan product and Lie bracket on the ambient Hermitian space; the trace-one slice is not closed under them. Each DAG node may now carry a `claim_alignment` record (`MATCHED`, `MISMATCH`, `UNREVIEWED`), kept apart from the Lean, Rust and prose facets; the eight restated nodes are `MATCHED`, and [TFQ-0003](atlas_claim_ledger.md#tfq-0003) and [DER-04](atlas_claim_ledger.md#der-04) are `MISMATCH` and so no longer counted as perfected. No Lean file changed.
 
 ## Maps test, first run (Milestone 2)
 

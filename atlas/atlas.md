@@ -82,6 +82,10 @@ The checked-archive numerals, the shifted fibre midpoint, the joint-stop and mem
 
 The synthetic trials are DER-10563 through DER-10567 in `CognitiveWarfare.SyntheticTrials`, with OWE-8031 for the parts not checked. M17 to M35 are DER-10568 through DER-10586, one node each. Source Lean modules that no milestone node carries are DER-10587 through DER-10602. Each node has host admission from OWE-01. Milestones with no Lean receipt and no admitted Rust check stay owed. OWE-8032 keeps the five core-Rat Lean files, OWE-8033 the Rust port of the three replays (done in code/cognitive_warfare and checked by its crate test, with no Lean node to discharge it), and OWE-8034 the Institution module. The note is [der_10568_bulk_registration.md](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
 
+## Test civilization
+
+The test civ builds the cognitive warfare actors and institutions up into a civilization of actors, institutions, claims and channels. Slice 1 is DER-10603 in `CognitiveWarfare.TestCiv.WitnessIndependence`: it counts the distinct declared observers upstream of a belief, so a thousand repeaters of one outlet that heard six sources go back to six observers. The count is provenance deduplication, not by itself signal independence; the general step budget is OWE-8035. Design note and proposed taxonomy: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.
@@ -150,21 +154,22 @@ These statuses and counts follow the integrated spine after PRs #73–#77. The n
 
 ## Gaps in the evidence
 
-In each case below, a node's statement says more than, or something other than, what its own Lean file or the theorems recorded with it carry. Historical statements remain available in Git and in the recorded qualifications. The chapters report the actual evidence. The fixed-pair correction for rung 6 is now integrated; the other listed historical claim gaps remain explicitly qualified.
+In each case below, a node's statement says more than, or something other than, what its own Lean file or the theorems recorded with it carry. Historical statements remain available in Git and in the recorded qualifications. The chapters report the actual evidence. The fixed-pair correction for rung 6 is now integrated; the other listed historical claim gaps remain explicitly qualified. Each node in this table carries a `claim_alignment` record in the DAG: `MATCHED` where the statement was restated on 2026-11-17 after an external review, `MISMATCH` where it still says something other than its evidence ([TFQ-0003], [DER-04]); a `MISMATCH` node is not counted as perfected in the [audit](../dag/tripartite_correspondence_audit.md).
 
 | Node | What the statement says | What the recorded evidence carries | Chapter |
 | --- | --- | --- | --- |
 | [DER-132] (historical spine shorthand, now corrected) | Natural section iff trivial holonomy (earlier wording) | A pair fixed by every closed walk (constant roots) or the generator condition; trivial holonomy is not the criterion | [6](#chapter-6) |
 | [DER-51], [TFQ-0003] | Each describes the other's filled-triangle fixture | Defect $(1,1,0)$ gives 2; defect $(1,0,0)$ gives 1 | [8](#chapter-8) |
 | [DER-48] (historical wording, now corrected) | Earlier operator-norm claim | Natural-number recurrence, support and degree bounds | [8](#chapter-8) |
-| [DER-67] | Extensions $2k$ and $2k+1$ | Extensions $a$ and $a+N$ | [5](#chapter-5) |
-| [DER-10] | 1024 tables $F(x, m, e)$ | 1024 packets, $16 \cdot 4 \cdot 16$; no correspondence with arbitrary $F$ is stated | [3](#chapter-3) |
-| [TFQ-0566] | Cost floor 2 for irreflexive cuts | Theorems with no cost in them | [10](#chapter-10) |
-| [TFQ-0606] | Hölder bound on cumulative error | Two zero-norm lemmas | [9](#chapter-9) |
-| [TFQ-0610] | Pythagorean rate law | A Duhamel observable bound | [9](#chapter-9) |
-| [TFQ-0611] | Graph-state visibility gap | Presheaf and CHSH facts | [9](#chapter-9) |
-| [TFQ-0612] | Jordan product and Lie bracket | Retraction and residual facts | [9](#chapter-9) |
+| [DER-67] (restated 2026-11-17) | Extensions $2k$ and $2k+1$ | Extensions $a$ and $a+N$ | [5](#chapter-5) |
+| [DER-10] (restated 2026-11-17) | 1024 tables $F(x, m, e)$ | 1024 packets, $16 \cdot 4 \cdot 16$; no correspondence with arbitrary $F$ is stated | [3](#chapter-3) |
+| [TFQ-0566] (restated 2026-11-17) | Cost floor 2 for irreflexive cuts | Theorems with no cost in them | [10](#chapter-10) |
+| [TFQ-0606] (restated 2026-11-17) | Hölder bound on cumulative error | Two zero-norm lemmas | [9](#chapter-9) |
+| [TFQ-0610] (restated 2026-11-17) | Pythagorean rate law | A Duhamel observable bound | [9](#chapter-9) |
+| [TFQ-0611] (restated 2026-11-17) | Graph-state visibility gap | Presheaf and CHSH facts | [9](#chapter-9) |
+| [TFQ-0612] (restated 2026-11-17) | Jordan product and Lie bracket on the trace-one slice, which is not closed under them | Retraction and residual facts | [9](#chapter-9) |
 | [DER-04] | Identical outputs on both slots | Two supplied models compared, one referent or two | [2](#chapter-2) |
+| [DER-33] (restated 2026-11-17) | Separation retained across composed histories | Endpoint readout; separation at the final regime is a premise, and an accepted event can collapse a separated pair | [10](#chapter-10) |
 
 ## The bill
 
@@ -1902,7 +1907,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-42 · Witnessed-Difference Guarded History Coherence, Exact Boundary Annihilation, and Paid Defect Lower Bound](atlas_claim_ledger.md#der-42) | DERIVED | Identity of presentations | Yes |
 | [DER-43 · Witnessed-Difference Constrained Pointwise Observer Descent: Sheaf Condition Split, Unique Union Glue, and Admissibility Countermodel](atlas_claim_ledger.md#der-43) | DERIVED | Identity of presentations | Yes |
 | [DER-44 · Witnessed-Difference Six-Field Original Genesis Observer, Reachable-Memory Quotient Descent, and O1/O2 Grammar-Replacement Invariance](atlas_claim_ledger.md#der-44) | DERIVED | Presentation | Yes |
-| [DER-45 · Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses](atlas_claim_ledger.md#der-45) | DERIVED | Floor | Yes |
+| [DER-45 · Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses](atlas_claim_ledger.md#der-45) | DERIVED | Floor | Yes |
 | [DER-46 · Witnessed-Difference Primitive Context Floor, Context-Driven Separation, and Non-Collapsible Guarded Readings](atlas_claim_ledger.md#der-46) | DERIVED | Distinction | Yes |
 | [DER-47 · Witnessed-Difference Root-Star Gauge Normalization on Complete Integer Tables, Shift Invariance, and Finite Obstruction Certificate](atlas_claim_ledger.md#der-47) | DERIVED | Obstruction geometry | Yes |
 | [DER-48 · Sparse transport recurrence, coefficient-mass, and degree bounds](atlas_claim_ledger.md#der-48) | DERIVED | Obstruction geometry | Yes |

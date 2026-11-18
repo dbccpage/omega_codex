@@ -6,8 +6,8 @@ use omega_codex_kernels::{
 #[test]
 fn test_exact_rat_reduction_and_arithmetic() {
     let a = ExactRat::new(6, -8).unwrap();
-    assert_eq!(a.num, -3);
-    assert_eq!(a.den, 4);
+    assert_eq!(a.num(), -3);
+    assert_eq!(a.den(), 4);
 
     let b = ExactRat::new(1, 2).unwrap();
     let sum = a.add(b);
@@ -115,3 +115,30 @@ fn test_exact_rat_256bit_comparison_and_overflow_guards() {
     assert!(replay_admission_ledger(&overflow_trace, 0).is_err());
 }
 
+
+/// Review of 2026-11-17, finding 6: with private fields every ExactRat is reduced with a
+/// positive denominator, so derived equality and hashing agree with the cross-multiplied order.
+#[test]
+fn test_exact_rat_equality_agrees_with_order() {
+    use std::cmp::Ordering;
+    use std::collections::HashSet;
+    let half = ExactRat::new(1, 2).unwrap();
+    let two_quarters = ExactRat::new(2, 4).unwrap();
+    let neg = ExactRat::new(-1, -2).unwrap();
+    assert_eq!(half, two_quarters);
+    assert_eq!(half, neg);
+    assert_eq!(half.cmp(&two_quarters), Ordering::Equal);
+    assert_eq!((two_quarters.num(), two_quarters.den()), (1, 2));
+    let set: HashSet<ExactRat> = [half, two_quarters, neg].into_iter().collect();
+    assert_eq!(set.len(), 1);
+    assert!(ExactRat::new(1, 0).is_err());
+    assert_eq!(ExactRat::new(3, -6).unwrap().den(), 2);
+    const C: ExactRat = ExactRat::new_reduced(1, 1_000_000_000_000);
+    assert_eq!(C, ExactRat::new(2, 2_000_000_000_000).unwrap());
+}
+
+#[test]
+#[should_panic(expected = "lowest terms")]
+fn test_exact_rat_new_reduced_refuses_unreduced() {
+    let _ = ExactRat::new_reduced(2, 4);
+}

@@ -1,0 +1,24 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `test` profile [unoptimized] target(s) in 22.76s
+     Running tests\spine\information.rs (code\rust\target\debug\deps\spine_information-a4aa3826588ac7a5.exe)
+
+running 5 tests
+test lggr_ngd_exposure::tests::e11_empty_and_all_boolean_singletons ... ok
+test lggr_ngd_exposure::tests::e11_invalid_counts_overflow_and_trace_identity_boundary ... ok
+test lggr_ngd_exposure::tests::e11_exact_conditional_rate_and_duplicates ... ok
+test lggr_ngd_exposure::tests::e11_exhaustive_decomposition_bound_and_e1_rate_agreement ... ok
+test lggr_ngd_exposure::tests::e11_actual_lean_comparison has been running for over 60 seconds
+test lggr_ngd_exposure::tests::e11_actual_lean_comparison ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 249 filtered out; finished in 73.54s
+

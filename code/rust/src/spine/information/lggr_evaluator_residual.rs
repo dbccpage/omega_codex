@@ -18,7 +18,7 @@ pub struct Report {
     pub zero_weight_defects: usize,
 }
 fn valid(q: ExactRat) -> Result<(), Refusal> {
-    if q.num < 0 || q.den <= 0 || ExactRat::new(q.num, q.den).ok() != Some(q) {
+    if q.num() < 0 || q.den() <= 0 || ExactRat::new(q.num(), q.den()).ok() != Some(q) {
         Err(Refusal::InvalidWeight)
     } else {
         Ok(())
@@ -169,12 +169,12 @@ pub fn comparison_text() -> String {
                     local,
                     global,
                     r.pairs,
-                    r.global.num,
-                    r.global.den,
-                    r.factored.num,
-                    r.factored.den,
-                    r.residual.num,
-                    r.residual.den,
+                    r.global.num(),
+                    r.global.den(),
+                    r.factored.num(),
+                    r.factored.den(),
+                    r.residual.num(),
+                    r.residual.den(),
                     r.negative_defects,
                     r.positive_defects,
                     r.zero_weight_defects
@@ -351,9 +351,8 @@ mod tests {
     #[test]
     fn d2_arithmetic_refusals_are_explicit() {
         for w in [
-            ExactRat { num: 1, den: 0 },
-            ExactRat { num: -1, den: 1 },
-            ExactRat { num: 2, den: 2 },
+            // Unreduced, zero- or negative-denominator values can no longer be built here: ExactRat fields are private since 2026-11-17.
+            ExactRat::from_int(-1),
         ] {
             let mut c = example(127, 63, false);
             c.global[0].weight = w;

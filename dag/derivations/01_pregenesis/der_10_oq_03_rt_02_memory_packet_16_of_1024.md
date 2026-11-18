@@ -46,7 +46,9 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-10` (`OQ-03-RT-02-MEMORY-PACKET-16-OF-1024`) within stage `01_pregenesis`.
 
 ### 1.2 Formal Mathematical Statement
-Out of 2^10 = 1024 truth tables for (x', m') = F(x, m, e), 16 satisfy two-step retention (8 state updates x 2 output readouts), and 4 satisfy idle drift-freeness and slot symmetry; a law in the 16\4 slice that flips m on idle steps loses retention at 2 idle steps, whereas drift-free laws preserve memory across arbitrary idle horizons k >= 0.
+Over the 1024 packets (16 updates x 4 readouts x 16 comparison relations, each a bit mask) enumerated in RetentionAndRefusal, exactly 16 retain the distinction over two steps (oq03_retaining_count_eq_16), the same 16 as the four-condition characterization (oq03_char_four_count_eq_16, oq03_retains_iff_four_conditions), and exactly 4 are idle drift-free and slot symmetric (oq03_drift_free_symmetric_count_eq_4), each of which retains (oq03_drift_free_implies_retains). The retaining packet (9, 2, 9) reads differently after one and after two idle steps (rt02_idle_drift_flips_on_two_steps), while an idle-identity update keeps m for any number of idle steps (rt02_drift_free_all_idle_steps). The packets are not all Boolean maps F : Bool^3 -> Bool^2 (there are 4^8 = 65536 of those); no encoding of such maps as packets is stated.
+
+Correction, 2026-11-17 (external review): an earlier version called the 1024 packets truth tables for (x', m') = F(x, m, e).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`, `M3_step_history_dynamics`

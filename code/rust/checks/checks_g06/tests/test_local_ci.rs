@@ -656,7 +656,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let required: Vec<&Vec<(String, Toml)>> = gates.iter().filter(|g| text_of(g, "disposition") == "REQUIRED").collect();
     let mut ids: Vec<String> = required.iter().map(|g| text_of(g, "id")).collect();
     ids.sort();
-    assert_eq!(ids, ["atpu_s4", "atpu_s4_firmware", "autop_s1", "autop_s2", "autop_s3", "lean_build", "lggr_lean", "lggr_rust", "rust_build", "rust_fisher_check_tests_build"]);
+    assert_eq!(ids, ["atpu_s4", "atpu_s4_firmware", "autop_s1", "autop_s2", "autop_s3", "cw_witness_independence", "lean_build", "lggr_lean", "lggr_rust", "rust_build", "rust_fisher_check_tests_build"]);
     let by_id = |id: &str| *required.iter().find(|g| text_of(g, "id") == id).unwrap();
     assert_eq!(
         list_of(by_id("rust_build"), "run").join(" "),

@@ -10,13 +10,17 @@
     "lean4/WitnessedDifference/Difference.lean": "50af42c7f401381fae86c4edbe3de9efc0678d22489534b678c32b1f01de6653"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 4,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 8,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
+    "encode_retain": [],
+    "retain_idempotent": [],
+    "WitnessedDifference.ObserverPacket.report_reaccessible": [],
+    "WitnessedDifference.ObservationReceipt.report_reaccessible": [],
     "status_ne_refuse": [
       "propext"
     ],

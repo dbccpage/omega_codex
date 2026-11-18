@@ -23,7 +23,7 @@
   "docs/wdp_guarded_history_coherence_verification.json": "dag/derivations/06_wdp/lean_receipts/wdp_guarded_history_coherence_verification.json",
   "docs/wdp_observer_descent_verification.json": "dag/derivations/06_wdp/lean_receipts/wdp_observer_descent_verification.json",
   "docs/wdp_original_genesis_observer_verification.json": "dag/derivations/06_wdp/lean_receipts/wdp_original_genesis_observer_verification.json",
-  "docs/wdp_primitive_admission_floor_verification.json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json",
+  "docs/wdp_primitive_admission_floor_verification.json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json",
   "docs/wdp_primitive_context_floor_verification.json": "dag/derivations/06_wdp/lean_receipts/wdp_primitive_context_floor_verification.json",
   "docs/wdp_root_gauge_normalization_verification.json": "dag/derivations/06_wdp/lean_receipts/wdp_root_gauge_normalization_verification.json",
   "docs/wdp_sparse_chain_transport_bounds_verification.json": "dag/derivations/06_wdp/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json",
