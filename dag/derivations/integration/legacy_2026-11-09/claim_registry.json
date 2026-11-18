@@ -11888,7 +11888,7 @@
    "open_obligation": null,
    "omega": {
     "kind": "atlas_path",
-    "ref": "atlas/computation_complexity_pvnp"
+    "ref": "atlas/archive/090_computation_complexity_pvnp"
    },
    "verdict": "INTEGRATE_DOC",
    "reason": "Textbook closure facts; useful as a cited caution that the class is a declaration, not a Lean module priority.",
@@ -12451,7 +12451,7 @@
    "open_obligation": null,
    "omega": {
     "kind": "lean_decl",
-    "ref": "same, plus atlas/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lean4/observer_visibility.lean:tally_le_rawNorm,allGreen_iff_kernel,master_soundness_iff (Mathlib)"
+    "ref": "same, plus atlas/finite_obstruction_calculus/local_green_global_red/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean:tally_le_rawNorm,allGreen_iff_kernel,master_soundness_iff (Mathlib)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Atlas copy is Mathlib-only (real seminorms); Omega core lean4 has no list-based All-Green passivity. Core-only Nat gauge version is reconstructible.",
@@ -20716,7 +20716,7 @@
    "open_obligation": null,
    "omega": {
     "kind": "atlas_path",
-    "ref": "atlas/finite_to_continuum"
+    "ref": "atlas/archive/030_finite_to_continuum"
    },
    "verdict": "REFERENCE",
    "reason": "Finite-to-continuum material already treats thread spaces; cite only.",

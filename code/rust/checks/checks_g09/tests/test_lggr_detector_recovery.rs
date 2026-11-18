@@ -5,33 +5,39 @@ use checks_g09::lggr_epk::{DetectorAdequacyGuard,DetectorAdequacyStatus::*,Evalu
 use checks_g09::expert_aggregation::VerdictInput;
 use std::{env,fs,path::Path,process::Command,time::{Duration,SystemTime,UNIX_EPOCH}};
 const DIR:&str="dag/derivations/09_information/lggr_detector_recovery";
-const ARCHIVE:&str="atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4";
+const ARCHIVE:&str="atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4";
 const LF_PINS:&[(&str,&str)]=&[
     ("dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean","dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"),
     ("dag/derivations/09_information/lggr_detector_recovery/Oracle.lean","4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28"),
-    ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean","cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"),
+    ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean","17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
     ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
     ("code/rust/checks/checks_g09/src/lggr_epk/metrics.rs","c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"),
     ("code/rust/checks/checks_g09/src/lggr_epk/data.rs","93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"),
 ];
 const RAW_PINS:&[(&str,&str)]=&[
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean","33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean","46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean","a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean","cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean","0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean","0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean","9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean","e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean","21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean","2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean","76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean","df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean","fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean","a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811"),
-    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean","a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean","33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean","46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean","a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean","cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean","0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean","0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean","9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean","e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean","21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean","2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean","76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean","df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean","fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean","a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811"),
+    ("atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean","a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4"),
 ];
 const SOURCE_ORDER:&[&str]=&["01_local_green_counterexample","02_delta_partition","07_dashboard_insufficiency","09_defect_class_normal_forms","10_egd_zero_gate","11_egd_decomposition","12_signed_defect_balance","13_two_rate_dashboard_insufficiency","14_defect_moment_reconstruction","15_ngd_exposure_decomposition","primitive_difference","08_primitive_difference_bridge","16_diagnostic_quotient_sufficiency","17_defect_packet_non_sufficiency","22_detector_adequacy"];
+fn raw_pins_match_archive() {
+    assert_eq!(RAW_PINS.len(), SOURCE_ORDER.len());
+    for ((path, _), name) in RAW_PINS.iter().zip(SOURCE_ORDER) {
+        assert_eq!(*path, format!("{ARCHIVE}/{name}.lean"), "{path}");
+    }
+}
 fn lean(root:&Path,scratch:&Path,args:&[&str])->Compiled {
     let mut c=Command::new("lean");
     c.args(args).current_dir(root).env("LEAN_PATH",env::join_paths([scratch,&root.join(".lake/build/lib/lean")]).unwrap());
@@ -40,6 +46,7 @@ fn lean(root:&Path,scratch:&Path,args:&[&str])->Compiled {
 fn success(r:Compiled,stage:&str)->String { assert!(r.ok(),"{stage}: {}",r.out);r.out.replace("\r\n","\n") }
 #[test]
 fn exact_detector_source_recovery() {
+    raw_pins_match_archive();
     let root=repo_root();
     for (p,h) in LF_PINS {assert_eq!(sha256_hex(fs::read_to_string(root.join(p)).unwrap().replace("\r\n","\n").as_bytes()),*h,"input {p}");}
     for (p,h) in RAW_PINS {assert_eq!(sha256_hex(&fs::read(root.join(p)).unwrap()),*h,"source {p}");}

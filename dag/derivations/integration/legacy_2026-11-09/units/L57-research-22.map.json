@@ -316,7 +316,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/finite_to_continuum"
+    "ref": "atlas/archive/030_finite_to_continuum"
    },
    "verdict": "REFERENCE",
    "reason": "Finite-to-continuum material already treats thread spaces; cite only."

@@ -167,7 +167,7 @@
         "theorem": "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel",
         "module": "WitnessedDifference.EvaluatorGluingDefect",
         "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-        "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "source_matches": true,
         "registered": true
       },
@@ -175,7 +175,7 @@
         "theorem": "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd",
         "module": "WitnessedDifference.EvaluatorGluingDefect",
         "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-        "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "source_matches": true,
         "registered": true
       },
@@ -183,7 +183,7 @@
         "theorem": "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd",
         "module": "WitnessedDifference.EvaluatorGluingDefect",
         "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-        "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "source_matches": true,
         "registered": true
       },

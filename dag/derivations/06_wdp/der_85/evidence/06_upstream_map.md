@@ -17,7 +17,7 @@ Status: blueprint. Upstream facts are recorded as the brief and the cited-values
 | `R` nodes TFQ-0422 (presented inscriptions versus internal classes, `q : P → N`), TFQ-0539 (seven witness roles), TFQ-0580 (the `√2` scalars), L1-WDP-WITNESS-MASS: texts not inspected | brief | Supplied; verbatim quotes pending (A2) |
 | The WDP Lean companion's receipt used Lean 4.33.1; `O` pins 4.33.0; every port is rechecked on 4.33.0 | route plan | Witnessed (route plan text) |
 | `R/dag/derivations/01_pregenesis` … `35_foc035_observer_presheaf`: the stage ladder; only the nodes above are mirrored | brief | Supplied; not inspected |
-| atlas `coordinate_wise_additivity/gs003_coordinate_l1.lean` (`coord_real_l1_weighted_sum`, `orbit_weighted_l1_aggregation`, `orbit_uniform_l1_collapse`) uses the host library and is outside the core build; its hypotheses are read at the S1 implementation (A5) | brief | Supplied |
+| atlas `020_coordinate_wise_additivity/gs003_coordinate_l1.lean` (`coord_real_l1_weighted_sum`, `orbit_weighted_l1_aggregation`, `orbit_uniform_l1_collapse`) uses the host library and is outside the core build; its hypotheses are read at the S1 implementation (A5) | brief | Supplied |
 
 ## 2. The source table: `R` identifier → `O` counterpart
 

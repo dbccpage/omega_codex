@@ -152,7 +152,7 @@
       },
       "right": {
         "repo": "omega_codex",
-        "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/tools/replay_lean_axiom_census.py",
+        "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/tools/replay_lean_axiom_census.py",
         "blob": "a0a408652120faa5ac12aeb2fb2750a8bb30b95c",
         "line": 184,
         "qualname": "main",
@@ -365,7 +365,7 @@
     },
     {
       "repo": "omega_codex",
-      "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/tools/replay_lean_axiom_census.py",
+      "path": "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/tools/replay_lean_axiom_census.py",
       "blob": "a0a408652120faa5ac12aeb2fb2750a8bb30b95c",
       "line": 184,
       "qualname": "main",

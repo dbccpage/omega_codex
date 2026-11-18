@@ -324,7 +324,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/certified_geometry.py"
+    "ref": "atlas/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/certified_geometry.py"
    },
    "verdict": "REFERENCE",
    "reason": "Textbook (nondegenerate case); Omega atlas already has certified geometry code; a single 3/4 determinant adds nothing."

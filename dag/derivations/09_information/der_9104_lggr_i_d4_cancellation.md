@@ -48,7 +48,7 @@ byte-preserved source leaf already registered as DER-365.
 
 The existing proof was checked against remote Omega main
 0fe1da579f0bb67baf650fe6ee79447f995c61bc. Its source LF SHA-256 is
-cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a.
+17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e.
 The [custody map](der_9104/evidence/source_custody.json) binds five exact source
 files to the pinned LGGR revision, plus the active adapter and check inputs.
 

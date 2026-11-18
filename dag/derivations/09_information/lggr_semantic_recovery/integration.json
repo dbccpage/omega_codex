@@ -11,7 +11,7 @@
     "dag/derivations/09_information/lggr_semantic_recovery/BooleanRecovery.lean": "5f3c62c27e7d8d27c4e809b0b4a2204d97f8160ae201f871ca82311ff727f06f",
     "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs": "9be431c274ca81a4638a246eee09903c338341133898b076e1d3120f4ca431ea",
     "lean4/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     ".gitattributes": "694d4dc60b8c81b139348c62460b1474d68eea0779c56e9e414d1f647cea71bc",
     "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs": "138e102d07b7a17f220cccb7a8983890321c9fffd3840648d7decb413d0486c7",

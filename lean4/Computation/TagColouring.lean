@@ -5,11 +5,11 @@ import WitnessedDifference.SignedGraphBalance
 
 Source: Omega Codex atlas at revision `416cd75994001b7f4e0c30de1b728c6dbdd88215` (the two files
 were last changed at `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`). Paths used:
-* `atlas/computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md`, Section 3
+* `atlas/090_computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md`, Section 3
   (Proposition 3.1 and the apex remark of Conditional 3.2) and Section 4.2 (Proposition 4.3;
   Proposition 4.2, the switching normal form and the class count `2^(|E|-|V|+c)`, is cited for
   context and not carried);
-* `atlas/computation_complexity_pvnp/checks/complexity_checks.py` (`tag_exists`,
+* `atlas/090_computation_complexity_pvnp/checks/complexity_checks.py` (`tag_exists`,
   `chromatic_number`, `bipartite`, `check_tags`, `frustration_index`, `max_cut`,
   `check_frustration_maxcut`).
 The TFQM clone at `fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d` has no copy of these files and no
