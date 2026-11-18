@@ -1,5 +1,9 @@
 # Atlas change log
 
+## A Regge action on box cells (Milestone 7.3)
+
+[DER-12700](atlas_claim_ledger.md#der-12700) varies a Regge action on a declared complex of box cells with integer zone lengths: the step is exact, the Euler–Lagrange equation is one equation per free zone, a flat complex fixes no length, and the four-cube boundary has no stationary geometry. The box-angle term is [OWE-10700](atlas_claim_ledger.md#owe-10700); the simplicial step with length-dependent angles and a boundary term are [OWE-10701](atlas_claim_ledger.md#owe-10701). Nothing was deleted.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

@@ -7,6 +7,7 @@
 //! * [`tempdir`]: a temporary directory removed on drop.
 
 pub mod lean_checker;
+pub mod box_regge_action;
 pub mod corner_holonomy;
 pub mod shift_sum_phi_one;
 pub mod unordered_pointing;

@@ -1,0 +1,97 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/BoxReggeAction.lean",
+  "source_sha256": "009a12a99db431cec6308cd5d983077c259dcdc9003a9c505d462a2c003dd800",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 23,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "box_normals_orthogonal": [],
+    "action_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "action_smul": [
+      "propext"
+    ],
+    "action_unit": [
+      "propext"
+    ],
+    "first_variation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumBelow_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumBelow_single": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumBelow_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "action_regroup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stationary_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flat_action_zero": [
+      "propext"
+    ],
+    "flat_stationary": [
+      "propext"
+    ],
+    "per_zone_weaker": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tess_edges_and_facets": [
+      "propext"
+    ],
+    "tess_zones_respect_boxes": [
+      "propext"
+    ],
+    "tess_cells": [
+      "propext"
+    ],
+    "tess_zones": [
+      "propext"
+    ],
+    "tess_zone_totals": [
+      "propext"
+    ],
+    "tess_action": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tess_not_stationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tess_shrinks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tess_no_stationary_geometry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tess_action_positive": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
