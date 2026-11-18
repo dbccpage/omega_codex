@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Holonomy does not force a point of view (Milestone 10.3, recorded negative)
+
+[DER-13004](atlas_claim_ledger.md#der-13004), with [OWE-11004](atlas_claim_ledger.md#owe-11004). [Derivation](../dag/derivations/12_reasoning/der_13004_report_closure.md).
+
+Registered `lean4/Reasoning/ReportClosure.lean` (12 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/information/report_closure.rs`. Refused: that a nonzero relative tally forces a private inner side ("to know it, be him" is not a theorem). A readout is recoverable from jointly used reports exactly when no pair identified by all of them differs; a residue is relative to the declared reports, refinement adds at most n - |q(X)| of them, and on indicators all n - 1 can be needed. Copying counts across at the reunion makes each tally descend through the other's report. Any phenomenal reading stays owed.
+
 ## Report descent, its memory cost, and identity across presentations (Milestone 10.3, test civ slice 2)
 
 [DER-13002](atlas_claim_ledger.md#der-13002), [DER-13003](atlas_claim_ledger.md#der-13003) and [DER-10604](atlas_claim_ledger.md#der-10604), with [OWE-11002](atlas_claim_ledger.md#owe-11002), [OWE-11003](atlas_claim_ledger.md#owe-11003) and [OWE-8036](atlas_claim_ledger.md#owe-8036). [Derivation](../dag/derivations/12_reasoning/der_13002_report_descent.md), [test civ derivation](../dag/derivations/test_civ/der_10604_identity_across_presentations.md).

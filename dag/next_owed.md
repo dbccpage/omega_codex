@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2603. Ready now: 2248. Second wave: 80. Still blocked: 275.
+Open obligations: 2604. Ready now: 2249. Second wave: 80. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -22,7 +22,7 @@ Open obligations: 2603. Ready now: 2248. Second wave: 80. Still blocked: 275.
 | R7 | 14 | 0 |
 | B-PHYS | 10 | 1 |
 | B-GEO | 9 | 0 |
-| B-GOV | 5 | 0 |
+| B-GOV | 6 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
@@ -159,6 +159,7 @@ Open obligations: 2603. Ready now: 2248. Second wave: 80. Still blocked: 275.
 | OWE-11000 | 0 | 1 | The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it re… |
 | OWE-11001 | 0 | 1 | When distinct origins are statistically independent: a declared joint error model and its test |
 | OWE-11003 | 0 | 1 | Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms |
+| OWE-11004 | 0 | 1 | Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count |
 
 ## B-AUDIT
 

@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3470 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 638 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2819 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3472 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 639 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2820 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 638 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 337 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2603 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 639 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 338 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2604 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3470,
-    "perfected_count": 638,
+    "total_nodes": 3472,
+    "perfected_count": 639,
     "conditionally_perfected_count": 13,
-    "non_perfected_count": 2819,
+    "non_perfected_count": 2820,
     "bucket_counts": {
-      "DERIVED": 802,
-      "OWED": 2658,
+      "DERIVED": 803,
+      "OWED": 2659,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 791,
+      "lean_verified": 792,
       "lean_partial": 3,
-      "lean_missing": 2676,
-      "checks_present": 830,
-      "checks_missing": 2640,
+      "lean_missing": 2677,
+      "checks_present": 831,
+      "checks_missing": 2641,
       "gated_nodes": 270,
       "gated_execution_verified": 88,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 337,
-      "prose_documented": 3470,
+      "rust_mechanized": 338,
+      "prose_documented": 3472,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 815
+      "nodes_with_ungated_checks": 816
     },
-    "lean_formalized_total_theorems": 15692,
-    "lean_formalized_total_modules": 604,
-    "unique_rust_checks": 581,
-    "nodes_with_rust_checks_count": 830,
+    "lean_formalized_total_theorems": 15704,
+    "lean_formalized_total_modules": 605,
+    "unique_rust_checks": 582,
+    "nodes_with_rust_checks_count": 831,
     "rust_verified": true,
-    "rust_files_present": 1254,
-    "rust_mechanized_nodes_count": 337
+    "rust_files_present": 1256,
+    "rust_mechanized_nodes_count": 338
   },
   "perfected_nodes": [
     "DER-52",
@@ -690,7 +690,8 @@
     "DER-12300",
     "DER-13002",
     "DER-13003",
-    "DER-10604"
+    "DER-10604",
+    "DER-13004"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3526,7 +3527,8 @@
     "OWE-10300",
     "OWE-11002",
     "OWE-11003",
-    "OWE-8036"
+    "OWE-8036",
+    "OWE-11004"
   ],
   "nodes": [
     {
@@ -265211,6 +265213,156 @@
           ],
           "research_map_refs": [
             "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-13004",
+      "code": "REPORT-CLOSURE",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Holonomy does not force a point of view: a readout is recoverable from shared reports exactly when no pair identified by all of them differs",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.ReportClosure",
+          "source_file": "lean4/Reasoning/ReportClosure.lean",
+          "receipt_file": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_closure_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "findJoint_spec",
+            "closure_iff",
+            "residue_iff",
+            "indicator_sharp",
+            "combined_reports",
+            "faithful_report",
+            "copy_protocol",
+            "relative_offset",
+            "counter_lift",
+            "tagged_catalogue",
+            "ambiguity_flag_descends",
+            "fresh_predicate_free"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g03/tests/test_report_closure.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g03/tests/test_report_closure.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/report_closure.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_reasoning/der_13004_report_closure.md"
+          ],
+          "research_map_refs": [
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-11004",
+      "code": "REPORT-CLOSURE-PHENOMENAL",
+      "bucket": "OWED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-11004). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_reasoning/der_13004_report_closure.md"
+          ],
+          "research_map_refs": [
+            "N28"
           ],
           "all_docs_exist": true
         }
