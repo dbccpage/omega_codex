@@ -898,4 +898,4 @@ roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
 [[lean_lib]]
 name = "BlackHoles"
 srcDir = "lean4"
-roots = ["BlackHoles.ReportFibre"]
+roots = ["BlackHoles.ReportFibre", "BlackHoles.HappyMincut"]

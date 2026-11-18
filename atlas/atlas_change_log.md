@@ -12,6 +12,12 @@
 
 [DER-12600](atlas_claim_ledger.md#der-12600) takes the rational boosts of DER-9708 as the object: they compose to a commutative group, the Doppler factor k = a + b multiplies, and every nonzero rational k gives exactly one normalized pair, so the boosts are the nonzero rationals under multiplication. The interval, the boost form and the normalization stay supplied terms, booked as [OWE-10600](atlas_claim_ledger.md#owe-10600). Axioms `propext` and `Quot.sound`; eight statement mutations fail to compile. Nothing was deleted.
 
+## Entropy versus min cut on one HaPPY patch (Milestone 8)
+
+[DER-12801](atlas_claim_ledger.md#der-12801). [Derivation](../dag/derivations/12_black_holes/der_12801_happy_mincut.md).
+
+Moved TFQM's `FrontierHappyMincut.lean` unchanged to `lean4/BlackHoles/HappyMincut.lean` (2 theorems by `decide`, propext only). On one 20-qubit patch, 340 of 380 boundary intervals have entropy equal to min cut and 40 have entropy one below; none is above. The Rust check rebuilds the patch from Pauli words and finds each min cut by search, reproducing both counts. The entropy formula for stabilizer states is a term taken from the literature; the RT formula stays imported.
+
 ## Finite horizon: report loss under a reversible step (Milestone 8)
 
 [DER-12800](atlas_claim_ledger.md#der-12800), with [OWE-10800](atlas_claim_ledger.md#owe-10800). [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md).
