@@ -9,7 +9,7 @@
    "statement": "ContEq D Fam x y := every finite Fam-word W gives D(W x)=D(W y); it is an equivalence inside ker D, stable under Fam, and contains every ker-D-contained Fam-stable relation R.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:contEq_refl,contEq_symm,contEq_trans,contEq_in_kernel,contEq_stable,contEq_maximal",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:contEq_refl,contEq_symm,contEq_trans,contEq_in_kernel,contEq_stable,contEq_maximal",
    "admissions": [
     "state type X, readout D, operator family Fam supplied",
     "words applied head-first (applyAll)"
@@ -26,7 +26,7 @@
    "statement": "On Int^3 with phiTri(w)=|w1+w2+w3| and T(w)=w+(1,0,0): phi(1,0,0)=phi(-1,0,0)=1 but phi(T(1,0,0))=2, phi(T(-1,0,0))=0, so the pair is not ContEq.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel",
    "admissions": [
     "carrier Int x Int x Int",
     "single translation operator",
@@ -44,7 +44,7 @@
    "statement": "sum3(f1-f0,f2-f1,f0-f2)=0 and the cycle sum of w-d0 f equals that of w (gauge invariance of triangle holonomy over Int).",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:triangle_coboundary_sums_zero,gamma_independent_of_potential",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:triangle_coboundary_sums_zero,gamma_independent_of_potential",
    "admissions": [
     "oriented triangle hard-coded as three Int arguments"
    ],
@@ -60,7 +60,7 @@
    "statement": "phi_zero_implies_gamma_zero is proved by `h` because gammaAllOnes and phiCycle are the same definition |a+b+c|; it does not relate a face closure to the quotient residual.",
    "kind": "audit",
    "status": "lean_proved",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:phiCycle,gammaAllOnes,phi_zero_implies_gamma_zero",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:phiCycle,gammaAllOnes,phi_zero_implies_gamma_zero",
    "admissions": [
     "Gamma defined to equal Phi"
    ],
@@ -76,7 +76,7 @@
    "statement": "On a cyclically oriented triangle Phi(w)=min_f||w-Bf||_1=|w1+w2+w3|; exact iff cycle sum zero; rational primal-dual witness (B^T phi=0, ||phi||_inf<=1, phi.w=||h||_1) certifies optimality.",
    "kind": "theorem",
    "status": "prose_only",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:Theorem 2.1; code/mod_operator_proposal_core.py:verify_primal_dual_witness",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:Theorem 2.1; code/mod_operator_proposal_core.py:verify_primal_dual_witness",
    "admissions": [
     "unit weights",
     "exact rationals in checker; simplex solver supplies candidate"
@@ -93,7 +93,7 @@
    "statement": "A self-loop column of B is zero, so the loop is a cycle: field 2 on loop (0,0) with phi=0, z=1 certifies Phi=2; divergence adds and subtracts z at the same vertex.",
    "kind": "check",
    "status": "python_checked",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/code/tests/test_self_loop_incidence.py",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/code/tests/test_self_loop_incidence.py",
    "admissions": [
     "Fraction arithmetic",
     "single vertex, single loop edge"
@@ -110,7 +110,7 @@
    "statement": "pathOk (steps.map erase) = pathOk steps: replacing every step name by \"Dummy\" leaves the strict-descent and endpoint-bridge path check unchanged.",
    "kind": "theorem",
    "status": "lean_proved",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:stepOk_erase,bridgeOk_erase,pathOk_erase,both_paths_accept",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:stepOk_erase,bridgeOk_erase,pathOk_erase,both_paths_accept",
    "admissions": [
     "Step carries Int before/after values supplied by caller",
     "pathOk never reads the name field"
@@ -127,7 +127,7 @@
    "statement": "Prop 4.1: the lexicographic strict-descent decision on d=(Phi,Gamma,X) with R_eps ceiling depends only on diagnostics; equal diagnostics give equal decisions; 1/n descent never terminates.",
    "kind": "claim",
    "status": "prose_only",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:Proposition 4.1",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:Proposition 4.1",
    "admissions": [
     "auxiliary X declared, default 0",
     "diagnostics caller-supplied unless recomputed"
@@ -144,7 +144,7 @@
    "statement": "R_eps policy: Phi<=eps and Gamma<=eps gives ratio 0; at Phi=1/4000, Gamma=1/2000, eps=1/1000 the policy ratio is 0 while the exact Gamma/Phi=2, so passing a policy ceiling <2 gives no exact ceiling.",
    "kind": "countermodel",
    "status": "prose_only",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:sec 3; papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:sec 3",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:sec 3; papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:sec 3",
    "admissions": [
     "eps, Rmax chosen",
     "rationals"
@@ -161,7 +161,7 @@
    "statement": "Directed triangle w=(1,0,0): both two-edge path restrictions are exact (trees), they agree on shared edges and glue to w, yet Phi(w)=1.",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:chart1_is_coboundary,chart2_is_coboundary,global_cycle_obstructed",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:chart1_is_coboundary,chart2_is_coboundary,global_cycle_obstructed",
    "admissions": [
     "charts are hard-coded integer differences"
    ],
@@ -177,7 +177,7 @@
    "statement": "Cyclic shifts of (1,0,0) keep Phi=1, so no step of the period-3 orbit satisfies strict descent (global_step_not_descent, cyclic_shift_preserves_cycle_sum).",
    "kind": "countermodel",
    "status": "lean_proved",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:global_step_not_descent,cyclic_shift_preserves_cycle_sum",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:global_step_not_descent,cyclic_shift_preserves_cycle_sum",
    "admissions": [
     "D=0, X=0 declared"
    ],
@@ -193,7 +193,7 @@
    "statement": "For A^T=-A, B^T=-B, [A,B]^T=-[A,B]; vector-valued Phi_g with norm g on R^k is zero iff exact (coordinatewise path sums).",
    "kind": "claim",
    "status": "prose_only",
-   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:sec 7",
+   "source": "papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:sec 7",
    "admissions": [
     "real matrices",
     "norm g chosen"

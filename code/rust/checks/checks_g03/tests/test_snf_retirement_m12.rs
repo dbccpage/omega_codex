@@ -31,7 +31,7 @@ const MUST_ABSENT: [&str; 6] = [
 /// gained a normal-form contracts section in #273 and on the port branch.
 const KEPT: [&str; 3] = [".gitattributes", ".gitignore", "LICENSE"];
 /// Links the root README.md must carry to the moved contract tree and the Python archive.
-const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/checks/normal_forms)", "](atlas/archive/simplex_normal_forms_python)"];
+const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/checks/normal_forms)", "](atlas/archive/110_simplex_normal_forms_python)"];
 
 struct Expect {
     path: &'static str,
@@ -254,7 +254,7 @@ fn test_m12_root_files_add_no_node() {
     // m12 note, no node is pinned to a root or script path, and the ledger does
     // not cite the note.
     let dag = parsed("dag/derivation_dag.json");
-    assert_eq!(ids_of(&dag).len(), 3431, "node count");
+    assert_eq!(ids_of(&dag).len(), 3430, "node count");
     for n in dag.g("nodes").items() {
         let id = n.g("id").as_str().unwrap_or("");
         assert!(!strings(n.g("artifacts").g("rust_checks")).iter().any(|c| c == CHECK), "{id} cites the m12 check");

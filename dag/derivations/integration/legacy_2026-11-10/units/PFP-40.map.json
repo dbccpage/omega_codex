@@ -373,7 +373,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean"
+    "ref": "atlas/finite_obstruction_calculus/local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Schema of the LGGR evaluator defect already archived in Omega atlas; Omega Lean has finite_localGreenGlobalRed (lean4/ZeroEquivalence.lean)."

@@ -2,7 +2,7 @@
 # Cochain symmetry
 
 Core-only Lean 4.33, no Mathlib, no `Classical.choice`. A port of
-`atlas/finite_to_continuum/lean4/finite_presentation.lean`, whose rational cochain
+`atlas/030_finite_to_continuum/lean4/finite_presentation.lean`, whose rational cochain
 presentation uses Mathlib's `ℚ`-linear maps. Here the three cochain levels are arbitrary types,
 the bottom level has a chosen element `z0` and the top level a chosen zero `z2`, the coboundaries
 are maps with `d1 ∘ d0 = z2`, and a symmetry is a triple of maps commuting with them. Linearity

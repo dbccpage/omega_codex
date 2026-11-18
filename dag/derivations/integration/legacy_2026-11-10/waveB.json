@@ -419,7 +419,7 @@
   "results": [
    {
     "id": "LGGR-00/orc-coord-bound",
-    "source": "LGGR@0b026fa:papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean:coord_le_weightedNorm,observer_bounds_coordinate; lean4/JointDetectorAdequacy.lean:bundle_relative_non_tearing",
+    "source": "LGGR@0b026fa:papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean:coord_le_weightedNorm,observer_bounds_coordinate; lean4/JointDetectorAdequacy.lean:bundle_relative_non_tearing",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "If ||c'||_{1,w} <= ||c||_{1,w}+tol then w_k|c'_k| <= ||c||_{1,w}+tol; under coverage (each k<m has some observer with w_k>0) every coordinate of c' is so bounded.",
@@ -436,7 +436,7 @@
    },
    {
     "id": "LGGR-00/orc-blind-transfer",
-    "source": "LGGR@0b026fa:papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean:blind_transfer_admitted,adequate_bundle_rejects_transfer",
+    "source": "LGGR@0b026fa:papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean:blind_transfer_admitted,adequate_bundle_rejects_transfer",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "Observers [1,0,0],[0,1,0] admit [1,1,0] -> [0,0,K] for every K; adding [0,0,1] rejects it for K>=1.",
@@ -452,7 +452,7 @@
    },
    {
     "id": "LGGR-00/orc-quotient-vs-raw",
-    "source": "LGGR@0b026fa:papers/019_observer_robust_control_of_obstruction_diagnostics/code/tests/test_coordinate_scope.py:test_exact_one_edge_counterexample_to_raw_coordinate_bound (prose: observer_control.md:Abstract)",
+    "source": "LGGR@0b026fa:papers/140_observer_robust_control_of_obstruction_diagnostics/code/tests/test_coordinate_scope.py:test_exact_one_edge_counterexample_to_raw_coordinate_bound (prose: observer_control.md:Abstract)",
     "kind": "countermodel",
     "status": "python_checked",
     "statement": "One-edge example: quotient residual zero yet raw coordinate arbitrarily large, even with complete observation; quotient seminorm bounds only a selected minimizing residual.",
@@ -2584,7 +2584,7 @@
   "results": [
    {
     "id": "LGGR-01/epk-delta-trichotomy",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:exactly_one_defect_class; 01_local_green_counterexample.lean:local_green_global_red_counterexample",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:exactly_one_defect_class; 01_local_green_counterexample.lean:local_green_global_red_counterexample",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "For Booleans e1,e2,eg, Δ_E = eg − e1·e2 ∈ {−1,0,1}; (1,1,0) gives Δ=−1; exactly one of NGD/PGD/ZDR holds per triple.",
@@ -2601,7 +2601,7 @@
    },
    {
     "id": "LGGR-01/epk-count-gap-identity",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean:global_minus_local_count_eq_pgd_minus_ngd, zero_signed_delta_iff_ngd_pgd_counts_balance",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean:global_minus_local_count_eq_pgd_minus_ngd, zero_signed_delta_iff_ngd_pgd_counts_balance",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "On any finite sample, #global passes − #local passes = Σ Δ_E = #PGD − #NGD; Σ Δ = 0 iff NGD and PGD counts balance.",
@@ -2617,7 +2617,7 @@
    },
    {
     "id": "LGGR-01/epk-egd-moments",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean:egd_plus_delta_eq_twice_pgd_count; 11_egd_decomposition.lean:egd_count_eq_ngd_plus_pgd",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean:egd_plus_delta_eq_twice_pgd_count; 11_egd_decomposition.lean:egd_count_eq_ngd_plus_pgd",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "EGD = NGD + PGD = n − ZDR; EGD=0 iff all ZDR; EGD+ΣΔ = 2·PGD and EGD−ΣΔ = 2·NGD, so (EGD,ΣΔ) reconstruct the partition.",
@@ -2633,7 +2633,7 @@
    },
    {
     "id": "LGGR-01/epk-cancellation",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:cancellation_not_pointwise_zero; 10_egd_zero_gate.lean:zero_mean_delta_does_not_force_zero_egd",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:cancellation_not_pointwise_zero; 10_egd_zero_gate.lean:zero_mean_delta_does_not_force_zero_egd",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "One NGD and one PGD triple give ΣΔ=0 with nonzero pointwise defects; zero mean defect does not force EGD=0.",
@@ -2649,7 +2649,7 @@
    },
    {
     "id": "LGGR-01/epk-ngd-bound-failure-partition",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean:ngd_count_le_local_pass_count; 22_detector_adequacy.lean:global_failure_count_eq_ngd_add_lrgr, ngd_strictly_below_global_failure_iff_lrgr_positive",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean:ngd_count_le_local_pass_count; 22_detector_adequacy.lean:global_failure_count_eq_ngd_add_lrgr, ngd_strictly_below_global_failure_iff_lrgr_positive",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "NGD ≤ #local passes; #global failures = NGD + LRGR, so NGD < failures iff some local-red/global-red trace exists.",
@@ -2665,7 +2665,7 @@
    },
    {
     "id": "LGGR-01/epk-dashboard-insufficiency",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean:local_pass_count_does_not_determine_global_pass_count; 13_two_rate_dashboard_insufficiency.lean:pass_rates_do_not_determine_defect_partition",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean:local_pass_count_does_not_determine_global_pass_count; 13_two_rate_dashboard_insufficiency.lean:pass_rates_do_not_determine_defect_partition",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "Local pass count (and LPR,GPR,ΣΔ jointly) do not determine global passes, NGD or the defect partition: explicit sample pairs.",
@@ -2681,7 +2681,7 @@
    },
    {
     "id": "LGGR-01/epk-diagnostic-packet",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean:defect_packet_factors_through_diagnostic_dashboard_quotient; 18_defect_packet_one_bit_reconstruction.lean:defect_packet_plus_local_determines_global",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean:defect_packet_factors_through_diagnostic_dashboard_quotient; 18_defect_packet_one_bit_reconstruction.lean:defect_packet_plus_local_determines_global",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "(L,Eg) dashboard determines Δ; Δ alone determines neither verdict; Δ plus either verdict determines the other; packet equality iff defect-kind equality.",
@@ -2697,7 +2697,7 @@
    },
    {
     "id": "LGGR-01/epk-bool-key-minimality",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean:bool_dashboard_cannot_be_exact_diagnostic_dashboard, exact_diagnostic_dashboard_needs_non_bool_key",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean:bool_dashboard_cannot_be_exact_diagnostic_dashboard, exact_diagnostic_dashboard_needs_non_bool_key",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "No f : EvalTriple → Bool has f x = f y ↔ same (L,Eg) class: three pairwise-distinct diagnostic classes need a non-Bool key.",
@@ -2713,7 +2713,7 @@
    },
    {
     "id": "LGGR-01/epk-green-mixed-forces-ngd",
-    "source": "LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean:green_mixed_forces_negative_defect, green_mixed_strict_pass_gap",
+    "source": "LGGR@0b026fa:papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean:green_mixed_forces_negative_defect, green_mixed_strict_pass_gap",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "Carrier-local evaluators; two composed traces in one joint-carrier class, one locally green, global verdicts differ: one has Δ_E = −1 and global passes < local passes on the pair.",
@@ -2729,7 +2729,7 @@
    },
    {
     "id": "LGGR-01/og-nonadditivity",
-    "source": "LGGR@0b026fa:papers/lggr_ii_organizational_gluing/lean4/03_non_additivity.lean:three_binary_defects_sum_can_leave_binary_range; 05_detector_adequacy.lean:zero_defect_does_not_imply_all_pass",
+    "source": "LGGR@0b026fa:papers/020_lggr_ii_organizational_gluing/lean4/03_non_additivity.lean:three_binary_defects_sum_can_leave_binary_range; 05_detector_adequacy.lean:zero_defect_does_not_imply_all_pass",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "Three legal defects in {−1,0,1} can sum outside {−1,0,1}; Δ=0 does not imply all pass.",
@@ -2745,7 +2745,7 @@
    },
    {
     "id": "LGGR-01/og-aligned-validator-collapse",
-    "source": "LGGR@0b026fa:papers/lggr_ii_organizational_gluing/lean4/05_detector_adequacy.lean:aligned_local_product_forces_zero_defect, aligned_validator_proxy_collapsing_detector",
+    "source": "LGGR@0b026fa:papers/020_lggr_ii_organizational_gluing/lean4/05_detector_adequacy.lean:aligned_local_product_forces_zero_defect, aligned_validator_proxy_collapsing_detector",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "If the complete local product equals E_G, Δ ≡ 0 (collapsing detector); a copied validator with failing peer need not collapse.",
@@ -2798,7 +2798,7 @@
   "results": [
    {
     "id": "LGGR-01/fp-2adic-local-green-global-red",
-    "source": "LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_stage_identity, thread_compatibility, no_integral_global_solution",
+    "source": "LGGR@0b026fa:papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_stage_identity, thread_compatibility, no_integral_global_solution",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "x_n = −Σ_{k<n}(−2)^k gives 3x_n+1 = (−2)^n, so 2^n | 3x_n+1 and x_{n+1} ≡ x_n mod 2^n, yet no z ∈ Int has 2^n | 3z+1 for all n.",
@@ -2815,7 +2815,7 @@
    },
    {
     "id": "LGGR-01/fp-moving-witness-iff",
-    "source": "LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_notFinDesc_iff_collisions, finite_stage_collision_iff",
+    "source": "LGGR@0b026fa:papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_notFinDesc_iff_collisions, finite_stage_collision_iff",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "For a complete finite state list and stage maps proj i : X → Nat, ¬FinDesc(D) iff every stage i has x,y with proj i x = proj i y and D x ≠ D y.",
@@ -2833,7 +2833,7 @@
    },
    {
     "id": "LGGR-01/fp-no-completion-laundering",
-    "source": "LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md:P1",
+    "source": "LGGR@0b026fa:papers/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md:P1",
     "kind": "claim",
     "status": "prose_only",
     "statement": "Local-stage or completion solvability does not establish original-carrier solvability.",
@@ -2994,7 +2994,7 @@
    },
    {
     "id": "LGGR-02/pstar-cf-vs-nmin",
-    "source": "LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal; code/lggr_vii_core.py:build_pstar_behavior,verify_pstar_separation_Summary",
+    "source": "LGGR@0b026fa:papers/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal; code/lggr_vii_core.py:build_pstar_behavior,verify_pstar_separation_Summary",
     "kind": "countermodel",
     "status": "python_checked",
     "statement": "Three-party no-signalling p*: CF(p*)=19/64 > 2 N_min(p*)=25/128, CF <= 7 N_min; vs Mermin Q_{5/8} (CF=1/4, N_min=1/8), the two measures reverse order.",

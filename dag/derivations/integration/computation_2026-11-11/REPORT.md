@@ -1,6 +1,6 @@
 # Computation wave: from the primitive difference to Boole, Shannon, Turing, P and NP
 
-Date: 2026-11-11. Source folder: `atlas/computation_complexity_pvnp/` (README.md, from_first_mark_to_quantum_computing.md,
+Date: 2026-11-11. Source folder: `atlas/090_computation_complexity_pvnp/` (README.md, from_first_mark_to_quantum_computing.md,
 computation_proofs.md, p_vs_np_and_eth_from_genesis.md, checks/complexity_checks.py) at omega_codex main
 416cd75994001b7f4e0c30de1b728c6dbdd88215. Legacy Lean: TFQM (`dbccpage/theory_of_finite_quantum_mechanics`) at
 fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d (`lean4/GenesisComputation.lean`, `GenesisCompTM.lean`, `GenesisCompUniv.lean`,

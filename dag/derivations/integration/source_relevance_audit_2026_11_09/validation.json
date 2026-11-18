@@ -12,7 +12,7 @@
   "current_omega_source_hashes_checked": [
     "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
     "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
-    "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+    "atlas/projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
     "code/python/src/wdp/obstruction.py",
     "code/python/src/wdp/cochains.py",
     "code/python/src/wdp/core.py"

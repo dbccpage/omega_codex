@@ -7,7 +7,7 @@
   },
   "import_closure": {
     "lean4/WitnessedDifference/AccountabilityInstances.lean": "b730ee6939f19e8e58642766c58c316e847802e911a26e17e225fa647260b635",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
     "lean4/WitnessedDifference/ProposalAdmissionBridge.lean": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0"
   },
   "toolchain": "leanprover/lean4:v4.33.0",

@@ -1975,7 +1975,7 @@
    },
    {
     "id": "LGGR-02/prefix-vs-endpoint",
-    "source": "LGGR@0b026fa:papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.prefix_implies_endpoint,online_prefix_strictly_stronger_than_endpoint,prefix_violation_monotonicity; LggrVII.lean:every_prefix_strictly_stronger_than_endpoint,local_steps_do_not_imply_endpoint_bound",
+    "source": "LGGR@0b026fa:papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.prefix_implies_endpoint,online_prefix_strictly_stronger_than_endpoint,prefix_violation_monotonicity; LggrVII.lean:every_prefix_strictly_stronger_than_endpoint,local_steps_do_not_imply_endpoint_bound",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "Every-prefix |x_k-x_0|<=B implies endpoint-bounded, not conversely ([0,1,2,1], B=1); a prefix violation persists under every extension H++H'; local steps |dx|<=1 do not bound |x_2-x_0|.",
@@ -1992,7 +1992,7 @@
    },
    {
     "id": "LGGR-02/unsigned-report-collision",
-    "source": "LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:unsigned_report_collision_good_vs_bad; LggrVIII.lean:streaming_unsigned_report_collision",
+    "source": "LGGR@0b026fa:papers/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:unsigned_report_collision_good_vs_bad; LggrVIII.lean:streaming_unsigned_report_collision",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "Histories (0,1,0) and (0,1,2) share unsigned step reports (1,1) but differ on the endpoint query |x_n-x_0|<=1.",
@@ -2008,7 +2008,7 @@
    },
    {
     "id": "LGGR-02/coarsened-stage-masks-breach",
-    "source": "LGGR@0b026fa:papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.coarsened_macro_stage_masks_internal_prefix_breach,cross_branch_audit_splice_budget_breach",
+    "source": "LGGR@0b026fa:papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.coarsened_macro_stage_masks_internal_prefix_breach,cross_branch_audit_splice_budget_breach",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "Coarsening steps 2-3 into one macro step checks only |x1-x0|,|x3-x0|<=B; (0,1,3,1) with B=2 passes it while the internal prefix |3|>2 fails.",
@@ -2024,7 +2024,7 @@
    },
    {
     "id": "LGGR-02/lossy-projection-masks-obstruction",
-    "source": "LGGR@0b026fa:papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.streaming_transport_projection_vs_retraction,non_injective_projection_blocks_retraction",
+    "source": "LGGR@0b026fa:papers/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.streaming_transport_projection_vs_retraction,non_injective_projection_blocks_retraction",
     "kind": "countermodel",
     "status": "lean_proved",
     "statement": "Dropping the chord h3 maps the non-repairable (1,1,1) to (1,1), which the open chain repairs exactly; (1,1,1) and (1,1,2) collide, so no left inverse exists.",
@@ -2040,7 +2040,7 @@
    },
    {
     "id": "LGGR-02/two-point-fiber-minimax",
-    "source": "LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:LggrVII.observer_fiber_two_point_minimax; LggrVIII.lean:streaming_observer_fiber_minimax_monotonicity",
+    "source": "LGGR@0b026fa:papers/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:LggrVII.observer_fiber_two_point_minimax; LggrVIII.lean:streaming_observer_fiber_minimax_monotonicity",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "For targets a<=b on one observer fiber and any Int prediction z: |a-z|+|b-z| >= b-a, so one branch has 2|t-z| >= b-a; the midpoint m attains b-a.",
@@ -2425,7 +2425,7 @@
   "results": [
    {
     "id": "LGGR-02/diag-minkowski",
-    "source": "LGGR@0b026fa:papers/lggr_v_local_green_global_red/lean4/minkowski_repair.lean:MinkowskiRepair.diag_l1_iff,diag_l2_sq_iff,diag_linf_iff,diag_vanish_iff,diag_zero_l1_iff,diag_zero_l2_iff,diag_zero_linf_iff,r2_l1_iff,r2_l2_sq_iff,r2_linf_iff",
+    "source": "LGGR@0b026fa:papers/050_lggr_v_local_green_global_red/lean4/minkowski_repair.lean:MinkowskiRepair.diag_l1_iff,diag_l2_sq_iff,diag_linf_iff,diag_vanish_iff,diag_zero_l1_iff,diag_zero_l2_iff,diag_zero_linf_iff,r2_l1_iff,r2_l2_sq_iff,r2_linf_iff",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "On the image {(-a,-a)}, for omega=(a,b) over Q: Phi_1=|a-b|, squared Phi_2=(a-b)^2/2, Phi_inf=|a-b|/2, attainment sets stated exactly; all vanish iff a=b; zero repair is optimal iff ab<=0 (p=1) or b=-a.",
@@ -2442,7 +2442,7 @@
    },
    {
     "id": "LGGR-02/skew-minkowski",
-    "source": "LGGR@0b026fa:papers/lggr_v_local_green_global_red/lean4/minkowski_repair.lean:MinkowskiRepair.skew_l1_iff,skew_l2_sq_iff,skew_linf_iff,skew_vanish_iff,skew_points_coincide_iff,skew_pair_values",
+    "source": "LGGR@0b026fa:papers/050_lggr_v_local_green_global_red/lean4/minkowski_repair.lean:MinkowskiRepair.skew_l1_iff,skew_l2_sq_iff,skew_linf_iff,skew_vanish_iff,skew_points_coincide_iff,skew_pair_values",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "On the line {(-a,-2a)}: Phi_1=|2a-b|/2 at a=-b/2, squared Phi_2=(2a-b)^2/5 at -(a+2b)/5, Phi_inf=|2a-b|/3 at -(a+b)/3; all vanish and the minimizers coincide iff b=2a.",
@@ -2459,7 +2459,7 @@
    },
    {
     "id": "LGGR-02/repair-mass-two",
-    "source": "LGGR@0b026fa:papers/lggr_v_local_green_global_red/lean4/observer_visibility.lean:ObserverVisibility.QuotientWitness.repair_mass_ge_two,repair_mass_attained,omega_not_exact",
+    "source": "LGGR@0b026fa:papers/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean:ObserverVisibility.QuotientWitness.repair_mass_ge_two,repair_mass_attained,omega_not_exact",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "On the scalar coupled diagram, omega=(1,-1) is not in im D, and inf_alpha |omega - D alpha|_1 = 2, attained at alpha=0.",
@@ -2514,7 +2514,7 @@
   "results": [
    {
     "id": "LGGR-02/vi-gram-kernel",
-    "source": "LGGR@0b026fa:papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean:LGGRVI.gram_kernel_iff,gram_detectable_iff",
+    "source": "LGGR@0b026fa:papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean:LGGRVI.gram_kernel_iff,gram_detectable_iff",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "For every finite rational matrix Q and x in Q^c, Q^T Q x = 0 iff Q x = 0 (sum of squares over Rat), so Gram probing sees exactly what Q sees.",
@@ -2533,7 +2533,7 @@
    },
    {
     "id": "LGGR-02/vi-centered-and-sign-cube",
-    "source": "LGGR@0b026fa:papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean:LGGRVI.centered_directional_identity,sign_cube_recovers,sign_average_coordinate",
+    "source": "LGGR@0b026fa:papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean:LGGRVI.centered_directional_identity,sign_cube_recovers,sign_average_coordinate",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "For step != 0, (E(x+td)-E(x-td))/(2t) = <d, Q^T Q x> with E=|Qx|^2/2; averaging the centered probe times sign_i over the full {+-1}^c cube gives (Q^T Q x)_i exactly.",
@@ -2973,7 +2973,7 @@
   "results": [
    {
     "id": "LGGR-00/xi-dual-forced-sign",
-    "source": "LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:term_nonneg,slack_nonneg,forced_sign,dual_mass_at_least_one",
+    "source": "LGGR@0b026fa:papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:term_nonneg,slack_nonneg,forced_sign,dual_mass_at_least_one",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "If |phi_i|<=1, sum(|h_i| - phi_i h_i)=0 and h != 0, then phi_i = sgn h_i wherever h_i != 0, each term is nonnegative, and ||phi||_1 >= 1.",
@@ -2990,7 +2990,7 @@
    },
    {
     "id": "LGGR-00/xi-cauchy-gap",
-    "source": "LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:cauchy_gap_nonneg",
+    "source": "LGGR@0b026fa:papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:cauchy_gap_nonneg",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "For equal-length Int lists, 0 <= sumSq xs * sumSq ys - (dot xs ys)^2 (integer Cauchy-Schwarz gap).",
@@ -3006,7 +3006,7 @@
    },
    {
     "id": "LGGR-00/lift-trace-gap-identity",
-    "source": "LGGR@0b026fa:papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:trace_gap_identity",
+    "source": "LGGR@0b026fa:papers/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:trace_gap_identity",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "If ||a||^2=||b||^2 (equal length Int lists) then ||a-b||^2 * ||a+b||^2 = 4(||a||^2 ||b||^2 - <a,b>^2).",
@@ -3023,7 +3023,7 @@
    },
    {
     "id": "LGGR-00/xi-weights",
-    "source": "LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:weights_sum_to_one,weight_sign_cross,weight_scale_cross",
+    "source": "LGGR@0b026fa:papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:weights_sum_to_one,weight_sign_cross,weight_scale_cross",
     "kind": "theorem",
     "status": "lean_proved",
     "statement": "For mass v != 0 the normalized weights |v_i|/mass v sum to 1; they are invariant under negation and positive integer scaling (cross-multiplied).",

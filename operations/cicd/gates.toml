@@ -95,7 +95,7 @@ why = "Build the imported LGGR Lean package (its own Lake package, pinned v4.33.
 id = "lggr_rust"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/lggr/Cargo.toml"]
-paths = ["code/rust/lggr/**", "dag/derivations/lggr/**", "atlas/lggr/**", "atlas/archive/lggr/**", "atlas/archive/lggr_retired_code/**", "lean4/LGGR/**", "operations/cicd/gates.toml"]
+paths = ["code/rust/lggr/**", "dag/derivations/lggr/**", "atlas/lggr/**", "atlas/archive/040_lggr/**", "atlas/archive/120_lggr_retired_code/**", "lean4/LGGR/**", "operations/cicd/gates.toml"]
 timeout = 1200
 why = "Execute the imported LGGR checks as their own Cargo workspace: 93 exact Rust tests, DAG/ledger agreement, 941-file archive byte preservation and Volume I review receipts, plus the path-map test. The Lean axiom and statement census is described in lean4/LGGR/README.md."
 
