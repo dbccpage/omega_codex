@@ -77,10 +77,37 @@ impl Civ {
     }
 
     fn reach_unchecked(&self, fuel: usize, b: usize, r: usize) -> bool {
-        if fuel == 0 {
+        if fuel == 0 || !self.observes[r] {
             return false;
         }
-        (b == r && self.observes[b]) || self.heard[b].iter().any(|&a| self.reach_unchecked(fuel - 1, a, r))
+        if b == r {
+            return true;
+        }
+
+        // A shortest hearing path suffices for the fuel-bound query.
+        // FIFO traversal reaches each actor first at its minimum distance,
+        // so cycles and duplicate hearing edges cannot cause recursive blowup.
+        let mut seen = vec![false; self.size()];
+        seen[b] = true;
+        let mut frontier = vec![(b, 0usize)];
+        let mut cursor = 0;
+        while cursor < frontier.len() {
+            let (actor, distance) = frontier[cursor];
+            cursor += 1;
+            if distance >= fuel - 1 {
+                continue;
+            }
+            for &source in &self.heard[actor] {
+                if source == r {
+                    return true;
+                }
+                if !seen[source] {
+                    seen[source] = true;
+                    frontier.push((source, distance + 1));
+                }
+            }
+        }
+        false
     }
 
     /// Lean `reach`: within `fuel` steps along `heard`, actor `b`'s belief goes
