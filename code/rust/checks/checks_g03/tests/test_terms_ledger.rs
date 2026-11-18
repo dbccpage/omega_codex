@@ -96,15 +96,21 @@ fn stage_0_baseline_numbers_and_row_invariants() -> Result<(), String> {
         );
     }
 
-    assert_eq!(s.catalog_terms, 104);
-    assert_eq!(s.catalog_open_terms, 104);
+    // Pins updated from eade98c9 to b13b3b83 (PR 316):
+    // main-line counts unchanged (396 nodes, 74 distinct terms, 74 OPEN, rungs 7/12/22/16/11/22/20);
+    // catalog_terms moved from 104 to 112;
+    // s0_lean_core_host_holders moved from 905 to 911;
+    // recovered_claim_intake_holders unchanged at 2401;
+    // next_owed obligations moved from 2599 open / 2244 ready to 2608 open / 2252 ready.
+    assert_eq!(s.catalog_terms, 112);
+    assert_eq!(s.catalog_open_terms, 112);
     assert_eq!(s.catalog_retired_terms, 0);
-    assert_eq!(s.s0_lean_core_host_holders, 905);
+    assert_eq!(s.s0_lean_core_host_holders, 911);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2599);
-    assert_eq!(s.ready_obligations, 2244);
+    assert_eq!(s.open_obligations, 2608);
+    assert_eq!(s.ready_obligations, 2252);
 
-    assert_eq!(ledger.rows.len(), 104);
+    assert_eq!(ledger.rows.len(), 112);
     let mut main_line_row_count: usize = 0;
     let mut prev_term: Option<&str> = None;
     for row in &ledger.rows {
@@ -159,7 +165,7 @@ fn rendered_output_matches_disk_and_cli_check_passes() -> Result<(), String> {
                 .map_err(|e| e.to_string())?;
         }
     }
-    assert_eq!(table_data_rows, 104);
+    assert_eq!(table_data_rows, 112);
 
     let bin = env!("CARGO_BIN_EXE_terms_ledger");
     let check_out = Command::new(bin)

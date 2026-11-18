@@ -6439,6 +6439,47 @@
         "WitnessedDifference.TwoMoves"
       ],
       "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_power_chart_selector_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.MixingClassification",
+      "namespace": "WitnessedDifference.MixingClassification.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_mixing_classification_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.WeightKeepingNotForced",
+      "namespace": "WitnessedDifference.WeightKeepingNotForced.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_weight_keeping_not_forced_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.SignMatrixMixing",
+      "namespace": "WitnessedDifference.SignMatrixMixing.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.MixingClassification"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_sign_matrix_mixing_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.InnerSeparability",
+      "namespace": "WitnessedDifference.InnerSeparability.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.MixingClassification"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_separability_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.UnitCalibration",
+      "namespace": "WitnessedDifference.UnitCalibration.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.InnerSeparability"
+      ],
+      "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_unit_calibration_verification.json"
     }
   ]
 }

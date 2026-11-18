@@ -15,10 +15,10 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 - Main-line `OPEN` terms: 74
 - Main-line retired terms: 0
 - Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 22, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 20
-- Catalog terms: 104 (`OPEN`: 104, retired: 0)
-- `S0_lean_core_host` holders: 905
+- Catalog terms: 112 (`OPEN`: 112, retired: 0)
+- `S0_lean_core_host` holders: 911
 - `recovered_claim_intake_2026_11_16` holders: 2401
-- Open obligations (`next_owed`): 2599 open, 2244 ready
+- Open obligations (`next_owed`): 2608 open, 2252 ready
 
 ## Catalog
 
@@ -27,7 +27,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 39 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 29 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 61 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 905 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 911 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | OPEN |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
@@ -37,6 +37,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | accountability_operational_binding_terms | OWE-121 | OPEN_PROOF_OBLIGATION | 1 | - | B-GOV | OPEN |
 | action_continuum_bridge_terms | OWE-120 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | at_most_n_probe_count_terms | OWE-19 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| atomic_shared_unit_terms | OWE-10307 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | bath_partition_terms | IMG-09 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | box_angle_terms | OWE-10700 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
 | canonical_admissibility_pricing_functional_terms | OWE-09 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
@@ -49,6 +50,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | composite_tensor_pairing_terms | IMG-05 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | computable_decider_class_bridge | OWE-63 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | cook_levin_import | OWE-52 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| coprime_counting_terms | OWE-10306 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | cost_bound_attainment_terms | OWE-41 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | de_bruijn_window_sequence_terms | OWE-43 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
 | decidable_carrier_equality_terms | OWE-45 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
@@ -77,6 +79,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | higher_simplicial_carrier_terms | IMG-01 | PLANNED_STAGE | 1 | - | B-GEO | OPEN |
 | holonomy_root_choice_terms | OWE-28 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | infinite_completion_terms | OWE-10 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
+| inner_separability_terms | OWE-10304 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | integer_thread_discrete_topology_terms | OWE-47 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | internal_syntax_encoding_terms | IMG-10 | PLANNED_STAGE | 1 | R7 | - | OPEN |
 | karp_np_completeness | OWE-53 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
@@ -95,13 +98,17 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | ordered_pair_edge_cochain_translation_terms | OWE-37 | DISCHARGED_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
 | p_versus_np_open_question | OWE-51 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | parseval_l2_pairing_terms | IMG-03 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
+| partition_preserving_recoding_terms | OWE-10302 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | path_amplitude_carrier | OWE-118 | SUPPLIED_HOST_TERMS | 7 | R3, R4 | - | OPEN |
 | pg_r_gap_diamond_to_root_terms | OWE-05 | OPEN_PROOF_OBLIGATION | 1 | R1 | - | OPEN |
 | pg_r_gap_genesis_to_window_terms | OWE-06 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | phi1_coefficient_dichotomy | OWE-58 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
+| physical_unit_identification_terms | OWE-10309 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | presentation_family_search_hardness_open_question | OWE-119 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | presentation_record_equality_terms | OWE-30 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | primitive_dyadic_root_tower_terms | OWE-49 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
+| quarter_turn_invariance_terms | OWE-10301 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
+| ratio_only_observation_terms | OWE-10308 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | real_analysis_host_terms | OWE-46 | OPEN_PROOF_OBLIGATION | 4 | R4 | B-PHYS, B-EXT | OPEN |
 | reciprocity_terms | OWE-14 | OPEN_PROOF_OBLIGATION | 2 | R4 | - | OPEN |
 | record_totals_map_terms | OWE-35 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
@@ -128,3 +135,4 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | undone_excluded_middle_terms | OWE-36 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | univalent_identity_host_terms | OWE-350 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | wdp_ch01_d03_full_represented_world_bridge_terms | OWE-12 | OPEN_PROOF_OBLIGATION | 2 | R6 | B-AUDIT | OPEN |
+| weight_as_probability_terms | OWE-10305 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
