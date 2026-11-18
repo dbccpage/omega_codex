@@ -89,3 +89,6 @@ pub mod diagonal_retraction;
 pub mod observation_identity;
 pub mod phase_kernels;
 pub mod power_chart_selector;
+pub mod gaussian_readout;
+pub mod inner_bookkeeping;
+pub mod operational_inner_splitting;

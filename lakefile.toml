@@ -648,6 +648,9 @@ roots = [
   "WitnessedDifference.EffectAckCrash",
   "WitnessedDifference.EngineEvidence",
   "ObserverReadoutCensus",
+  "WitnessedDifference.GaussianReadout",
+  "WitnessedDifference.InnerBookkeeping",
+  "WitnessedDifference.OperationalInnerSplitting",
 ]
 
 [[lean_lib]]

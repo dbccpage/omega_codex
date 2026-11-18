@@ -42796,3 +42796,50 @@ OWED: DER-12300 checks in Lean that, among two-sector power charts with exponent
 
 - [Derivation](../dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md) · raised by [DER-12300](#der-12300)
 - Defines terms: `mixing_weight_keeping_terms` · bears on [IMG-03](#img-03)
+
+<a id="der-12306"></a>
+
+## DER-12306 · Nonnegative rational readouts on Gaussian-integer pairs under mixing, swap, parallelogram, and axis separability
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+In lean4/WitnessedDifference/GaussianReadout.lean (179 theorems, core only, dependencies within propext and Quot.sound, imports WitnessedDifference.ConstructiveRationalHost; Milestone 3.6 follow-up to DER-12300). Classifies M-ray decomposition s = M^n p with n(s) = v_2(s) + v_2(M s) and D_4 root classes (4 on axes, 8 off axes), free root-orbit readouts under Mix and Mix + Swap, 4-variable polarization and Lagrange 4-square rational PSD peeling under Par, separable binary PSD axis sums under Mix + Swap + Par and Mix + AddAxes at c = 2, and computable bounded decidable cutNorm counterexamples exReIm and exReal. Eight statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_l1_to_l2/der_12306_gaussian_readout.md) · [Lean](../lean4/WitnessedDifference/GaussianReadout.lean) · [Lean receipt](../dag/derivations/12_l1_to_l2/lean_receipts/wdp_gaussian_readout_verification.json) · [Rust module](../code/rust/src/spine/information/gaussian_readout.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_gaussian_readout.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Extends: [DER-12300](#der-12300), [DER-9124](#der-9124)
+
+<a id="der-12307"></a>
+
+## DER-12307 · Inner bookkeeping, quarter-turn symmetry, and isotropic norm selection on Z[i] and Z[i]^2
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+In lean4/WitnessedDifference/InnerBookkeeping.lean (41 theorems, core only, dependencies within propext and Quot.sound, imports WitnessedDifference.GaussianReadout and WitnessedDifference.GaussianIntQuantumReadout; Milestone 3.6 follow-up to DER-12306). Classifies single-M covariance (C = A - 2B, nonsquare q_* = 3m^2 + 2mn + n^2) against M'-covariance and quarter-turn J-invariance (A = C and B = 0), strict positive definiteness on Q = t I + b M via t^2 != 2 b^2, the integral partial-inverse walk for J, intrinsic split without prior quadraticity, the 3-value certificate q(1, 1) = 2 q(1, 0) and q(1, 1) = q(1, 0) + q(0, 1), single-probe insufficiency, depth-k PairTree survival, qMod3, and lifted Z[i]^2 isotropic selectors. Eight statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_l1_to_l2/der_12307_inner_bookkeeping.md) · [Lean](../lean4/WitnessedDifference/InnerBookkeeping.lean) · [Lean receipt](../dag/derivations/12_l1_to_l2/lean_receipts/wdp_inner_bookkeeping_verification.json) · [Rust module](../code/rust/src/spine/information/inner_bookkeeping.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_inner_bookkeeping.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-12306](#der-12306), [DER-62](#der-62) · Bears on: [IMG-03](#img-03)
+
+<a id="der-12308"></a>
+
+## DER-12308 · Five non-complex operational record equivalences for inner splitting, upstream non-derivation from OWE-10300/OWE-14/OWE-15, and phase-coupled orientation separation
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+In lean4/WitnessedDifference/OperationalInnerSplitting.lean (25 theorems, core only, dependencies within propext and Quot.sound, imports WitnessedDifference.InnerBookkeeping; Milestone 3.6 follow-up testing OWE-10300, DER-11040, OWE-14, OWE-15, DER-262, and IMG-03). Checks that InnerDisjointAdditive (DER-11040 without degree-1 AxisHomogeneous) equals q(0, 0) = 0 and IntrinsicSplit while full DER-11040 conflicts with OWE-10300; establishes five mutually equivalent non-complex operational conditions for B = 0 on rational PSD quadratic forms (unit inner split, InnerDisjointAdditive, SlotSignFlip, zero PolarPair, and one-sided TwoMoves ProbeIndep); shows every rational PSD binary quadratic form satisfies TwoMoves Reciprocity (OWE-14) so q_* refutes derivation from OWE-10300 + OWE-14 + OWE-15; and contrasts InnerDisjointAdditive + InnerSwap with phase-coupled mixing M_J vs M_{-J}. Eight statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md) · [Lean](../lean4/WitnessedDifference/OperationalInnerSplitting.lean) · [Lean receipt](../dag/derivations/12_l1_to_l2/lean_receipts/wdp_operational_inner_splitting_verification.json) · [Rust module](../code/rust/src/spine/information/operational_inner_splitting.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_operational_inner_splitting.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-12307](#der-12307) · Stands beside: [DER-11040](#der-11040), [DER-262](#der-262) · Bears on: [OWE-10300](#owe-10300), [OWE-10310](#owe-10310)
+
+<a id="owe-10310"></a>
+
+## OWE-10310 · Inner-slot independence on two-slot sector records: any of five equivalent non-complex operational terms supplies q(1, 1) = q(1, 0) + q(0, 1), while OWE-10300, OWE-14, and OWE-15 do not
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Owed bridges
+
+OWED term: DER-12308 checks in Lean that within outer-kept separable rational PSD readouts R(a, b) = q(a) + q(b), the unit inner-splitting equality q(1, 1) = q(1, 0) + q(0, 1) (B = 0) is supplied without complex multiplication by any of five equivalent operational conditions (unit inner splitting, DER-11040 inner support-disjoint additivity without degree-1 axis homogeneity, single-slot sign reversal, polar orthogonality, or one-sided TwoMoves probe independence), while q_*(m, n) = 3 m^2 + 2 m n + n^2 satisfies OWE-10300, OWE-14, and OWE-15 and violates q(1, 1) = q(1, 0) + q(0, 1).
+
+- [Derivation](../dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md) · raised by [DER-12308](#der-12308)
+- Defines terms: `inner_slot_independence_terms` · bears on [IMG-03](#img-03)
