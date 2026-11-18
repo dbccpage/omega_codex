@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2603. Ready now: 2248. Second wave: 80. Still blocked: 275.
+Open obligations: 2611. Ready now: 2255. Second wave: 81. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -17,10 +17,10 @@ Open obligations: 2603. Ready now: 2248. Second wave: 80. Still blocked: 275.
 | R2 | 5 | 0 |
 | R3 | 14 | 0 |
 | R4 | 9 | 0 |
-| R5 | 4 | 2 |
+| R5 | 3 | 2 |
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
-| B-PHYS | 10 | 1 |
+| B-PHYS | 18 | 2 |
 | B-GEO | 9 | 0 |
 | B-GOV | 5 | 0 |
 | B-AUDIT | 1 | 0 |
@@ -85,7 +85,6 @@ Open obligations: 2603. Ready now: 2248. Second wave: 80. Still blocked: 275.
 | OWE-47 | 4 | 1 | Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Tw… |
 | OWE-49 | 2 | 4 | A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n |
 | OWE-10200 | 0 | 2 | Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower |
-| OWE-10201 | 0 | 1 | Existence of a compression of the cyclic presentation without the divisibility terms |
 
 ## R6
 
@@ -126,7 +125,14 @@ Open obligations: 2603. Ready now: 2248. Second wave: 80. Still blocked: 275.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-61 | 5 | 1 | Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices |
-| OWE-10300 | 4 | 1 | Why a readout should keep weight, up to one scale, under the two-sector mixing map for every state |
+| OWE-10302 | 5 | 1 | Which reversible integer-linear recodings take disjoint partitions to disjoint partitions, and a pair-carrier … |
+| OWE-10301 | 4 | 2 | Quarter-turn invariance of the sector readout, the term that selects the square of the modulus among the forms… |
+| OWE-10305 | 4 | 2 | Reading the weight w of the square readout as a probability |
+| OWE-10304 | 4 | 1 | Inner separability: the inner pair is read by the same additive rule as the outer pair |
+| OWE-10306 | 4 | 1 | Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but… |
+| OWE-10307 | 4 | 1 | Atomic shared unit: one atom reads the same under the square readout and the mark count |
+| OWE-10308 | 4 | 1 | Ratio-only observation: only ratios of square readouts are observed |
+| OWE-10309 | 4 | 1 | Identifying the readout unit with a physical unit, a probability scale or hbar |
 | OWE-60 | 2 | 1 | Uniform quantum circuits and BQP as a conditional branch |
 | OWE-9000 | 0 | 1 | Candidate count for peeling: trial points, contraction rank, and a row in the annihilator |
 | OWE-9500 | 0 | 1 | Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500) |
@@ -134,6 +140,7 @@ Open obligations: 2603. Ready now: 2248. Second wave: 80. Still blocked: 275.
 | OWE-9502 | 0 | 1 | Place-dependent kernels that keep mass and self-compose, beyond p = 5, with the equivalence fixed |
 | OWE-9503 | 0 | 1 | A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime |
 | OWE-9504 | 0 | 1 | For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms |
+| OWE-10303 | 0 | 1 | The general sign-matrix theorem in Lean: a nonzero separable readout kept by a square sign matrix exists iff i… |
 | OWE-10800 | 0 | 1 | Fibre sizes of a report are kept by a reversible step on every finite carrier |
 
 ## B-GEO

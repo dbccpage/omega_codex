@@ -1,4 +1,4 @@
-//! Statement mutations of `OmegaCodex.ReadoutDescent` (DER-12200) that must fail to compile.
+//! Statement mutations of `OmegaCodex.ReadoutDescent` (DER-12200, DER-12202) that must fail to compile.
 //!
 //! Each row makes a definition or a headline statement false: label, text to replace,
 //! replacement. A mutant that still compiles means the theorem did not carry the content
@@ -56,6 +56,26 @@ const TABLE: &[Mutation] = &[
         "    (hs : ∀ a, q (s a) = a) (h : Descends q r) : ∀ x, r x = r (s (q x)) := by",
         "    (h : Descends q r) : ∀ x, r x = r (s (q x)) := by",
     ),
+    (
+        "M10_compression_forces_the_wrong_divisibility",
+        "    (f : Compression (cyc N d hN) (cyc m d hm0)) : m ∣ N := by",
+        "    (f : Compression (cyc N d hN) (cyc m d hm0)) : N ∣ m := by",
+    ),
+    (
+        "M11_existence_iff_without_the_identity",
+        "    Nonempty (Compression (cyc N d hN) (cyc m d hm0)) ↔ m ∣ N ∧ (d ∣ m ∨ m = N) := by",
+        "    Nonempty (Compression (cyc N d hN) (cyc m d hm0)) ↔ m ∣ N ∧ d ∣ m := by",
+    ),
+    (
+        "M12_fixture_six_to_four_has_a_compression",
+        "    ¬ Nonempty (Compression (cyc 6 d (by decide)) (cyc 4 d (by decide))) := by",
+        "    Nonempty (Compression (cyc 6 d (by decide)) (cyc 4 d (by decide))) := by",
+    ),
+    (
+        "M13_identity_fixture_claims_three_divides_four",
+        "    Nonempty (Compression (cyc 4 3 (by decide)) (cyc 4 3 (by decide))) ∧ ¬ (3 ∣ 4) :=",
+        "    Nonempty (Compression (cyc 4 3 (by decide)) (cyc 4 3 (by decide))) ∧ (3 ∣ 4) :=",
+    ),
 ];
 
 fn harness() -> Harness {
@@ -64,7 +84,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 9);
+    assert_eq!(TABLE.len(), 13);
     harness().assert_table_well_formed(TABLE);
 }
 
