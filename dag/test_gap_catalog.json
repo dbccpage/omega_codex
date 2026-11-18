@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3416 Derivation DAG Nodes",
-  "generated_at": "2026-11-18T00:18:11.456513+00:00",
+  "generated_at": "2026-11-18T00:23:29.923536+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -135,8 +135,8 @@
   "census_summary": {
     "total_nodes_audited": 3416,
     "perfected_nodes": 689,
-    "conditionally_perfected_nodes": 9,
-    "non_perfected_nodes": 2718,
+    "conditionally_perfected_nodes": 10,
+    "non_perfected_nodes": 2717,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 194,
-    "existing_tests_with_insufficient_execution_evidence": 165
+    "existing_tests_with_sufficient_execution_evidence": 195,
+    "existing_tests_with_insufficient_execution_evidence": 164
   },
   "nodes": {
     "DER-52": {
@@ -245,7 +245,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 16.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 17.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 854.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 857.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -5028,7 +5028,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['simplicial_metric_edge_terms']."
       },
       "key_adversarial_vulnerabilities": [
@@ -148552,7 +148552,7 @@
       "code": "BOX-REGGE-EXACT-STEP",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "CONDITIONALLY_PERFECTED",
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "A Regge action on box cells and its exact finite Euler-Lagrange step: one equation per zone, flat complexes fix no length, the four-cube boundary has no stationary geometry",
       "current_coverage": {
@@ -148581,7 +148581,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'box_angle_terms']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'box_angle_terms']."
       ],
       "missing_unit_tests": [],
@@ -148592,8 +148591,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"

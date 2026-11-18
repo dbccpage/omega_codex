@@ -15,8 +15,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 3416 | 100.0% |
 | Unconditionally Perfected Nodes | 689 | 20.2% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 9 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2718 | 79.6% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 10 | 0.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2717 | 79.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 194 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 165 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 195 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 164 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -172,7 +172,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 6, Outgoing edges: 16.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 17.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Missing Unit Tests**:
@@ -4709,11 +4709,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-12700` — BOX-REGGE-EXACT-STEP: A Regge action on box cells and its exact finite Euler-Lagrange step: one equation per zone, flat complexes fix no length, the four-cube boundary has no stationary geometry
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
 - **Current Coverage**: 23 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/box_regge_action.rs', 'code/rust/checks/checks_g02/tests/test_box_regge_action.rs', 'code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'box_angle_terms'].
 
 **Independent adversarial review pending.**
@@ -5519,7 +5518,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 854.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 857.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -41326,7 +41325,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['simplicial_metric_edge_terms'].
 
 **Missing Unit Tests**:
@@ -61247,7 +61246,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-707` | `LABEL-EXCHANGE-SAT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-708` | `LINK-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-709` | `TAGGED-CARRIER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-12700` | `BOX-REGGE-EXACT-STEP` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 23 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12700` | `BOX-REGGE-EXACT-STEP` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 23 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10700` | `BOX-ANGLE-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10701` | `SIMPLICIAL-REGGE-STEP-AND-BOUNDARY-TERM` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 

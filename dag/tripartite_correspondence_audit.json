@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3416 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2718 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3416 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 10 nodes as conditionally perfected, and 2717 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 689 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2584 remaining open bridge obligations."
@@ -23,8 +23,8 @@
   "summary": {
     "total_nodes": 3416,
     "perfected_count": 689,
-    "conditionally_perfected_count": 9,
-    "non_perfected_count": 2718,
+    "conditionally_perfected_count": 10,
+    "non_perfected_count": 2717,
     "bucket_counts": {
       "DERIVED": 772,
       "OWED": 2634,
@@ -37,7 +37,7 @@
       "checks_present": 800,
       "checks_missing": 2616,
       "gated_nodes": 245,
-      "gated_execution_verified": 96,
+      "gated_execution_verified": 97,
       "gated_recorded_under_python": 139,
       "rust_mechanized": 309,
       "prose_documented": 3416,
@@ -752,7 +752,8 @@
     "DER-191",
     "DER-9132",
     "DER-9128",
-    "DER-11301"
+    "DER-11301",
+    "DER-12700"
   ],
   "non_perfected_nodes": [
     "OWE-01",
@@ -3470,7 +3471,6 @@
     "OWE-9300",
     "OWE-9301",
     "OWE-9030",
-    "DER-12700",
     "OWE-10700",
     "OWE-10701"
   ],
@@ -259836,11 +259836,12 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "A Regge action on box cells and its exact finite Euler-Lagrange step: one equation per zone, flat complexes fix no length, the four-cube boundary has no stationary geometry",
       "status_detail": "DERIVED_CONDITIONALLY",
-      "classification": "NON_PERFECTED",
+      "classification": "CONDITIONALLY_PERFECTED",
       "is_perfected": false,
-      "is_conditionally_perfected": false,
+      "is_conditionally_perfected": true,
       "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
+        "Conditional on open bridge obligation(s): OWE-10700. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming supplies_terms edge(s) from OWED provider(s): OWE-10700."
       ],
       "facets": {
         "lean_4": {
@@ -259897,15 +259898,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs",
+              "commit": "66fc180ab42f2dc92b316d9e43ec95dbd891d90b",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_box_regge_action_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [

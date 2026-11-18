@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
+Open obligations: 2584. Ready now: 2234. Second wave: 79. Still blocked: 271.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -21,13 +21,13 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
 | B-PHYS | 4 | 0 |
-| B-GEO | 4 | 0 |
+| B-GEO | 5 | 0 |
 | B-GOV | 1 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 54 | 0 |
-| B-INTAKE | 2119 | 77 |
+| NONE | 71 | 0 |
+| B-INTAKE | 2094 | 77 |
 
 ## R1
 
@@ -136,6 +136,7 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 | OWE-58 | 0 | 1 | Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes |
 | OWE-9030 | 0 | 1 | On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced … |
 | OWE-9301 | 0 | 1 | Least shift sum against Phi_1 for tables that are not antisymmetric |
+| OWE-10701 | 0 | 1 | Simplicial Regge step with length-dependent angles, and a boundary term |
 
 ## B-GOV
 
@@ -189,25 +190,25 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 | OWE-5007 | 0 | 2 | Unrestated helpers of the eighth seed |
 | OWE-5019 | 0 | 2 | Unrestated helpers of the twentysecond seed |
 | OWE-5020 | 0 | 2 | Unrestated helpers of the twentythird seed |
+| DER-10568 | 0 | 1 | Derivation-unit catalogue copied, no check binds it yet |
+| DER-10569 | 0 | 1 | Observer editions, Bell replay, and obligation fixtures copied |
+| DER-10570 | 0 | 1 | Report memory, admission, and comparison-horizon notes copied |
+| DER-10571 | 0 | 1 | Query and intervention planning notes copied |
+| DER-10572 | 0 | 1 | Deficiency and recovery certificate notes copied |
+| DER-10573 | 0 | 1 | Gluing, cycle, and cochain repair notes copied |
+| DER-10574 | 0 | 1 | Programme claim ledger and experiment protocols copied, no check binds them yet |
+| DER-10581 | 0 | 1 | Observer-context replay fixtures copied, no check binds them yet |
+| DER-10582 | 0 | 1 | Institution replay fixtures copied, no check binds them yet |
+| DER-10583 | 0 | 1 | Deception-correction replay fixtures copied, no check binds them yet |
+| DER-10584 | 0 | 1 | Situated-practice replay fixtures copied, no check binds them yet |
+| DER-10585 | 0 | 1 | Finite-cover replay fixtures copied, no check binds them yet |
+| DER-10586 | 0 | 1 | Archive reading and owed-node census copied, no check binds it yet |
 | OWE-8000 | 0 | 1 | Contextual fraction against half an L1 distance stays unreconstructed |
 | OWE-8001 | 0 | 1 | Live-memory trials and native logs are host observations |
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
 | OWE-8003 | 0 | 1 | Real Lipschitz envelopes and real simplex certificates stay unreconstructed |
-| OWE-8004 | 0 | 1 | Paper 001 host trial logs are observations |
-| OWE-8005 | 0 | 1 | Statistical readings of the fibre and query files stay owed |
-| OWE-8006 | 0 | 1 | Variance and institutional hypotheses stay unformalized |
-| OWE-8007 | 0 | 1 | Paper 002 host logs are observations |
-| OWE-8008 | 0 | 1 | The choice-bearing image decoder stays unported |
-| OWE-8009 | 0 | 1 | Operator bounds and continuum shadows stay unformalized |
-| OWE-8010 | 0 | 1 | Paper 003 host logs are observations |
-| OWE-8011 | 0 | 1 | Choice-bearing source proofs stay unported |
-| OWE-8012 | 0 | 1 | Campaign, dating, and institutional prose stay unformalized |
-| OWE-8013 | 0 | 1 | Host logs and the remaining search tables stay observations |
-| OWE-8014 | 0 | 1 | The choice-bearing transport direction stays unported |
-| OWE-8015 | 0 | 1 | Repair prose and pedagogy stay unformalized |
-| OWE-8016 | 0 | 1 | Host logs for papers 009 through 014 stay observations |
 
-14 more ready in NONE.
+31 more ready in NONE.
 
 ## B-INTAKE
 
@@ -239,4 +240,4 @@ Open obligations: 2590. Ready now: 2241. Second wave: 79. Still blocked: 270.
 | OWE-3023 | 0 | 1 | Tsirelson bound (legacy CW form) |
 | OWE-3024 | 0 | 1 | CF <= (160/17) N_min for n >= 64 |
 
-2094 more ready in B-INTAKE.
+2069 more ready in B-INTAKE.
