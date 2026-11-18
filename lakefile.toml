@@ -1027,3 +1027,19 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "WitnessedDifference.MonoidalAssociatorObstruction"
 srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.GraphTallyCohomology"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.CechContextCohomology"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.LocalGlobalObstructionSchema"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "WitnessedDifference.SimplicialCochainComplexSlice"
+srcDir = "lean4"

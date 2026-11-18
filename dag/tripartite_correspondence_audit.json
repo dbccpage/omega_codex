@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3527 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 731 nodes as unconditionally perfected, 18 nodes as conditionally perfected, and 2778 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3531 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 735 nodes as unconditionally perfected, 18 nodes as conditionally perfected, and 2778 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 731 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 382 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 735 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 386 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2596 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3527,
-    "perfected_count": 731,
+    "total_nodes": 3531,
+    "perfected_count": 735,
     "conditionally_perfected_count": 18,
     "non_perfected_count": 2778,
     "bucket_counts": {
-      "DERIVED": 847,
+      "DERIVED": 851,
       "OWED": 2670,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 836,
+      "lean_verified": 840,
       "lean_partial": 3,
       "lean_missing": 2688,
-      "checks_present": 875,
+      "checks_present": 879,
       "checks_missing": 2652,
-      "gated_nodes": 292,
-      "gated_execution_verified": 162,
+      "gated_nodes": 296,
+      "gated_execution_verified": 166,
       "gated_recorded_under_python": 99,
-      "rust_mechanized": 382,
-      "prose_documented": 3527,
+      "rust_mechanized": 386,
+      "prose_documented": 3531,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 860
+      "nodes_with_ungated_checks": 864
     },
-    "lean_formalized_total_theorems": 16938,
-    "lean_formalized_total_modules": 644,
-    "unique_rust_checks": 610,
-    "nodes_with_rust_checks_count": 875,
+    "lean_formalized_total_theorems": 17129,
+    "lean_formalized_total_modules": 648,
+    "unique_rust_checks": 612,
+    "nodes_with_rust_checks_count": 879,
     "rust_verified": true,
-    "rust_files_present": 1315,
-    "rust_mechanized_nodes_count": 382
+    "rust_files_present": 1318,
+    "rust_mechanized_nodes_count": 386
   },
   "perfected_nodes": [
     "DER-52",
@@ -783,7 +783,11 @@
     "DER-14302",
     "DER-14400",
     "DER-14401",
-    "DER-14402"
+    "DER-14402",
+    "DER-14500",
+    "DER-14501",
+    "DER-14502",
+    "DER-14503"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -10247,10 +10251,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
-            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
           ],
           "research_map_refs": [
             "N27",
@@ -42417,10 +42422,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
-            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
           ],
           "research_map_refs": [
             "N11",
@@ -42727,7 +42733,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-360."
+        "Historical proof obligation. Checked discharge: DER-360, DER-14502."
       ],
       "facets": {
         "lean_4": {
@@ -42761,10 +42767,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
-            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
           ],
           "research_map_refs": [
             "N11",
@@ -44384,7 +44391,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
-            "code/rust/checks/checks_g03/src/terms_ledger.rs": "a1c85b8bd2d030cbdbca636913dbe66fd5261ce0304fdf9f563116016a115444",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "5ab17e066d1f4c941c50dc3059ee6b3046be1e16a298688f0c63a706fb458ec2",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44515,7 +44522,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
-            "code/rust/checks/checks_g03/src/terms_ledger.rs": "a1c85b8bd2d030cbdbca636913dbe66fd5261ce0304fdf9f563116016a115444",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "5ab17e066d1f4c941c50dc3059ee6b3046be1e16a298688f0c63a706fb458ec2",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44546,7 +44553,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
-            "code/rust/checks/checks_g03/src/terms_ledger.rs": "a1c85b8bd2d030cbdbca636913dbe66fd5261ce0304fdf9f563116016a115444",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "5ab17e066d1f4c941c50dc3059ee6b3046be1e16a298688f0c63a706fb458ec2",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44709,7 +44716,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
-            "code/rust/checks/checks_g03/src/terms_ledger.rs": "a1c85b8bd2d030cbdbca636913dbe66fd5261ce0304fdf9f563116016a115444",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "5ab17e066d1f4c941c50dc3059ee6b3046be1e16a298688f0c63a706fb458ec2",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -271305,6 +271312,568 @@
             "N11",
             "N17",
             "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-14500",
+      "code": "COHOMOLOGY-STAGE5-GRAPH-TALLY-COHOMOLOGY",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Exact integer graph cohomology H^0(G; Z) and H^1(G; Z), constructive Warshall component count, and spanning-forest chord-cycle bijection of rank m + c - n",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.GraphTallyCohomology",
+          "source_file": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_graph_tally_cohomology_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 60,
+          "theorems": [
+            "tallyWith_self",
+            "tallyWith_append",
+            "tallyWith_reverse",
+            "tallyWith_zero",
+            "tallyWith_add",
+            "tallyWith_neg",
+            "tallyWith_sub",
+            "tallyWith_coboundary0",
+            "cohomologous_refl",
+            "cohomologous_symm",
+            "cohomologous_trans",
+            "addClass_assoc",
+            "addClass_comm",
+            "zeroClass_add",
+            "add_zeroClass",
+            "add_negClass",
+            "negClass_add",
+            "exact_iff_class_zero",
+            "h0_ker_iff_walk_constant",
+            "finAny_eq_true_iff",
+            "finAll_eq_true_iff",
+            "walk_of_linkStepAdj",
+            "fin_beq_self",
+            "linkStepAdj_fwd",
+            "linkStepAdj_bwd",
+            "warshall_mono",
+            "warshall_le",
+            "warshall_refl",
+            "walk_of_warshall",
+            "warshall_trans_lt",
+            "reachBool_refl",
+            "reachBool_trans",
+            "reachBool_of_walk",
+            "reachBool_iff_nonempty_walk",
+            "reachBool_symm",
+            "isCompMin_iff",
+            "reachBool_minReachAux",
+            "minReachAux_le_prev",
+            "minReachAux_le_of_lt",
+            "compRep_walk",
+            "isCompMin_compRep",
+            "compRep_eq_self_iff",
+            "compRep_eq_iff_walk",
+            "tallyWith_castWalk",
+            "tallyWith_basisCycle",
+            "basisCycle_vanishes_on_coboundary0",
+            "tallyWith_cochainOfChords_forest",
+            "forest_step_tally",
+            "chordTallies_classOfChords",
+            "classOfChords_chordTallies",
+            "chordTallies_addClass",
+            "chordTallies_zeroClass",
+            "reunion_compCount",
+            "reunion_chord_tally",
+            "reunion_class_nonzero",
+            "chain_compCount",
+            "chain_all_classes_zero",
+            "twoComp_compCount",
+            "twoComp_chord_tally_and_nonzero",
+            "twoComp_h0_two_constants"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+            "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
+              "commit": "4373e2294e74ce36561c74ca125310b7e9c09eda",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cohomology_stage5_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/cohomology_stage5.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-14501",
+      "code": "COHOMOLOGY-STAGE5-CECH-CONTEXT-COHOMOLOGY",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Finite Z/2 Cech context-cover cohomology, dual parity functional obstructions, and Mermin-Peres, GHZ, 3-window Specker, and AllEven classes",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.CechContextCohomology",
+          "source_file": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_cech_context_cohomology_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 46,
+          "theorems": [
+            "finAllZ2_eq_true_iff",
+            "xor_four_rearrange",
+            "xor_cancel_middle",
+            "xor_eq_false_iff",
+            "listXorMap_false",
+            "listXorMap_xor",
+            "z2Cohomologous_refl",
+            "z2Cohomologous_symm",
+            "z2Cohomologous_trans",
+            "addClassZ2_assoc",
+            "addClassZ2_comm",
+            "zeroClassZ2_add",
+            "self_addClassZ2_eq_zero",
+            "glues_iff_class_zero",
+            "finXor_false",
+            "finXor_xor",
+            "parityEval_false",
+            "parityEval_xor",
+            "truncVars_zero_of_le",
+            "fin_beq_self_z2",
+            "truncVars_eq_of_lt",
+            "truncVars_full",
+            "parityFunctional_vanishes_of_basis",
+            "parityFunctional_vanishes_on_coboundary",
+            "merminPeres_local_sections_inhabited",
+            "merminPeres_basis_parity_zero",
+            "merminPeres_class_nonzero",
+            "merminPeres_no_global_section",
+            "merminPeres_evenControl_glues_and_class_zero",
+            "sgn_mul3_iff_xor",
+            "ghz_local_sections_inhabited",
+            "ghz_basis_parity_zero",
+            "ghz_class_nonzero",
+            "ghz_no_global_section",
+            "ghz_flippedControl_glues_and_class_zero",
+            "speckerParity_local_and_pairwise_inhabited",
+            "specker_basis_parity_zero",
+            "speckerParity_class_nonzero",
+            "speckerAllOdd_class_nonzero",
+            "speckerTarget_eq_speckerAllOdd_class",
+            "specker_cohom_and_marginal_bridge",
+            "listXorMap_true_iff_ctxSum_odd",
+            "sum_mod2_of_all_odd",
+            "allEven_odd_no_bool_valuation",
+            "listXorMap_clipRays",
+            "allEven_odd_class_nonzero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+            "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
+              "commit": "4373e2294e74ce36561c74ca125310b7e9c09eda",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cohomology_stage5_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/cohomology_stage5.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+          ],
+          "research_map_refs": [
+            "N17",
+            "N18",
+            "N28",
+            "RT-07",
+            "RT-08"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-14502",
+      "code": "COHOMOLOGY-STAGE5-LOCAL-GLOBAL-OBSTRUCTION-SCHEMA",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Unified LocalGlobalSystem across report closure, Z/2 contextuality, and gauge holonomy, constructive discharge of OWE-33, and exact WLEM price of OWE-28",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LocalGlobalObstructionSchema",
+          "source_file": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_local_global_obstruction_schema_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 26,
+          "theorems": [
+            "no_global_of_obstruction",
+            "localFine_of_globalExists",
+            "global_iff_obstruction_empty",
+            "reasoningClosure_localFine",
+            "reasoningClosure_global_iff_recoverable",
+            "reasoningClosure_r12_separation",
+            "consBitVec_head_tail",
+            "mem_allBitVecs",
+            "findValuationIn_none_imp_not_mem",
+            "contextuality_benchmarks_in_schema",
+            "gaugeHolonomy_xor_and_square_obstructions",
+            "loopFixed_iff_freeClosure",
+            "loopFixed_iff_relatedClosure",
+            "localLoopPairs_iff_closures",
+            "owe33_closure_obstruction_iff",
+            "routed_gluing_constructive",
+            "signWitnessIso_eq",
+            "signBasedSection_at",
+            "signBasedSection_natural",
+            "signLoop_fixes_boolPair_aux",
+            "signLoop_fixes_boolPair",
+            "signPropFamily_localLoopPairs",
+            "signPropFamily_loopObstruction_empty",
+            "unrestrictedGluing_on_signFamilies_iff_wlem",
+            "owe28_unrestrictedGluing_implies_wlem",
+            "fork5_heyting_wlem_separation"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+            "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
+              "commit": "4373e2294e74ce36561c74ca125310b7e9c09eda",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cohomology_stage5_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/cohomology_stage5.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-14503",
+      "code": "COHOMOLOGY-STAGE5-SIMPLICIAL-COCHAIN-SLICE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Degree-generic alternating simplicial cochain complex d_{k+1} o d_k = 0 for all k, cone-homotopy exactness, and adapters to DER-13003, DER-55, and DER-206",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SimplicialCochainComplexSlice",
+          "source_file": "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 59,
+          "theorems": [
+            "deleteSlot_comm",
+            "altSign_succ",
+            "finSum_succ",
+            "finSum_2",
+            "finSum_3",
+            "finSum_4",
+            "finSum_5",
+            "finSum_zero",
+            "finSum_add",
+            "finSum_sub",
+            "finSum_mul_left",
+            "triangle_cancel",
+            "sign_pair_cancel",
+            "altSign_pm1",
+            "sCoboundary_comp_zero",
+            "sCoboundary_is_cocycle",
+            "deleteSlot_zero_prependVertex",
+            "deleteSlot_succ_prependVertex",
+            "sCoboundary_cone_homotopy",
+            "full_simplex_cocycle_exact_iff",
+            "degree5_cochain_slice_exact_iff",
+            "deleteSlot_sim1_0",
+            "deleteSlot_sim1_1",
+            "deleteSlot_sim2_0",
+            "deleteSlot_sim2_1",
+            "deleteSlot_sim2_2",
+            "deleteSlot_sim3_0",
+            "deleteSlot_sim3_1",
+            "deleteSlot_sim3_2",
+            "deleteSlot_sim3_3",
+            "deleteSlot_sim4_0",
+            "deleteSlot_sim4_1",
+            "deleteSlot_sim4_2",
+            "deleteSlot_sim4_3",
+            "deleteSlot_sim4_4",
+            "sCoboundary0_matches_graph_d0",
+            "sCoboundary_1_sim2",
+            "sCoboundary_2_sim3",
+            "sCoboundary1_matches_tet_d1",
+            "sCoboundary2_tet_eq_neg_bianchiCharge",
+            "hollow_tet_monopole_not_sCoboundary1",
+            "sCoboundary2_matches_pent_d2",
+            "sCoboundary3_matches_pent_d3",
+            "finXor_4",
+            "finXor_5",
+            "intMod2Odd_add",
+            "intMod2Odd_altSign_cond",
+            "intMod2Odd_finSum",
+            "intMod2Odd_sCoboundary",
+            "intMod2Odd_finSum_plain",
+            "intMod2Odd_altSign_mul",
+            "sCoboundaryMod2_comp_zero",
+            "sim3_at0",
+            "sim3_at1",
+            "sim3_at2",
+            "sim3_at3",
+            "barCoboundary2_matches_z2_cob",
+            "barCoboundary3_zero_iff_z2_coherent",
+            "xyz_bar3_cocycle_not_equivariant_coboundary"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+            "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
+              "commit": "4373e2294e74ce36561c74ca125310b7e9c09eda",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cohomology_stage5_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/cohomology_stage5.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28",
+            "N30",
+            "OQ-02"
           ],
           "all_docs_exist": true
         }

@@ -6865,6 +6865,46 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.GraphTallyCohomology",
+      "source": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_graph_tally_cohomology_verification.json",
+      "theorems_checked": 60,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CechContextCohomology",
+      "source": "lean4/WitnessedDifference/CechContextCohomology.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_cech_context_cohomology_verification.json",
+      "theorems_checked": 46,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LocalGlobalObstructionSchema",
+      "source": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_local_global_obstruction_schema_verification.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SimplicialCochainComplexSlice",
+      "source": "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json",
+      "theorems_checked": 59,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -10491,11 +10531,12 @@
         "N28",
         "N30"
       ],
-      "statement": "Building on the verified Delta^2, Delta^3, dDelta^3 ~= S^2, and 4-simplex pentachoron Delta^4 cochain exactness and primal-dual L1 minimum defect theorems in DER-30 and DER-55 (triangle_f2_exact_iff, triangle_int_exact_iff, tet_int_exact_iff, triangle_l1_strong_duality_attained, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff), construct arbitrary k-simplex cochain complexes (k >= 5) and non-abelian presheaf cohomology for WDP compatibility tables.",
+      "statement": "Building on the verified Delta^2, Delta^3, dDelta^3 ~= S^2, and 4-simplex pentachoron Delta^4 cochain exactness and primal-dual L1 minimum defect theorems in DER-30 and DER-55 (triangle_f2_exact_iff, triangle_int_exact_iff, tet_int_exact_iff, triangle_l1_strong_duality_attained, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff), construct arbitrary k-simplex cochain complexes (k >= 5) and non-abelian presheaf cohomology for WDP compatibility tables. DER-14503 (WitnessedDifference.SimplicialCochainComplexSlice) delivers the first derived slice in Lean 4.33.0 core: degree-generic alternating simplicial cochain complexes SCochain V k and SCochainMod2 V k with sCoboundary_comp_zero (d_{k+1} o d_k = 0 for all k : Nat), rooted cone homotopy exactness (degree5_cochain_slice_exact_iff), adapters to DER-13003, DER-55, and DER-206, and exact integer Betti and torsion replay up to Delta^6 and RP^2; general subcomplexes past the finite fixtures and non-abelian presheaf cohomology for compatibility tables remain planned here.",
       "artifacts": {
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
         ],
         "rust_checks": []
       },
@@ -33042,7 +33083,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced)",
-      "statement": "OPEN: Does every HFamily with loop-fixed values at all objects have a natural section without supplied component representatives and routes? DER-361 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. This is a necessary logical condition. Sufficiency of weak excluded middle and a host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.",
+      "statement": "OWED: Priced at WLEM on proposition-indexed sign families by DER-14502 (retiring holonomy_root_choice_terms as PRICED (WLEM / DER-14502)). DER-361 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. DER-14502 (WitnessedDifference.LocalGlobalObstructionSchema) establishes constructive gluing under explicit ComponentRoutes D (routed_gluing_constructive), establishes the exact biconditional unrestrictedGluing_on_signFamilies_iff_wlem between unrouted LocalLoopPairs gluing on SignPropFamily p and WLEM (forall p : Prop, ~p \\/ ~~p) while showing LoopObstruction (SignPropFamily p) is empty (signPropFamily_loopObstruction_empty), and verifies the 5-element Heyting algebra Fork5 where WLEM fails (fork5_heyting_wlem_separation). Sufficiency of WLEM on arbitrary infinite or non-Boolean HFamily and any host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -33062,7 +33103,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
         ]
       }
     },
@@ -33201,7 +33243,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Invariance of the fixed-point obstruction witness data under closing a family",
-      "statement": "Discharged by DER-360. Every closed-walk action on the admissible pairs of an object occurs on both sides of free closure. In particular a fixed-point-free action can be transferred with the same action. Declared endomorphisms are a narrower class: the flipped parallel crossing fixture has no declared endomorphisms while free closure has a fixed-point-free endomorphism. Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
+      "statement": "Discharged by DER-360 and generalized across related closures and the unified obstruction schema in DER-14502 (retiring obstruction_witness_under_closure_terms as DISCHARGED_BY DER-14502). DER-360 shows every closed-walk action on admissible pairs occurs on both sides of free closure while declared endomorphisms are narrower, and DER-14502 (WitnessedDifference.LocalGlobalObstructionSchema) establishes in Lean 4.33.0 core with zero WLEM that LoopFixed, LocalLoopPairs, fixed-point-free loop obstruction inhabitation, and HIsNatural section existence are equivalent across D, freeClosure D, and relatedClosure D E sound (loopFixed_iff_freeClosure, loopFixed_iff_relatedClosure, localLoopPairs_iff_closures, owe33_closure_obstruction_iff). Source obligation: 19L57G1 at 217130a, research/closed_family/CLAIM_LEDGER.md row CF-18.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -33221,7 +33263,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md",
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
         ]
       }
     },
@@ -127413,6 +127456,344 @@
           "code/rust/src/spine/information/higher_categories_stage4.rs"
         ]
       }
+    },
+    {
+      "id": "DER-14500",
+      "code": "COHOMOLOGY-STAGE5-GRAPH-TALLY-COHOMOLOGY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Exact integer graph cohomology H^0(G; Z) and H^1(G; Z), constructive Warshall component count, and spanning-forest chord-cycle bijection of rank m + c - n",
+      "statement": "In lean4/WitnessedDifference/GraphTallyCohomology.lean (formal distinction and structural obstruction; imports Reasoning.WalkHolonomy and WitnessedDifference.FamilyClosureNaturality; dependencies within propext and Quot.sound): defines Cochain0 n := Fin n -> Int, Cochain1 m := Fin m -> Int, coboundary0 G, Cohomologous G, cohomSetoid G, and abelian quotient group H1Class G (addClass_assoc, addClass_comm, zeroClass_add, add_zeroClass, add_negClass, negClass_add), establishing exact_iff_class_zero (Exact G <-> classOf G G.w = zeroClass G) and h0_ker_iff_walk_constant (d0 phi = 0 <-> phi constant along walks). Computes walk reachability reachBool G u v via n-stage Warshall transitive closure sound and complete against Nonempty (Walk G u v) (reachBool_iff_nonempty_walk), canonical minimum-index component representative compRep G v (compRep_eq_iff_walk), and component count compCount G. For SpanningForestData G c k (c = compCount G, n + k = m + c) with forest routes treeRoute v and k chord links chordLink : Fin k -> Fin m, defines closed chord cycles basisCycle F i vanishing on coboundaries (basisCycle_vanishes_on_coboundary0) and constructs an explicit two-sided bijection h1_chord_basis_bij F : Bij (H1Class G) (Fin k -> Int) (chordTallies_classOfChords, classOfChords_chordTallies, chordTallies_addClass, chordTallies_zeroClass) of cycle rank k = m + c - n, instantiated on reunion (n=3, m=3, c=1, k=1, chord tally 38, reunion_class_nonzero), chain (n=3, m=2, c=1, k=0, chain_all_classes_zero), and twoCompGraph (n=4, m=3, c=2, k=1, chord tally 7, twoComp_h0_two_constants). Integer-only Rust replay in code/rust/src/spine/information/cohomology_stage5.rs checks BFS/union-find component counts, spanning-forest chord classes, exactness potentials, and i128 Bareiss/Smith d0 ranks across 8 graph fixtures including reunion, chain, tetrahedron skeleton K_4 (b1=3), cube skeleton Q_3 (b1=5), disconnected C_3 + C_2 (c=2, b1=2), twoCompGraph, disconnected_4_3, and Petersen (n=10, m=15, c=1, b1=6).",
+      "research_map_refs": [
+        "N27",
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+        "lean_module": "WitnessedDifference.GraphTallyCohomology",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_graph_tally_cohomology_verification.json",
+        "lean_theorems": [
+          "tallyWith_self",
+          "tallyWith_append",
+          "tallyWith_reverse",
+          "tallyWith_zero",
+          "tallyWith_add",
+          "tallyWith_neg",
+          "tallyWith_sub",
+          "tallyWith_coboundary0",
+          "cohomologous_refl",
+          "cohomologous_symm",
+          "cohomologous_trans",
+          "addClass_assoc",
+          "addClass_comm",
+          "zeroClass_add",
+          "add_zeroClass",
+          "add_negClass",
+          "negClass_add",
+          "exact_iff_class_zero",
+          "h0_ker_iff_walk_constant",
+          "finAny_eq_true_iff",
+          "finAll_eq_true_iff",
+          "walk_of_linkStepAdj",
+          "fin_beq_self",
+          "linkStepAdj_fwd",
+          "linkStepAdj_bwd",
+          "warshall_mono",
+          "warshall_le",
+          "warshall_refl",
+          "walk_of_warshall",
+          "warshall_trans_lt",
+          "reachBool_refl",
+          "reachBool_trans",
+          "reachBool_of_walk",
+          "reachBool_iff_nonempty_walk",
+          "reachBool_symm",
+          "isCompMin_iff",
+          "reachBool_minReachAux",
+          "minReachAux_le_prev",
+          "minReachAux_le_of_lt",
+          "compRep_walk",
+          "isCompMin_compRep",
+          "compRep_eq_self_iff",
+          "compRep_eq_iff_walk",
+          "tallyWith_castWalk",
+          "tallyWith_basisCycle",
+          "basisCycle_vanishes_on_coboundary0",
+          "tallyWith_cochainOfChords_forest",
+          "forest_step_tally",
+          "chordTallies_classOfChords",
+          "classOfChords_chordTallies",
+          "chordTallies_addClass",
+          "chordTallies_zeroClass",
+          "reunion_compCount",
+          "reunion_chord_tally",
+          "reunion_class_nonzero",
+          "chain_compCount",
+          "chain_all_classes_zero",
+          "twoComp_compCount",
+          "twoComp_chord_tally_and_nonzero",
+          "twoComp_h0_two_constants"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+          "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+        ],
+        "rust_correspondence": "The integer-only Rust module checks BFS/union-find component counts, spanning-forest chord-cycle classes, exactness potentials, and i128 Bareiss/Smith d0 ranks across 8 graph fixtures (reunion, chain, K_4, Q_3, C_3 + C_2, twoCompGraph, disconnected_4_3, Petersen) with 0 failures.",
+        "rust_modules": [
+          "code/rust/src/spine/information/cohomology_stage5.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14501",
+      "code": "COHOMOLOGY-STAGE5-CECH-CONTEXT-COHOMOLOGY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Finite Z/2 Cech context-cover cohomology, dual parity functional obstructions, and Mermin-Peres, GHZ, 3-window Specker, and AllEven classes",
+      "statement": "In lean4/WitnessedDifference/CechContextCohomology.lean (formal distinction and structural obstruction over finite Bool xor tables; imports WitnessedDifference.ContextParityCertificates and WitnessedDifference.LocalCompatibility; dependencies within propext and Quot.sound): formulates Z2CochainSystem (numVars, numCtxs, xor-linear d0Mod2), hypergraph builder mkIncidenceSystem, Z2Cohomologous, and elementary abelian 2-group H1Z2 S, establishing glues_iff_class_zero ((exists x, S.d0Mod2 x = target) <-> classZ2 S target = zeroClassZ2 S) and dual parity functional soundness (parityFunctional_vanishes_of_basis, parityFunctional_vanishes_on_coboundary). Certifies inhabited local sections and nonzero H1Z2 classes vs glueable zero-class controls on Mermin-Peres (9 vars, 6 contexts: merminPeres_local_sections_inhabited, merminPeres_class_nonzero, merminPeres_no_global_section vs merminPeres_evenControl_glues_and_class_zero), GHZ (6 vars, 4 contexts via sgn_mul3_iff_xor: ghz_local_sections_inhabited, ghz_class_nonzero, ghz_no_global_section vs ghz_flippedControl_glues_and_class_zero), and the 3-window Specker parity cover (3 vars, 3 contexts: speckerParity_local_and_pairwise_inhabited, speckerParity_class_nonzero, speckerTarget_eq_speckerAllOdd_class identifying DER-52 and DER-116 targets in H1Z2 speckerSys, and specker_cohom_and_marginal_bridge to specker_no_global_table), plus allEven_odd_class_nonzero showing every AllEven odd-context family over Bool induces a nonzero H1Z2 class. Integer-only F_2 RREF solver in code/rust/src/spine/information/cohomology_stage5.rs computes exact rank(d0), dim ker d0, dim H^1 = num_ctxs - rank(d0), global witnesses, and dual parity certificates y (d0^T y = 0, <y, target> = 1) on Mermin-Peres (rank 5, dim H^1 = 1), GHZ (rank 3, dim H^1 = 1), 3-window Specker (rank 2, dim H^1 = 1), 4-cycle even control (rank 3, dim H^1 = 1), and 3-path odd-degree control (rank 3, dim H^1 = 0).",
+      "research_map_refs": [
+        "N17",
+        "N18",
+        "N28",
+        "RT-07",
+        "RT-08"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CechContextCohomology.lean",
+        "lean_module": "WitnessedDifference.CechContextCohomology",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_cech_context_cohomology_verification.json",
+        "lean_theorems": [
+          "finAllZ2_eq_true_iff",
+          "xor_four_rearrange",
+          "xor_cancel_middle",
+          "xor_eq_false_iff",
+          "listXorMap_false",
+          "listXorMap_xor",
+          "z2Cohomologous_refl",
+          "z2Cohomologous_symm",
+          "z2Cohomologous_trans",
+          "addClassZ2_assoc",
+          "addClassZ2_comm",
+          "zeroClassZ2_add",
+          "self_addClassZ2_eq_zero",
+          "glues_iff_class_zero",
+          "finXor_false",
+          "finXor_xor",
+          "parityEval_false",
+          "parityEval_xor",
+          "truncVars_zero_of_le",
+          "fin_beq_self_z2",
+          "truncVars_eq_of_lt",
+          "truncVars_full",
+          "parityFunctional_vanishes_of_basis",
+          "parityFunctional_vanishes_on_coboundary",
+          "merminPeres_local_sections_inhabited",
+          "merminPeres_basis_parity_zero",
+          "merminPeres_class_nonzero",
+          "merminPeres_no_global_section",
+          "merminPeres_evenControl_glues_and_class_zero",
+          "sgn_mul3_iff_xor",
+          "ghz_local_sections_inhabited",
+          "ghz_basis_parity_zero",
+          "ghz_class_nonzero",
+          "ghz_no_global_section",
+          "ghz_flippedControl_glues_and_class_zero",
+          "speckerParity_local_and_pairwise_inhabited",
+          "specker_basis_parity_zero",
+          "speckerParity_class_nonzero",
+          "speckerAllOdd_class_nonzero",
+          "speckerTarget_eq_speckerAllOdd_class",
+          "specker_cohom_and_marginal_bridge",
+          "listXorMap_true_iff_ctxSum_odd",
+          "sum_mod2_of_all_odd",
+          "allEven_odd_no_bool_valuation",
+          "listXorMap_clipRays",
+          "allEven_odd_class_nonzero"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+          "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+        ],
+        "rust_correspondence": "The integer-only F_2 RREF solver computes rank(d0), dim H^0, dim H^1, global valuation witnesses, and dual parity certificates y (d0^T y = 0, <y, target> = 1) on Mermin-Peres, GHZ, 3-window Specker, 4-cycle even control, and 3-path odd-degree control.",
+        "rust_modules": [
+          "code/rust/src/spine/information/cohomology_stage5.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14502",
+      "code": "COHOMOLOGY-STAGE5-LOCAL-GLOBAL-OBSTRUCTION-SCHEMA",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Unified LocalGlobalSystem across report closure, Z/2 contextuality, and gauge holonomy, constructive discharge of OWE-33, and exact WLEM price of OWE-28",
+      "statement": "In lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean (formal distinction and structural obstruction; imports Reasoning.ReportClosure, WitnessedDifference.CechContextCohomology, WitnessedDifference.ComponentHolonomy, and WitnessedDifference.RelatedFamily2Groupoid; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 schema guards and Fork5 Heyting separation): defines LocalGlobalSystem and CompleteLocalGlobalSystem (no_global_of_obstruction, localFine_of_globalExists, global_iff_obstruction_empty) and instantiates all three target domains: reasoningClosureCompleteInstance for DER-13004 report-closure residue pairs vs joint decoders (reasoningClosure_global_iff_recoverable, reasoningClosure_r12_separation), contextualityCompleteInstance for DER-116 and DER-14501 Z/2 Cech classes (contextuality_benchmarks_in_schema), and gaugeHolonomyInstance plus oneObjectBoolCompleteInstance for DER-361 natural sections vs closed-walk NonZeroPair holonomy (gaugeHolonomy_xor_and_square_obstructions). Establishes in S0_lean_core_host with zero WLEM that LoopFixed, LocalLoopPairs, fixed-point-free loop obstruction inhabitation, and HIsNatural section existence are equivalent across D, freeClosure D, and relatedClosure D E sound (loopFixed_iff_freeClosure, loopFixed_iff_relatedClosure, localLoopPairs_iff_closures, owe33_closure_obstruction_iff), retiring obstruction_witness_under_closure_terms on OWE-33 as DISCHARGED_BY DER-14502. Contrasts constructive gluing under ComponentRoutes D (routed_gluing_constructive) with proposition-indexed two-object sign families SignPropFamily p where LoopObstruction is empty (signPropFamily_localLoopPairs, signPropFamily_loopObstruction_empty) and unrouted gluing is equivalent to WLEM (unrestrictedGluing_on_signFamilies_iff_wlem, owe28_unrestrictedGluing_implies_wlem), retiring holonomy_root_choice_terms on OWE-28 as PRICED (WLEM / DER-14502), alongside the 5-element Fork5 Heyting lattice separation (fork5_heyting_wlem_separation). Integer-only Rust replay checks a 512-system report-closure census, contextuality and holonomy instances (including a 6-point Klein-4 multi-loop guard), closure invariance, and size <= 4 Heyting controls vs Fork5.",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18",
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+        "lean_module": "WitnessedDifference.LocalGlobalObstructionSchema",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_local_global_obstruction_schema_verification.json",
+        "lean_theorems": [
+          "no_global_of_obstruction",
+          "localFine_of_globalExists",
+          "global_iff_obstruction_empty",
+          "reasoningClosure_localFine",
+          "reasoningClosure_global_iff_recoverable",
+          "reasoningClosure_r12_separation",
+          "consBitVec_head_tail",
+          "mem_allBitVecs",
+          "findValuationIn_none_imp_not_mem",
+          "contextuality_benchmarks_in_schema",
+          "gaugeHolonomy_xor_and_square_obstructions",
+          "loopFixed_iff_freeClosure",
+          "loopFixed_iff_relatedClosure",
+          "localLoopPairs_iff_closures",
+          "owe33_closure_obstruction_iff",
+          "routed_gluing_constructive",
+          "signWitnessIso_eq",
+          "signBasedSection_at",
+          "signBasedSection_natural",
+          "signLoop_fixes_boolPair_aux",
+          "signLoop_fixes_boolPair",
+          "signPropFamily_localLoopPairs",
+          "signPropFamily_loopObstruction_empty",
+          "unrestrictedGluing_on_signFamilies_iff_wlem",
+          "owe28_unrestrictedGluing_implies_wlem",
+          "fork5_heyting_wlem_separation"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+          "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+        ],
+        "rust_correspondence": "The integer-only Rust module replays all 3 LocalGlobalSystem instances (including an exhaustive 512-system report-closure census and a 6-point Klein-4 multi-loop guard), OWE-33 closure invariance across D/freeClosure/relatedClosure, and Heyting Kripke sign-family gluing across 3-chain, 4-chain, 4-diamond, and 5-element Fork5.",
+        "rust_modules": [
+          "code/rust/src/spine/information/cohomology_stage5.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14503",
+      "code": "COHOMOLOGY-STAGE5-SIMPLICIAL-COCHAIN-SLICE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Degree-generic alternating simplicial cochain complex d_{k+1} o d_k = 0 for all k, cone-homotopy exactness, and adapters to DER-13003, DER-55, and DER-206",
+      "statement": "In lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean (formal distinction and structural obstruction; imports WitnessedDifference.GraphTallyCohomology, WitnessedDifference.CechContextCohomology, WitnessedDifference.HigherSimplicialCohomology, and WitnessedDifference.Z2Associator; dependencies within propext and Quot.sound): delivers the first derived slice motivating IMG-01 by defining slot deletion deleteSlot i sigma with commuting face law deleteSlot_comm (j.val <= i.val), alternating integer cochains SCochain V k := (Fin (k + 1) -> V) -> Int, and coboundary sCoboundary k satisfying sCoboundary_comp_zero (sCoboundary (k + 1) (sCoboundary k c) sigma = 0 for all k : Nat and V : Type) alongside mod-2 sCoboundaryMod2_comp_zero. Constructs rooted cone antiderivative coneAntiderivative r satisfying sCoboundary_cone_homotopy, yielding full_simplex_cocycle_exact_iff for all k : Nat and degree5_cochain_slice_exact_iff on Fin 7. Establishes explicit chain adapters sCoboundary0_matches_graph_d0 to DER-13003 / DER-14500, sCoboundary1_matches_tet_d1, sCoboundary2_tet_eq_neg_bianchiCharge, and hollow_tet_monopole_not_sCoboundary1 to DER-55 hollow tetrahedron dDelta^3, sCoboundary2_matches_pent_d2 and sCoboundary3_matches_pent_d3 to DER-55 pentachoron Delta^4, and barCoboundary2_matches_z2_cob, barCoboundary3_zero_iff_z2_coherent, and xyz_bar3_cocycle_not_equivariant_coboundary to DER-206 Z2Associator.xyz. Integer-only i128 Bareiss and Smith Normal Form replay in code/rust/src/spine/information/cohomology_stage5.rs checks d_{k+1} o d_k = 0, cone homotopies, exact ranks, Betti vectors, and torsion across dDelta^2 ([1,1]), Delta^2 ([1,0,0]), dDelta^3 ([1,0,1]), Delta^3 ([1,0,0,0]), dDelta^4 ([1,0,0,1]), Delta^4 ([1,0,0,0,0]), dDelta^5 ([1,0,0,0,1]), Delta^5 ([1,0,0,0,0,0]), dDelta^6 ([1,0,0,0,0,1]), Delta^6 (127 simplices, [1,0,0,0,0,0,0]), and 6-vertex 10-triangle RP^2 ([1,0,0] with [2] torsion in H^2).",
+      "research_map_refs": [
+        "N27",
+        "N28",
+        "N30",
+        "OQ-02"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+        "lean_module": "WitnessedDifference.SimplicialCochainComplexSlice",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json",
+        "lean_theorems": [
+          "deleteSlot_comm",
+          "altSign_succ",
+          "finSum_succ",
+          "finSum_2",
+          "finSum_3",
+          "finSum_4",
+          "finSum_5",
+          "finSum_zero",
+          "finSum_add",
+          "finSum_sub",
+          "finSum_mul_left",
+          "triangle_cancel",
+          "sign_pair_cancel",
+          "altSign_pm1",
+          "sCoboundary_comp_zero",
+          "sCoboundary_is_cocycle",
+          "deleteSlot_zero_prependVertex",
+          "deleteSlot_succ_prependVertex",
+          "sCoboundary_cone_homotopy",
+          "full_simplex_cocycle_exact_iff",
+          "degree5_cochain_slice_exact_iff",
+          "deleteSlot_sim1_0",
+          "deleteSlot_sim1_1",
+          "deleteSlot_sim2_0",
+          "deleteSlot_sim2_1",
+          "deleteSlot_sim2_2",
+          "deleteSlot_sim3_0",
+          "deleteSlot_sim3_1",
+          "deleteSlot_sim3_2",
+          "deleteSlot_sim3_3",
+          "deleteSlot_sim4_0",
+          "deleteSlot_sim4_1",
+          "deleteSlot_sim4_2",
+          "deleteSlot_sim4_3",
+          "deleteSlot_sim4_4",
+          "sCoboundary0_matches_graph_d0",
+          "sCoboundary_1_sim2",
+          "sCoboundary_2_sim3",
+          "sCoboundary1_matches_tet_d1",
+          "sCoboundary2_tet_eq_neg_bianchiCharge",
+          "hollow_tet_monopole_not_sCoboundary1",
+          "sCoboundary2_matches_pent_d2",
+          "sCoboundary3_matches_pent_d3",
+          "finXor_4",
+          "finXor_5",
+          "intMod2Odd_add",
+          "intMod2Odd_altSign_cond",
+          "intMod2Odd_finSum",
+          "intMod2Odd_sCoboundary",
+          "intMod2Odd_finSum_plain",
+          "intMod2Odd_altSign_mul",
+          "sCoboundaryMod2_comp_zero",
+          "sim3_at0",
+          "sim3_at1",
+          "sim3_at2",
+          "sim3_at3",
+          "barCoboundary2_matches_z2_cob",
+          "barCoboundary3_zero_iff_z2_coherent",
+          "xyz_bar3_cocycle_not_equivariant_coboundary"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+          "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+        ],
+        "rust_correspondence": "The integer-only i128 Bareiss and Smith Normal Form solver verifies d_{k+1} o d_k = 0, cone homotopies, exact integer Betti numbers across hollow and solid simplices dDelta^2..=Delta^6 (up to 127 simplices), [2] torsion in H^2(RP^2; Z), and adapters to DER-13003, DER-55, and DER-206.",
+        "rust_modules": [
+          "code/rust/src/spine/information/cohomology_stage5.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -174671,6 +175052,126 @@
       "to": "DER-14402",
       "kind": "extends_to",
       "note": "Contrasts strict refl2 coherence on ungraded Pres with readout-obstructed weak associators on Bool-graded monoidal xorPres."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14500",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core integers, finite indexing, propositional equality, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-13003",
+      "to": "DER-14500",
+      "kind": "derives",
+      "note": "Imports Reasoning.WalkHolonomy for Graph, Walk, Exact, reunion, and chain."
+    },
+    {
+      "from": "DER-130",
+      "to": "DER-14500",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.FamilyClosureNaturality for Bij to state the two-sided spanning-forest chord-cycle bijection."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14501",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core Booleans, lists, finite indexing, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-116",
+      "to": "DER-14501",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.ContextParityCertificates for Mermin-Peres, GHZ, Specker, and generic AllEven parity obstructions."
+    },
+    {
+      "from": "DER-52",
+      "to": "DER-14501",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.LocalCompatibility for 3-window Boolean overlap frustration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14502",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core propositions, quotients, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-13004",
+      "to": "DER-14502",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportClosure for Recoverable, residue_iff, and r12 to instantiate reasoningClosureCompleteInstance."
+    },
+    {
+      "from": "DER-14501",
+      "to": "DER-14502",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.CechContextCohomology to instantiate contextualityCompleteInstance on Z2CochainSystem."
+    },
+    {
+      "from": "DER-361",
+      "to": "DER-14502",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.ComponentHolonomy for LocalLoopPairs, HIsNatural, and componentwise gluing."
+    },
+    {
+      "from": "DER-14401",
+      "to": "DER-14502",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.RelatedFamily2Groupoid to establish closure obstruction invariance across freeClosure and relatedClosure."
+    },
+    {
+      "from": "DER-14502",
+      "to": "OWE-33",
+      "kind": "extends_to",
+      "note": "Establishes constructive equivalence of LoopFixed, LocalLoopPairs, fixed-point-free loop obstruction inhabitation, and HIsNatural across D, freeClosure D, and relatedClosure D E sound, retiring obstruction_witness_under_closure_terms as DISCHARGED_BY DER-14502."
+    },
+    {
+      "from": "DER-14502",
+      "to": "OWE-28",
+      "kind": "motivates_bridge",
+      "note": "Establishes unrestrictedGluing_on_signFamilies_iff_wlem and the 5-element Fork5 Heyting separation, retiring holonomy_root_choice_terms as PRICED (WLEM / DER-14502) while leaving sufficiency on arbitrary HFamily open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14503",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, integers, finite indexing, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-14500",
+      "to": "DER-14503",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.GraphTallyCohomology for the degree-0 to degree-1 graph coboundary adapter."
+    },
+    {
+      "from": "DER-14501",
+      "to": "DER-14503",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.CechContextCohomology for finite xor summation helpers."
+    },
+    {
+      "from": "DER-55",
+      "to": "DER-14503",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.HigherSimplicialCohomology for hollow-tetrahedron and pentachoron coboundary adapters."
+    },
+    {
+      "from": "DER-206",
+      "to": "DER-14503",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.Z2Associator for the mod-2 group bar 2-cochain and xyz 3-cocycle adapters."
+    },
+    {
+      "from": "DER-14402",
+      "to": "DER-14503",
+      "kind": "extends_to",
+      "note": "Connects the Bool-graded monoidal xorPres Z2Associator obstruction to the degree-generic mod-2 simplicial bar coboundary."
+    },
+    {
+      "from": "DER-14503",
+      "to": "IMG-01",
+      "kind": "motivates_bridge",
+      "note": "Delivers the degree-generic alternating simplicial cochain complex SCochain V k with sCoboundary_comp_zero (d_{k+1} o d_k = 0 for all k : Nat) and cone-homotopy exactness as the first derived slice toward IMG-01."
     }
   ],
   "terms_catalog": {
@@ -174791,7 +175292,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 847,
+      "count": 851,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -174804,9 +175305,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 847 derived results (checked by 16938 constructive Lean 4.33.0 theorems across 644 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 851 derived results (checked by 17129 constructive Lean 4.33.0 theorems across 648 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2596 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3527-node derivation DAG is explicitly typed as DERIVED (847), OWED (2670), or IMAGINED (10), all 16938 theorems across 644 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3531-node derivation DAG is explicitly typed as DERIVED (851), OWED (2670), or IMAGINED (10), all 17129 theorems across 648 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

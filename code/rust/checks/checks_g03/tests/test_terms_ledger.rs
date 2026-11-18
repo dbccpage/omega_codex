@@ -67,8 +67,8 @@ fn banned_phrases() -> [&'static str; 37] {
 }
 
 #[test]
-fn stage_4_numbers_retirements_and_row_invariants() -> Result<(), String> {
-    assert_eq!(RETIRED_TERMS.len(), 10);
+fn stage_5_numbers_retirements_and_row_invariants() -> Result<(), String> {
+    assert_eq!(RETIRED_TERMS.len(), 12);
 
     let src = Source::repo();
     for rec in RETIRED_TERMS {
@@ -113,10 +113,10 @@ fn stage_4_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 410);
+    assert_eq!(s.main_line_nodes, 413);
     assert_eq!(s.main_line_distinct_terms, 75);
-    assert_eq!(s.main_line_open_terms, 65);
-    assert_eq!(s.main_line_retired_terms, 10);
+    assert_eq!(s.main_line_open_terms, 63);
+    assert_eq!(s.main_line_retired_terms, 12);
 
     let expected_rungs = [
         ("R1", 7usize),
@@ -141,7 +141,7 @@ fn stage_4_numbers_retirements_and_row_invariants() -> Result<(), String> {
         ("R3", 19usize),
         ("R4", 16usize),
         ("R5", 11usize),
-        ("R6", 17usize),
+        ("R6", 15usize),
         ("R7", 20usize),
     ];
     for (rung, expected) in expected_open_rungs {
@@ -167,11 +167,15 @@ fn stage_4_numbers_retirements_and_row_invariants() -> Result<(), String> {
         s.per_rung_open_terms.get("R6").copied().unwrap_or(usize::MAX) <= 18,
         "Stage 4 exit requires R6 OPEN <= 18"
     );
+    assert!(
+        s.per_rung_open_terms.get("R6").copied().unwrap_or(usize::MAX) <= 16,
+        "Stage 5 exit requires R6 OPEN <= 16"
+    );
 
     assert_eq!(s.catalog_terms, 114);
-    assert_eq!(s.catalog_open_terms, 104);
-    assert_eq!(s.catalog_retired_terms, 10);
-    assert_eq!(s.s0_lean_core_host_holders, 957);
+    assert_eq!(s.catalog_open_terms, 102);
+    assert_eq!(s.catalog_retired_terms, 12);
+    assert_eq!(s.s0_lean_core_host_holders, 961);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2596);
     assert_eq!(s.ready_obligations, 2240);
@@ -208,7 +212,7 @@ fn stage_4_numbers_retirements_and_row_invariants() -> Result<(), String> {
         }
     }
     assert_eq!(main_line_row_count, 75);
-    assert_eq!(retired_row_count, 10);
+    assert_eq!(retired_row_count, 12);
     Ok(())
 }
 
@@ -561,6 +565,19 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "experiments/swarm3/problems/higher_categories_01_coherent_2groupoid_eckmann_hilton.md",
         "experiments/swarm3/problems/higher_categories_02_related_family_2groupoid_closure.md",
         "experiments/swarm3/problems/higher_categories_03_z2_associator_monoidal_strictification.md",
+        "code/rust/src/spine/information/cohomology_stage5.rs",
+        "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+        "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
+        "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+        "lean4/WitnessedDifference/CechContextCohomology.lean",
+        "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+        "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+        "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
+        "experiments/swarm3/families/cohomology.md",
+        "experiments/swarm3/problems/cohomology_01_graph_h1_cycle_rank.md",
+        "experiments/swarm3/problems/cohomology_02_z2_cech_contextuality.md",
+        "experiments/swarm3/problems/cohomology_03_unified_obstruction_schema_owe28_owe33.md",
+        "experiments/swarm3/problems/cohomology_04_higher_simplicial_complex_img01.md",
     ] {
         let text = src
             .read_text(rel)?
