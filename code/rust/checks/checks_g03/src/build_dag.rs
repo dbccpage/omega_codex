@@ -613,6 +613,20 @@ fn same_reviewed_claim(previous: &J, rebuilt: &J) -> bool {
     .all(|field| previous.g(field) == rebuilt.g(field))
 }
 
+/// The old review remains in Git history. A changed claim is neither
+/// MATCHED nor MISMATCH on the old review's authority: it is STALE, which the
+/// tripartite classifier treats as a barrier to perfection until re-reviewed.
+fn inherited_alignment(previous: &J, rebuilt: &J) -> J {
+    if same_reviewed_claim(previous, rebuilt) {
+        previous.g("claim_alignment").clone()
+    } else {
+        J::obj(vec![
+            ("status", J::s(crate::claim_alignment::STALE)),
+            ("note", J::s("Previous claim_alignment no longer covers the rebuilt statement, terms or evidence references; previous review remains in Git history.")),
+        ])
+    }
+}
+
 /// The rebuilt DAG data (nothing is written).
 pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
     let mut data = data.clone();
@@ -715,14 +729,7 @@ pub fn rebuild(data: &J, inputs: &J, src: &Source) -> Result<J, String> {
             continue; // an explicit new record is not an inherited review
         }
         if let Some(previous) = reviewed.get(node_id(node)) {
-            if same_reviewed_claim(previous, node) {
-                node.set("claim_alignment", previous.g("claim_alignment").clone());
-            } else {
-                node.set("claim_alignment", J::obj(vec![
-                    ("status", J::s("UNREVIEWED")),
-                    ("note", J::s("Previous claim_alignment no longer covers the rebuilt statement, terms or evidence references; previous review remains in Git history.")),
-                ]));
-            }
+            node.set("claim_alignment", inherited_alignment(previous, node));
         }
     }
 
@@ -810,7 +817,9 @@ mod tests {
         let mut new = old.clone();
         new.remove("claim_alignment");
         assert!(same_reviewed_claim(&old, &new));
+        assert_eq!(inherited_alignment(&old, &new).g("status").as_str(), Some("MATCHED"));
         new.set("statement", J::s("B"));
+        assert_eq!(inherited_alignment(&old, &new).g("status").as_str(), Some("STALE"));
         assert!(!same_reviewed_claim(&old, &new));
         new.set("statement", J::s("A"));
         assert!(same_reviewed_claim(&old, &new));

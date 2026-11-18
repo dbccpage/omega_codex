@@ -8,14 +8,16 @@
 //! Shape: `{"status": S, "reviewed": "YYYY-MM-DD", "note": "..."}` with S one of
 //! `MATCHED` (statement compared with the recorded theorems and restated or found to agree),
 //! `MISMATCH` (the statement says more than, or other than, the evidence; the note says
-//! what) or `UNREVIEWED`. A node without the field is `UNREVIEWED`.
+//! what), `STALE` (an earlier comparison no longer covers a rebuilt claim), or
+//! `UNREVIEWED`. A node without the field is `UNREVIEWED`.
 
 use crate::pyjson::{py_repr_list, J};
 
 pub const MATCHED: &str = "MATCHED";
 pub const MISMATCH: &str = "MISMATCH";
+pub const STALE: &str = "STALE";
 pub const UNREVIEWED: &str = "UNREVIEWED";
-pub const ALLOWED: [&str; 3] = [MATCHED, MISMATCH, UNREVIEWED];
+pub const ALLOWED: [&str; 4] = [MATCHED, MISMATCH, STALE, UNREVIEWED];
 const KEYS: [&str; 3] = ["status", "reviewed", "note"];
 
 fn is_date(s: &str) -> bool {
@@ -81,14 +83,16 @@ pub fn problems(node: &J) -> Vec<String> {
             return out;
         }
     };
-    if st != UNREVIEWED {
+    if matches!(st, MATCHED | MISMATCH) {
         match field.get("reviewed").and_then(J::as_str) {
             Some(d) if is_date(d) => {}
             _ => out.push(format!("{nid}: claim_alignment {st} needs a reviewed date YYYY-MM-DD")),
         }
+    }
+    if st != UNREVIEWED {
         match field.get("note").and_then(J::as_str) {
             Some(n) if !n.trim().is_empty() => {}
-            _ => out.push(format!("{nid}: claim_alignment {st} needs a note saying what was compared")),
+            _ => out.push(format!("{nid}: claim_alignment {st} needs a non-empty note")),
         }
     }
     if st == MISMATCH && node.get("evidence_class").and_then(J::as_str) == Some("FORMALLY_CORRESPONDENT") {
@@ -121,6 +125,9 @@ mod tests {
         }
         let n = node(", \"claim_alignment\": {\"status\": \"UNREVIEWED\"}");
         assert!(problems(&n).is_empty());
+        let stale = node(", \"claim_alignment\": {\"status\": \"STALE\", \"note\": \"prior review no longer applies\"}");
+        assert_eq!(status(&stale), STALE);
+        assert!(problems(&stale).is_empty());
     }
 
     #[test]
@@ -142,6 +149,8 @@ mod tests {
             ", \"claim_alignment\": {\"status\": \"MISMATCH\", \"reviewed\": \"2026-11-17\"}",
             ", \"claim_alignment\": {\"status\": \"MISMATCH\", \"reviewed\": \"17-11-2026\", \"note\": \"x\"}",
             ", \"claim_alignment\": {\"status\": \"MATCHED\", \"reviewed\": \"2026-11-17\", \"note\": \"x\", \"by\": \"y\"}",
+            ", \"claim_alignment\": {\"status\": \"STALE\"}",
+            ", \"claim_alignment\": {\"status\": \"STALE\", \"note\": \"  \"}",
             ", \"evidence_class\": \"FORMALLY_CORRESPONDENT\", \"claim_alignment\": {\"status\": \"MISMATCH\", \"reviewed\": \"2026-11-17\", \"note\": \"x\"}",
         ];
         for b in bad {

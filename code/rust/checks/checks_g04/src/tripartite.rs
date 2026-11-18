@@ -498,8 +498,9 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         let alignment = n.get("claim_alignment").cloned();
         let alignment_status = alignment.as_ref().and_then(|a| a.at("status").as_str()).unwrap_or("UNREVIEWED").to_string();
         let mismatch = alignment_status == "MISMATCH";
+        let stale = alignment_status == "STALE";
         let facets_pass = bucket == "DERIVED" && lean_status == "VERIFIED" && mech_status == "PRESENT" && prose_status == "DOCUMENTED" && gated_status != "UNVERIFIED";
-        let facets_pass = facets_pass && !mismatch;
+        let facets_pass = facets_pass && !mismatch && !stale;
         let classification = if facets_pass && status_detail == "LEAN4_AND_RUST_VERIFIED" && open_deps.is_empty() {
             perfected.push(nid.clone());
             "PERFECTED"
@@ -516,6 +517,10 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             if mismatch {
                 let note = alignment.as_ref().and_then(|a| a.at("note").as_str()).unwrap_or("");
                 reasons.push(format!("Claim alignment MISMATCH: the statement says more than, or other than, the recorded evidence. {note}"));
+            }
+            if stale {
+                let note = alignment.as_ref().and_then(|a| a.at("note").as_str()).unwrap_or("");
+                reasons.push(format!("Claim alignment STALE: the prior comparison no longer applies; a fresh statement/evidence review is required. {note}"));
             }
             if gated_status == "UNVERIFIED" {
                 let unverified: Vec<String> = gated_records
@@ -725,12 +730,19 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         b1.push(String::new());
     }
     let aligned = |st: &str| -> Vec<String> { audited.iter().filter(|n| n.at("claim_alignment").at("status").as_str() == Some(st)).map(|n| f(n, "id")).collect() };
-    let (matched, mismatched) = (aligned("MATCHED"), aligned("MISMATCH"));
+    let (matched, mismatched, stale) = (aligned("MATCHED"), aligned("MISMATCH"), aligned("STALE"));
     if !matched.is_empty() || !mismatched.is_empty() {
         b1.push(format!(
             "Claim alignment is recorded separately from the facets: `MATCHED` (statement compared with the recorded theorems and found or restated to agree), `MISMATCH` (statement says more than, or other than, the recorded evidence; such a node is not classified `PERFECTED`), and `UNREVIEWED` for every node without a record. `MATCHED`: {}. `MISMATCH`: {}.",
             if matched.is_empty() { "None".to_string() } else { ticked(&matched) },
             if mismatched.is_empty() { "None".to_string() } else { ticked(&mismatched) }
+        ));
+        b1.push(String::new());
+    }
+    if !stale.is_empty() {
+        b1.push(format!(
+            "Claim alignment `STALE` marks a previous comparison invalidated by a changed node; it blocks `PERFECTED` until re-reviewed. Nodes: {}.",
+            ticked(&stale)
         ));
         b1.push(String::new());
     }
