@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/BornPresentationBridge.lean",
+  "source_sha256": "c830738a1ab6e47a4ddce36f4bba7ad18f24044d9af60c3dfe289c21d72a48f4",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 14,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "int_sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnormSq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intAbs_of_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_of_population_eq_born_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mask_partition_born_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_population_step_commutes_with_h2": [],
+    "l1_amplitude_gauge_fails_h2_descent": [],
+    "parseval_two_qubit_frames": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mermin_peres_operators_commute_and_multiply": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bell_basis_column2_joint_eigenstates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mermin_peres_no_global_assignment": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mermin_peres_512_census_zero_valid": [],
+    "listSum_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mermin_peres_no_noncontextual_l1_joint": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

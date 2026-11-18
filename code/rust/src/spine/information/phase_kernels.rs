@@ -34,3 +34,13 @@ pub mod site_cost;
 pub mod cayley_step;
 
 pub mod transfer_sums;
+
+pub mod root_order_all_moduli;
+
+pub mod place_quadratic_calculus;
+
+pub mod destination_cost;
+
+pub mod qi_matrix_cayley;
+
+pub mod classical_branch_residual;

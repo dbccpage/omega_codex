@@ -6555,6 +6555,186 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.FloorDependencyLedger",
+      "source": "lean4/WitnessedDifference/FloorDependencyLedger.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_floor_dependency_ledger_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GaussianQuadraticSelector",
+      "source": "lean4/WitnessedDifference/GaussianQuadraticSelector.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_gaussian_quadratic_selector_verification.json",
+      "theorems_checked": 86,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.BornPresentationBridge",
+      "source": "lean4/WitnessedDifference/BornPresentationBridge.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_born_presentation_bridge_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TallyLadderFourRun",
+      "source": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/four_run_lean.json",
+      "theorems_checked": 39,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CausalOrder",
+      "source": "lean4/WitnessedDifference/CausalOrder.lean",
+      "receipt": "dag/derivations/09_information/causal_order/lean.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.NoSignallingCore",
+      "source": "lean4/WitnessedDifference/NoSignallingCore.lean",
+      "receipt": "dag/derivations/09_information/no_signalling_core/lean.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.MyrheimMeyer",
+      "source": "lean4/WitnessedDifference/MyrheimMeyer.lean",
+      "receipt": "dag/derivations/09_information/myrheim_meyer/lean.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FiniteGravityObstructions",
+      "source": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/finite_gravity_obstructions_lean.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.RootOrderAllModuli",
+      "source": "lean4/PhaseKernels/RootOrderAllModuli.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/root_order_all_moduli/lean.json",
+      "theorems_checked": 42,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.PlaceQuadraticCalculus",
+      "source": "lean4/PhaseKernels/PlaceQuadraticCalculus.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/place_quadratic_calculus/lean.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.DestinationCost",
+      "source": "lean4/PhaseKernels/DestinationCost.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/destination_cost/lean.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.QiMatrixCayley",
+      "source": "lean4/PhaseKernels/QiMatrixCayley.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/qi_matrix_cayley/lean.json",
+      "theorems_checked": 56,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseKernels.ClassicalBranchResidual",
+      "source": "lean4/PhaseKernels/ClassicalBranchResidual.lean",
+      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json",
+      "theorems_checked": 91,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BlackHoles.FibreSizeInvariance",
+      "source": "lean4/BlackHoles/FibreSizeInvariance.lean",
+      "receipt": "dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.PhiOneDichotomyFixtures",
+      "source": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.SummarySufficiency",
+      "source": "lean4/Reasoning/SummarySufficiency.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.ContextualInconsistency",
+      "source": "lean4/Reasoning/ContextualInconsistency.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.JointErrorLineage",
+      "source": "lean4/Reasoning/JointErrorLineage.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -49371,10 +49551,10 @@
       "id": "OWE-3012",
       "code": "INTAKE-3012",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Classical-branch Schrodinger residual under HJ and continuity equals (hbar^2/2m) e^{iW/hbar} Delta a …",
-      "statement": "Recovered claim (high value): Classical-branch Schrodinger residual under HJ and continuity equals (hbar^2/2m) e^{iW/hbar} Delta a (rederived). Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md (sha256 cc33a4c9451d), Proposal 2, App. A. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11514. Recovered claim (high value): Classical-branch Schrodinger residual under HJ and continuity equals (hbar^2/2m) e^{iW/hbar} Delta a (rederived). Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md (sha256 cc33a4c9451d), Proposal 2, App. A. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -49396,10 +49576,10 @@
       "id": "OWE-3013",
       "code": "INTAKE-3013",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Exact identity a S[aE] = E(i hbar C/2 - a^2 H + (hbar^2/2m) a Delta a) with H the HJ residual and C the …",
-      "statement": "Recovered claim (high value): Exact identity a S[aE] = E(i hbar C/2 - a^2 H + (hbar^2/2m) a Delta a) with H the HJ residual and C the continuity residual, no term dropped. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11514. Recovered claim (high value): Exact identity a S[aE] = E(i hbar C/2 - a^2 H + (hbar^2/2m) a Delta a) with H the HJ residual and C the continuity residual, no term dropped. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -49421,10 +49601,10 @@
       "id": "OWE-3014",
       "code": "INTAKE-3014",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Theorem A: under H=C=0 a classical branch sqrt(rho) e^{i phi/hbar} solves Schrodinger exactly iff Delta …",
-      "statement": "Recovered claim (high value): Theorem A: under H=C=0 a classical branch sqrt(rho) e^{i phi/hbar} solves Schrodinger exactly iff Delta sqrt(rho) = 0. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11514. Recovered claim (high value): Theorem A: under H=C=0 a classical branch sqrt(rho) e^{i phi/hbar} solves Schrodinger exactly iff Delta sqrt(rho) = 0. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -49446,10 +49626,10 @@
       "id": "OWE-3015",
       "code": "INTAKE-3015",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Normalized Gaussian at rest satisfies H=C=0 but S[psi] = (hbar^2/8m sigma^4)(x^2-2 sigma^2) psi != 0; the …",
-      "statement": "Recovered claim (high value): Normalized Gaussian at rest satisfies H=C=0 but S[psi] = (hbar^2/8m sigma^4)(x^2-2 sigma^2) psi != 0; the exact solution spreads. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11514. Recovered claim (high value): Normalized Gaussian at rest satisfies H=C=0 but S[psi] = (hbar^2/8m sigma^4)(x^2-2 sigma^2) psi != 0; the exact solution spreads. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -49471,10 +49651,10 @@
       "id": "OWE-3016",
       "code": "INTAKE-3016",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Theorem B: with C=0, H+Q=0 gives an exact solution and H=0 leaves residual -Q psi, Q = -(hbar^2/2m) Delta …",
-      "statement": "Recovered claim (high value): Theorem B: with C=0, H+Q=0 gives an exact solution and H=0 leaves residual -Q psi, Q = -(hbar^2/2m) Delta a / a. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11514. Recovered claim (high value): Theorem B: with C=0, H+Q=0 gives an exact solution and H=0 leaves residual -Q psi, Q = -(hbar^2/2m) Delta a / a. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -49496,10 +49676,10 @@
       "id": "OWE-3017",
       "code": "INTAKE-3017",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Under HJ and continuity, the Schrodinger residual of sqrt(rho) e^{i phi/hbar} is (hbar^2/2m) e^{i …",
-      "statement": "Recovered claim (high value): Under HJ and continuity, the Schrodinger residual of sqrt(rho) e^{i phi/hbar} is (hbar^2/2m) e^{i phi/hbar} Delta sqrt(rho). Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_readme.md (sha256 4c3229799209), What the printed lemma owes. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11514. Recovered claim (high value): Under HJ and continuity, the Schrodinger residual of sqrt(rho) e^{i phi/hbar} is (hbar^2/2m) e^{i phi/hbar} Delta sqrt(rho). Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_readme.md (sha256 4c3229799209), What the printed lemma owes. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -49521,10 +49701,10 @@
       "id": "OWE-3018",
       "code": "INTAKE-3018",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Normalized Gaussian at rest: residual/psi at x=0 is -hbar^2/(4 m sigma^2), refuting the published …",
-      "statement": "Recovered claim (high value): Normalized Gaussian at rest: residual/psi at x=0 is -hbar^2/(4 m sigma^2), refuting the published single-branch Lemma 3.1 / eq. (3.1) under the ensemble reading. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_readme.md (sha256 4c3229799209), What the printed lemma owes. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-11514. Recovered claim (high value): Normalized Gaussian at rest: residual/psi at x=0 is -hbar^2/(4 m sigma^2), refuting the published single-branch Lemma 3.1 / eq. (3.1) under the ensemble reading. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_readme.md (sha256 4c3229799209), What the printed lemma owes. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -122073,10 +122253,10 @@
       "id": "OWE-9501",
       "code": "PHASE-KERNELS-ROOT-ORDER-EVERY-M",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Root order forced for every modulus M, not only within the tested bounds",
-      "statement": "OWED: DER-11503 decides which root orders M admit shift-invariant mass-keeping kernels on Z/N only for bounded M (N = 2 to M = 16 in Lean and 24 in Rust; N = 3 to 12 and 30; N = 5 to 6 and 20; N = 7 to 14 in Rust only). Owed: for N = 2 and for every odd prime N, keepers exist exactly when D(N) divides M and every phase lies in the subgroup of order D(N), for every M; or a reduction from an arbitrary M to a bounded census. DER-11504 forces the reduced denominator of the quadratic coefficient for every M; this asks the same for every cost table, with the even-site rivals (N = 4, 6, 8) kept apart.",
+      "statement": "Discharged by DER-11510. OWED: DER-11503 decides which root orders M admit shift-invariant mass-keeping kernels on Z/N only for bounded M (N = 2 to M = 16 in Lean and 24 in Rust; N = 3 to 12 and 30; N = 5 to 6 and 20; N = 7 to 14 in Rust only). Owed: for N = 2 and for every odd prime N, keepers exist exactly when D(N) divides M and every phase lies in the subgroup of order D(N), for every M; or a reduction from an arbitrary M to a bounded census. DER-11504 forces the reduced denominator of the quadratic coefficient for every M; this asks the same for every cost table, with the even-site rivals (N = 4, 6, 8) kept apart.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -122180,10 +122360,10 @@
       "id": "OWE-9503",
       "code": "PHASE-KERNELS-DESTINATION-COEFFICIENT",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "A destination-indexed quadratic coefficient keeps mass only when it is constant, at every odd prime",
-      "statement": "OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.",
+      "statement": "Discharged by DER-11512. OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -122337,10 +122517,10 @@
       "id": "OWE-9504",
       "code": "PHASE-KERNELS-CAYLEY-INVERSE",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms",
-      "statement": "OWED (milestone 5.6): DER-11507 takes the inverse of b = 1 + i h as a stated term and holds the Cayley and S-matrix results on any StarAlg. Owed: in Lean core, build n x n matrices over Q(i) with the conjugate transpose as a StarAlg, and show I + i H has a two-sided inverse for every self-adjoint H (for example: (I + i H) v = 0 gives v* v + i v* H v = 0 with both terms rational, so v = 0). Rust checks det(d I + i H) is nonzero on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 and d = 1..4 only.",
+      "statement": "Discharged by DER-11513. OWED (milestone 5.6): DER-11507 takes the inverse of b = 1 + i h as a stated term and holds the Cayley and S-matrix results on any StarAlg. Owed: in Lean core, build n x n matrices over Q(i) with the conjugate transpose as a StarAlg, and show I + i H has a two-sided inverse for every self-adjoint H (for example: (I + i H) v = 0 gives v* v + i v* H v = 0 with both terms rational, so v = 0). Rust checks det(d I + i H) is nonzero on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 and d = 1..4 only.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -122815,10 +122995,10 @@
       "id": "OWE-10704",
       "code": "GRAVITY-UNITS",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex",
-      "statement": "OWED: no node supplies a unit of length, Newton's constant, the Planck length or the Barbero-Immirzi parameter gamma. DER-12700 counts lengths in an unnamed integer unit and DER-12701 counts area levels in the unit of the square root of the Casimir. Owed: a declared unit with its terms, or a decisive negative that the finite chain fixes none (compare the hbar negative of PR #293, which forced a denominator and no physical size).",
+      "statement": "Discharged by DER-12710. OWED: no node supplies a unit of length, Newton's constant, the Planck length or the Barbero-Immirzi parameter gamma. DER-12700 counts lengths in an unnamed integer unit and DER-12701 counts area levels in the unit of the square root of the Casimir. Owed: a declared unit with its terms, or a decisive negative that the finite chain fixes none (compare the hbar negative of PR #293, which forced a denominator and no physical size).",
       "research_map_refs": [
         "N28",
         "N30"
@@ -122842,10 +123022,10 @@
       "id": "OWE-10705",
       "code": "GRAVITY-MATTER-COUPLING",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Coupling to matter: no stress-energy source enters any finite gravity node",
-      "statement": "OWED: DER-12700 varies a vacuum action; no node adds a matter term to it, so nothing yet plays the role of a source on the right side of a field equation. Owed: a declared finite matter term (for example a cost on cells or zones) added to the box Regge action, with the resulting one-equation-per-zone law stated and checked, and its terms listed.",
+      "statement": "Discharged by DER-12710. OWED: DER-12700 varies a vacuum action; no node adds a matter term to it, so nothing yet plays the role of a source on the right side of a field equation. Owed: a declared finite matter term (for example a cost on cells or zones) added to the box Regge action, with the resulting one-equation-per-zone law stated and checked, and its terms listed.",
       "research_map_refs": [
         "N28",
         "N30"
@@ -122949,10 +123129,10 @@
       "id": "OWE-10800",
       "code": "FINITE-HORIZON-FIBRE-SIZES",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Fibre sizes of a report are kept by a reversible step on every finite carrier",
-      "statement": "DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.",
+      "statement": "Discharged by DER-12802. DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.",
       "research_map_refs": [
         "N31"
       ],
@@ -123364,10 +123544,10 @@
       "id": "OWE-11001",
       "code": "OBSERVATION-IDENTITY-STATISTICAL",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "When distinct origins are statistically independent: a declared joint error model and its test",
-      "statement": "DER-13001 counts distinct origins for one subject and predicate. Owed: a declared joint error model for reports from distinct origins (for example a finite table of joint error rates as exact rationals), the condition under which two origins count as statistically independent in it, and a test with a negative control in which two distinct origins share an upstream error source and must not count as two. Also owed: a check that a reported lineage matches the lineage as it happened, since a relay that drops its source makes itself an origin in DER-13001.",
+      "statement": "Discharged by DER-13012. DER-13001 counts distinct origins for one subject and predicate. Owed: a declared joint error model for reports from distinct origins (for example a finite table of joint error rates as exact rationals), the condition under which two origins count as statistically independent in it, and a test with a negative control in which two distinct origins share an upstream error source and must not count as two. Also owed: a check that a reported lineage matches the lineage as it happened, since a relay that drops its source makes itself an origin in DER-13001.",
       "research_map_refs": [
         "N28"
       ],
@@ -123463,10 +123643,10 @@
       "id": "OWE-10708",
       "code": "RULER-LOOP-READOUT",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Loop readout over several steps: transport composed round a closed path of steps",
-      "statement": "OWED: the readout of DER-12703 is a single plaquette of one step cost. Owed: a loop readout over several steps, composing transports round a closed path, with its behaviour under the permitted changes of OWE-10707 checked; only then may a nontrivial class be compared with a holonomy such as the corner turn of DER-11301, and the comparison with curvature stays with IMG-08.",
+      "statement": "Discharged by DER-12710. OWED: the readout of DER-12703 is a single plaquette of one step cost. Owed: a loop readout over several steps, composing transports round a closed path, with its behaviour under the permitted changes of OWE-10707 checked; only then may a nontrivial class be compared with a holonomy such as the corner turn of DER-11301, and the comparison with curvature stays with IMG-08.",
       "research_map_refs": [
         "N28",
         "N30"
@@ -124953,6 +125133,1265 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-12101",
+      "code": "WDP-FLOOR-DEPENDENCY-LEDGER-AND-FORMER-CLOSURE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Elaborated-Expression Floor Dependency Census and Ten-Rule Closed-Former At-Most-One Closure",
+      "statement": "In lean4/WitnessedDifference/FloorDependencyLedger.lean and dag/derivations/06_wdp/floor_dependency_ledger/elaborated_expr_census.json, extends the type-former closure of DER-401 to the ten-rule ClosedFormer grammar (atom, unit, empty, prod, arrow, subtype, quot, sigma, pi, proofLift: closedFormer_atMostOne, closedFormer_no_twoness, code_in_closedFormer) and inventories the elaborated Lean 4.33 Environment dependencies (Prop Sort 0, Eq, forall/arrow, Quot, inductive families, and imported modules) across DER-401 and DER-800 through DER-804 within propext and Quot.sound. Cross-signature comparison OWE-201 stays open.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FloorDependencyLedger.lean",
+        "lean_module": "WitnessedDifference.FloorDependencyLedger",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_floor_dependency_ledger_verification.json",
+        "lean_theorems": [
+          "closedFormer_atMostOne",
+          "closedFormer_no_twoness",
+          "code_in_closedFormer"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_floor_dependency_ledger.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_12101_floor_dependency_ledger.md",
+          "dag/derivations/06_wdp/floor_dependency_ledger/elaborated_expr_census.json"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor_dependency_ledger.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12102",
+      "code": "WDP-ODD-CARRIER-INV-OBSTRUCTION-AND-PROOF-LIFT-COLLAPSE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Odd-Carrier Partner vs Free-Involution Obstruction on Fin 3 and Proof-Lift Collapse",
+      "statement": "In lean4/WitnessedDifference/FloorDependencyLedger.lean, shows on Fin 3 that a symmetric irreflexive full-support partner relation exists while no endomap is a fixed-point-free involution (three_point_no_free_involution) and no partner selector commutes with all permutations of Fin 3 (no_automorphism_invariant_selector_fin3); also separates proof inhabitants in PLift P (proof_carrier_atMostOne) and propositional extensionality collapse on equivalent propositions (propext_collapses_equivalent) from Prop two-ness.",
+      "research_map_refs": [
+        "N03",
+        "N05",
+        "N06"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FloorDependencyLedger.lean",
+        "lean_module": "WitnessedDifference.FloorDependencyLedger",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_floor_dependency_ledger_verification.json",
+        "lean_theorems": [
+          "three_point_no_free_involution",
+          "no_automorphism_invariant_selector_fin3",
+          "proof_carrier_atMostOne",
+          "propext_collapses_equivalent"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_floor_dependency_ledger.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_12101_floor_dependency_ledger.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/floor_dependency_ledger.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12310",
+      "code": "WDP-SYLVESTER-PSD-QUADRATIC-SELECTOR-AND-QUARTER-TURN-GAP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Sylvester Hadamard Weight-Keeping Classifies Rational PSD Binary Quadratic Forms on Z[i]; Quarter-Turn Invariance Selects the Square",
+      "statement": "In lean4/WitnessedDifference/GaussianQuadraticSelector.lean, establishes for every k >= 1 (covering N = 2, 4, 8) that an anchored nonnegative nontrivial separable readout sum_j u_j(z_j) on Z[i]^(2^k) keeps total weight under recursive Sylvester Hadamard mixing iff the multiplier is c = 2^k and every sector map u_j equals one nonzero rational positive-semidefinite binary quadratic form A m^2 + 2 B m n + C n^2 (separable_sylvester_iff_psd, anisotropic_witnesses_keep_weight). Quarter-turn invariance q(i z) = q(z) (OWE-10301) selects A = C and B = 0 (quarter_turn_iff_isotropic), and for every finite list of test pairs an explicit anisotropic PSD form keeps weight everywhere while agreeing with an isotropic multiple on axis inputs (no_finite_pair_list_forces_square).",
+      "research_map_refs": [
+        "N20",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GaussianQuadraticSelector.lean",
+        "lean_module": "WitnessedDifference.GaussianQuadraticSelector",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_gaussian_quadratic_selector_verification.json",
+        "lean_theorems": [
+          "gneg_gneg",
+          "gturn_gturn",
+          "gneg_gturn",
+          "gsub_gneg",
+          "gadd_gneg",
+          "gi_basis_decomp",
+          "rat_ofInt_add",
+          "rat_ofInt_neg",
+          "rat_ofInt_sub",
+          "rat_ofInt_mul",
+          "rat_ofInt_pos",
+          "rat_ofInt_nonneg",
+          "rat_eq_zero_of_antisymm",
+          "rat_cancel_pos_left",
+          "rat_le_refl",
+          "rat_nonneg_of_pos_mul",
+          "rat_lt_or_le_zero",
+          "rat_le_of_lt",
+          "rat_pos_add_nonneg",
+          "rat_lt_of_lt_of_le",
+          "pow2_pos",
+          "pow2_sub_one_pos",
+          "sSum_add",
+          "sSum_sub",
+          "sSum_smul",
+          "sSum_const",
+          "sSum_nonneg",
+          "term_le_sSum",
+          "sSum_on_spike",
+          "sSign_symm",
+          "sSign_zero_right",
+          "sylvester_zero",
+          "sylvester_spike",
+          "sylvesterRat_sq",
+          "sylvesterRat_as_signed_sum",
+          "paired_spike_identity",
+          "separable_multiplier_forced",
+          "n4_c_ne_two",
+          "separable_even_and_equal",
+          "sylvester_twoSpike",
+          "separable_parallelogram",
+          "evalQ_zero",
+          "evalQ_parallelogram",
+          "parallelogram_even",
+          "parallelogram_double",
+          "polarD_symm",
+          "polarD_neg_left",
+          "polarD_add_left",
+          "polarD_scale_nat",
+          "polarD_scale_int",
+          "parallelogram_iff_quadratic",
+          "nonneg_quadratic_iff_psd",
+          "sylvester_keeps_common_parallelogram",
+          "separable_sylvester_iff_psd",
+          "quarter_turn_iff_isotropic",
+          "anisotropic_witnesses_keep_weight",
+          "gEnergy_pos_of_coord_ge",
+          "pairMaxEnergy_ge",
+          "no_finite_pair_list_forces_square"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12310_gaussian_quadratic_selector.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/gaussian_quadratic_selector.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12311",
+      "code": "WDP-CYCLIC-C4-MIXING-FORCES-ISOTROPIC-NORM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Four-Sector Cyclic DFT Mixing Forces Multiplier 4 and Isotropic Norm Readout Without Extra Quarter-Turn Terms",
+      "statement": "In lean4/WitnessedDifference/GaussianQuadraticSelector.lean, establishes that under the four-sector cyclic discrete Fourier mixer c4Mix on Z[i]^4, separable anchored nonnegative nontrivial weight-keeping holds iff c = 4 and all four sector readouts equal A (m^2 + n^2) with A > 0 (cyclic_c4_forces_isotropic), because c4Mix embeds the quarter turn i inside its odd frequency rows.",
+      "research_map_refs": [
+        "N20",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GaussianQuadraticSelector.lean",
+        "lean_module": "WitnessedDifference.GaussianQuadraticSelector",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_gaussian_quadratic_selector_verification.json",
+        "lean_theorems": [
+          "add_congr",
+          "sub_congr",
+          "four_sub_two",
+          "cyclic_c4_forces_isotropic"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12310_gaussian_quadratic_selector.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/gaussian_quadratic_selector.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12312",
+      "code": "WDP-NONSEPARABLE-H2-SEED-ORBITS-AND-SEPARABILITY-CRITERIA",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Non-Separable H_2 Weight-Keepers Peel by Seed Orbits, Realize Every Nonnegative Multiplier, and Separate from Axis Sums",
+      "statement": "In lean4/WitnessedDifference/GaussianQuadraticSelector.lean, decomposes every nonzero pair in Z[i] x Z[i] uniquely into H_2^depth(seed) with seed outside Im(H_2) (orbitDecomp_spec, general_h2_uniqueness), constructs anchored nonnegative H_2 weight-keepers realizing every rational multiplier c >= 0 (every_nonneg_multiplier_realized), characterizes separability by R(a, b) = R(a, 0) + R(0, b) (separable_iff_axis_sum), and gives both a positive quadratic non-separable witness 3 x^2 + 2 x y + y^2 at c = 2 (positive_quadratic_nonseparable_witness) and a swap-and-sign-symmetric non-separable witness at c = 2 (symmetric_nonseparable_witness).",
+      "research_map_refs": [
+        "N20",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GaussianQuadraticSelector.lean",
+        "lean_module": "WitnessedDifference.GaussianQuadraticSelector",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_gaussian_quadratic_selector_verification.json",
+        "lean_theorems": [
+          "pairEnergy_pos",
+          "pairEnergy_h2",
+          "h2Mix_parent",
+          "inH2Image_h2Mix",
+          "h2Parent_h2Mix",
+          "h2Mix_ne_zero",
+          "pairEnergy_parent_lt",
+          "orbitDecompAux_zero_arg",
+          "orbitDecompAux_eq_of_ge",
+          "orbitDecomp_unfold_image",
+          "orbitDecomp_zero",
+          "orbitDecomp_seed",
+          "orbitDecomp_step",
+          "orbitDecomp_spec_aux",
+          "orbitDecomp_spec",
+          "powRat_nonneg",
+          "seedReadout_keeps_weight",
+          "every_nonneg_multiplier_realized",
+          "general_h2_uniqueness_aux",
+          "general_h2_uniqueness",
+          "separable_iff_axis_sum",
+          "positive_quadratic_nonseparable_witness",
+          "symmetric_nonseparable_witness"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12310_gaussian_quadratic_selector.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/gaussian_quadratic_selector.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12410",
+      "code": "WDP-BORN-PRESENTATION-BRIDGE-AND-MERMIN-PERES-SQUARE",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Born Quadratic Readout on Z[i], Phase-Erasure One-Step Ambiguity, and Mermin-Peres Contextuality Obstruction on Z[i]^4",
+      "statement": "In lean4/WitnessedDifference/BornPresentationBridge.lean, checks on quarter-turn terms (OWE-10301) that the Born weight readout (a1, a2) -> a1^2 + a2^2 satisfies the c = 2 Parseval balance under H_2 while erasing relative sign needed to predict the next interference step, and constructs the nine 4 x 4 Hermitian involutions of the Mermin-Peres 3 x 3 square over Z[i], showing row/column pairwise commutativity, row products +I, column products +I, +I, -I, and refuting all 512 context-independent {+1, -1} value assignments.",
+      "research_map_refs": [
+        "N21",
+        "N22"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "quarter_turn_invariance_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/BornPresentationBridge.lean",
+        "lean_module": "WitnessedDifference.BornPresentationBridge",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_born_presentation_bridge_verification.json",
+        "lean_theorems": [
+          "int_sq_nonneg",
+          "gnormSq_nonneg",
+          "intAbs_of_nonneg",
+          "l1_of_population_eq_born_total",
+          "mask_partition_born_total",
+          "no_population_step_commutes_with_h2",
+          "l1_amplitude_gauge_fails_h2_descent",
+          "parseval_two_qubit_frames",
+          "mermin_peres_operators_commute_and_multiply",
+          "bell_basis_column2_joint_eigenstates",
+          "mermin_peres_no_global_assignment",
+          "mermin_peres_512_census_zero_valid",
+          "listSum_nonneg",
+          "mermin_peres_no_noncontextual_l1_joint"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_l1_to_l2/der_12410_born_presentation_bridge.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/born_presentation_bridge.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11101",
+      "code": "TALLY-LADDER-FOUR-RUN-CAP-AND-SQRT2-INCOMMENSURABILITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Four-Run Tally Ladder Contraction Cap c = 2/3, Gluing Joint Factorization, Rational Non-Attainment of 1/sqrt(2), and Retention Attenuation",
+      "statement": "In lean4/WitnessedDifference/TallyLadderFourRun.lean, extends DER-11100 from N <= 3 (2, 1, 4/5) to N = 4, establishing exact rational cap c_4 = 2/3 and isolating the interior gluing joint (b + c)(d1 + d3); shows no rational ladder cap c = p/q satisfies c^2 = 1/2 (2 q^2 != p^2 for nonzero integers, answering the finite-ladder 1/sqrt(2) question in the negative over Q without Z[sqrt(2)] terms); and checks L1-keeping geometric attenuation under the two-channel retention step.",
+      "research_map_refs": [
+        "N15",
+        "N20"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+        "lean_module": "WitnessedDifference.TallyLadderFourRun",
+        "receipt_json": "dag/derivations/03_finite_obstruction/tally_ladder/four_run_lean.json",
+        "lean_theorems": [
+          "grid4_length",
+          "ev5_addC5",
+          "ev5_sumC5",
+          "mul_lin4",
+          "wt_seqs4_eq",
+          "tab4C_conv",
+          "tabN_four",
+          "four_run_form",
+          "four_run_pointwise",
+          "ev5_scaleC5",
+          "K4_pairing_coeffs",
+          "pairing_K4_tab4",
+          "four_run_cap_atoms",
+          "four_run_cap",
+          "four_run_cap_tabN",
+          "w4TwoThirds_nonneg",
+          "w4TwoThirds_tables",
+          "four_run_two_thirds_joint",
+          "four_run_two_thirds_glues_tabN",
+          "two_thirds_passes_four_run_cap",
+          "two_thirds_refused_at_two",
+          "two_thirds_refused_at_three",
+          "sixty_seven_hundredths_below_tsirelson_cap",
+          "sixty_seven_hundredths_refused_at_four",
+          "stepPlus_stepMinus_comm",
+          "ukern_succ_right",
+          "ukern0_nonneg",
+          "ukern_nonneg",
+          "ukern0_range",
+          "ukern_range",
+          "tkern_nonneg",
+          "tkern_zero",
+          "tkern_step",
+          "tkern_row_sum",
+          "tabN_attenuate_bob",
+          "attenuateJoint_nonneg",
+          "joint_wrong_parity_zero",
+          "attenuate_glues_tabN",
+          "attenuated_below_two_thirds_glues"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/tally_ladder/der_11101_four_run_gluing.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/tally_ladder_four_run.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11510",
+      "code": "PHASE-KERNELS-ROOT-ORDER-FORCED-ALL-MODULI",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Phase-Kernel Root-Order Divisibility and Subgroup Reduction Across All Moduli M >= 1 at N = 2 and Odd Prime N, with N = 4 Even-Modulus Rival",
+      "statement": "In lean4/PhaseKernels/RootOrderAllModuli.lean, discharges OWE-9501 across all moduli M >= 1: at N = 2 over any domain with 1 + 1 != 0, [0, c1] keeps mass iff 4 | M and c1 in {M/4, 3M/4} with zero K^2 diagonal (n2_mass_keeping_iff_order_four, n2_self_compose_diag_zero); at odd prime p, Newton forward differences in characteristic p (reciprocal_shift_rigidity), prime-to-p elimination (prime_to_p_eliminated), coset single-spike quotienting (coset_quotient_single_spike), and odd-prime cyclic telescoping (odd_prime_cyclic_product_pins_subgroup) force p | M and restrict z^(c(x)) to the exact-order-p subgroup; at N = 4, [0, 0, 0, q] keeps mass at every even modulus M = 2 q including odd q where 4 does not divide M (n4_even_modulus_rival).",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/RootOrderAllModuli.lean",
+        "lean_module": "PhaseKernels.RootOrderAllModuli",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/root_order_all_moduli/lean.json",
+        "lean_theorems": [
+          "pow_eq_one_iff_dvd",
+          "neg_neg_S",
+          "neg_zero_S",
+          "sq_eq_one_dichotomy",
+          "n2_mass_keeping_iff_order_four",
+          "n2_self_compose_diag_zero",
+          "choose_zero_right",
+          "choose_gt",
+          "choose_self",
+          "succ_mul_choose",
+          "prime_dvd_choose_p",
+          "prime_not_dvd_choose_lt",
+          "sumTo_add",
+          "natMulK_zero",
+          "natMulK_one",
+          "natMulK_succ",
+          "natMulK_add_nat",
+          "natMulK_add_val",
+          "natMulK_neg",
+          "natMulK_eq_mul_one",
+          "natMulK_dvd_zero",
+          "natMulK_not_dvd_ne_zero",
+          "fdiffIter_add_order",
+          "const_of_fdiff_zero",
+          "fdiffIter_const_zero",
+          "fdiffIter_binom",
+          "fdiffIter_p_periodic_zero",
+          "char_p_choose_pred_sign",
+          "fdiffIter_pred_eq_sum",
+          "fdiffIter_mul",
+          "sumTo_single_index",
+          "reciprocal_shift_rigidity",
+          "stripPrime_spec",
+          "ringHom_sumTo",
+          "ringHom_pow",
+          "prime_to_p_eliminated",
+          "list_sum_nonneg_of",
+          "list_sum_eq_zero_of",
+          "coset_quotient_single_spike",
+          "odd_prime_cyclic_product_pins_subgroup",
+          "odd_prime_quadratic_realizes_every_multiple",
+          "n4_even_modulus_rival"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/der_11510_schrodinger_extensions.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/root_order_all_moduli.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11511",
+      "code": "PHASE-KERNELS-PLACE-QUADRATIC-MASS-KEEPING-ALL-ODD-PRIMES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Place-Indexed Degree-Two Phase Exponents on Z/p Keep Mass Iff Leading Coefficient Is Uniform and Coupling-Plus-Drift Is Bijective",
+      "statement": "In lean4/PhaseKernels/PlaceQuadraticCalculus.lean, classifies mass-keeping for general degree-two place-indexed exponents e(y, x) = alpha(y) x^2 + beta(y) x y + gamma(y) y^2 + delta(y) x + eps(y) y + zeta(y) - v(x) over Z/p at every odd prime p: distinct rows pair to zero iff alpha(y) == alpha(0) mod p and y -> beta(y) y + delta(y) mod p is a bijection of Z/p, admitting non-uniform cross-couplings such as beta = [0, 1, 1] at p = 3. Self-composition iterates and the Lean p = 5 census remain open in OWE-9502.",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/PlaceQuadraticCalculus.lean",
+        "lean_module": "PhaseKernels.PlaceQuadraticCalculus",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/place_quadratic_calculus/lean.json",
+        "lean_theorems": [
+          "quad2_row_diff",
+          "quad2_mass_keeping_iff",
+          "quad2_compose_exponent",
+          "dense_compose_dense",
+          "gauss_scalar_ne_zero",
+          "dense_compose_degenerate",
+          "degenerate_not_all_entry_phase",
+          "p7_witness_first_square",
+          "p7_witness_second_square_7J",
+          "plaq2_gauge_invariant",
+          "plaq2_quad2",
+          "sympMat_det_mod_p",
+          "p5_480_orbit_census"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/der_11510_schrodinger_extensions.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/place_quadratic_calculus.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11512",
+      "code": "PHASE-KERNELS-DESTINATION-QUADRATIC-COST-ALL-ODD-PRIMES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Destination-Indexed Quadratic Step Cost on Z/p Keeps Mass Iff Alpha Is Constant and Nonzero Modulo p at Every Odd Prime",
+      "statement": "In lean4/PhaseKernels/DestinationCost.lean, discharges OWE-9503 at every odd prime p: for K(y, x) = z^(alpha(x)(x - y)^2) with z of exact order p, character projection over d < p and finite pigeonhole establish that distinct rows pair to zero iff alpha(x) == alpha(0) mod p for all x < p and p does not divide alpha(0) (dest_mass_keeping_iff, dest_uniform_coefficient, dest_nonzero_coefficient).",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/DestinationCost.lean",
+        "lean_module": "PhaseKernels.DestinationCost",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/destination_cost/lean.json",
+        "lean_theorems": [
+          "mem_split_nat",
+          "mem_append_of_ne_nat",
+          "length_append_cons_nat",
+          "nodup_sub_le_nat",
+          "natsBelow_length",
+          "mem_natsBelow",
+          "natsBelow_nodup",
+          "nodup_map_below",
+          "filter_ne_length_lt",
+          "inj_below_surj",
+          "surj_below_inj",
+          "mod_lin_solve",
+          "dest_exp_diff",
+          "sumTo_zero",
+          "sumTo_add",
+          "sumTo_swap",
+          "odd_prime_ge_three",
+          "dest_mode_vanishes",
+          "dest_linear_surj",
+          "dest_linear_inj",
+          "dest_nonzero_coefficient",
+          "dest_uniform_coefficient",
+          "dest_mass_keeping_iff",
+          "dest_bump_breaks_row_pair",
+          "dest_const_keeps_row_pair"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/der_11510_schrodinger_extensions.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/destination_cost.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11513",
+      "code": "PHASE-KERNELS-QI-MATRIX-STARALG-AND-CAYLEY-INVERSE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Exact n x n Gaussian-Rational Matrix Star-Algebra, Self-Adjoint Resolvent Invertibility, and Unitary Cayley Step",
+      "statement": "In lean4/PhaseKernels/QiMatrixCayley.lean, discharges OWE-9504 in Lean 4.33 core: constructs n x n matrices over Q(i) with conjugate transpose meeting the StarAlg terms of DER-11507, establishes trivial kernel of I + i s H for every self-adjoint H and rational half-step s via v* v + i s v* H v = 0, builds a constructive Gauss-Jordan two-sided inverse over Q(i), and checks unitary Cayley evolution U = (I - i s H)(I + i s H)^(-1) against first-order Euler norm growth.",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/QiMatrixCayley.lean",
+        "lean_module": "PhaseKernels.QiMatrixCayley",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/qi_matrix_cayley/lean.json",
+        "lean_theorems": [
+          "gadd_assoc",
+          "gadd_comm",
+          "gadd_zero",
+          "gzero_add",
+          "gadd_neg",
+          "gneg_add_cancel",
+          "gmul_comm",
+          "gmul_zero",
+          "gzero_mul",
+          "gmul_add",
+          "gadd_mul",
+          "gmul_neg",
+          "gneg_mul",
+          "gneg_neg",
+          "gneg_zero",
+          "gconj_add",
+          "gconj_zero",
+          "gconj_one",
+          "gconj_gi",
+          "gconj_mul_self",
+          "im_zero_of_eq_gconj",
+          "gmul_ginv_cancel",
+          "ginv_gmul_cancel",
+          "gone_ne_gzero",
+          "sumFin_add",
+          "sumFin_mul_left",
+          "sumFin_mul_right",
+          "sumFin_conj",
+          "sumFin_zero",
+          "sumFin_congr",
+          "sumFin_swap",
+          "sumFin_single",
+          "sumFin_single_symm",
+          "sumFin_two_spikes",
+          "matVec_mul",
+          "matVec_one",
+          "matVec_zero",
+          "mmul_assoc",
+          "mone_mul",
+          "mmul_one",
+          "rat_add_eq_zero_of_nonneg",
+          "hermInner_self_eq_zero",
+          "hermInner_selfAdjoint_im_zero",
+          "one_add_ih_injective",
+          "swapIdx_invol",
+          "swapMat_mul",
+          "swapMat_self_inv",
+          "scaleRowMat_mul",
+          "scaleRowMat_inv",
+          "colSpike_mul",
+          "colSpike_sq_zero",
+          "elimCol_inv",
+          "findPivot_spec",
+          "invert_of_injective",
+          "one_add_ih_invertible",
+          "qi_cayley_unitary_and_conserves"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/der_11510_schrodinger_extensions.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-11514",
+      "code": "PHASE-KERNELS-CLASSICAL-BRANCH-RESIDUAL-AND-MADELUNG-IDENTITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Differential Q(i)-Algebra Madelung Identity, Bohmian Curvature Obstruction to Single-Branch Classicality, and Formal Gaussian Series Residual",
+      "statement": "In lean4/PhaseKernels/ClassicalBranchResidual.lean, discharges OWE-3012 through OWE-3018 over differential Q(i)-algebras QiDiffAlg R n and inhabited formal power series SeriesQi: establishes the exact coupled Madelung identity without dropped terms, exact single-branch Schrodinger satisfaction under H = 0 and C = 0 iff Delta a = 0, exact Q-modified HJ balance H + Q = 0, plane-wave zero Bohmian curvature, and the formal Gaussian-at-rest series gaussSeries sigma satisfying H = 0 and C = 0 while leaving origin residual ratio -hbar^2 / (4 m sigma^2) != 0 (series_gaussian_rest_origin_ratio). Continuum PDE convergence remains outside scope.",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/PhaseKernels/ClassicalBranchResidual.lean",
+        "lean_module": "PhaseKernels.ClassicalBranchResidual",
+        "receipt_json": "dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json",
+        "lean_theorems": [
+          "ofInt_add",
+          "ofInt_mul",
+          "nat_cast_mul_Q",
+          "gadd_assoc",
+          "gadd_comm",
+          "gadd_zero",
+          "gzero_add",
+          "gadd_neg",
+          "gmul_comm",
+          "gmul_zero",
+          "gzero_mul",
+          "gmul_add",
+          "gadd_mul",
+          "gmul_neg",
+          "gneg_mul",
+          "qReal_ne_zero",
+          "zero_add",
+          "add_left_cancel",
+          "neg_unique",
+          "mul_zero",
+          "zero_mul",
+          "one_mul",
+          "add_mul",
+          "mul_neg",
+          "neg_mul",
+          "neg_neg",
+          "neg_add",
+          "neg_zero",
+          "ofQi_zero",
+          "ofQi_neg",
+          "smul_zero_right",
+          "smul_zero_left",
+          "smul_one",
+          "smul_neg_left",
+          "smul_neg_right",
+          "smul_add",
+          "add_smul",
+          "smul_smul",
+          "smul_mul_assoc",
+          "mul_smul_comm",
+          "dt_zero",
+          "dx_zero",
+          "dt_one",
+          "dx_one",
+          "dt_smul",
+          "dx_smul",
+          "dt_sq",
+          "dx_sq",
+          "finSum_add",
+          "finSum_mul",
+          "finSum_smul",
+          "finSum_zero",
+          "finSum_congr",
+          "two_ne_zero_Q",
+          "g_ihbar_iInvhbar",
+          "g_ihbarHalf_two",
+          "g_kin_iInvhbar",
+          "g_kin_two_iInvhbar",
+          "g_flux_iInvhbar",
+          "g_ihbarHalf_invm",
+          "time_term_split",
+          "space_coord_split",
+          "branch_residual_identity",
+          "classical_branch_residual",
+          "theorem_A_harmonic_iff",
+          "theorem_B_madelung",
+          "fisher_el_matches_quantum_potential",
+          "gaussian_rest_residual_general",
+          "sumG_add",
+          "sumG_mul_left",
+          "sumG_mul_right",
+          "sumG_zero",
+          "sumG_swap",
+          "sumG_congr",
+          "sumG_single",
+          "smulS_comm",
+          "smulS_one",
+          "smulS_add",
+          "smulS_assoc",
+          "sderiv_add",
+          "sderiv_ofQi",
+          "sderiv_mul",
+          "factNat_pos",
+          "factNat_ne_zero_Q",
+          "sderiv_sx",
+          "smulS_sx",
+          "smulS_ofQi",
+          "gaussSeries_deriv",
+          "series_gaussian_rest_origin_ratio",
+          "finite_dirichlet_step",
+          "finite_dirichlet_first_order_zero_iff"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/phase_kernels/der_11510_schrodinger_extensions.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phase_kernels/classical_branch_residual.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12610",
+      "code": "SR-CAUSAL-ORDER-CONE-INVARIANCE-AND-SPACELIKE-NONTRANSITIVITY",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Milestone 6.2: Finite Acyclic Walk Posets, Orthochronous Rational Boost Invariance of the Forward Cone, and Spacelike Non-Transitivity",
+      "statement": "In lean4/WitnessedDifference/CausalOrder.lean, establishes bounded walk transitivity and rank-increasing acyclicity vs three-step cyclic self-loops on finite step graphs, and on the supplied (1+1) rational Lorentzian terms OWE-10600 checks lightcone interval factorization, strict partial order laws and orthochronous rational boost invariance of timelikeLt, spacelike non-transitivity ((0,0) to (1,2) to (2,0)), and coordinate-time order reversal on spacelike pairs under the (5/4, 3/4) boost.",
+      "research_map_refs": [
+        "N24",
+        "N25"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "lorentzian_interval_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CausalOrder.lean",
+        "lean_module": "WitnessedDifference.CausalOrder",
+        "receipt_json": "dag/derivations/09_information/causal_order/lean.json",
+        "lean_theorems": [
+          "strictPoset_asymmetric",
+          "band_iff",
+          "reachIn_trans",
+          "reachIn_increases_rank",
+          "acyclic_rank_irrefl",
+          "cyclic_three_step_self_loop",
+          "q_add_pos",
+          "q_lt_irrefl",
+          "q_sub_pos_iff",
+          "q_lt_trans",
+          "interval_lightcone_factor",
+          "timelikeLt_irrefl",
+          "timelikeLt_trans",
+          "timelikeLt_implies_time_lt_and_pos_interval",
+          "boost_lightcone_scale",
+          "boost_preserves_timelikeLt",
+          "spacelike_symm",
+          "boost_preserves_spacelike",
+          "spacelike_not_transitive",
+          "spacelike_time_order_reverses"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_12610_special_relativity_slices.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/causal_order.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12611",
+      "code": "SR-BIPARTITE-NO-SIGNALLING-CORE-AND-PR-BOX-SEPARATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Milestone 6.3: Exact Bipartite Marginal No-Signalling, Local Product CHSH Bound, PR-Box Separation, and Signalling Control",
+      "statement": "In lean4/WitnessedDifference/NoSignallingCore.lean, formalizes unnormalized integer bipartite correlation boxes with uniform setting total D > 0, checks that local product strategies satisfy Alice and Bob marginal no-signalling and obey CHSH <= 2 D across all 16 deterministic tables, checks that the Popescu-Rohrlich box satisfies no-signalling while attaining CHSH = 4 D, and exhibits an explicit signalling box violating Alice marginal independence.",
+      "research_map_refs": [
+        "N22",
+        "N25"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/NoSignallingCore.lean",
+        "lean_module": "WitnessedDifference.NoSignallingCore",
+        "receipt_json": "dag/derivations/09_information/no_signalling_core/lean.json",
+        "lean_theorems": [
+          "sumRange_add",
+          "sumRange_mul_left",
+          "sumRange_mul_right",
+          "sumRange_swap",
+          "sumRange_congr",
+          "checkNoSignalling_sound",
+          "product_is_noSignalling",
+          "add_noSignalling",
+          "scale_noSignalling",
+          "local_bob_kernel_marginal",
+          "local_bob_kernel_preserves_alice_ns",
+          "coinTable_noSignalling_not_product",
+          "prTable_exceeds_all_deterministic",
+          "sigTable_refused"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_12610_special_relativity_slices.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/no_signalling_core.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12612",
+      "code": "SR-MYRHEIM-MEYER-DIAMOND-ORDERING-FRACTION-AND-HASSE-COVER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Milestone 6.5: Exact 2D Causal-Diamond Myrheim-Meyer Ordering Fraction, Tie-Reporting Dimension Classifier, Hasse Cover, and Mobius Inversion",
+      "statement": "In lean4/WitnessedDifference/MyrheimMeyer.lean, establishes for every n >= 2 that the n x n two-dimensional causal diamond (N = n^2 vertices) has exact ordering fraction (n + 3) / (2 (n + 1)) (diamond_ordering_fraction), bounded in (1/2, 3/4) for all n >= 4 (diamond_bounds_of_ge4), so the tie-reporting rational classifier against [1, 1/2, 8/35, 1/10] yields [1] at n = 2, the exact tie [1, 2] at n = 3, and [2] for n >= 4; also checks unique Hasse cover generation and minimality and 2 x 2 diamond Mobius inversion.",
+      "research_map_refs": [
+        "N24",
+        "N25"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/MyrheimMeyer.lean",
+        "lean_module": "WitnessedDifference.MyrheimMeyer",
+        "receipt_json": "dag/derivations/09_information/myrheim_meyer/lean.json",
+        "lean_theorems": [
+          "chainWeakCount_two_mul",
+          "four_mul_diamondStrictCount",
+          "natToQ_mul",
+          "natToQ_ne_zero",
+          "two_mul_diamondTotalPairs",
+          "diamond_ordering_fraction",
+          "diamond_classifier_regimes",
+          "q_lt_of_sub_pos",
+          "diamond_bounds_of_ge4",
+          "band_iff",
+          "bor_iff",
+          "hasse_sub_rel",
+          "walkGen_sound",
+          "walkGen_append",
+          "hasse_generates_poset",
+          "hasse_minimal_subrelation",
+          "diamond2_mobius_values"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_12610_special_relativity_slices.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/myrheim_meyer.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12710",
+      "code": "GR-FINITE-BOX-REGGE-METRIC-STIFFNESS-SEPARATION-AND-LOOP-HOLONOMY",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Milestone 7.5: 4D Box Fold Transport, Open-Block GHY Boundary Counterterm, Scale-Invariance Unit Negative, Sourced Metric-Stiffness Dichotomy, and Multi-Step Loop Readout",
+      "statement": "In lean4/WitnessedDifference/FiniteGravityObstructions.lean, booked on OWE-10700 and OWE-10707: (1) checks 4D integer box-frame fold transport foldTurn4 around four-cell flat hinges vs three-cell quarter-turn hinges; (2) constructs the Gibbons-Hawking-York boundary counterterm -(8n + 4) making every slab zone of the open n x n x n block stationary (addressing OWE-10701 part b while keeping part a Schlafli open); (3) discharges OWE-10704 by showing positive integer length rescaling leaves stationarity invariant and selects no gravitational unit; (4) discharges OWE-10705 by deriving the sourced zone law zoneTotal hs z = J z and the metric-stiffness dichotomy separating fixed-angle box Regge from discrete Einstein equations; (5) discharges OWE-10708 by checking multi-step closed-loop transport conjugacy and onsite-potential invariance.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "box_angle_terms",
+        "ruler_presentation_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+        "lean_module": "WitnessedDifference.FiniteGravityObstructions",
+        "receipt_json": "dag/derivations/03_finite_obstruction/gravity/finite_gravity_obstructions_lean.json",
+        "lean_theorems": [
+          "dot4_comm",
+          "dot4_add_r",
+          "dot4_sub_r",
+          "dot4_scale_r",
+          "foldTurn4_spec",
+          "foldTurn4_reverse_cancel_orthonormal",
+          "foldTurn4_reverse_cancel",
+          "four_cells_around_hinge_identity",
+          "three_cells_leave_quarter_turn",
+          "zoneTotal_append",
+          "zoneTotal_replicate",
+          "openSlab_bulk_zoneTotal",
+          "ghyBoundaryTerm_add",
+          "ghyBoundaryTerm_unit",
+          "ghyZoneTotal_append",
+          "ghyZoneTotal_replicate",
+          "openSlab_ghy_counterterm",
+          "openBlock_ghy_stationary",
+          "action_unit_rescaling",
+          "coupling_prefactor_invariant",
+          "matterWork_add",
+          "matterWork_unit",
+          "sourced_stationary_iff",
+          "sourced_geometry_dichotomy",
+          "multi_step_onsite_invariant",
+          "z5_two_step_loop_separation"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/der_12710_finite_gravity_obstructions.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/finite_gravity_obstructions.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12802",
+      "code": "BH-FIBRE-SIZE-INVARIANCE-ALL-FINITE-CARRIERS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Milestone 8: Report-Fibre Cardinality, Collision-Pair, and Max-Multiplicity Invariance Across Reversible Steps on Every Finite Carrier",
+      "statement": "In lean4/BlackHoles/FibreSizeInvariance.lean, discharges OWE-10800 on every finite duplicate-free state list: for any reversible step and any report with decidable output equality (plus optional visible relabelling), fibre sizes, collision-pair counts, and maximum fibre multiplicities are preserved at every report value, whereas a non-reversible merge strictly inflates collisions (4 to 28 on the 8-state fixture).",
+      "research_map_refs": [
+        "N14",
+        "N16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/BlackHoles/FibreSizeInvariance.lean",
+        "lean_module": "BlackHoles.FibreSizeInvariance",
+        "receipt_json": "dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json",
+        "lean_theorems": [
+          "mem_split",
+          "mem_append_of_mem_cons_ne",
+          "length_append_cons",
+          "nodup_sub_length_le",
+          "nodup_filter",
+          "nodup_map_of_injective",
+          "reversible_pred_count_le",
+          "reversible_pred_count_eq",
+          "reversible_fibre_size_eq",
+          "reversible_beq_fibre_size_eq",
+          "allStates_nodup",
+          "tangle_preserves_any_bool_fibre",
+          "mergeBool_changes_fibre_size"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_black_holes_and_phi1_m8_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/fibre_size_invariance.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-12910",
+      "code": "COMP-PHI-ONE-DICHOTOMY-FIXTURES-AND-CERTIFICATE-GAP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Milestone 9: Linear-Size Zero-Gap L1 Coboundary Certificate Verification vs Potential Search, Graphic K_4 Unimodularity, and Folded Half-Integral Gap",
+      "statement": "In lean4/Computation/PhiOneDichotomyFixtures.lean, checks linear-size primal-dual zero-gap certificate optimality on L1 coboundary residuals over Q, verifies integer-potential attainment on K_4 graphic coboundary fixtures, and exhibits a folded det = 2 basis [2, 0] whose Q-optimal multiplier 1/2 strictly beats every integer multiplier (residual 1 vs >= 2). Provides finite evidence toward OWE-58 while keeping OWE-58 and OWE-51 (P vs NP) open.",
+      "research_map_refs": [
+        "N17",
+        "N27"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+        "lean_module": "Computation.PhiOneDichotomyFixtures",
+        "receipt_json": "dag/derivations/07_computation/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json",
+        "lean_theorems": [
+          "qSum_add",
+          "qSum_sub",
+          "qSum_mul_left",
+          "qSum_mul_right",
+          "qSum_zero",
+          "qSum_swap",
+          "qSum_le",
+          "q_le_trans",
+          "mul_le_abs_mul",
+          "phi1_weak_duality",
+          "zero_gap_certifies_global_min",
+          "rp2_torsion_q_vs_z_gap",
+          "allZpAssign_length",
+          "zp3_five_face_obstruction",
+          "peel_f2_4_contraction_pruning"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_black_holes_and_phi1_m8_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-13010",
+      "code": "REASONING-SUMMARY-SUFFICIENCY-AND-LOSSY-REFUSAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Milestone 10.3: Summary Sufficiency Criterion, Quotient Query Evaluation, and Lossy-Summary Refusal",
+      "statement": "In lean4/Reasoning/SummarySufficiency.lean, establishes that a summary map sigma preserves answers for a query q iff q is constant on every sigma-fibre, constructs the unique quotient evaluator on sufficient summaries, and shows that any fibre collision sigma(x) = sigma(y) with q(x) != q(y) refutes every summary-only decoder and triggers explicit refusal.",
+      "research_map_refs": [
+        "N16",
+        "N32"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/SummarySufficiency.lean",
+        "lean_module": "Reasoning.SummarySufficiency",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json",
+        "lean_theorems": [
+          "find_some_mem_and_pred",
+          "find_some_of_mem",
+          "summary_descent_iff_fibre_constant",
+          "checkSummarySufficient_iff",
+          "summaryClosed_iter",
+          "summaryClosed_readout_iter",
+          "hadamard_magnitude_summary_insufficient",
+          "signed_summary_sufficient"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_reasoning_m10_gates.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/summary_sufficiency.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-13011",
+      "code": "REASONING-CONTEXTUAL-INCONSISTENCY-AND-OBSTRUCTION-REFUSAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Milestone 10.4: Local and Pairwise Consistency vs Global Inconsistency in Multi-Context Claim Books",
+      "statement": "In lean4/Reasoning/ContextualInconsistency.lean, formalizes finite multi-context claim books, shows global consistency implies pairwise and local consistency, and constructs the three-variable odd-XOR cycle book that is locally and pairwise satisfiable yet globally inconsistent across all eight assignments, requiring explicit obstruction refusal rather than silent overwrite.",
+      "research_map_refs": [
+        "N17",
+        "N32"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ContextualInconsistency.lean",
+        "lean_module": "Reasoning.ContextualInconsistency",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json",
+        "lean_theorems": [
+          "allAssign_length",
+          "mem_allAssign",
+          "global_implies_pairwise",
+          "wolandGlobalOk_iff_exists",
+          "frustrated_triangle_obstruction",
+          "frustrated_square_obstruction",
+          "two_stage_interface_glues"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_reasoning_m10_gates.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/contextual_inconsistency.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-13012",
+      "code": "REASONING-JOINT-ERROR-COVARIANCE-AND-CUSTODY-LINEAGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Statistical Error Independence over Q, Shared-Upstream Positive Covariance Control, and Append-Only Custody Lineage Check",
+      "statement": "In lean4/Reasoning/JointErrorLineage.lean, discharges OWE-11001: characterizes statistical error independence on rational 2 x 2 joint error tables by p00 p11 = p01 p10, computes exact positive error covariance s(1 - s)(1 - a)(1 - b) > 0 under a shared upstream failure rate s (collapsing effective pair witness count from 2 to 1), and checks reported lineages against an append-only custody event log to reject source-dropping relays.",
+      "research_map_refs": [
+        "N31",
+        "N32"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/JointErrorLineage.lean",
+        "lean_module": "Reasoning.JointErrorLineage",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json",
+        "lean_theorems": [
+          "checkStatIndependent_iff",
+          "q_sub_pos_of_lt",
+          "statIndependent_iff_det_zero",
+          "productDist_independent",
+          "sharedUpstream_valid",
+          "sharedUpstream_covariance",
+          "sharedUpstream_not_independent",
+          "negative_control_shared_upstream_collapses",
+          "honest_relay_matches_custody",
+          "source_dropping_relay_caught"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_reasoning_m10_gates.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/joint_error_lineage.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-13013",
+      "code": "REASONING-OMEGA-SOLVERS-NONLYING-TERMS-GATE-BENCHMARK",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Zero-Float Claim/Terms/Receipt, Sufficiency, Context, and Custody Gate Ported to Omega Solvers and Benchmarked Locally",
+      "statement": "Ports DER-13000 through DER-13012 into anomalon omega_engine/crates_rs/omega_solvers/src/cert_claim_terms_gate.rs (mirrored in omega_codex_kernels::spine::information::omega_solvers_terms_gate_bench) with custody-lineage theorems honest_relay_matches_custody and source_dropping_relay_caught, benchmarking honest claims against seven dishonest/lossy failure modes with zero false accepts and zero floating point. Live end-to-end Woland bout transcripts remain scoped in OWE-11000.",
+      "research_map_refs": [
+        "N32",
+        "N33"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/JointErrorLineage.lean",
+        "lean_module": "Reasoning.JointErrorLineage",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json",
+        "lean_theorems": [
+          "honest_relay_matches_custody",
+          "source_dropping_relay_caught"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/tests/test_reasoning_m10_gates.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/omega_solvers_terms_gate_bench.rs"
         ]
       }
     }
@@ -171337,6 +172776,450 @@
       "to": "IMG-03",
       "kind": "motivates_bridge",
       "note": "Without complex multiplication, isotropic L2 sector readouts hold on inner_slot_independence_terms together with InnerSwap or inner mixing; IMG-03 stays IMAGINED."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12101",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-401",
+      "to": "DER-12101",
+      "kind": "derives",
+      "note": "FloorDependencyLedger imports TwonessSupply and extends Code to ClosedFormer."
+    },
+    {
+      "from": "DER-12101",
+      "to": "OWE-201",
+      "kind": "motivates_bridge",
+      "note": "Elaborated-expression floor census records host dependencies; cross-signature comparison OWE-201 stays open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12102",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-401",
+      "to": "DER-12102",
+      "kind": "derives",
+      "note": "Separates Fin 3 partner relations from free involutions and PLift inhabitants from Prop two-ness."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12310",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-12310",
+      "kind": "derives",
+      "note": "GaussianQuadraticSelector imports FiniteHermitianization rational arithmetic."
+    },
+    {
+      "from": "DER-12301",
+      "to": "DER-12310",
+      "kind": "derives",
+      "note": "Extends Gaussian-integer PSD readout classification to all recursive Sylvester Hadamard powers 2^k and finite-pair-list non-forcing."
+    },
+    {
+      "from": "DER-12310",
+      "to": "OWE-10301",
+      "kind": "motivates_bridge",
+      "note": "Sylvester mixing admits every rational PSD binary quadratic form; quarter-turn invariance OWE-10301 is an explicit term."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12311",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12310",
+      "to": "DER-12311",
+      "kind": "derives",
+      "note": "Cyclic C_4 DFT mixing embeds the quarter turn and selects A(m^2 + n^2) with multiplier 4."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12312",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12310",
+      "to": "DER-12312",
+      "kind": "derives",
+      "note": "Classifies non-separable H_2 readouts by seed orbits outside Im(H_2) and tests axis-sum separability."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12410",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-10301",
+      "to": "DER-12410",
+      "kind": "supplies_terms",
+      "note": "Isotropic Born norm readout uses quarter_turn_invariance_terms."
+    },
+    {
+      "from": "DER-12310",
+      "to": "DER-12410",
+      "kind": "derives",
+      "note": "BornPresentationBridge instantiates the isotropic c = 2 readout and tests phase erasure and Mermin-Peres contextuality."
+    },
+    {
+      "from": "DER-12400",
+      "to": "DER-12410",
+      "kind": "derives",
+      "note": "Pairs the Z[i] diagonal dephasing retraction with one-step phase-erasure ambiguity and Z[i]^4 Mermin-Peres contextuality."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11101",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-11100",
+      "to": "DER-11101",
+      "kind": "derives",
+      "note": "TallyLadderFourRun imports TallyLadder and extends contraction caps to N = 4 (c = 2/3) and 1/sqrt(2) non-attainment."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11510",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-11500",
+      "to": "DER-11510",
+      "kind": "derives",
+      "note": "RootOrderAllModuli imports QuadraticMassKeeping."
+    },
+    {
+      "from": "DER-11510",
+      "to": "OWE-9501",
+      "kind": "extends_to",
+      "note": "Discharges OWE-9501 across all moduli M >= 1 at N = 2 and odd prime N, keeping even-site rival N = 4 explicit."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11511",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-11506",
+      "to": "DER-11511",
+      "kind": "derives",
+      "note": "PlaceQuadraticCalculus imports SiteCost and classifies degree-two place-indexed mass-keeping at all odd primes."
+    },
+    {
+      "from": "DER-11511",
+      "to": "OWE-9502",
+      "kind": "extends_to",
+      "note": "Classifies degree-two place-indexed mass-keeping at every odd prime; self-composition iterates and Lean p = 5 census stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11512",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-11506",
+      "to": "DER-11512",
+      "kind": "derives",
+      "note": "DestinationCost imports SiteCost and resolves destination-indexed quadratic mass-keeping."
+    },
+    {
+      "from": "DER-11512",
+      "to": "OWE-9503",
+      "kind": "extends_to",
+      "note": "Discharges OWE-9503 at every odd prime via character projection and finite pigeonhole."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11513",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-11507",
+      "to": "DER-11513",
+      "kind": "derives",
+      "note": "QiMatrixCayley imports CayleyStep and FiniteHermitianization."
+    },
+    {
+      "from": "DER-11513",
+      "to": "OWE-9504",
+      "kind": "extends_to",
+      "note": "Discharges OWE-9504 by building n x n Q(i) matrices as a StarAlg with constructive self-adjoint resolvent inverse."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11514",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-11514",
+      "kind": "derives",
+      "note": "ClassicalBranchResidual imports FiniteHermitianization Q and GaussianRat."
+    },
+    {
+      "from": "DER-11514",
+      "to": "OWE-3012",
+      "kind": "extends_to",
+      "note": "Discharges OWE-3012 in QiDiffAlg."
+    },
+    {
+      "from": "DER-11514",
+      "to": "OWE-3013",
+      "kind": "extends_to",
+      "note": "Discharges OWE-3013 exact coupled Madelung identity."
+    },
+    {
+      "from": "DER-11514",
+      "to": "OWE-3014",
+      "kind": "extends_to",
+      "note": "Discharges OWE-3014 single-branch classicality criterion."
+    },
+    {
+      "from": "DER-11514",
+      "to": "OWE-3015",
+      "kind": "extends_to",
+      "note": "Discharges OWE-3015 formal Gaussian-at-rest residual."
+    },
+    {
+      "from": "DER-11514",
+      "to": "OWE-3016",
+      "kind": "extends_to",
+      "note": "Discharges OWE-3016 Q-modified HJ balance."
+    },
+    {
+      "from": "DER-11514",
+      "to": "OWE-3017",
+      "kind": "extends_to",
+      "note": "Discharges OWE-3017 residual formula under HJ and continuity."
+    },
+    {
+      "from": "DER-11514",
+      "to": "OWE-3018",
+      "kind": "extends_to",
+      "note": "Discharges OWE-3018 origin residual ratio -hbar^2/(4 m sigma^2) != 0."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12610",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-10600",
+      "to": "DER-12610",
+      "kind": "supplies_terms",
+      "note": "Supplied Lorentzian interval and boost terms (lorentzian_interval_terms)."
+    },
+    {
+      "from": "DER-12600",
+      "to": "DER-12610",
+      "kind": "derives",
+      "note": "CausalOrder imports RationalBoostGroup."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12611",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12612",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-12612",
+      "kind": "derives",
+      "note": "MyrheimMeyer imports FiniteHermitianization Q."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12710",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-10700",
+      "to": "DER-12710",
+      "kind": "supplies_terms",
+      "note": "Booked on box_angle_terms (OWE-10700)."
+    },
+    {
+      "from": "OWE-10707",
+      "to": "DER-12710",
+      "kind": "supplies_terms",
+      "note": "Booked on ruler_presentation_terms (OWE-10707)."
+    },
+    {
+      "from": "DER-12700",
+      "to": "DER-12710",
+      "kind": "derives",
+      "note": "FiniteGravityObstructions imports BoxReggeAction."
+    },
+    {
+      "from": "DER-12703",
+      "to": "DER-12710",
+      "kind": "derives",
+      "note": "FiniteGravityObstructions imports RulerTransport."
+    },
+    {
+      "from": "DER-12710",
+      "to": "OWE-10701",
+      "kind": "extends_to",
+      "note": "Resolves OWE-10701 part b via the open-block GHY boundary counterterm; part a Schlafli stays open."
+    },
+    {
+      "from": "DER-12710",
+      "to": "OWE-10704",
+      "kind": "extends_to",
+      "note": "Discharges OWE-10704 by showing positive integer length rescaling fixes no gravitational unit."
+    },
+    {
+      "from": "DER-12710",
+      "to": "OWE-10705",
+      "kind": "extends_to",
+      "note": "Discharges OWE-10705 via the sourced zone law and metric-stiffness dichotomy."
+    },
+    {
+      "from": "DER-12710",
+      "to": "OWE-10708",
+      "kind": "extends_to",
+      "note": "Discharges OWE-10708 via multi-step closed-loop transport conjugacy and onsite-potential invariance."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12802",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12800",
+      "to": "DER-12802",
+      "kind": "derives",
+      "note": "FibreSizeInvariance imports ReportFibre."
+    },
+    {
+      "from": "DER-12802",
+      "to": "OWE-10800",
+      "kind": "extends_to",
+      "note": "Discharges OWE-10800 on every finite duplicate-free state list."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12910",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12910",
+      "to": "OWE-58",
+      "kind": "extends_to",
+      "note": "Checks K_4 unimodular attainment, zero-gap dual verification, and folded det = 2 half-integral gap toward OWE-58."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13010",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-13010",
+      "kind": "derives",
+      "note": "Summary sufficiency and lossy-summary refusal pair with DER-13002 report descent."
+    },
+    {
+      "from": "DER-13010",
+      "to": "OWE-11002",
+      "kind": "extends_to",
+      "note": "Checks fibre constancy and lossy-summary refusal for report-descent gating."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13011",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-13003",
+      "to": "DER-13011",
+      "kind": "derives",
+      "note": "Multi-context odd-XOR cycle obstruction pairs with DER-13003 closed-walk holonomy."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13012",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-13001",
+      "to": "DER-13012",
+      "kind": "derives",
+      "note": "JointErrorLineage imports ObservationIdentity."
+    },
+    {
+      "from": "DER-13012",
+      "to": "OWE-11001",
+      "kind": "extends_to",
+      "note": "Discharges OWE-11001 via rational 2 x 2 error independence, shared-upstream covariance control, and custody lineage check."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13013",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-13010",
+      "to": "DER-13013",
+      "kind": "derives",
+      "note": "Solver gate incorporates DER-13010 summary sufficiency."
+    },
+    {
+      "from": "DER-13011",
+      "to": "DER-13013",
+      "kind": "derives",
+      "note": "Solver gate incorporates DER-13011 contextual consistency."
+    },
+    {
+      "from": "DER-13012",
+      "to": "DER-13013",
+      "kind": "derives",
+      "note": "Solver gate incorporates DER-13012 joint error independence and custody lineage."
+    },
+    {
+      "from": "DER-13013",
+      "to": "OWE-11000",
+      "kind": "extends_to",
+      "note": "Ports zero-float Claim/Terms/Receipt and Milestone 10 gates into omega_solvers with local refusal benchmark; live Woland bout runs stay open."
+    },
+    {
+      "from": "DER-13013",
+      "to": "OWE-11002",
+      "kind": "extends_to",
+      "note": "Enforces report-descent fibre sufficiency refusal inside omega_solvers::cert_claim_terms_gate."
     }
   ],
   "terms_catalog": {
@@ -171456,7 +173339,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 812,
+      "count": 834,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -171469,9 +173352,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 812 derived results (checked by 16049 constructive Lean 4.33.0 theorems across 613 modules with 100% theorem coverage and Rust check programs), 2669 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2613 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3491-node derivation DAG is explicitly typed as DERIVED (812), OWED (2669), or IMAGINED (10), all 16049 theorems across 613 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 834 derived results (checked by 16552 constructive Lean 4.33.0 theorems across 631 modules with 100% theorem coverage and Rust check programs), 2669 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2598 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3513-node derivation DAG is explicitly typed as DERIVED (834), OWED (2669), or IMAGINED (10), all 16552 theorems across 631 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

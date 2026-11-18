@@ -105,10 +105,10 @@ fn stage_0_baseline_numbers_and_row_invariants() -> Result<(), String> {
     assert_eq!(s.catalog_terms, 113);
     assert_eq!(s.catalog_open_terms, 113);
     assert_eq!(s.catalog_retired_terms, 0);
-    assert_eq!(s.s0_lean_core_host_holders, 922);
+    assert_eq!(s.s0_lean_core_host_holders, 944);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2613);
-    assert_eq!(s.ready_obligations, 2257);
+    assert_eq!(s.open_obligations, 2598);
+    assert_eq!(s.ready_obligations, 2242);
 
     assert_eq!(ledger.rows.len(), 113);
     let mut main_line_row_count: usize = 0;

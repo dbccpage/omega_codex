@@ -1,35 +1,39 @@
 {
-  "schema": "omega_codex.gated_execution_receipt/1",
-  "check": "tests/test_observer_coverage_mutations.py",
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs",
   "nodes": [
     "DER-151"
   ],
   "command": [
-    "python3",
-    "-m",
-    "unittest",
-    "-v",
-    "tests.test_observer_coverage_mutations"
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_observer_coverage_mutations",
+    "--",
+    "--nocapture"
   ],
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "166b40152e01149635992ee984d7e87dbc7ded24",
   "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "python_version": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:55:25+00:00",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-18T04:50:57+00:00",
   "exit_code": 0,
-  "tests_run": 2,
+  "tests_run": 3,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_observer_coverage_verification.json": "aa712b754ed9c1421195358bff2edc8832a4e4773f1964204fcd70114152a266",
-    "lean4/WitnessedDifference/ObserverCoverage.lean": "4f15ad6f501b68b65cb850adbad58815d3e631a250979922715fdee684dc7685",
-    "tests/test_observer_coverage_mutations.py": "5592636fb6c183879c499a2095ce9924f3e967cdd2e3600d9483929462db6da9"
+    "code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs": "ce448204c9a0973ef78b3d85336ae9f9274721ab0c037eac9303007e31fdc32b",
+    "dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json": "f04dde029d1895eb67d961475963fd2e4a3c01c57a45a9b81e8f7cd9cf215fd6",
+    "lean4/WitnessedDifference/ObserverCoverage.lean": "4f15ad6f501b68b65cb850adbad58815d3e631a250979922715fdee684dc7685"
   },
-  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }
