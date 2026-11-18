@@ -2,6 +2,11 @@
 //!
 //! Rust form of `lean4/Reasoning/ReportDescent.lean` and
 //! `lean4/Reasoning/WalkHolonomy.lean`. Exact integers only; no floating point.
+//! Link tallies are `i64`; walk tallies and potentials are computed in `i128`
+//! with checked arithmetic, so no input can wrap into a false certificate: a
+//! sum of fewer than 2^64 tallies of size at most 2^63 always fits, and any
+//! arithmetic refusal is its own result, never read as exact or non-exact.
+//! Every table and graph is checked against its declared carrier first.
 //!
 //! [`descent_check`] is the gate an engine runs before an inference of the form
 //! "same report, so same readout" (for example "we are back where we were"):
@@ -20,16 +25,38 @@ pub struct DescentFailure {
     pub second: usize,
 }
 
-/// The readout as a function of the report, or the first failing pair.
+/// The report and readout tables do not share one record domain.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct LengthMismatch {
+    pub report: usize,
+    pub readout: usize,
+}
+
+/// Why a descent check gives no factor.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum DescentRefusal {
+    /// The tables break the common-record-domain term.
+    Shape(LengthMismatch),
+    /// Two records share a report and differ in the readout.
+    Differs(DescentFailure),
+}
+
+fn same_domain(report: usize, readout: usize) -> Result<(), LengthMismatch> {
+    if report == readout { Ok(()) } else { Err(LengthMismatch { report, readout }) }
+}
+
+/// The readout as a function of the report, or why not.
 pub fn descent_check<R: Ord + Clone>(
     report: &[R],
     readout: &[i64],
-) -> Result<BTreeMap<R, i64>, DescentFailure> {
-    assert_eq!(report.len(), readout.len(), "one report and one readout per record");
+) -> Result<BTreeMap<R, i64>, DescentRefusal> {
+    same_domain(report.len(), readout.len()).map_err(DescentRefusal::Shape)?;
     let mut seen: BTreeMap<R, (usize, i64)> = BTreeMap::new();
     for (x, (r, &a)) in report.iter().zip(readout).enumerate() {
         match seen.get(r) {
-            Some(&(first, v)) if v != a => return Err(DescentFailure { first, second: x }),
+            Some(&(first, v)) if v != a => {
+                return Err(DescentRefusal::Differs(DescentFailure { first, second: x }))
+            }
             Some(_) => {}
             None => {
                 seen.insert(r.clone(), (x, a));
@@ -40,18 +67,20 @@ pub fn descent_check<R: Ord + Clone>(
 }
 
 /// |image(report, readout)|: the joint states an actor must keep.
-pub fn joint_states_needed<R: Ord + Clone>(report: &[R], readout: &[i64]) -> usize {
-    report.iter().cloned().zip(readout.iter().copied()).collect::<BTreeSet<_>>().len()
+pub fn joint_states_needed<R: Ord + Clone>(report: &[R], readout: &[i64]) -> Result<usize, LengthMismatch> {
+    same_domain(report.len(), readout.len())?;
+    Ok(report.iter().cloned().zip(readout.iter().copied()).collect::<BTreeSet<_>>().len())
 }
 
 /// The largest number of distinct readouts in one report fibre: the memory
 /// states needed beside the report.
-pub fn memory_states_needed<R: Ord + Clone>(report: &[R], readout: &[i64]) -> usize {
+pub fn memory_states_needed<R: Ord + Clone>(report: &[R], readout: &[i64]) -> Result<usize, LengthMismatch> {
+    same_domain(report.len(), readout.len())?;
     let mut fibres: BTreeMap<R, BTreeSet<i64>> = BTreeMap::new();
     for (r, &a) in report.iter().zip(readout) {
         fibres.entry(r.clone()).or_default().insert(a);
     }
-    fibres.values().map(BTreeSet::len).max().unwrap_or(0)
+    Ok(fibres.values().map(BTreeSet::len).max().unwrap_or(0))
 }
 
 /// A link of a finite graph: from, to, integer tally.
@@ -65,33 +94,72 @@ pub struct Link {
 /// A walk step: link index and direction (`true` forward).
 pub type Step = (usize, bool);
 
-/// The signed tally of a formal walk, or `None` if the steps do not chain from
-/// `start`. Returns the end place with the tally.
-pub fn walk_tally(links: &[Link], start: usize, walk: &[Step]) -> Option<(usize, i64)> {
+/// Why a graph or walk gives no answer. None of these reads as exact or as a
+/// nonzero closed tally.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum GraphRefusal {
+    /// A link names a place outside `0..places` (Lean `Fin n`).
+    EndpointOutOfRange { link: usize },
+    /// A step names no link.
+    UnknownLink { step: usize },
+    /// A step does not start where the walk stands.
+    NotChained { step: usize },
+    /// Checked `i128` arithmetic refused (unreachable for fewer than 2^64 steps).
+    Arithmetic,
+}
+
+/// The answer of [`exactness`].
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Exactness {
+    /// A potential with `tally = phi(to) - phi(from)` on every link.
+    Exact(Vec<i128>),
+    /// A closed walk from `root` with nonzero tally `gap`.
+    Scream { root: usize, walk: Vec<Step>, gap: i128 },
+}
+
+fn validate(places: usize, links: &[Link]) -> Result<(), GraphRefusal> {
+    match links.iter().position(|l| l.from >= places || l.to >= places) {
+        Some(link) => Err(GraphRefusal::EndpointOutOfRange { link }),
+        None => Ok(()),
+    }
+}
+
+fn signed(l: &Link, fwd: bool) -> (usize, usize, i128) {
+    let w = l.tally as i128; // every i64, including i64::MIN, negates in i128
+    if fwd { (l.from, l.to, w) } else { (l.to, l.from, -w) }
+}
+
+/// The signed tally of a formal walk from `start`, with its end place.
+pub fn walk_tally(places: usize, links: &[Link], start: usize, walk: &[Step]) -> Result<(usize, i128), GraphRefusal> {
+    validate(places, links)?;
+    if start >= places {
+        return Err(GraphRefusal::NotChained { step: 0 });
+    }
     let mut at = start;
-    let mut total: i64 = 0;
-    for &(e, fwd) in walk {
-        let l = links.get(e)?;
-        let (s, t, w) = if fwd { (l.from, l.to, l.tally) } else { (l.to, l.from, -l.tally) };
+    let mut total: i128 = 0;
+    for (k, &(e, fwd)) in walk.iter().enumerate() {
+        let l = links.get(e).ok_or(GraphRefusal::UnknownLink { step: k })?;
+        let (s, t, w) = signed(l, fwd);
         if s != at {
-            return None;
+            return Err(GraphRefusal::NotChained { step: k });
         }
-        total = total.checked_add(w)?;
+        total = total.checked_add(w).ok_or(GraphRefusal::Arithmetic)?;
         at = t;
     }
-    Some((at, total))
+    Ok((at, total))
 }
 
 /// Additive transport `T_walk(z) = z + W(walk)`.
-pub fn transport(links: &[Link], start: usize, walk: &[Step], z: i64) -> Option<i64> {
-    walk_tally(links, start, walk).and_then(|(_, w)| z.checked_add(w))
+pub fn transport(places: usize, links: &[Link], start: usize, walk: &[Step], z: i128) -> Result<i128, GraphRefusal> {
+    let (_, w) = walk_tally(places, links, start, walk)?;
+    z.checked_add(w).ok_or(GraphRefusal::Arithmetic)
 }
 
-/// Exactness of a common tally: a potential with `tally = φ(to) - φ(from)` on
-/// every link (zero at the first place reached in each component), or a closed
-/// walk with nonzero tally.
-pub fn exactness(places: usize, links: &[Link]) -> Result<Vec<i64>, (usize, Vec<Step>, i64)> {
-    let mut phi: Vec<Option<i64>> = vec![None; places];
+/// Exactness of a common tally: a potential (zero at the first place reached
+/// in each component), or a closed walk with nonzero tally.
+pub fn exactness(places: usize, links: &[Link]) -> Result<Exactness, GraphRefusal> {
+    validate(places, links)?;
+    let mut phi: Vec<Option<i128>> = vec![None; places];
     // Walk from the root of the component to each place, for witnesses.
     let mut route: Vec<Vec<Step>> = vec![Vec::new(); places];
     for root in 0..places {
@@ -101,12 +169,14 @@ pub fn exactness(places: usize, links: &[Link]) -> Result<Vec<i64>, (usize, Vec<
         phi[root] = Some(0);
         let mut stack = vec![root];
         while let Some(v) = stack.pop() {
+            let pv = phi[v].ok_or(GraphRefusal::Arithmetic)?;
             for (e, l) in links.iter().enumerate() {
-                for (s, t, w, fwd) in [(l.from, l.to, l.tally, true), (l.to, l.from, -l.tally, false)] {
+                for fwd in [true, false] {
+                    let (s, t, w) = signed(l, fwd);
                     if s != v {
                         continue;
                     }
-                    let want = phi[v].unwrap() + w;
+                    let want = pv.checked_add(w).ok_or(GraphRefusal::Arithmetic)?;
                     match phi[t] {
                         None => {
                             phi[t] = Some(want);
@@ -120,7 +190,8 @@ pub fn exactness(places: usize, links: &[Link]) -> Result<Vec<i64>, (usize, Vec<
                             let mut closed = route[v].clone();
                             closed.push((e, fwd));
                             closed.extend(route[t].iter().rev().map(|&(e2, f2)| (e2, !f2)));
-                            return Err((root, closed, want - have));
+                            let gap = want.checked_sub(have).ok_or(GraphRefusal::Arithmetic)?;
+                            return Ok(Exactness::Scream { root, walk: closed, gap });
                         }
                         Some(_) => {}
                     }
@@ -128,7 +199,7 @@ pub fn exactness(places: usize, links: &[Link]) -> Result<Vec<i64>, (usize, Vec<
             }
         }
     }
-    Ok(phi.into_iter().map(|p| p.unwrap_or(0)).collect())
+    Ok(Exactness::Exact(phi.into_iter().map(|p| p.unwrap_or(0)).collect()))
 }
 
 /// The reunion graph of the Lean fixture: P1 → P2 (1), P2 → P3 (1), P1 → P3 (40).

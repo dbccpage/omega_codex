@@ -6,10 +6,19 @@
 //! returns the first listed term it breaks: partial injection, invariant key,
 //! preserved relation, or the stated update of a changing feature. Exact
 //! integers only.
+//!
+//! Shape terms (Lean: the fields share the carriers `Fin a` and `Fin b`): the
+//! mapping has exactly one entry per earlier participant, `None` for one left
+//! unmapped (omitting the index is not the same thing); `key_before` and
+//! `feature_before` have that length; `key_after` and `feature_after` share the
+//! later length. A table that breaks these is refused as `ShapeMismatch` before
+//! anything is indexed.
 
 /// Why an identification is refused.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Refusal {
+    /// The tables do not share the declared carriers.
+    ShapeMismatch { what: &'static str, expected: usize, found: usize },
     /// A target outside the later carrier.
     Dangling { from: usize },
     /// Two participants identified with one.
@@ -35,7 +44,17 @@ pub struct Terms<'t> {
 }
 
 pub fn check(f: &[Option<usize>], t: &Terms) -> Result<(), Refusal> {
+    let a = f.len();
     let b = t.key_after.len();
+    for (what, found, expected) in [
+        ("key_before", t.key_before.len(), a),
+        ("feature_before", t.feature_before.len(), a),
+        ("feature_after", t.feature_after.len(), b),
+    ] {
+        if found != expected {
+            return Err(Refusal::ShapeMismatch { what, expected, found });
+        }
+    }
     for (x, y) in f.iter().enumerate() {
         if let Some(y) = *y {
             if y >= b {

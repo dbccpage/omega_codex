@@ -86,3 +86,42 @@ fn exhaustive_key_uniqueness() {
     }
     assert_eq!(cases, 243);
 }
+
+/// Review regression: tables that do not share the carriers are refused with a
+/// typed reason, never a panic.
+#[test]
+fn shape_mismatch_refused() {
+    let any = |_: i64, _: i64, _: usize| true;
+    let none = |_: usize, _: usize| false;
+    let base = |kb: &'static [u64], ka: &'static [u64], fb: &'static [i64], fa: &'static [i64]| Terms {
+        key_before: kb,
+        key_after: ka,
+        rel_before: &none,
+        rel_after: &none,
+        feature_before: fb,
+        feature_after: fa,
+        update: &any,
+    };
+    // the reviewer's case: target features missing.
+    assert_eq!(
+        check(&[Some(0)], &base(&[7], &[7], &[30], &[])),
+        Err(Refusal::ShapeMismatch { what: "feature_after", expected: 1, found: 0 })
+    );
+    // mapping shorter than the earlier carrier.
+    assert_eq!(
+        check(&[], &base(&[7], &[7], &[30], &[30])),
+        Err(Refusal::ShapeMismatch { what: "key_before", expected: 0, found: 1 })
+    );
+    // source keys and source features out of step.
+    assert_eq!(
+        check(&[Some(0)], &base(&[7, 3], &[7], &[30], &[30])),
+        Err(Refusal::ShapeMismatch { what: "key_before", expected: 1, found: 2 })
+    );
+    assert_eq!(
+        check(&[Some(0)], &base(&[7], &[7], &[30, 31], &[30])),
+        Err(Refusal::ShapeMismatch { what: "feature_before", expected: 1, found: 2 })
+    );
+    // the same-domain term matters: None and Some(0) both keep the key.
+    assert_eq!(check(&[None], &base(&[7], &[7], &[30], &[30])), Ok(()));
+    assert_eq!(check(&[Some(0)], &base(&[7], &[7], &[30], &[30])), Ok(()));
+}
