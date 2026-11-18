@@ -56,7 +56,9 @@ defaultTargets = [
   "BookedPhase",
   "CheapPhases",
   "UnnamedStructureC2",
-  "Reasoning"
+  "Reasoning",
+  # Milestone 8 (finite black holes); core only, no Mathlib.
+  "BlackHoles"
 ]
 
 [[lean_lib]]
@@ -174,6 +176,8 @@ roots = [
   "WitnessedDifference.TallyLadder",
   "WitnessedDifference.ShiftSumPhiOne",
   "WitnessedDifference.CornerHolonomy",
+  "WitnessedDifference.BoxReggeAction",
+  "WitnessedDifference.AreaSpectrumLadder",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
   "WitnessedDifference.ReconstructionCertificate",
@@ -785,7 +789,9 @@ name = "OmegaCodexPresentation"
 srcDir = "lean4"
 roots = [
   "OmegaCodex.Presentation",
-  "OmegaCodex.WitnessedPackageComposition"
+  "OmegaCodex.WitnessedPackageComposition",
+  "OmegaCodex.ReadoutDescent",
+  "OmegaCodex.HistogramDescent"
 ]
 
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
@@ -892,3 +898,8 @@ roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]
 name = "Reasoning"
 srcDir = "lean4"
 roots = ["Reasoning.ClaimTerms", "Reasoning.ObservationIdentity"]
+
+[[lean_lib]]
+name = "BlackHoles"
+srcDir = "lean4"
+roots = ["BlackHoles.ReportFibre", "BlackHoles.HappyMincut"]

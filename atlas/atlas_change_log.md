@@ -12,6 +12,26 @@ Registered `lean4/Reasoning/ObservationIdentity.lean` (18 theorems, core only, a
 
 Registered `lean4/Reasoning/ClaimTerms.lean` (19 theorems, core only, axioms within propext and Quot.sound) and the Rust module `code/rust/checks/checks_g03/src/claim_terms.rs`. An engine claim carries its bucket, the terms it holds on and a receipt (check path and SHA-256 of the check's bytes); it is spliced into the DAG with its required `supplies_terms` links and checked by the DAG validator itself. Lean states the terms rules for one node and shows that, when no new link ends at a base node, the spliced DAG passes exactly when the new claims pass; a decided counterexample shows the side condition is needed. The Rust tests refuse unknown terms, missing or extra links, missing, changed or transplanted receipts, hygiene words, dangling ids and a claim counted twice. Their differential test found that the first Lean model asked links from imagined providers, which the validator does not; both rules were corrected. The engine port stays owed as OWE-11000.
 
+## Entropy versus min cut on one HaPPY patch (Milestone 8)
+
+[DER-12801](atlas_claim_ledger.md#der-12801). [Derivation](../dag/derivations/12_black_holes/der_12801_happy_mincut.md).
+
+Moved TFQM's `FrontierHappyMincut.lean` unchanged to `lean4/BlackHoles/HappyMincut.lean` (2 theorems by `decide`, propext only). On one 20-qubit patch, 340 of 380 boundary intervals have entropy equal to min cut and 40 have entropy one below; none is above. The Rust check rebuilds the patch from Pauli words and finds each min cut by search, reproducing both counts. The entropy formula for stabilizer states is a term taken from the literature; the RT formula stays imported.
+
+## Finite horizon: report loss under a reversible step (Milestone 8)
+
+[DER-12800](atlas_claim_ledger.md#der-12800), with [OWE-10800](atlas_claim_ledger.md#owe-10800). [Derivation](../dag/derivations/12_black_holes/der_12800_report_fibre.md).
+
+Registered `lean4/BlackHoles/ReportFibre.lean` (18 theorems, core only, axioms within propext and Quot.sound) and `code/rust/src/spine/information/report_fibre.rs`. A horizon here is only a report with no read-back. Lean checks that a reversible step neither creates nor removes report loss, that keeping total mass does not give injectivity (`[[1,1],[0,0]]`), and that an injective integer map with `K K = 2 I` has no integer inverse. Rust checks every bijection of up to 5 states against every report into up to 3 values, and every small count matrix. Fibre sizes for every finite carrier stay owed. Finite only; nothing is claimed about astrophysical black holes.
+
+## Maps test, first run (Milestone 2)
+
+[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+
+Added the Lean module OmegaCodex.ReadoutDescent (16 theorems, propext only), the Rust checker code/rust/src/presentation/maps_test.rs and its runner, and two run receipts. Run 001 checked 5,146 claims on Z/n, n <= 24, with no disagreement; off the terms all 216 descents with d not dividing m had m = n, which led to the general theorem mod_descends_iff_general, checked in run 002 (5,673 claims, no disagreement). Nothing was deleted.
+
+[DER-12201](atlas_claim_ledger.md#der-12201) adds run 003 on phase histograms (Lean module OmegaCodex.HistogramDescent, 10 theorems): Flat descends to Z[x]/(Phi_p) and not to F_11, and the F_l report factors through the characteristic-zero one iff Phi_p(z) = 0 mod l, the converse found by the run. [OWE-10200](atlas_claim_ledger.md#owe-10200) is narrowed to the families still owed.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

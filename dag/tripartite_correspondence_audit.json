@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3417 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 691 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2717 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3430 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 693 nodes as unconditionally perfected, 11 nodes as conditionally perfected, and 2726 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 691 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 311 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2584 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 693 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 314 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2592 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3417,
-    "perfected_count": 691,
-    "conditionally_perfected_count": 9,
-    "non_perfected_count": 2717,
+    "total_nodes": 3430,
+    "perfected_count": 693,
+    "conditionally_perfected_count": 11,
+    "non_perfected_count": 2726,
     "bucket_counts": {
-      "DERIVED": 773,
-      "OWED": 2634,
+      "DERIVED": 778,
+      "OWED": 2642,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 763,
+      "lean_verified": 767,
       "lean_partial": 3,
-      "lean_missing": 2651,
-      "checks_present": 801,
-      "checks_missing": 2616,
-      "gated_nodes": 246,
-      "gated_execution_verified": 98,
+      "lean_missing": 2660,
+      "checks_present": 806,
+      "checks_missing": 2624,
+      "gated_nodes": 250,
+      "gated_execution_verified": 102,
       "gated_recorded_under_python": 139,
-      "rust_mechanized": 311,
-      "prose_documented": 3417,
+      "rust_mechanized": 314,
+      "prose_documented": 3430,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 786
+      "nodes_with_ungated_checks": 791
     },
-    "lean_formalized_total_theorems": 14474,
-    "lean_formalized_total_modules": 576,
-    "unique_rust_checks": 529,
-    "nodes_with_rust_checks_count": 801,
+    "lean_formalized_total_theorems": 14515,
+    "lean_formalized_total_modules": 580,
+    "unique_rust_checks": 538,
+    "nodes_with_rust_checks_count": 806,
     "rust_verified": true,
-    "rust_files_present": 1178,
-    "rust_mechanized_nodes_count": 311
+    "rust_files_present": 1190,
+    "rust_mechanized_nodes_count": 314
   },
   "perfected_nodes": [
     "DER-52",
@@ -742,8 +742,10 @@
     "DER-707",
     "DER-708",
     "DER-709",
-    "DER-13000",
-    "DER-13001"
+    "DER-12200",
+    "DER-12201",
+    "DER-12800",
+    "DER-12801"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -754,7 +756,9 @@
     "DER-191",
     "DER-9132",
     "DER-9128",
-    "DER-11301"
+    "DER-11301",
+    "DER-12700",
+    "DER-12701"
   ],
   "non_perfected_nodes": [
     "OWE-01",
@@ -3472,8 +3476,17 @@
     "OWE-9300",
     "OWE-9301",
     "OWE-9030",
-    "OWE-11000",
-    "OWE-11001"
+    "OWE-10200",
+    "OWE-10201",
+    "OWE-10700",
+    "OWE-10701",
+    "DER-12702",
+    "OWE-10702",
+    "OWE-10703",
+    "OWE-10704",
+    "OWE-10705",
+    "OWE-10706",
+    "OWE-10800"
   ],
   "nodes": [
     {
@@ -44183,10 +44196,9 @@
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
             "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
-            "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "6b36d99c8b5350ccce1da55ffb37ae5f7834f2149add79b1cdb763dbed86cc26",
+            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44316,10 +44328,9 @@
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
             "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
-            "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "6b36d99c8b5350ccce1da55ffb37ae5f7834f2149add79b1cdb763dbed86cc26",
+            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44345,10 +44356,9 @@
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
             "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
-            "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "6b36d99c8b5350ccce1da55ffb37ae5f7834f2149add79b1cdb763dbed86cc26",
+            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -44510,10 +44520,9 @@
             "code/rust/checks/checks_g03/src/bqnf_slice.rs": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
             "code/rust/checks/checks_g03/src/build_dag.rs": "e3818b5d8b7d48b2e3033a0b8c7e8a502b4c05407ddf56e859b49cd1d11261ca",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
-            "code/rust/checks/checks_g03/src/claim_terms.rs": "75c11d737c86785946640ac596b9ce1637f0dc71202c8c1282318265bdf8df48",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
             "code/rust/checks/checks_g03/src/ftc_defect.rs": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51",
-            "code/rust/checks/checks_g03/src/lib.rs": "6b36d99c8b5350ccce1da55ffb37ae5f7834f2149add79b1cdb763dbed86cc26",
+            "code/rust/checks/checks_g03/src/lib.rs": "942705c4d65782a1b0c91efee950ed950de86f51ec8f34391d62f0b996cb5b8b",
             "code/rust/checks/checks_g03/src/migrate_rust_checks.rs": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc",
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
@@ -259835,11 +259844,11 @@
       }
     },
     {
-      "id": "DER-13000",
-      "code": "ENGINE-CLAIM-TERMS",
+      "id": "DER-12200",
+      "code": "MAPS-TEST-ZMOD-READOUT-DESCENT",
       "bucket": "DERIVED",
-      "layer": "5_INTERNAL_METATHEORY",
-      "title": "A claim is a node with terms and a receipt: engine claims are checked by the DAG validator, and the terms check is local",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Maps test, first run: which readouts descend along which reductions in the Z/n family",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -259848,31 +259857,28 @@
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
-          "module": "Reasoning.ClaimTerms",
-          "source_file": "lean4/Reasoning/ClaimTerms.lean",
-          "receipt_file": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json",
+          "module": "OmegaCodex.ReadoutDescent",
+          "source_file": "lean4/OmegaCodex/ReadoutDescent.lean",
+          "receipt_file": "dag/derivations/06_wdp_presentation/maps_test/lean.json",
           "receipt_verified": true,
-          "theorems_count": 19,
+          "theorems_count": 16,
           "theorems": [
-            "bucketOf_splice",
-            "bucketOk_splice",
-            "filter_dst_nil",
-            "incoming_splice",
-            "nodeOk_splice",
-            "splice_base_preserved",
-            "splice_ok_iff",
-            "base_ok",
-            "claim_accepted",
-            "unknown_term_refused",
-            "missing_link_refused",
-            "extra_link_refused",
-            "derived_without_receipt_refused",
-            "no_terms_refused",
-            "withImagined_ok",
-            "owed_on_imagined_refused",
-            "imagined_on_imagined_accepted",
-            "absent_provider_refused",
-            "edge_into_base_breaks"
+            "descends_of_factor",
+            "not_descends_of_pair",
+            "factor_of_descends",
+            "descends_iff_factor",
+            "Compression.observe_descends",
+            "mod_descends_of_dvd",
+            "lt_of_dvd_of_not_dvd",
+            "mod_not_descends",
+            "mod_descends_iff",
+            "mod_descends_iff_general",
+            "mod_descends_without_dvd_N",
+            "run_replicate",
+            "no_compression",
+            "compression_exists_iff",
+            "fixture_twelve_four_two",
+            "fixture_twelve_four_three"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -259888,8 +259894,8 @@
           "language": "rust",
           "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g03/tests/test_claim_terms.rs",
-            "code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs"
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+            "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -259899,38 +259905,43 @@
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
-              "check": "code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs",
-              "commit": "cee04ada6cfd81a7f9bace528cc0f6e8c084eb1a",
+              "check": "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs",
+              "commit": "3f660c501a966cae4882918d1ed1fa9c964d663f",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_claim_terms_mutations.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_readout_descent_mutations.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 3
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g03/tests/test_claim_terms.rs"
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/checks/checks_g03/src/claim_terms.rs"
+              "code/rust/src/presentation/maps_test.rs",
+              "code/rust/checks/checks_g07/src/run_maps_test.rs"
             ]
           }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 3,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13000_claim_terms.md"
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/06_wdp_presentation/maps_test/zmod_run_001.json",
+            "dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json"
           ],
           "research_map_refs": [
-            "N28"
+            "N14",
+            "N15",
+            "N16"
           ],
           "all_docs_exist": true
         }
@@ -259944,17 +259955,374 @@
       }
     },
     {
-      "id": "OWE-11000",
-      "code": "ENGINE-CLAIM-TERMS-PORT",
+      "id": "OWE-10200",
+      "code": "MAPS-TEST-OTHER-NUMBER-FAMILIES",
       "bucket": "OWED",
-      "layer": "6_OWED_BRIDGES",
-      "title": "The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it reports",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-11000). Awaiting constructive discharge or minimal-premise reduction.",
+        "Open bridge proof obligation (OWE-10200). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/08_spine/milestones/top_ten_milestones.md"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10201",
+      "code": "MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS",
+      "bucket": "OWED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Existence of a compression of the cyclic presentation without the divisibility terms",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10201). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json"
+          ],
+          "research_map_refs": [
+            "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12201",
+      "code": "MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "OmegaCodex.HistogramDescent",
+          "source_file": "lean4/OmegaCodex/HistogramDescent.lean",
+          "receipt_file": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "flat_descends_nf",
+            "ev_sub_const",
+            "ev_factors_through_nf",
+            "sumTo_zero",
+            "ev_zero",
+            "root_of_factors",
+            "ev_factors_iff_root",
+            "phi_five_at_three",
+            "flat_not_descends_f11",
+            "reduction_loses_the_fibre"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+            "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs",
+              "commit": "77b34dd1be1dd60fe9111b9767bfe62d049f778c",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_histogram_descent_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_maps_test.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/presentation/maps_test.rs",
+              "code/rust/checks/checks_g07/src/run_maps_test.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/06_wdp_presentation/maps_test/README.md",
+            "dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json",
+            "dag/derivations/10_quantum_intake/phase_kernels_swarm/place_cost_p5.rs"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12700",
+      "code": "BOX-REGGE-EXACT-STEP",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "A Regge action on box cells and its exact finite Euler-Lagrange step: one equation per zone, flat complexes fix no length, the four-cube boundary has no stationary geometry",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-10700. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming supplies_terms edge(s) from OWED provider(s): OWE-10700."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.BoxReggeAction",
+          "source_file": "lean4/WitnessedDifference/BoxReggeAction.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/gravity/box_regge_action_lean.json",
+          "receipt_verified": true,
+          "theorems_count": 23,
+          "theorems": [
+            "box_normals_orthogonal",
+            "action_add",
+            "action_smul",
+            "action_unit",
+            "first_variation",
+            "sumBelow_add",
+            "sumBelow_single",
+            "sumBelow_zero",
+            "action_regroup",
+            "stationary_iff",
+            "flat_action_zero",
+            "flat_stationary",
+            "per_zone_weaker",
+            "tess_edges_and_facets",
+            "tess_zones_respect_boxes",
+            "tess_cells",
+            "tess_zones",
+            "tess_zone_totals",
+            "tess_action",
+            "tess_not_stationary",
+            "tess_shrinks",
+            "tess_no_stationary_geometry",
+            "tess_action_positive"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 4,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/box_regge_action.rs",
+            "code/rust/checks/checks_g02/tests/test_box_regge_action.rs",
+            "code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs",
+              "commit": "3d040f35ac3770f3c4a8ac12465857b3834ce61a",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_box_regge_action_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/box_regge_action.rs",
+            "code/rust/checks/checks_g02/tests/test_box_regge_action.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md",
+            "dag/derivations/08_spine/milestones/top_ten_milestones.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "box_angle_terms"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": [
+          "OWE-10700"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10700",
+      "code": "BOX-ANGLE-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Box-angle term: each box cell contributes one quarter turn at each of its edges, whatever its side lengths",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10700). Awaiting constructive discharge or minimal-premise reduction.",
         "Lacks Lean 4 formalization.",
         "Lacks Rust mechanization."
       ],
@@ -259992,10 +260360,78 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13000_claim_terms.md"
+            "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md"
           ],
           "research_map_refs": [
             "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [
+          "box_angle_terms"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10701",
+      "code": "SIMPLICIAL-REGGE-STEP-AND-BOUNDARY-TERM",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Simplicial Regge step with length-dependent angles, and a boundary term",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10701). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
           ],
           "all_docs_exist": true
         }
@@ -260009,11 +260445,531 @@
       }
     },
     {
-      "id": "DER-13001",
-      "code": "OBSERVATION-IDENTITY",
+      "id": "DER-12701",
+      "code": "AREA-SPECTRUM-LADDER",
       "bucket": "DERIVED",
-      "layer": "5_INTERNAL_METATHEORY",
-      "title": "Count the same observation once: reports bound to subject, predicate, evidence span and lineage, counted by distinct origin",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Area spectrum as a finite fixture: one Casimir n(n+2) on every weight of a spin ladder, smallest nonzero level 3 at spin one half, never a perfect square",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-10702. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming supplies_terms edge(s) from OWED provider(s): OWE-10702."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.AreaSpectrumLadder",
+          "source_file": "lean4/WitnessedDifference/AreaSpectrumLadder.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "casimir_on_ladder",
+            "ladder_commutator",
+            "ladder_ends",
+            "ladder_positive_inside",
+            "area2_values",
+            "area2_smallest",
+            "area2_gap",
+            "area2_strict_mono",
+            "area2_not_square"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 4,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/six_j.rs",
+            "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
+            "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
+              "commit": "910e2b10445fcf19b239fdf8905a76198dd03856",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_area_spectrum_ladder_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/six_j.rs",
+            "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md",
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "su2_ladder_terms"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": [
+          "OWE-10702"
+        ]
+      }
+    },
+    {
+      "id": "DER-12702",
+      "code": "SIX-J-EXACT-FIXTURES",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Exact SU(2) 6j symbols as finite fixtures: closed form at a zero entry, all 24 tetrahedral symmetries and orthogonality, checked exactly as a rational times a square root",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-12702); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g02/src/six_j.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "su2_racah_terms"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": [
+          "OWE-10703"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10702",
+      "code": "SU2-LADDER-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Spin ladder terms: weights -j..j with squared raising coefficient (j - m)(j + m + 1), and the area reading of the Casimir",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10702). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md",
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [
+          "su2_ladder_terms"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10703",
+      "code": "SU2-RACAH-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Racah formula for 6j symbols: supplied, not derived from recoupling",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10703). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [
+          "su2_racah_terms"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10704",
+      "code": "GRAVITY-UNITS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10704). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10705",
+      "code": "GRAVITY-MATTER-COUPLING",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Coupling to matter: no stress-energy source enters any finite gravity node",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10705). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10706",
+      "code": "GRAVITY-CONTINUUM-LIMIT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Any limit: refinement of box or simplicial complexes toward a smooth geometry",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10706). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12800",
+      "code": "FINITE-HORIZON-REPORT-FIBRE",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Finite horizon: a reversible step moves report loss along unchanged, and mass keeping does not give injectivity",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -260022,30 +260978,30 @@
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
-          "module": "Reasoning.ObservationIdentity",
-          "source_file": "lean4/Reasoning/ObservationIdentity.lean",
-          "receipt_file": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json",
+          "module": "BlackHoles.ReportFibre",
+          "source_file": "lean4/BlackHoles/ReportFibre.lean",
+          "receipt_file": "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json",
           "receipt_verified": true,
           "theorems_count": 18,
           "theorems": [
-            "mem_dd",
-            "dd_length_le",
-            "contributes_retag",
-            "tag_invariant",
-            "dd_cons_mem",
-            "duplicate_invariant",
-            "origin_relay",
-            "contributes_relay",
-            "relay_invariant",
-            "count_le_bound",
-            "six_names_one_witness",
-            "six_names_six_bound",
-            "two_origins_two_witnesses",
-            "other_predicate_not_counted",
-            "unbound_not_counted",
-            "distinct_spans_one_origin",
-            "relayed_report_same_count",
-            "relay_unbound_counterexample"
+            "readsBack_injective",
+            "no_readBack_of_merge",
+            "reversible_injective",
+            "readBack_after_step_iff",
+            "merge_keeps_mass",
+            "merge_merges",
+            "merge_not_injective",
+            "mass_keeping_not_injective",
+            "hadamard_twice",
+            "hadamard_injective",
+            "hadamard_no_integer_inverse",
+            "tangle_tangle",
+            "outside_after_tangle_merges",
+            "outside_after_tangle_no_readBack",
+            "outside_no_readBack",
+            "allStates_complete",
+            "fibres_after_tangle",
+            "full_report_readBack"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -260061,8 +261017,8 @@
           "language": "rust",
           "scripts_count": 2,
           "scripts": [
-            "code/rust/checks/checks_g03/tests/test_observation_identity.rs",
-            "code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs"
+            "code/rust/checks/checks_g07/tests/test_report_fibre.rs",
+            "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -260072,27 +261028,27 @@
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
-              "check": "code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs",
-              "commit": "0ad3b21d1ca093c670dc9862fd075632723775e7",
+              "check": "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs",
+              "commit": "cc193e458f478630ffb8c6207f95c219a4bd9023",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_observation_identity_mutations.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_report_fibre_mutations.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 3
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g03/tests/test_observation_identity.rs"
+            "code/rust/checks/checks_g07/tests/test_report_fibre.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/spine/information/observation_identity.rs"
+              "code/rust/src/spine/information/report_fibre.rs"
             ]
           }
         },
@@ -260100,10 +261056,11 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13001_observation_identity.md"
+            "dag/derivations/12_black_holes/der_12800_report_fibre.md"
           ],
           "research_map_refs": [
-            "N28"
+            "N11",
+            "N31"
           ],
           "all_docs_exist": true
         }
@@ -260117,17 +261074,17 @@
       }
     },
     {
-      "id": "OWE-11001",
-      "code": "OBSERVATION-IDENTITY-STATISTICAL",
+      "id": "OWE-10800",
+      "code": "FINITE-HORIZON-FIBRE-SIZES",
       "bucket": "OWED",
-      "layer": "6_OWED_BRIDGES",
-      "title": "When distinct origins are statistically independent: a declared joint error model and its test",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Fibre sizes of a report are kept by a reversible step on every finite carrier",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-11001). Awaiting constructive discharge or minimal-premise reduction.",
+        "Open bridge proof obligation (OWE-10800). Awaiting constructive discharge or minimal-premise reduction.",
         "Lacks Lean 4 formalization.",
         "Lacks Rust mechanization."
       ],
@@ -260163,12 +261120,105 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13001_observation_identity.md"
+            "dag/derivations/12_black_holes/der_12800_report_fibre.md",
+            "atlas/atlas_claim_ledger.md"
           ],
           "research_map_refs": [
-            "N28"
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12801",
+      "code": "HAPPY-PATCH-ENTROPY-VS-MINCUT",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Entropy versus minimal cut on one 20-qubit HaPPY patch: 340 equalities, 40 deficits of one, never above",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "BlackHoles.HappyMincut",
+          "source_file": "lean4/BlackHoles/HappyMincut.lean",
+          "receipt_file": "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "boundary_stabilizer_commutes_and_full_rank_20",
+            "happy_patch_380_intervals_entropy_vs_mincut"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_happy_mincut.rs",
+            "code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs",
+              "commit": "19ec2125b9bde1d1872130cbf320888b8f09c8d4",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_happy_mincut_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_happy_mincut.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/happy_mincut.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_black_holes/der_12801_happy_mincut.md"
+          ],
+          "research_map_refs": [
+            "N31"
           ],
           "all_docs_exist": true
         }
