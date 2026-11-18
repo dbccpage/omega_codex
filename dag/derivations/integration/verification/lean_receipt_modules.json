@@ -6339,6 +6339,20 @@
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json"
     },
     {
+      "module": "Reasoning.ClaimTerms",
+      "namespace": "OmegaCodex.Reasoning.ClaimTerms.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json"
+    },
+    {
+      "module": "Reasoning.ObservationIdentity",
+      "namespace": "OmegaCodex.Reasoning.ObservationIdentity.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json"
+    },
+    {
       "module": "OmegaCodex.ReadoutDescent",
       "namespace": "OmegaCodex.ReadoutDescent.",
       "allowed_axioms": ["propext", "Quot.sound"],

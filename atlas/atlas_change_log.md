@@ -7,6 +7,18 @@
 First slice toward a test civilization built from the cognitive warfare actors and institutions. It counts the distinct declared observers upstream of a belief along who-heard-from-whom; repeaters, outlets in uniform and circular citation add none. Lean `CognitiveWarfare.TestCiv.WitnessIndependence` (36 theorems, actors as `Fin size`) and the Rust twin in code/cognitive_warfare (checked constructor, 9 crate tests, local gate `cw_witness_independence`). The count is provenance deduplication; a union of origin sets is not a two-signal criterion. The note keeps PCIV's identity model and proposes kingdom-to-species labels only as a browsing vocabulary.
 
 
+## Count the same observation once (Milestone 10.2)
+
+[DER-13001](atlas_claim_ledger.md#der-13001), with [OWE-11001](atlas_claim_ledger.md#owe-11001). [Derivation](../dag/derivations/12_reasoning/der_13001_observation_identity.md).
+
+Registered `lean4/Reasoning/ObservationIdentity.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/information/observation_identity.rs`. A report is bound to a subject, a predicate, an evidence span and a lineage; the witness count is the number of distinct origins. Names, digests and sessions do not count, a duplicate adds nothing, and relaying a bound report keeps the count. A decided counterexample shows a report without lineage, once relayed, would make the relay its origin. The Rust test checks 112,945 report lists against an independent oracle. The independence counted is evidential; statistical independence stays owed as OWE-11001.
+
+## A claim is a node with terms and a receipt (Milestone 10.1)
+
+[DER-13000](atlas_claim_ledger.md#der-13000), with [OWE-11000](atlas_claim_ledger.md#owe-11000). [Derivation](../dag/derivations/12_reasoning/der_13000_claim_terms.md).
+
+Registered `lean4/Reasoning/ClaimTerms.lean` (19 theorems, core only, axioms within propext and Quot.sound) and the Rust module `code/rust/checks/checks_g03/src/claim_terms.rs`. An engine claim carries its bucket, the terms it holds on and a receipt (check path and SHA-256 of the check's bytes); it is spliced into the DAG with its required `supplies_terms` links and checked by the DAG validator itself. Lean states the terms rules for one node and shows that, when no new link ends at a base node, the spliced DAG passes exactly when the new claims pass; a decided counterexample shows the side condition is needed. The Rust tests refuse unknown terms, missing or extra links, missing, changed or transplanted receipts, hygiene words, dangling ids and a claim counted twice. Their differential test found that the first Lean model asked links from imagined providers, which the validator does not; both rules were corrected. The engine port stays owed as OWE-11000.
+
 ## Milestone 5.6: Euler step against Cayley step
 
 [DER-11507](atlas_claim_ledger.md#der-11507) and [DER-11508](atlas_claim_ledger.md#der-11508), with [OWE-9504](atlas_claim_ledger.md#owe-9504); discharges [OWE-4699](atlas_claim_ledger.md#owe-4699), [OWE-4705](atlas_claim_ledger.md#owe-4705), [OWE-4809](atlas_claim_ledger.md#owe-4809) and [OWE-4944](atlas_claim_ledger.md#owe-4944). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
