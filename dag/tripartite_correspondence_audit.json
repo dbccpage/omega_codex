@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3462 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 634 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2815 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3468 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 637 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2818 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 634 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 333 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2599 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 637 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 336 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2602 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3462,
-    "perfected_count": 634,
+    "total_nodes": 3468,
+    "perfected_count": 637,
     "conditionally_perfected_count": 13,
-    "non_perfected_count": 2815,
+    "non_perfected_count": 2818,
     "bucket_counts": {
-      "DERIVED": 798,
-      "OWED": 2654,
+      "DERIVED": 801,
+      "OWED": 2657,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 787,
+      "lean_verified": 790,
       "lean_partial": 3,
-      "lean_missing": 2672,
-      "checks_present": 826,
-      "checks_missing": 2636,
+      "lean_missing": 2675,
+      "checks_present": 829,
+      "checks_missing": 2639,
       "gated_nodes": 269,
       "gated_execution_verified": 87,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 333,
-      "prose_documented": 3462,
+      "rust_mechanized": 336,
+      "prose_documented": 3468,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 811
+      "nodes_with_ungated_checks": 814
     },
-    "lean_formalized_total_theorems": 15627,
-    "lean_formalized_total_modules": 600,
-    "unique_rust_checks": 577,
-    "nodes_with_rust_checks_count": 826,
+    "lean_formalized_total_theorems": 15665,
+    "lean_formalized_total_modules": 603,
+    "unique_rust_checks": 579,
+    "nodes_with_rust_checks_count": 829,
     "rust_verified": true,
-    "rust_files_present": 1249,
-    "rust_mechanized_nodes_count": 333
+    "rust_files_present": 1251,
+    "rust_mechanized_nodes_count": 336
   },
   "perfected_nodes": [
     "DER-52",
@@ -686,7 +686,10 @@
     "DER-13001",
     "DER-12400",
     "DER-12900",
-    "DER-12901"
+    "DER-12901",
+    "DER-13002",
+    "DER-13003",
+    "DER-10604"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3518,7 +3521,10 @@
     "OWE-11000",
     "OWE-11001",
     "OWE-10707",
-    "OWE-10708"
+    "OWE-10708",
+    "OWE-11002",
+    "OWE-11003",
+    "OWE-8036"
   ],
   "nodes": [
     {
@@ -264565,6 +264571,458 @@
           ],
           "research_map_refs": [
             "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-13002",
+      "code": "REPORT-DESCENT",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Report descent: a readout follows from a report exactly when no two records with that report differ in it, and what memory that costs",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.ReportDescent",
+          "source_file": "lean4/Reasoning/ReportDescent.lean",
+          "receipt_file": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_descent_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 16,
+          "theorems": [
+            "pigeon",
+            "fin_injective_le",
+            "findVal_spec",
+            "descends_of_fibre_constant",
+            "fibre_constant_of_descends",
+            "descends_iff_fibre_constant",
+            "two_records_one_report",
+            "reunion_separation_descends",
+            "reunion_people_do_not_descend",
+            "answers_iff_joint_descent",
+            "memory_separates",
+            "fibre_memory_bound",
+            "reunion_needs_two_states",
+            "reunion_two_states_suffice",
+            "bounded_memory_suffices",
+            "unbounded_repeat"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g03/tests/test_report_descent.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g03/tests/test_report_descent.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/report_descent.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_reasoning/der_13002_report_descent.md"
+          ],
+          "research_map_refs": [
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-11002",
+      "code": "REPORT-DESCENT-ENGINE-GATE",
+      "bucket": "OWED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descends",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-11002). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_reasoning/der_13002_report_descent.md"
+          ],
+          "research_map_refs": [
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-13003",
+      "code": "WALK-HOLONOMY",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Additive transport on a finite graph: a common tally is exact exactly when every closed walk tallies zero; the reunion scream witness 38",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.WalkHolonomy",
+          "source_file": "lean4/Reasoning/WalkHolonomy.lean",
+          "receipt_file": "dag/derivations/12_reasoning/lean_receipts/reasoning_walk_holonomy_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 16,
+          "theorems": [
+            "tally_append",
+            "tally_reverse",
+            "exact_tally",
+            "exact_closed_zero",
+            "closed_zero_iff_path_indep",
+            "closed_zero_exact",
+            "exact_iff_closed_zero",
+            "transport_append",
+            "transport_reverse",
+            "exact_transport_indep",
+            "tally_length_bound",
+            "reunion_tallies",
+            "reunion_scream",
+            "reunion_not_exact",
+            "chain_exact_not_descending",
+            "separate_exact_unequal"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g03/tests/test_report_descent.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g03/tests/test_report_descent.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/report_descent.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_reasoning/der_13002_report_descent.md"
+          ],
+          "research_map_refs": [
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-11003",
+      "code": "WALK-HOLONOMY-CALIBRATION",
+      "bucket": "OWED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-11003). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/12_reasoning/der_13002_report_descent.md"
+          ],
+          "research_map_refs": [
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10604",
+      "code": "CIV-02-IDENTITY-ACROSS-PRESENTATIONS",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Test civ slice 2: identity across presentations is a claim with listed terms",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations",
+          "source_file": "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean",
+          "receipt_file": "dag/derivations/test_civ/lean_receipts/identity_across_presentations_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "key_injective_unique",
+            "key_partial_injection",
+            "reunion_terms_hold",
+            "false_account_refused",
+            "honest_account_accepted",
+            "mistaken_identity"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/identity_across_presentations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/identity_across_presentations.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/cognitive_warfare/src/identity_across_presentations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/test_civ/der_10604_identity_across_presentations.md"
+          ],
+          "research_map_refs": [
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8036",
+      "code": "CIV-02-IDENTITY-EVIDENCE",
+      "bucket": "OWED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Which identity keys and update relations a civ adopts, and the evidence that supports an update",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-8036). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/test_civ/der_10604_identity_across_presentations.md"
+          ],
+          "research_map_refs": [
+            "N15"
           ],
           "all_docs_exist": true
         }

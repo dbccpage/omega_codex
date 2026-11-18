@@ -6397,6 +6397,28 @@
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json"
     },
     {
+      "module": "Reasoning.ReportDescent",
+      "namespace": "OmegaCodex.Reasoning.ReportDescent.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_descent_verification.json"
+    },
+    {
+      "module": "Reasoning.WalkHolonomy",
+      "namespace": "OmegaCodex.Reasoning.WalkHolonomy.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_walk_holonomy_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations",
+      "standalone": true,
+      "namespace": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/test_civ/lean_receipts/identity_across_presentations_verification.json"
+    },
+    {
       "module": "OmegaCodex.ReadoutDescent",
       "namespace": "OmegaCodex.ReadoutDescent.",
       "allowed_axioms": ["propext", "Quot.sound"],

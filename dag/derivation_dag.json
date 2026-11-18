@@ -6425,6 +6425,36 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "module": "Reasoning.ReportDescent",
+      "source": "lean4/Reasoning/ReportDescent.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_descent_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.WalkHolonomy",
+      "source": "lean4/Reasoning/WalkHolonomy.lean",
+      "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_walk_holonomy_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations",
+      "source": "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean",
+      "receipt": "dag/derivations/test_civ/lean_receipts/identity_across_presentations_verification.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -123500,6 +123530,218 @@
           "code/rust/src/spine/sign_cancellation.rs"
         ]
       }
+    },
+    {
+      "id": "DER-13002",
+      "code": "REPORT-DESCENT",
+      "title": "Report descent: a readout follows from a report exactly when no two records with that report differ in it, and what memory that costs",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "In lean4/Reasoning/ReportDescent.lean (new core-only derivation, Milestone 10.3; axioms within propext and Quot.sound; no imports). Records are Fin n, a report is q : Fin n -> K with decidable equality, a readout is a : Fin n -> Int. descends_iff_fibre_constant: a = abar o q for some abar exactly when q x = q y forces a x = a y (the factor is built by search, findVal_spec). This is the check an engine owes before 'same report, so same readout', for example 'we are back where we were'. two_records_one_report is the smallest failure; on the reunion report (P1 and P3 alike, P2 apart) the separations descend and the comparison of the people does not (reunion_separation_descends, reunion_people_do_not_descend). An actor keeping a memory m : Fin n -> Fin k beside the report answers the readout exactly when it descends through the joint report (q, m) (answers_iff_joint_descent); inside one fibre different readouts need different memory states (memory_separates), and j pairwise different readouts in one fibre need j <= k (fibre_memory_bound, from pigeonhole on Fin: pigeon, fin_injective_le). One state cannot answer the reunion and two can (reunion_needs_two_states, reunion_two_states_suffice). Readouts within [-B, B] need at most 2B+1 states per report, so N(2B+1) joint states for N reports (bounded_memory_suffices); no k-state memory answers k+1 repeats of a loop with nonzero drift at one report (unbounded_repeat). The Rust kernel code/rust/src/spine/information/report_descent.rs gives the factored readout or the first failing pair (descent_check), joint states |image(q, a)| and per-fibre memory; its test replays the Lean fixtures and all 7,381 report and readout tables on up to 4 records. Source: an external GPT-6 Astra Pro write-up (finite reunion, 2026-11-18) whose Lean was statements only; re-derived here. DER-12200 (OmegaCodex.ReadoutDescent) has descent with a section supplied as a term; here the carrier is finite and no section is needed. Porting the check into the engine as a gate is OWE-11002.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ReportDescent.lean",
+        "lean_module": "Reasoning.ReportDescent",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_descent_verification.json",
+        "lean_theorems": [
+          "pigeon",
+          "fin_injective_le",
+          "findVal_spec",
+          "descends_of_fibre_constant",
+          "fibre_constant_of_descends",
+          "descends_iff_fibre_constant",
+          "two_records_one_report",
+          "reunion_separation_descends",
+          "reunion_people_do_not_descend",
+          "answers_iff_joint_descent",
+          "memory_separates",
+          "fibre_memory_bound",
+          "reunion_needs_two_states",
+          "reunion_two_states_suffice",
+          "bounded_memory_suffices",
+          "unbounded_repeat"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_report_descent.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13002_report_descent.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/report_descent.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-11002",
+      "code": "REPORT-DESCENT-ENGINE-GATE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descends",
+      "statement": "DER-13002 and DER-13003 give the check and its cost. Owed: port descent_check and the scream witness into the anomalon engine (Woland, and Hella's reading of the incoming prompt), run it on every inference that carries a readout across equal reports, with a negative control in which the engine's own output claims a return that the kept distinctions cannot support, and a sizing rule for what an actor or institution must record taken from joint_states_needed.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13002_report_descent.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-13003",
+      "code": "WALK-HOLONOMY",
+      "title": "Additive transport on a finite graph: a common tally is exact exactly when every closed walk tallies zero; the reunion scream witness 38",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "In lean4/Reasoning/WalkHolonomy.lean (new core-only derivation, Milestone 10.3; axioms within propext and Quot.sound; no imports). A finite graph has n places and m links, each with an integer tally in one common unit; formal walks follow links forward (adding) or backward (subtracting; a formal reverse subtracts a record and is not a return journey). The tally is additive and a reverse negates it (tally_append, tally_reverse). An exact tally w = d phi makes every walk tally phi v - phi u (exact_tally), so every closed walk tallies zero (exact_closed_zero); zero closed tallies is the same as equal tallies for walks with common ends (closed_zero_iff_path_indep); with a root reaching every place zero closed tallies give a potential (closed_zero_exact, exact_iff_closed_zero). Additive transport z + W(walk) composes along walks, a reverse undoes it, and exactness makes it walk independent (transport_append, transport_reverse, exact_transport_indep). A walk of length L over links with |w| <= M tallies at most L M (tally_length_bound), the bound behind N(2LM+1) memory in DER-13002. Fixtures by decide: P1 -> P2 -> P3 with tallies 1, 1 and a direct aggregated passage P1 -> P3 with tally 40 tally 2 and 40, scream witness 38, not exact (reunion_tallies, reunion_scream, reunion_not_exact); the chain alone is exact though its potential differs at P1 and P3, reported alike, so exactness on occurrences does not forbid the scream (chain_exact_not_descending); two participants each exact on one link (40 and 1) compare to 39, so one common tally is needed (separate_exact_unequal). The Rust kernel code/rust/src/spine/information/report_descent.rs finds a potential or a closed walk with nonzero tally (exactness); its test reproduces the source census (three-link weights in -2..2: 19 of 125 exact; parallel pair: 5 of 25) and checks every witness walk. It is the integer additive case of the holonomy criterion of DER-361. Calling the tally years, the sign of a twin comparison, and any gravitational rate law are terms owed as OWE-11003.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/WalkHolonomy.lean",
+        "lean_module": "Reasoning.WalkHolonomy",
+        "receipt_json": "dag/derivations/12_reasoning/lean_receipts/reasoning_walk_holonomy_verification.json",
+        "lean_theorems": [
+          "tally_append",
+          "tally_reverse",
+          "exact_tally",
+          "exact_closed_zero",
+          "closed_zero_iff_path_indep",
+          "closed_zero_exact",
+          "exact_iff_closed_zero",
+          "transport_append",
+          "transport_reverse",
+          "exact_transport_indep",
+          "tally_length_bound",
+          "reunion_tallies",
+          "reunion_scream",
+          "reunion_not_exact",
+          "chain_exact_not_descending",
+          "separate_exact_unequal"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_report_descent.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13002_report_descent.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/report_descent.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-11003",
+      "code": "WALK-HOLONOMY-CALIBRATION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms",
+      "statement": "DER-13003 compares integer tallies on passages. Owed: the terms under which a passage tally counts as elapsed time for a participant (a shared clock comparison), a finite twin instance showing that signal counts alone do not fix the sign of the comparison (min, mean and max rules disagree; a product rule is a chosen term), and a finite rate model with its gravitational law stated as an additional term, not derived.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/12_reasoning/der_13002_report_descent.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10604",
+      "code": "CIV-02-IDENTITY-ACROSS-PRESENTATIONS",
+      "title": "Test civ slice 2: identity across presentations is a claim with listed terms",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "research_map_refs": [
+        "N15"
+      ],
+      "statement": "In CognitiveWarfare.TestCiv.IdentityAcrossPresentations (core Lean, no imports; axioms within propext and Quot.sound), two occurrences have closed participant carriers Fin a and Fin b and a candidate identification is a partial map Fin a -> Option (Fin b). Its listed terms are partial injection, an invariant key carried across, relations on a preservation list, and a changing feature with a stated update relation (requiring every feature to stay equal would forbid aging by stipulation). With an injective key at the later occurrence two key-preserving identifications with one domain are equal (key_injective_unique); a key-preserving map is a partial injection when the earlier key is injective (key_partial_injection). Fixtures by decide: at the reunion the identification keeps the key and the partner relation (reunion_terms_hold); one common tally of 2 refuses the astronaut's forty-year account (false_account_refused) while per-participant tallies 2 and 40 accept both continuations (honest_account_accepted); when two later participants share the astronaut's key, two different key-preserving identifications exist (mistaken_identity). The Rust twin code/cognitive_warfare/src/identity_across_presentations.rs returns the first broken term as a typed refusal and lists key candidates; its crate tests code/cognitive_warfare/tests/identity_across_presentations.rs (5 tests, including all 243 key tables on 2 and 3 participants with keys in 0..3) are this node's Rust checks. Which keys and update relations a civ adopts, and how clock records and witnesses support an update, are owed as OWE-8036.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean",
+        "lean_module": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations",
+        "receipt_json": "dag/derivations/test_civ/lean_receipts/identity_across_presentations_verification.json",
+        "lean_theorems": [
+          "key_injective_unique",
+          "key_partial_injection",
+          "reunion_terms_hold",
+          "false_account_refused",
+          "honest_account_accepted",
+          "mistaken_identity"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/identity_across_presentations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/test_civ/der_10604_identity_across_presentations.md"
+        ],
+        "rust_modules": [
+          "code/cognitive_warfare/src/identity_across_presentations.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8036",
+      "code": "CIV-02-IDENTITY-EVIDENCE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Which identity keys and update relations a civ adopts, and the evidence that supports an update",
+      "statement": "DER-10604 checks a candidate identification against listed terms. Owed: a choice of keys and update relations for actors and institutions of the test civ, a rule for combining recognition, memories, clock records and accounts as evidence for an update (with DER-10603 origin counts so that repeated accounts do not count twice), and fixtures in which a mistaken identity and a false account are exposed by a further comparison.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/test_civ/der_10604_identity_across_presentations.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -169450,6 +169692,84 @@
       "to": "OWE-51",
       "kind": "motivates_bridge",
       "note": "A supplied sign-reversing involution gives a sign-free presentation of one signed sum; finding such an involution is not addressed and the open question is not answered."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13002",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-11002",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the engine gate."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-13003",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-11003",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the calibration remainder."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10604",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the test civ identity slice."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8036",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the identity evidence remainder."
+    },
+    {
+      "from": "DER-13002",
+      "to": "OWE-11002",
+      "kind": "motivates_bridge",
+      "note": "The descent check is derived; running it as a gate in the engine is owed."
+    },
+    {
+      "from": "DER-13003",
+      "to": "OWE-11002",
+      "kind": "motivates_bridge",
+      "note": "The scream witness is derived; reporting it from the engine is owed."
+    },
+    {
+      "from": "DER-13003",
+      "to": "OWE-11003",
+      "kind": "motivates_bridge",
+      "note": "Tallies are compared; reading them as elapsed time is owed."
+    },
+    {
+      "from": "DER-10603",
+      "to": "DER-10604",
+      "kind": "extends_to",
+      "note": "Extends the test civ from counting origins of a claim to identifying actors across occurrences."
+    },
+    {
+      "from": "DER-10604",
+      "to": "OWE-8036",
+      "kind": "motivates_bridge",
+      "note": "Identifications are checked against listed terms; choosing the terms and their evidence is owed."
+    },
+    {
+      "from": "DER-12200",
+      "to": "DER-13002",
+      "kind": "extends_to",
+      "note": "On a finite carrier the factor is built by search, so no section is supplied as a term; adds the memory an actor must keep beside the report."
+    },
+    {
+      "from": "DER-361",
+      "to": "DER-13003",
+      "kind": "extends_to",
+      "note": "The integer additive case of the holonomy criterion, with explicit walks, transport and the reunion fixtures."
     }
   ],
   "terms_catalog": {
@@ -169559,11 +169879,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 798,
+      "count": 801,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2654,
+      "count": 2657,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -169572,9 +169892,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 798 derived results (checked by 15627 constructive Lean 4.33.0 theorems across 600 modules with 100% theorem coverage and Rust check programs), 2654 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2599 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3462-node derivation DAG is explicitly typed as DERIVED (798), OWED (2654), or IMAGINED (10), all 15627 theorems across 600 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 801 derived results (checked by 15665 constructive Lean 4.33.0 theorems across 603 modules with 100% theorem coverage and Rust check programs), 2657 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2602 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3468-node derivation DAG is explicitly typed as DERIVED (801), OWED (2657), or IMAGINED (10), all 15665 theorems across 603 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

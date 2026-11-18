@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Report descent, its memory cost, and identity across presentations (Milestone 10.3, test civ slice 2)
+
+[DER-13002](atlas_claim_ledger.md#der-13002), [DER-13003](atlas_claim_ledger.md#der-13003) and [DER-10604](atlas_claim_ledger.md#der-10604), with [OWE-11002](atlas_claim_ledger.md#owe-11002), [OWE-11003](atlas_claim_ledger.md#owe-11003) and [OWE-8036](atlas_claim_ledger.md#owe-8036). [Derivation](../dag/derivations/12_reasoning/der_13002_report_descent.md), [test civ derivation](../dag/derivations/test_civ/der_10604_identity_across_presentations.md).
+
+Registered `lean4/Reasoning/ReportDescent.lean` (16 theorems), `lean4/Reasoning/WalkHolonomy.lean` (16) and `lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean` (6), all core only with axioms within propext and Quot.sound, and the Rust kernels `code/rust/src/spine/information/report_descent.rs` and `code/cognitive_warfare/src/identity_across_presentations.rs`. A readout follows from a report exactly when no two records with that report differ in it; an actor answers with memory beside the report exactly when the readout descends through both; no fixed memory follows a repeated loop with nonzero drift. A common integer tally is exact exactly when every closed walk tallies zero; the reunion graph has scream witness 38, while exactness on the chain alone does not forbid it. Identity across occurrences is checked against listed terms: an injective key decides it, a shared key allows mistaken identity, and a forty-year account against one common tally of 2 is refused. Source: an external GPT-6 Astra Pro write-up whose Lean was statements only; re-derived and checked here.
+
 ## A ruler that varies, or only a coordinate change (Milestone 7.4)
 
 [DER-12703](atlas_claim_ledger.md#der-12703) reads the transport class of a step cost from its plaquettes. At p = 5 every self-composer of PR #293 is only a coordinate change. Terms [OWE-10707](atlas_claim_ledger.md#owe-10707); a loop over several steps is owed [OWE-10708](atlas_claim_ledger.md#owe-10708). Nothing was deleted.
