@@ -5770,6 +5770,16 @@
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_check_search_cost_verification.json"
     },
     {
+      "module": "Computation.SignCancellation",
+      "namespace": "OmegaCodex.Computation.SignCancellation.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_sign_cancellation_verification.json"
+    },
+    {
       "module": "SnfRetirement.BqnfSlice",
       "namespace": "SnfRetirement.BqnfSlice.",
       "allowed_axioms": [

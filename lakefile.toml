@@ -772,7 +772,9 @@ roots = [
   # Peel one form (DER-11000): null subspaces of a symmetric trilinear Bool form; core only.
   "Computation.PeelOneForm",
   # Milestone 9 slice 1 (DER-12900): checking against blind search, counted costs; core only.
-  "Computation.CheckSearchCost"
+  "Computation.CheckSearchCost",
+  # Milestone 9 slice 2 (DER-12901): sign cancellation by a sign-reversing involution; core only.
+  "Computation.SignCancellation"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.

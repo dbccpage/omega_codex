@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Milestone 9 slice 2: sign cancellation by a sign-reversing involution
+
+[DER-12901](atlas_claim_ledger.md#der-12901). [Derivation](../dag/derivations/07_computation/der_12901_sign_reversing_involution.md).
+
+Registered `lean4/Computation/SignCancellation.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/sign_cancellation.rs`. A signed sum under a supplied sign-reversing involution equals the sum over its fixed points; with weight 1 there, it is a sign-free count. Fixture: the cubic x0 x1 x2 on Bool triples has signed sum 6 = the 6 triples with x0 x1 false (DER-193's S = 6). Finding such an involution is not addressed; OWE-51 stays open.
+
 ## Milestone 9 slice 1: checking against blind search
 
 [DER-12900](atlas_claim_ledger.md#der-12900). [Derivation](../dag/derivations/07_computation/der_12900_check_against_blind_search.md).

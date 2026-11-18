@@ -6175,6 +6175,16 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "module": "Computation.SignCancellation",
+      "source": "lean4/Computation/SignCancellation.lean",
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_sign_cancellation_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "nodes": [
@@ -120437,6 +120447,58 @@
           "code/rust/src/spine/check_search_cost.rs"
         ]
       }
+    },
+    {
+      "id": "DER-12901",
+      "code": "M9-SIGN-REVERSING-INVOLUTION",
+      "title": "Sign Cancellation as a Cheap Presentation: a Signed Sum under a Sign-Reversing Involution Is the Sum over Its Fixed Points",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "N12"
+      ],
+      "statement": "In lean4/Computation/SignCancellation.lean (Milestone 9, P versus NP: search against checking, sub-derivation 7, sign cancellation as a cheap presentation; new core-only statements written from the idea of TFQM FSP-INVOLUTION-PAIR-CANCELLATION, whose source was not read or copied; axioms within propext and Quot.sound; no imports; layer formal distinction): for a duplicate-free list l, an involution iota mapping l into itself (iota (iota x) = x) and an Int weight f reversed by iota off its fixed points (iota x != x gives f (iota x) = - f x), the signed sum of f over l equals the sum of fixedPart iota f, the weight kept only at fixed points (involution_cancel, by induction on a length bound in involution_cancel_le, with sum_map_erase and the core-only erase lemmas length_erase_mem and mem_erase_nodup), equally the sum of f over the fixed points listed alone (involution_cancel_filter), and, when f is 1 at every fixed point, the number of fixed points, a sign-free count (involution_cancel_count). Fixtures (decided): on the 8 Bool triples (cube3_nodup, mem_cube3) the weight (-1)^(x0 x1 x2) of the cubic x0 x1 x2 is reversed by the involution that flips x2 when x0 x1 holds and fixes the other 6 triples (cubic_hyps); the signed sum is 6 (cubic_signed_sum), the fixed points number 6 (cubic_fixed_count), and the signed sum is their count (cubic_cheap); this is the value S = 6 of DER-193 for the same cubic. Countermodel (decided): flipping x0 everywhere has no fixed point but does not reverse this weight (flip0_not_reversing), and the signed sum 6 differs from the empty fixed sum 0 (flip0_breaks_cancellation), so the reversing hypothesis carries the identity. Scope: the involution is supplied; finding a sign-reversing involution, or one with few fixed points, is not addressed, and for general degree-3 signed sums that question bears on the #P-hard counting cited in DER-193; nothing here bears on the fermion sign problem or on P versus NP (OWE-51). Terms: Lean 4.33 core host; a duplicate-free list as the finite enumeration; a supplied involution; integer weights.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/SignCancellation.lean",
+        "lean_module": "Computation.SignCancellation",
+        "receipt_json": "dag/derivations/07_computation/lean_receipts/computation_sign_cancellation_verification.json",
+        "lean_theorems": [
+          "sum_map_erase",
+          "length_erase_mem",
+          "mem_erase_nodup",
+          "involution_cancel_le",
+          "involution_cancel",
+          "sum_fixedPart_filter",
+          "involution_cancel_filter",
+          "sum_map_one",
+          "sum_map_eq_one",
+          "involution_cancel_count",
+          "cube3_nodup",
+          "mem_cube3",
+          "cubic_hyps",
+          "cubic_signed_sum",
+          "cubic_fixed_count",
+          "cubic_cheap",
+          "flip0_not_reversing",
+          "flip0_breaks_cancellation"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_sign_cancellation.rs",
+          "code/rust/checks/checks_g09/tests/test_sign_cancellation_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_12901_sign_reversing_involution.md"
+        ],
+        "rust_correspondence": "The Rust kernel checks the three hypotheses on a carrier 0..n and returns the fixed sum, repeating the Lean cubic fixture (6, and refusal of the flip of x0). The independent check runs the cubic x0 x1 x2 on Bool vectors of length 3 to 12 (signed sum 2^n - 2^(n-2), equal to the fixed-point count) and every involution of up to 7 points (1, 1, 2, 4, 10, 26, 76, 232 of them) with every weight in {-1, 0, 1}^n: the identity holds whenever the weight is reversed, and fails on some unreversed case at every n >= 2.",
+        "rust_modules": [
+          "code/rust/src/spine/sign_cancellation.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -165721,6 +165783,18 @@
       "to": "OWE-119",
       "kind": "motivates_bridge",
       "note": "A counted search over one declared family (certificates of length n, offsets at most B); the comparison across presentations stays open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12901",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-12901",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "A supplied sign-reversing involution gives a sign-free presentation of one signed sum; finding such an involution is not addressed and the open question is not answered."
     }
   ],
   "terms_catalog": {
@@ -165824,7 +165898,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 772,
+      "count": 773,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -165837,9 +165911,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14475 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 773 derived results (checked by 14493 constructive Lean 4.33.0 theorems across 576 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3414-node derivation DAG is explicitly typed as DERIVED (772), OWED (2632), or IMAGINED (10), all 14475 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3415-node derivation DAG is explicitly typed as DERIVED (773), OWED (2632), or IMAGINED (10), all 14493 theorems across 576 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
