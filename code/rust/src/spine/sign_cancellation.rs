@@ -6,12 +6,17 @@
 //! the sum of the weight over fixed points; otherwise `None`. Integers only, no floats.
 //! The involution is supplied; finding one is not addressed. New code.
 
+const OUT_OF_RANGE: &str = "sign_cancellation: exact value out of the i64 range (no verdict)";
+
 /// Signed sum of `f` over `0..f.len()`.
 pub fn signed_sum(f: &[i64]) -> i64 {
-    f.iter().sum()
+    f.iter()
+        .try_fold(0i64, |acc, &v| acc.checked_add(v))
+        .expect(OUT_OF_RANGE)
 }
 
-/// The fixed-point sum, if `iota` is a sign-reversing involution of `0..n` for `f`.
+/// The fixed-point sum, if `iota` is a sign-reversing involution of `0..n` for `f`
+/// and the fixed-point sum fits in `i64`.
 pub fn cancelled_sum(iota: &[usize], f: &[i64]) -> Option<i64> {
     let n = f.len();
     if iota.len() != n {
@@ -22,11 +27,13 @@ pub fn cancelled_sum(iota: &[usize], f: &[i64]) -> Option<i64> {
         if y >= n || iota[y] != x {
             return None;
         }
-        if y != x && f[y] != -f[x] {
+        if y != x && (f[y] as i128) != -(f[x] as i128) {
             return None;
         }
     }
-    Some((0..n).filter(|&x| iota[x] == x).map(|x| f[x]).sum())
+    (0..n)
+        .filter(|&x| iota[x] == x)
+        .try_fold(0i64, |acc, x| acc.checked_add(f[x]))
 }
 
 /// Bool triples indexed by `4 x0 + 2 x1 + x2`; the weight `(-1)^(x0 x1 x2)`.
@@ -92,5 +99,22 @@ mod tests {
             }
         }
         assert!(held > 76);
+    }
+
+    #[test]
+    fn i64_min_cannot_forge_sign_reversal_and_fixed_sum_overflow_refused() {
+        // f[0] = f[1] = i64::MIN has nonzero sum -2^64 and is not sign-reversing under swap.
+        assert_eq!(cancelled_sum(&[1, 0], &[i64::MIN, i64::MIN]), None);
+        assert_eq!(cancelled_sum(&[1, 0], &[i64::MIN, i64::MAX]), None);
+        assert_eq!(cancelled_sum(&[1, 0], &[i64::MAX, -i64::MAX]), Some(0));
+        // Fixed-point sum overflow refuses instead of wrapping.
+        assert_eq!(cancelled_sum(&[0, 1], &[i64::MAX, 1]), None);
+        assert_eq!(cancelled_sum(&[0], &[i64::MIN]), Some(i64::MIN));
+    }
+
+    #[test]
+    #[should_panic(expected = "sign_cancellation: exact value out of the i64 range")]
+    fn signed_sum_overflow_stops_without_wrapping() {
+        let _ = signed_sum(&[i64::MAX, 1]);
     }
 }

@@ -194,3 +194,19 @@ fn one_probe_countermodel_mod3_and_g2_anisotropy() {
     assert_eq!(r_aniso(((1, 0), ZERO_GI)), Ratio::from_integer(1));
     assert_eq!(r_aniso(((0, 1), ZERO_GI)), two);
 }
+
+#[test]
+fn i_in_even_is_exact_at_i64_extremes() {
+    assert_eq!(i_in_even((i64::MAX, i64::MAX)), Some((i64::MAX, 0)));
+    assert_eq!(i_in_even((i64::MIN, i64::MIN)), Some((i64::MIN, 0)));
+    assert_eq!(
+        i_in_even((i64::MAX, i64::MIN + 1)),
+        Some((0, i64::MAX))
+    );
+    assert_eq!(
+        i_in_even((i64::MIN, i64::MAX - 1)),
+        Some((-1, i64::MIN + 1))
+    );
+    assert_eq!(i_in_even((i64::MAX, 0)), None);
+    assert_eq!(i_in_even((i64::MIN, -1)), None);
+}
