@@ -11570,7 +11570,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Bare Counting with Disjoint Additivity Forces an l1 Cost on a Declared Window",
-      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 6 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 12 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
       "research_map_refs": [
         "N14",
         "OQ-07",
@@ -11794,7 +11794,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Self-Dual Nonnegative Cone Reducibility and Order-8 Counting Symmetry Obstruction",
-      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 3 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 4 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).",
       "research_map_refs": [
         "N20",
         "RT-11"
@@ -11836,7 +11836,7 @@
       "bucket": "DERIVED",
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "Conditional Closure Under the Two Moves: Polar Bi-Additivity, Integer Homogeneity, Capacity Bound, Reciprocity, and Readout Uniqueness",
-      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 9 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 <= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).",
+      "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 24 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 <= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).",
       "research_map_refs": [
         "N20",
         "N29",

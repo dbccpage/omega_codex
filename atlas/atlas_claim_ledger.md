@@ -1890,7 +1890,7 @@ OWED: Because 2 * a^2 != b^2 over nonzero integers (DER-62: int_two_mul_sq_ne_sq
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
 
-Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 6 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).
+Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 12 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).
 
 - Terms: `S0_lean_core_host`, `S5_additive_cost_target`
 - Derivation: [dag/derivations/06_wdp/der_76_wdp_counting_cost_forced_declared_window.md](../dag/derivations/06_wdp/der_76_wdp_counting_cost_forced_declared_window.md)
@@ -1974,7 +1974,7 @@ Constructive Lean 4.33.0 formalization in WitnessedDifference.ReadoutPlurality (
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
 
-Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 3 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).
+Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 4 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).
 
 - Terms: `S0_lean_core_host`, `S5_additive_cost_target`
 - Derivation: [dag/derivations/06_wdp/der_81_wdp_reducible_bookkeeping_and_finite_symmetry_obstruction.md](../dag/derivations/06_wdp/der_81_wdp_reducible_bookkeeping_and_finite_symmetry_obstruction.md)
@@ -1991,7 +1991,7 @@ Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruc
 
 **DERIVED** · `DERIVED_CONDITIONALLY` · Information
 
-Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 9 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 &lt;= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).
+Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 24 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 &lt;= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).
 
 - Terms: `S0_lean_core_host`, `S5_additive_cost_target`, `reciprocity_terms`, `capacity_conservation_terms`, `sqrt2_scalar_action_terms`
 - Derivation: [dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md](../dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md)
