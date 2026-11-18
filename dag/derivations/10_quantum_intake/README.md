@@ -34,3 +34,19 @@ family of Theorem 7.
   simulate (attack plan M1 to M5, known results recovered from the booked half steps): the
   Clifford group and its symplectic presentation, Gottesman–Knill weights, the eighth-turn
   boundary, and qutrit Wigner fixtures. Lean modules in `lean4/CheapPhases/`.
+- `schrodinger_from_terms.md`: how far the finite chain gets toward the Schrödinger
+  equation (2026-11-17): each step from presentation to dynamics with its node and status,
+  the four obstructions mapped to nodes and owed items, a finite example of a functional,
+  and a scratch census on Z/p (p = 3, 5, 7) where mass keeping forces a quadratic step
+  cost. Registers no node; names the next obligation.
+- `phase_kernels_swarm/`: the four swarm results of that write-up's §7 (the reduced
+  phase denominator, mass keeping for every odd prime, the cycle period, the root
+  order), each a core-only Lean file and an integer-only Rust test file, plus the
+  review's p = 5 counterexamples and canonical census (`PlaceCostP5.lean`,
+  `place_cost_p5.rs`). A forced denominator does not fix the phase numerator. The
+  self-composing counterexample distinguishes a fixed shift coordinate from an
+  arbitrary simultaneous site relabeling. All files, with the review regressions,
+  replayed natively on 2026-11-17 (Lean 4.33.0, rustc 1.97.0), as recorded in
+  `experiments/swarm3/review_293.md`.
+  Unregistered: they are owed as DAG nodes in `lean4/` and `code/rust`, in their own
+  change.
