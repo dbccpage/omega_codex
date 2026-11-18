@@ -20,10 +20,10 @@ grammars, proposed interfaces, finite examples and verification obligations for
 constructing mathematical representations. Its row number does not identify a
 stage in the frozen Genesis derivation.
 
-The active combined manuscript is [From Pre-Genesis to MSS-N](/atlas/archive/000_finite_obstruction_calculus/000_pregenesis_to_minimal_symbol_systems/paper.md).
+The active combined manuscript is [From Pre-Genesis to MSS-N](/atlas/archive/020_finite_obstruction_calculus/010_pregenesis_to_minimal_symbol_systems/paper.md).
 The former paper packages have been consolidated and removed; that manuscript
 replaces them.
-The first-publication [Genesis paper](/atlas/archive/000_finite_obstruction_calculus/002_genesis/paper.md)
+The first-publication [Genesis paper](/atlas/archive/020_finite_obstruction_calculus/030_genesis/paper.md)
 addresses the source derivation itself.
 
 ## Where to start
@@ -35,7 +35,7 @@ addresses the source derivation itself.
 | [Alphabet and encoding note](levels/level_insert_38_symbol_ladder_and_transfinite_forms.md) | Exact alphabet inclusions, free-monoid non-isomorphism and a decodable countable code. |
 | [Grammar](grammar/README.md) | The 22 named public starts and their lexical conventions. |
 | [Code](code/README.md) | Grammar checker, codecs and targeted test commands. |
-| [Lean inventory](../../atlas/archive/000_finite_obstruction_calculus/000_pregenesis_to_minimal_symbol_systems/lean4/) | The Lean modules of this module were byte copies of the atlas package; the copies were removed and the package is the one to read. |
+| [Lean inventory](../../atlas/archive/020_finite_obstruction_calculus/010_pregenesis_to_minimal_symbol_systems/lean4/) | The Lean modules of this module were byte copies of the atlas package; the copies were removed and the package is the one to read. |
 | [Domain packages](domains/README.md) | Finite examples and model-specific obligations. |
 | [Publication review](publication_review.md) | Corrections, validation scope and remaining obligations. |
 
@@ -52,7 +52,7 @@ observational collapse. Matching the number 2 does not identify these objects.
 There is no demonstrated sequence of licensed lifts from MSS-0 to MSS-100.
 
 Supplying the literal `<>` in the canonical primitive regime does not admit a
-carrier datum. The [WDP construction supplement](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md)
+carrier datum. The [WDP construction supplement](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md)
 records an executable continuation with separate admissions and an explicit
 simplicial interpretation. That construction does not reopen the frozen source
 experiment or turn atlas headings into source discoveries.

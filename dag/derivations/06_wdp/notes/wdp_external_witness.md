@@ -23,7 +23,7 @@ its own (no `rust_modules` entry).
 * **The Codex's witness** is the provisional name for whatever might come before the
   ability to distinguish. No statement of this node is about it. Importing the source's
   witness predicate would change that question, so it is not imported. The question itself
-  is kept in `atlas/archive/mark_i_mark_ii_witness/README.md` ("Witness before
+  is kept in `atlas/archive/010_mark_i_mark_ii_witness/README.md` ("Witness before
   identification: the open question").
 
 ## Source and pinned definitions
@@ -167,7 +167,7 @@ mathematical scope claims.
    first. On the Codex side it is equally open what gives witness any content before it
    can identify, distinguish, register a difference or support an attribution. This is
    recorded as owed, not as a result. The Codex-side question has its own record in
-   `atlas/archive/mark_i_mark_ii_witness/README.md`; this item adds the source's
+   `atlas/archive/010_mark_i_mark_ii_witness/README.md`; this item adds the source's
    side of it and does not replace that record.
 2. Whether any later step of the Codex (observer, readout, retention) forces an external
    witness. The two readings above are readings.

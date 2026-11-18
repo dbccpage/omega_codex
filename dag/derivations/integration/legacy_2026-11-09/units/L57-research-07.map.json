@@ -611,7 +611,7 @@
    "kind": "lean_module",
    "target_paths": [
     "lean4/WitnessedDifference/StraightLineObstruction.lean",
-    "atlas/computation_complexity_pvnp/checks"
+    "atlas/090_computation_complexity_pvnp/checks"
    ],
    "dag_attach": [],
    "depends_on_omega": [],

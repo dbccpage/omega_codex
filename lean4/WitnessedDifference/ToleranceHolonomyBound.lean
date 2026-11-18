@@ -3,7 +3,7 @@
 
 Source: LGGR (github.com/dbccpage/local_green_global_red_lggr) at revision
 `0b026fac77076df047bcc77f2dfd6533d9e91f11`, file
-`papers/003_representation_abundance_is_not_physical_authority/lean4/Representation.lean`
+`papers/090_representation_abundance_is_not_physical_authority/lean4/Representation.lean`
 (`cycle_defect_bound`, `sharp_cycle_attains`, `false_green_holonomy`, `false_green_local`),
 the paper text of the same folder (Theorem 3.2) and
 `code/tests/test_representation_abundance.py` (`test_false_green_cycle_obstruction`,

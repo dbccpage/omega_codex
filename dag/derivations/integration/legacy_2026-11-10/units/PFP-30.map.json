@@ -703,7 +703,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/computation_complexity_pvnp"
+    "ref": "atlas/090_computation_complexity_pvnp"
    },
    "verdict": "REFERENCE",
    "reason": "Bounded reduction-fence fixture; correct scoping, no complexity claim to integrate."

@@ -152,7 +152,7 @@
    "dag/derivation_dag.json: node NEW-A05 (DERIVED)"
   ],
   "sources": [
-   "LGGR@0b026fa:papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean:lawvere_adjunction,descent_soundness,descent_maximality,exact_preservation_iff_fiber_constant,descent_composition,descent_conjunction",
+   "LGGR@0b026fa:papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean:lawvere_adjunction,descent_soundness,descent_maximality,exact_preservation_iff_fiber_constant,descent_composition,descent_conjunction",
    "PFP@8050c66:papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean (mirror)"
   ],
   "imports": [
@@ -185,7 +185,7 @@
    "dag/derivation_dag.json: node NEW-A06 (DERIVED)"
   ],
   "sources": [
-   "LGGR@0b026fa:papers/030_authority_firewall_and_verification_limits/lean4/Calibration.lean:calibration_from_representatives,representatives_from_calibration,sharpness",
+   "LGGR@0b026fa:papers/190_authority_firewall_and_verification_limits/lean4/Calibration.lean:calibration_from_representatives,representatives_from_calibration,sharpness",
    "PFP@8050c66:papers/non_pfp/011_authority_firewall_and_verification_limits/lean4/Calibration.lean (mirror)",
    "PFP@8050c66:workflows/wf41_detector_adequacy_and_two_signal_admission/README.md"
   ],
@@ -251,9 +251,9 @@
    "dag/derivation_dag.json: node NEW-A08 (DERIVED)"
   ],
   "sources": [
-   "LGGR@0b026fa:papers/003_representation_abundance_is_not_physical_authority/lean4/Representation.lean:cycle_defect_bound,sharp_cycle_attains",
-   "LGGR@0b026fa:papers/003_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:Theorem 3.2",
-   "LGGR@0b026fa:papers/003_representation_abundance_is_not_physical_authority/code/tests/test_representation_abundance.py:test_false_green",
+   "LGGR@0b026fa:papers/090_representation_abundance_is_not_physical_authority/lean4/Representation.lean:cycle_defect_bound,sharp_cycle_attains",
+   "LGGR@0b026fa:papers/090_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:Theorem 3.2",
+   "LGGR@0b026fa:papers/090_representation_abundance_is_not_physical_authority/code/tests/test_representation_abundance.py:test_false_green",
    "PFP@8050c66:papers/non_pfp/015_representation_abundance_is_not_physical_authority (byte-identical mirror)"
   ],
   "imports": [],
@@ -286,7 +286,7 @@
    "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/code/bell_certificates.py:check,isotropic",
    "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/data/five_setting_certificates.json",
    "CW@15df75f:papers/research/2026_10_23_rsi_review/supplied_packet/reproduce_findings.py",
-   "LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/code/lggr_vii_core.py",
+   "LGGR@0b026fa:papers/070_lggr_vii_projection_residuals_and_witness_composition/code/lggr_vii_core.py",
    "LGGR@0b026fa:lean4/LggrVII.lean:ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal"
   ],
   "imports": [

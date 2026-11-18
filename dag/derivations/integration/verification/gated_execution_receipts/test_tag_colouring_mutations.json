@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/computation_tag_colouring_verification.json": "f748f337366c6b65b0a011832f5c6021b34f919ba7147382612a5d96c21b8f05",
-    "lean4/Computation/TagColouring.lean": "d41727879806d6e7cffbf23cde7b0998cfac470ea21ccff0fa3a8339b11d1189",
+    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
     "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
     "tests/test_tag_colouring_mutations.py": "31d6129c75024923fb6ff9740ef016b464151d7409b590446e5e2c17c822e007"
   },

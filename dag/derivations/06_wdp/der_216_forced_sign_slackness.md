@@ -23,7 +23,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
-The selected source is `cross_nonneg` in [archived Xi.lean](../../../atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean). For integers x, y, s, t, d with s ≥ 0, t ≥ 0 and d² ≤ st, the enlarged determinant is nonnegative.
+The selected source is `cross_nonneg` in [archived Xi.lean](../../../atlas/archive/020_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean). For integers x, y, s, t, d with s ≥ 0, t ≥ 0 and d² ≤ st, the enlarged determinant is nonnegative.
 
 $$ (x^2+s)(y^2+t)-(xy+d)^2 \ge 0. $$
 

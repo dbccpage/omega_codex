@@ -2,9 +2,9 @@
 # Signed sums of F2 polynomials are model counts of a parsimonious CNF
 
 Source: Omega Codex (read-only) at main `416cd75`, the research note
-`atlas/computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md` Section 5.3
+`atlas/090_computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md` Section 5.3
 (Proposition 5.1 and its proof) and the checks script
-`atlas/computation_complexity_pvnp/checks/complexity_checks.py` (`sign_sum`,
+`atlas/090_computation_complexity_pvnp/checks/complexity_checks.py` (`sign_sum`,
 `cnf_for_zero_set`, `count_models`, `check_sign_sum_reduction`). The legacy TFQM repository
 (`dbccpage/theory_of_finite_quantum_mechanics` at revision
 `fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d`) holds no Lean and no Python for this proposition;

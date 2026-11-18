@@ -3,7 +3,7 @@
 
 Source: LGGR (local_green_global_red_lggr) at revision
 `0b026fac77076df047bcc77f2dfd6533d9e91f11`, path
-`papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean`
+`papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean`
 (namespace `LGGRVI`, 61 declarations), read in full together with `check_axioms.lean`,
 `AXIOM_REPORT.txt`, `lakefile.lean` and `lean-toolchain` in the same folder. Declarations
 reconstructed: `vsum`, `dot`, `mulVec`, `gram`, `applyGram`, `gram_comm`,

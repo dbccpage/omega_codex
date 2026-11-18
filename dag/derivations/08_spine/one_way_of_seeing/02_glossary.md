@@ -8,7 +8,7 @@ How to read this file:
 - Every native definition is a map; its source and target are named. No definition places an object inside anything.
 - Status: **Declared** = enters by declaration or admission; **Derived** = kernel-checked in `O` (node and theorem named) or scheduled under a slice id; **Witnessed** = an explicit finite instance checked (or scheduled).
 - External-name rule C1 (adopted default): a plain-text external name appears exactly once in `O/docs/one_way_of_seeing/`, in one cell of this glossary, with a citation and the native construction beside it. Repository identifiers written in backticks are quotations and are exempt; the Phase 4 checker exempts backticked identifiers. New theorem names, node titles, and definitions use native names only. Host and tool vocabulary (Lean, Mathlib, `Bool`, `Nat`, `Int`, `Quot`, `Setoid`, abelian, S_n, C2, LP, VIM) is not an external name.
-- Container rule C2 (house rule): no definition names a background that holds the objects; an object is the source or target of a declared map; a relation is a map. Section 4 gives the adopted replacements. The atlas folder `zero_container_relational_spacetime_and_witness_holonomy` states this rule for the physics; its wording is a pending quote (A4).
+- Container rule C2 (house rule): no definition names a background that holds the objects; an object is the source or target of a declared map; a relation is a map. Section 4 gives the adopted replacements. The atlas folder `090_zero_container_relational_spacetime_and_witness_holonomy` states this rule for the physics; its wording is a pending quote (A4).
 
 ## 0. Defaults adopted at stop point 1
 

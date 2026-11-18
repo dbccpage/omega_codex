@@ -2,7 +2,7 @@
 # Finite cyclic duality
 
 Core-only Lean 4.33, no Mathlib, no `Classical.choice`. A port, with new statements,
-of the finite stages of `atlas/finite_to_continuum/code/pontryagin_duality.py` and
+of the finite stages of `atlas/030_finite_to_continuum/code/pontryagin_duality.py` and
 `coda_2d_pontryagin.py` (stages 0 and 1 and the classes `DiscreteLatticeFourier` and
 `Discrete2DTorusFourier`, whose loops never evaluate a character).
 

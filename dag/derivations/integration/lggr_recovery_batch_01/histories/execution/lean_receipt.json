@@ -3,11 +3,11 @@
   "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean",
   "source_sha256": "73070a18a3b1f369363439c24b7c61fa3652bef6761bf0ec3d2b70e481a160bd",
   "direct_imports": {
-    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e"
+    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
   },
   "import_closure": {
     "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
-    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e"
+    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
