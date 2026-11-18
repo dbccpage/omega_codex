@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Area spectrum, 6j fixtures and the gravity register (Milestone 7.6, 7.7)
+
+[DER-12701](atlas_claim_ledger.md#der-12701) keeps the area spectrum as an integer fixture: one Casimir on every ladder weight, levels never squares. [DER-12702](atlas_claim_ledger.md#der-12702) checks exact 6j symbols. The gravity register lists what is missing: units [OWE-10704](atlas_claim_ledger.md#owe-10704), matter [OWE-10705](atlas_claim_ledger.md#owe-10705), any limit [OWE-10706](atlas_claim_ledger.md#owe-10706). Nothing was deleted.
+
 ## A Regge action on box cells (Milestone 7.3)
 
 [DER-12700](atlas_claim_ledger.md#der-12700) varies a Regge action on a declared complex of box cells with integer zone lengths: the step is exact, the Euler–Lagrange equation is one equation per free zone, a flat complex fixes no length, and the four-cube boundary has no stationary geometry. The box-angle term is [OWE-10700](atlas_claim_ledger.md#owe-10700); the simplicial step with length-dependent angles and a boundary term are [OWE-10701](atlas_claim_ledger.md#owe-10701). Nothing was deleted.

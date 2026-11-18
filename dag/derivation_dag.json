@@ -6137,6 +6137,16 @@
       ]
     },
     {
+      "module": "WitnessedDifference.AreaSpectrumLadder",
+      "source": "lean4/WitnessedDifference/AreaSpectrumLadder.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.HarmonicResidualL1",
       "source": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json",
@@ -120478,6 +120488,225 @@
           "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md"
         ]
       }
+    },
+    {
+      "id": "DER-12701",
+      "code": "AREA-SPECTRUM-LADDER",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Area spectrum as a finite fixture: one Casimir n(n+2) on every weight of a spin ladder, smallest nonzero level 3 at spin one half, never a perfect square",
+      "statement": "In lean4/WitnessedDifference/AreaSpectrumLadder.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integers only, spins doubled, n = 2j and k = 2m; a formal identity on integer tables kept as a finite fixture of the loop-quantum-gravity area spectrum, not a theory of gravity). Terms: the spin-j ladder with weights m = -j..j and squared raising coefficient (j - m)(j + m + 1), four times which is ladder n k = (n - k)(n + k + 2) (su2_ladder_terms, OWE-10702); the reading of the Casimir as an area and the factor 8 pi gamma l_P^2 are imported and not claimed. (1) On every weight the Casimir is the same: ladder n k + k^2 + 2k = n(n + 2), four times j(j + 1), for all integers n and k (casimir_on_ladder). (2) Consecutive coefficients differ by the weight: ladder n (k - 2) - ladder n k = 4k, the doubled form of [J+, J-] = 2 J_z (ladder_commutator). (3) The coefficient vanishes at the top weight and below the bottom one and is positive strictly inside, so the ladder has n + 1 weights (ladder_ends, ladder_positive_inside). (4) The squared levels n(n + 2) are 0, 3, 8, 15; the smallest nonzero is 3 at spin one half; they strictly increase with gap 2n + 3 (area2_values, area2_smallest, area2_gap, area2_strict_mono). (5) For n at least 1, n(n + 2) is never a perfect square, since n^2 < n(n + 2) < (n + 1)^2 (area2_not_square): no nonzero level is a rational multiple of the unit. Rust (code/rust/checks/checks_g02/src/six_j.rs) checks the ladder identities on every weight for n up to 40 and the non-square property and gap for n up to 10,000. Seven statement mutations fail to compile. Not claimed: that the Casimir is an area, the value of gamma or l_P (OWE-10704), the area of several punctures (a sum of square roots, not compared here), or any theory of gravity.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "su2_ladder_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/AreaSpectrumLadder.lean",
+        "lean_module": "WitnessedDifference.AreaSpectrumLadder",
+        "receipt_json": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json",
+        "lean_theorems": [
+          "casimir_on_ladder",
+          "ladder_commutator",
+          "ladder_ends",
+          "ladder_positive_inside",
+          "area2_values",
+          "area2_smallest",
+          "area2_gap",
+          "area2_strict_mono",
+          "area2_not_square"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/six_j.rs",
+          "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
+          "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md",
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-12702",
+      "code": "SIX-J-EXACT-FIXTURES",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Exact SU(2) 6j symbols as finite fixtures: closed form at a zero entry, all 24 tetrahedral symmetries and orthogonality, checked exactly as a rational times a square root",
+      "statement": "FINITE_COMPUTATION, Rust only, no Lean. In code/rust/checks/checks_g02/src/six_j.rs (new), SU(2) 6j symbols are computed exactly, with spins doubled, by the Racah formula (su2_racah_terms, OWE-10703: the formula is supplied, not derived here from the recoupling of ladder representations): each symbol is kept as a rational Racah sum S times the square root of a rational D, the product of four squared triangle coefficients, so its square and sign are exact; no floats. code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs checks: the closed form {a b c; 0 c b} = (-1)^(a+b+c)/sqrt((2b+1)(2c+1)) for all admissible a, b, c up to spin 3; the values {1 1 1; 1 1 1} = 1/6 and {1/2 1/2 1; 1/2 1/2 0} = 1/2; all 24 tetrahedral symmetries, exactly, on every admissible symbol with spins up to 3; orthogonality, sum over x of (2x+1)(2p+1){a b x; c d p}{a b x; c d q} = delta_pq, exactly, for all a, b, c, d up to spin 2 (for p different from q the rational factor multiplying the common root is shown to be zero); and that inadmissible triads are refused. Kept as fixtures for TFQM's loop-quantum-gravity targets. Not claimed: a spin-foam amplitude, the Ponzano-Regge asymptotics (which relate 6j symbols to the Regge action of a tetrahedron and need a real host), or any theory of gravity.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "su2_racah_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g02/src/six_j.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10702",
+      "code": "SU2-LADDER-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Spin ladder terms: weights -j..j with squared raising coefficient (j - m)(j + m + 1), and the area reading of the Casimir",
+      "statement": "OWED: DER-12701 takes the spin-j ladder and its squared raising coefficients (j - m)(j + m + 1) as terms, and does not claim that the Casimir is an area. Owed: (a) recover the coefficients from a declared finite carrier, for example the symmetric power of a two-state carrier with its exchange, rather than supply them; (b) state what, in the Codex's terms, makes the square root of the Casimir an area of a surface pierced by an edge. The factor 8 pi gamma l_P^2 belongs to OWE-10704.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [
+        "su2_ladder_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md",
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10703",
+      "code": "SU2-RACAH-TERMS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Racah formula for 6j symbols: supplied, not derived from recoupling",
+      "statement": "OWED: DER-12702 computes 6j symbols by the Racah formula, which it supplies. Owed: derive the 6j symbols as recoupling coefficients of three ladder representations on a declared finite carrier (from the ladder of OWE-10702), and check the Biedenharn-Elliott identity exactly; then, separately, the relation of 6j symbols to the Regge action of a tetrahedron (Ponzano-Regge), which needs a real host and stays with OWE-10701 and IMG-08.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [
+        "su2_racah_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10704",
+      "code": "GRAVITY-UNITS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex",
+      "statement": "OWED: no node supplies a unit of length, Newton's constant, the Planck length or the Barbero-Immirzi parameter gamma. DER-12700 counts lengths in an unnamed integer unit and DER-12701 counts area levels in the unit of the square root of the Casimir. Owed: a declared unit with its terms, or a decisive negative that the finite chain fixes none (compare the hbar negative of PR #293, which forced a denominator and no physical size).",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10705",
+      "code": "GRAVITY-MATTER-COUPLING",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Coupling to matter: no stress-energy source enters any finite gravity node",
+      "statement": "OWED: DER-12700 varies a vacuum action; no node adds a matter term to it, so nothing yet plays the role of a source on the right side of a field equation. Owed: a declared finite matter term (for example a cost on cells or zones) added to the box Regge action, with the resulting one-equation-per-zone law stated and checked, and its terms listed.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10706",
+      "code": "GRAVITY-CONTINUUM-LIMIT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Any limit: refinement of box or simplicial complexes toward a smooth geometry",
+      "statement": "OWED: every gravity node is finite and fixed in size. No refinement sequence, convergence statement or limit toward a smooth metric is stated. Owed: a declared refinement of a box complex with a stated quantity whose change under refinement is checked; the smooth tier itself needs the real-analysis host of OWE-46.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/gravity/README.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -165786,6 +166015,96 @@
       "to": "IMG-08",
       "kind": "extends_to",
       "note": "A varied Regge action on a declared finite complex, with integer lengths on zones, is a step toward the simplicial gravity stage; length-dependent angles and any physical reading stay open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12701",
+      "kind": "supplies_terms",
+      "note": "Node DER-12701 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12702",
+      "kind": "supplies_terms",
+      "note": "Node DER-12702 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10702",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10702 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10703",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10703 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10704",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10704 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10705",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10705 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10706",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10706 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-10702",
+      "to": "DER-12701",
+      "kind": "supplies_terms",
+      "note": "DER-12701 is booked against the spin ladder terms."
+    },
+    {
+      "from": "OWE-10703",
+      "to": "DER-12702",
+      "kind": "supplies_terms",
+      "note": "DER-12702 is booked against the supplied Racah formula."
+    },
+    {
+      "from": "DER-12701",
+      "to": "DER-12702",
+      "kind": "motivates_bridge",
+      "note": "The ladder of DER-12701 is the representation the 6j symbols of DER-12702 recouple; DER-12702 does not use DER-12701."
+    },
+    {
+      "from": "DER-12700",
+      "to": "OWE-10705",
+      "kind": "motivates_bridge",
+      "note": "The box Regge action is a vacuum action; a matter term is owed."
+    },
+    {
+      "from": "DER-12700",
+      "to": "OWE-10706",
+      "kind": "motivates_bridge",
+      "note": "The box Regge action is on a fixed finite complex; any refinement or limit is owed."
+    },
+    {
+      "from": "OWE-10706",
+      "to": "OWE-46",
+      "kind": "motivates_bridge",
+      "note": "The smooth tier of any limit needs the real-analysis host of OWE-46."
+    },
+    {
+      "from": "DER-12701",
+      "to": "OWE-10704",
+      "kind": "motivates_bridge",
+      "note": "Area levels are counted in the unit of the root of the Casimir; physical units are owed."
+    },
+    {
+      "from": "DER-12702",
+      "to": "IMG-08",
+      "kind": "extends_to",
+      "note": "Exact 6j fixtures are the finite side of the Ponzano-Regge relation to simplicial gravity; that relation stays open."
     }
   ],
   "terms_catalog": {
@@ -165886,15 +166205,17 @@
     "recovered_claim_intake_2026_11_16": "OWE-3000",
     "snf_retirement_intake_2026_11_17": "OWE-7999",
     "fold_transport_receipt": "OWE-9300",
-    "box_angle_terms": "OWE-10700"
+    "box_angle_terms": "OWE-10700",
+    "su2_ladder_terms": "OWE-10702",
+    "su2_racah_terms": "OWE-10703"
   },
   "buckets": {
     "DERIVED": {
-      "count": 772,
+      "count": 774,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2634,
+      "count": 2639,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -165903,9 +166224,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14460 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2634 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2584 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3416-node derivation DAG is explicitly typed as DERIVED (772), OWED (2634), or IMAGINED (10), all 14460 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 774 derived results (checked by 14469 constructive Lean 4.33.0 theorems across 576 modules with 100% theorem coverage and Rust check programs), 2639 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2589 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3423-node derivation DAG is explicitly typed as DERIVED (774), OWED (2639), or IMAGINED (10), all 14469 theorems across 576 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
