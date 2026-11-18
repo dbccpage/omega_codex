@@ -1,0 +1,481 @@
+{
+  "schema": "omega_codex.lggr_exactrat_rerecord/1",
+  "date": "2026-11-17",
+  "why": "External review of 2026-11-17, finding 6: ExactRat fields became private, so seven LGGR Rust sources (lggr_cancellation, lggr_evaluator_residual, lggr_five_trace, lggr_full_residual, lggr_kernel_composition, lggr_metric_definitions, lggr_ngd_exposure) read num()/den() instead of the fields, and their tests no longer build unreduced or zero-denominator literals, which cannot exist outside lib.rs now. Each numerical_execution receipt that pins those bytes was run again with its recorded command and environment (Lean 4.33.0 on PATH, Linux); all 20 exited 0 with the recorded test count, except DER-9102 and DER-9105, where the name filter now also matches one later test (7 pass where 6 did). The pins in each source_custody, numerical_execution and validation file were moved to the new bytes. The files before this change are kept here byte for byte.",
+  "replaced": [
+    {
+      "path": "dag/derivations/09_information/der_364/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_364_source_custody.json",
+      "previous_sha256": "26f3109d46f555d034497642bee4c9866579ae98a04999ea9ae5bf6143678373",
+      "current_sha256": "bea2104057dd49404309ad918a10885b5d050a1712389d60bf9132b1266313ed"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9101/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9101_numerical_execution.json",
+      "previous_sha256": "c6c2f77c978f0fb4610f9caa0533b137afc34b0de0c0b1d4ab44f5e1c5b740dd",
+      "current_sha256": "f6d8c380e2ea3f0f65f6803479a9a2194018b0020f673f5b1b523bab30142eac"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9101/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9101_numerical_execution.txt",
+      "previous_sha256": "57bfc4d779cf5e49e0e1af359a908543cdc0fd19d7ee26ac8738b2c2af364fae",
+      "current_sha256": "285713cb35517d35a7a199405798f86b3dc67faee1fd842958f58f54daa5bd63"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9101/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9101_source_custody.json",
+      "previous_sha256": "5ae1a855664de9dddddca75ad8b455716c0b4ad1ee792b9536f4243b0210cd3c",
+      "current_sha256": "05d21f492f5f3b037a941f4ca8d0d31c116e7ccdbe3de36756288f07d6147822"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9102/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9102_numerical_execution.json",
+      "previous_sha256": "f594292ed56997bb1d12b0c4a6675d1aaeae8033f0b227470e7a6710f6a20ad0",
+      "current_sha256": "88bbeb89fbafd5ecb3418173dea7581f8df2209834c4442d2d14d53904522336"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9102/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9102_numerical_execution.txt",
+      "previous_sha256": "50936e825b28e46d15be273052584e9f1304a4e90a75346c2c080470028bd26b",
+      "current_sha256": "4998d34d0150cfea1faa65aa751792b908de0ae53544a29070b0a7dc74608cbb"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9102/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9102_source_custody.json",
+      "previous_sha256": "9816625977601d03329636708aa4e0e9b9a6752093510269090a3e57e4927f26",
+      "current_sha256": "4d31e086d166482a43b17e68a0b308c7f967b2ad1013ffc7347c87144f13a865"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9103/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9103_numerical_execution.json",
+      "previous_sha256": "b964c0e32698993f2242fcf365831b811920733108ef92ba4ad270bda577289a",
+      "current_sha256": "fc0b68e22b5ffc0c47731aa53761748acabfe6987ed950bb8c45f68e2bf222a0"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9103/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9103_numerical_execution.txt",
+      "previous_sha256": "ba73db891ef3b72a874a2d35591eb70a95c36190e01ec98858ff0586c830af7b",
+      "current_sha256": "88a872912297712ecc3a64bb162d7b512d205f370368b576cf1ad9fac0e55ae1"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9103/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9103_source_custody.json",
+      "previous_sha256": "6b0daa8cdcd3ff82ae78b0d07f348bb501acbd297c056a235c289903c655efad",
+      "current_sha256": "e3e7f6949e6bfe0e764be4fac2e2e030cf904662f430982678b88aa6102b7ba1"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9104/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9104_numerical_execution.json",
+      "previous_sha256": "004c114f7fbe297a3a77041ff6df8853098da0dff46024707aafc88216966057",
+      "current_sha256": "8cca0d8e163c438dac9e86a0c48cb77f7f574e27648366cd59b3c9cfbc5b5071"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9104/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9104_numerical_execution.txt",
+      "previous_sha256": "8aa50d191c8a24d1273bb2cb85a6ffdc02b4df3df84be834965d83be8529ec3b",
+      "current_sha256": "daddde1a330207f20ed8c046c992ac0cee6a5fba5fa3b0c849241ecee329b0c3"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9104/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9104_source_custody.json",
+      "previous_sha256": "ce76ad2558b7d8637b81e47f49188b813e25c358ec5b205f21df5492e7c7f039",
+      "current_sha256": "939b9d4936211fa52135418c98ca63cb2aeb9a04b717ed398af3d4a08f6caeb1"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9104/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9104_validation.json",
+      "previous_sha256": "397f76533b9bd9645d3d8ea09fbc1e23f67449f9705bec16e3e049ef07c2b62e",
+      "current_sha256": "645e63fab22370dd4290557c658eaaaa1ae544e6c09f5fc063c8ea9b93dad328"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9105/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9105_numerical_execution.json",
+      "previous_sha256": "2983b854416e362ccfe6f588e4e8e459d705cd6799f273967177b81a7b9cdec6",
+      "current_sha256": "e2344d83e66191a5c84bd8559d042a3805a793dafbf858cbdb3c620d8d9dece3"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9105/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9105_numerical_execution.txt",
+      "previous_sha256": "53322442a44f506b90daa0aeaba2fd1481fd82a027c8dc4167c5ec77b626adf5",
+      "current_sha256": "bf919aaee2e3e3d2e0ec8a901a0d6548d42d6e18b8d21f7152b2c0c1c5d742af"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9105/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9105_source_custody.json",
+      "previous_sha256": "11c0a861473e15321350541c4fce09d4fa77b361e254819de34d49fb6598abb8",
+      "current_sha256": "48568fc4114e00177af9b1bc4ff13ca3bb08da7f503ba009c2ac9290ef1203ea"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9105/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9105_validation.json",
+      "previous_sha256": "8d9d01ed457783dfe8445a378ec747e1c970acb983811426469abc80ebe0c48b",
+      "current_sha256": "c3693ae20246f94348ce53288d36f0e41c5971958b867e7022fd6c0d3420a298"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9107/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9107_numerical_execution.json",
+      "previous_sha256": "62b048569b621476e767ad339769a996e068037d8764046b69696b7ebda76f44",
+      "current_sha256": "4592d3f4a9dccce6f9f88049b4a263a523e4b94fb6c0e0cdec79c92ebf562510"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9107/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9107_numerical_execution.txt",
+      "previous_sha256": "6cecf0c41399f34d263b44b9135e87f749a9bf7b95d493400feb96ae732d2ceb",
+      "current_sha256": "80da50bd691f48ee6d169956a9ea7e86bfadf1c2df102550fd6a07f77f3203dd"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9107/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9107_source_custody.json",
+      "previous_sha256": "3ac2694b84608c9df7f2fc205aa1a01325b80bbe9ca3dbfe1855d76334bab8e4",
+      "current_sha256": "3914eac5e48260cc4ee14214c3a9a0c7efb4f0db38318648c4e6ef823dac0f6f"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9107/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9107_validation.json",
+      "previous_sha256": "b8fea34243581999902fd8dc372848797e48a6e777b1953dcc831afe55aa675a",
+      "current_sha256": "72fcac2254c413200d3f40bca62a867d20cd0f9f30a7a6920b128838e4e106c5"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9108/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9108_numerical_execution.json",
+      "previous_sha256": "823a17f036ab9df5577d28fb17e8a113548575bff056601dbff9e463ff59c38e",
+      "current_sha256": "1dc9691cabad837e161b5db686a167caf96a007b098c04f3911e21648b78d50f"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9108/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9108_numerical_execution.txt",
+      "previous_sha256": "206484703728c93ed6c4a3da9ca0b8db7749d7c181237e45c4422816d47ff115",
+      "current_sha256": "9719b6cc4bc15cec329d747093430613b57a016a75ddde9a8636bfd7b680101c"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9108/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9108_source_custody.json",
+      "previous_sha256": "e11e6bc58f7cef9c173c9b4a18b73424ee9f6f3b4a0f46171eea1cfc441b353c",
+      "current_sha256": "4d745514566897e1565ad59a7bc7b432e8ae93ab6dd6863ef7495631e704b81e"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9108/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9108_validation.json",
+      "previous_sha256": "d1994fbe54732de0eb9f5bb49e17d36ac0c37be390c8827ad68712bdaa34d1a8",
+      "current_sha256": "db12389e30cec6d8ccfbcb2dc67879bb8d04ccca1850fcba1efb69a22341e73a"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9109/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9109_numerical_execution.json",
+      "previous_sha256": "deca6d932ca8343b2a40384063bc31282d1490ececb5a91369aa8538441c391b",
+      "current_sha256": "757fb6f52f313d5613a6d726c105a08ca0947095e8e19eb797138d3cf4206aef"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9109/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9109_numerical_execution.txt",
+      "previous_sha256": "b3a9da4fd7953dd448787eefbe20d3d4bf9eec7dc56135f5fb55454796ab3b2f",
+      "current_sha256": "1d21973477b197bfc3de8cd5f0e34d145f80c366b57a2633301826f1afdc724c"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9109/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9109_source_custody.json",
+      "previous_sha256": "9fb564d8c055f254eab2a64ed0ab8e6d176c8a0b4e449b9df53e5ab1ee4d7aa7",
+      "current_sha256": "e6cd2d35787fa0deab05b0026f14a4608431d6fe7dc60b0cb793bc1eee321712"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9109/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9109_validation.json",
+      "previous_sha256": "0c8bf869b9e3648eaac5f2e55bd6b9a6c6e57818b48dc03b53ef2bd9bb5f622b",
+      "current_sha256": "2a1d88ed2b4b3d19f5ebab8bb730d3dd00ff297e09cede98a760227d614fd95c"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9110/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9110_numerical_execution.json",
+      "previous_sha256": "5b83cdb2162268f84f072f56c871e0a88c8d4dd4788d54186f8b8b5eb9963c70",
+      "current_sha256": "dce2ff302afa723d52f93292be8aac39d71e7649db88aa6a4e93bb7718b89c29"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9110/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9110_numerical_execution.txt",
+      "previous_sha256": "cec0e5bf1a63c4a0cc8e87f90710891e3ed760a6da2625b0caf7edea447be6f4",
+      "current_sha256": "2cfdf99d50a2d30d3d2b2bd908bd5794514f2a1872cd819e83707be89c691419"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9110/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9110_source_custody.json",
+      "previous_sha256": "0a35ddbf81f82c6a60d2b6c41ae0d7587c600e6f1da8ad68c03475306368c16a",
+      "current_sha256": "220e5f0f517a15f87d1721766e5384579557e95449352163b7c7f4e4d1f6dbd3"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9110/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9110_validation.json",
+      "previous_sha256": "55372b5478e1e7f967777c80ad26cad5eee3dddc4898c123d833d0a3bef7f2d5",
+      "current_sha256": "e33a414ea18eb62fed85a942d236e1423da9f9d874a661a2e1a2ee542fbd389b"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9111/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9111_numerical_execution.json",
+      "previous_sha256": "e5cd0df17f1586b5a78e6bfb7bfb91abdb4ccddf2717e29fe5842ccd95bc73cf",
+      "current_sha256": "f248f688dcf7d9b0d832b40abe60bc87f8d92c330713abd72b102041a968f3ab"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9111/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9111_numerical_execution.txt",
+      "previous_sha256": "b318cbcc54dfa35d66f59dbef8b3a367bf579af3df501c4b6f5efcbe3030a8e2",
+      "current_sha256": "8bcf9d23f82e448c8e070d123862e044311ec9599abf90dfca3898bae28b82b6"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9111/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9111_source_custody.json",
+      "previous_sha256": "ac849aceab038a14b538da641dbdcc9189469ef8aa3ce42df71416b1a85d748b",
+      "current_sha256": "4e72375c6f6a6f9c3eb8cf761adfa7792b1d06a2c90d96862b9251db51025d38"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9111/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9111_validation.json",
+      "previous_sha256": "359d123cae7b1b1d138faa32707a5d542324e794b39076153ed68b187946577b",
+      "current_sha256": "aae2ccb26e95c599db48bfef02dd50692ec45ea4c2eb3a93a260c36eedabd411"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9112/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9112_numerical_execution.json",
+      "previous_sha256": "c4fd92723d44fe69b06cbb24bb199f50324ccc2fac539c62fe75842b3aec5a77",
+      "current_sha256": "e8f1904a0deca9f1d493de49f95da60f60d060011eff394fe686e8ca85425904"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9112/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9112_numerical_execution.txt",
+      "previous_sha256": "662362ffd75e0063754216a41a8f01d621ea0868d7b8c986327591c40ceda1a8",
+      "current_sha256": "01f6e93e6fcfad0d3fd56a962dec6918d9c438311f957e88bf99115a6203a484"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9112/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9112_source_custody.json",
+      "previous_sha256": "3b6baebb599a461c5c68f52403fb31b035e59a14aacc78f4820ffa51aba8c039",
+      "current_sha256": "a5a9f59274e735903817da8c5559b4ad13ec5491d1ff31dca2a9bf94a4528e6c"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9112/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9112_validation.json",
+      "previous_sha256": "f7d8cedee0412fbc1115d17e2fd15040294735d7cc8ca09a11bac57f410412de",
+      "current_sha256": "0919e11b93508e8115e8b14a38dcef646f5ce9c3eb6ff99f32319645abcdaf8e"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9113/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9113_numerical_execution.json",
+      "previous_sha256": "e8e53f7f0e5182d37eee734ed4d7c14af109aec0e657be378af1e050f11d746d",
+      "current_sha256": "f49e1e8f871c9dbd16a9528549bb12b2eb9e56c5168140f3578264b945fcea53"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9113/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9113_numerical_execution.txt",
+      "previous_sha256": "758eeb90bb9761cd2c5951d4746c08227ed22b6ea6ecc4e5b176b7622020d0de",
+      "current_sha256": "48ae89c77dd972afbe7803a61857f589398e2a466194c0b119252bf303164812"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9113/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9113_source_custody.json",
+      "previous_sha256": "fdf6d945a1ca323c3eaa19c8531abe624d3eaee36784610e520d704c02d10f5c",
+      "current_sha256": "ce5e2f74d408b17079b336d9ca7f655b51e9db3e343a2746f02715a983bfdc38"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9113/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9113_validation.json",
+      "previous_sha256": "3e8b39abd8744db2f47d8d439e9d682ee9cb8e72304172366847a3bde76ebc5b",
+      "current_sha256": "69adcb674c791f3654e108f0dbe870b1e4e68872e71e7edc00503f3897f48a1d"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9114/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9114_numerical_execution.json",
+      "previous_sha256": "d90bf39f90c470bc6fc4f0949ef95cd9f7b1c2cfc2e627706f261c1e14eae38a",
+      "current_sha256": "78f9ba1f5389ae8ea53e5cfa4a33fbfce23f1bf008bbf73ddcc10bc774aa0f83"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9114/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9114_numerical_execution.txt",
+      "previous_sha256": "4663fee686f49529af8df2de24594c457e8f9c11c6988252965fcb0384163172",
+      "current_sha256": "2fc5d40d9eff87faa0ae29ea4ab37c2da64fe01fefd978c9e0c25f21aaef2cb3"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9114/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9114_source_custody.json",
+      "previous_sha256": "37305714bc306bc0f32b957ae6bb5bc1baf3e7898b9cd6fac1b5ea81373dd19c",
+      "current_sha256": "4b811bf7381078bf97e632e1ca87766018ab386667de971ef9c6e742a90bf938"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9114/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9114_validation.json",
+      "previous_sha256": "da6c5c5e92f71159a0b5c4050d89445bea2b78966e1453ab4b139820109872ce",
+      "current_sha256": "0c80f6bdc484dfb11ef0af101cbebb6e1970da7ff4f8b985264d1712678da708"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9115/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9115_numerical_execution.json",
+      "previous_sha256": "62289d52f5a4436f030a90c9ebf2f0b22ac37fed845e6ff2dc163ad4e03e1032",
+      "current_sha256": "7ed4e59c0faf39381aa524ee27e8bcb1d1572a0c57716440ccec08b0f364d125"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9115/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9115_numerical_execution.txt",
+      "previous_sha256": "260ccfc3fb87c89b32851693e7db67fa15ffa8f17b488492540babedabea9657",
+      "current_sha256": "e5547c4fd67c329d3c94a5c77d50c3a7f92c2a1b78f911f801369f892ee159fa"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9115/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9115_source_custody.json",
+      "previous_sha256": "fec3a3955089850f397383a92268d78961edc486df5a2b88994f8334fe1721ad",
+      "current_sha256": "d5a7d72d293b7d5dfd50c60b64a4c939c03a3e30f0e9e31a17c25eb338eb114b"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9115/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9115_validation.json",
+      "previous_sha256": "ad2942b37af47e8ed25c075594009da2c78715814f137f9340229f6fa57835df",
+      "current_sha256": "3f9a02b4aee5a5c17fa876e3211f0fb9b51916465e5362ec2d3c309baab254bb"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9116_numerical_execution.json",
+      "previous_sha256": "057f0433a24098b2f8241a89b0d1015dcb5dde8498c0cb2db7cab843fb8031ff",
+      "current_sha256": "f0ba7d6a7a7007c310ce694e725f46a918bf4e14d14c4bd09ed81f0b7d6a6b40"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9116_numerical_execution.txt",
+      "previous_sha256": "bd93262369208b9d95bdad561a86b77ebf1981c0ad40cc0b6d70254cf544cbb3",
+      "current_sha256": "de5270bbc1a279dd426dde05f42448ce1853c0b43eef07fe73561f7b92beb4cf"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9116_source_custody.json",
+      "previous_sha256": "6de74409f5b4afd72237948a92afb003d09bfc3df8ec0962f1c6a2bc6a025a40",
+      "current_sha256": "fdff45e322b72b4beecea2cb552a6282a5323db4447ef8ce9c88cce7d6d44d42"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9116/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9116_validation.json",
+      "previous_sha256": "39dd086533ea551388a33b040948f820e17947cdcf2231384568c26e82537690",
+      "current_sha256": "186e5b728cd3f074fcde4bfe4c896477846afa843051ecdca7074f5a1719e44a"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9117/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9117_numerical_execution.json",
+      "previous_sha256": "8caad6ae0af3b229a765da0830a386f2ca60d0040a1348f2a1fc3db4270c684f",
+      "current_sha256": "c7d4a39e6e189842dcf724e4322adb1f02fcdc38b427186452900632fb6dda96"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9117/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9117_numerical_execution.txt",
+      "previous_sha256": "3f1d95a44a834ca46e1c63bb89e7053337696a20f89f952625d17940ff28d734",
+      "current_sha256": "292053e3eab337c253aef29f220debd45119744345e4d0b3960a918128fc37c5"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9117/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9117_source_custody.json",
+      "previous_sha256": "9c7298a9784e57fe3e9c2727d8fcbff973e61c1e557a114eb711cc8ffa2bfb93",
+      "current_sha256": "70bfa4e217f44ffc0f890aa60cde2e7497174b303cbbc6c600b0420e623fd5f8"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9117/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9117_validation.json",
+      "previous_sha256": "76afd9532260f063605f2ceb93a55427b4b97024e3df1773c0d39b04b5dd4800",
+      "current_sha256": "a715c56fbfdf3480c146887f2cf39d18577b9e5af95c28ee275f16e55c55b3f0"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9118/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9118_numerical_execution.json",
+      "previous_sha256": "6b7eba9c5d1119680ce80901582923bdbfa941a61b4ad6182f7b3ace0b5813ad",
+      "current_sha256": "7d027057390cb1222448d40a471cff1b807d08df8ec46e1de640761a4035bb0f"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9118/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9118_numerical_execution.txt",
+      "previous_sha256": "13a3d7a942a2c401e22ff19d2ddd763f2b1d77e99a4641e1d624d1012b10d734",
+      "current_sha256": "2558192bd2e6ca7629bdb228c38f27d18047bd76854d7d2e5863c70a1c0331ee"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9118/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9118_source_custody.json",
+      "previous_sha256": "66a7916c9458bc0ad0946661f8ab75935ae8eeba9632d22b1d41f790829032d4",
+      "current_sha256": "f775482adaaf1c78cbe462793aaa278551ad3f7541a52414ff78732359abd5d4"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9118/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9118_validation.json",
+      "previous_sha256": "c26243c6db08c27c259d82861f5d98ed5d56cb6eff6fc1004a26332f7d09b888",
+      "current_sha256": "58f82f023d1401a72e33df48f3b0a3192182b29a94bdb687ab9aad4e97846b6f"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9119/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9119_numerical_execution.json",
+      "previous_sha256": "f8b68e11684dc45ffdeec536bda409f6a944f798ee72243c1d0e20fccf5c86a5",
+      "current_sha256": "3df2bd6aaa4a7931c5773bf27a19672b28181f5ad72f5b422cae58832420e240"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9119/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9119_numerical_execution.txt",
+      "previous_sha256": "dcc0da7138801a9acc4649ef50156d5649ce2fa6f768f4d28d54c61ae9677343",
+      "current_sha256": "dab8a3e3f509d45f07956398cf1ee24a489dfbe509a74cef360919e9a9632def"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9119/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9119_source_custody.json",
+      "previous_sha256": "f63d9408a6a0553e49dba757ee70abab06f68bb59d6a4f57662b1027c6d4af88",
+      "current_sha256": "3cb151bd003f3be31b8345211107912178602a2256961b32809a00e938ced3a5"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9119/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9119_validation.json",
+      "previous_sha256": "1579b0e73e7eba01bd83778eee77865b913811dcb10a8f5a70998ac59150c8bb",
+      "current_sha256": "5d553ebe7358ecd7df4a2d876423a59b487d325c0af7c5a94c839e79eefc0161"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9120/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9120_numerical_execution.json",
+      "previous_sha256": "2d87cbc897e29772f3fd80598df716c99377e958ae935d1cad9a6fd84529f86a",
+      "current_sha256": "3836277690e6ff311a710f64bdf355958eda926e39ed7f0ef0132160a4541dfe"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9120/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9120_numerical_execution.txt",
+      "previous_sha256": "e3fc29575cb094e6a35d9156fc300bd714dca5672a7c87a34804ab497f3efe7f",
+      "current_sha256": "3f92755fcf0179fed37ea7972f056633c11491572209a46c044aa67e98012f8c"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9120/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9120_source_custody.json",
+      "previous_sha256": "874741d191c31f763cbac51d294f012f29af8fc88e0e4e3eac4c43650fef99d8",
+      "current_sha256": "a73aa131da5080a066fbf8a73bf254854fa7e39ee2004a3219d102ddaee4f2bd"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9120/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9120_validation.json",
+      "previous_sha256": "98439cac540a6136a70f65ae103e741de9133b4cf5997a14eb397bc747149008",
+      "current_sha256": "636614903ce769495647d1be2182f41c5accd4169855886ea3da9c11ad0385b5"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9122/evidence/numerical_execution.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9122_numerical_execution.json",
+      "previous_sha256": "43fb25bd899c179fffc9d044527026e31da91a40e95a875125aa8c4ba2d46f07",
+      "current_sha256": "dddfa6ca9bf8ff33e2a3f5b32891d13caa2b86b120eb72befef798ce943e219f"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9122/evidence/numerical_execution.txt",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9122_numerical_execution.txt",
+      "previous_sha256": "448e2046db3a9f016000db25036b645499cdb21e07f3c99791947ab6aa983b6d",
+      "current_sha256": "c77b435e4a903b24bd3e1b64aa59c8da27ec6bf7965eb33765886d140fe366e8"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9122/evidence/source_custody.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9122_source_custody.json",
+      "previous_sha256": "d264c56144d640be9925b303037c1c7c2d5b8bdc43ca2a06ef7cce856eee0b21",
+      "current_sha256": "763803e618f4e985e15defb3ee9bf8d908705872e93f09be77dd429e848511f8"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9122/evidence/validation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9122_validation.json",
+      "previous_sha256": "42278ca29229b37306c180fec920f91843676a0151fbc1cebc7a42ee1ca9b5bf",
+      "current_sha256": "fa15cc439968a2956f57744ba5f863b6c1929d318c433c8546e6761dd03e9de9"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/integration_inputs_u0_relocation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_lggr_minimax_recovery_integration_inputs_u0_relocation.json",
+      "previous_sha256": "e8c262e5dbdd6edb1b4baa840b87be682a9fda837c9bf21d6ceb79ed0ed9c570",
+      "current_sha256": "8e17b554e01b579c06f274722a2cdc1d03bc459acaa6a7ea3a7158e18467fa47"
+    }
+  ]
+}

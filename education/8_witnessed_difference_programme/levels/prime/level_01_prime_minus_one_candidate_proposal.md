@@ -131,7 +131,7 @@ pub enum CandidateStatus {
 ```
 Notice that `CandidateStatus` has only one variant: `ProposedOnly`. There is deliberately no variant for "Admitted" on this struct; admission requires passing through the Prime 000 admission gate which outputs a distinct Rust type [`AdmittedDeclaration`](../../../../../omega_engine/crates_rs/omega_wdp/src/prime_algos/prime_algorithm_0_admission.rs).
 
-### Python Reference: [`oe_prime_algorithms.py`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py#L1098-L1125)
+### Python Reference: [`oe_prime_algorithms.py`](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py#L1098-L1125)
 
 ```python
 @dataclass(frozen=True)

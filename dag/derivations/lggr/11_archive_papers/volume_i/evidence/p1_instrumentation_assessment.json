@@ -134,7 +134,7 @@
     "source_record": {
       "kind": "CLAIM_LEDGER_ROW",
       "source_id": "P1",
-      "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "start_line": 83,
       "end_line": 83,
       "sha256": "da7b31622cf90f174731db72400caa0c233996b2464c504a1ee1654902e08272",
@@ -149,13 +149,13 @@
     },
     "preserved_sources": [
       {
-        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-        "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "sha256_raw": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
       },
       {
-        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-        "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256_raw": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
       }
     ],
@@ -244,7 +244,7 @@
           "demo_green_mixed"
         ],
         "correspondence": "REUSABLE_FINITE_ACCOUNTING_NOT_BENCHMARK_INSTRUMENTATION",
-        "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "does_not_discharge": "Theorem begins with supplied verdicts and traces; it does not implement or justify the selected benchmark evaluator split or provide held-out observations."
       },
       {
@@ -438,12 +438,12 @@
     "independent_review": false,
     "source_inputs": [
       {
-        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "source_matches": true
       },
       {
-        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "source_matches": true
       }
@@ -454,7 +454,7 @@
       {
         "id": "DER-162",
         "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-        "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
         "equals_remote_main": true
       },
       {

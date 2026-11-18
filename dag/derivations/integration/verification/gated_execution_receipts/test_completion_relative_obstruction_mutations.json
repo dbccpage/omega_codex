@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_completion_relative_obstruction_verification.json": "d3a2ec820d97c1d45ef71ff297c021686a47012ba24fa404de46fb654cf2d0f5",
-    "lean4/WitnessedDifference/CompletionRelativeObstruction.lean": "534a6cfc8128ae6a23be0bc67d1001529f78435d64a72277470ab764ded2f552",
+    "lean4/WitnessedDifference/CompletionRelativeObstruction.lean": "d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d",
     "tests/test_completion_relative_obstruction_mutations.py": "22324581a709b13f0da200a6b7e281c53edde716d0b9d2ada55c32ecabfd1ccf"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

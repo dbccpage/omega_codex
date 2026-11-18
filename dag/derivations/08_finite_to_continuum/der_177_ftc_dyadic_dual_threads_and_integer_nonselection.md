@@ -75,7 +75,7 @@ Keep the 12 theorems of `FiniteToContinuum.DyadicDualThreads` (`lean4/FiniteToCo
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.DyadicDualThreads`
 - **Source File**: `lean4/FiniteToContinuum/DyadicDualThreads.lean`
-- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json` (`verified`: true; `theorems_checked`: 12; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `50950716f6f3c799ea62d3e1d37ad7ab8cb3a24e8759f2f778cde219c63e179b`)
+- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json` (`verified`: true; `theorems_checked`: 12; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6`)
 - **Direct imports recorded in the receipt**: `lean4/WitnessedDifference/DyadicPresentation.lean`
 - **Legacy source and differences**: Per the node statement and the Lean header, new statements for stage 2 of `atlas/finite_to_continuum/code/pontryagin_duality.py`, which records the passage to an unbounded period as a modelling choice, and for the first point of section 4 of `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md`, written there and not mechanized. The note is present in this checkout; `pontryagin_duality.py` is not.
 

@@ -5,7 +5,7 @@
   "platform": "Windows-11-10.0.26300-SP0",
   "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
-  "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+  "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
   "corpus_sha256": "2823891978ea5672a522b6cb18954f74d32eb1e1e8627dba0b4847225307c989",
   "driver_sha256": "2289f039270393943e2a9bd992163a2313011664493c8a39e9db863d6542ff65",
   "reference_sha256": "492988c7cace87dea17d83a32ea3340e3a5da90368c4c10a7f9dd5a8f42b4a73",

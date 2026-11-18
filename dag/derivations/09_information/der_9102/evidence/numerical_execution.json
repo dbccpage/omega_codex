@@ -1,9 +1,9 @@
 {
   "schema": "omega_codex.lggr_d2_numerical_execution/1",
-  "date": "2026-11-14",
+  "date": "2026-11-17",
   "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information d2_ -- --include-ignored",
   "exit_code": 0,
-  "tests_passed": 6,
+  "tests_passed": 7,
   "tests_ignored": 0,
   "cases": {
     "integer": 8192,
@@ -11,12 +11,13 @@
   },
   "source_sha256_lf": {
     "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
-    "code/rust/src/spine/information/lggr_evaluator_residual.rs": "9fcc0abd9a3edf4f57c73ffbae120fd428e1422d329cb19457ab0d683940c45b",
+    "code/rust/src/spine/information/lggr_evaluator_residual.rs": "60ecbdeb7f3d57a5c73900cc98f286091c2fab8029b5c770249f9ed5436edd4d",
     "code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs": "9afe54333a809667cc350d9984a09c450768e0dea0cad8e2c951937af48419f1",
     "dag/derivations/09_information/der_9102/evidence/D2Oracle.lean": "68747d067de83abe9e8678994719d248fc369676d30f9998a2948e03045bc429",
     "dag/derivations/09_information/der_9102/evidence/comparison.tsv": "c62076ae6de224216fe7b534fc4f4e0a4aad46d7691174d41417d1372d545713",
     "dag/derivations/09_information/der_9102/evidence/theorem_types.txt": "b71dd3f52bef56213598a8db71382918c94d4be2a79bf6efafd3ccdb14cc2f86"
   },
-  "log_sha256": "50936e825b28e46d15be273052584e9f1304a4e90a75346c2c080470028bd26b",
-  "scope": "Executed independent Lean oracle and Rust validator on the declared six-path fixture, plus malformed G1/G2 and arithmetic controls. This is bounded numerical evidence, not a real-exponential realization."
+  "log_sha256": "4998d34d0150cfea1faa65aa751792b908de0ae53544a29070b0a7dc74608cbb",
+  "scope": "Executed independent Lean oracle and Rust validator on the declared six-path fixture, plus malformed G1/G2 and arithmetic controls. This is bounded numerical evidence, not a real-exponential realization.",
+  "rerecord_note": "Run again on 2026-11-17 after ExactRat fields became private. The name filter now also matches lggr_full_residual::tests::d3_reduces_to_d2_when_g2_holds (its name contains d2_), a test added after the first recording, so 7 tests pass where 6 did; the six recorded tests all pass."
 }

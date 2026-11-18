@@ -1,0 +1,74 @@
+{
+  "schema": "omega_codex.lggr_c1_custody/1",
+  "source_repository": "dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "156b9733b32a613d63dbfe57baf9b8bf7d449198",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+      "sha256": "330d286aefd956358a0a059d3781f9f80815440f62216d9b91ec0af561bc9aa5",
+      "bytes": 9530
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    }
+  ],
+  "source_reuse": {
+    "source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+    "target": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+    "start_marker": "/-- Explicit type-level",
+    "end_marker": "/-- Flat Cartesian",
+    "active_end_marker": "/-- An independently supplied",
+    "transformations": [
+      "Relocate namespace PaperAE004 to WitnessedDifference.LggrIKernelComposition.",
+      "Remove the local equivalence infix declaration; spell the result type as Equiv (...) (...) to avoid inherited notation ambiguity.",
+      "Definitions and the g1_set_isomorphism proof terms are unchanged."
+    ]
+  },
+  "omega_proof_reuse": [
+    "PathSum.sum_congr",
+    "PathSum.sum_map",
+    "PathSum.sum_flatMap",
+    "PathSum.sum_mul",
+    "PathSum.mul_sum"
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "sha256_lf": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
+      "sha256_lf": "082f9d5834e2450994f78399cc2ee79002c17280c41ecdf813de16e83e00b5f1"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
+      "sha256_lf": "ae6016c04d21bc6a2459cf7be55e59ee36fc3f62d79db5d032150fccdb8bc532"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9101/evidence/C1Oracle.lean",
+      "sha256_lf": "1d5e6855669775921cb624fbb6c32bf9216f2d026777df7db9bdb06ed4eac0d8"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9101/evidence/comparison.tsv",
+      "sha256_lf": "ab561f9ddef0de7816a2787a0c1e59566b22d65c583105ab2eca730a3b202656"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9101/evidence/theorem_types.txt",
+      "sha256_lf": "c9bed4aea6670fe6d2f06c14c239db8745ba0b74ff686e8569833ab973c21795"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "scope": "C1 / Theorem 1 conditional finite composition with complete corpora. No real-exponential instance or full Volume I package migration is asserted.",
+  "omega_integrated_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+}

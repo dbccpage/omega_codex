@@ -6,7 +6,7 @@ Counts: files 39, carried 26, partial 0, absent 0, reference-only 13, do-not-imp
 
 Criterion: a `paper.md` or `claim_ledger.md` is carried when the atlas archive file was opened and its newline-normalized text equals the pin. That is an archive of the file, not a Lean reconstruction. Lean and DAG coverage is partial inside those archived files and is listed under highest-value claims, not as a second status. A wave-report mention was not treated as carried. `change_log.md` is a log. IdentificationUndo (tenth/twelfth) was not mapped.
 
-Archive root, abbreviated `ARC`: `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/paper/`.
+Archive root, abbreviated `ARC`: `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/paper/`.
 
 | source path | one-line role | status | omega path(s) opened | DAG ids | destination | deletion blocker |
 |---|---|---|---|---|---|---|

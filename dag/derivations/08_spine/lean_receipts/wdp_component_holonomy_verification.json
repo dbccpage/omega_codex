@@ -10,16 +10,31 @@
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 3,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
     "root_loop_pairs_iff": [],
+    "transport_to_representative": [],
+    "transport_across_arrow": [],
     "component_values_iff_unique_section": [
       "Quot.sound"
+    ],
+    "signed_iso_eq": [],
+    "based_at": [
+      "propext"
+    ],
+    "based_natural": [
+      "propext"
+    ],
+    "loop_fixes_with_sign": [
+      "propext"
+    ],
+    "sign_family_local": [
+      "propext"
     ],
     "unrestricted_gluing_implies_weak_excluded_middle": [
       "propext"

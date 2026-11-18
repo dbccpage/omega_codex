@@ -438,7 +438,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/CurvatureCochain.lean"
+    "ref": "atlas/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/CurvatureCochain.lean"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Atlas copy only, Mathlib-based; core port gives the real content of TFQ-0601 and DER-54 (d1 d0=0 is exactly functoriality)."
@@ -455,7 +455,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/CurvatureCochain.lean"
+    "ref": "atlas/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/CurvatureCochain.lean"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Section-level d2 formula absent from Omega Lean."
@@ -559,7 +559,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean"
+    "ref": "atlas/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean"
    },
    "verdict": "REFERENCE",
    "reason": "Depends on the DGA port; defer."
@@ -640,7 +640,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code; code/python/src/po/covering_edge.py"
+    "ref": "atlas/projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code; code/python/src/po/covering_edge.py"
    },
    "verdict": "REFERENCE",
    "reason": "Archived in atlas and partly ported to code/python/src/po; no new check beyond the countermodels above."

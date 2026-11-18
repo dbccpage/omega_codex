@@ -67,7 +67,7 @@ In lean4/WitnessedDifference/LocalCompatibility.lean, constructs the Classical.c
 Separately record the restriction lemma, the Boolean triangle theorem and the Rust pair checks. The restriction lemma takes sections obtained from one global assignment. The triangle theorem takes the three explicit Boolean predicates.
 
 ### 1.5 Claim Hygiene Scope
-The overlap concerns the single three-window Boolean example shared with [L035-B11](../../../atlas/archive/000_finite_obstruction_calculus/008_lggr_quantum_observer_presheaf/claim_ledger.md#foc-035-claim-ledger). DER-52 covers this example. The all-length section criterion, arc-cover conclusions and noncontextual fraction in the archived row lie outside this result.
+The overlap concerns the single three-window Boolean example shared with [L035-B11](../../../atlas/archive/020_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/claim_ledger.md#foc-035-claim-ledger). DER-52 covers this example. The all-length section criterion, arc-cover conclusions and noncontextual fraction in the archived row lie outside this result.
 
 ---
 

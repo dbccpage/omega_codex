@@ -1,7 +1,7 @@
 {
   "schema": "lggr.active_replay/1",
   "receipt": "dag/derivations/11_archive_papers/volume_i/evidence/replays/1794725334-27888/replay_receipt.json",
-  "sha256": "8bc802ce0308db0b837ed634b5cdce9eb6e4cbd6e3a51a57273b96d622493b4e",
+  "sha256": "cb1724fc8c53033358dc695b87f6e2945d93d4740b9f31b15da73fe451c735b0",
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "omega_commit": "53b5e882f67eac35121c11d5d64a1ed52d9f3694",
   "selection": "Explicitly selected after successful isolated proof replay; original receipt remains unchanged."

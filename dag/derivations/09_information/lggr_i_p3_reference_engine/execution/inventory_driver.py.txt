@@ -2,7 +2,7 @@ import ast, json, hashlib
 from pathlib import Path
 root = Path.cwd()
 d = root / 'dag/derivations/09_information/lggr_i_p3_reference_engine'
-p = root / 'atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py'
+p = root / 'atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py'
 s = p.read_text(encoding='utf-8-sig')
 tree = ast.parse(s)
 rows = []

@@ -27,13 +27,13 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing).
+**Package:** [`genesis_ongoing`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing).
 
 ![Level 01: a second relation, derivations 8 and 9](../_images/genesis_ongoing_01_relation_embedding.svg)
 
 The drawing `genesis_ongoing_01_relation_embedding.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
-Derivation 8, [`paper/eighth/paper.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/paper/eighth/paper.md), starts from `arb` once and adds a second relation `s`. Derivation 9, [`paper/ninth/paper.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/paper/ninth/paper.md), uses two relations and an empty beginning.
+Derivation 8, [`paper/eighth/paper.md`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/paper/eighth/paper.md), starts from `arb` once and adds a second relation `s`. Derivation 9, [`paper/ninth/paper.md`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/paper/ninth/paper.md), uses two relations and an empty beginning.
 
 `lean4/Ninth/State.lean` has `theorem proj_ofR9_false (m : NSt) : m.ofR.proj false = m := rfl`. The equality is definitional. The same file has `theorem swap9_swap (s : NDSt) : s.swap.swap = s`.
 
@@ -49,9 +49,9 @@ The working notes for derivations 8 and 9 detail the semantic shift of adding re
 
 ## Files
 
-- [`paper/eighth/paper.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/paper/eighth/paper.md)
-- [`paper/ninth/paper.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/paper/ninth/paper.md)
-- [`research/eighth/reading_the_seed.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/research/eighth/reading_the_seed.md)
-- [`research/ninth/reading_the_seed.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/research/ninth/reading_the_seed.md)
-- [`lean4/Ninth/State.lean`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/lean4/Ninth/State.lean)
-- [`lean4/Eighth/State.lean`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/lean4/Eighth/State.lean)
+- [`paper/eighth/paper.md`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/paper/eighth/paper.md)
+- [`paper/ninth/paper.md`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/paper/ninth/paper.md)
+- [`research/eighth/reading_the_seed.md`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/research/eighth/reading_the_seed.md)
+- [`research/ninth/reading_the_seed.md`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/research/ninth/reading_the_seed.md)
+- [`lean4/Ninth/State.lean`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/lean4/Ninth/State.lean)
+- [`lean4/Eighth/State.lean`](/atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/lean4/Eighth/State.lean)

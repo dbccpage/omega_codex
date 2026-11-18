@@ -5,7 +5,7 @@ were relocated intact from the proposals directory. They are retained as researc
 questions, not active proof evidence or a completed LGGR derivation.
 
 The motivating source result is existing DAG/Atlas record **LGGR-P003-C6** in
-[Representation Abundance](../../../atlas/archive/papers/003_representation_abundance_is_not_physical_authority/).
+[Representation Abundance](../../../atlas/archive/papers/090_representation_abundance_is_not_physical_authority/).
 Its scalar cycle bound does not prove the proposal's orthogonal Jacobian identity,
 finite-angle bound, or remainder estimate. No dependency edge or new DAG node is added.
 

@@ -1,0 +1,104 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/QuadraticMassKeeping.lean",
+  "source_sha256": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 31,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "zero_add": [],
+    "add_right_cancel": [],
+    "mul_zero": [],
+    "neg_unique": [],
+    "mul_neg_one": [],
+    "shift_sum": [],
+    "periodic_shift": [],
+    "mul_sum": [],
+    "pow_add": [
+      "propext"
+    ],
+    "one_pow": [
+      "propext"
+    ],
+    "pow_mul": [
+      "propext"
+    ],
+    "pow_mod": [
+      "propext"
+    ],
+    "zp_congr": [
+      "propext"
+    ],
+    "zp_zero": [],
+    "zp_nat": [
+      "propext"
+    ],
+    "toNat_emod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zp_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zp_mul_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "geom_zero": [
+      "Quot.sound"
+    ],
+    "zp_ne_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "row_orth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "row_diag": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quad_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_periodic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "plane_wave": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nzd": [
+      "propext"
+    ],
+    "ord3": [
+      "propext"
+    ],
+    "euclid3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not2": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
