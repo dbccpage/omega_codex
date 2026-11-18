@@ -409,10 +409,33 @@ fn explicit_refusal_paths_overflow_domain_and_malformed_models() {
         FiniteWPath::new_checked(xor.clone(), xor.clone(), vec![1, 0], vec![0, 1]).expect("neg");
     assert!(trans2(&refl2(&id_xor), &refl2(&neg_xor)).is_err());
 
-    // Readout transport wrong-length refusals
+    // Readout transport wrong-length and extra-key refusals
     assert!(transport_carrier_readout(&id_xor, &[1]).is_err());
     assert!(transport_res_readout(&id_xor, &[1, 2, 3]).is_err());
     assert!(transport_pair_readout(&id_xor, &BTreeMap::new()).is_err());
+    let mut extra_pairs = BTreeMap::new();
+    extra_pairs.insert((0, 1), 10);
+    extra_pairs.insert((1, 0), 20);
+    assert!(transport_pair_readout(&id_xor, &extra_pairs).is_ok());
+    extra_pairs.insert((0, 0), 30);
+    assert!(transport_pair_readout(&id_xor, &extra_pairs).is_err());
     assert!(is_aut_invariant_readout(&xor, &[1]).is_err());
     assert!(is_fibre_constant(&[0, 0], &[1]).is_err());
+
+    // Struct-literal FiniteWPath violating delta_transport / zero_transport refused across APIs
+    let forged_wpath = FiniteWPath {
+        src: xor.clone(),
+        tgt: xor.clone(),
+        car: FiniteBij::from_fwd(vec![0, 1]).expect("bij"),
+        res: FiniteBij::from_fwd(vec![1, 0]).expect("flip zero/nonzero"),
+    };
+    assert!(forged_wpath.validate().is_err());
+    assert!(forged_wpath.inv_path().is_err());
+    assert!(forged_wpath.comp_path(&id_xor).is_err());
+    assert!(id_xor.comp_path(&forged_wpath).is_err());
+    assert!(forged_wpath.map_nonzero_pairs().is_err());
+    assert!(wpath2_between(&forged_wpath, &id_xor).is_err());
+    assert!(derive_bwd_homotopies(&refl2(&forged_wpath)).is_err());
+    assert!(transport_carrier_readout(&forged_wpath, &[1, 2]).is_err());
+    assert!(transport_res_readout(&forged_wpath, &[1, 2]).is_err());
 }

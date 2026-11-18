@@ -579,6 +579,26 @@ roots = [
   "WitnessedDifference.InnerSeparability",
   # Where the unit of the square readout comes from (DER-12305)
   "WitnessedDifference.UnitCalibration",
+  "WitnessedDifference.LeftTailMinimality",
+  "WitnessedDifference.FormerTwonessBoundary",
+  "WitnessedDifference.ChoicePrinciplePrices",
+  "WitnessedDifference.CodeUniverse",
+  "WitnessedDifference.WCodeSuccession",
+  "WitnessedDifference.SuccessionTranslationTotals",
+  "WitnessedDifference.WitnessedIdentityGroupoid",
+  "WitnessedDifference.ReadoutPathDescent",
+  "WitnessedDifference.WitnessedUnivalencePrice",
+  "WitnessedDifference.CoherentPresentation2Groupoid",
+  "WitnessedDifference.RelatedFamily2Groupoid",
+  "WitnessedDifference.MonoidalAssociatorObstruction",
+  "WitnessedDifference.GraphTallyCohomology",
+  "WitnessedDifference.CechContextCohomology",
+  "WitnessedDifference.LocalGlobalObstructionSchema",
+  "WitnessedDifference.SimplicialCochainComplexSlice",
+  "WitnessedDifference.InnerSeparabilityCountermodel",
+  "WitnessedDifference.BornReadoutCharacterization",
+  "WitnessedDifference.QuadraticPathHolonomy",
+  "WitnessedDifference.ClassicalZeroClassRetract",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",
@@ -979,83 +999,3 @@ roots = [
   # Diagonal retraction on Z[i] matrices (DER-12400); core only.
   "BornObserver.DiagonalRetraction"
 ]
-
-[[lean_lib]]
-name = "WitnessedDifference.LeftTailMinimality"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.FormerTwonessBoundary"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.ChoicePrinciplePrices"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.CodeUniverse"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.WCodeSuccession"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.SuccessionTranslationTotals"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.WitnessedIdentityGroupoid"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.ReadoutPathDescent"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.WitnessedUnivalencePrice"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.CoherentPresentation2Groupoid"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.RelatedFamily2Groupoid"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.MonoidalAssociatorObstruction"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.GraphTallyCohomology"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.CechContextCohomology"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.LocalGlobalObstructionSchema"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.SimplicialCochainComplexSlice"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.InnerSeparabilityCountermodel"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.BornReadoutCharacterization"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.QuadraticPathHolonomy"
-srcDir = "lean4"
-
-[[lean_lib]]
-name = "WitnessedDifference.ClassicalZeroClassRetract"
-srcDir = "lean4"
