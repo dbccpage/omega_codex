@@ -4,6 +4,14 @@
 
 An external review at fd79b734 named statements that say something other than their recorded Lean theorems. Eight are restated to what the theorems carry: [TFQ-0566](atlas_claim_ledger.md#tfq-0566), [TFQ-0606](atlas_claim_ledger.md#tfq-0606), [TFQ-0610](atlas_claim_ledger.md#tfq-0610), [TFQ-0611](atlas_claim_ledger.md#tfq-0611), [TFQ-0612](atlas_claim_ledger.md#tfq-0612), [DER-10](atlas_claim_ledger.md#der-10), [DER-33](atlas_claim_ledger.md#der-33) and [DER-67](atlas_claim_ledger.md#der-67). The TFQ-0612 derivation now puts the Jordan product and Lie bracket on the ambient Hermitian space; the trace-one slice is not closed under them. Each DAG node may now carry a `claim_alignment` record (`MATCHED`, `MISMATCH`, `UNREVIEWED`), kept apart from the Lean, Rust and prose facets; the eight restated nodes are `MATCHED`, and [TFQ-0003](atlas_claim_ledger.md#tfq-0003) and [DER-04](atlas_claim_ledger.md#der-04) are `MISMATCH` and so no longer counted as perfected. No Lean file changed.
 
+## Maps test, first run (Milestone 2)
+
+[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+
+Added the Lean module OmegaCodex.ReadoutDescent (16 theorems, propext only), the Rust checker code/rust/src/presentation/maps_test.rs and its runner, and two run receipts. Run 001 checked 5,146 claims on Z/n, n <= 24, with no disagreement; off the terms all 216 descents with d not dividing m had m = n, which led to the general theorem mod_descends_iff_general, checked in run 002 (5,673 claims, no disagreement). Nothing was deleted.
+
+[DER-12201](atlas_claim_ledger.md#der-12201) adds run 003 on phase histograms (Lean module OmegaCodex.HistogramDescent, 10 theorems): Flat descends to Z[x]/(Phi_p) and not to F_11, and the F_l report factors through the characteristic-zero one iff Phi_p(z) = 0 mod l, the converse found by the run. [OWE-10200](atlas_claim_ledger.md#owe-10200) is narrowed to the families still owed.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

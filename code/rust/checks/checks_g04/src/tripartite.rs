@@ -728,7 +728,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     let (matched, mismatched) = (aligned("MATCHED"), aligned("MISMATCH"));
     if !matched.is_empty() || !mismatched.is_empty() {
         b1.push(format!(
-            "Claim alignment is recorded separately from the facets: `MATCHED` (statement compared with the recorded theorems and found or restated to agree), `MISMATCH` (statement says more than, or other than, the recorded evidence; such a node is not classified `PERFECTED`), and `UNREVIEWED` for every node without a record. `MATCHED`: {}. `MISMATCH`: {}.",
+            "Claim alignment is recorded separately from the facets: `MATCHED` (statement compared with the recorded theorems and found or restated to agree), `MISMATCH` (statement says more than, or other than, the recorded evidence; such a node is not classified `PERFECTED`), and `UNREVIEWED` for every node without a record. An `UNREVIEWED` node can still be `PERFECTED`: that class counts facets (Lean, Rust, receipts), not a comparison of the statement with its evidence, so the perfected count is not a claim that every perfected statement has been compared with its theorems. `MATCHED`: {}. `MISMATCH`: {}.",
             if matched.is_empty() { "None".to_string() } else { ticked(&matched) },
             if mismatched.is_empty() { "None".to_string() } else { ticked(&mismatched) }
         ));

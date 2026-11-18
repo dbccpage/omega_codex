@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 3413 Derivation DAG Nodes",
-  "generated_at": "2026-11-18T01:03:44.836893+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 3417 Derivation DAG Nodes",
+  "generated_at": "2026-11-18T01:26:18.987063+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3413 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3417 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,10 +133,10 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 3413,
-    "perfected_nodes": 687,
+    "total_nodes_audited": 3417,
+    "perfected_nodes": 689,
     "conditionally_perfected_nodes": 9,
-    "non_perfected_nodes": 2717,
+    "non_perfected_nodes": 2719,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 196,
+    "existing_tests_with_sufficient_execution_evidence": 198,
     "existing_tests_with_insufficient_execution_evidence": 162
   },
   "nodes": {
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 854
+        "outgoing_edge_count": 858
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 854.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 858.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4108,14 +4108,14 @@
         "[Adversary 1 - Formal Soundness] Constructive Lean formalization of diamond-to-root boundary reduction",
         "[Adversary 1 - Formal Soundness] Python unit test verifying diamond interval intersections.",
         "[Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-05 (PG-R-GAP-DIAMOND-TO-ROOT).",
-        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['pg_r_gap_diamond_to_root_admission'] triggers explicit validation failure.",
+        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['pg_r_gap_diamond_to_root_terms'] triggers explicit validation failure.",
         "[Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-05."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test connecting OWE-05 to DER-32 genesis construction.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['OWE-02'] satisfy type preconditions and invariants of OWE-05.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that OWE-05 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['pg_r_gap_diamond_to_root_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['pg_r_gap_diamond_to_root_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Verification of diamond-based event propagation reaching the root mark.",
@@ -4170,14 +4170,14 @@
         "[Adversary 1 - Formal Soundness] Lean formalization of endogenous single-carrier expansion",
         "[Adversary 1 - Formal Soundness] Python unit test testing non-product 3-state state machine.",
         "[Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-06 (PG-R-GAP-GENESIS-TO-WINDOW).",
-        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['pg_r_gap_genesis_to_window_admission'] triggers explicit validation failure.",
+        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['pg_r_gap_genesis_to_window_terms'] triggers explicit validation failure.",
         "[Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-06."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test between OWE-06 and DER-29 pair quotient.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-04', 'DER-29'] satisfy type preconditions and invariants of OWE-06.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that OWE-06 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['pg_r_gap_genesis_to_window_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['pg_r_gap_genesis_to_window_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Verification of single-copy carrier growth without product-space embedding.",
@@ -4232,14 +4232,14 @@
         "[Adversary 1 - Formal Soundness] Lean constructive formalization of endogenous rule acquisition on n-state carriers",
         "[Adversary 1 - Formal Soundness] Python unit test simulating autonomous witness generation without external inputs.",
         "[Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-07 (N21-N22-INTERNAL-WITNESSING-AND-PERSISTENCE).",
-        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['operational_witness_acquisition_invocation_admission'] triggers explicit validation failure.",
+        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['operational_witness_acquisition_invocation_terms'] triggers explicit validation failure.",
         "[Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-07."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test linking OWE-07 resolution to conditional node DER-23.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-06', 'DER-56'] satisfy type preconditions and invariants of OWE-07.",
         "[Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-07 satisfy input contracts for dependent nodes ['DER-23'].",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['operational_witness_acquisition_invocation_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['operational_witness_acquisition_invocation_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Multi-step run demonstrating autonomous rule generation without constructor splitting.",
@@ -4295,14 +4295,14 @@
         "[Adversary 1 - Formal Soundness] Lean theorem establishing endogenous necessity of 2-step irreflexivity",
         "[Adversary 1 - Formal Soundness] Python property-based test testing holonomy across all 2-step lifts.",
         "[Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-08 (N19-N20-TEN-STICK-REFLECTION-AND-FOUR-STEP-LIFT).",
-        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['ten_stick_carrier_and_period_four_necessity_admission'] triggers explicit validation failure.",
+        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['ten_stick_carrier_and_period_four_necessity_terms'] triggers explicit validation failure.",
         "[Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-08."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test linking OWE-08 discharge to conditional node DER-22.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-03', 'DER-25', 'DER-56'] satisfy type preconditions and invariants of OWE-08.",
         "[Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-08 satisfy input contracts for dependent nodes ['DER-22', 'OWE-10'].",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['ten_stick_carrier_and_period_four_necessity_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['ten_stick_carrier_and_period_four_necessity_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Verification of end-to-end phase evolution under endogenous sheet-flip forcing.",
@@ -4357,14 +4357,14 @@
         "[Adversary 1 - Formal Soundness] Lean theorem establishing full Cramer rule solvability for k-orbit calibration",
         "[Adversary 1 - Formal Soundness] Python unit test testing weight calibration on random non-edge-transitive graphs.",
         "[Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-09 (L1-R-RESIDUAL-TO-WEIGHTS).",
-        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['canonical_admissibility_pricing_functional_admission'] triggers explicit validation failure.",
+        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['canonical_admissibility_pricing_functional_terms'] triggers explicit validation failure.",
         "[Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-09."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test connecting OWE-09 weight calibration with DER-27 orbit cochain weights.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-14', 'DER-27', 'DER-56'] satisfy type preconditions and invariants of OWE-09.",
         "[Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-09 satisfy input contracts for dependent nodes ['IMG-03'].",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['canonical_admissibility_pricing_functional_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['canonical_admissibility_pricing_functional_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Full calibration pipeline taking cycle costs and outputting calibrated edge weights for L1 minimization.",
@@ -4419,14 +4419,14 @@
         "[Adversary 1 - Formal Soundness] Constructive Lean formalization of Cauchy completeness on discrete metric quotients",
         "[Adversary 1 - Formal Soundness] Python numerical test checking continuum convergence rates.",
         "[Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-10 (N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION).",
-        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['infinite_completion_admission'] triggers explicit validation failure.",
+        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['infinite_completion_terms'] triggers explicit validation failure.",
         "[Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-10."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test between OWE-10 and DER-21 profile preorder equivalence.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['OWE-08', 'DER-30', 'DER-55'] satisfy type preconditions and invariants of OWE-10.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that OWE-10 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['infinite_completion_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['infinite_completion_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Continuum scaling limit test checking convergence of discrete defect sums to smooth integrals.",
@@ -4482,14 +4482,14 @@
         "[Adversary 1 - Formal Soundness] Lean theorem verifying budget compensation under variable cost rates",
         "[Adversary 1 - Formal Soundness] Python unit test evaluating compensated budgets across 100 random traces.",
         "[Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-12 (OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE).",
-        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['wdp_ch01_d03_full_represented_world_bridge_admission'] triggers explicit validation failure.",
+        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['wdp_ch01_d03_full_represented_world_bridge_terms'] triggers explicit validation failure.",
         "[Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-12."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test connecting OWE-12 resolution to conditional node DER-12.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-09', 'DER-28', 'DER-56'] satisfy type preconditions and invariants of OWE-12.",
         "[Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-12 satisfy input contracts for dependent nodes ['DER-12'].",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['wdp_ch01_d03_full_represented_world_bridge_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['wdp_ch01_d03_full_represented_world_bridge_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Multi-locus trace replay under positive costs verifying commutation under compensated budgets.",
@@ -4545,14 +4545,14 @@
         "[Adversary 1 - Formal Soundness] Lean theorem demonstrating that shortcut-edge addition preserves overall graph planar topology",
         "[Adversary 1 - Formal Soundness] Python unit test verifying repair persistence across 50 multi-round steps.",
         "[Adversary 2 - Mechanization] Unit tests validating formal specification and boundary conditions for OWE-13 (N22-MULTI-ROUND-LAW-AND-REPAIR-PERSISTENCE-BRIDGE).",
-        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['multi_round_law_and_repair_persistence_admission'] triggers explicit validation failure.",
+        "[Adversary 2 - Mechanization] Negative control unit tests verifying that violating declared admission ['multi_round_law_and_repair_persistence_terms'] triggers explicit validation failure.",
         "[Adversary 2 - Mechanization] Parametric variation unit tests over candidate carrier and pricing bounds for OWE-13."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test connecting OWE-13 resolution to conditional node DER-23.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-26', 'DER-06', 'DER-56'] satisfy type preconditions and invariants of OWE-13.",
         "[Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of OWE-13 satisfy input contracts for dependent nodes ['DER-23'].",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['multi_round_law_and_repair_persistence_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['multi_round_law_and_repair_persistence_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Multi-round repair execution demonstrating persistent distinctness under bounded alphabet.",
@@ -4614,7 +4614,7 @@
         "[Adversary 1 - Formal Soundness] Seam test linking IMG-01 with DER-55 pentachoron exactness.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-13', 'DER-15', 'DER-30'] satisfy type preconditions and invariants of IMG-01.",
         "[Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of IMG-01 satisfy input contracts for dependent nodes ['IMG-07', 'IMG-08'].",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['higher_simplicial_carrier_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['higher_simplicial_carrier_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Presheaf cohomology calculation on a triangulated manifold.",
@@ -4676,7 +4676,7 @@
         "[Adversary 1 - Formal Soundness] Seam test connecting IMG-02 to OWE-05 causal diamond gap.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-12'] satisfy type preconditions and invariants of IMG-02.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-02 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['causal_poset_window_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['causal_poset_window_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Multi-observer causal network simulation verifying synchronization without global clock.",
@@ -4738,7 +4738,7 @@
         "[Adversary 1 - Formal Soundness] Seam test between IMG-03 and DER-30 L1 optimization.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-13', 'OWE-09'] satisfy type preconditions and invariants of IMG-03.",
         "[Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of IMG-03 satisfy input contracts for dependent nodes ['IMG-04', 'IMG-06'].",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['parseval_l2_pairing_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['parseval_l2_pairing_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Verification of amplitude extraction from discrete defect distributions.",
@@ -4800,7 +4800,7 @@
         "[Adversary 1 - Formal Soundness] Seam test between IMG-04 and IMG-03 Hilbert amplitude emergence.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-03'] satisfy type preconditions and invariants of IMG-04.",
         "[Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of IMG-04 satisfy input contracts for dependent nodes ['IMG-05'].",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['frame_additivity_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['frame_additivity_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Quantum state tomography simulation validating Born rule probabilities.",
@@ -4862,7 +4862,7 @@
         "[Adversary 1 - Formal Soundness] Seam test linking IMG-05 with IMG-04 finite quantum mechanics.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-04'] satisfy type preconditions and invariants of IMG-05.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-05 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['composite_tensor_pairing_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['composite_tensor_pairing_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Bell inequality violation simulation on bipartite entangled MUB states.",
@@ -4924,7 +4924,7 @@
         "[Adversary 1 - Formal Soundness] Seam test between IMG-06 and DER-18 monotonic no-return.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-03'] satisfy type preconditions and invariants of IMG-06.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-06 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['discrete_variational_stationarity_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['discrete_variational_stationarity_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Discrete trajectory simulation confirming energy and momentum conservation.",
@@ -4986,7 +4986,7 @@
         "[Adversary 1 - Formal Soundness] Seam test connecting IMG-07 to DER-55 pentachoron exactness.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-01'] satisfy type preconditions and invariants of IMG-07.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-07 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['gauge_group_fiber_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['gauge_group_fiber_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Lattice Monte Carlo simulation evaluating plaquette expectation values.",
@@ -5048,7 +5048,7 @@
         "[Adversary 1 - Formal Soundness] Seam test linking IMG-08 with DER-53 discrete Gauss-Bonnet.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['IMG-01', 'DER-53'] satisfy type preconditions and invariants of IMG-08.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-08 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['simplicial_metric_edge_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['simplicial_metric_edge_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] 4D simplicial gravity evolution simulation checking discrete Bianchi identity preservation.",
@@ -5110,7 +5110,7 @@
         "[Adversary 1 - Formal Soundness] Seam test connecting IMG-09 to DER-10 memory packet retention.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-10', 'DER-18'] satisfy type preconditions and invariants of IMG-09.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-09 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['bath_partition_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['bath_partition_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Constructor engine execution demonstrating thermodynamic irreversibility.",
@@ -5172,7 +5172,7 @@
         "[Adversary 1 - Formal Soundness] Seam test linking IMG-10 to DER-16 constitutional initiality.",
         "[Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['DER-17'] satisfy type preconditions and invariants of IMG-10.",
         "[Adversary 2 - Mechanization] Terminal boundary integration tests checking that IMG-10 exports valid terminal invariants or extension interfaces.",
-        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['internal_syntax_encoding_admission']) are enforced without silent omission."
+        "[Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['internal_syntax_encoding_terms']) are enforced without silent omission."
       ],
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Self-verification run where the system compiles and certifies its own codebase.",
@@ -31933,7 +31933,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -148545,6 +148545,180 @@
       "missing_end_to_end_tests": [],
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-12200": {
+      "id": "DER-12200",
+      "code": "MAPS-TEST-ZMOD-READOUT-DESCENT",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Maps test, first run: which readouts descend along which reductions in the Z/n family",
+      "current_coverage": {
+        "lean_theorems_count": 16,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+          "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 3
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 3.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-10200": {
+      "id": "OWE-10200",
+      "code": "MAPS-TEST-OTHER-NUMBER-FAMILIES",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-10201": {
+      "id": "OWE-10201",
+      "code": "MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Existence of a compression of the cyclic presentation without the divisibility terms",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-12201": {
+      "id": "DER-12201",
+      "code": "MAPS-TEST-HISTOGRAM-CYCLOTOMIC-VS-FINITE-FIELD",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11",
+      "current_coverage": {
+        "lean_theorems_count": 10,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_maps_test.rs",
+          "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
       "adversarial_review": "PENDING"
     }
   }
