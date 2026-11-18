@@ -32,6 +32,8 @@ pub mod check_admission_replay;
 #[cfg(feature = "grp_c")]
 pub mod check_discrete_fisher;
 #[cfg(feature = "grp_c")]
+pub mod run_maps_test;
+#[cfg(feature = "grp_c")]
 pub mod check_minimum_hitting_set_retraction;
 #[cfg(feature = "grp_c")]
 pub mod check_orbit_periodicity_census;

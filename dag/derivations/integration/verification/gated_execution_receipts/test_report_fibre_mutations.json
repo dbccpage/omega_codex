@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs",
+  "nodes": [
+    "DER-12800"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_report_fibre_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "cc193e458f478630ffb8c6207f95c219a4bd9023",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-18T00:04:50+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs": "3d4777dfea83071c7075e145d15167be084d6b02bd92d00e426b5c5c99082307",
+    "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json": "2a05c0db07348997be8e8f062f0999f56e78a53de13cb84f5e64b20e28dc36a6",
+    "lean4/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
