@@ -7,8 +7,8 @@ This directory holds the LGGR repository ([`dbccpage/local_green_global_red_lggr
 | Former LGGR path | Omega Codex path |
 |---|---|
 | `atlas/atlas.md`, `atlas_claim_ledger.md`, `atlas_change_log.md` | [`atlas/lggr/`](.) (the three files keep their names) |
-| `atlas/archive/` (19 papers + source, 941 files) | [`atlas/archive/lggr/`](../archive/lggr/) |
-| `atlas/retired_code/` (retired Python, pending Omega Engine) | [`atlas/archive/lggr_retired_code/`](../archive/lggr_retired_code/README.md) |
+| `atlas/archive/` (19 papers + source, 941 files) | [`atlas/archive/040_lggr/`](../archive/040_lggr/) |
+| `atlas/retired_code/` (retired Python, pending Omega Engine) | [`atlas/archive/120_lggr_retired_code/`](../archive/120_lggr_retired_code/README.md) |
 | `dag/derivation_dag.json` | [`dag/derivations/lggr/derivation_dag.json`](../../dag/derivations/lggr/derivation_dag.json) |
 | `dag/derivations/` | [`dag/derivations/lggr/`](../../dag/derivations/lggr/) |
 | `lean4/` | [`lean4/LGGR/`](../../lean4/LGGR/README.md) (standalone Lake package, toolchain v4.33.0) |
@@ -30,4 +30,4 @@ Both the Lean package and the Rust crate stand alone. Omega's root `lakefile.tom
 - No bulk registration in [the main DAG](../../dag/derivation_dag.json) is planned. LGGR results join it as Omega slices reconstruct or reuse them.
 - 491 paper assertions remain `ARCHIVED_UNREPLAYED`, and 5 claims are `OPEN` (LGGR-O01–O05).
 - `volume_i_audit` keeps its original bytes, because a replay receipt hashes them. It therefore still resolves paths in the old LGGR layout.
-- The 91 live-benchmark records and `lggr_retired_code/` await relocation to Omega Engine.
+- The 91 live-benchmark records and `120_lggr_retired_code/` await relocation to Omega Engine.

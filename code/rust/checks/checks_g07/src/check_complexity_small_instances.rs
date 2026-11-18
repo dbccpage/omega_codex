@@ -1,7 +1,7 @@
 //! Exact small-instance checks for the computation and complexity nodes.
 //!
 //! Port of scripts/check_complexity_small_instances.py, itself a port of
-//! atlas/computation_complexity_pvnp/checks/complexity_checks.py (omega_codex main
+//! atlas/archive/090_computation_complexity_pvnp/checks/complexity_checks.py (omega_codex main
 //! 416cd75, consolidated from TFQM papers/complexity/checks/complexity_checks.py). Exact
 //! integer arithmetic; the instances are the ones CPython's `random.Random(20261027)`
 //! produced in the source (see `pyrandom`). Each check prints one line; the exit code is 1

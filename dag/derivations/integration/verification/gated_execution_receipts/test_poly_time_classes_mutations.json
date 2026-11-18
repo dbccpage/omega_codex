@@ -28,7 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/computation_poly_time_classes_verification.json": "750483e4f95684e25891865dacd066c3df7c5e47db2c699e18b91bd2e98becaf",
-    "lean4/Computation/PolyTimeClasses.lean": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
+    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
     "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
     "tests/test_poly_time_classes_mutations.py": "7d3c35f7077bec969686cfcf9f87c93611614360060e0ea734ffe1db05a5cbac"
   },

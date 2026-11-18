@@ -68,7 +68,7 @@
     "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
     "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
     "lean4/WitnessedDifference/LggrIDecomposition.lean": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
-    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
   "log_sha256": "662362ffd75e0063754216a41a8f01d621ea0868d7b8c986327591c40ceda1a8",
   "log_path": "dag/derivations/09_information/der_9112/evidence/numerical_execution.txt",

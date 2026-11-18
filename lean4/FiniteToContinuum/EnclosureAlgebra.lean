@@ -6,7 +6,7 @@ Python checks of the finite-to-continuum integration, over the integers (rationa
 written with a cleared common denominator):
 
 * interval arithmetic (`scripts/ftc_rational_intervals.py`, port of
-  `atlas/finite_to_continuum/code/interval_calculus.py`): sums, negatives and differences of
+  `atlas/030_finite_to_continuum/code/interval_calculus.py`): sums, negatives and differences of
   enclosures enclose, products of nonnegative enclosures enclose, and outward rounding to a
   grid `1/d` (floor of the lower end, ceiling of the upper end) only widens;
 * defect carriers (`scripts/check_ftc_discretization_defect.py`, port of

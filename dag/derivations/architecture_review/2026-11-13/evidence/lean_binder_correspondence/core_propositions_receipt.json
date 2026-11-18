@@ -924,7 +924,7 @@
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
             "path": "lean4/Computation/FaultToleranceRecurrences.lean",
-            "sha256": "02cc52549f44ca1519e00bb7d7896dc8b3c15d019d5f5273f24355b1b53b59a5",
+            "sha256": "7169be4b9210cd62892f23df2ca8d1f62a71a3178e4fb00afc1d0aacd04e71b2",
             "blob": "2d5f43a3dbbcdb7845e97a08c38fd1eebc513f70",
             "imports": [],
             "module": "AuditSource4",
@@ -950,7 +950,7 @@
             "repo": "omega_codex",
             "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
             "path": "lean4/WitnessedDifference/ForcedSignSlackness.lean",
-            "sha256": "480c091498591b0f72b24a11ff404906423e86548d52a927178e8dc55b3236d2",
+            "sha256": "e40a5c376ca3e2d764dfdb140408817418caf6abcefb8a1501ab670c4d27ee39",
             "blob": "56bd6adb36e863a4213b21a0b8c39d31d16b4efb",
             "imports": [
               "WitnessedDifference.Obstruction"
@@ -1934,17 +1934,17 @@
       },
       {
         "repo": "local_green_global_red_lggr",
-        "project_root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4",
+        "project_root": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4",
         "preferred_toolchain": {
           "version": "4.35.0",
-          "toolchain_source": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/lean-toolchain"
+          "toolchain_source": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/lean-toolchain"
         },
         "toolchain": "4.35.0",
         "modules_in_build_order": [
           {
             "repo": "local_green_global_red_lggr",
             "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-            "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
+            "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
             "sha256": "857916859b96f8198f723ea349ff576a33c14a38abfcfafed050830138a58322",
             "blob": "c08951ebefb27495c382d4e45f97074bbfa03b5a",
             "imports": [],
@@ -1958,7 +1958,7 @@
       },
       {
         "repo": "theory_of_finite_quantum_mechanics",
-        "project_root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4",
+        "project_root": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4",
         "preferred_toolchain": {
           "version": "4.33.0"
         },
@@ -1967,7 +1967,7 @@
           {
             "repo": "theory_of_finite_quantum_mechanics",
             "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-            "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
+            "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
             "sha256": "857916859b96f8198f723ea349ff576a33c14a38abfcfafed050830138a58322",
             "blob": "c08951ebefb27495c382d4e45f97074bbfa03b5a",
             "imports": [],
@@ -4365,7 +4365,7 @@
           "kernel_name": "OmegaCodex.Computation.FaultToleranceRecurrences.lt_of_mul_lt_mul_left_nat",
           "elaborated_type": "∀ {c a b : Nat}, c * a < c * b → a < b",
           "axioms": [],
-          "source_sha256": "02cc52549f44ca1519e00bb7d7896dc8b3c15d019d5f5273f24355b1b53b59a5",
+          "source_sha256": "7169be4b9210cd62892f23df2ca8d1f62a71a3178e4fb00afc1d0aacd04e71b2",
           "toolchain": "4.33.0",
           "query_sha256": "8fd3a2c411708075bcf80f46dcc312b7203da7a4b5a7b3bd4b385cf9f5ff4da9",
           "dag": [
@@ -4505,7 +4505,7 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
           "aliases": 1,
           "blob": "c08951ebefb27495c382d4e45f97074bbfa03b5a",
           "name": "cross_nonneg",
@@ -4546,7 +4546,7 @@
             "propext",
             "Quot.sound"
           ],
-          "source_sha256": "480c091498591b0f72b24a11ff404906423e86548d52a927178e8dc55b3236d2",
+          "source_sha256": "e40a5c376ca3e2d764dfdb140408817418caf6abcefb8a1501ab670c4d27ee39",
           "toolchain": "4.33.0",
           "query_sha256": "7b3ea826db588ecffac59ec4174fe31e4a1f01c49be9180a7fbe4c40da3c6bf9",
           "dag": [
@@ -4607,7 +4607,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
           "aliases": 1,
           "blob": "c08951ebefb27495c382d4e45f97074bbfa03b5a",
           "name": "cross_nonneg",
@@ -4899,7 +4899,7 @@
         {
           "repo": "local_green_global_red_lggr",
           "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
           "aliases": 1,
           "blob": "c08951ebefb27495c382d4e45f97074bbfa03b5a",
           "name": "sq_eq_zero",
@@ -5066,7 +5066,7 @@
         {
           "repo": "theory_of_finite_quantum_mechanics",
           "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
-          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
+          "path": "papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean",
           "aliases": 1,
           "blob": "c08951ebefb27495c382d4e45f97074bbfa03b5a",
           "name": "sq_eq_zero",

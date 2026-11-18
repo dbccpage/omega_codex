@@ -4,7 +4,7 @@ import WitnessedDifference.Descent
 # The forall-along-q image of a predicate and its adjunction with pullback
 
 Source: LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, path
-`papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean`
+`papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean`
 (`lawvere_adjunction`, `descent_soundness`, `descent_maximality`,
 `exact_preservation_iff_fiber_constant`, `descent_composition`,
 `descent_conjunction`, `mixed_fiber_obstruction`); the PFP file

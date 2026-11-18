@@ -346,7 +346,7 @@ fn evaluate_process(record: &Value) -> Value {
 }
 
 fn process_receipt(root: &PathBuf) -> Value {
-    let base = root.join(PAPERS).join("009_compressed_assertions_and_epistemic_integrity/editions/0.2").join("fixtures");
+    let base = root.join(PAPERS).join("100_compressed_assertions_and_epistemic_integrity/editions/0.2").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -393,7 +393,7 @@ fn evaluate_suppression(attempt: &Value) -> Value {
 }
 
 fn suppression_receipt(root: &PathBuf) -> Value {
-    let base = root.join(PAPERS).join("011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2").join("fixtures");
+    let base = root.join(PAPERS).join("120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2").join("fixtures");
     let positive = read_json(base.join("positive.json"));
     let negative = read_json(base.join("negative.json"));
     json!({
@@ -411,7 +411,7 @@ fn receipt(root: &PathBuf) -> Value {
     })
 }
 
-const PAPERS: &str = "atlas/archive/002_cognitive_warfare";
+const PAPERS: &str = "atlas/archive/100_cognitive_warfare";
 /// Migration copies of the fixtures; they must stay byte-identical to the papers' own.
 const MIGRATED_FIXTURES: &str = "dag/derivations/cw_migration/source/atlas/archive";
 const TOOLCHAIN: &str = "leanprover/lean4:v4.35.0";
@@ -488,7 +488,7 @@ const EDITIONS: [Edition; 4] = [
     },
     Edition {
         name: "ProcessWitnessEdition",
-        paper: "009_compressed_assertions_and_epistemic_integrity/editions/0.2",
+        paper: "100_compressed_assertions_and_epistemic_integrity/editions/0.2",
         module: "lean4/ProcessWitnessEdition.lean",
         axiom_receipt: "receipts/process_witness_axioms.txt",
         json_receipt: "receipts/process_witness_receipt.json",
@@ -499,7 +499,7 @@ const EDITIONS: [Edition; 4] = [
     },
     Edition {
         name: "SuppressionEdition",
-        paper: "011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2",
+        paper: "120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2",
         module: "lean4/SuppressionEdition.lean",
         axiom_receipt: "receipts/suppression_axioms.txt",
         json_receipt: "receipts/suppression_receipt.json",

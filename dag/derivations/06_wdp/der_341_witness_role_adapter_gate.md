@@ -26,8 +26,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 The [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-341)
 corresponds to DER-341 in the [DAG JSON](../../derivation_dag.json).
 Its source is WDP-CH02-P01 in the
-[archived ledger](../../../atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
-and [Chapter 2, §2.2](../../../atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme.md#chapter-02)
+[archived ledger](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
+and [Chapter 2, §2.2](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md#chapter-02)
 at Omega Codex revision `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`.
 The archive supplies the nominal adapter rule. The reconstruction fixes the
 carrier to the Rust tags. TFQ-0539 retains its existing retention and refusal

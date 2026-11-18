@@ -210,7 +210,7 @@ info: 20_bool_dashboard_minimality.lean:100:0: 'PaperAE004.bool_dashboard_cannot
  Quot.sound]
 info: 20_bool_dashboard_minimality.lean:101:0: 'PaperAE004.exact_diagnostic_dashboard_needs_non_bool_key' depends on axioms: [propext, Classical.choice, Quot.sound]
 ✔ [27/29] Built core (1.4s)
-ℹ [28/29] Built lggr_i_evaluated_path_kernels (2.0s)
+ℹ [28/29] Built 010_lggr_i_evaluated_path_kernels (2.0s)
 info: lggr_i_evaluated_path_kernels.lean:420:0: 'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness' does not depend on any axioms
 info: lggr_i_evaluated_path_kernels.lean:421:0: 'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range' does not depend on any axioms
 info: lggr_i_evaluated_path_kernels.lean:422:0: 'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity' does not depend on any axioms

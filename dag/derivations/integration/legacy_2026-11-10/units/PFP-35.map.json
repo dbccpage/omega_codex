@@ -598,7 +598,7 @@
    ],
    "omega_counterpart": {
     "kind": "atlas_path",
-    "ref": "atlas/computation_complexity_pvnp"
+    "ref": "atlas/090_computation_complexity_pvnp"
    },
    "verdict": "SKIP",
    "reason": "Same as PFP-30 game-payoffs/cycle-words/answer-keeping; low value."
