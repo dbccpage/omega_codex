@@ -11,3 +11,4 @@ pub mod succession;
 pub mod information;
 pub mod identity;
 pub mod own_language;
+pub mod check_search_cost;

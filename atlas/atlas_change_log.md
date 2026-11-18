@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Milestone 9 slice 1: checking against blind search
+
+[DER-12900](atlas_claim_ledger.md#der-12900). [Derivation](../dag/derivations/07_computation/der_12900_check_against_blind_search.md).
+
+Registered `lean4/Computation/CheckSearchCost.lean` (38 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/check_search_cost.rs`. On a declared unit-cost model, checking a reach certificate of DER-702 costs at most 5 (N + 1)^3 when N bounds the rule count, side length, word lengths and certificate length; blind enumeration of certificates of length n makes at most, and on a refusal exactly, (R (B + 1))^n checks. Fixture: one 1 past five 2s checks at cost 62, and blind search finds it on try 311 of 7776. One algorithm only; no lower bound for search, and P versus NP (OWE-51) stays open.
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

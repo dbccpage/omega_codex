@@ -5758,6 +5758,18 @@
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json"
     },
     {
+      "module": "Computation.CheckSearchCost",
+      "namespace": "OmegaCodex.Computation.CheckSearchCost.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.ReachCertificate"
+      ],
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_check_search_cost_verification.json"
+    },
+    {
       "module": "SnfRetirement.BqnfSlice",
       "namespace": "SnfRetirement.BqnfSlice.",
       "allowed_axioms": [

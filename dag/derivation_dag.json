@@ -6165,6 +6165,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Computation.CheckSearchCost",
+      "source": "lean4/Computation/CheckSearchCost.lean",
+      "receipt": "dag/derivations/07_computation/lean_receipts/computation_check_search_cost_verification.json",
+      "theorems_checked": 38,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
     }
   ],
   "nodes": [
@@ -120355,6 +120365,78 @@
           "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
         ]
       }
+    },
+    {
+      "id": "DER-12900",
+      "code": "M9-CHECK-AGAINST-BLIND-SEARCH",
+      "title": "Checking against Blind Search for Reach Certificates: a Cubic Counted Budget for the Checker and Exactly (R (B + 1))^n Checks for a Refusal",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "N12"
+      ],
+      "statement": "In lean4/Computation/CheckSearchCost.lean (Milestone 9, P versus NP: search against checking, sub-derivations 1 and 5; new core-only statements, axioms within propext and Quot.sound; builds on the reach checker of DER-702; layer operational specification): on a declared cost model, one unit per mark compared, per list cell walked and per mark written into a new word, each counted function returns the answer of the uncounted DER-702 function (stripC_fst, getC_fst, dropC_fst, applyMoveC_fst, runC_fst, checkC_fst) together with its count. Checking: with R rules whose sides have length at most L, one move costs at most R + 1 + 2|w| + 2L (applyMoveC_cost_le) and lengthens the word by at most L (applyMove_length_le); a run of n moves from s costs at most n (R + 1 + 2(|s| + nL) + 2L) (runC_cost_le); checking a certificate c from s to t costs at most |c| (R + 1 + 2(|s| + |c| L) + 2L) + |t| + 1 (checkC_cost_le), hence at most 5 (N + 1)^3 when one number N bounds R, L, |s|, |t| and |c| (checkBudget_cubic, checkC_cost_cubic). Blind search: the R (B + 1) moves with rule index below R and offset at most B (length_movesUpTo, mem_movesUpTo) give (R (B + 1))^n certificates of length n (length_certs, mem_certs); trying them in order, what is returned is accepted and gives Reach with a certificate of length n (firstAccepted_sound, blindSearch_sound), an accepted certificate with indices below R and offsets at most B is always found (firstAccepted_complete, blindSearch_complete), at most (R (B + 1))^n checks are made (firstAccepted_tries_le, blindSearch_tries_le) and a refusal makes exactly (R (B + 1))^n checks (firstAccepted_none_tries, blindSearch_refusal_tries). Fixtures (decided) for the swap rule 1 2 -> 2 1: moving one 1 past three 2s, the certificate (0,0),(0,1),(0,2) checks at cost 29 against the budget 83 (swap3_check_cost, swap3_budget), blind search over the 64 certificates of length 3 finds it on try 7 (swap3_search) and refuses the wrong target 2 1 2 2 after all 64 (swap3_refusal); past five 2s the certificate of 5 moves checks at cost 62 and blind search over 7776 candidates finds it on try 311 (swap5_check_cost, swap5_search). Scope: the search counted is one algorithm, blind enumeration in a fixed order, so its count is an upper bound on discovery cost for that algorithm only; no lower bound for any search algorithm is stated, completeness holds only for the declared length n and offset bound B, and nothing here bears on P versus NP (OWE-51) or on search over a family of presentations (OWE-119). Terms: Lean 4.33 core host; marks Nat; the chosen unit-cost model (another model gives other constants); the supplied side bound L and offset bound B.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/CheckSearchCost.lean",
+        "lean_module": "Computation.CheckSearchCost",
+        "receipt_json": "dag/derivations/07_computation/lean_receipts/computation_check_search_cost_verification.json",
+        "lean_theorems": [
+          "stripC_fst",
+          "stripC_cost_le",
+          "getC_fst",
+          "getC_cost_le",
+          "dropC_fst",
+          "dropC_cost_le",
+          "applyMoveC_fst",
+          "out_length_le",
+          "applyMoveC_cost_le",
+          "applyMove_length_le",
+          "runC_fst",
+          "moveBudget_mono",
+          "runC_cost_le",
+          "eqC_fst_iff",
+          "eqC_cost_le",
+          "checkC_fst",
+          "checkC_cost_le",
+          "checkBudget_cubic",
+          "checkC_cost_cubic",
+          "sum_map_const",
+          "length_movesUpTo",
+          "mem_movesUpTo",
+          "length_certs",
+          "mem_certs",
+          "firstAccepted_sound",
+          "firstAccepted_complete",
+          "firstAccepted_tries_le",
+          "firstAccepted_none_tries",
+          "blindSearch_sound",
+          "blindSearch_complete",
+          "blindSearch_tries_le",
+          "blindSearch_refusal_tries",
+          "swap3_check_cost",
+          "swap3_search",
+          "swap3_refusal",
+          "swap3_budget",
+          "swap5_check_cost",
+          "swap5_search"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g08/tests/test_check_search_cost.rs",
+          "code/rust/checks/checks_g09/tests/test_check_search_cost_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_12900_check_against_blind_search.md"
+        ],
+        "rust_correspondence": "The Rust kernel restates the counted checker and blind search over u32 marks and repeats the Lean fixture counts (29, 83, 7, 64, 62, 311). The independent check over u64 marks runs every one-rule system with sides of length at most 2 over marks 1 and 2, every start word of length at most 3 and every certificate length up to 2: blind search at offset bound 7 accepts exactly the targets breadth-first search reaches in that many steps, every counted check stays within the Lean budget, and every refusal tries exactly 8^n candidates.",
+        "rust_modules": [
+          "code/rust/src/spine/check_search_cost.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -165615,6 +165697,30 @@
       "to": "OWE-9301",
       "kind": "supplies_terms",
       "note": "Node OWE-9301 is booked against the constructive host receipt of OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-12900",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-702",
+      "to": "DER-12900",
+      "kind": "extends_to",
+      "note": "parent: the reach checker gets a counted cost on a declared unit-cost model, and blind search over certificates is counted in checks."
+    },
+    {
+      "from": "DER-12900",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Checking and one search algorithm are counted separately on one cost model; no lower bound for search is stated and the open question is not answered."
+    },
+    {
+      "from": "DER-12900",
+      "to": "OWE-119",
+      "kind": "motivates_bridge",
+      "note": "A counted search over one declared family (certificates of length n, offsets at most B); the comparison across presentations stays open."
     }
   ],
   "terms_catalog": {
@@ -165718,7 +165824,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 771,
+      "count": 772,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -165731,9 +165837,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 771 derived results (checked by 14437 constructive Lean 4.33.0 theorems across 574 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14475 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3413-node derivation DAG is explicitly typed as DERIVED (771), OWED (2632), or IMAGINED (10), all 14437 theorems across 574 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3414-node derivation DAG is explicitly typed as DERIVED (772), OWED (2632), or IMAGINED (10), all 14475 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

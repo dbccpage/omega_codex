@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 3413 nodes: 388 on the seven rungs, 2796 in bands off the ladder, 229 unsorted.
+The DAG has 3414 nodes: 389 on the seven rungs, 2796 in bands off the ladder, 229 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ The DAG has 3413 nodes: 388 on the seven rungs, 2796 in bands off the ladder, 22
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 79 | 10 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 46 | 4 |
 | 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 55 | 15 |
-| 7 | Own language | The Omega engine builds from the Codex alone. | not met | 21 | 15 |
+| 7 | Own language | The Omega engine builds from the Codex alone. | not met | 22 | 15 |
 
 | Band off the ladder | What it holds | Derived | Owed | Imagined |
 | --- | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ Syntax, rewriting, computation, self-description, a checker and a compiler.
 - Forced, given the admissions: Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16), and a checker of the Codex's own for the reach judgement, sound and complete, reading its whole input as one word over marks (DER-702, DER-703). The reflection branch supplies a verdict orbit on the actual image of the Reach checker, with encoded acceptance and refusal (DER-811, DER-812).
 - Admitted: A fixed interpreter (OWE-55), unbounded fresh marks (OWE-56), the cost model (OWE-54). Everything is checked by Lean, an outside host; the reach checker also runs outside Lean, in Rust.
 - Missing: The checker written as a rule system of the Codex, so that checking is itself a reach; checkers for judgements other than reach; a checker of its own encoding; and the Omega engine built from these. IMG-10 names the self-hosting stage.
-- Derived nodes (21): DER-16, DER-17, DER-68, TFQ-0591, TFQ-0647, DER-92, DER-108, DER-142, DER-143, DER-182, DER-186, DER-187, DER-188, DER-191, DER-192, DER-193, DER-210, DER-211, DER-702, DER-703, DER-363
+- Derived nodes (22): DER-16, DER-17, DER-68, TFQ-0591, TFQ-0647, DER-92, DER-108, DER-142, DER-143, DER-182, DER-186, DER-187, DER-188, DER-191, DER-192, DER-193, DER-210, DER-211, DER-702, DER-703, DER-363, DER-12900
 - Owed nodes (15): OWE-21, OWE-22, OWE-24, OWE-25, OWE-27, OWE-51, OWE-52, OWE-53, OWE-54, OWE-55, OWE-56, OWE-57, OWE-62, OWE-63, OWE-119
 - Imagined nodes: IMG-10
 
