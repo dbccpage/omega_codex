@@ -43499,3 +43499,51 @@ In lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean (core-only deriv
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14400_higher_categories_stage4.md) · [Lean](../lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_monoidal_associator_obstruction_verification.json) · [Rust module](../code/rust/src/spine/information/higher_categories_stage4.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Built on: [DER-206](#der-206), [DER-14300](#der-14300), [DER-14400](#der-14400)
+
+<a id="der-14500"></a>
+
+## DER-14500 · Exact integer graph cohomology H^0(G; Z) and H^1(G; Z), constructive Warshall component count, and spanning-forest chord-cycle bijection of rank m + c - n
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/GraphTallyCohomology.lean (core-only derivation, imports Reasoning.WalkHolonomy and WitnessedDifference.FamilyClosureNaturality, dependencies within propext and Quot.sound): defines Cochain0, Cochain1, coboundary0, and abelian quotient group H1Class G, establishes exact_iff_class_zero and h0_ker_iff_walk_constant, computes reachBool G u v and component count compCount G via n-stage Warshall transitive closure (reachBool_iff_nonempty_walk, compRep_eq_iff_walk), and constructs an explicit two-sided spanning-forest chord-cycle bijection h1_chord_basis_bij F : Bij (H1Class G) (Fin k -> Int) of cycle rank k = m + c - n (instantiated on reunion, chain, and twoCompGraph), backed by integer-only Rust replay across 8 graph fixtures up to Petersen (n=10, m=15, b1=6).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14500_cohomology_stage5.md) · [Lean](../lean4/WitnessedDifference/GraphTallyCohomology.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_graph_tally_cohomology_verification.json) · [Rust module](../code/rust/src/spine/information/cohomology_stage5.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-13003](#der-13003), [DER-130](#der-130)
+
+<a id="der-14501"></a>
+
+## DER-14501 · Finite Z/2 Cech context-cover cohomology, dual parity functional obstructions, and Mermin-Peres, GHZ, 3-window Specker, and AllEven classes
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/CechContextCohomology.lean (core-only derivation, imports WitnessedDifference.ContextParityCertificates and WitnessedDifference.LocalCompatibility, dependencies within propext and Quot.sound): formulates Z2CochainSystem and elementary abelian 2-group H1Z2 S with glues_iff_class_zero and dual parity functional soundness (parityFunctional_vanishes_on_coboundary), certifying inhabited local sections and nonzero H1Z2 classes vs glueable zero-class controls on Mermin-Peres, GHZ, the 3-window Specker cover (including speckerTarget_eq_speckerAllOdd_class and specker_cohom_and_marginal_bridge), and generic AllEven odd-context families (allEven_odd_class_nonzero), backed by exact F_2 RREF rank and dual parity certificate replay in Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14500_cohomology_stage5.md) · [Lean](../lean4/WitnessedDifference/CechContextCohomology.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_cech_context_cohomology_verification.json) · [Rust module](../code/rust/src/spine/information/cohomology_stage5.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-116](#der-116), [DER-52](#der-52)
+
+<a id="der-14502"></a>
+
+## DER-14502 · Unified LocalGlobalSystem across report closure, Z/2 contextuality, and gauge holonomy, constructive discharge of OWE-33, and exact WLEM price of OWE-28
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean (core-only derivation, imports Reasoning.ReportClosure, WitnessedDifference.CechContextCohomology, WitnessedDifference.ComponentHolonomy, and WitnessedDifference.RelatedFamily2Groupoid, dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 schema guards and Fork5 Heyting separation): instantiates LocalGlobalSystem and CompleteLocalGlobalSystem across report closure (DER-13004), Z/2 contextuality (DER-116, DER-14501), and closed-walk holonomy (DER-361); discharges OWE-33 constructively across D, freeClosure D, and relatedClosure D E sound (owe33_closure_obstruction_iff, retiring obstruction_witness_under_closure_terms as DISCHARGED_BY DER-14502); and establishes unrestrictedGluing_on_signFamilies_iff_wlem alongside routed_gluing_constructive and the 5-element Fork5 Heyting separation (fork5_heyting_wlem_separation), retiring holonomy_root_choice_terms on OWE-28 as PRICED (WLEM / DER-14502).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14500_cohomology_stage5.md) · [Lean](../lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_local_global_obstruction_schema_verification.json) · [Rust module](../code/rust/src/spine/information/cohomology_stage5.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-13004](#der-13004), [DER-14501](#der-14501), [DER-361](#der-361), [DER-14401](#der-14401) · Discharges: [OWE-33](#owe-33) · Bears on: [OWE-28](#owe-28)
+
+<a id="der-14503"></a>
+
+## DER-14503 · Degree-generic alternating simplicial cochain complex d_{k+1} o d_k = 0 for all k, cone-homotopy exactness, and adapters to DER-13003, DER-55, and DER-206
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+In lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean (core-only derivation, imports WitnessedDifference.GraphTallyCohomology, WitnessedDifference.CechContextCohomology, WitnessedDifference.HigherSimplicialCohomology, and WitnessedDifference.Z2Associator, dependencies within propext and Quot.sound): constructs deleteSlot, SCochain V k, sCoboundary k, and SCochainMod2 V k satisfying sCoboundary_comp_zero (d_{k+1} o d_k = 0 for all k : Nat), rooted cone homotopy exactness (full_simplex_cocycle_exact_iff, degree5_cochain_slice_exact_iff), and chain adapters to DER-13003, DER-55, and DER-206 as the first derived slice motivating IMG-01, backed by exact i128 Bareiss and Smith Normal Form Betti and torsion replay up to Delta^6 and RP^2.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14500_cohomology_stage5.md) · [Lean](../lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json) · [Rust module](../code/rust/src/spine/information/cohomology_stage5.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-14500](#der-14500), [DER-14501](#der-14501), [DER-55](#der-55), [DER-206](#der-206), [DER-14402](#der-14402) · Bears on: [IMG-01](#img-01)

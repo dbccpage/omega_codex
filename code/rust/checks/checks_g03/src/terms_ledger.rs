@@ -396,6 +396,45 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             rust_replay: "code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs",
         }),
     },
+    RetirementReceipt {
+        term: "obstruction_witness_under_closure_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14502",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "4373e2294e74ce36561c74ca125310b7e9c09eda",
+            lean_file: "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+            lean_theorems: &[
+                "loopFixed_iff_freeClosure",
+                "loopFixed_iff_relatedClosure",
+                "localLoopPairs_iff_closures",
+                "owe33_closure_obstruction_iff",
+            ],
+            host_soundness_deps: &["Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "holonomy_root_choice_terms",
+        fate: RetiredFate::Priced {
+            principle: "WLEM",
+            derivation: "DER-14502",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "4373e2294e74ce36561c74ca125310b7e9c09eda",
+            lean_file: "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+            lean_theorems: &[
+                "routed_gluing_constructive",
+                "signPropFamily_localLoopPairs",
+                "signPropFamily_loopObstruction_empty",
+                "unrestrictedGluing_on_signFamilies_iff_wlem",
+                "owe28_unrestrictedGluing_implies_wlem",
+                "fork5_heyting_wlem_separation",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
+        }),
+    },
 ];
 
 /// Rendered fate of one catalog term row.

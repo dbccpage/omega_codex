@@ -483,3 +483,8 @@ required-features = ["grp_c"]
 name = "test_higher_categories_stage4"
 path = "tests/test_higher_categories_stage4.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_cohomology_stage5"
+path = "tests/test_cohomology_stage5.rs"
+required-features = ["grp_c"]

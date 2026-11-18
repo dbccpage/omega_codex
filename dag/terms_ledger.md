@@ -10,14 +10,14 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 
 ## Summary
 
-- Main-line `R1..R7` nodes: 410
+- Main-line `R1..R7` nodes: 413
 - Distinct terms on main line `R1..R7`: 75
-- Main-line `OPEN` terms: 64
-- Main-line retired terms: 11
+- Main-line `OPEN` terms: 62
+- Main-line retired terms: 13
 - Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 22, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 21
-- Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 18, `R4`: 16, `R5`: 11, `R6`: 17, `R7`: 20
-- Catalog terms: 114 (`OPEN`: 103, retired: 11)
-- `S0_lean_core_host` holders: 957
+- Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 18, `R4`: 16, `R5`: 11, `R6`: 15, `R7`: 20
+- Catalog terms: 114 (`OPEN`: 101, retired: 13)
+- `S0_lean_core_host` holders: 961
 - `recovered_claim_intake_2026_11_16` holders: 2401
 - Open obligations (`next_owed`): 2596 open, 2240 ready
 
@@ -28,7 +28,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 39 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 29 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 62 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 957 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 961 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | NEEDED DER-14101 |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
@@ -78,7 +78,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | heterogeneous_crossing_carrier_terms | OWE-29 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14301 |
 | heterogeneous_family_closure_terms | OWE-32 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14401 |
 | higher_simplicial_carrier_terms | IMG-01 | PLANNED_STAGE | 1 | - | B-GEO | OPEN |
-| holonomy_root_choice_terms | OWE-28 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| holonomy_root_choice_terms | OWE-28 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | PRICED (WLEM / DER-14502) |
 | infinite_completion_terms | OWE-10 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | inner_separability_terms | OWE-10304 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | inner_slot_independence_terms | OWE-10310 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
@@ -95,7 +95,7 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | marked_neighbourhood_graph_step_bound | OWE-112 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | mixing_weight_keeping_terms | OWE-10300 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | multi_round_law_and_repair_persistence_terms | OWE-13 | OPEN_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
-| obstruction_witness_under_closure_terms | OWE-33 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| obstruction_witness_under_closure_terms | OWE-33 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14502 |
 | operational_witness_acquisition_invocation_terms | OWE-07 | OPEN_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
 | ordered_pair_edge_cochain_translation_terms | OWE-37 | DISCHARGED_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
 | p_versus_np_open_question | OWE-51 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |

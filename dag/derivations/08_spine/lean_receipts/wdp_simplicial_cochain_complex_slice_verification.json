@@ -1,0 +1,246 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean",
+  "source_sha256": "d173bf61eaaf38dbebb20bdbbb64ab6fd6f8000598cfe1eb49c8cf5c8df04a10",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GraphTallyCohomology.lean": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75",
+    "lean4/WitnessedDifference/CechContextCohomology.lean": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4",
+    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593",
+    "lean4/WitnessedDifference/Z2Associator.lean": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
+  },
+  "import_closure": {
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "lean4/WitnessedDifference/CechContextCohomology.lean": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4",
+    "lean4/WitnessedDifference/ContextParityCertificates.lean": "61f34bc10109db9e7475776faa61485613ca0e8bb073d075e9e601d06976e57a",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/GraphTallyCohomology.lean": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75",
+    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593",
+    "lean4/WitnessedDifference/LocalCompatibility.lean": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
+    "lean4/WitnessedDifference/Z2Associator.lean": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 59,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "deleteSlot_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "altSign_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_succ": [],
+    "finSum_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_mul_left": [
+      "propext"
+    ],
+    "triangle_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_pair_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "altSign_pm1": [],
+    "sCoboundary_comp_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary_is_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_zero_prependVertex": [
+      "Quot.sound"
+    ],
+    "deleteSlot_succ_prependVertex": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary_cone_homotopy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "full_simplex_cocycle_exact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "degree5_cochain_slice_exact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim1_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim1_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim2_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim2_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim2_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim3_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim3_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim3_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim3_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim4_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim4_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim4_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim4_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deleteSlot_sim4_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary0_matches_graph_d0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary_1_sim2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary_2_sim3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary1_matches_tet_d1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary2_tet_eq_neg_bianchiCharge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_tet_monopole_not_sCoboundary1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary2_matches_pent_d2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundary3_matches_pent_d3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finXor_4": [],
+    "finXor_5": [],
+    "intMod2Odd_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intMod2Odd_altSign_cond": [],
+    "intMod2Odd_finSum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intMod2Odd_sCoboundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intMod2Odd_finSum_plain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intMod2Odd_altSign_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sCoboundaryMod2_comp_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sim3_at0": [
+      "propext"
+    ],
+    "sim3_at1": [
+      "propext"
+    ],
+    "sim3_at2": [
+      "propext"
+    ],
+    "sim3_at3": [
+      "propext"
+    ],
+    "barCoboundary2_matches_z2_cob": [
+      "propext",
+      "Quot.sound"
+    ],
+    "barCoboundary3_zero_iff_z2_coherent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xyz_bar3_cocycle_not_equivariant_coboundary": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
