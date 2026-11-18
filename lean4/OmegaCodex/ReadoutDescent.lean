@@ -259,6 +259,61 @@ theorem fixture_twelve_four_three :
     ¬ Descends (modRead 12 4) (modRead 12 3) :=
   ⟨by decide, by decide, mod_not_descends 12 4 3 (by decide) (by decide)⟩
 
+
+/-! ### Existence off the terms (OWE-10201, run 004) -/
+
+/-- `N` steps return every point of `Z/N` to itself, so a compression onto `Z/m` forces
+`m ∣ N`: `f 0 + N ≡ f 0 (mod m)`. -/
+theorem dvd_of_compression (N m d : Nat) (hN : 0 < N) (hm0 : 0 < m)
+    (f : Compression (cyc N d hN) (cyc m d hm0)) : m ∣ N := by
+  have hrun := Compression.map_run f (List.replicate N ()) ⟨0, hN⟩
+  have hP : run (cyc N d hN) (List.replicate N ()) ⟨0, hN⟩ = ⟨0, hN⟩ := by
+    apply Fin.ext
+    rw [run_replicate]
+    show (0 + N) % N = 0
+    rw [Nat.zero_add, Nat.mod_self]
+  rw [hP] at hrun
+  have hv := congrArg Fin.val hrun
+  rw [run_replicate] at hv
+  -- hv : (f 0).val = ((f 0).val + N) % m
+  have hdiv := Nat.mod_add_div ((f.map ⟨0, hN⟩).val + N) m
+  rw [← hv] at hdiv
+  exact ⟨((f.map ⟨0, hN⟩).val + N) / m, (Nat.add_left_cancel hdiv).symm⟩
+
+/-- Existence with no divisibility terms: for `0 < N` and `0 < m`, some compression of
+`(Z/N, step, mod d)` onto `(Z/m, step, mod d)` exists iff `m ∣ N` and either `d ∣ m` or
+`m = N` (the identity). Conjectured from run 002, whose off-terms compressions were all the
+identity at `m = N`. -/
+theorem compression_exists_iff_general (N m d : Nat) (hN : 0 < N) (hm0 : 0 < m) :
+    Nonempty (Compression (cyc N d hN) (cyc m d hm0)) ↔ m ∣ N ∧ (d ∣ m ∨ m = N) := by
+  constructor
+  · intro ⟨f⟩
+    have hm := dvd_of_compression N m d hN hm0 f
+    refine ⟨hm, ?_⟩
+    by_cases hdm : d ∣ m
+    · exact Or.inl hdm
+    · cases Nat.lt_or_ge m N with
+      | inl hlt => exact (no_compression N m d hN hm0 hlt hdm f).elim
+      | inr hge => exact Or.inr (Nat.le_antisymm (Nat.le_of_dvd hN hm) hge)
+  · intro ⟨hm, h⟩
+    cases h with
+    | inl hdm => exact ⟨reduction N m d hN hm0 hm hdm⟩
+    | inr heq =>
+      subst heq
+      exact ⟨Compression.refl _⟩
+
+/-- Fixtures from run 002: `Z/6 → Z/4` has no compression for any readout (`4 ∤ 6`), and
+`Z/4 → Z/4` with readout `mod 3` has one, the identity, although `3 ∤ 4`. -/
+theorem fixture_six_four_none (d : Nat) :
+    ¬ Nonempty (Compression (cyc 6 d (by decide)) (cyc 4 d (by decide))) := by
+  rw [compression_exists_iff_general]
+  intro ⟨h, _⟩
+  exact absurd h (by decide)
+
+theorem fixture_four_four_three :
+    Nonempty (Compression (cyc 4 3 (by decide)) (cyc 4 3 (by decide))) ∧ ¬ (3 ∣ 4) :=
+  ⟨(compression_exists_iff_general 4 4 3 _ _).mpr ⟨Nat.dvd_refl 4, Or.inr rfl⟩, by decide⟩
+
 end ZmodFamily
 
 end OmegaCodex.ReadoutDescent

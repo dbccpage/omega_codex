@@ -493,6 +493,53 @@ pub fn zmod_packet(n_max: usize, exists_max: usize, budget_per_claim: u64, gener
     }
 }
 
+/// Run 004 (OWE-10201): existence of a compression `cyc n d -> cyc m d` with no
+/// divisibility terms, for every `1 <= m <= n <= n_max` and `1 <= d <= n`, each claim
+/// predicted by `compression_exists_iff_general`: some compression exists iff `m | n` and
+/// (`d | m` or `m = n`). The search is over every carrier map, not only offsets.
+pub fn zmod_exists_packet(n_max: usize, budget_per_claim: u64) -> Packet {
+    let mut pres: Vec<Pres> = Vec::new();
+    let mut index = std::collections::BTreeMap::new();
+    let mut pres_id = |n: usize, d: usize, pres: &mut Vec<Pres>| -> usize {
+        *index.entry((n, d)).or_insert_with(|| {
+            pres.push(cyc(n, d as u64).expect("n >= 1 and d >= 1 in the packet loops"));
+            pres.len() - 1
+        })
+    };
+    let mut claims = Vec::new();
+    for n in 1..=n_max {
+        for m in 1..=n {
+            for d in 1..=n {
+                let src = pres_id(n, d, &mut pres);
+                let tgt = pres_id(m, d, &mut pres);
+                let holds = divides(m, n) && (divides(d, m) || m == n);
+                claims.push(Claim {
+                    id: format!("exists n={n} m={m} d={d}"),
+                    params: params(&[("n", n as u64), ("m", m as u64), ("d", d as u64)]),
+                    kind: ClaimKind::ExistsCompression { from: src, to: tgt },
+                    expect: if holds { Expect::Holds } else { Expect::Refuted },
+                    lean_module: ZMOD_MODULE.into(),
+                    lean_theorem: "compression_exists_iff_general".into(),
+                });
+            }
+        }
+    }
+    Packet {
+        family: format!("Z/n, 1 <= n <= {n_max}, one context (step), readout x mod d; existence of any compression Z/n -> Z/m"),
+        terms: vec![
+            "finite carrier 0..n, n >= 1, with the step x -> x+1 mod n as the one context".into(),
+            "readout x mod d read on representatives 0..n-1, on source and target".into(),
+            "no divisibility terms: m | n and d | n are not assumed".into(),
+            "decidable equality of readout values (u64)".into(),
+            "resource model: table lookups per claim, capped by budget_per_claim".into(),
+        ],
+        pres,
+        maps: Vec::new(),
+        claims,
+        budget_per_claim,
+    }
+}
+
 /// Lean module the histogram packet is bound to (DER-12201).
 pub const HIST_MODULE: &str = "OmegaCodex.HistogramDescent";
 
