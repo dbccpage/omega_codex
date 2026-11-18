@@ -1,0 +1,88 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ReadoutPathDescent.lean",
+  "source_sha256": "5b7cc1b2b6adc4bd78da256b50e4b126b993d8b3a30d850e40a128f80da21160",
+  "direct_imports": {
+    "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af",
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e"
+  },
+  "import_closure": {
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/PresentationIdentity.lean": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+    "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "transportCarrier_id": [],
+    "transportCarrier_comp": [],
+    "transportCarrier_inv_left": [
+      "Quot.sound"
+    ],
+    "transportCarrier_inv_right": [
+      "Quot.sound"
+    ],
+    "transportCarrier_apply_fwd": [],
+    "pullbackCarrier_eq_transport_inv": [],
+    "transportCarrier_wpath2": [
+      "Quot.sound"
+    ],
+    "transportRes_id": [],
+    "transportRes_comp": [],
+    "transportRes_inv_left": [
+      "Quot.sound"
+    ],
+    "transportRes_wpath2": [
+      "Quot.sound"
+    ],
+    "transportPair_id": [
+      "Quot.sound"
+    ],
+    "transportPair_comp": [
+      "Quot.sound"
+    ],
+    "transportPair_inv_left": [
+      "Quot.sound"
+    ],
+    "transportPair_inv_right": [
+      "Quot.sound"
+    ],
+    "transportPair_apply_mapPair": [],
+    "transportPair_wpath2": [
+      "Quot.sound"
+    ],
+    "heterogeneous_bool_fin2_crossing": [
+      "propext"
+    ],
+    "factorsThroughPresClass_iff_pathInvariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "selfPathInvariant_iff_transport_fixed": [
+      "Quot.sound"
+    ],
+    "selfPathInvariant_iff_fibreConstant": [],
+    "selfPathInvariant_iff_reportDescends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fin2XorOrbitReport_isOrbitReport": [
+      "propext"
+    ],
+    "fin2ConstReadout_invariant_and_descends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fin2AsymReadout_not_invariant_and_not_descends": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

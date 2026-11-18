@@ -473,3 +473,8 @@ required-features = ["grp_c"]
 name = "test_code_universe_stage2"
 path = "tests/test_code_universe_stage2.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_witnessed_identity_stage3"
+path = "tests/test_witnessed_identity_stage3.rs"
+required-features = ["grp_c"]

@@ -1,0 +1,73 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean",
+  "source_sha256": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PresentationIdentity.lean": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/PresentationIdentity.lean": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "bwd_car_htpy": [],
+    "bwd_res_htpy": [],
+    "wpath2_subsingleton": [],
+    "refl2_trans2": [],
+    "trans2_refl2": [],
+    "trans2_symm2": [],
+    "symm2_trans2": [],
+    "symm2_symm2": [],
+    "trans2_assoc": [],
+    "hcomp2_refl2": [],
+    "whiskerL_eq_hcomp2": [],
+    "whiskerR_eq_hcomp2": [],
+    "hcomp2_eq_whisker_trans": [],
+    "whisker_exchange": [],
+    "interchange": [],
+    "compPath_assoc": [
+      "Quot.sound"
+    ],
+    "idPath_comp": [
+      "Quot.sound"
+    ],
+    "compPath_id": [
+      "Quot.sound"
+    ],
+    "compPath_inv": [
+      "Quot.sound"
+    ],
+    "invPath_comp": [
+      "Quot.sound"
+    ],
+    "invPath_inv": [
+      "Quot.sound"
+    ],
+    "eq_of_wpath2": [
+      "Quot.sound"
+    ],
+    "eq_of_wpath2_of_eq": [
+      "Quot.sound"
+    ],
+    "wpath2_of_eq_of_wpath2": [
+      "Quot.sound"
+    ],
+    "wpath2_nonempty_iff_eq": [
+      "Quot.sound"
+    ],
+    "xorPres_paths_distinct": [
+      "Quot.sound"
+    ],
+    "offImagePres_same_pairs_no_wpath2": [
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
