@@ -7,6 +7,13 @@
 ## Milestone 6, slice 1: rational boosts as a group
 
 [DER-12600](atlas_claim_ledger.md#der-12600) takes the rational boosts of DER-9708 as the object: they compose to a commutative group, the Doppler factor k = a + b multiplies, and every nonzero rational k gives exactly one normalized pair, so the boosts are the nonzero rationals under multiplication. The interval, the boost form and the normalization stay supplied terms, booked as [OWE-10600](atlas_claim_ledger.md#owe-10600). Axioms `propext` and `Quot.sound`; eight statement mutations fail to compile. Nothing was deleted.
+## Maps test, first run (Milestone 2)
+
+[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+
+Added the Lean module OmegaCodex.ReadoutDescent (16 theorems, propext only), the Rust checker code/rust/src/presentation/maps_test.rs and its runner, and two run receipts. Run 001 checked 5,146 claims on Z/n, n <= 24, with no disagreement; off the terms all 216 descents with d not dividing m had m = n, which led to the general theorem mod_descends_iff_general, checked in run 002 (5,673 claims, no disagreement). Nothing was deleted.
+
+[DER-12201](atlas_claim_ledger.md#der-12201) adds run 003 on phase histograms (Lean module OmegaCodex.HistogramDescent, 10 theorems): Flat descends to Z[x]/(Phi_p) and not to F_11, and the F_l report factors through the characteristic-zero one iff Phi_p(z) = 0 mod l, the converse found by the run. [OWE-10200](atlas_claim_ledger.md#owe-10200) is narrowed to the families still owed.
 
 ## Cognitive warfare M16 to M35
 

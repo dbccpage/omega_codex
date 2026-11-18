@@ -325,6 +325,8 @@ The language of occurrences invites a slide from "a token of the occurrence sort
 
 **Verdict.** The floor exhibits one supplied orbit with its bill. The two-ness is borrowed. The C1 grammar refutes atomhood of both oriented bills in its declared comparison class [DER-804].
 
+The first run of the maps test of Milestone 2 asks DER-600's question of a number family: which readouts descend along which maps. On Z/n with the step as the one context, the readout x mod d descends along the reduction x mod m, and a compression onto Z/m exists, exactly when d divides m, given m | n and d | n; with no divisibility terms descent holds iff d | m or the report is injective. A Rust checker decides each claim of a typed packet from its tables, refuses a packet with no negative control, and kept 259 counterexamples on the terms; its first run found the divisibility term of the first statement stronger than needed, which became the general theorem [DER-12200]. The other number families of the milestone are owed [OWE-10200], and so is the existence statement off the terms, where the run found only the identity [OWE-10201]. The second run asks the same of a phase histogram: its Flat readout descends to the characteristic-zero report Z[x]/(1+x+...+x^(p-1)), and the reduction to F_l is a map of reports exactly when l divides Phi_p(z); along the reduction x -> 3 to F_11 the readout stops descending, on PR #293's pair (0,0,0,2,3) against 0 [DER-12201].
+
 ### Toward the next rung
 
 The partner law gives symmetry for U0. The original directed route lists the extension from D2 to S2 as an admission [OWE-03]; DER-331 also carries the symmetric half-occurrence comparison. The next chapter takes up the readings of primitive difference [DER-103], the price of observer apartness [DER-90], Boolean logic on the selected two-slot carrier [DER-183] and the exchange characters [DER-330].
@@ -2490,6 +2492,10 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-12600 · Rational boosts form a commutative group, labelled faithfully by the Doppler factor k = a + b](atlas_claim_ledger.md#der-12600) | DERIVED | Physics and quantum comparisons | Yes |
 | [OWE-10600 · Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied](atlas_claim_ledger.md#owe-10600) | OWED | Physics and quantum comparisons | Yes |
 | [DER-12601 · Scale is not kept: positive dilation keeps the future cone exactly and multiplies the interval by L^2](atlas_claim_ledger.md#der-12601) | DERIVED | Physics and quantum comparisons | Yes |
+| [DER-12200 · Maps test, first run: which readouts descend along which reductions in the Z/n family](atlas_claim_ledger.md#der-12200) | DERIVED | Presentation | Yes |
+| [OWE-10200 · Maps test on the other number families: Z\[zeta_N\], Z\[sqrt2\], Q and the dyadic tower](atlas_claim_ledger.md#owe-10200) | OWED | Presentation | Yes |
+| [OWE-10201 · Existence of a compression of the cyclic presentation without the divisibility terms](atlas_claim_ledger.md#owe-10201) | OWED | Presentation | Yes |
+| [DER-12201 · Maps test, run 003: the Flat readout of a phase histogram descends to Z\[x\]/(Phi_p) and not to F_11](atlas_claim_ledger.md#der-12201) | DERIVED | Presentation | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

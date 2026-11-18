@@ -6200,6 +6200,20 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json"
+    },
+    {
+      "module": "OmegaCodex.ReadoutDescent",
+      "namespace": "OmegaCodex.ReadoutDescent.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["OmegaCodex.Presentation"],
+      "receipt": "dag/derivations/06_wdp_presentation/maps_test/lean.json"
+    },
+    {
+      "module": "OmegaCodex.HistogramDescent",
+      "namespace": "OmegaCodex.HistogramDescent.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json"
     }
   ]
 }

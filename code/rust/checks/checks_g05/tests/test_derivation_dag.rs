@@ -54,13 +54,13 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 3416);
-    assert_eq!(summary.total_edges, 7552);
-    assert_eq!(summary.supplies_terms_edges, 3560);
+    assert_eq!(summary.total_nodes, 3420);
+    assert_eq!(summary.total_edges, 7561);
+    assert_eq!(summary.supplies_terms_edges, 3564);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 773), ("IMAGINED", 10), ("OWED", 2633)]);
-    assert_eq!(summary.lean_modules_verified, 576);
-    assert_eq!(summary.total_lean_theorems, 14477);
+    assert_eq!(counts, vec![("DERIVED", 775), ("IMAGINED", 10), ("OWED", 2635)]);
+    assert_eq!(summary.lean_modules_verified, 578);
+    assert_eq!(summary.total_lean_theorems, 14503);
 }
 
 #[test]

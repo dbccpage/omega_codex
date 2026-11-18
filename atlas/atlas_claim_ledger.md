@@ -42243,3 +42243,47 @@ In lean4/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivatio
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/der_11040_disjoint_additive_gauge.md) · [Lean](../lean4/WitnessedDifference/DisjointAdditiveGauge.lean) · [Lean receipt](../dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json) · [Rust module](../code/rust/src/spine/information/disjoint_additive_gauge.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Stands beside: [TFQ-0357](#tfq-0357)
+
+<a id="der-12200"></a>
+
+## DER-12200 · Maps test, first run: which readouts descend along which reductions in the Z/n family
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Presentation
+
+In lean4/OmegaCodex/ReadoutDescent.lean, on DER-600's vocabulary: a readout r descends along a report q when q x = q y forces r x = r y (Descends). A factor through q gives descent, one pair with equal report and unequal readout refutes it, and with a section s of q given as data a descended readout has the explicit factor r o s (factor_of_descends, descends_iff_factor); a DER-600 compression is exactly an action-commuting map with a section along which the observer descends (Compression.observe_descends, compression_of_descends). On Fin N with report x mod m and readout x mod d: with the terms m | N and d | N, descent holds iff d | m, refuted by the pair (0, m) (mod_descends_iff); with no divisibility terms, descent holds iff d | m or N &lt;= m (mod_descends_iff_general); the control N = m = 4, d = 3 shows mod_descends_iff needs d | N or m &lt; N. For the cyclic presentation (Z/N, step, mod d) and the same terms, some compression onto (Z/m, step, mod d) exists iff d | m, and when d does not divide m no carrier map at all is a compression (compression_exists_iff, no_compression). The Rust checker code/rust/src/presentation/maps_test.rs validates a typed packet (presentations, maps, readouts, terms, a lookup budget, a Lean binding per claim, at least one negative control), decides each claim from the tables (descent with r_bar built on the report image and r = r_bar o q re-checked; compression squares; exhaustive existence search, budget exhaustion unresolved), and compares the packet's expectations with the outcomes. First execution, n &lt;= 24 (existence n &lt;= 12): run 001, 5146 claims, 0 disagreements, 259 retained counterexamples; off the terms 216 descents with d not dividing m, all at m = n, which led to the general theorem; run 002, 5673 claims, 0 disagreements, 43 off-terms compressions found, all the identity at m = n. Not claimed: other number families (OWE-10200), the general existence statement off the terms (OWE-10201), or any verdict on the working hypothesis that the world is nothing but maps.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · [Lean](../lean4/OmegaCodex/ReadoutDescent.lean) · [Lean receipt](../dag/derivations/06_wdp_presentation/maps_test/lean.json) · [Rust module](../code/rust/src/presentation/maps_test.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_maps_test.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs) · [Run 001](../dag/derivations/06_wdp_presentation/maps_test/zmod_run_001.json) · [Run 002](../dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Derives from: [DER-600](#der-600)
+
+<a id="owe-10200"></a>
+
+## OWE-10200 · Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
+
+DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase histograms with the reports Z[x]/(Phi_p) and F_l, including PR #293's Z[zeta_5] against F_11 pair. Still owed, per Milestone 2 sub-derivations 1 and 2: typed inclusions and Galois maps for Z[zeta_N] (with ring structure, not only the normal form), Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, which readouts descend along each, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field.
+
+- [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200) · narrowed by [DER-12201](#der-12201)
+
+<a id="owe-10201"></a>
+
+## OWE-10201 · Existence of a compression of the cyclic presentation without the divisibility terms
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Presentation
+
+compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n &lt;= 12 and all 1 &lt;= m, d &lt;= n off those terms and found a compression (Z/N, step, mod d) -&gt; (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). Owed: a Lean statement for all N, m, d, conjectured from that finite run as: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.
+
+- [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · raised by [DER-12200](#der-12200)
+
+<a id="der-12201"></a>
+
+## DER-12201 · Maps test, run 003: the Flat readout of a phase histogram descends to Z[x]/(Phi_p) and not to F_11
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Presentation
+
+In lean4/OmegaCodex/HistogramDescent.lean (core only, no imports): a histogram is a list of integer counts c j for the phases j &lt; p, 0 &lt; p; the readout Flat says every count equals the first. The characteristic-zero report is the normal form nf c j = c j - c (p-1) of sum c j x^j modulo Phi = 1 + x + ... + x^(p-1) (Z[zeta_p] for prime p; read as that presentation, no ring structure built). Flat descends along nf (flat_descends_nf). The finite-field report is ev_z(c) mod l; it factors through nf on every histogram iff l divides Phi(z) (ev_factors_through_nf, root_of_factors, ev_factors_iff_root). Phi_5(3) = 121 = 11 * 11, and the histograms (0,0,0,2,3) and 0 have equal F_11 reports at z = 3, different normal forms and different Flat readouts (phi_five_at_three, flat_not_descends_f11), so Flat descends along the map to Z[x]/(Phi_5) and not along its composite with the reduction x -&gt; 3 to F_11 (reduction_loses_the_fibre); this is PR #293's finite_field_breaks_the_histogram_converse as a descent statement. The Rust checker runs the packet for (p, k) = (3, 4), (5, 3), (7, 2), every prime l &lt; 50 and every z in 2..l: run 003, 933 claims, 0 disagreements; ev mod l factors through nf in all 36 cases with the root relation and in none of the 858 without, which led to root_of_factors; with the root relation Flat fails to descend in 28 of 36 cases with retained pairs and holds within the count bound in 8 (p = 3, l in 19, 31, 37, 43), which is not claimed beyond that bound. Not claimed: Galois maps, Z[sqrt2], Q and the dyadic tower (OWE-10200), any statement for all l, or a verdict on the working hypothesis.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp_presentation/maps_test/README.md) · [Lean](../lean4/OmegaCodex/HistogramDescent.lean) · [Lean receipt](../dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json) · [Rust module](../code/rust/src/presentation/maps_test.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_maps_test.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs) · [Run 003](../dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Derives from: [DER-12200](#der-12200)
