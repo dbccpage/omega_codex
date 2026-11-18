@@ -15,8 +15,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 3415 | 100.0% |
 | Unconditionally Perfected Nodes | 689 | 20.2% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 9 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2715 | 79.5% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 10 | 0.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2716 | 79.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 194 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 195 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 164 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -5508,7 +5508,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 854.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 856.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -40932,7 +40932,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `OWE-10600` — LORENTZIAN-INTERVAL-TERMS: Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied
 
-- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `UNKNOWN`
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
@@ -41010,7 +41010,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['causal_poset_window_terms'].
 
 **Missing Unit Tests**:
@@ -51749,7 +51749,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-12600` — RATIONAL-BOOST-GROUP-DOPPLER: Rational boosts form a commutative group, labelled faithfully by the Doppler factor k = a + b
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `UNKNOWN`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
 - **Current Coverage**: 28 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/tests/test_rational_boost_group.rs', 'code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -61235,8 +61235,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-707` | `LABEL-EXCHANGE-SAT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-708` | `LINK-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-709` | `TAGGED-CARRIER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-12600` | `RATIONAL-BOOST-GROUP-DOPPLER` | `6_WDP_CANONICAL_CHAPTER` | `UNKNOWN` | 28 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-10600` | `LORENTZIAN-INTERVAL-TERMS` | `6_OWED_BRIDGES` | `UNKNOWN` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12600` | `RATIONAL-BOOST-GROUP-DOPPLER` | `6_WDP_CANONICAL_CHAPTER` | `CONDITIONALLY_PERFECTED` | 28 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-10600` | `LORENTZIAN-INTERVAL-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
