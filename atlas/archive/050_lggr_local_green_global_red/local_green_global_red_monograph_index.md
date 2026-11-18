@@ -6,12 +6,12 @@
 
 | Volume | Package | Title | Version | Date |
 | --- | --- | --- | --- | --- |
-| I | [`010_lggr_i_evaluated_path_kernels`](010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md) | Evaluated Path Kernels for Composed Agent Reliability | 1.2.4 | 2026-10-15 |
-| II | [`020_lggr_ii_organizational_gluing`](020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md) | Organizational Evaluator Gluing | 1.3.1 | 2026-10-15 |
-| III | [`030_lggr_iii_epk_gtla_overlay`](030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md) | A Finite Evaluator Overlay Across Six System Roles | 1.5.2 | 2026-10-15 |
-| IV | [`040_lggr_iv_finite_presentations_completion_relative`](040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md) | Finite Presentations and Completion-Relative Obstruction | 0.1.1 | 2026-10-15 |
-| V | [`050_lggr_v_local_green_global_red`](050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md) | Local Green, Global Red: When Local Evaluators Cannot Certify Global Exactness | 1.3.2 | 2026-10-15 |
-| VI | [`060_lggr_vi_nonlinear_aggregation_and_adjoint_probing`](060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Nonlinear Aggregation, Gram Kernels, and Centered Adjoint Probing | 0.1.1 | 2026-10-15 |
+| I | [`lggr_i_evaluated_path_kernels`](lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md) | Evaluated Path Kernels for Composed Agent Reliability | 1.2.4 | 2026-10-15 |
+| II | [`lggr_ii_organizational_gluing`](lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md) | Organizational Evaluator Gluing | 1.3.1 | 2026-10-15 |
+| III | [`lggr_iii_epk_gtla_overlay`](lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md) | A Finite Evaluator Overlay Across Six System Roles | 1.5.2 | 2026-10-15 |
+| IV | [`lggr_iv_finite_presentations_completion_relative`](lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md) | Finite Presentations and Completion-Relative Obstruction | 0.1.1 | 2026-10-15 |
+| V | [`lggr_v_local_green_global_red`](lggr_v_local_green_global_red/lggr_v_local_green_global_red.md) | Local Green, Global Red: When Local Evaluators Cannot Certify Global Exactness | 1.3.2 | 2026-10-15 |
+| VI | [`lggr_vi_nonlinear_aggregation_and_adjoint_probing`](lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Nonlinear Aggregation, Gram Kernels, and Centered Adjoint Probing | 0.1.1 | 2026-10-15 |
 
 This repository index describes the six current manuscripts and selected proof
 sources. A source pointer records a declaration and its scope; it is not a fresh
@@ -25,8 +25,8 @@ class must not be identified without a map and its hypotheses.
 
 ## I. Evaluated path kernels
 
-[Manuscript](010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md),
-[Python](010_lggr_i_evaluated_path_kernels/code/epk_core.py).
+[Manuscript](lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md),
+[Python](lggr_i_evaluated_path_kernels/code/epk_core.py).
 
 - The Boolean defect is $\Delta_E=E_g-E_1E_2\in\{-1,0,1\}$.
   Zero means evaluator agreement, including the case where both reject.
@@ -43,14 +43,14 @@ Selected Lean declarations:
 
 | Source | Declaration | Scope |
 | --- | --- | --- |
-| [Boolean partition](010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean) | `PaperAE004.exactly_one_defect_class` | Boolean inputs and integer defect classes. |
-| [Composition](010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean) | `PaperAE004.raw_kernel_composition_under_G1_G2_G3` | Finite lists and integer weights under explicit factorization hypotheses. |
-| [Carrier quotient](010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean) | `PaperAE004.carrier_bounded_iff_invariant`, `PaperAE004.verdict_ceiling` | Fiber constancy and a two-trace impossibility witness; no real exponential-weight construction. |
+| [Boolean partition](lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean) | `PaperAE004.exactly_one_defect_class` | Boolean inputs and integer defect classes. |
+| [Composition](lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean) | `PaperAE004.raw_kernel_composition_under_G1_G2_G3` | Finite lists and integer weights under explicit factorization hypotheses. |
+| [Carrier quotient](lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean) | `PaperAE004.carrier_bounded_iff_invariant`, `PaperAE004.verdict_ceiling` | Fiber constancy and a two-trace impossibility witness; no real exponential-weight construction. |
 
 ## II. Organizational evaluator gluing
 
-[Manuscript](020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md),
-[Python](020_lggr_ii_organizational_gluing/code/organizational_gluing_core.py).
+[Manuscript](lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md),
+[Python](lggr_ii_organizational_gluing/code/organizational_gluing_core.py).
 
 The organizational defect compares $E_G$ with the product of the local Boolean
 verdicts. A report can determine $E_G$ without making it equal to that product.
@@ -64,14 +64,14 @@ theorem; those require actual restriction maps and compatibility laws.
 
 | Source | Declaration | Scope |
 | --- | --- | --- |
-| [Boundary sufficiency](020_lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean) | `PaperAE005.weak_boundary_sufficiency_does_not_force_factorization` | Explicit Boolean counterexample. |
-| [Carrier obstruction](020_lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean) | `PaperAE005.boundary_carrier_mixing_blocks_quotient_factorization`, `PaperAE005.boundary_carrier_mixing_forces_lggr` | Declared carrier projections; the second theorem also requires local green. |
+| [Boundary sufficiency](lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean) | `PaperAE005.weak_boundary_sufficiency_does_not_force_factorization` | Explicit Boolean counterexample. |
+| [Carrier obstruction](lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean) | `PaperAE005.boundary_carrier_mixing_blocks_quotient_factorization`, `PaperAE005.boundary_carrier_mixing_forces_lggr` | Declared carrier projections; the second theorem also requires local green. |
 
 ## III. A finite evaluator overlay across six system roles
 
-[Manuscript](030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md),
-[Python](030_lggr_iii_epk_gtla_overlay/code/epk_gtla_overlay_core.py),
-[Lean source](030_lggr_iii_epk_gtla_overlay/lean4/Core.lean).
+[Manuscript](lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md),
+[Python](lggr_iii_epk_gtla_overlay/code/epk_gtla_overlay_core.py),
+[Lean source](lggr_iii_epk_gtla_overlay/lean4/Core.lean).
 
 The six roles are **finite obstruction, foundations, representation, observer,
 continuum shadow, and action alignment**. They are profiles for recording the
@@ -87,9 +87,9 @@ organizational quotient. `LGGR3.six_roles` counts the declared list.
 
 ## IV. Finite presentations and completion-relative obstruction
 
-[Manuscript](040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md),
-[Python](040_lggr_iv_finite_presentations_completion_relative/code/lggr_iv_core.py),
-[Lean source](040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean).
+[Manuscript](lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md),
+[Python](lggr_iv_finite_presentations_completion_relative/code/lggr_iv_core.py),
+[Lean source](lggr_iv_finite_presentations_completion_relative/lean4/core.lean).
 
 - At a fixed presentation, descent of a question means constancy on every
   realized fiber. Failure at every stage can require different witness pairs.
@@ -116,9 +116,9 @@ claims. There are no declarations named `stacks_tag_086j_thread` or
 
 ## V. Finite no-recovery and repair distance
 
-[Manuscript](050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md),
-[exact rational replay](050_lggr_v_local_green_global_red/code/lgr_replay.py),
-[exact cochain checker](050_lggr_v_local_green_global_red/code/code_exact_obstruction.py).
+[Manuscript](lggr_v_local_green_global_red/lggr_v_local_green_global_red.md),
+[exact rational replay](lggr_v_local_green_global_red/code/lgr_replay.py),
+[exact cochain checker](lggr_v_local_green_global_red/code/code_exact_obstruction.py).
 
 Let $D$ be the section-defect map and $Q$ the combined linear observation map.
 All-green means **zero observed scores**. Soundness on realizable defects is
@@ -137,10 +137,10 @@ Keep its two examples separate:
 - The separate cochain $\omega=(1,-1)$ has $\ell^1$ distance **2** from the
   diagonal repair image. This is a norm distance, not Hamming distance.
 
-[ObserverVisibility Lean](050_lggr_v_local_green_global_red/lean4/observer_visibility.lean)
+[ObserverVisibility Lean](lggr_v_local_green_global_red/lean4/observer_visibility.lean)
 contains `ObserverVisibility.master_soundness_iff` with an explicit norm-zero
 hypothesis, and `ObserverVisibility.ThreePatch.no_recovery_modulus` for the
-scaling family. The [PO000 companion](050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean)
+scaling family. The [PO000 companion](lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean)
 contains `PO000.ObserverVisibility.QuotientWitness.repair_mass_ge_two` and
 `PO000.ObserverVisibility.QuotientWitness.repair_mass_attained`.
 These do not formalize every graph-incidence construction or every norm formula
@@ -149,9 +149,9 @@ Lake root in this package.
 
 ## VI. Nonlinear aggregation and adjoint probing
 
-[Manuscript](060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md),
-[Python](060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/code/lggr_vi_core.py),
-[Lean source](060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean).
+[Manuscript](lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md),
+[Python](lggr_vi_nonlinear_aggregation_and_adjoint_probing/code/lggr_vi_core.py),
+[Lean source](lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean).
 
 Deterministic postprocessing cannot distinguish states with the same observation.
 For rational matrices, $H=Q^TQ$ satisfies $\ker H=\ker Q$; forming the Gram

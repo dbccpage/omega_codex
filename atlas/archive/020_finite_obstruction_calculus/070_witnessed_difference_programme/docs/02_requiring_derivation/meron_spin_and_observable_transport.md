@@ -240,7 +240,7 @@ replayed separately. These are finite execution scopes; SP, the graph
 expansion and KO/KT are written proofs without newly claimed Lean bindings.
 
 ```sh
-py -3.12 -B -m pytest -q -o addopts= -p no:cacheprovider omega_engine_projects/030_finite_to_continuum/tests/observable_transport/test_meron_observable_transport.py
+py -3.12 -B -m pytest -q -o addopts= -p no:cacheprovider omega_engine_projects/finite_to_continuum/tests/observable_transport/test_meron_observable_transport.py
 cargo test --offline --locked -j1 --manifest-path omega_engine/crates_rs/Cargo.toml -p linear_algebra --test second_order_jet
 cargo test --offline --locked -j1 --manifest-path omega_engine/crates_rs/Cargo.toml -p omega_quantum_physics --test meron_spin_and_observable --test meron_time_refinement
 cargo test --offline --locked -j1 --manifest-path omega_engine/crates_rs/Cargo.toml -p omega_wdp --test meron_observable_adapter --test meron_time_adapter

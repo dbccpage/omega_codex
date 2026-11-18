@@ -351,12 +351,12 @@ obligations through duality alone.
 Replay the finite illustrations from the repository root:
 
 ```sh
-py -3.12 -B omega_engine_projects/030_finite_to_continuum/code/presentation_closure_examples.py
-py -3.12 -B -m pytest -q omega_engine_projects/030_finite_to_continuum/tests/test_presentation_closure_examples.py
+py -3.12 -B omega_engine_projects/finite_to_continuum/code/presentation_closure_examples.py
+py -3.12 -B -m pytest -q omega_engine_projects/finite_to_continuum/tests/test_presentation_closure_examples.py
 ```
 
-The [companion](../../../../../../omega_engine_projects/030_finite_to_continuum/code/presentation_closure_examples.py)
-and [tests](../../../../../../omega_engine_projects/030_finite_to_continuum/tests/test_presentation_closure_examples.py)
+The [companion](../../../../../../omega_engine_projects/finite_to_continuum/code/presentation_closure_examples.py)
+and [tests](../../../../../../omega_engine_projects/finite_to_continuum/tests/test_presentation_closure_examples.py)
 exercise finite values and actual source functions. They are distinct from
 the Lean metric proof and do not mechanize infinite character classification
 or Haar measure.

@@ -1,4 +1,4 @@
-# References for 050_vector_and_quantum_observer_geometries
+# References for vector_and_quantum_observer_geometries
 
 Canonical bibliography supporting GS-003: *Vector and Quantum Observer Geometries: Gauge Relativity and Trace Metric Bounds*.
 

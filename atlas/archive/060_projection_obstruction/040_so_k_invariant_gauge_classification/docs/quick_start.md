@@ -1,6 +1,6 @@
 # Reviewer Quick-Start Card: GS-002 (v2.0.0)
 
-**Package:** `040_so_k_invariant_gauge_classification`  
+**Package:** `so_k_invariant_gauge_classification`  
 **Paper:** *SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local $\ell^2$ Selection and Outer $\ell^1$ Aggregation*  
 **Date:** 2026-09-21
 

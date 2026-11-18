@@ -1,6 +1,6 @@
 """
 Tests for CPTP channels, cochain morphisms, and quotient monotonicity.
-Paper: GS-003 (050_vector_and_quantum_observer_geometries)
+Paper: GS-003 (vector_and_quantum_observer_geometries)
 AuthorityEffect: None.
 """
 

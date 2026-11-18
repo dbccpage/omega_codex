@@ -1,6 +1,6 @@
 # Claim Ledger: Operator Lifts Trace Metrics and Representation Limits (Paper 013)
 
-**Package:** `120_operator_lifts_trace_metrics_and_representation_limits`  
+**Package:** `013_operator_lifts_trace_metrics_and_representation_limits`  
 **Monograph:** `operator_lifts_trace_metrics_and_representation_limits_monograph.md`  
 **Version:** 2.1.1 (2026-10-23)
 **Date:** 2026-10-23

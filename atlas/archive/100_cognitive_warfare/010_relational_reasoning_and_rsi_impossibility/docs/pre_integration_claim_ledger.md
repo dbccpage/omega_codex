@@ -1,7 +1,7 @@
 Paper 012-000 Claim Ledger
 ==========================
 
-**Paper Key:** `012_rsi/010_relational_reasoning_and_rsi_impossibility`  
+**Paper Key:** `012_rsi/000_relational_reasoning_and_rsi_impossibility`  
 **Paper:** `relational_reasoning_and_rsi_impossibility_monograph.md`  
 **Date:** 2026-10-13  
 **Public Status:** v1.0.0 Standardized Release after Lean 4 axiom census verification, executable Rust/Python companion harness parity checks, and Claim Hygiene audit.  

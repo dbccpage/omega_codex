@@ -2,7 +2,7 @@
 
 These 58 files from `github.com/dbccpage/simplex-normal-forms` commit `17a9adfd09e39cfaede43e6b440fa184d9a1b1c2` had no byte-identical copy elsewhere in this repository. They are kept here unchanged, at their source paths, so the source repository can be retired. Each git blob below equals the blob at that commit.
 
-The rest of the source is already in this repository: the `normal_forms/` tree at the repo root (#273), the Python package in [`../110_simplex_normal_forms_python/`](../110_simplex_normal_forms_python), and the BQNF slice in `lean4/SnfRetirement/` (#265). The Rust port is `code/rust/checks/normal_forms` (#282).
+The rest of the source is already in this repository: the `normal_forms/` tree at the repo root (#273), the Python package in [`../simplex_normal_forms_python/`](../simplex_normal_forms_python), and the BQNF slice in `lean4/SnfRetirement/` (#265). The Rust port is `code/rust/checks/normal_forms` (#282).
 
 Two dot files are renamed so that git does not apply them to this folder: `.gitattributes` is `source.gitattributes` and `.gitignore` is `source.gitignore`. Nothing here is built or run.
 

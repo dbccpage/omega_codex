@@ -3,7 +3,7 @@
 This deposit contains the complete research package for The Anomalon Boundary: Primitive Difference, Structure, and the Authority Boundary of Meaning, authored by Jeremy H. Carroll.
 
 Series: 001_finite_obstruction_calculus  
-Paper ID: 001_finite_obstruction_calculus/180_the_anomalon_boundary  
+Paper ID: 001_finite_obstruction_calculus/029_the_anomalon_boundary  
 Version: 2.1.1 (2026-10-23)  
 
 ---

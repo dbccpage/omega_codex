@@ -1,7 +1,7 @@
 # RSI independent-review remediation and release
 
 Version **1.2.3**, verified 2026-10-23. All fourteen supplied findings have a
-[current response](../../010_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md).
+[current response](../../000_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md).
 Eight supplied negative controls reproduced their described behavior before
 repair. The earlier claim that the shipped cochain solver had been repaired was
 not supported by that fresh baseline. The actual deposited implementation now
@@ -26,7 +26,7 @@ reexports. Original theorem code in `RelationalRsiNoGo.lean` and
 preserved previous archive confirms this. No new custom axioms or unfinished
 proofs were introduced. The cold extraction started without a Lean build cache.
 
-[Standalone package](../../010_relational_reasoning_and_rsi_impossibility/000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip)
+[Standalone package](../../000_relational_reasoning_and_rsi_impossibility/000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip)
 contains the manuscript/PDF, proofs/censuses, tests, native source/resources and
 isolated wheel verifier. SHA-256:
 `74855c151bcf8ee873fa30aa49de62fbcb5a93d7c1c8d5dcffa8f093a7a58b9f` (754,871 bytes).

@@ -2,7 +2,7 @@
   "command": [
     "C:\\Users\\a343o\\anaconda3\\python.exe",
     "-B",
-    "papers/070_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py"
+    "papers/006_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py"
   ],
   "exit_code": 0,
   "stdout": "Census: nonconstant Boolean projections, N = 2 and 3\n  rule  30: N=2 -> []  N=3 -> []\n  rule  45: N=2 -> []  N=3 -> []\n  rule  54: N=2 -> []  N=3 -> []\n  rule  90: N=2 -> [90, 165]  N=3 -> []\n  rule 105: N=2 -> [150]  N=3 -> []\n  rule 110: N=2 -> []  N=3 -> []\n  rule 146: N=2 -> []  N=3 -> [128, 254]\n  rule 150: N=2 -> [150]  N=3 -> []\n\nCertificates for the block-OR projection, N = 2\n  rule 30: coarse (0, 1, 0); 000100 -> 1, 001000 -> 0\n  rule 110: coarse (0, 1, 1); 000101 -> 1, 001010 -> 0\n  rule 90: coarse (1, 0, 1); 010001 -> 0, 010010 -> 1\n",

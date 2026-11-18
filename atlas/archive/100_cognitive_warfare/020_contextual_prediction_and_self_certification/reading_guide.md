@@ -63,4 +63,4 @@ python tools/replay_mind_expansion.py
 
 ---
 
-[Paper 000 reading guide](../010_relational_reasoning_and_rsi_impossibility/reading_guide.md) | [RSI and Bell reading overview](../rsi_and_bell_reading.md) | [Paper 002 reading guide](../030_institutions_that_can_know/reading_guide.md)
+[Paper 000 reading guide](../000_relational_reasoning_and_rsi_impossibility/reading_guide.md) | [RSI and Bell reading overview](../rsi_and_bell_reading.md) | [Paper 002 reading guide](../002_institutions_that_can_know/reading_guide.md)

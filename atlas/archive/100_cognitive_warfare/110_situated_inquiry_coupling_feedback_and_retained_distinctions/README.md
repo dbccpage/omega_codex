@@ -2,7 +2,7 @@
 
 - **Status:** Active companion paper (draft 0.1, 2026-11-15)
 - **Role:** Formalizes 4E separation, cached-intuition vs. checked evaluation, task-coupling ("flow") vs. task-selection orthogonality, resource exhaustion without false refutation, and a bounded engineering proxy-pursuit model without clinical reduction.
-- **Companions:** [Paper 009](../100_compressed_assertions_and_epistemic_integrity/README.md) (warrant & deceptive presentations), [Paper 011](../120_institutions_shared_warrant_and_suppression_of_correction/README.md) (institutions & dissent suppression), [Papers 009–011 index](../papers_009_011.md).
+- **Companions:** [Paper 009](../009_compressed_assertions_and_epistemic_integrity/README.md) (warrant & deceptive presentations), [Paper 011](../011_institutions_shared_warrant_and_suppression_of_correction/README.md) (institutions & dissent suppression), [Papers 009–011 index](../papers_009_011.md).
 
 ---
 

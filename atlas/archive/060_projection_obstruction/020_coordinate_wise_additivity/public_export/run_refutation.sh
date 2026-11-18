@@ -7,7 +7,7 @@ if [[ ! -f "$NB" ]]; then
   exit 1
 fi
 echo ""
-echo " Refutation sandbox launcher — 020_coordinate_wise_additivity"
+echo " Refutation sandbox launcher — coordinate_wise_additivity"
 echo " Package root: $(pwd)"
 echo " Opening:      $NB"
 echo ""

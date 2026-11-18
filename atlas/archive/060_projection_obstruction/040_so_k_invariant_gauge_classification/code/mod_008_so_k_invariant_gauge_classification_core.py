@@ -1,7 +1,7 @@
 """
 008 So K Invariant Gauge Classification Core Evaluator Module.
 Provides top-level evaluation facade and mathematical certification.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 """
 
 from __future__ import annotations
@@ -24,7 +24,7 @@ from so_k_gauge import (
 
 @dataclass(frozen=True)
 class PaperEvaluator:
-    paper_id: str = "040_so_k_invariant_gauge_classification"
+    paper_id: str = "so_k_invariant_gauge_classification"
 
     def evaluate(self) -> Dict[str, Any]:
         """

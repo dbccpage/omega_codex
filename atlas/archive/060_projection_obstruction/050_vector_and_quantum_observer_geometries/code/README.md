@@ -1,3 +1,3 @@
-# Code surface for 050_vector_and_quantum_observer_geometries
+# Code surface for vector_and_quantum_observer_geometries
 
-All production Python modules for 050_vector_and_quantum_observer_geometries reside directly under `code/`.
+All production Python modules for vector_and_quantum_observer_geometries reside directly under `code/`.

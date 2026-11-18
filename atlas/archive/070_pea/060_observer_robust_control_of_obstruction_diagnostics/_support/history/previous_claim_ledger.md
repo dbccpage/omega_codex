@@ -1,6 +1,6 @@
 # Claim Ledger: Observer-Robust Control of Obstruction Diagnostics (Paper 019)
 
-**Package:** `140_observer_robust_control_of_obstruction_diagnostics`  
+**Package:** `019_observer_robust_control_of_obstruction_diagnostics`  
 **Monograph:** `observer_robust_control_of_obstruction_diagnostics_monograph.md`  
 **Version:** 2.1.1  
 **Date:** 2026-10-08  

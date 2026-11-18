@@ -343,7 +343,7 @@ Its complete written proof remains LE-1; this increment does not
 rederive it. Neither LCA character separation nor full compact-open
 biduality is claimed as newly formalized.
 
-The [exact replay](../../../../../../omega_engine_projects/030_finite_to_continuum/code/protected_quotient_examples.py)
+The [exact replay](../../../../../../omega_engine_projects/finite_to_continuum/code/protected_quotient_examples.py)
 reuses CyclicPresentation for the protected dyadic subgroup,
 the existing exact rational validators, and circle_distance.
 The new six-primary arithmetic has its own small coordinate functions;
@@ -354,7 +354,7 @@ CRT congruences, both level coordinates, the transition, the fixed
 epsilon, the supplied topology label and the actual strict inequalities.
 It does not invoke the constructor or repair submitted values.
 
-The [focused tests](../../../../../../omega_engine_projects/030_finite_to_continuum/tests/test_protected_quotient_examples.py)
+The [focused tests](../../../../../../omega_engine_projects/finite_to_continuum/tests/test_protected_quotient_examples.py)
 enumerate CRT residues through level 4, homomorphism pairs through
 level 3, dyadic embedding through level 8 and sequence points through
 level 100. They include rational radii as small as 10^-200 and controls

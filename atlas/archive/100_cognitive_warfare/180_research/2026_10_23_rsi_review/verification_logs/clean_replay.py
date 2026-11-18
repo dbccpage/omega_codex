@@ -2,7 +2,7 @@ from pathlib import Path, PurePosixPath
 import datetime, hashlib, json, os, shutil, subprocess, sys, time, zipfile
 
 work = Path(__file__).parent
-root = Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\010_relational_reasoning_and_rsi_impossibility')
+root = Path(r'C:\Users\a343o\source\repos\the_symbol_game\omega_engine_atlas\coda_atlas\F004_papers\012_rsi\000_relational_reasoning_and_rsi_impossibility')
 archive, = root.glob('*.zip')
 digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 target = work/'clean_v1.2.3'

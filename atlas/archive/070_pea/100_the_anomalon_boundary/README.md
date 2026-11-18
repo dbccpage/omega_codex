@@ -8,7 +8,7 @@ PDF regeneration: `py -3.12 scripts/build_pdf.py`. This uses the canonical math-
 
 Author: Jeremy H. Carroll  
 Series: `001_finite_obstruction_calculus`  
-Paper Key: `001_finite_obstruction_calculus/180_the_anomalon_boundary`  
+Paper Key: `001_finite_obstruction_calculus/029_the_anomalon_boundary`  
 Version: 2.1.1 (2026-10-23)  
 License: Creative Commons Attribution 4.0 International (CC-BY-4.0) / Apache-2.0 (Code)  
 

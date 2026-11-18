@@ -1,6 +1,6 @@
 """
 Invasive Fault-Injection, Resilience, and Break-and-Recover Test Suite.
-Paper: GS-002 (040_so_k_invariant_gauge_classification)
+Paper: GS-002 (so_k_invariant_gauge_classification)
 Bulgakov Council Quality & Adversarial Robustness Gate.
 """
 

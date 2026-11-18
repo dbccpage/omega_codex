@@ -12,7 +12,7 @@
    "evidence": "700.09 notebook loads atlas/coda_atlas/F004_papers/015_pfp/... (absent at 8050c66); Phi1=3 is a [Pinned] receipt only. Math is true; real code at papers/pfp/005_.../l1_symbol_game_governor.py."},
   {"id": "PFP-02/tum-finite-instances", "field": "omega_counterpart", "old": "none",
    "new": "atlas_path: research/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/TotalUnimodularity.lean (archival; columnSum_bounded, zero_defect_iff_exact)",
-   "evidence": "Omega holds an archival (unintegrated) copy of PFP 004 TotalUnimodularity.lean plus TUM prose at atlas/090_computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md:256. No TUM minor theorem; INTEGRATE_CHECK stands."}
+   "evidence": "Omega holds an archival (unintegrated) copy of PFP 004 TotalUnimodularity.lean plus TUM prose at atlas/archive/090_computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md:256. No TUM minor theorem; INTEGRATE_CHECK stands."}
  ],
  "slice_notes": [
   {"title": "Weighted n-cycle L1 obstruction equals min weight times |circulation|", "keep": true,

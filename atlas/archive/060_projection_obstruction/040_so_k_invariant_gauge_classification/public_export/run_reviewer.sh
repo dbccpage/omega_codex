@@ -7,7 +7,7 @@ if [[ ! -f "$NB" ]]; then
   exit 1
 fi
 echo
-echo " Reviewer notebook launcher — 040_so_k_invariant_gauge_classification"
+echo " Reviewer notebook launcher — so_k_invariant_gauge_classification"
 echo " Package root: $(pwd)"
 echo " Opening:      ${NB}"
 echo " Deps: locked pyproject notebook extra via uv"

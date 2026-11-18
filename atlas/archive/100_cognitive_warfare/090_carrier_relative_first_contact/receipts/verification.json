@@ -1,5 +1,5 @@
 {
- "paper": "090_carrier_relative_first_contact",
+ "paper": "008_carrier_relative_first_contact",
  "generated": "2026-11-09",
  "lean_toolchain": "leanprover/lean4:v4.35.0 (repository pin, CI) and v4.33.0 (local), core only, no Mathlib; replay command: python -B tools/replay_papers_007_008.py",
  "deposit": {
