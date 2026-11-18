@@ -89,6 +89,7 @@ Open obligations: 2610. Ready now: 2254. Second wave: 81. Still blocked: 275.
 |---|---:|---:|---|
 | OWE-08 | 3 | 3 | Endogenous Sheet-Flip Holonomy Forcing and Ten-Stick Carrier Selection Beyond Minimal n = 3 (N19-N20) |
 | OWE-28 | 0 | 2 | Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced) |
+| OWE-350 | 0 | 2 | Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises… |
 | OWE-23 | 0 | 1 | Readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism |
 | OWE-39 | 0 | 1 | Whether two-way demand transport along every rung isomorphism forces a uniform stake |
 | OWE-111 | 0 | 1 | Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1 |
@@ -96,7 +97,6 @@ Open obligations: 2610. Ready now: 2254. Second wave: 81. Still blocked: 275.
 | OWE-113 | 0 | 1 | Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected |
 | OWE-114 | 0 | 1 | Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39 |
 | OWE-115 | 0 | 1 | Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it |
-| OWE-350 | 0 | 1 | Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises… |
 
 ## R7
 

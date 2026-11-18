@@ -280,6 +280,74 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             rust_replay: "code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs",
         }),
     },
+    RetirementReceipt {
+        term: "presentation_record_equality_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14300",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "f186696cd08e6aa983d674ad2ac54f0f636590fb",
+            lean_file: "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean",
+            lean_theorems: &[
+                "bwd_car_htpy",
+                "bwd_res_htpy",
+                "wpath2_subsingleton",
+                "interchange",
+                "compPath_assoc",
+                "eq_of_wpath2",
+                "wpath2_nonempty_iff_eq",
+                "xorPres_paths_distinct",
+                "offImagePres_same_pairs_no_wpath2",
+            ],
+            host_soundness_deps: &["Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "heterogeneous_crossing_carrier_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14301",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "f186696cd08e6aa983d674ad2ac54f0f636590fb",
+            lean_file: "lean4/WitnessedDifference/ReadoutPathDescent.lean",
+            lean_theorems: &[
+                "transportCarrier_comp",
+                "transportCarrier_wpath2",
+                "transportRes_wpath2",
+                "transportPair_comp",
+                "transportPair_wpath2",
+                "heterogeneous_bool_fin2_crossing",
+                "factorsThroughPresClass_iff_pathInvariant",
+                "selfPathInvariant_iff_reportDescends",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "univalent_identity_host_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14302",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "f186696cd08e6aa983d674ad2ac54f0f636590fb",
+            lean_file: "lean4/WitnessedDifference/WitnessedUnivalencePrice.lean",
+            lean_theorems: &[
+                "isSetPres_iff_aut_trivial",
+                "not_isSetPres_xorPres",
+                "not_isSetPres_offImagePres",
+                "wpathUnivalence_comp",
+                "xorPres_wpath_two_elements",
+                "bundledOfEq_injective",
+                "bundledOfEq_surjective_self_iff_isSetPres",
+                "not_hostEqUnivalentAt_xorPres",
+                "hostEqUnivalenceOnClass_iff_rigid_discrete",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs",
+        }),
+    },
 ];
 
 /// Rendered fate of one catalog term row.
