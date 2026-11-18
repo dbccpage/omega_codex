@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3469 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 636 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2820 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3469 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 639 nodes as unconditionally perfected, 13 nodes as conditionally perfected, and 2817 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 636 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 338 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 639 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 338 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2600 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -22,9 +22,9 @@
   },
   "summary": {
     "total_nodes": 3469,
-    "perfected_count": 636,
+    "perfected_count": 639,
     "conditionally_perfected_count": 13,
-    "non_perfected_count": 2820,
+    "non_perfected_count": 2817,
     "bucket_counts": {
       "DERIVED": 803,
       "OWED": 2656,
@@ -37,7 +37,7 @@
       "checks_present": 831,
       "checks_missing": 2638,
       "gated_nodes": 274,
-      "gated_execution_verified": 89,
+      "gated_execution_verified": 92,
       "gated_recorded_under_python": 98,
       "rust_mechanized": 338,
       "prose_documented": 3469,
@@ -688,7 +688,10 @@
     "DER-12400",
     "DER-12900",
     "DER-12901",
-    "DER-12300"
+    "DER-12300",
+    "DER-12306",
+    "DER-12307",
+    "DER-12308"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3522,9 +3525,6 @@
     "OWE-10707",
     "OWE-10708",
     "OWE-10300",
-    "DER-12306",
-    "DER-12307",
-    "DER-12308",
     "OWE-10310"
   ],
   "nodes": [
@@ -264873,12 +264873,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Nonnegative rational readouts on Gaussian-integer pairs under mixing, swap, parallelogram, and axis separability",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -265088,15 +265086,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs",
+              "commit": "c5663a3025f26c0469312b7285e463632047ed18",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_gaussian_readout_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -265137,12 +265143,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Inner bookkeeping, quarter-turn symmetry, and isotropic norm selection on Z[i] and Z[i]^2",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -265214,15 +265218,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs",
+              "commit": "c5663a3025f26c0469312b7285e463632047ed18",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_inner_bookkeeping_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -265263,12 +265275,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Five non-complex operational record equivalences for inner splitting, upstream non-derivation from OWE-10300/OWE-14/OWE-15, and phase-coupled orientation separation",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -265324,15 +265334,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs",
+              "commit": "c5663a3025f26c0469312b7285e463632047ed18",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "status": "GATED_NO_RECEIPT"
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_operational_inner_splitting_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [

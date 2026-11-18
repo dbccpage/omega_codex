@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 3469 | 100.0% |
-| Unconditionally Perfected Nodes | 636 | 18.3% |
+| Unconditionally Perfected Nodes | 639 | 18.4% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 13 | 0.4% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2820 | 81.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2817 | 81.2% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 107 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 281 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 110 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 278 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -4759,7 +4759,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-12306` — GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY: Nonnegative rational readouts on Gaussian-integer pairs under mixing, swap, parallelogram, and axis separability
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 179 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_gaussian_readout.rs', 'code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -4769,7 +4769,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-12307` — INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE: Inner bookkeeping, quarter-turn symmetry, and isotropic norm selection on Z[i] and Z[i]^2
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 41 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_inner_bookkeeping.rs', 'code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -4779,7 +4779,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-12308` — OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE: Five non-complex operational record equivalences for inner splitting, upstream non-derivation from OWE-10300/OWE-14/OWE-15, and phase-coupled orientation separation
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_operational_inner_splitting.rs', 'code/rust/checks/checks_g09/tests/test_operational_inner_splitting_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -5608,7 +5608,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 905.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 908.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -41476,7 +41476,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 36, Outgoing edges: 2.
+- *Integration Seams*: Incoming edges: 38, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['parseval_l2_pairing_terms'].
 
 **Missing Unit Tests**:
@@ -61844,9 +61844,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-12901` | `M9-SIGN-REVERSING-INVOLUTION` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-12300` | `POWER-CHART-KEPT-BY-TWO-SECTOR-MIXING-IS-EQUAL-WEIGHT-SQUARE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10300` | `READOUT-KEEPS-WEIGHT-UNDER-MIXING-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-12306` | `GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 179 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-12307` | `INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 41 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-12308` | `OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12306` | `GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 179 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12307` | `INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-12308` | `OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-10310` | `INNER-SLOT-INDEPENDENCE-TERMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
