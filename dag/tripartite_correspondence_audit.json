@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3416 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 10 nodes as conditionally perfected, and 2717 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3423 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 11 nodes as conditionally perfected, and 2723 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 689 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2584 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 689 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 310 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2589 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3416,
+    "total_nodes": 3423,
     "perfected_count": 689,
-    "conditionally_perfected_count": 10,
-    "non_perfected_count": 2717,
+    "conditionally_perfected_count": 11,
+    "non_perfected_count": 2723,
     "bucket_counts": {
-      "DERIVED": 772,
-      "OWED": 2634,
+      "DERIVED": 774,
+      "OWED": 2639,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 762,
+      "lean_verified": 763,
       "lean_partial": 3,
-      "lean_missing": 2651,
-      "checks_present": 800,
-      "checks_missing": 2616,
-      "gated_nodes": 245,
-      "gated_execution_verified": 97,
+      "lean_missing": 2657,
+      "checks_present": 802,
+      "checks_missing": 2621,
+      "gated_nodes": 246,
+      "gated_execution_verified": 98,
       "gated_recorded_under_python": 139,
-      "rust_mechanized": 309,
-      "prose_documented": 3416,
+      "rust_mechanized": 310,
+      "prose_documented": 3423,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 785
+      "nodes_with_ungated_checks": 787
     },
-    "lean_formalized_total_theorems": 14460,
-    "lean_formalized_total_modules": 575,
-    "unique_rust_checks": 528,
-    "nodes_with_rust_checks_count": 800,
+    "lean_formalized_total_theorems": 14469,
+    "lean_formalized_total_modules": 576,
+    "unique_rust_checks": 531,
+    "nodes_with_rust_checks_count": 802,
     "rust_verified": true,
-    "rust_files_present": 1175,
-    "rust_mechanized_nodes_count": 309
+    "rust_files_present": 1178,
+    "rust_mechanized_nodes_count": 310
   },
   "perfected_nodes": [
     "DER-52",
@@ -753,7 +753,8 @@
     "DER-9132",
     "DER-9128",
     "DER-11301",
-    "DER-12700"
+    "DER-12700",
+    "DER-12701"
   ],
   "non_perfected_nodes": [
     "OWE-01",
@@ -3472,7 +3473,13 @@
     "OWE-9301",
     "OWE-9030",
     "OWE-10700",
-    "OWE-10701"
+    "OWE-10701",
+    "DER-12702",
+    "OWE-10702",
+    "OWE-10703",
+    "OWE-10704",
+    "OWE-10705",
+    "OWE-10706"
   ],
   "nodes": [
     {
@@ -260067,6 +260074,526 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-12701",
+      "code": "AREA-SPECTRUM-LADDER",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Area spectrum as a finite fixture: one Casimir n(n+2) on every weight of a spin ladder, smallest nonzero level 3 at spin one half, never a perfect square",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-10702. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming supplies_terms edge(s) from OWED provider(s): OWE-10702."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.AreaSpectrumLadder",
+          "source_file": "lean4/WitnessedDifference/AreaSpectrumLadder.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "casimir_on_ladder",
+            "ladder_commutator",
+            "ladder_ends",
+            "ladder_positive_inside",
+            "area2_values",
+            "area2_smallest",
+            "area2_gap",
+            "area2_strict_mono",
+            "area2_not_square"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 4,
+          "scripts": [
+            "code/rust/checks/checks_g02/src/six_j.rs",
+            "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
+            "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
+              "commit": "910e2b10445fcf19b239fdf8905a76198dd03856",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_area_spectrum_ladder_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/six_j.rs",
+            "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md",
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "su2_ladder_terms"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": [
+          "OWE-10702"
+        ]
+      }
+    },
+    {
+      "id": "DER-12702",
+      "code": "SIX-J-EXACT-FIXTURES",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Exact SU(2) 6j symbols as finite fixtures: closed form at a zero entry, all 24 tetrahedral symmetries and orthogonality, checked exactly as a rational times a square root",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-12702); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g02/src/six_j.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "su2_racah_terms"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": [
+          "OWE-10703"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10702",
+      "code": "SU2-LADDER-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Spin ladder terms: weights -j..j with squared raising coefficient (j - m)(j + m + 1), and the area reading of the Casimir",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10702). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md",
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [
+          "su2_ladder_terms"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10703",
+      "code": "SU2-RACAH-TERMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Racah formula for 6j symbols: supplied, not derived from recoupling",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10703). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [
+          "su2_racah_terms"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10704",
+      "code": "GRAVITY-UNITS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10704). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10705",
+      "code": "GRAVITY-MATTER-COUPLING",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Coupling to matter: no stress-energy source enters any finite gravity node",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10705). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-10706",
+      "code": "GRAVITY-CONTINUUM-LIMIT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Any limit: refinement of box or simplicial complexes toward a smooth geometry",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-10706). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/gravity/README.md"
           ],
           "research_map_refs": [
             "N28",

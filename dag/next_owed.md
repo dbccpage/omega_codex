@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2584. Ready now: 2234. Second wave: 79. Still blocked: 271.
+Open obligations: 2589. Ready now: 2236. Second wave: 80. Still blocked: 273.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,8 +20,8 @@ Open obligations: 2584. Ready now: 2234. Second wave: 79. Still blocked: 271.
 | R5 | 2 | 2 |
 | R6 | 10 | 0 |
 | R7 | 14 | 0 |
-| B-PHYS | 4 | 0 |
-| B-GEO | 5 | 0 |
+| B-PHYS | 3 | 1 |
+| B-GEO | 8 | 0 |
 | B-GOV | 1 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
@@ -125,7 +125,6 @@ Open obligations: 2584. Ready now: 2234. Second wave: 79. Still blocked: 271.
 |---|---:|---:|---|
 | OWE-61 | 5 | 1 | Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices |
 | OWE-60 | 2 | 1 | Uniform quantum circuits and BQP as a conditional branch |
-| OWE-46 | 0 | 2 | Smooth tier of the Noether ladder: invariance and stationarity over real configurations |
 | OWE-9000 | 0 | 1 | Candidate count for peeling: trial points, contraction rank, and a row in the annihilator |
 
 ## B-GEO
@@ -133,10 +132,13 @@ Open obligations: 2584. Ready now: 2234. Second wave: 79. Still blocked: 271.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-09 | 5 | 5 | Cross-Orbit Positive Cochain Weight Ratio Selection on Non-Transitive Quotients (OQ-07 / RT-11) |
+| OWE-10706 | 1 | 1 | Any limit: refinement of box or simplicial complexes toward a smooth geometry |
 | OWE-58 | 0 | 1 | Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes |
 | OWE-9030 | 0 | 1 | On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced … |
 | OWE-9301 | 0 | 1 | Least shift sum against Phi_1 for tables that are not antisymmetric |
 | OWE-10701 | 0 | 1 | Simplicial Regge step with length-dependent angles, and a boundary term |
+| OWE-10704 | 0 | 1 | Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex |
+| OWE-10705 | 0 | 1 | Coupling to matter: no stress-energy source enters any finite gravity node |
 
 ## B-GOV
 
