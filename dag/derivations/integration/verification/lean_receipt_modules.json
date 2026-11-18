@@ -6625,6 +6625,36 @@
         "WitnessedDifference.WitnessedIdentityGroupoid"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_witnessed_univalence_price_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.CoherentPresentation2Groupoid",
+      "namespace": "WitnessedDifference.CoherentPresentation2Groupoid.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.WitnessedIdentityGroupoid"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_coherent_presentation_2groupoid_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.RelatedFamily2Groupoid",
+      "namespace": "WitnessedDifference.RelatedFamily2Groupoid.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.FamilyRelations",
+        "WitnessedDifference.WitnessedIdentityGroupoid",
+        "WitnessedDifference.CoherentPresentation2Groupoid"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_related_family_2groupoid_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.MonoidalAssociatorObstruction",
+      "namespace": "WitnessedDifference.MonoidalAssociatorObstruction.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.Z2Associator",
+        "WitnessedDifference.WitnessedIdentityGroupoid"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_monoidal_associator_obstruction_verification.json"
     }
   ]
 }

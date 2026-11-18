@@ -1,0 +1,97 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+  "source_sha256": "19627b8675f1c8c9c414af9847e86c29f0fcd70b3502385ea59bdf7929ad2d36",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FamilyRelations.lean": "9882a2fd3db1404d36ed2eb1faf6fbab6f5ae35ce67d485b405b982b903ec766",
+    "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af",
+    "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/FamilyRelations.lean": "9882a2fd3db1404d36ed2eb1faf6fbab6f5ae35ce67d485b405b982b903ec766",
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+    "lean4/WitnessedDifference/PresentationIdentity.lean": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+    "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 26,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "congruence_whiskerL": [],
+    "congruence_whiskerR": [],
+    "congruence_hcomp": [],
+    "relatedWalk_whiskerL": [
+      "Quot.sound"
+    ],
+    "relatedWalk_whiskerR": [
+      "Quot.sound"
+    ],
+    "relatedWalk_interchange": [
+      "Quot.sound"
+    ],
+    "walkWPath_mapPair": [],
+    "walkWPath_single_fwd": [
+      "Quot.sound"
+    ],
+    "walkWPath_append_eq": [
+      "Quot.sound"
+    ],
+    "symm_trans_rev": [
+      "Quot.sound"
+    ],
+    "walkWPath_reverse_eq": [
+      "Quot.sound"
+    ],
+    "respectsEquations_iff_wpath2": [
+      "Quot.sound"
+    ],
+    "congruence_walkIso_eq": [
+      "Quot.sound"
+    ],
+    "relation_descent_iff_wpath2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "freeClosure_natural_and_loops": [
+      "Quot.sound"
+    ],
+    "relatedClosure_iso_mk_mapPair": [
+      "Quot.sound"
+    ],
+    "relatedClosure_hom_loop_actions_iff": [
+      "Quot.sound"
+    ],
+    "relatedClosure_walk_to_base": [
+      "Quot.sound"
+    ],
+    "relatedClosure_closed_walk_actions_iff": [
+      "Quot.sound"
+    ],
+    "walkIso_xorIdArrowWalk": [
+      "Quot.sound"
+    ],
+    "walkIso_xorNegArrowWalk": [
+      "Quot.sound"
+    ],
+    "not_respectsEquations_xorCollapseEq": [
+      "Quot.sound"
+    ],
+    "xorCollapseEq_no_wpath2_and_no_descent": [
+      "Quot.sound"
+    ],
+    "respectsEquations_xorDoubleFlipEq": [
+      "Quot.sound"
+    ],
+    "xorNegPath_moves_pair": [],
+    "xorDoubleFlip_relatedClosure_no_section": [
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

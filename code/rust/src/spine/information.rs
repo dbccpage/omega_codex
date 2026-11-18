@@ -93,6 +93,7 @@ pub mod mixing_classification;
 pub mod left_tail_stage1;
 pub mod code_universe_stage2;
 pub mod witnessed_identity_stage3;
+pub mod higher_categories_stage4;
 pub mod report_descent;
 pub mod report_closure;
 pub mod gaussian_readout;

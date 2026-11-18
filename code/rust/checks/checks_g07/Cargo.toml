@@ -448,3 +448,8 @@ required-features = ["grp_c"]
 name = "test_witnessed_identity_stage3"
 path = "tests/test_witnessed_identity_stage3.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_higher_categories_stage4"
+path = "tests/test_higher_categories_stage4.rs"
+required-features = ["grp_c"]
