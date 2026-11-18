@@ -166172,12 +166172,6 @@
       "note": "The converse for every odd prime stays owed beside the census at p = 3, 5, 7 of DER-11500."
     },
     {
-      "from": "DER-11501",
-      "to": "OWE-3123",
-      "kind": "motivates_bridge",
-      "note": "The prime-field norm is checked at DER-11501; the prime-power fields and the sign law of OWE-3123 stay owed."
-    },
-    {
       "from": "DER-11503",
       "to": "OWE-9501",
       "kind": "motivates_bridge",
