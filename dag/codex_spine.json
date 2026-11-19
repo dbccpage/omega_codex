@@ -10,7 +10,7 @@
       "status": "MET_WITH_BORROWED_TWO",
       "forced": "U0 gives a unique occurrence modulo exchange, and freeness and coverage force the involution law (DER-800, DER-801). With the stated equality decisions, the pair quotient and full-support symmetric relation recover the orbit, and equivariant maps are unique modulo post-swap. The raw swap obstructs invariant pointing (DER-800, DER-801). After selection, the oriented comparison recovers the local bill and pointed initiality with decidable carrier equality (DER-802, DER-102, DER-331, DER-333, DER-335). Per-object existence in Prop costs UniqueChoiceBool (DER-803). The uniform unordered extraction schema costs BinarySelection (DER-800, OWE-202), alongside DER-402’s ordered UniqueChoice price. DER-401 gives the supply equivalence and the limits of its three comparison classes.",
       "admitted": "Lean’s host logic (OWE-01), a carrier and free single orbit with propositional coverage (OWE-203). The original oriented route supplies an off-diagonal witness (OWE-02). An end and equality decisions are extra inputs wherever the oriented or presentation theorem uses them.",
-      "missing": "Host-wide supply of two beyond the classes in DER-401 remains open (OWE-201). The common bill grammar and any grammar-wide minimum remain open (DER-804). A choice-free set model separates UniqueChoice from BinarySelection. The Lean 4 soundness transfer for this model remains open (OWE-200)."
+      "missing": "External quantification of two-ness over user-declared inductives remains open (OWE-206). The internal former grammar is recorded on DER-14101 and OWE-201. The common bill grammar and any grammar-wide minimum remain open (DER-804). A choice-free set model separates UniqueChoice from BinarySelection. The Lean 4 soundness transfer for this model remains open (OWE-200)."
     },
     {
       "key": "R2",
@@ -622,6 +622,7 @@
     "DER-403": "R2",
     "OWE-200": "R2",
     "OWE-201": "R1",
+    "OWE-206": "R1",
     "OWE-202": "R1",
     "DER-700": "R6",
     "DER-701": "R6",
