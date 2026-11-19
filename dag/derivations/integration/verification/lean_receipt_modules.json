@@ -6882,6 +6882,45 @@
         "WitnessedDifference.LocalGlobalObstructionSchema"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_classical_zero_class_retract_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ConeIntervalCalibration",
+      "namespace": "WitnessedDifference.ConeIntervalCalibration.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.ConeDilation"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_cone_interval_calibration_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.NonabelianCurvatureShadow",
+      "namespace": "WitnessedDifference.NonabelianCurvatureShadow.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.RulerTransport",
+        "WitnessedDifference.FiniteGravityObstructions",
+        "WitnessedDifference.GraphTallyCohomology"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_nonabelian_curvature_shadow_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ScalarWalkStepCohomology",
+      "namespace": "WitnessedDifference.ScalarWalkStepCohomology.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.ScalarWalkNoMixing",
+        "WitnessedDifference.GraphTallyCohomology"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_scalar_walk_step_cohomology_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.DyadicThreadTopologyPrices",
+      "namespace": "WitnessedDifference.DyadicThreadTopologyPrices.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "FiniteToContinuum.DyadicDualThreads"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json"
     }
   ]
 }

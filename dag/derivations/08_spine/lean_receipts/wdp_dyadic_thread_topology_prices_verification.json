@@ -1,0 +1,128 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+  "source_sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7",
+  "direct_imports": {
+    "lean4/FiniteToContinuum/DyadicDualThreads.lean": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6"
+  },
+  "import_closure": {
+    "lean4/FiniteToContinuum/DyadicDualThreads.lean": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6",
+    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "Thread.ext": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addThread_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addThread_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zeroThread_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_zeroThread": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_negThread": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negThread_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intThread_val_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intThread_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intThread_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intThread_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intThread_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isIntegerThread_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isIntegerThread_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isIntegerThread_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_isIntegerThread_thirdThread": [
+      "propext",
+      "Quot.sound"
+    ],
+    "thirdThread_prefix_indistinguishable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "modChar_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "discreteContinuous_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "modChar_nat_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadicModChar_twoAdicContinuous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_mod3_alt": [
+      "propext"
+    ],
+    "four_pow_mod3_one": [
+      "propext"
+    ],
+    "twoAdicContinuous_mod3_trivial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod3Generator_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_twoAdicContinuous_mod3Generator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "owe47_two_terms_prices_summary": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

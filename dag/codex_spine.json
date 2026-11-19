@@ -48,8 +48,8 @@
       "about": "Presentations, compressed presentations, emission, quotients and normal forms.",
       "exit_test": "For two presentations of one thing, sameness is decided or the price of deciding it is stated.",
       "status": "MET_FOR_FINITE",
-      "forced": "Coarsest behavioural quotient (DER-39), congruence completion as initial (DER-40), Newman's lemma and normal-form quotient (DER-89), faithful representation transport (DER-41); for finite presentations, a finite context list and decidable readout equality, sameness decided by refinement, stable within n*m - 1 rounds with any difference on a word shorter than n*m (DER-600).",
-      "admitted": "The carrier of each presentation and its observer; completions and limits (OWE-10, OWE-47, OWE-48, OWE-49).",
+      "forced": "Coarsest behavioural quotient (DER-39), congruence completion as initial (DER-40), Newman's lemma and normal-form quotient (DER-89), faithful representation transport (DER-41); for finite presentations, a finite context list and decidable readout equality, sameness decided by refinement, stable within n*m - 1 rounds with any difference on a word shorter than n*m (DER-600). Along the dyadic dual tower, compatible character threads form an abelian group embedding Int injectively as a proper subgroup separated from thirdThread while matching every finite prefix, and 2-adically continuous modular characters collapse to 2^{v_2(M)} (trivial on all odd moduli including ModChar 3) versus M discrete characters across M = 1..=16, pricing both integer-thread selection and discrete retopologization separately (DER-14703, DER-177, OWE-47).",
+      "admitted": "The carrier of each presentation and its observer; integer-thread selection and discrete retopologization priced as needed on the dyadic dual (OWE-47, DER-14703); completions and limits (OWE-10, OWE-48, OWE-49).",
       "missing": "For the exit test on finite presentations, nothing. Qualifications: the lookup figure is a supplied accounting expression (lookupBudget, price_total), not a measured count or runtime result; no lower bound on the n*m price; the coarsest-compression theorem takes a section as data. Infinite presentations are not decided. Completions and limits stay admitted (OWE-10, OWE-47, OWE-48, OWE-49)."
     },
     {
@@ -3419,6 +3419,10 @@
     "DER-14600": "R4",
     "DER-14601": "B-PHYS",
     "DER-14602": "B-PHYS",
-    "DER-14603": "R4"
+    "DER-14603": "R4",
+    "DER-14700": "B-PHYS",
+    "DER-14701": "B-GEO",
+    "DER-14702": "B-PHYS",
+    "DER-14703": "R5"
   }
 }
