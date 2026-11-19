@@ -230,4 +230,23 @@ fn phase_kernel_extensions_enforce_bounds_shapes_and_checked_arithmetic() {
     })
     .is_err());
     assert!(std::panic::catch_unwind(|| local_dirichlet(i128::MIN, i128::MAX, 0)).is_err());
+    assert!(std::panic::catch_unwind(|| gauss_series(&rat_i64(0), 4)).is_err());
+    assert!(std::panic::catch_unwind(|| {
+        stationary_schrod_residual(
+            &rat_i64(0),
+            &rat_i64(1),
+            &TruncSeriesQi::zero(4),
+            &TruncSeriesQi::zero(4),
+        )
+    })
+    .is_err());
+    assert!(std::panic::catch_unwind(|| {
+        stationary_schrod_residual(
+            &rat_i64(1),
+            &rat_i64(1),
+            &TruncSeriesQi::zero(1),
+            &TruncSeriesQi::zero(5),
+        )
+    })
+    .is_err());
 }

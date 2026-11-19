@@ -108,6 +108,10 @@ impl TruncSeriesQi {
 /// Exact truncated Gaussian-at-rest formal series
 /// `a(x) = sum_{m >= 0} (-1 / (4 sigma^2))^m / m! * x^(2m)` up to degree `len - 1`.
 pub fn gauss_series(sigma: &BigRational, len: usize) -> TruncSeriesQi {
+    assert!(
+        !sigma.is_zero(),
+        "gauss_series requires nonzero width sigma != 0"
+    );
     let four = rat_i64(4);
     let neg_one = rat_i64(-1);
     let base = &neg_one / (&four * sigma * sigma);
@@ -134,7 +138,15 @@ pub fn stationary_schrod_residual(
     v_pot: &TruncSeriesQi,
     a_env: &TruncSeriesQi,
 ) -> TruncSeriesQi {
+    assert!(
+        !mass.is_zero(),
+        "stationary_schrod_residual requires nonzero mass != 0"
+    );
     let a_xx = a_env.deriv().deriv();
+    assert!(
+        v_pot.coeffs.len() >= a_xx.coeffs.len(),
+        "stationary_schrod_residual requires v_pot truncation length >= a_env.len() - 2"
+    );
     let kin_scale = qi_real((hbar * hbar) / (rat_i64(2) * mass));
     let kin_term = a_xx.scale(&kin_scale);
     let va = v_pot.mul(a_env);

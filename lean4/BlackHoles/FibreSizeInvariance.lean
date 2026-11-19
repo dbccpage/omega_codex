@@ -4,7 +4,7 @@ import BlackHoles.ReportFibre
 
 `BlackHoles.ReportFibre` (DER-12800) carries read-back existence across any `Reversible`
 step on an arbitrary carrier, and checks fibre counts on its four-state `(Bool × Bool)`
-fixture. This module proves the general finite-carrier fibre-size invariance statement
+fixture. This module establishes the general finite-carrier fibre-size invariance statement
 (`OWE-10800`) in core Lean 4.33 without imports beyond `BlackHoles.ReportFibre`.
 
 Terms (what must hold for the result to count):
@@ -14,7 +14,7 @@ Terms (what must hold for the result to count):
 
 Results:
 * `nodup_sub_length_le`: if `L1` has no duplicates and every member of `L1` lies in `L2`,
-  then `L1.length ≤ L2.length` (proved by splitting `L2` at the head of `L1`, with no
+  then `L1.length ≤ L2.length` (established by splitting `L2` at the head of `L1`, with no
   decidable-equality requirement on the carrier `α`).
 * `reversible_pred_count_eq`: for every Boolean predicate `P : α → Bool`,
   `(L.filter (fun s => P (U.step s))).length = (L.filter P).length`.

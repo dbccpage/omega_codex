@@ -155,7 +155,7 @@ pub fn all_fin3_maps() -> Vec<[usize; 3]> {
 /// Checks whether `f : {0, 1, 2} -> {0, 1, 2}` is a fixed-point-free involution
 /// (`f(f(x)) == x` and `f(x) != x` for all `x`).
 pub fn is_free_involution_fin3(f: &[usize; 3]) -> bool {
-    (0..3).all(|x| f[f[x]] == x && f[x] != x)
+    (0..3).all(|x| f[x] < 3 && f[f[x]] == x && f[x] != x)
 }
 
 /// All `3! = 6` permutations of `{0, 1, 2}`.
@@ -171,11 +171,11 @@ pub const FIN3_AUTS: [[usize; 3]; 6] = [
 /// Checks whether `sel : {0, 1, 2} -> {0, 1, 2}` satisfies `sel(x) != x` and
 /// `sigma(sel(x)) == sel(sigma(x))` for every bijection `sigma` of `{0, 1, 2}`.
 pub fn is_equivariant_partner_selector_fin3(sel: &[usize; 3]) -> bool {
-    let partner_ok = (0..3).all(|x| sel[x] != x);
-    let equivariant = FIN3_AUTS
-        .iter()
-        .all(|sig| (0..3).all(|x| sig[sel[x]] == sel[sig[x]]));
-    partner_ok && equivariant
+    let partner_ok = (0..3).all(|x| sel[x] < 3 && sel[x] != x);
+    partner_ok
+        && FIN3_AUTS
+            .iter()
+            .all(|sig| (0..3).all(|x| sig[sel[x]] == sel[sig[x]]))
 }
 
 /// Summary row for one Lean module in the `DER-12101` elaborated-expression dependency census.

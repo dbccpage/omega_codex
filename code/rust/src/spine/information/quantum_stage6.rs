@@ -37,8 +37,9 @@ pub const MAX_GAUSS_MAT_DIM: usize = 6;
 pub const MAX_SLICE_STATES: usize = 7;
 /// Maximum step count accepted by [`build_time_sliced_lattice_graph`].
 pub const MAX_SLICE_STEPS: usize = 4;
-/// Maximum context count accepted by exhaustive [`exhaust_classical_retraction_census`].
-pub const MAX_EXHAUSTIVE_RETRACT_CTXS: usize = 10;
+/// Maximum context count accepted by exhaustive [`exhaust_classical_retraction_census`]
+/// (`2^7 = 128` targets, `128^2 = 16,384` pairs for exact `F_2`-linearity verification).
+pub const MAX_EXHAUSTIVE_RETRACT_CTXS: usize = 7;
 
 /// Typed refusal returned whenever an integer operation overflows, a conversion
 /// leaves its target width, a bounded model exceeds its declared cap, a model
@@ -129,10 +130,15 @@ pub fn ck_rem(a: usize, b: usize, op: &'static str) -> Result<usize, Refused> {
     a.checked_rem(b).ok_or(Refused::Overflow { op })
 }
 
-/// Checked `usize` left shift with explicit refusal tag.
+/// Checked `usize` left shift with explicit refusal tag, refusing both shift-width
+/// overflow and nonzero high-bit truncation.
 #[inline(always)]
 pub fn ck_shl_usize(val: usize, shift: u32, op: &'static str) -> Result<usize, Refused> {
-    val.checked_shl(shift).ok_or(Refused::Overflow { op })
+    let out = val.checked_shl(shift).ok_or(Refused::Overflow { op })?;
+    if out.checked_shr(shift) != Some(val) {
+        return Err(Refused::Overflow { op });
+    }
+    Ok(out)
 }
 
 /// Checked `usize` right shift with explicit refusal tag.
@@ -825,33 +831,37 @@ pub fn verify_observation_identity_vs_mixing() -> Result<ObservationMixingBridge
     let c2 = witness_count("slot", "active", &doubled);
     let b2 = bound_count("slot", "active", &doubled);
 
-    // Guard A: distinct-origin encoding of size `q_coupled(z)` at `(1, 0)` vs `M(1, 0) = (1, 1)`.
+    // Guard A: distinct-origin encoding of size `q_coupled(z)` across `z in [-2, 2]^2`
+    // vs `M(z) = (m + n, m - n)` (25 grid points, including `(1, 0) -> (1, 1)`).
     let qc = q_coupled_form()?;
-    let n_10 = ck_usize_from_i64(qc.eval(1, 0)?, "guard_a n_10")?;
-    let n_11 = ck_usize_from_i64(qc.eval(1, 1)?, "guard_a n_11")?;
-    let mut enc_10 = Vec::with_capacity(n_10);
-    for idx in 0..n_10 {
-        enc_10.push(Report {
-            tag: format!("a_{idx}"),
-            subject: "slot".to_string(),
-            predicate: "active".to_string(),
-            span: Some((0, 4)),
-            lineage: vec![format!("orig_{idx}")],
-        });
+    let grid2 = checked_sym_range_i64(2, "guard_a_grid", MAX_GRID_EVAL_BOUND)?;
+    let distinct_origin_reports = |tag_prefix: &str, count: usize| -> Vec<Report> {
+        let mut reps = Vec::with_capacity(count);
+        for idx in 0..count {
+            reps.push(Report {
+                tag: format!("{tag_prefix}_{idx}"),
+                subject: "slot".to_string(),
+                predicate: "active".to_string(),
+                span: Some((0, 4)),
+                lineage: vec![format!("orig_{idx}")],
+            });
+        }
+        reps
+    };
+    let mut guard_a_ok = true;
+    for m in grid2.iter().copied() {
+        for n in grid2.iter().copied() {
+            let n_z = ck_usize_from_i64(qc.eval(m, n)?, "guard_a n_z")?;
+            let mp = ck_add_i64(m, n, "guard_a m+n")?;
+            let mn = ck_sub_i64(m, n, "guard_a m-n")?;
+            let n_mz = ck_usize_from_i64(qc.eval(mp, mn)?, "guard_a n_mz")?;
+            let wc_z = witness_count("slot", "active", &distinct_origin_reports("a", n_z));
+            let wc_mz = witness_count("slot", "active", &distinct_origin_reports("b", n_mz));
+            if wc_mz != ck_mul(2, wc_z, "guard_a 2*wc_z")? {
+                guard_a_ok = false;
+            }
+        }
     }
-    let mut enc_11 = Vec::with_capacity(n_11);
-    for idx in 0..n_11 {
-        enc_11.push(Report {
-            tag: format!("b_{idx}"),
-            subject: "slot".to_string(),
-            predicate: "active".to_string(),
-            span: Some((0, 4)),
-            lineage: vec![format!("orig_{idx}")],
-        });
-    }
-    let wc_10 = witness_count("slot", "active", &enc_10);
-    let wc_11 = witness_count("slot", "active", &enc_11);
-    let guard_a_ok = wc_11 == ck_mul(2, wc_10, "guard_a 2*wc_10")?;
 
     // Guard B: occupied-coordinate origin encoding (`orig_re` if `m != 0`, `orig_im` if `n != 0`),
     // which satisfies `f(2 z) = f(z)` for every `z`:
@@ -944,6 +954,11 @@ pub fn check_l1_probe_indep_grid(
     v: (i64, i64),
     scalar_bound: i64,
 ) -> Result<(bool, usize, usize), Refused> {
+    if scalar_bound < 1 {
+        return Err(Refused::InvalidModel {
+            reason: "scalar_bound must be at least 1",
+        });
+    }
     let p_grid = checked_sym_range_i64(scalar_bound, "scalar_bound", MAX_GRID_EVAL_BOUND)?;
     let q_max = ck_usize_from_i64(scalar_bound, "probe_indep q_max")?;
     let nu = l1_pair_sq_cost(u)?;
@@ -1201,33 +1216,50 @@ impl CheckedGaussInt {
 /// Bounds-checked `dim x dim` matrix over [`CheckedGaussInt`] (`Mat n` in `DER-12400`, `DER-14601`).
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct GaussMat {
-    pub dim: usize,
-    pub entries: Vec<Vec<CheckedGaussInt>>,
+    dim: usize,
+    entries: Vec<Vec<CheckedGaussInt>>,
 }
 
 impl GaussMat {
     /// Construct a validated `dim x dim` Gaussian-integer matrix.
     pub fn new_checked(dim: usize, entries: Vec<Vec<CheckedGaussInt>>) -> Result<Self, Refused> {
-        if dim == 0 || dim > MAX_GAUSS_MAT_DIM {
+        let candidate = Self { dim, entries };
+        candidate.validate_checked()?;
+        Ok(candidate)
+    }
+
+    /// Matrix dimension `dim` (`1 <= dim <= MAX_GAUSS_MAT_DIM`).
+    pub const fn dim(&self) -> usize {
+        self.dim
+    }
+
+    /// Read-only view of the validated `dim x dim` rows.
+    pub fn entries(&self) -> &[Vec<CheckedGaussInt>] {
+        &self.entries
+    }
+
+    /// Validate `1 <= dim <= MAX_GAUSS_MAT_DIM` and rectangular `dim x dim` row lengths.
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        if self.dim == 0 || self.dim > MAX_GAUSS_MAT_DIM {
             return Err(Refused::DomainBound {
                 param: "gauss_mat_dim",
-                given: dim,
+                given: self.dim,
                 max: MAX_GAUSS_MAT_DIM,
             });
         }
-        if entries.len() != dim {
+        if self.entries.len() != self.dim {
             return Err(Refused::InvalidModel {
                 reason: "GaussMat row count mismatch",
             });
         }
-        for row in &entries {
-            if row.len() != dim {
+        for row in &self.entries {
+            if row.len() != self.dim {
                 return Err(Refused::InvalidModel {
                     reason: "GaussMat col count mismatch",
                 });
             }
         }
-        Ok(Self { dim, entries })
+        Ok(())
     }
 
     /// Rank-1 pure-state outer density `pureDensity(psi)[j][k] = psi[j] * conj(psi[k])`.
@@ -1255,6 +1287,7 @@ impl GaussMat {
 
     /// Diagonal population vector `dephase(rho)[j] = rho[j][j]`.
     pub fn dephase(&self) -> Result<Vec<CheckedGaussInt>, Refused> {
+        self.validate_checked()?;
         let mut out = Vec::with_capacity(self.dim);
         for j in 0..self.dim {
             out.push(mat_get(&self.entries, j, j, "dephase diag")?);
@@ -1289,11 +1322,13 @@ impl GaussMat {
 
     /// Diagonal conditional expectation `cexp(rho) = incl(dephase(rho))`.
     pub fn cexp(&self) -> Result<Self, Refused> {
+        self.validate_checked()?;
         Self::incl(&self.dephase()?)
     }
 
     /// Check Hermiticity `rho[k][j] == conj(rho[j][k])`.
     pub fn is_hermitian(&self) -> Result<bool, Refused> {
+        self.validate_checked()?;
         for j in 0..self.dim {
             for k in 0..self.dim {
                 let rkj = mat_get(&self.entries, k, j, "hermitian rkj")?;
@@ -1308,6 +1343,7 @@ impl GaussMat {
 
     /// Evaluate `quadRe(rho, v) = Re sum_{j, k} conj(v[j]) * rho[j][k] * v[k]`.
     pub fn quad_re(&self, v: &[CheckedGaussInt]) -> Result<i128, Refused> {
+        self.validate_checked()?;
         if v.len() != self.dim {
             return Err(Refused::InvalidModel {
                 reason: "GaussMat::quad_re vector length mismatch",
@@ -1328,6 +1364,7 @@ impl GaussMat {
 
     /// Conjugate `rho` by diagonal phase matrix `diag(g)`: `(D rho D*)[j][k] = g[j] rho[j][k] conj(g[k])`.
     pub fn dconj(&self, g: &[CheckedGaussInt]) -> Result<Self, Refused> {
+        self.validate_checked()?;
         if g.len() != self.dim {
             return Err(Refused::InvalidModel {
                 reason: "GaussMat::dconj phase vector length mismatch",
@@ -1349,6 +1386,7 @@ impl GaussMat {
 
     /// Entrywise scalar multiple `factor * rho`.
     pub fn scale(&self, factor: i128) -> Result<Self, Refused> {
+        self.validate_checked()?;
         let mut rows = Vec::with_capacity(self.dim);
         for j in 0..self.dim {
             let mut row = Vec::with_capacity(self.dim);
@@ -1364,6 +1402,7 @@ impl GaussMat {
     /// Sum `dconj(g, rho)` over all `4^dim` phase vectors `g in {1, i, -1, -i}^dim`,
     /// returning `(sum_mat, term_count)` (`DER-12400` `phase_sum_eq_scaled_cexp`).
     pub fn mu4_phase_conjugation_sum(&self) -> Result<(Self, i128), Refused> {
+        self.validate_checked()?;
         let units = mu4_units()?;
         let mut vecs: Vec<Vec<CheckedGaussInt>> = vec![Vec::new()];
         for _ in 0..self.dim {
@@ -1397,6 +1436,7 @@ impl GaussMat {
 
     /// Born diagonal real trace `sum_j Re(dephase(rho)[j])` (`DER-14601`).
     pub fn born_trace(&self) -> Result<i128, Refused> {
+        self.validate_checked()?;
         let diag = self.dephase()?;
         let mut acc: i128 = 0;
         for d in diag.iter().copied() {
@@ -2482,8 +2522,8 @@ pub fn audit_quadratic_path_holonomy() -> Result<QuadraticPathHolonomyReport, Re
 /// Stage 5 `F_2` RREF right-inverses (`DER-14603`, `DER-14501`, `DER-116`).
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct ClassicalZ2Retraction {
-    pub sys: Z2CechSystem,
-    pub analysis: Z2RankAnalysis,
+    sys: Z2CechSystem,
+    analysis: Z2RankAnalysis,
 }
 
 impl ClassicalZ2Retraction {
@@ -2495,22 +2535,57 @@ impl ClassicalZ2Retraction {
             sys: sys.clone(),
             analysis,
         };
-        for v in 0..sys.num_vars {
-            let mut ev = vec![0_u8; sys.num_vars];
+        ret.validate_checked()?;
+        Ok(ret)
+    }
+
+    /// Underlying validated [`Z2CechSystem`].
+    pub const fn sys(&self) -> &Z2CechSystem {
+        &self.sys
+    }
+
+    /// Canonical [`Z2RankAnalysis`] paired with [`Self::sys`].
+    pub const fn analysis(&self) -> &Z2RankAnalysis {
+        &self.analysis
+    }
+
+    /// Validate that `sys` and `analysis` satisfy Stage 5 RREF invariants and the
+    /// coboundary fixed-point law `d0(section_of(d0(e_v))) == d0(e_v)` on every basis variable.
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        self.sys.validate()?;
+        self.analysis.validate_for(&self.sys)?;
+        for v in 0..self.sys.num_vars {
+            let mut ev = vec![0_u8; self.sys.num_vars];
             set_slot(&mut ev, v, 1, "retract basis ev")?;
-            let cob = sys.eval_d0(&ev)?;
-            let r_cob = ret.retract_target(&cob)?;
+            let cob = self.sys.eval_d0(&ev)?;
+            let r_cob = self.retract_target(&cob)?;
             if r_cob != cob {
                 return Err(Refused::InvalidModel {
                     reason: "RREF section failed coboundary fixed-point law on basis vector",
                 });
             }
         }
-        Ok(ret)
+        Ok(())
+    }
+
+    #[inline]
+    fn validate_dimensions(&self) -> Result<(), Refused> {
+        if self.sys.num_ctxs != self.sys.contexts.len()
+            || self.analysis.num_vars != self.sys.num_vars
+            || self.analysis.num_ctxs != self.sys.num_ctxs
+            || self.analysis.pivot_cols.len() != self.analysis.rank_d0
+            || self.analysis.transform_ctxs.len() != self.sys.num_ctxs
+        {
+            return Err(Refused::InvalidModel {
+                reason: "ClassicalZ2Retraction dimension invariant violated",
+            });
+        }
+        Ok(())
     }
 
     /// Evaluate the `F_2`-linear right-inverse section `section_of(target) in F_2^{num_vars}`.
     pub fn section_of(&self, target: &[u8]) -> Result<Vec<u8>, Refused> {
+        self.validate_dimensions()?;
         if target.len() != self.sys.num_ctxs {
             return Err(Refused::InvalidModel {
                 reason: "ClassicalZ2Retraction::section_of target length mismatch",
@@ -2725,18 +2800,16 @@ pub fn exhaust_classical_retraction_census(
     }
 
     let mut xor_linear_on_all_pairs = true;
-    if sys.num_ctxs <= 6 {
-        for i in 0..total_targets {
-            let ti = slice_ref(&targets, i, "lin ti")?;
-            let rti = slice_ref(&retracts, i, "lin rti")?;
-            for j in 0..total_targets {
-                let tj = slice_ref(&targets, j, "lin tj")?;
-                let rtj = slice_ref(&retracts, j, "lin rtj")?;
-                let lhs = ret.retract_target(&z2_xor_vec(ti, tj)?)?;
-                let rhs = z2_xor_vec(rti, rtj)?;
-                if lhs != rhs {
-                    xor_linear_on_all_pairs = false;
-                }
+    for i in 0..total_targets {
+        let ti = slice_ref(&targets, i, "lin ti")?;
+        let rti = slice_ref(&retracts, i, "lin rti")?;
+        for j in 0..total_targets {
+            let tj = slice_ref(&targets, j, "lin tj")?;
+            let rtj = slice_ref(&retracts, j, "lin rtj")?;
+            let lhs = ret.retract_target(&z2_xor_vec(ti, tj)?)?;
+            let rhs = z2_xor_vec(rti, rtj)?;
+            if lhs != rhs {
+                xor_linear_on_all_pairs = false;
             }
         }
     }
