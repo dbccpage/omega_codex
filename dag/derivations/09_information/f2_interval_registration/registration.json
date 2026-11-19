@@ -8,7 +8,7 @@
   "lggr_deletion_eligible": false,
   "default_lake_root": true,
   "historical_manifest": "dag/derivations/09_information/f2_interval_domain/sources.json",
-  "historical_manifest_sha256": "cbda0af2c80c1e0e83f1cdf2405ac311a04340f16485861a83ba3f94d2c57623",
+  "historical_manifest_sha256": "d1ecc0d81ff298e3e6cc2228789297c7b2e6478b91f33334e8f99e11d1c152f5",
   "receipt_sha256": "4a2bbf542bcd905f888feaaa077d7aa457cacbb50e268dd7bac3c030d4b365b4",
   "theorem_types_sha256": "8b14f2ee48ee4ffc2be550f7f1e8a3b1f020b3f513dedf253b18822838e72c4a"
 }

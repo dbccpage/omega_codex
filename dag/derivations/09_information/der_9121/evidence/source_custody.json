@@ -32,8 +32,8 @@
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
       "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
-      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
-      "bytes": 24773
+      "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+      "bytes": 24781
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
@@ -214,7 +214,7 @@
     },
     {
       "path": "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json",
-      "sha256_lf": "5222030820959763d70357632ce31bf20ad5afe037af2c6df8623a04b130a976"
+      "sha256_lf": "0d42d71e5106a33044308f31380895530f48f5b7a53fa582ffba735aa30b2a73"
     }
   ],
   "comparison_fixtures": [

@@ -32,8 +32,8 @@
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
       "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
-      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
-      "bytes": 24773
+      "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+      "bytes": 24781
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
@@ -368,7 +368,7 @@
     },
     {
       "path": "dag/derivations/09_information/der_9120/evidence/claim_correction.json",
-      "sha256_lf": "73d1ab1a2a0eea1bc438e24eca61c04919c0169229d70a08422b67e4b9e56675"
+      "sha256_lf": "6cbfb28c4e621a4a181058df722319dc1684d49ab34ad2ff75bf4d2ddabd111d"
     }
   ],
   "comparison_fixtures": [

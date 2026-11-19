@@ -18,7 +18,7 @@
     },
     {
       "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json",
-      "sha256": "1a2d33884420ee51e400aba0ef4e0aecfe02360c30d5b26820bf810908003a22"
+      "sha256": "f4d5b5a4998090832be1d0d75c5954bec0ecfe4782495f748d2ac5b149c51476"
     },
     {
       "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.bin",

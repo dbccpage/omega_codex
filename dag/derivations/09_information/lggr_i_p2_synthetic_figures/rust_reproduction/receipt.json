@@ -30,7 +30,7 @@
     },
     {
       "path": "code/rust/Cargo.lock",
-      "sha256": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4"
+      "sha256": "ddf5533d10709a935f721c756570bcd8423060a10911b5dd894cda845cfbd5e5"
     }
   ],
   "lggr_deletion_eligible": false,

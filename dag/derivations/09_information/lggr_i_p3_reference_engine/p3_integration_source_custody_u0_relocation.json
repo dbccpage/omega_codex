@@ -150,7 +150,7 @@
     },
     {
       "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
-      "bytes": 32024,
+      "bytes": 32032,
       "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
     },
     {
@@ -180,8 +180,8 @@
     },
     {
       "path": "lakefile.toml",
-      "bytes": 26723,
-      "sha256": "acf7cd81b75dec4ebef5d00d7f69b0569387a42767c549578fa39627ec7d1080"
+      "bytes": 43037,
+      "sha256": "e3d626b0f9fe8afb9b289d1438220b98dea3196b9bb667638d7c33f04157fb50"
     },
     {
       "path": "lake-manifest.json",
@@ -190,28 +190,28 @@
     },
     {
       "path": "code/rust/Cargo.toml",
-      "bytes": 2114,
-      "sha256": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106"
+      "bytes": 3238,
+      "sha256": "2ce051924f6c537d002b5a978b5a263fe1c5d04ccd5b083405de805283ca9fac"
     },
     {
       "path": "code/rust/Cargo.lock",
-      "bytes": 38032,
-      "sha256": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4"
+      "bytes": 38185,
+      "sha256": "ddf5533d10709a935f721c756570bcd8423060a10911b5dd894cda845cfbd5e5"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json",
       "bytes": 1146039,
-      "sha256": "77baa93a87b8a10dbf99549a57efc889f9a11215b1523f9111242861bb715208"
+      "sha256": "5b21aaf0df9cb6dcd81772d8c10635eaa00cd58d89722e88f42843e0425f70ba"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json",
-      "bytes": 179544,
-      "sha256": "53ab0e3f821951dfc082d14c8f2ee65bcf0db73d3cfad40144f29244c9bcc2e8"
+      "bytes": 175483,
+      "sha256": "54e6329dc0202d25c72f86ff8b7334f49df1f5dbe4ea38b3e9ccd5b88f3df9d7"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json",
       "bytes": 6785,
-      "sha256": "0c37024a3b0da0e687cead20c74a2c99b0d35c410da8c6609c0705334d54f61b"
+      "sha256": "4c8667a9dbdf9e5fbeadea2fb48b1499688d1a1413dc395047ba5705eef3563e"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/P3Oracle.lean",
@@ -220,13 +220,13 @@
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/execution/capture_driver.py.txt",
-      "bytes": 7188,
-      "sha256": "5b736a54f453d6088297d8aef3cb434ca7f09aec65a2e3dcbfbd60fcba3f3c60"
+      "bytes": 7157,
+      "sha256": "ffb45255c5253b4eab288c51fc3ddcb224c9a6a359c1e7d59803c1fcc33da607"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/execution/inventory_driver.py.txt",
-      "bytes": 1970,
-      "sha256": "f1c5c6650a8269d089e9f2f196029d18b8a3f523da8d0f219618cc199e8e82e0"
+      "bytes": 1939,
+      "sha256": "6200a0c265a008fef0547f5f1a7bc7a0916f6aa74d8a49f65c251359fd53269f"
     }
   ],
   "original_lggr_comparison": [
