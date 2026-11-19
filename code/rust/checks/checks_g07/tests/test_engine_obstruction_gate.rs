@@ -7,7 +7,7 @@
 //! (3-cycle, Mermin-Peres odd vs even control, GHZ), declared conjunction checks,
 //! exact SHA-256 verification of pinned git blob `17dab78b:dag/derivation_dag.json`
 //! against the pinned digest in `anomalon#1715`
-//! (`da87c7b3dea26314e23dbe8197d649cc98a6c6fa`), and typed [`Refused`] error paths.
+//! (`781fe0ac7d693f6854cce24b542c845b5f070d94`), and typed [`Refused`] error paths.
 //! Zero floats.
 
 use std::path::PathBuf;
@@ -241,7 +241,9 @@ fn der15050_pinned_provenance_live_dag_sha256_and_refusals() {
     assert_eq!(prov.true_negatives, 39);
     assert_eq!(prov.false_positives, 0);
     assert_eq!(prov.false_negatives, 0);
-    assert!(prov.anomalon_pr_is_draft);
+    assert_eq!(prov.rust_tests_passed, 287);
+    assert_eq!(prov.python_tests_passed, 68);
+    assert!(!prov.anomalon_pr_is_draft);
     assert_eq!(prov.authority_effect.as_str(), "None");
     assert_eq!(verify_provenance_receipt(&prov), Ok(()));
 

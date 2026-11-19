@@ -1,6 +1,6 @@
 //! DER-15050: Wave 2 Test 4 (`H_transfer`) Lean adapter mirror, exact `F_2` parity
 //! solution/dual-mask certifier, and pinned cross-repository provenance record linking
-//! `anomalon` Draft PR `#1715` (`da87c7b3dea26314e23dbe8197d649cc98a6c6fa`) back to
+//! `anomalon` PR `#1715` (`781fe0ac7d693f6854cce24b542c845b5f070d94`) back to
 //! `omega_codex` derivations `DER-14502` and `DER-13002..13004`.
 //!
 //! Lean module mirrored:
@@ -18,16 +18,16 @@ pub const MAX_PARITY_ROWS: usize = 64;
 /// Maximum `F_2` parity matrix column count.
 pub const MAX_PARITY_COLS: usize = 64;
 
-/// Pinned `anomalon` Draft PR URL implementing the live Woland + Hella gate (`H_transfer`).
+/// Pinned `anomalon` PR URL implementing the live Woland + Hella gate (`H_transfer`).
 pub const ANOMALON_DRAFT_PR_URL: &str = "https://github.com/dbccpage/anomalon/pull/1715";
 /// Pinned `anomalon` commit SHA audited PASS on `feat/test4-descent-obstruction-gate`.
-pub const ANOMALON_COMMIT_SHA: &str = "da87c7b3dea26314e23dbe8197d649cc98a6c6fa";
+pub const ANOMALON_COMMIT_SHA: &str = "781fe0ac7d693f6854cce24b542c845b5f070d94";
 /// Pinned pre-link `omega_codex@17dab78b` `dag/derivation_dag.json` SHA-256 digest.
 pub const PINNED_DERIVATION_DAG_SHA256: &str =
     "ad9b0b08a0c6b45d9cd47a03ab0bfe4577712a1827e242fbb05373707484a640";
 /// Pinned frozen 60-case held-out benchmark input manifest SHA-256 digest.
 pub const FROZEN_BENCHMARK_MANIFEST_SHA256: &str =
-    "463833183c98a06c340ac046435c046bfbed8757ec973247a5a98651b2188d9d";
+    "984ead269fb5079c8a9cf7d0fb97592c8a5e11de8512239185ab28f308f222a8";
 
 /// Enum-enforced `AuthorityEffect: None` marker.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -528,9 +528,9 @@ pub const fn pinned_test4_provenance() -> CrossRepoTest4Provenance {
         true_negatives: 39,
         false_positives: 0,
         false_negatives: 0,
-        rust_tests_passed: 261,
-        python_tests_passed: 66,
-        anomalon_pr_is_draft: true,
+        rust_tests_passed: 287,
+        python_tests_passed: 68,
+        anomalon_pr_is_draft: false,
         authority_effect: AuthorityEffect::None,
     }
 }
