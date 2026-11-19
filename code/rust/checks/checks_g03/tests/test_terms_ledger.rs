@@ -67,8 +67,8 @@ fn banned_phrases() -> [&'static str; 37] {
 }
 
 #[test]
-fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
-    assert_eq!(RETIRED_TERMS.len(), 21);
+fn stage_10_numbers_retirements_and_row_invariants() -> Result<(), String> {
+    assert_eq!(RETIRED_TERMS.len(), 26);
 
     let src = Source::repo();
     for rec in RETIRED_TERMS {
@@ -113,10 +113,10 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 416);
+    assert_eq!(s.main_line_nodes, 425);
     assert_eq!(s.main_line_distinct_terms, 75);
-    assert_eq!(s.main_line_open_terms, 59);
-    assert_eq!(s.main_line_retired_terms, 16);
+    assert_eq!(s.main_line_open_terms, 54);
+    assert_eq!(s.main_line_retired_terms, 21);
 
     let expected_rungs = [
         ("R1", 7usize),
@@ -139,10 +139,10 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
         ("R1", 5usize),
         ("R2", 10usize),
         ("R3", 19usize),
-        ("R4", 14usize),
+        ("R4", 12usize),
         ("R5", 9usize),
         ("R6", 15usize),
-        ("R7", 20usize),
+        ("R7", 17usize),
     ];
     for (rung, expected) in expected_open_rungs {
         assert_eq!(
@@ -183,14 +183,38 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
         s.main_line_open_terms <= 60,
         "Stage 7 crosses main-line OPEN <= 60 milestone"
     );
+    assert!(
+        s.per_rung_open_terms.get("R4").copied().unwrap_or(usize::MAX) <= 13,
+        "Stage 8 exit requires R4 OPEN <= 13"
+    );
+    assert!(
+        s.per_rung_open_terms.get("R7").copied().unwrap_or(usize::MAX) <= 19,
+        "Stage 8 exit requires R7 OPEN <= 19"
+    );
+    assert!(
+        s.main_line_open_terms <= 57,
+        "Stage 8 drops main-line OPEN to <= 57"
+    );
+    assert!(
+        s.per_rung_open_terms.get("R4").copied().unwrap_or(usize::MAX) <= 12,
+        "Stage 9 exit requires R4 OPEN <= 12"
+    );
+    assert!(
+        s.per_rung_open_terms.get("R7").copied().unwrap_or(usize::MAX) <= 17,
+        "Stage 9 exit requires R7 OPEN <= 17"
+    );
+    assert!(
+        s.main_line_open_terms <= 54,
+        "Stage 9 drops main-line OPEN to <= 54"
+    );
 
     assert_eq!(s.catalog_terms, 114);
-    assert_eq!(s.catalog_open_terms, 93);
-    assert_eq!(s.catalog_retired_terms, 21);
-    assert_eq!(s.s0_lean_core_host_holders, 987);
+    assert_eq!(s.catalog_open_terms, 88);
+    assert_eq!(s.catalog_retired_terms, 26);
+    assert_eq!(s.s0_lean_core_host_holders, 989);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2596);
-    assert_eq!(s.ready_obligations, 2240);
+    assert_eq!(s.open_obligations, 2591);
+    assert_eq!(s.ready_obligations, 2235);
 
     assert_eq!(ledger.rows.len(), 114);
     let mut main_line_row_count: usize = 0;
@@ -224,7 +248,7 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
         }
     }
     assert_eq!(main_line_row_count, 75);
-    assert_eq!(retired_row_count, 21);
+    assert_eq!(retired_row_count, 26);
     Ok(())
 }
 
@@ -644,25 +668,36 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "dag/derivations/08_spine/der_15031_boost_escape_lattice.md",
         "dag/derivations/08_spine/der_15032_uniform_grid_sprinkling.md",
         "dag/derivations/08_spine/der_15033_random_2d_order.md",
-        "code/rust/src/spine/information/residue_refinement.rs",
-        "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
-        "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
-        "lean4/WitnessedDifference/ResidueRefinement.lean",
-        "dag/derivations/08_spine/der_15020_residue_refinement.md",
-        "dag/derivations/08_spine/der_15021_sample_vs_drift.md",
-        "dag/derivations/08_spine/der_15022_continuation_recovery.md",
-        "code/rust/src/spine/information/happy_three_readings.rs",
-        "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
-        "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
-        "lean4/BlackHoles/HappyThreeReadings.lean",
-        "dag/derivations/08_spine/der_15040_happy_signed_reference.md",
-        "dag/derivations/08_spine/der_15041_happy_joint_audit.md",
-        "dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md",
-        "code/rust/src/spine/information/engine_obstruction_gate.rs",
-        "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
-        "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs",
-        "lean4/WitnessedDifference/EngineObstructionGate.lean",
-        "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md",
+        "code/rust/src/spine/information/reasoning_gates_stage8.rs",
+        "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
+        "code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
+        "lean4/WitnessedDifference/EngineReasoningGates.lean",
+        "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+        "lean4/WitnessedDifference/UnaryCheckConverse.lean",
+        "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
+        "experiments/swarm3/families/reasoning_gates.md",
+        "experiments/swarm3/problems/reasoning_gates_01_four_gates_and_five_adversaries.md",
+        "experiments/swarm3/problems/reasoning_gates_02_evaluator_and_unary_converse_prices.md",
+        "code/rust/src/spine/information/learning_swarm_stage9.rs",
+        "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+        "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
+        "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+        "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+        "lean4/WitnessedDifference/SwarmClaimLedgerContract.lean",
+        "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md",
+        "experiments/swarm3/families/learning_swarm.md",
+        "experiments/swarm3/problems/learning_swarm_01_at_most_n_probe_count.md",
+        "experiments/swarm3/problems/learning_swarm_02_rung_demand_and_class_count.md",
+        "experiments/swarm3/problems/learning_swarm_03_heldout_32_manifest.md",
+        "code/rust/src/spine/own_language_stage10.rs",
+        "code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs",
+        "code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs",
+        "lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean",
+        "lean4/WitnessedDifference/ReachCheckerAsReach.lean",
+        "dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md",
+        "experiments/swarm3/families/self_improvement.md",
+        "experiments/swarm3/problems/self_improvement_01_adoption_gate_and_diagonal.md",
+        "experiments/swarm3/problems/self_improvement_02_reach_checker_as_reach.md",
     ] {
         let text = src
             .read_text(rel)?

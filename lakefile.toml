@@ -700,6 +700,14 @@ roots = [
   "WitnessedDifference.FiniteGravityObstructions",
   "WitnessedDifference.CayleyMengerSchlafli",
   "WitnessedDifference.CurvatureRefinement",
+  "WitnessedDifference.EngineReasoningGates",
+  "WitnessedDifference.TranscriptEvaluatorConverse",
+  "WitnessedDifference.UnaryCheckConverse",
+  "WitnessedDifference.AtMostNProbeCount",
+  "WitnessedDifference.RungDemandAndClassCount",
+  "WitnessedDifference.SwarmClaimLedgerContract",
+  "WitnessedDifference.SelfUpdateAdoptionGate",
+  "WitnessedDifference.ReachCheckerAsReach",
 ]
 
 [[lean_lib]]

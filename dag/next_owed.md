@@ -9,17 +9,17 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2596. Ready now: 2240. Second wave: 80. Still blocked: 276.
+Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
 | R1 | 1 | 0 |
 | R2 | 4 | 0 |
 | R3 | 12 | 0 |
-| R4 | 9 | 0 |
+| R4 | 7 | 0 |
 | R5 | 3 | 2 |
 | R6 | 10 | 0 |
-| R7 | 15 | 0 |
+| R7 | 12 | 0 |
 | B-PHYS | 15 | 2 |
 | B-GEO | 6 | 0 |
 | B-GOV | 5 | 0 |
@@ -27,13 +27,13 @@ Open obligations: 2596. Ready now: 2240. Second wave: 80. Still blocked: 276.
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 73 | 0 |
-| B-INTAKE | 2083 | 76 |
+| B-INTAKE | 2083 | 73 |
 
 ## R1
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-201 | 0 | 6 | Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a on… |
+| OWE-206 | 0 | 1 | External quantification of two-ness over user-declared inductives in an open Lean 4 environment |
 
 ## R2
 
@@ -70,9 +70,7 @@ Open obligations: 2596. Ready now: 2240. Second wave: 80. Still blocked: 276.
 | OWE-15 | 4 | 3 | Witness Capacity Conservation Admission Bridge (Move 2) |
 | OWE-17 | 4 | 1 | sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission |
 | OWE-43 | 2 | 1 | Matching construction one below the colour-window capacity threshold at every alphabet size and radius |
-| OWE-19 | 1 | 2 | Probe acquisition count under an at-most-N-classes promise: N(N-1)/2 + (n-N)(N-1) for every n and N |
 | OWE-116 | 1 | 1 | Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form o… |
-| OWE-18 | 0 | 1 | Evaluator computed from a partition-fixing probe transcript, sharp for every consistent actor |
 | OWE-9010 | 0 | 1 | Retention against every later report: mixed fibres plus pure query values, and the chromatic-number statement |
 
 ## R5
@@ -102,13 +100,10 @@ Open obligations: 2596. Ready now: 2240. Second wave: 80. Still blocked: 276.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-21 | 2 | 2 | Decision procedure for a stake demand at a rung regime over its finitely many well-formed contexts |
 | OWE-51 | 0 | 4 | P versus NP relative to a Turing cost model: open |
 | OWE-25 | 0 | 2 | Label-map capability separating stake rules that read one observable (finer capability count) |
-| OWE-27 | 0 | 2 | Class count of a rung regime as a number: equal length of any two representative lists |
 | OWE-52 | 0 | 2 | Cook-Levin: SAT is NP-complete under the Turing cost model (imported) |
 | OWE-119 | 0 | 2 | Hardness of the search over an admitted family of presentations against the unpresented problem: open |
-| OWE-22 | 0 | 1 | Converse of the unary Boolean separation check for rung regimes whose forms all have arity one |
 | OWE-24 | 0 | 1 | Behavioural simulation between engine declarations and whether the 144-member class has an initial member |
 | OWE-53 | 0 | 1 | q-colouring (q at least 3) and MAX-CUT are NP-complete (imported) |
 | OWE-54 | 0 | 1 | Turing step counts satisfy the declared cost-model laws with polynomial overhead |
@@ -153,11 +148,11 @@ Open obligations: 2596. Ready now: 2240. Second wave: 80. Still blocked: 276.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-11002 | 0 | 4 | Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descend… |
+| OWE-11002 | 0 | 5 | Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descend… |
 | OWE-11000 | 0 | 3 | The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it re… |
-| OWE-11004 | 0 | 2 | Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count |
 | OWE-121 | 0 | 1 | The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Aut… |
 | OWE-11003 | 0 | 1 | Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms |
+| OWE-11004 | 0 | 1 | Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count |
 
 ## B-AUDIT
 

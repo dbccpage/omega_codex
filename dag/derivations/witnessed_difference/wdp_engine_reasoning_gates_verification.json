@@ -1,0 +1,202 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/EngineReasoningGates.lean",
+  "source_sha256": "79b68d9c2deb0ecd078f948c54fd26f31336c33242e5bb35769bf3f8e5eedf6a",
+  "direct_imports": {
+    "lean4/Reasoning/ClaimTerms.lean": "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f",
+    "lean4/Reasoning/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+    "lean4/WitnessedDifference/RecordDetermination.lean": "448c88a2e7b73cdb2fb81d77765d87ac3eb9bfffb54fd9d26422d43e5d2321c8"
+  },
+  "import_closure": {
+    "lean4/Reasoning/ClaimTerms.lean": "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f",
+    "lean4/Reasoning/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
+    "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
+    "lean4/WitnessedDifference/RecordDetermination.lean": "448c88a2e7b73cdb2fb81d77765d87ac3eb9bfffb54fd9d26422d43e5d2321c8",
+    "lean4/WitnessedDifference/UniversalImageDescent.lean": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 49,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mem_finList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_listPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_finPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstWhere_some": [],
+    "firstWhere_none": [],
+    "mkRefusalReceipt_tagValid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict_refusalOpt_eq_some_iff": [
+      "propext"
+    ],
+    "verdict_isRefused_eq_not_isAccepted": [],
+    "findFibreCollision_some": [
+      "propext"
+    ],
+    "findFibreCollision_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalDescentGate_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalDescentGate_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalDescentGate_iff_descends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "descentGate_reunion_fixtures": [
+      "propext"
+    ],
+    "descentGate_binary_censuses": [],
+    "sameAllReportsBool_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findClosureResidue_some": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findClosureResidue_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalClosureGate_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalClosureGate_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalClosureGate_iff_closes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closureGate_copy_protocol_and_r12_fixtures": [
+      "propext"
+    ],
+    "closureGate_binary3_census": [],
+    "chordLoop_tally": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findNonzeroChord_some": [],
+    "findNonzeroChord_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalHolonomyGate_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalHolonomyGate_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalHolonomyGate_iff_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalHolonomyGate_iff_closedZero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holonomyGate_reunion_scream_fixtures": [
+      "propext"
+    ],
+    "holonomyGate_weight_censuses": [
+      "propext"
+    ],
+    "findUndeterminedInFiber_some": [
+      "propext"
+    ],
+    "findUndeterminedInFiber_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalDeterminationGate_iff_determined": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_257_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "computeClaimDigest_ne_of_statement_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalDeterminationCustodyGate_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalWolandCrossGate_refuses_shared_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dd_all_eq_length_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessCount_single_origin_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalDeterminationCustodyGate_refusal_tagValid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adversarial_same_obs_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adversarial_changed_claim_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adversarial_missing_receipt_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adversarial_transplanted_evidence_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adversarial_interrupted_custody_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adversarial_all_classes_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adversarial_suite_zero_false_passes": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

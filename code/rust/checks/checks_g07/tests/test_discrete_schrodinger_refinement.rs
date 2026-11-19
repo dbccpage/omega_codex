@@ -10,11 +10,13 @@ use num_rational::BigRational;
 use num_traits::{One, Zero};
 use omega_codex_kernels::spine::information::discrete_schrodinger_refinement::{
     audit_der15000_case, audit_der15001_prime, audit_der15002_first_quadrant,
-    audit_der15002_rational_gap, audit_out_of_band_sampling, cancellation_gap_bound, cayley1,
-    ck_add_usize, ck_mul_usize, ck_sub_usize, dense_k_n4_mat, fourier_mode_n4, mean_norm_sq,
-    mutant_gapless_cancellation_refused, mutant_omitted_factor_two_fails,
-    mutant_reversed_fourier_sign_fails, mutant_unnormalized_k_violates_unitarity, pow2_bigint,
-    rat_frac, rat_i64, rat_pow, rat_usize, GaussMat, GaussRat, RatInterval, Refused,
+    audit_der15002_rational_gap, audit_out_of_band_sampling, audit_shrinking_gap_rational_family,
+    cancellation_gap_bound, cayley1, certify_small_angle_root_p, ck_add_usize, ck_mul_usize,
+    ck_sub_usize, dense_k_n4_mat,
+    fourier_mode_n4, mean_norm_sq, mutant_gapless_cancellation_refused,
+    mutant_omitted_factor_two_fails, mutant_reversed_fourier_sign_fails,
+    mutant_unnormalized_k_violates_unitarity, pow2_bigint, rat_frac, rat_i64, rat_pow, rat_usize,
+    Cyclo4p, GaussMat, GaussRat, RatInterval, Refused,
 };
 
 #[test]
@@ -195,29 +197,29 @@ fn der15001_n4_degeneracy_and_cyclotomic_primes_5_7_11_13_17() {
             "p={p}: isolating box widths <= 2^{{-20}}"
         );
         assert!(
-            rep.root_cert.lambda_box.lo >= BigRational::one()
-                && rep.root_cert.lambda_box.hi <= rat_i64(64),
+            rep.root_cert.lambda_box.lo() >= &BigRational::one()
+                && rep.root_cert.lambda_box.hi() <= &rat_i64(64),
             "p={p}: 1 <= lambda <= 64"
         );
         assert!(
-            rep.smooth_regularity_box.hi <= reg_cap,
+            rep.smooth_regularity_box.hi() <= &reg_cap,
             "p={p}: E_p(H_p^3 psi) <= (16/25) 64^6"
         );
 
         // Smooth one-slice positive: 0 <= P(V psi) - P(U psi) <= 18432 / (625 p^2).
         assert!(
-            rep.smooth_one_slice_diff_box.lo >= BigRational::zero(),
+            rep.smooth_one_slice_diff_box.lo() >= &BigRational::zero(),
             "p={p}: one-slice P(V psi) - P(U psi) >= 0"
         );
         assert!(
-            rep.smooth_one_slice_diff_box.hi <= rep.smooth_one_slice_bound,
+            rep.smooth_one_slice_diff_box.hi() <= &rep.smooth_one_slice_bound,
             "p={p}: one-slice P(V psi) - P(U psi) <= 18432/(625 p^2)"
         );
 
         // Smooth fixed-time M = p^2 negative: P(V^{p^2} psi) == 0 vs P(U^{p^2} psi) >= 9/640000.
         assert_eq!(rep.smooth_fixed_time_dense_prob, BigRational::zero());
         assert!(
-            rep.smooth_fixed_time_cayley_prob_box.lo >= fixed_time_floor,
+            rep.smooth_fixed_time_cayley_prob_box.lo() >= &fixed_time_floor,
             "p={p}: P(U^{{p^2}} psi) >= 9/640000"
         );
     }
@@ -264,12 +266,12 @@ fn der15002_explicit_gap_cancellation_and_first_quadrant_countermodel() {
         assert_eq!(rep.n, 4 * k);
         assert!(rep.all_first_quadrant, "K={k}: all z^j in first quadrant");
         assert!(
-            rep.norm_d_over_k_sq_box.lo >= half,
+            rep.norm_d_over_k_sq_box.lo() >= &half,
             "K={k}: |D / K|^2 >= 1/2"
         );
         let gap_cap = rat_i64(4) / rat_usize(k * k);
         assert!(
-            rep.gap_z_minus_1_sq_box.hi <= gap_cap,
+            rep.gap_z_minus_1_sq_box.hi() <= &gap_cap,
             "K={k}: |z - 1|^2 <= 4 / K^2"
         );
     }
@@ -345,12 +347,54 @@ fn rust_oracle_mutation_controls_and_typed_refusals() {
         RatInterval::new(rat_i64(2), rat_i64(1)),
         Err(Refused::InvalidInterval)
     );
-    let singular = GaussMat {
-        n: 2,
-        rows: vec![
+    let singular = GaussMat::new(
+        2,
+        vec![
             vec![GaussRat::one(), GaussRat::one()],
             vec![GaussRat::one(), GaussRat::one()],
         ],
-    };
+    )
+    .expect("valid 2x2 GaussMat");
     assert_eq!(singular.invert(), Err(Refused::SingularMatrix { col: 1 }));
+
+    // Review boundary regressions: malformed GaussMat, malformed Cyclo4p, k = 0 refusal,
+    // and shrinking-gap Q(i) positive control.
+    assert_eq!(
+        GaussMat::new(1, vec![]),
+        Err(Refused::DimensionMismatch {
+            expected: 1,
+            actual: 0,
+        })
+    );
+    assert_eq!(
+        GaussMat::new(0, vec![]),
+        Err(Refused::NonPositiveParameter { name: "GaussMat::n" })
+    );
+    assert_eq!(
+        Cyclo4p::from_coeffs_checked(5, vec![BigRational::zero()]),
+        Err(Refused::DimensionMismatch {
+            expected: 8,
+            actual: 1,
+        })
+    );
+    assert_eq!(
+        mutant_gapless_cancellation_refused(0),
+        Err(Refused::NonPositiveParameter { name: "K" })
+    );
+    for m in [1usize, 2, 3, 4, 5, 8] {
+        let sg = audit_shrinking_gap_rational_family(m).expect("shrinking gap Q(i) family");
+        assert!(sg.decay_bounds_hold, "m={m}: shrinking gap still decays");
+    }
+    assert_eq!(fourier_mode_n4(usize::MAX), fourier_mode_n4(usize::MAX % 4));
+    let max_width = BigRational::new(BigInt::one(), pow2_bigint(20));
+    for p in [53usize, 97] {
+        let cert = certify_small_angle_root_p(p, 20).expect("certify_small_angle_root_p");
+        assert!(
+            cert.w_box.re.width() <= max_width
+                && cert.w_box.im.width() <= max_width
+                && cert.z_box.re.width() <= max_width
+                && cert.z_box.im.width() <= max_width,
+            "p={p}: all four certified component widths must satisfy <= 2^{{-20}}"
+        );
+    }
 }

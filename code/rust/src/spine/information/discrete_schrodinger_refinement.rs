@@ -370,14 +370,51 @@ pub fn mean_norm_sq(a: &[GaussRat]) -> Result<BigRational, Refused> {
     rat_div(&count_norm_sq(a), &rat_usize(a.len()), "mean_norm_sq")
 }
 
-/// Square matrix over `GaussRat` (row-major `n x n`).
+/// Square matrix over `GaussRat` (row-major `n x n`, private validated representation).
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct GaussMat {
-    pub n: usize,
-    pub rows: Vec<Vec<GaussRat>>,
+    n: usize,
+    rows: Vec<Vec<GaussRat>>,
 }
 
 impl GaussMat {
+    /// Construct a validated non-empty square `n x n` matrix.
+    pub fn new(n: usize, rows: Vec<Vec<GaussRat>>) -> Result<Self, Refused> {
+        let mat = Self { n, rows };
+        mat.validate()?;
+        Ok(mat)
+    }
+
+    pub fn n(&self) -> usize {
+        self.n
+    }
+
+    pub fn rows(&self) -> &[Vec<GaussRat>] {
+        &self.rows
+    }
+
+    /// Enforce `n > 0`, `rows.len() == n`, and `row.len() == n` for every row.
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.n == 0 {
+            return Err(Refused::NonPositiveParameter { name: "GaussMat::n" });
+        }
+        if self.rows.len() != self.n {
+            return Err(Refused::DimensionMismatch {
+                expected: self.n,
+                actual: self.rows.len(),
+            });
+        }
+        for row in &self.rows {
+            if row.len() != self.n {
+                return Err(Refused::DimensionMismatch {
+                    expected: self.n,
+                    actual: row.len(),
+                });
+            }
+        }
+        Ok(())
+    }
+
     pub fn identity(n: usize) -> Self {
         let mut rows = Vec::with_capacity(n);
         for i in 0..n {
@@ -391,6 +428,7 @@ impl GaussMat {
     }
 
     pub fn mul_vec(&self, v: &[GaussRat]) -> Result<Vec<GaussRat>, Refused> {
+        self.validate()?;
         if v.len() != self.n {
             return Err(Refused::DimensionMismatch {
                 expected: self.n,
@@ -399,12 +437,6 @@ impl GaussMat {
         }
         let mut out = Vec::with_capacity(self.n);
         for row in &self.rows {
-            if row.len() != self.n {
-                return Err(Refused::DimensionMismatch {
-                    expected: self.n,
-                    actual: row.len(),
-                });
-            }
             let mut acc = GaussRat::zero();
             for (a, b) in row.iter().zip(v.iter()) {
                 acc = acc.add(&a.mul(b));
@@ -415,6 +447,8 @@ impl GaussMat {
     }
 
     pub fn mul_mat(&self, rhs: &Self) -> Result<Self, Refused> {
+        self.validate()?;
+        rhs.validate()?;
         if self.n != rhs.n {
             return Err(Refused::DimensionMismatch {
                 expected: self.n,
@@ -442,17 +476,10 @@ impl GaussMat {
 
     /// Constructive Gauss-Jordan inversion over `GaussRat`.
     pub fn invert(&self) -> Result<Self, Refused> {
+        self.validate()?;
         let n = self.n;
         let mut a = self.rows.clone();
         let mut b = Self::identity(n).rows;
-        for row in &a {
-            if row.len() != n {
-                return Err(Refused::DimensionMismatch {
-                    expected: n,
-                    actual: row.len(),
-                });
-            }
-        }
         for col in 0..n {
             let mut pivot_row = None;
             for r in col..n {
@@ -836,20 +863,47 @@ pub fn mod_inv_prime(a: usize, p: usize) -> Result<usize, Refused> {
 }
 
 /// Element of the exact cyclotomic quotient `Q[w] / Phi_{4p}(w)` for odd prime `p >= 5`,
-/// stored canonically as a coefficient vector of length `deg = 2 * (p - 1)`.
+/// stored canonically as a private validated coefficient vector of length `deg = 2 * (p - 1)`.
 /// Here `Phi_{4p}(w) = sum_{j=0}^{p-1} (-1)^j w^{2j}`, `i = w^p`, `z = w^4`, `conj(w) = -w^{2p-1}`.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Cyclo4p {
-    pub p: usize,
-    pub coeffs: Vec<BigRational>,
+    p: usize,
+    coeffs: Vec<BigRational>,
 }
 
 impl Cyclo4p {
+    pub fn p(&self) -> usize {
+        self.p
+    }
+
+    pub fn coeffs(&self) -> &[BigRational] {
+        &self.coeffs
+    }
+
     pub fn deg_for(p: usize) -> Result<usize, Refused> {
         if !is_odd_prime_ge5(p) {
             return Err(Refused::InvalidPrime { p });
         }
         ck_mul_usize(2, ck_sub_usize(p, 1, "cyclo deg")?, "cyclo deg")
+    }
+
+    /// Enforce odd prime `p >= 5` and canonical coefficient length `2 * (p - 1)`.
+    pub fn validate(&self) -> Result<usize, Refused> {
+        let deg = Self::deg_for(self.p)?;
+        if self.coeffs.len() != deg {
+            return Err(Refused::DimensionMismatch {
+                expected: deg,
+                actual: self.coeffs.len(),
+            });
+        }
+        Ok(deg)
+    }
+
+    /// Construct a `Cyclo4p` directly from a coefficient vector, checking exact canonical length.
+    pub fn from_coeffs_checked(p: usize, coeffs: Vec<BigRational>) -> Result<Self, Refused> {
+        let out = Self { p, coeffs };
+        let _ = out.validate()?;
+        Ok(out)
     }
 
     pub fn reduce(p: usize, mut poly: Vec<BigRational>) -> Result<Self, Refused> {
@@ -924,6 +978,8 @@ impl Cyclo4p {
     }
 
     fn check_same_p(&self, other: &Self) -> Result<(), Refused> {
+        let _ = self.validate()?;
+        let _ = other.validate()?;
         if self.p != other.p {
             return Err(Refused::DimensionMismatch {
                 expected: self.p,
@@ -991,6 +1047,7 @@ impl Cyclo4p {
     }
 
     pub fn pow(&self, exp: usize) -> Result<Self, Refused> {
+        let _ = self.validate()?;
         let mut acc = Self::one(self.p)?;
         let mut cur = self.clone();
         let mut e = exp;
@@ -1008,6 +1065,7 @@ impl Cyclo4p {
 
     /// Complex conjugation `w -> w^{-1} = -w^{2p-1}` (equivalently `w^k -> w^{(4p - k) mod 4p}`).
     pub fn conj(&self) -> Result<Self, Refused> {
+        let _ = self.validate()?;
         let four_p = ck_mul_usize(4, self.p, "conj 4p")?;
         let mut acc = Self::zero(self.p)?;
         for (k, ck) in self.coeffs.iter().enumerate() {
@@ -1148,7 +1206,8 @@ pub fn dense_k_n4_mat() -> GaussMat {
 
 pub fn fourier_mode_n4(k: usize) -> Vec<GaussRat> {
     let i_u = GaussRat::i_unit();
-    (0..4usize).map(|x| i_u.pow((k * x) % 4)).collect()
+    let k_mod = k % 4;
+    (0..4usize).map(|x| i_u.pow((k_mod * x) % 4)).collect()
 }
 
 /* =========================================================================
@@ -1158,8 +1217,8 @@ pub fn fourier_mode_n4(k: usize) -> Vec<GaussRat> {
 /// Exact closed rational interval `[lo, hi]` with `lo <= hi`.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct RatInterval {
-    pub lo: BigRational,
-    pub hi: BigRational,
+    lo: BigRational,
+    hi: BigRational,
 }
 
 impl RatInterval {
@@ -1168,6 +1227,21 @@ impl RatInterval {
             return Err(Refused::InvalidInterval);
         }
         Ok(Self { lo, hi })
+    }
+
+    pub fn lo(&self) -> &BigRational {
+        &self.lo
+    }
+
+    pub fn hi(&self) -> &BigRational {
+        &self.hi
+    }
+
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.lo > self.hi {
+            return Err(Refused::InvalidInterval);
+        }
+        Ok(())
     }
 
     pub fn point(x: BigRational) -> Self {
@@ -1242,6 +1316,7 @@ impl RatInterval {
     }
 
     pub fn inv(&self) -> Result<Self, Refused> {
+        self.validate()?;
         if !self.lo.is_positive() && !self.hi.is_negative() {
             return Err(Refused::DivisionByZero {
                 context: "RatInterval::inv contains zero",
@@ -1332,10 +1407,14 @@ impl ComplexInterval {
 /// Exact univariate rational polynomial for Chebyshev + Sturm root isolation.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct RatPoly {
-    pub coeffs: Vec<BigRational>,
+    coeffs: Vec<BigRational>,
 }
 
 impl RatPoly {
+    pub fn coeffs(&self) -> &[BigRational] {
+        &self.coeffs
+    }
+
     pub fn normalize(mut coeffs: Vec<BigRational>) -> Self {
         while coeffs.last().map_or(false, |c| c.is_zero()) {
             coeffs.pop();
@@ -1615,6 +1694,7 @@ pub fn isolate_pos_sqrt_interval(
     y: &RatInterval,
     target_bits: u32,
 ) -> Result<RatInterval, Refused> {
+    y.validate()?;
     if !y.lo.is_positive() || y.hi > BigRational::one() {
         return Err(Refused::RootIsolationFailed {
             detail: "sqrt radicand interval must lie in (0, 1]",
@@ -1671,44 +1751,75 @@ pub fn certify_small_angle_root_p(
     if !is_odd_prime_ge5(p) {
         return Err(Refused::InvalidPrime { p });
     }
-    let inner_bits = target_bits.checked_add(4).ok_or(Refused::Overflow {
-        op: "checked_add",
-        context: "certify_small_angle_root_p bits",
+    let p_u32 = u32::try_from(p).map_err(|_| Refused::Overflow {
+        op: "u32::try_from",
+        context: "certify_small_angle_root_p p",
     })?;
-    // 1. Isolate cos(pi / (2p)) as largest root of T_p(x).
+    let p_bits = (u32::BITS - p_u32.leading_zeros()).max(4);
+    let base_guard = p_bits.checked_add(4).ok_or(Refused::Overflow {
+        op: "checked_add",
+        context: "certify_small_angle_root_p guard",
+    })?;
     let tp = chebyshev_t(p);
-    let w_re = isolate_largest_root_in_unit_interval(&tp, inner_bits)?;
-    let one_iv = RatInterval::point(BigRational::one());
-    let w_im = isolate_pos_sqrt_interval(&one_iv.sub(&w_re.sq()), inner_bits)?;
-    let w_box = ComplexInterval { re: w_re, im: w_im };
-
-    // 2. Isolate cos(2 pi / p) as largest root of U_{(p-1)/2} + U_{(p-3)/2}.
     let mp = cos_2pi_over_p_poly(p)?;
-    let z_re = isolate_largest_root_in_unit_interval(&mp, inner_bits)?;
-    let z_im = isolate_pos_sqrt_interval(&one_iv.sub(&z_re.sq()), inner_bits)?;
-    let z_box = ComplexInterval { re: z_re, im: z_im };
+    let one_iv = RatInterval::point(BigRational::one());
+    let max_width = BigRational::new(BigInt::one(), pow2_bigint(target_bits));
 
-    // 3. Cross-check algebraic compatibility: w^4 overlaps z, and w^p contains i = (0, 1).
-    let w4 = w_box.pow(4);
-    if !w4.overlaps(&z_box) {
-        return Err(Refused::RootIsolationFailed {
-            detail: "w^4 box does not overlap z box",
-        });
-    }
-    let wp = w_box.pow(p);
-    if !wp.contains_point(&BigRational::zero(), &BigRational::one()) {
-        return Err(Refused::RootIsolationFailed {
-            detail: "w^p box does not contain i = (0, 1)",
-        });
+    for attempt in 0u32..=4u32 {
+        let extra = attempt.checked_mul(4).ok_or(Refused::Overflow {
+            op: "checked_mul",
+            context: "certify_small_angle_root_p retry",
+        })?;
+        let inner_bits = target_bits
+            .checked_add(base_guard)
+            .and_then(|v| v.checked_add(extra))
+            .ok_or(Refused::Overflow {
+                op: "checked_add",
+                context: "certify_small_angle_root_p bits",
+            })?;
+
+        // 1. Isolate cos(pi / (2p)) as largest root of T_p(x).
+        let w_re = isolate_largest_root_in_unit_interval(&tp, inner_bits)?;
+        let w_im = isolate_pos_sqrt_interval(&one_iv.sub(&w_re.sq()), inner_bits)?;
+        let w_box = ComplexInterval { re: w_re, im: w_im };
+
+        // 2. Isolate cos(2 pi / p) as largest root of U_{(p-1)/2} + U_{(p-3)/2}.
+        let z_re = isolate_largest_root_in_unit_interval(&mp, inner_bits)?;
+        let z_im = isolate_pos_sqrt_interval(&one_iv.sub(&z_re.sq()), inner_bits)?;
+        let z_box = ComplexInterval { re: z_re, im: z_im };
+
+        if w_box.re.width() <= max_width
+            && w_box.im.width() <= max_width
+            && z_box.re.width() <= max_width
+            && z_box.im.width() <= max_width
+        {
+            // 3. Cross-check algebraic compatibility: w^4 overlaps z, and w^p contains i = (0, 1).
+            let w4 = w_box.pow(4);
+            if !w4.overlaps(&z_box) {
+                return Err(Refused::RootIsolationFailed {
+                    detail: "w^4 box does not overlap z box",
+                });
+            }
+            let wp = w_box.pow(p);
+            if !wp.contains_point(&BigRational::zero(), &BigRational::one()) {
+                return Err(Refused::RootIsolationFailed {
+                    detail: "w^p box does not contain i = (0, 1)",
+                });
+            }
+
+            let p2 = rat_usize(ck_mul_usize(p, p, "p^2")?);
+            let lambda_box = one_iv.sub(&z_box.re).scale_rat(&p2);
+            return Ok(CertifiedSmallAngleRoot {
+                p,
+                w_box,
+                z_box,
+                lambda_box,
+            });
+        }
     }
 
-    let p2 = rat_usize(ck_mul_usize(p, p, "p^2")?);
-    let lambda_box = one_iv.sub(&z_box.re).scale_rat(&p2);
-    Ok(CertifiedSmallAngleRoot {
-        p,
-        w_box,
-        z_box,
-        lambda_box,
+    Err(Refused::RootIsolationFailed {
+        detail: "certified root box width exceeds target precision",
     })
 }
 
@@ -2063,6 +2174,76 @@ pub fn audit_der15002_first_quadrant(k: usize) -> Result<Der15002CountermodelRep
     })
 }
 
+/// Positive control with a shrinking gap `g_m = 4 / (m^2 + 1) -> 0` purely inside `Q(i)`:
+/// for `K = m^2` and `q_m = (m^2 - 1)/(m^2 + 1) + i (2m)/(m^2 + 1)`, `|q_m|^2 = 1` and
+/// `|D_{m^2} / m^2|^2 <= 4 / (g_m m^4) = (m^2 + 1) / m^4 <= 2 / m^2 -> 0`, demonstrating
+/// that removing a uniform positive gap permits shrinking-gap cancellation (`DER-15002` scope).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct ShrinkingGapAudit {
+    pub m: usize,
+    pub k: usize,
+    pub q: GaussRat,
+    pub q_unit_norm: bool,
+    pub gap_gm: BigRational,
+    pub expected_gap_gm: BigRational,
+    pub k_sq_gap_gm: BigRational,
+    pub telescoping_exact: bool,
+    pub parallelogram_eq_four: bool,
+    pub norm_d_over_k_sq: BigRational,
+    pub certified_bound_m2_plus_1_over_m4: BigRational,
+    pub upper_bound_two_over_m2: BigRational,
+    pub decay_bounds_hold: bool,
+}
+
+pub fn audit_shrinking_gap_rational_family(m: usize) -> Result<ShrinkingGapAudit, Refused> {
+    if m == 0 {
+        return Err(Refused::NonPositiveParameter { name: "m" });
+    }
+    let m2 = ck_mul_usize(m, m, "shrinking_gap m^2")?;
+    let m4 = ck_mul_usize(m2, m2, "shrinking_gap m^4")?;
+    let m2_plus_1 = ck_add_usize(m2, 1, "shrinking_gap m^2+1")?;
+
+    let m_q = rat_usize(m);
+    let m2_q = rat_usize(m2);
+    let den_q = rat_usize(m2_plus_1);
+    let re = rat_div(&(&m2_q - BigRational::one()), &den_q, "q_m.re")?;
+    let im = rat_div(&(rat_i64(2) * &m_q), &den_q, "q_m.im")?;
+    let q = GaussRat::new(re, im);
+
+    let q_unit_norm = q.norm_sq() == BigRational::one();
+    let gap_gm = q.sub(&GaussRat::one()).norm_sq();
+    let expected_gap_gm = rat_div(&rat_i64(4), &den_q, "4/(m^2+1)")?;
+    let report = audit_der15002_rational_gap(&q, 0, 1, m2, &expected_gap_gm)?;
+
+    let m4_q = rat_usize(m4);
+    let k_sq_gap_gm = &m4_q * &gap_gm;
+    let certified_bound_m2_plus_1_over_m4 = rat_div(&den_q, &m4_q, "(m^2+1)/m^4")?;
+    let upper_bound_two_over_m2 = rat_div(&rat_i64(2), &m2_q, "2/m^2")?;
+    let decay_bounds_hold = q_unit_norm
+        && gap_gm == expected_gap_gm
+        && report.telescoping_exact
+        && report.parallelogram_eq_four
+        && report.gap_bound == certified_bound_m2_plus_1_over_m4
+        && report.norm_d_over_k_sq <= certified_bound_m2_plus_1_over_m4
+        && certified_bound_m2_plus_1_over_m4 <= upper_bound_two_over_m2;
+
+    Ok(ShrinkingGapAudit {
+        m,
+        k: m2,
+        q,
+        q_unit_norm,
+        gap_gm,
+        expected_gap_gm,
+        k_sq_gap_gm,
+        telescoping_exact: report.telescoping_exact,
+        parallelogram_eq_four: report.parallelogram_eq_four,
+        norm_d_over_k_sq: report.norm_d_over_k_sq,
+        certified_bound_m2_plus_1_over_m4,
+        upper_bound_two_over_m2,
+        decay_bounds_hold,
+    })
+}
+
 /* =========================================================================
  * Section 5: Explicit Mutated-Oracle Controls (4 Killed Rust Mutations)
  * ========================================================================= */
@@ -2113,6 +2294,9 @@ pub fn mutant_omitted_factor_two_fails(n_coarse: usize) -> Result<bool, Refused>
 
 /// Mutation M4 control: gapless cancellation (`g <= 0` or `d = 0`) is refused / violates decay.
 pub fn mutant_gapless_cancellation_refused(k: usize) -> Result<bool, Refused> {
+    if k == 0 {
+        return Err(Refused::NonPositiveParameter { name: "K" });
+    }
     let refused_zero = cancellation_gap_bound(&BigRational::zero(), k) == Err(Refused::NonPositiveGap);
     let refused_neg = cancellation_gap_bound(&rat_i64(-1), k) == Err(Refused::NonPositiveGap);
     // At d = 0 (zero gap), D = K * z^{s0} so |D / K|^2 = 1 for all K >= 1.
@@ -2122,7 +2306,11 @@ pub fn mutant_gapless_cancellation_refused(k: usize) -> Result<bool, Refused> {
         sum_d = sum_d.add(&GaussRat::one());
     }
     let k_rat = rat_usize(k);
-    let d_over_k_sq = sum_d.norm_sq() / (&k_rat * &k_rat);
+    let d_over_k_sq = rat_div(
+        &sum_d.norm_sq(),
+        &(&k_rat * &k_rat),
+        "mutant_gapless_cancellation_refused",
+    )?;
     let _ = z;
     Ok(refused_zero && refused_neg && d_over_k_sq == BigRational::one())
 }
@@ -2149,5 +2337,10 @@ mod unit_tests {
         );
         assert!(is_odd_prime_ge5(5));
         assert!(is_odd_prime_ge5(17));
+        let bad_iv = RatInterval {
+            lo: rat_i64(1),
+            hi: rat_i64(0),
+        };
+        assert_eq!(bad_iv.inv(), Err(Refused::InvalidInterval));
     }
 }

@@ -1,0 +1,105 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/UnaryCheckConverse.lean",
+  "source_sha256": "3ea9d48d463edfa613a0192264d75b08a2c4c391da92e85be807c4a267e3a165",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
+    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+    "lean4/WitnessedDifference/WdpBatch11.lean": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 23,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "allUnaryFormsBool_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getD_mem_of_lt": [
+      "propext"
+    ],
+    "forms_getD_eq_one_of_allUnary": [
+      "propext"
+    ],
+    "wfCtx_allUnary_slots_eq_singleton_none": [
+      "propext"
+    ],
+    "separable_implies_unarySeparatedBool_of_allUnary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unarySeparatedBool_iff_separable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unarySeparatedBool_false_iff_collapsed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_unarySeparatedBool_iff_collapsed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "honoursLabelBool_iff_honour": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demandAtPairBool_iff_demand_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orderedHasDemandBool_iff_hasDemand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "symmetricStake_of_uniform": [],
+    "hasDemandBool_iff_hasDemand_of_symmetric": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allUnary_step": [
+      "propext"
+    ],
+    "allUnary_replay": [
+      "propext"
+    ],
+    "unaryFormEvents_take": [],
+    "findOpt_range_eq_some_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex": [
+      "propext",
+      "Quot.sound"
+    ],
+    "arity_two_breaks_converse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ill_formed_breaks_soundness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "asymmetric_stake_separates_unordered_hasDemandBool": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unary_vs_binary_regime_censuses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_form_data3_census_512": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

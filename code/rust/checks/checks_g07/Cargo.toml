@@ -405,11 +405,6 @@ name = "test_happy_mincut"
 path = "tests/test_happy_mincut.rs"
 
 [[test]]
-name = "test_happy_three_readings"
-path = "tests/test_happy_three_readings.rs"
-required-features = ["grp_c"]
-
-[[test]]
 name = "test_diagonal_retraction"
 path = "tests/test_diagonal_retraction.rs"
 required-features = ["grp_c"]
@@ -525,8 +520,28 @@ path = "tests/test_lorentz_sprinkling_obstruction.rs"
 required-features = ["grp_c"]
 
 [[test]]
+name = "test_reasoning_gates_stage8"
+path = "tests/test_reasoning_gates_stage8.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_learning_swarm_stage9"
+path = "tests/test_learning_swarm_stage9.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_self_improvement_stage10"
+path = "tests/test_self_improvement_stage10.rs"
+required-features = ["grp_c"]
+
+[[test]]
 name = "test_residue_refinement"
 path = "tests/test_residue_refinement.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_happy_three_readings"
+path = "tests/test_happy_three_readings.rs"
 required-features = ["grp_c"]
 
 [[test]]

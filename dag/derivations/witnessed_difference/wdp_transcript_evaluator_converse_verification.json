@@ -1,0 +1,93 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+  "source_sha256": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+    "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 22,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "eqvSame_mono_cons": [],
+    "cls_congr_cons": [
+      "propext"
+    ],
+    "cls_merges_head_true": [
+      "propext"
+    ],
+    "cls_merges_mem_true": [
+      "propext"
+    ],
+    "cls_eq_of_eqvSame": [
+      "propext"
+    ],
+    "eqvSame_of_cls_eq": [
+      "propext"
+    ],
+    "closureEval_eq_true_iff_eqvSame": [
+      "propext"
+    ],
+    "consistent_factors_cls": [
+      "propext"
+    ],
+    "consistent_cls_of_consistent": [
+      "propext"
+    ],
+    "fixes_implies_closureEval_acquires": [
+      "propext"
+    ],
+    "closureEval_acquires_iff_fixes": [
+      "propext"
+    ],
+    "fixes_iff_exists_sharp_eval": [
+      "propext"
+    ],
+    "transcriptConsistentBool_iff_consistent_cls": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transcriptConsistentBool_iff_exists_consistent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apartWitnessedBool_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mergeCls_consistent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixesBool_iff_fixes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_transcript_separates_sameT": [
+      "propext",
+      "Quot.sound"
+    ],
+    "out_of_range_bridge_breaks_restricted_closure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_false_probes_do_not_fix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sharpBool_iff_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "partialTranscript_censuses_n3_and_n4": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

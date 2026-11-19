@@ -26,7 +26,8 @@ use crate::spine::information::cohomology_stage5::{
     self, analyze_graph_cohomology, eval_h1_chord_class, eval_walk_tally, solve_exact_potential,
     DirectedGraph, GraphCohomologyAnalysis, GraphLink, WalkStep,
 };
-use crate::spine::information::quantum_stage6::{self, CheckedGaussInt};
+use crate::spine::information::quantum_stage6;
+pub use crate::spine::information::quantum_stage6::CheckedGaussInt;
 
 /// Maximum entry magnitude accepted by [`run_cone_matrix_6561_census`].
 pub const MAX_CONE_MATRIX_BOUND: i64 = 6;
