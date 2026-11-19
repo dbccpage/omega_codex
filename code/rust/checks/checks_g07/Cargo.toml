@@ -513,3 +513,8 @@ required-features = ["grp_c"]
 name = "test_cayley_menger_schlafli"
 path = "tests/test_cayley_menger_schlafli.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_lorentz_sprinkling_obstruction"
+path = "tests/test_lorentz_sprinkling_obstruction.rs"
+required-features = ["grp_c"]

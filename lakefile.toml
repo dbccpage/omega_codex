@@ -694,6 +694,7 @@ roots = [
   "WitnessedDifference.CausalOrder",
   "WitnessedDifference.NoSignallingCore",
   "WitnessedDifference.MyrheimMeyer",
+  "WitnessedDifference.LorentzSprinklingObstruction",
   "WitnessedDifference.FiniteGravityObstructions",
   "WitnessedDifference.CayleyMengerSchlafli",
   "WitnessedDifference.CurvatureRefinement",

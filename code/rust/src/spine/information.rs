@@ -109,6 +109,7 @@ pub mod tally_ladder_four_run;
 pub mod causal_order;
 pub mod no_signalling_core;
 pub mod myrheim_meyer;
+pub mod lorentz_sprinkling_obstruction;
 pub mod finite_gravity_obstructions;
 pub mod fibre_size_invariance;
 pub mod phi_one_dichotomy_fixtures;
