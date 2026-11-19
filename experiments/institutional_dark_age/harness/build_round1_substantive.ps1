@@ -1,4 +1,9 @@
 # Builds AST-01 and AST-02 request prompts and input manifests deterministically from reorganized paths
+param(
+  [string]$OutDir = "",
+  [switch]$OverwriteTracked
+)
+
 $ErrorActionPreference = "Stop"
 $utf8 = [System.Text.UTF8Encoding]::new($false)
 
@@ -6,12 +11,46 @@ $repoRoot   = Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $PSScri
 $expRoot    = Split-Path -Parent $PSScriptRoot
 $bundleSnap = Join-Path $expRoot "review_bundle"
 $repoSnap   = $repoRoot
-$callsDir   = Join-Path $expRoot "prompts_and_outputs"
+$callsDir   = if ($OutDir) {
+  $OutDir
+} elseif ($OverwriteTracked) {
+  Join-Path $expRoot "prompts_and_outputs"
+} else {
+  Join-Path $expRoot "runs\regenerated_packets"
+}
+if (-not (Test-Path $callsDir)) { New-Item -ItemType Directory -Force -Path $callsDir | Out-Null }
 
 function Read-Utf8([string]$path) { return [IO.File]::ReadAllText($path, $utf8) }
 function Write-Utf8([string]$path, [string]$text) { [IO.File]::WriteAllText($path, $text, $utf8) }
 function Get-FileSha([string]$path) {
   return (Get-FileHash -Algorithm SHA256 -LiteralPath $path).Hash.ToLowerInvariant()
+}
+function Get-TextSha([string]$text) {
+  $bytes = $utf8.GetBytes($text)
+  return ([BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash($bytes)) -replace '-', '').ToLowerInvariant()
+}
+function Get-BundleDoc([string]$rel) {
+  $p = Join-Path $bundleSnap ($rel -replace '/', '\')
+  if (Test-Path $p) {
+    $txt = Read-Utf8 $p
+    return @{ text = $txt; sha256 = Get-FileSha $p }
+  }
+  if ($rel -eq "finite_checks.py") {
+    $vp = Join-Path $bundleSnap "finite_checks_py_verbatim.md"
+    if (-not (Test-Path $vp)) { throw "Neither finite_checks.py nor finite_checks_py_verbatim.md found under $bundleSnap" }
+    $md = Read-Utf8 $vp
+    if ($md -notmatch '(?s)```python\r?\n(.*?)\r?\n```') {
+      throw "Could not extract fenced python block from $vp"
+    }
+    $txt = ($Matches[1] -replace "`r`n", "`n") + "`n"
+    $sha = Get-TextSha $txt
+    $expected = "abe9391c01bc3d2557185354bbeb5cae6c2aa655f1087943ae7939f6c815544c"
+    if ($sha -ne $expected) {
+      throw "Extracted finite_checks.py sha256 mismatch: $sha != $expected"
+    }
+    return @{ text = $txt; sha256 = $sha }
+  }
+  throw "Missing bundle source file: $p"
 }
 
 $astraQ = Read-Utf8 (Join-Path $bundleSnap "astra_questions.md")
@@ -112,9 +151,9 @@ $includedList = @()
 
 $null = $sbSources.AppendLine('## Part A: Supplied Bundle Files (Verbatim)')
 foreach ($item in $bundleDocsToInclude) {
-  $p = Join-Path $bundleSnap ($item.rel -replace '/', '\')
-  $txt = Read-Utf8 $p
-  $sha = Get-FileSha $p
+  $doc = Get-BundleDoc $item.rel
+  $txt = $doc.text
+  $sha = $doc.sha256
   $includedList += [ordered]@{ source = "bundle"; path = $item.rel; sha256 = $sha; chars = $txt.Length }
   $null = $sbSources.AppendLine(('### Bundle File: `{0}` (SHA-256: `{1}`)' -f $item.rel, $sha))
   $null = $sbSources.AppendLine(('``````{0}' -f $item.lang))

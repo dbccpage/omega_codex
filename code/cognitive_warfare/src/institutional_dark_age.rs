@@ -306,19 +306,23 @@ pub fn compatible_bands(work: WorkPayload, ev: PaidEvidence, expected_key: &str)
     let mut set: BTreeSet<Band> = match work {
         WorkPayload::Intake(b) => [b].into_iter().collect(),
         WorkPayload::Sort(l) => Band::ALL.iter().copied().filter(|b| b.lane() == l).collect(),
-        WorkPayload::Sealed => match ev {
-            PaidEvidence::TabRead { lane_seen: Some(l), .. } => {
-                Band::ALL.iter().copied().filter(|b| b.lane() == l).collect()
-            }
-            _ => Band::ALL.iter().copied().collect(),
-        },
+        WorkPayload::Sealed => Band::ALL.iter().copied().collect(),
     };
     match ev {
         PaidEvidence::None => {}
-        PaidEvidence::TabRead { cut_key, tab, .. } => {
+        PaidEvidence::TabRead {
+            cut_key,
+            tab,
+            lane_seen,
+        } => {
             if cut_key != expected_key {
                 // Foreign/unaligned key cannot narrow the candidate set.
                 return set;
+            }
+            if matches!(work, WorkPayload::Sealed) {
+                if let Some(l) = lane_seen {
+                    set.retain(|b| b.lane() == l);
+                }
             }
             set.retain(|b| b.tab() == tab);
         }
@@ -368,6 +372,16 @@ pub fn execute_review_with_root(
     let q = state.book.last().expect("nonempty book").q;
     let head_bit = state.book.last().expect("nonempty book").bit;
     let head_rev = state.book.last().expect("nonempty book").rev;
+
+    // 0. Reject foreign carried evidence explicitly before consulting any evidence field.
+    match state.carried_evidence {
+        PaidEvidence::TabRead { cut_key, .. } | PaidEvidence::BandRead { cut_key, .. }
+            if cut_key != state.key =>
+        {
+            return ReviewDisposition::BrokenCorrespondence;
+        }
+        _ => {}
+    }
 
     // 1. Check whether current desk state + already carried evidence already resolves q cleanly.
     let mut cand = compatible_bands(state.work, state.carried_evidence, state.key);
@@ -532,7 +546,80 @@ impl ObserverInstance {
         self.initial_report.len()
     }
 
+    /// Validate structural table invariants, prerequisite bounds/acyclicity,
+    /// bundle-ban bounds, and `ProbeSpec.id` consistency.
+    pub fn validate(&self) -> Result<(), &'static str> {
+        let n = self.n_rows();
+        if n == 0 {
+            return Err("EMPTY_SCOPE");
+        }
+        if self.probes.len() >= 64 {
+            return Err("ENCODING_LIMIT");
+        }
+        if self.probe_cells.len() != self.probes.len()
+            || self.prerequisite.len() != self.probes.len()
+        {
+            return Err("INCONSISTENT_ROWS");
+        }
+        for col in &self.targets {
+            if col.len() != n {
+                return Err("INCONSISTENT_ROWS");
+            }
+        }
+        for pcol in &self.probe_cells {
+            if pcol.len() != n {
+                return Err("INCONSISTENT_ROWS");
+            }
+        }
+        for (j, &req_opt) in self.prerequisite.iter().enumerate() {
+            if let Some(req) = req_opt {
+                if req >= self.probes.len() || req == j {
+                    return Err("BAD_PANEL_TERMS");
+                }
+            }
+        }
+        for start in 0..self.probes.len() {
+            let mut cur = start;
+            for _ in 0..self.probes.len() {
+                match self.prerequisite[cur] {
+                    Some(next) => {
+                        cur = next;
+                        if cur == start {
+                            return Err("BAD_PANEL_TERMS");
+                        }
+                    }
+                    None => break,
+                }
+            }
+        }
+        let end = 1u64 << self.probes.len();
+        for &b in &self.forbidden_bundles {
+            if b == 0 || b >= end {
+                return Err("BAD_PANEL_TERMS");
+            }
+        }
+        let mut by_id: BTreeMap<usize, usize> = BTreeMap::new();
+        for (j, p) in self.probes.iter().enumerate() {
+            if let Some(&first_idx) = by_id.get(&p.id) {
+                let first = &self.probes[first_idx];
+                if first.cost != p.cost
+                    || first.authorized != p.authorized
+                    || self.prerequisite[first_idx] != self.prerequisite[j]
+                    || self.probe_cells[first_idx] != self.probe_cells[j]
+                {
+                    return Err("INCONSISTENT_PROBE_ID");
+                }
+            } else {
+                by_id.insert(p.id, j);
+            }
+        }
+        Ok(())
+    }
+
     pub fn joint_legal(&self, mask: u64) -> bool {
+        if self.probes.len() >= 64 {
+            return false;
+        }
         let end = 1u64 << self.probes.len();
         mask < end && self.forbidden_bundles.iter().all(|&b| (mask & b) != b)
     }
@@ -563,6 +650,9 @@ impl ObserverInstance {
         if self.n_rows() == 0 {
             return PartialLoadOutcome::EmptyScope;
         }
+        if self.validate().is_err() {
+            return PartialLoadOutcome::InconsistentRows;
+        }
         let mut evaluated = Vec::new();
         let mut unevaluable = Vec::new();
         for (qi, col) in self.targets.iter().enumerate() {
@@ -588,6 +678,19 @@ impl ObserverInstance {
     }
 }
 
+fn valid_eval_request(inst: &ObserverInstance, rows: &[usize], eval_cols: &[usize]) -> bool {
+    if inst.validate().is_err() {
+        return false;
+    }
+    let n = inst.n_rows();
+    if rows.iter().any(|&r| r >= n) {
+        return false;
+    }
+    eval_cols
+        .iter()
+        .all(|&q| q < inst.targets.len() && inst.targets[q].iter().all(|v| v.is_some()))
+}
+
 /// Independent transcript checker on a slice of rows `subset`.
 pub fn panel_decodes_rows(
     inst: &ObserverInstance,
@@ -596,46 +699,38 @@ pub fn panel_decodes_rows(
     rows: &[usize],
     eval_cols: &[usize],
 ) -> bool {
-    if !inst.joint_legal(mask) {
+    if !valid_eval_request(inst, rows, eval_cols) || !inst.joint_legal(mask) {
         return false;
     }
-    // Check availability of all selected probes on `rows`, AND prerequisites satisfied statically (none allowed in static set).
+    let mut active_probes = Vec::new();
     for j in 0..inst.probes.len() {
         if (mask & (1u64 << j)) != 0 {
-            if inst.prerequisite[j].is_some() {
-                // Static simultaneous panel cannot satisfy sequential prerequisite ordering unless prerequisite already in mask?
-                // Even if both in mask, simultaneous query cannot supply sequential unlock unless ordered; see sequential_panel!
-                if let Some(req) = inst.prerequisite[j] {
-                    if (mask & (1u64 << req)) == 0 {
-                        return false;
-                    }
+            if let Some(req) = inst.prerequisite[j] {
+                if (mask & (1u64 << req)) == 0 {
+                    return false;
                 }
             }
             if !rows.iter().all(|&r| inst.read(r, j, mode).is_some()) {
                 return false;
             }
+            active_probes.push(j);
         }
     }
-    let mut seen: BTreeMap<Vec<i64>, Vec<i64>> = BTreeMap::new();
+    // Use exact typed `(initial_report, Vec<Cell>)` keys so no arithmetic encoding can collide.
+    let mut seen: BTreeMap<(i64, Vec<Cell>), Vec<i64>> = BTreeMap::new();
     for &r in rows {
-        let mut tr = vec![inst.initial_report[r]];
-        for j in 0..inst.probes.len() {
-            if (mask & (1u64 << j)) != 0 {
-                let code = match inst.read(r, j, mode).unwrap() {
-                    Cell::Val(v) => v * 4,
-                    Cell::Off => -1,
-                    Cell::Barred => -2,
-                };
-                tr.push(code);
-            }
+        let mut obs = Vec::with_capacity(active_probes.len());
+        for &j in &active_probes {
+            obs.push(inst.read(r, j, mode).unwrap());
         }
         let prof = inst.profile_on_evaluated(r, eval_cols);
-        if let Some(prev) = seen.get(&tr) {
+        let key = (inst.initial_report[r], obs);
+        if let Some(prev) = seen.get(&key) {
             if prev != &prof {
                 return false;
             }
         } else {
-            seen.insert(tr, prof);
+            seen.insert(key, prof);
         }
     }
     true
@@ -649,6 +744,9 @@ pub fn solve_global_panel(
     eval_cols: &[usize],
 ) -> PanelVerdict {
     let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
+    if !valid_eval_request(inst, &all_rows, eval_cols) {
+        return PanelVerdict::Impossible;
+    }
     let end = 1u64 << inst.probes.len();
     let mut best: Option<(u128, u64)> = None;
     for mask in 0..end {
@@ -679,6 +777,10 @@ pub fn solve_per_fiber_panel(
     budget: u128,
     eval_cols: &[usize],
 ) -> Option<(u128, BTreeMap<i64, u64>)> {
+    let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
+    if !valid_eval_request(inst, &all_rows, eval_cols) {
+        return None;
+    }
     let mut by_p: BTreeMap<i64, Vec<usize>> = BTreeMap::new();
     for (r, &pv) in inst.initial_report.iter().enumerate() {
         by_p.entry(pv).or_default().push(r);
@@ -788,6 +890,10 @@ pub fn solve_adaptive_with_budget(
     budget: u128,
     eval_cols: &[usize],
 ) -> AdaptiveBudgetResult {
+    let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
+    if !valid_eval_request(inst, &all_rows, eval_cols) {
+        return AdaptiveBudgetResult::Impossible;
+    }
     let mut by_p: BTreeMap<i64, Vec<usize>> = BTreeMap::new();
     for (r, &pv) in inst.initial_report.iter().enumerate() {
         by_p.entry(pv).or_default().push(r);
@@ -910,10 +1016,20 @@ pub fn solve_all_comparators(
     mode: AvailMode,
     eval_cols: &[usize],
 ) -> ComparatorMatrix {
+    let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
+    if !valid_eval_request(inst, &all_rows, eval_cols) {
+        return ComparatorMatrix {
+            g_path: None,
+            g_union: None,
+            f_path: None,
+            f_union: None,
+            t_path: None,
+            t_union: None,
+        };
+    }
     assert!(inst.probes.len() <= 16, "exhaustive subset enumerator expects <= 16 probes");
     let n = inst.probes.len();
     let end = 1u64 << n;
-    let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
 
     let mut by_p: BTreeMap<i64, Vec<usize>> = BTreeMap::new();
     for (r, &pv) in inst.initial_report.iter().enumerate() {

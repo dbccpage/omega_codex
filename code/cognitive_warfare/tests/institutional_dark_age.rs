@@ -458,23 +458,457 @@ fn test_ast02_per_fiber_unlocking_partial_targets_and_case8() {
     assert_eq!(nondet_marginal_separates(&a0, &a1), (false, false));
 }
 
+#[test]
+fn test_foreign_tab_read_on_sealed_docket_rejected_and_preserves_book() {
+    use std::collections::{BTreeMap, BTreeSet};
+
+    let key = "A";
+    let arch_a = [ArchiveEntry {
+        key: Some(key),
+        cut: 1,
+        band: Band::L,
+        expected_digest: docket_digest(key, Band::L),
+    }];
+    let mut pins = BTreeMap::new();
+    pins.insert(key, docket_digest(key, Band::L));
+    let root_a = ArchiveRoot { pins };
+
+    let foreign_tab = PaidEvidence::TabRead {
+        cut_key: "B",
+        tab: TabVal::Main,
+        lane_seen: Some(Lane::Regular),
+    };
+
+    // Foreign TabRead on Sealed work contributes zero information in `compatible_bands`.
+    let compat = compatible_bands(WorkPayload::Sealed, foreign_tab, key);
+    assert_eq!(
+        compat,
+        [Band::L, Band::M, Band::R].into_iter().collect::<BTreeSet<_>>()
+    );
+
+    // Full counterexample from PR #346 review: must refuse and preserve existing book `[1]`.
+    let mut desk = initial_desk(key, Band::L, QuestionId::A, 1, 3, 0, true, PortKind::Denied);
+    desk.carried_evidence = foreign_tab;
+    let disp = execute_review_with_root(&mut desk, &arch_a, Some(&root_a), true, false, true);
+    assert_eq!(disp, ReviewDisposition::BrokenCorrespondence);
+    assert_eq!(desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![1]);
+    assert_eq!(desk.reads_charged, 0);
+
+    // Even with active PortKind::Tab and credit=1, foreign carried evidence is refused explicitly.
+    let mut desk_with_credit =
+        initial_desk(key, Band::L, QuestionId::A, 1, 3, 1, true, PortKind::Tab);
+    desk_with_credit.carried_evidence = foreign_tab;
+    let disp2 = execute_review_with_root(
+        &mut desk_with_credit,
+        &arch_a,
+        Some(&root_a),
+        true,
+        false,
+        true,
+    );
+    assert_eq!(disp2, ReviewDisposition::BrokenCorrespondence);
+    assert_eq!(
+        desk_with_credit.book.iter().map(|r| r.bit).collect::<Vec<_>>(),
+        vec![1]
+    );
+    assert_eq!(desk_with_credit.credit, 1);
+}
+
+#[test]
+fn test_large_and_extremal_i64_observations_do_not_collide() {
+    // Regression for `v * 4` encoding overflow colliding `Val(0)` with `Val(1i64 << 62)`.
+    let inst_shift62 = ObserverInstance {
+        initial_report: vec![0, 0],
+        targets: vec![vec![Some(0), Some(1)]],
+        probes: vec![ProbeSpec {
+            id: 0,
+            cost: 1,
+            authorized: true,
+        }],
+        probe_cells: vec![vec![Cell::Val(0), Cell::Val(1i64 << 62)]],
+        forbidden_bundles: vec![],
+        prerequisite: vec![None],
+    };
+    assert_eq!(
+        solve_global_panel(&inst_shift62, AvailMode::Strict, 1, &[0]),
+        PanelVerdict::Ready { mask: 1, cost: 1 }
+    );
+    let cm = solve_all_comparators(&inst_shift62, AvailMode::Strict, &[0]);
+    assert_eq!(cm.g_path, Some(1));
+    assert_eq!(cm.t_path, Some(1));
+
+    // Extremal signed 64-bit boundaries (`i64::MIN`, `-1`, `i64::MAX`) stay pairwise distinct.
+    let inst_extremes = ObserverInstance {
+        initial_report: vec![0, 0, 0],
+        targets: vec![vec![Some(0), Some(1), Some(2)]],
+        probes: vec![ProbeSpec {
+            id: 0,
+            cost: 1,
+            authorized: true,
+        }],
+        probe_cells: vec![vec![Cell::Val(i64::MIN), Cell::Val(-1), Cell::Val(i64::MAX)]],
+        forbidden_bundles: vec![],
+        prerequisite: vec![None],
+    };
+    assert_eq!(
+        solve_global_panel(&inst_extremes, AvailMode::Strict, 1, &[0]),
+        PanelVerdict::Ready { mask: 1, cost: 1 }
+    );
+    assert_eq!(
+        solve_adaptive_with_budget(&inst_extremes, AvailMode::Strict, 1, &[0]),
+        AdaptiveBudgetResult::Ready { min_cost: 1 }
+    );
+}
+
+#[test]
+fn test_malformed_observer_instances_rejected_safely() {
+    // 1. Short target column (`initial_report.len() == 2`, `targets[0].len() == 1`).
+    let short_target = ObserverInstance {
+        initial_report: vec![0, 0],
+        targets: vec![vec![Some(0)]],
+        probes: vec![],
+        probe_cells: vec![],
+        forbidden_bundles: vec![],
+        prerequisite: vec![],
+    };
+    assert_eq!(short_target.validate(), Err("INCONSISTENT_ROWS"));
+    assert_eq!(short_target.target_evaluability(), PartialLoadOutcome::InconsistentRows);
+    assert_eq!(
+        solve_global_panel(&short_target, AvailMode::Strict, 10, &[0]),
+        PanelVerdict::Impossible
+    );
+    assert_eq!(
+        solve_adaptive_with_budget(&short_target, AvailMode::Strict, 10, &[0]),
+        AdaptiveBudgetResult::Impossible
+    );
+    assert_eq!(
+        solve_all_comparators(&short_target, AvailMode::Strict, &[0]),
+        ComparatorMatrix {
+            g_path: None,
+            g_union: None,
+            f_path: None,
+            f_union: None,
+            t_path: None,
+            t_union: None,
+        }
+    );
+
+    // 2. Duplicate ProbeSpec.id with mismatched cost and cell readings.
+    let dup_probe_id = ObserverInstance {
+        initial_report: vec![0, 0],
+        targets: vec![vec![Some(0), Some(1)]],
+        probes: vec![
+            ProbeSpec { id: 7, cost: 1, authorized: true },
+            ProbeSpec { id: 7, cost: 10, authorized: true },
+        ],
+        probe_cells: vec![
+            vec![Cell::Val(0), Cell::Val(0)],
+            vec![Cell::Val(0), Cell::Val(1)],
+        ],
+        forbidden_bundles: vec![],
+        prerequisite: vec![None, None],
+    };
+    assert_eq!(dup_probe_id.validate(), Err("INCONSISTENT_PROBE_ID"));
+    assert_eq!(dup_probe_id.target_evaluability(), PartialLoadOutcome::InconsistentRows);
+    assert_eq!(
+        solve_global_panel(&dup_probe_id, AvailMode::Strict, 99, &[0]),
+        PanelVerdict::Impossible
+    );
+
+    // 3. Invalid prerequisite indices (self-loop / out-of-range) and invalid bundle ban mask (`0` or out of range).
+    let bad_prereq = ObserverInstance {
+        initial_report: vec![0, 0],
+        targets: vec![vec![Some(0), Some(1)]],
+        probes: vec![ProbeSpec { id: 0, cost: 1, authorized: true }],
+        probe_cells: vec![vec![Cell::Val(0), Cell::Val(1)]],
+        forbidden_bundles: vec![],
+        prerequisite: vec![Some(0)],
+    };
+    assert_eq!(bad_prereq.validate(), Err("BAD_PANEL_TERMS"));
+
+    let bad_bundle = ObserverInstance {
+        initial_report: vec![0, 0],
+        targets: vec![vec![Some(0), Some(1)]],
+        probes: vec![ProbeSpec { id: 0, cost: 1, authorized: true }],
+        probe_cells: vec![vec![Cell::Val(0), Cell::Val(1)]],
+        forbidden_bundles: vec![0b10],
+        prerequisite: vec![None],
+    };
+    assert_eq!(bad_bundle.validate(), Err("BAD_PANEL_TERMS"));
+}
+
+#[test]
+fn test_differential_public_solver_vs_ast02_standalone() {
+    use ast02_standalone::{adaptive, check_adaptive, check_panel, load, panel_opt, Cell as SCell, Cert, Mode, Probe};
+
+    #[derive(Clone)]
+    struct Case {
+        initial: Vec<i64>,
+        targets: Vec<Vec<i64>>,
+        costs: Vec<u64>,
+        authorized: Vec<bool>,
+        cells: Vec<Vec<Cell>>, // [probe][row]
+        ban: Vec<u64>,
+    }
+
+    let cases = vec![
+        // 1. Trivial identity on p
+        Case {
+            initial: vec![0, 1],
+            targets: vec![vec![0, 1]],
+            costs: vec![5],
+            authorized: vec![true],
+            cells: vec![vec![Cell::Val(0), Cell::Val(0)]],
+            ban: vec![],
+        },
+        // 2. Shift-62 overflow trap
+        Case {
+            initial: vec![0, 0],
+            targets: vec![vec![0, 1]],
+            costs: vec![1],
+            authorized: vec![true],
+            cells: vec![vec![Cell::Val(0), Cell::Val(1i64 << 62)]],
+            ban: vec![],
+        },
+        // 3. Extremal i64 boundaries
+        Case {
+            initial: vec![-1, -1, -1],
+            targets: vec![vec![10, 20, 30]],
+            costs: vec![3],
+            authorized: vec![true],
+            cells: vec![vec![Cell::Val(i64::MIN), Cell::Val(0), Cell::Val(i64::MAX)]],
+            ban: vec![],
+        },
+        // 4. Two-case Off separation (`Strict` Impossible vs `SignedOff` Ready)
+        Case {
+            initial: vec![0, 0],
+            targets: vec![vec![0, 1]],
+            costs: vec![4],
+            authorized: vec![true],
+            cells: vec![vec![Cell::Off, Cell::Val(7)]],
+            ban: vec![],
+        },
+        // 5. Three-case bundle ban (all singletons fail, joint pair banned)
+        Case {
+            initial: vec![0, 0, 0],
+            targets: vec![vec![0, 1, 2]],
+            costs: vec![1, 1],
+            authorized: vec![true, true],
+            cells: vec![
+                vec![Cell::Val(0), Cell::Val(1), Cell::Val(0)],
+                vec![Cell::Val(0), Cell::Val(0), Cell::Val(1)],
+            ],
+            ban: vec![0b11],
+        },
+        // 6. Unauthorized separating probe + authorized dummy probe
+        Case {
+            initial: vec![0, 0],
+            targets: vec![vec![0, 1]],
+            costs: vec![1, 2],
+            authorized: vec![true, false],
+            cells: vec![
+                vec![Cell::Val(9), Cell::Val(9)],
+                vec![Cell::Val(0), Cell::Val(1)],
+            ],
+            ban: vec![],
+        },
+        // 7. Cheap banned pair forces expensive fallback probe
+        Case {
+            initial: vec![0, 0, 0],
+            targets: vec![vec![0, 1, 2]],
+            costs: vec![1, 1, 5],
+            authorized: vec![true, true, true],
+            cells: vec![
+                vec![Cell::Val(0), Cell::Val(1), Cell::Val(0)],
+                vec![Cell::Val(0), Cell::Val(0), Cell::Val(1)],
+                vec![Cell::Val(0), Cell::Val(1), Cell::Val(2)],
+            ],
+            ban: vec![0b011],
+        },
+        // 8. Multi-target (m = 2) four-world adaptive vs panel gap (`T=2 < G=3`)
+        Case {
+            initial: vec![9, 9, 9, 9],
+            targets: vec![vec![0, 0, 1, 1], vec![0, 1, 0, 1]],
+            costs: vec![1, 1, 1],
+            authorized: vec![true, true, true],
+            cells: vec![
+                vec![Cell::Val(0), Cell::Val(0), Cell::Val(1), Cell::Val(1)],
+                vec![Cell::Val(0), Cell::Val(1), Cell::Val(0), Cell::Val(0)],
+                vec![Cell::Val(0), Cell::Val(0), Cell::Val(0), Cell::Val(1)],
+            ],
+            ban: vec![],
+        },
+        // 9. Four-world with Off -> Global Panel Impossible, Adaptive = 2
+        Case {
+            initial: vec![9, 9, 9, 9],
+            targets: vec![vec![0, 0, 1, 1], vec![0, 1, 0, 1]],
+            costs: vec![1, 2, 3],
+            authorized: vec![true, true, true],
+            cells: vec![
+                vec![Cell::Val(0), Cell::Val(0), Cell::Val(1), Cell::Val(1)],
+                vec![Cell::Val(0), Cell::Val(1), Cell::Off, Cell::Off],
+                vec![Cell::Off, Cell::Off, Cell::Val(0), Cell::Val(1)],
+            ],
+            ban: vec![],
+        },
+        // 10. Barred cell blocks even SignedOff
+        Case {
+            initial: vec![5, 5],
+            targets: vec![vec![0, 1]],
+            costs: vec![2, 3],
+            authorized: vec![true, true],
+            cells: vec![
+                vec![Cell::Barred, Cell::Val(1)],
+                vec![Cell::Off, Cell::Val(2)],
+            ],
+            ban: vec![],
+        },
+        // 11. Asymmetric non-unit costs across fibers
+        Case {
+            initial: vec![1, 1, 2, 2],
+            targets: vec![vec![0, 1, 0, 1]],
+            costs: vec![5, 2, 2],
+            authorized: vec![true, true, true],
+            cells: vec![
+                vec![Cell::Val(0), Cell::Val(1), Cell::Val(0), Cell::Val(1)],
+                vec![Cell::Val(0), Cell::Val(1), Cell::Off, Cell::Off],
+                vec![Cell::Off, Cell::Off, Cell::Val(0), Cell::Val(1)],
+            ],
+            ban: vec![],
+        },
+        // 12. Identical targets on distinct rows + mixed Off/Val under SignedOff
+        Case {
+            initial: vec![0, 0, 0],
+            targets: vec![vec![1, 1, 2]],
+            costs: vec![3, 1],
+            authorized: vec![true, true],
+            cells: vec![
+                vec![Cell::Val(0), Cell::Val(1), Cell::Val(2)],
+                vec![Cell::Off, Cell::Val(7), Cell::Off],
+            ],
+            ban: vec![],
+        },
+    ];
+
+    for (idx, c) in cases.iter().enumerate() {
+        let n = c.initial.len();
+        let m = c.targets.len();
+        let p_len = c.probes_len_helper();
+        let inst = ObserverInstance {
+            initial_report: c.initial.clone(),
+            targets: c
+                .targets
+                .iter()
+                .map(|col| col.iter().map(|&v| Some(v)).collect())
+                .collect(),
+            probes: (0..p_len)
+                .map(|j| ProbeSpec {
+                    id: j + 100,
+                    cost: c.costs[j],
+                    authorized: c.authorized[j],
+                })
+                .collect(),
+            probe_cells: c.cells.clone(),
+            forbidden_bundles: c.ban.clone(),
+            prerequisite: vec![None; p_len],
+        };
+        let eval_cols: Vec<usize> = (0..m).collect();
+
+        let s_probes: Vec<Probe> = (0..p_len)
+            .map(|j| Probe {
+                src: (10 + j) as u16,
+                cap: 7,
+                cost: c.costs[j],
+            })
+            .collect();
+        let acl: Vec<(u16, u16)> = s_probes
+            .iter()
+            .enumerate()
+            .filter(|&(j, _)| c.authorized[j])
+            .map(|(_, p)| (p.src, p.cap))
+            .collect();
+        let mut raw = Vec::new();
+        for h in 0..n {
+            raw.push((h, 0usize, 0u16, SCell::V(c.initial[h])));
+            for (q_idx, q_col) in c.targets.iter().enumerate() {
+                raw.push((h, 1 + q_idx, 1u16, SCell::V(q_col[h])));
+            }
+            for j in 0..p_len {
+                let sc = match c.cells[j][h] {
+                    Cell::Val(v) => SCell::V(v),
+                    Cell::Off => SCell::Off,
+                    Cell::Barred => SCell::Barred,
+                };
+                raw.push((h, 1 + m + j, s_probes[j].src, sc));
+            }
+        }
+        let tab = load(n, m, &s_probes, &acl, &c.ban, &raw).unwrap();
+
+        let total_cost: u128 = c.costs.iter().map(|&x| u128::from(x)).sum();
+        for (mode, smode) in [
+            (AvailMode::Strict, Mode::Strict),
+            (AvailMode::SignedOff, Mode::SignedOff),
+        ] {
+            for b in [0u128, 1, 2, total_cost.saturating_sub(1), total_cost, total_cost + 10] {
+                let pub_panel = solve_global_panel(&inst, mode, b, &eval_cols);
+                let ref_panel = panel_opt(&tab, smode, b);
+                assert!(check_panel(&tab, smode, b, ref_panel), "ref check_panel failed on case {idx}");
+                match (pub_panel, ref_panel) {
+                    (PanelVerdict::Impossible, Cert::Impossible) => {}
+                    (PanelVerdict::Ready { cost: c1, .. }, Cert::Ready(_, c2)) => assert_eq!(c1, c2, "case {idx}"),
+                    (PanelVerdict::BudgetExhausted { needed: n1, .. }, Cert::Budget(_, n2)) => assert_eq!(n1, n2, "case {idx}"),
+                    (l, r) => panic!("panel mismatch on case {idx} budget {b}: pub={l:?} vs ref={r:?}"),
+                }
+            }
+
+            let ref_adap = adaptive(&tab, smode);
+            assert!(check_adaptive(&tab, smode, ref_adap.as_ref()), "ref check_adaptive failed on case {idx}");
+            let expected_adap_cost = ref_adap.as_ref().map(|(k, _)| *k);
+            let cm = solve_all_comparators(&inst, mode, &eval_cols);
+            assert_eq!(cm.t_path, expected_adap_cost, "adaptive t_path mismatch on case {idx}");
+
+            for b in [0u128, 1, 2, total_cost] {
+                let pub_adap = solve_adaptive_with_budget(&inst, mode, b, &eval_cols);
+                match expected_adap_cost {
+                    None => assert_eq!(pub_adap, AdaptiveBudgetResult::Impossible, "case {idx}"),
+                    Some(k) if k <= b => assert_eq!(pub_adap, AdaptiveBudgetResult::Ready { min_cost: k }, "case {idx}"),
+                    Some(k) => assert_eq!(
+                        pub_adap,
+                        AdaptiveBudgetResult::BudgetExhausted { min_needed: k, budget: b },
+                        "case {idx}"
+                    ),
+                }
+            }
+        }
+    }
+
+    trait ProbesLenHelper {
+        fn probes_len_helper(&self) -> usize;
+    }
+    impl ProbesLenHelper for Case {
+        fn probes_len_helper(&self) -> usize {
+            self.costs.len()
+        }
+    }
+}
+
 #[cfg(test)]
 mod ast02_standalone {
 use std::collections::BTreeMap as Map;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
-enum Cell { V(i64), Off, Barred }
+pub(super) enum Cell { V(i64), Off, Barred }
 #[derive(Clone, Copy, PartialEq, Eq)]
-enum Mode { Strict, SignedOff }
+pub(super) enum Mode { Strict, SignedOff }
 #[derive(Clone, Copy)]
-struct Probe { src: u16, cap: u16, cost: u64 }
+pub(super) struct Probe { pub(super) src: u16, pub(super) cap: u16, pub(super) cost: u64 }
 type Row = (usize, usize, u16, Cell);
 
-struct Tab {
+pub(super) struct Tab {
     m: usize, rows: Vec<Vec<Cell>>, o: Vec<Probe>,
     acl: Vec<(u16,u16)>, ban: Vec<u64>, // forbidden simultaneous subsets
 }
-fn load(n: usize, m: usize, o: &[Probe], acl: &[(u16,u16)], ban: &[u64],
+pub(super) fn load(n: usize, m: usize, o: &[Probe], acl: &[(u16,u16)], ban: &[u64],
         input: &[Row]) -> Result<Tab, &'static str> {
     if n == 0 { return Err("INCONSISTENT_EMPTY_SCOPE"); }
     if o.len() >= 64 { return Err("ENCODING_LIMIT"); }
@@ -531,9 +965,9 @@ impl Tab {
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
-enum Cert { Ready(u64,u128), Budget(u64,u128), Impossible }
+pub(super) enum Cert { Ready(u64,u128), Budget(u64,u128), Impossible }
 
-fn panel_opt(t: &Tab, mode: Mode, b: u128) -> Cert {
+pub(super) fn panel_opt(t: &Tab, mode: Mode, b: u128) -> Cert {
     let n = t.rows.len();
     let mut live = 0;
     for j in 0..t.o.len() {
@@ -587,7 +1021,7 @@ fn panel_replay(t: &Tab, mode: Mode, s: u64)
     if let Some(e) = clash { return Err(e); }
     Ok(first.into_iter().map(|(v,h)| (v,t.y(h).to_vec())).collect())
 }
-fn check_panel(t: &Tab, mode: Mode, b: u128, c: Cert) -> bool {
+pub(super) fn check_panel(t: &Tab, mode: Mode, b: u128, c: Cert) -> bool {
     let min = (0..t.end()).filter(|&s| panel_replay(t,mode,s).is_ok())
                           .map(|s| t.cost(s)).min();
     match c {
@@ -599,8 +1033,8 @@ fn check_panel(t: &Tab, mode: Mode, b: u128, c: Cert) -> bool {
 }
 
 type Parts = Map<Cell,Vec<usize>>;
-enum Tree { Stop, Ask(usize,Map<Cell,Tree>) }
-type Forest = Map<Cell,Tree>; // free initial report selects root
+pub(super) enum Tree { Stop, Ask(usize,Map<Cell,Tree>) }
+pub(super) type Forest = Map<Cell,Tree>; // free initial report selects root
 fn roots(t: &Tab) -> Parts {
     let mut v = Parts::new();
     for h in 0..t.rows.len() { v.entry(t.rows[h][0]).or_default().push(h); }
@@ -634,7 +1068,7 @@ fn node(t: &Tab, mode: Mode, c: &[usize], used: u64) -> Option<(u128,Tree)> {
     }
     best
 }
-fn adaptive(t: &Tab, mode: Mode) -> Option<(u128,Forest)> {
+pub(super) fn adaptive(t: &Tab, mode: Mode) -> Option<(u128,Forest)> {
     let mut worst = 0;
     let mut f = Forest::new();
     for (p,hs) in roots(t) {
@@ -685,7 +1119,7 @@ fn bounded(t: &Tab, mode: Mode, c: &[usize], used: u64, b: u128) -> bool {
             ps.values().all(|hs| bounded(t,mode,hs,used|bit(j),b-k)))
     })
 }
-fn check_adaptive(t: &Tab, mode: Mode, claim: Option<&(u128,Forest)>) -> bool {
+pub(super) fn check_adaptive(t: &Tab, mode: Mode, claim: Option<&(u128,Forest)>) -> bool {
     let wins = |b| roots(t).values().all(|hs| bounded(t,mode,hs,0,b));
     match claim {
         None => !wins(t.cost(t.end()-1)), // upper bound on every read-once path

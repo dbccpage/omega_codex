@@ -2,7 +2,7 @@
 
 **Classification:** Observer-Completion Candidate Extension (Exact Finite Combinatorial Hierarchy)  
 **Target Domain:** `AdaptiveQueries.lean`, `ReportClosure.lean`, `dag/derivations/12_reasoning/der_13002*.md`, `der_13004*.md`  
-**Evidence Status:** `[FORMALLY CHECKED]` (`ObserverCompletionModel` `9` Lean `4.33.0` core theorems, `institutional_dark_age::solve_all_comparators`, `ast02.rs`, and `repair01_plans.py`)
+**Evidence Status:** `[FORMALLY CHECKED]` (`ObserverCompletionModel` `10` Lean `4.33.0` core theorems, `institutional_dark_age::solve_all_comparators`, `ast02.rs`, and `repair01_plans.py`)
 
 ---
 
@@ -42,7 +42,7 @@
    A simultaneous panel decodes all rows iff every unresolved pair `(x, y)` (`p(x) = p(y)` with `t(x) ≠ t(y)`) has distinct readings on some selected probe in the bundle.
 2. **Minimal Two-Case Availability & Three-Case Bundle-Ban Separations:**
    - `2` cases suffice (`p = const`, `t = (0, 1)`, single probe `(Off, 7)`): infeasible (`Impossible`) under `Strict`, feasible (`cost = 1`) under `SignedOff`.
-   - `3` cases suffice for bundle bans without any uniformly bad pair (`threeTarget = [0, 1, 2]`, singleton probes `{p1, p2}`, `forbidden = [{p1, p2}]`): `(0, 1)` is separated by `p1` alone, `(0, 2)` by `p2` alone, yet `{p1, p2}` is jointly barred, yielding `Impossible`.
+   - `3` cases suffice for bundle bans without any uniformly bad pair (`threeTarget = [0, 1, 2]`, singleton probes `{p1, p2}`, `forbidden = [{p1, p2}]`): `(0, 1)` is separated by `p1` alone, `(0, 2)` by `p2` alone, yet **every** legal panel selection `¬(use1 = true ∧ use2 = true)` leaves an explicit unresolved pair of target-distinct worlds (`pair_covered_locally_yet_jointly_banned`), verified with mutation control `pair_covered_mutation_probe2_eq_target_solvable` confirming that substituting `threeTarget` for `probeInd2` falsifies that universal obstruction.
 3. **Strict Comparator Matrix & Constructive Billing Theorem:**
    For every legal finite instance, `T_path <= F_path <= G_path`, `T_union <= F_union <= G_union`, `F_path <= F_union`, `T_path <= T_union`, and on static total jointly issuable catalogs `T_union = G_union`. Explicitly witnessed separations:
    - `per_fiber` (`p=(0,0,1), t=(0,1,0), probe=(0,1,Off)` in `Strict`): `G = (null, null)`, `F = (1, 1)`, `T = (1, 1)`.
@@ -75,7 +75,7 @@ $env:CARGO_INCREMENTAL="0"; $env:CARGO_PROFILE_DEV_DEBUG="0"; cargo test --offli
 python experiments/institutional_dark_age/runs/python_replays/repair01_plans.py
 ```
 
-Observed results: Lean builds (`9` theorems in `ObserverCompletionModel`, `{propext, Quot.sound}` only); Rust `5/5` pass (`test_ast02_per_fiber_unlocking_partial_targets_and_case8`) and prints matching comparator matrix; `repair01_plans.py` exits `0` (`policy checks passed`).
+Observed results: Lean builds (`10` theorems in `ObserverCompletionModel`, `{propext, Quot.sound}` only); Rust passes all `institutional_dark_age` and `papers_009_011` tests (including differential checks against `ast02_standalone`) and prints matching comparator matrix; `repair01_plans.py` exits `0` (`policy checks passed`).
 
 ---
 

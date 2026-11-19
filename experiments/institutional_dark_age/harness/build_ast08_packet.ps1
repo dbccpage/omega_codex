@@ -1,4 +1,9 @@
 ﻿# Builds AST-08 adversarial review request packet cleanly from reorganized Round 1 artifacts
+param(
+  [string]$OutDir = "",
+  [switch]$OverwriteTracked
+)
+
 $ErrorActionPreference = "Stop"
 $utf8 = [System.Text.UTF8Encoding]::new($false)
 
@@ -7,6 +12,14 @@ $expRoot    = Split-Path -Parent $PSScriptRoot
 $bundleSnap = Join-Path $expRoot "review_bundle"
 $repoSnap   = $repoRoot
 $callsDir   = Join-Path $expRoot "prompts_and_outputs"
+$writeDir   = if ($OutDir) {
+  $OutDir
+} elseif ($OverwriteTracked) {
+  $callsDir
+} else {
+  Join-Path $expRoot "runs\regenerated_packets"
+}
+if (-not (Test-Path $writeDir)) { New-Item -ItemType Directory -Force -Path $writeDir | Out-Null }
 $repReceipt = Join-Path $expRoot "receipts\model_replays_receipt.json"
 
 function Read-Utf8([string]$path) { return [IO.File]::ReadAllText($path, $utf8) }
@@ -151,7 +164,7 @@ $fullPrompt = $template.
   Replace('__REPLAY_JSON__', $replayJson).
   Replace('__SOURCES1__', $sources1)
 
-$promptPath = Join-Path $callsDir "AST-08_prompt.md"
+$promptPath = Join-Path $writeDir "AST-08_prompt.md"
 Write-Utf8 $promptPath $fullPrompt
 
 $ast01Manifest = (Read-Utf8 (Join-Path $callsDir "AST-01_manifest.json")) | ConvertFrom-Json
@@ -175,5 +188,5 @@ $manifest = [ordered]@{
   included_base_files = $ast01Manifest.included_files
   omitted_base_files = $ast01Manifest.omitted_files
 }
-Write-Utf8 (Join-Path $callsDir "AST-08_manifest.json") ($manifest | ConvertTo-Json -Depth 12)
+Write-Utf8 (Join-Path $writeDir "AST-08_manifest.json") ($manifest | ConvertTo-Json -Depth 12)
 Write-Host ("Built AST-08: chars={0}, approx_tokens={1}" -f $fullPrompt.Length, $manifest.estimated_tokens_approx)

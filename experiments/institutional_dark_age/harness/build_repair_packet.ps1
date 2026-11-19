@@ -1,4 +1,9 @@
 ﻿# Builds and executes the SINGLE bounded Round 2 focused repair call (REPAIR-01)
+param(
+  [string]$OutDir = "",
+  [switch]$OverwriteTracked
+)
+
 $ErrorActionPreference = "Stop"
 $utf8 = [System.Text.UTF8Encoding]::new($false)
 
@@ -6,7 +11,14 @@ $repoRoot   = Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $PSScri
 $expRoot    = Split-Path -Parent $PSScriptRoot
 $bundleSnap = Join-Path $expRoot "review_bundle"
 $callsDir   = Join-Path $expRoot "prompts_and_outputs"
-$repDir     = Join-Path $expRoot "prompts_and_outputs"
+$repDir     = if ($OutDir) {
+  $OutDir
+} elseif ($OverwriteTracked) {
+  $callsDir
+} else {
+  Join-Path $expRoot "runs\regenerated_packets"
+}
+if (-not (Test-Path $repDir)) { New-Item -ItemType Directory -Force -Path $repDir | Out-Null }
 $receiptDir = Join-Path $expRoot "receipts"
 
 function Read-Utf8([string]$path) { return [IO.File]::ReadAllText($path, $utf8) }

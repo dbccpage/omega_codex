@@ -1,6 +1,7 @@
-param(
+﻿param(
     [string]$ExperimentRoot = (Split-Path -Parent $PSScriptRoot),
-    [string]$OmegaRepoRoot = (Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $PSScriptRoot)))
+    [string]$OmegaRepoRoot = (Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $PSScriptRoot))),
+    [switch]$RecordReceipt
 )
 
 $ErrorActionPreference = "Stop"
@@ -18,10 +19,84 @@ if (Test-Path $envFile) {
 }
 Remove-Item Env:\OPENAI_API_KEY -ErrorAction SilentlyContinue
 
+function Test-LeanAxiomOutput {
+    param(
+        [string]$RawOutput,
+        [int]$ExitCode,
+        [string[]]$ExpectedDecls,
+        [string[]]$AllowedAxioms = @("propext", "Quot.sound")
+    )
+
+    $hasError = ($ExitCode -ne 0) -or ($RawOutput -match '(?m): error:')
+    # Join multi-line bracketed lists like `[propext,\r\n Quot.sound]` onto a single line
+    $normalized = [regex]::Replace(($RawOutput -replace "`r`n", "`n"), '(?s)\[([^\]]*)\]', {
+        param($m)
+        $tokens = ($m.Groups[1].Value -split '[\s,]+') | Where-Object { $_ -ne "" }
+        "[" + ($tokens -join ", ") + "]"
+    })
+
+    $reported = [ordered]@{}
+    $duplicates = @()
+    $normalizedLines = @()
+
+    foreach ($line in ($normalized -split "`n")) {
+        if ($line -match "'([^']+)' depends on axioms: \[([^\]]*)\]") {
+            $decl = $Matches[1]
+            $axTokens = @(($Matches[2] -split '[\s,]+') | Where-Object { $_ -ne "" })
+            if ($reported.Contains($decl)) {
+                $duplicates += $decl
+            } else {
+                $reported[$decl] = $axTokens
+            }
+            $normalizedLines += "'$decl' depends on axioms: [$($axTokens -join ', ')]"
+        } elseif ($line -match "'([^']+)' does not depend on any axioms") {
+            $decl = $Matches[1]
+            if ($reported.Contains($decl)) {
+                $duplicates += $decl
+            } else {
+                $reported[$decl] = @()
+            }
+            $normalizedLines += "'$decl' does not depend on any axioms"
+        }
+    }
+
+    $missing = @($ExpectedDecls | Where-Object { -not $reported.Contains($_) })
+    $unexpected = @($reported.Keys | Where-Object { $ExpectedDecls -notcontains $_ })
+    $disallowed = @()
+    foreach ($decl in $reported.Keys) {
+        foreach ($ax in $reported[$decl]) {
+            if ($AllowedAxioms -notcontains $ax) {
+                $disallowed += "${decl}:${ax}"
+            }
+        }
+    }
+
+    $passed = (-not $hasError) -and
+        ($duplicates.Count -eq 0) -and
+        ($missing.Count -eq 0) -and
+        ($unexpected.Count -eq 0) -and
+        ($disallowed.Count -eq 0) -and
+        ($reported.Count -eq $ExpectedDecls.Count)
+
+    return [ordered]@{
+        passed = $passed
+        has_error = $hasError
+        reported_count = $reported.Count
+        expected_count = $ExpectedDecls.Count
+        missing = $missing
+        unexpected = $unexpected
+        duplicates = $duplicates
+        disallowed = $disallowed
+        normalized_lines = $normalizedLines
+    }
+}
+
 $receiptDir = Join-Path $ExperimentRoot "receipts"
+$runsDir = Join-Path $ExperimentRoot "runs"
+if (-not (Test-Path $runsDir)) { New-Item -ItemType Directory -Force -Path $runsDir | Out-Null }
 $checks = [ordered]@{}
 
-# 1. code/cognitive_warfare offline Rust tests (new institutional_dark_age + papers_009_011 suite)
+# 1. code/cognitive_warfare offline Rust tests (institutional_dark_age + papers_009_011)
 $env:CARGO_INCREMENTAL = "0"
 $env:CARGO_PROFILE_DEV_DEBUG = "0"
 $cwDir = Join-Path $OmegaRepoRoot "code\cognitive_warfare"
@@ -32,38 +107,161 @@ $cwBinOut = (cargo check --offline --bins 2>&1 | Out-String)
 $cwBinExit = $LASTEXITCODE
 Pop-Location
 
+$instPassedCount = $null
+$instFailedCount = $null
+if ($cwTestOut -match '(?s)Running tests[\\/]institutional_dark_age\.rs.*?test result: ok\. (\d+) passed; (\d+) failed;') {
+    $instPassedCount = [int]$Matches[1]
+    $instFailedCount = [int]$Matches[2]
+}
+$papersPassedCount = $null
+$papersFailedCount = $null
+if ($cwTestOut -match '(?s)Running tests[\\/]papers_009_011\.rs.*?test result: ok\. (\d+) passed; (\d+) failed;') {
+    $papersPassedCount = [int]$Matches[1]
+    $papersFailedCount = [int]$Matches[2]
+}
+
 $checks["cognitive_warfare_rust"] = [ordered]@{
     test_exit_code = $cwTestExit
     bin_check_exit_code = $cwBinExit
-    institutional_dark_age_passed = ($cwTestOut -match "8 passed; 0 failed")
-    papers_009_011_passed = ($cwTestOut -match "23 passed; 0 failed")
-    passed = ($cwTestExit -eq 0 -and $cwBinExit -eq 0 -and ($cwTestOut -match "8 passed; 0 failed") -and ($cwTestOut -match "23 passed; 0 failed"))
+    institutional_dark_age_passed_count = $instPassedCount
+    institutional_dark_age_failed_count = $instFailedCount
+    papers_009_011_passed_count = $papersPassedCount
+    papers_009_011_failed_count = $papersFailedCount
+    passed = ($cwTestExit -eq 0 -and $cwBinExit -eq 0 -and
+        $null -ne $instPassedCount -and $instPassedCount -ge 12 -and $instFailedCount -eq 0 -and
+        $null -ne $papersPassedCount -and $papersPassedCount -ge 23 -and $papersFailedCount -eq 0)
 }
 
-# 2. Lean 4.33.0 core check via `lake env lean` against repo root
+# 2. Lean 4.33.0 core check via `lake env lean` with strict axiom & declaration gate + negative controls
+$expectedInstDecls = @(
+    "Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B",
+    "Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2",
+    "Experiment.InstitutionalCorrectionModel.cut1_recovers_both",
+    "Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B",
+    "Experiment.InstitutionalCorrectionModel.cut3_splits_both",
+    "Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B",
+    "Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both",
+    "Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses",
+    "Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort",
+    "Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis",
+    "Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis",
+    "Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails",
+    "Experiment.InstitutionalCorrectionModel.archive_three_way_separation",
+    "Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation",
+    "Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery"
+)
+
+$expectedObsDecls = @(
+    "Experiment.ObserverCompletionModel.panel_decodes_iff_covers_unresolved",
+    "Experiment.ObserverCompletionModel.two_case_strict_vs_signedOff",
+    "Experiment.ObserverCompletionModel.pair_covered_locally_yet_jointly_banned",
+    "Experiment.ObserverCompletionModel.pair_covered_mutation_probe2_eq_target_solvable",
+    "Experiment.ObserverCompletionModel.adaptive_tree_factors_through_union_panel",
+    "Experiment.ObserverCompletionModel.four_world_tree_cost_two",
+    "Experiment.ObserverCompletionModel.four_world_panel_requires_all_three",
+    "Experiment.ObserverCompletionModel.non_cartesian_joint_disjoint_same_marginals",
+    "Experiment.ObserverCompletionModel.per_fiber_panel_strictly_beats_global",
+    "Experiment.ObserverCompletionModel.four_world_union_vs_path_billing"
+)
+
 Push-Location $OmegaRepoRoot
+$cwOlean = Join-Path $OmegaRepoRoot ".lake\build\lib\lean\CognitiveWarfare\Papers009to014.olean"
+$lakeBuildOut = ""
+if (-not (Test-Path $cwOlean)) {
+    $lakeBuildOut = (lake build CognitiveWarfare CognitiveWarfareSource 2>&1 | Out-String)
+    if ($LASTEXITCODE -ne 0) {
+        Pop-Location
+        throw "lake build CognitiveWarfare failed: $lakeBuildOut"
+    }
+}
 $lean1Out = (lake env lean (Join-Path $ExperimentRoot "lean4\InstitutionalCorrectionModel.lean") 2>&1 | Out-String)
 $lean1Exit = $LASTEXITCODE
 $lean2Out = (lake env lean (Join-Path $ExperimentRoot "lean4\ObserverCompletionModel.lean") 2>&1 | Out-String)
 $lean2Exit = $LASTEXITCODE
 Pop-Location
-$leanCombined = $lean1Out + "`n" + $lean2Out
-$hasChoice = ($leanCombined -match "Classical\.choice")
-$hasSorry = ($leanCombined -match "sorryAx")
-$hasNative = ($leanCombined -match "Lean\.ofReduceBool")
-$axiomLines = ($leanCombined -split "`r?`n") | Where-Object { $_ -match "depends on axioms:|does not depend on any axioms" }
+
+$instEval = Test-LeanAxiomOutput -RawOutput $lean1Out -ExitCode $lean1Exit -ExpectedDecls $expectedInstDecls
+$obsEval = Test-LeanAxiomOutput -RawOutput $lean2Out -ExitCode $lean2Exit -ExpectedDecls $expectedObsDecls
+
+# Negative control self-tests on the Lean gate parser itself:
+# NC-1: Dropping a theorem report must be rejected.
+$ncMissingText = ($instEval.normalized_lines[0..($instEval.normalized_lines.Count - 2)] -join "`n")
+$ncMissingRes = Test-LeanAxiomOutput -RawOutput $ncMissingText -ExitCode 0 -ExpectedDecls $expectedInstDecls
+# NC-2: Injecting a custom/disallowed axiom (e.g. Classical.choice or customAx) must be rejected.
+$ncBadAxText = ($obsEval.normalized_lines -join "`n") -replace "depends on axioms: \[propext, Quot\.sound\]", "depends on axioms: [propext, customAx]"
+$ncBadChoiceText = ($obsEval.normalized_lines -join "`n") -replace "does not depend on any axioms", "depends on axioms: [Classical.choice]"
+$ncBadAxRes = Test-LeanAxiomOutput -RawOutput $ncBadAxText -ExitCode 0 -ExpectedDecls $expectedObsDecls
+$ncBadChoiceRes = Test-LeanAxiomOutput -RawOutput $ncBadChoiceText -ExitCode 0 -ExpectedDecls $expectedObsDecls
+$negativeControlsPassed = (-not $ncMissingRes.passed) -and (-not $ncBadAxRes.passed) -and (-not $ncBadChoiceRes.passed)
+
+$allAxiomLines = @($instEval.normalized_lines) + @($obsEval.normalized_lines)
 $checks["lean4_experiment_modules"] = [ordered]@{
     inst_exit_code = $lean1Exit
     obs_exit_code = $lean2Exit
-    classical_choice = $hasChoice
-    sorry_ax = $hasSorry
-    of_reduce_bool = $hasNative
-    theorem_axiom_lines = @($axiomLines)
-    passed = ($lean1Exit -eq 0 -and $lean2Exit -eq 0 -and (-not $hasChoice) -and (-not $hasSorry) -and (-not $hasNative))
+    inst_reported_count = $instEval.reported_count
+    inst_expected_count = $instEval.expected_count
+    obs_reported_count = $obsEval.reported_count
+    obs_expected_count = $obsEval.expected_count
+    missing_declarations = @($instEval.missing) + @($obsEval.missing)
+    unexpected_declarations = @($instEval.unexpected) + @($obsEval.unexpected)
+    disallowed_axioms = @($instEval.disallowed) + @($obsEval.disallowed)
+    negative_controls_passed = $negativeControlsPassed
+    theorem_axiom_lines = $allAxiomLines
+    passed = ($instEval.passed -and $obsEval.passed -and $negativeControlsPassed)
 }
 
-# 3. Optional local Python replay verification if raw scripts exist under git-ignored runs/python_replays/
-$pyReplayDir = Join-Path $ExperimentRoot "runs\python_replays"
+# 3. Cross-artifact conformance check (CAND-01 <-> Lean tabOfBand <-> Rust Band::tab)
+$cand01Text = Get-Content -Raw -Path (Join-Path $ExperimentRoot "derivations\CAND-01_institutional_issuance_and_carried_retry.md")
+$leanInstText = Get-Content -Raw -Path (Join-Path $ExperimentRoot "lean4\InstitutionalCorrectionModel.lean")
+$rustLibText = Get-Content -Raw -Path (Join-Path $OmegaRepoRoot "code\cognitive_warfare\src\institutional_dark_age.rs")
+
+$cand01MatchesTab = ($cand01Text -match 'tabOfBand L = true.*tabOfBand M = true.*tabOfBand R = false') -and
+    ($cand01Text -notmatch 'tabOf M = tab0')
+$leanMatchesTab = ($leanInstText -match '(?s)def tabOfBand : Band → Bool.*?\| \.L => true.*?\| \.M => true.*?\| \.R => false')
+$rustMatchesTab = ($rustLibText -match '(?s)pub fn tab\(self\) -> TabVal.*?Band::L \| Band::M => TabVal::Main.*?Band::R => TabVal::Annex')
+
+$checks["cross_artifact_table_conformance"] = [ordered]@{
+    cand01_matches = $cand01MatchesTab
+    lean_matches = $leanMatchesTab
+    rust_matches = $rustMatchesTab
+    passed = ($cand01MatchesTab -and $leanMatchesTab -and $rustMatchesTab)
+}
+
+# 4. Clean-checkout packet builder check (extracts finite_checks.py from finite_checks_py_verbatim.md)
+$packetOut = Join-Path $runsDir "verify_regen_check"
+if (Test-Path $packetOut) { Remove-Item -Recurse -Force $packetOut }
+$builderScript = Join-Path $ExperimentRoot "harness\build_round1_substantive.ps1"
+$builderErr = $null
+try {
+    $null = & pwsh -NoProfile -File $builderScript -OutDir $packetOut 2>&1
+    $builderExit = $LASTEXITCODE
+} catch {
+    $builderExit = 1
+    $builderErr = $_.ToString()
+}
+$regenManifestPath = Join-Path $packetOut "AST-01_manifest.json"
+$refManifestPath = Join-Path $ExperimentRoot "prompts_and_outputs\AST-01_manifest.json"
+$bundleMatch = $false
+$fcShaOk = $false
+if ($builderExit -eq 0 -and (Test-Path $regenManifestPath) -and (Test-Path $refManifestPath)) {
+    $regenMan = Get-Content -Raw $regenManifestPath | ConvertFrom-Json
+    $refMan = Get-Content -Raw $refManifestPath | ConvertFrom-Json
+    $fcEntry = $regenMan.included_files | Where-Object { $_.path -eq "finite_checks.py" } | Select-Object -First 1
+    $fcShaOk = ($null -ne $fcEntry) -and ($fcEntry.sha256 -eq "abe9391c01bc3d2557185354bbeb5cae6c2aa655f1087943ae7939f6c815544c")
+    $regenBundle = @($regenMan.included_files | Where-Object { $_.source -eq "bundle" } | ForEach-Object { "$($_.path)=$($_.sha256)" })
+    $refBundle = @($refMan.included_files | Where-Object { $_.source -eq "bundle" } | ForEach-Object { "$($_.path)=$($_.sha256)" })
+    $bundleMatch = (($regenBundle -join "`n") -eq ($refBundle -join "`n"))
+}
+$checks["packet_builder_clean_checkout"] = [ordered]@{
+    builder_exit_code = $builderExit
+    finite_checks_sha_match = $fcShaOk
+    bundle_manifest_match = $bundleMatch
+    error = $builderErr
+    passed = ($builderExit -eq 0 -and $fcShaOk -and $bundleMatch)
+}
+
+# 5. Optional local Python replay verification if raw scripts exist under git-ignored runs/python_replays/
+$pyReplayDir = Join-Path $runsDir "python_replays"
 $pyRunOk = $true
 $pyDetails = [ordered]@{}
 if (Test-Path (Join-Path $pyReplayDir "finite_checks.py")) {
@@ -89,14 +287,14 @@ $checks["optional_runs_python_replays"] = [ordered]@{
     passed = $pyRunOk
 }
 
-# 4. Zero-Python tracking discipline check inside experiments/institutional_dark_age/ (excluding git-ignored runs/)
+# 6. Zero-Python tracking discipline check inside experiments/institutional_dark_age/ (excluding git-ignored runs/)
 $trackedPy = Get-ChildItem -Path $ExperimentRoot -Recurse -File -Filter "*.py" | Where-Object { $_.FullName -notmatch "\\(runs|cache)\\" }
 $checks["zero_tracked_python_in_experiment"] = [ordered]@{
     unexpected_py_files = @($trackedPy | Select-Object -ExpandProperty FullName)
     passed = ($trackedPy.Count -eq 0)
 }
 
-# 5. Secret / credential leak scan across tracked files in experiments/institutional_dark_age/
+# 7. Secret / credential leak scan across tracked files in experiments/institutional_dark_age/
 $secretHits = @()
 $allFiles = Get-ChildItem -Path $ExperimentRoot -Recurse -File | Where-Object { $_.FullName -notmatch "\\(runs|cache|target|\.lake|__pycache__)\\" }
 foreach ($f in $allFiles) {
@@ -115,7 +313,7 @@ $checks["secret_scan"] = [ordered]@{
     passed = ($secretHits.Count -eq 0)
 }
 
-# 6. Authored prose vocabulary check
+# 8. Authored prose vocabulary check
 $vocabTargets = @(
     (Join-Path $ExperimentRoot "README.md"),
     (Join-Path $ExperimentRoot "ROUND1_REPORT.md"),
@@ -152,16 +350,56 @@ foreach ($k in $checks.Keys) {
 }
 
 $summary = [ordered]@{
-    schema = "final-verification-summary/2"
+    schema = "final-verification-summary/3"
     timestamp_utc = (Get-Date).ToUniversalTime().ToString("o")
     all_passed = $allPassed
     checks = $checks
     vocab_warnings = $vocabWarnings
 }
-$summaryPath = Join-Path $receiptDir "final_verification_summary.json"
-$summary | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 $summaryPath
+
+$runtimeSummaryPath = Join-Path $runsDir "latest_verification_summary.json"
+$summary | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 $runtimeSummaryPath
+
+if ($RecordReceipt) {
+    $trackedSummaryPath = Join-Path $receiptDir "final_verification_summary.json"
+    $summary | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 $trackedSummaryPath
+
+    Push-Location $OmegaRepoRoot
+    $leanVer = (lake env lean --version 2>&1 | Out-String).Trim()
+    Pop-Location
+    $leanReceipt = [ordered]@{
+        schema = "lean-build-receipt/3"
+        timestamp_utc = (Get-Date).ToUniversalTime().ToString("o")
+        toolchain = "leanprover/lean4:v4.33.0"
+        lean_version = $leanVer
+        commands = @(
+            "lake env lean experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
+            "lake env lean experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean"
+        )
+        exit_codes = [ordered]@{
+            institutional_correction_model = $lean1Exit
+            observer_completion_model = $lean2Exit
+        }
+        forbidden_axioms_present = [ordered]@{
+            classical_choice = (($instEval.disallowed + $obsEval.disallowed) -match 'Classical\.choice').Count -gt 0
+            sorry_ax = (($instEval.disallowed + $obsEval.disallowed) -match 'sorryAx').Count -gt 0
+            of_reduce_bool = (($instEval.disallowed + $obsEval.disallowed) -match 'Lean\.ofReduceBool').Count -gt 0
+        }
+        expected_declaration_counts = [ordered]@{
+            institutional_correction_model = $expectedInstDecls.Count
+            observer_completion_model = $expectedObsDecls.Count
+        }
+        negative_controls_passed = $negativeControlsPassed
+        theorem_axiom_lines = $allAxiomLines
+        raw_output = ($lean1Out + "`n---`n" + $lean2Out)
+    }
+    $leanReceiptPath = Join-Path $receiptDir "lean_build_and_axioms_receipt.json"
+    $leanReceipt | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 $leanReceiptPath
+    Write-Output "RECORDED_RECEIPTS=$trackedSummaryPath;$leanReceiptPath"
+}
 
 Write-Output "ALL_PASSED=$allPassed"
+Write-Output "RUNTIME_SUMMARY=$runtimeSummaryPath"
 foreach ($k in $checks.Keys) {
     Write-Output "$k => $($checks[$k].passed)"
 }

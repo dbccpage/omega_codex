@@ -2,7 +2,7 @@
 
 **Classification:** Operational Candidate Extension (Concrete Bounded Witness + Finite Separation)  
 **Target Domain:** Paper `100` (`InstitutionalCorrection.lean`) / `CheckedArchive.lean` / `Papers009to014.lean`  
-**Evidence Status:** `[FORMALLY CHECKED]` (Lean `4.33.0` core `15` theorems in `InstitutionalCorrectionModel`, Rust `code/cognitive_warfare` (`institutional_dark_age`) `5/5` tests, and `repair01_retry.py`)
+**Evidence Status:** `[FORMALLY CHECKED]` (Lean `4.33.0` core `15` theorems in `InstitutionalCorrectionModel`, Rust `code/cognitive_warfare` (`institutional_dark_age`) test suite, and `repair01_retry.py`)
 
 ---
 
@@ -11,7 +11,7 @@
 - **State carrier & questions (`Fin 3 = {L, M, R}`):**
   - `Band ::= L | M | R`
   - `Lane ::= fast | regular` (`laneOf L = fast`, `laneOf M = regular`, `laneOf R = regular`)
-  - `TabVal ::= tab0 | tab1` (`tabOf L = tab1`, `tabOf M = tab0`, `tabOf R = tab1`)
+  - `TabVal ::= Main | Annex` (Lean `tabOfBand : Band → Bool` with `tabOfBand L = true`, `tabOfBand M = true`, `tabOfBand R = false`; Rust `Band::tab(L) = TabVal::Main`, `Band::tab(M) = TabVal::Main`, `Band::tab(R) = TabVal::Annex`), partitioning `{L, M}` from `{R}` so that `Tab` alone leaves `{L, M}` unresolved at Cut 3 while `Sort(regular)` (`{M, R}`) + `Tab(Main)` (`{L, M}`) isolates `{M}` at Cut 2.
   - `qA, qB : Band → Bool` with `qA = (true, false, false)` and `qB = (false, true, false)` on `(L, M, R)`.
   - Initial cover form at `rev = 0`: `cover_tick = false` (`0`), matching `qA(M) = false` yet falsified by `qB(M) = true`.
 - **Sequential desk state & interface objects:**
@@ -29,7 +29,7 @@
 ## 2. Assumptions / Terms
 
 - **T-01 (`CHOSEN`):** Lean `4.33.0` core host (`{propext, Quot.sound}` only; zero `Classical.choice`, zero `sorry`) and offline `std`-only exact integer/Boolean Rust verification.
-- **T-02 (`CHOSEN`):** Finite carrier `{L, M, R}` with injective `(lane, tab)` reconstruction (`(laneOf b, tabOf b)` determines `b`).
+- **T-02 (`CHOSEN`):** Finite carrier `{L, M, R}` with injective `(Lane, TabVal)` reconstruction (`(b.lane(), b.tab())` / `(sortOfBand b, tabOfBand b)` determines `b`).
 - **T-05 (`CHOSEN`):** Protected issuance root `ArchiveRoot` external to mutable archive rows + injective `Mail` container with authentic MAC tag across Cut 2 -> Cut 3 handoff.
 - **T-06 (`FORCED UNDER STATED TERMS`):** Strict blind clerk isolation (`REF` / true `band` is never read directly from world index; decisions read only `WorkPayload`, `book`, `credit`, `writer_grant`, `Mail` / `carried_evidence`, and keyed archive lookups).
 - **T-08 (`CHOSEN`):** Append-only `book` (`[0] -> [0, 1]`) with `writer_grant = true` required only on mutation (`bit != head.bit`); agreeing updates return `Agrees` at `0` write cost.
@@ -80,7 +80,7 @@ $env:CARGO_INCREMENTAL="0"; $env:CARGO_PROFILE_DEV_DEBUG="0"; cargo test --offli
 python experiments/institutional_dark_age/runs/python_replays/repair01_retry.py
 ```
 
-Observed results: Lean exits `0` (`15` theorems in `InstitutionalCorrectionModel`, `{propext, Quot.sound}` only); Rust passes `5/5` tests (`test_ast01_288_grid_and_case1_to_case6`, `test_ast08_carried_evidence_retry_and_erased_negative_control`) and outputs `28/28/64/32/8/128`; `repair01_retry.py` exits `0` (`retry/archive checks passed`).
+Observed results: Lean exits `0` (`15` theorems in `InstitutionalCorrectionModel`, `{propext, Quot.sound}` only); Rust passes all `institutional_dark_age` and `papers_009_011` tests (including `test_ast01_288_grid_and_case1_to_case6`, `test_ast08_carried_evidence_retry_and_erased_negative_control`, and `test_foreign_tab_read_on_sealed_docket_rejected_and_preserves_book`) and outputs `28/28/64/32/8/128`; `repair01_retry.py` exits `0` (`retry/archive checks passed`).
 
 ---
 

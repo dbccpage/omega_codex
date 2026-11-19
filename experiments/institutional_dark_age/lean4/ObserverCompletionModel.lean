@@ -170,24 +170,40 @@ def probeInd2 : Fin 3 → Bool
   | ⟨2, _⟩ => true
   | _ => false
 
-/-- Every unresolved pair in `{0,1,2}` has a single legal separator (`probeInd1` separates `(0,1)`,
-    `probeInd2` separates `(0,2)`), yet forbidding `{1,2}` jointly leaves no legal winning subset. -/
+/-- Every pair of worlds in `{0, 1, 2}` with distinct targets has a single legal separator
+    (`probeInd1` separates `(0, 1)`, `probeInd2` separates `(0, 2)`), yet under the bundle ban
+    `¬(use1 = true ∧ use2 = true)`, every legal static panel leaves an explicit pair of worlds
+    with distinct target values and identical observed readings. -/
 theorem pair_covered_locally_yet_jointly_banned :
     (probeInd1 ⟨0, by decide⟩ ≠ probeInd1 ⟨1, by decide⟩) ∧
     (probeInd2 ⟨0, by decide⟩ ≠ probeInd2 ⟨2, by decide⟩) ∧
-    (∀ use1 use2 : Bool, (use1 = true ∧ use2 = true) → False → True) ∧
-    (¬ ∀ use1 use2 : Bool, ¬(use1 = true ∧ use2 = true) →
-      ∀ x y : Fin 3, threeTarget x ≠ threeTarget y →
-        (use1 = true ∧ probeInd1 x ≠ probeInd1 y) ∨
-        (use2 = true ∧ probeInd2 x ≠ probeInd2 y)) := by
-  refine ⟨by decide, by decide, fun _ _ _ h => absurd h id, ?_⟩
-  intro h
-  have h10 := h true false (by decide) ⟨0, by decide⟩ ⟨2, by decide⟩ (by decide)
-  have h01 := h false true (by decide) ⟨0, by decide⟩ ⟨1, by decide⟩ (by decide)
-  have h00 := h false false (by decide) ⟨0, by decide⟩ ⟨1, by decide⟩ (by decide)
-  rcases h10 with ⟨_, hne⟩ | ⟨hf, _⟩
-  · revert hne; decide
-  · cases hf
+    (∀ use1 use2 : Bool, ¬(use1 = true ∧ use2 = true) →
+      ∃ x y : Fin 3, threeTarget x ≠ threeTarget y ∧
+        (use1 = true → probeInd1 x = probeInd1 y) ∧
+        (use2 = true → probeInd2 x = probeInd2 y)) := by
+  refine ⟨by decide, by decide, ?_⟩
+  intro use1 use2 hban
+  cases use1 <;> cases use2
+  · exact ⟨⟨0, by decide⟩, ⟨1, by decide⟩, by decide,
+      fun h => Bool.noConfusion h, fun h => Bool.noConfusion h⟩
+  · exact ⟨⟨0, by decide⟩, ⟨1, by decide⟩, by decide,
+      fun h => Bool.noConfusion h, fun _ => rfl⟩
+  · exact ⟨⟨0, by decide⟩, ⟨2, by decide⟩, by decide,
+      fun _ => rfl, fun h => Bool.noConfusion h⟩
+  · exfalso
+    exact hban ⟨rfl, rfl⟩
+
+/-- Mutation control: if `probeInd2` is replaced by `threeTarget`, the legal singleton panel
+    `(use1 = false, use2 = true)` has no unresolved pair, falsifying the universal legal-panel
+    obstruction clause. -/
+theorem pair_covered_mutation_probe2_eq_target_solvable :
+    ¬ (∀ use1 use2 : Bool, ¬(use1 = true ∧ use2 = true) →
+      ∃ x y : Fin 3, threeTarget x ≠ threeTarget y ∧
+        (use1 = true → probeInd1 x = probeInd1 y) ∧
+        (use2 = true → threeTarget x = threeTarget y)) := by
+  intro hall
+  rcases hall false true (by decide) with ⟨x, y, hneq, _, heq2⟩
+  exact hneq (heq2 rfl)
 
 /-! ## 4. Upfront union billing collapses adaptive advantage vs per-branch billing -/
 
@@ -371,6 +387,7 @@ theorem four_world_union_vs_path_billing :
 #print axioms panel_decodes_iff_covers_unresolved
 #print axioms two_case_strict_vs_signedOff
 #print axioms pair_covered_locally_yet_jointly_banned
+#print axioms pair_covered_mutation_probe2_eq_target_solvable
 #print axioms adaptive_tree_factors_through_union_panel
 #print axioms four_world_tree_cost_two
 #print axioms four_world_panel_requires_all_three
