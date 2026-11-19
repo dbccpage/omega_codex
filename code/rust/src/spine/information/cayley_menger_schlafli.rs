@@ -179,8 +179,8 @@ fn mat_set(m: &mut [Vec<Q>], r: usize, c: usize, val: Q) -> Result<(), GeoRefuse
 /// Certified closed rational bracket `[lo, hi]` with `lo <= hi`.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct RatInterval {
-    pub lo: Q,
-    pub hi: Q,
+    lo: Q,
+    hi: Q,
 }
 
 impl RatInterval {
@@ -189,6 +189,25 @@ impl RatInterval {
             return Err(GeoRefused::InvalidBracket);
         }
         Ok(Self { lo, hi })
+    }
+
+    pub fn lo(&self) -> &Q {
+        &self.lo
+    }
+
+    pub fn hi(&self) -> &Q {
+        &self.hi
+    }
+
+    pub fn width(&self) -> Q {
+        &self.hi - &self.lo
+    }
+
+    pub fn validate(&self) -> Result<(), GeoRefused> {
+        if self.lo > self.hi {
+            return Err(GeoRefused::InvalidBracket);
+        }
+        Ok(())
     }
 
     pub fn exact(x: Q) -> Self {
@@ -213,6 +232,7 @@ impl RatInterval {
     }
 
     pub fn scale_nonneg(&self, c: &Q) -> Result<Self, GeoRefused> {
+        self.validate()?;
         if c.is_negative() {
             return Err(GeoRefused::InvalidBracket);
         }
@@ -223,6 +243,8 @@ impl RatInterval {
     }
 
     pub fn mul_nonneg(&self, other: &Self) -> Result<Self, GeoRefused> {
+        self.validate()?;
+        other.validate()?;
         if self.lo.is_negative() || other.lo.is_negative() {
             return Err(GeoRefused::InvalidBracket);
         }
@@ -233,7 +255,9 @@ impl RatInterval {
     }
 
     pub fn div_pos(&self, denom: &Self) -> Result<Self, GeoRefused> {
-        if self.lo.is_negative() || !denom.lo.is_positive() {
+        self.validate()?;
+        denom.validate()?;
+        if self.lo.is_negative() || !denom.lo.is_positive() || !denom.hi.is_positive() {
             return Err(GeoRefused::InvalidBracket);
         }
         Ok(Self {
@@ -245,6 +269,7 @@ impl RatInterval {
     /// Certified outward dyadic rounding: returns `[lo', hi']` with
     /// `lo' <= self.lo <= self.hi <= hi'` and denominators dividing `2^prec_bits`.
     pub fn round_outward(&self, prec_bits: u32) -> Result<Self, GeoRefused> {
+        self.validate()?;
         let shift = usize::try_from(prec_bits).map_err(|_| GeoRefused::Overflow {
             op: "usize::try_from(prec_bits)",
         })?;
@@ -594,13 +619,21 @@ pub fn quad_ext_contains_sqrt(d: i64, target: &Q) -> Result<bool, GeoRefused> {
 /// Symmetric zero-diagonal rational squared-link table for a `d`-simplex (`d + 1` vertices).
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct SqLinkTable {
-    pub dim: usize,
-    pub s: Vec<Vec<Q>>,
+    dim: usize,
+    s: Vec<Vec<Q>>,
 }
 
 impl SqLinkTable {
-    pub fn new(s: Vec<Vec<Q>>) -> Result<Self, GeoRefused> {
-        let n = s.len();
+    pub fn dim(&self) -> usize {
+        self.dim
+    }
+
+    pub fn s(&self) -> &[Vec<Q>] {
+        &self.s
+    }
+
+    pub fn validate(&self) -> Result<(), GeoRefused> {
+        let n = self.s.len();
         if n < 2 || n > ck_add_usize(MAX_SIMPLEX_DIM, 1)? {
             return Err(GeoRefused::DomainBound {
                 param: "simplex_vertices",
@@ -609,8 +642,13 @@ impl SqLinkTable {
                 max: MAX_SIMPLEX_DIM + 1,
             });
         }
+        if self.dim == 0 || ck_add_usize(self.dim, 1)? != n {
+            return Err(GeoRefused::InvalidTable {
+                reason: "simplex dimension inconsistent with squared-link matrix size",
+            });
+        }
         for i in 0..n {
-            let row = slice_get(&s, i, "sq_table_row")?;
+            let row = slice_get(&self.s, i, "sq_table_row")?;
             if row.len() != n {
                 return Err(GeoRefused::InvalidTable {
                     reason: "non-square squared-link table",
@@ -622,8 +660,8 @@ impl SqLinkTable {
                 });
             }
             for j in (i + 1)..n {
-                let sij = mat_get(&s, i, j)?;
-                let sji = mat_get(&s, j, i)?;
+                let sij = mat_get(&self.s, i, j)?;
+                let sji = mat_get(&self.s, j, i)?;
                 if sij != sji {
                     return Err(GeoRefused::InvalidTable {
                         reason: "asymmetric squared-link table",
@@ -631,7 +669,26 @@ impl SqLinkTable {
                 }
             }
         }
-        Ok(Self { dim: n - 1, s })
+        Ok(())
+    }
+
+    pub fn with_dim_checked(dim: usize, s: Vec<Vec<Q>>) -> Result<Self, GeoRefused> {
+        let table = Self { dim, s };
+        table.validate()?;
+        Ok(table)
+    }
+
+    pub fn new(s: Vec<Vec<Q>>) -> Result<Self, GeoRefused> {
+        let n = s.len();
+        if n < 2 || n > ck_add_usize(MAX_SIMPLEX_DIM, 1)? {
+            return Err(GeoRefused::DomainBound {
+                param: "simplex_vertices",
+                given: n,
+                min: 2,
+                max: MAX_SIMPLEX_DIM + 1,
+            });
+        }
+        Self::with_dim_checked(n - 1, s)
     }
 
     pub fn from_coords(coords: &[Vec<Q>]) -> Result<Self, GeoRefused> {
@@ -659,6 +716,7 @@ impl SqLinkTable {
     }
 
     pub fn gram_matrix(&self) -> Result<Vec<Vec<Q>>, GeoRefused> {
+        self.validate()?;
         let d = self.dim;
         let two = q_int(2);
         let mut g = vec![vec![Q::zero(); d]; d];
@@ -674,6 +732,7 @@ impl SqLinkTable {
     }
 
     pub fn cayley_menger_matrix(&self) -> Result<Vec<Vec<Q>>, GeoRefused> {
+        self.validate()?;
         let n = ck_add_usize(self.dim, 1)?;
         let sz = ck_add_usize(n, 1)?;
         let mut cm = vec![vec![Q::zero(); sz]; sz];
@@ -957,6 +1016,8 @@ pub fn evaluate_schlafli(
     jet: &SqLinkTable,
     flip_normal_sign: bool,
 ) -> Result<SchlafliAudit, GeoRefused> {
+    base.validate()?;
+    jet.validate()?;
     if base.dim != jet.dim {
         return Err(GeoRefused::InvalidTable {
             reason: "base and tangent jet dimensions differ",
@@ -2347,4 +2408,31 @@ pub fn audit_schwarz_lantern(
         exceeds_quarter_n,
         excess_ge_eighth_n,
     })
+}
+
+#[cfg(test)]
+mod unit_tests {
+    use super::*;
+
+    #[test]
+    fn unit_internal_invariant_bypass_refusals() {
+        let bad = RatInterval {
+            lo: q_int(1),
+            hi: q_int(0),
+        };
+        assert_eq!(
+            RatInterval::exact(q_int(1)).div_pos(&bad),
+            Err(GeoRefused::InvalidBracket)
+        );
+        let empty = SqLinkTable {
+            dim: 0,
+            s: vec![],
+        };
+        assert!(evaluate_schlafli(&empty, &empty, false).is_err());
+        let mismatch = SqLinkTable {
+            dim: 3,
+            s: vec![vec![q_int(0), q_int(1)], vec![q_int(1), q_int(0)]],
+        };
+        assert!(evaluate_schlafli(&mismatch, &mismatch, false).is_err());
+    }
 }

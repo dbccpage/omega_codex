@@ -8,7 +8,7 @@ use omega_codex_kernels::spine::information::cayley_menger_schlafli::{
     audit_schwarz_lantern, audit_stellar_regge_hessian, det_checked, evaluate_schlafli,
     leading_minors_checked, mat_inv, q_int, q_ratio, quad_ext_contains_sqrt, sqrt_interval,
     verify_lifted_triangle_identity, verify_schlafli_bridge_geometric_laws, GeoRefused, QuadExt,
-    SqLinkTable, Q,
+    RatInterval, SqLinkTable, Q,
 };
 use std::collections::BTreeMap;
 
@@ -67,7 +67,7 @@ fn der_15010_quadext_gram_cayley_menger_and_refusals() {
     let det_g_face123 = det_checked(&face123.gram_matrix().expect("face gram")).expect("det");
     assert_eq!(q_int(4) * &det_g_face123, q_int(12));
     // Diagonal link (1, 2) has squared length 2 -> length sqrt(2)
-    assert_eq!(corner.s[1][2], q_int(2));
+    assert_eq!(corner.s()[1][2], q_int(2));
 
     // Unit regular tetrahedron: all squared links = 1 -> det(G) = 1/2 (volume sqrt(2)/12), face 16 A^2 = 3 (area sqrt(3)/4)
     let reg_tet = make_sym_table(
@@ -270,8 +270,8 @@ fn der_15012_readout1_gauss_bonnet_and_mutations_2_3() {
     assert_eq!(gb_tet.euler_chi, 2);
     assert!(gb_tet.matches_chi, "tetrahedron total full-turn deficit must bracket chi = 2");
     assert!(
-        gb_tet.total_deficit_full_turn.hi < q_ratio(201, 100).expect("2.01")
-            && gb_tet.total_deficit_full_turn.lo > q_ratio(199, 100).expect("1.99"),
+        gb_tet.total_deficit_full_turn.hi() < &q_ratio(201, 100).expect("2.01")
+            && gb_tet.total_deficit_full_turn.lo() > &q_ratio(199, 100).expect("1.99"),
         "tetrahedron total full-turn deficit must be tightly bracketed around 2"
     );
 
@@ -285,7 +285,7 @@ fn der_15012_readout1_gauss_bonnet_and_mutations_2_3() {
         .expect("tet GB mut3");
     assert!(!m3.matches_chi, "Mutation #3 (negative sqrt branch) must fail");
     assert!(
-        m3.total_deficit_full_turn.lo > q_int(5),
+        m3.total_deficit_full_turn.lo() > &q_int(5),
         "negative sqrt branch flips angle sum from V - F/2 = 2 to V + F/2 = 6"
     );
 
@@ -337,9 +337,9 @@ fn der_15012_readout2_torus_cap_hemisphere_net_and_mutation4() {
         h12.min_link_sq,
         h12.max_link_sq,
         h12.min_sin_sq,
-        h12.full_weight_discrepancy.lo,
-        h12.full_weight_discrepancy.hi,
-        h12.omitted_eq_discrepancy.hi,
+        h12.full_weight_discrepancy.lo(),
+        h12.full_weight_discrepancy.hi(),
+        h12.omitted_eq_discrepancy.hi(),
     );
     assert_eq!(h12.equatorial_sites, 48, "4N = 48 equatorial sites at N = 12");
     assert!(h12.interior_north_sites > 250);
@@ -363,7 +363,7 @@ fn der_15012_readout2_torus_cap_hemisphere_net_and_mutation4() {
     );
     // Exact half-weight hemisphere sum brackets 1 (chi = 2, symmetric north/south -> D_pos + D_eq/2 = 1)
     assert!(
-        h12.half_weight_sum.lo <= Q::one() && Q::one() <= h12.half_weight_sum.hi,
+        h12.half_weight_sum.lo() <= &Q::one() && &Q::one() <= h12.half_weight_sum.hi(),
         "symmetric half-weight hemisphere sum must bracket 1 full turn"
     );
     // Two-sided full-weight discrepancy bound: [1/(4N), 6/N] = [1/48, 1/2] at N = 12
@@ -377,12 +377,12 @@ fn der_15012_readout2_torus_cap_hemisphere_net_and_mutation4() {
 
     // Killed Mutation #4 (omitted equatorial sites: discrepancy drops negative, refuting positive 1/(4N) lower bound)
     assert!(
-        h12.omitted_eq_discrepancy.hi.is_negative(),
+        h12.omitted_eq_discrepancy.hi().is_negative(),
         "Mutation #4 (omitted equatorial sites) must yield negative discrepancy {:?}",
         h12.omitted_eq_discrepancy
     );
     assert!(
-        h12.omitted_eq_discrepancy.hi < h12.lower_bound_1_over_4n,
+        h12.omitted_eq_discrepancy.hi() < &h12.lower_bound_1_over_4n,
         "omitted equatorial sites cannot match positive [1/(4N), 6/N] full-weight band"
     );
 }
@@ -433,7 +433,7 @@ fn der_15012_readout3_schwarz_lantern_and_mutation5() {
         "Mutation #5 (shape-regular m = N strips) must NOT diverge past N/4 = 16"
     );
     assert!(
-        conv.lateral_area.hi < q_int(7) && conv.lateral_area.lo > q_int(6),
+        conv.lateral_area.hi() < &q_int(7) && conv.lateral_area.lo() > &q_int(6),
         "convergent m = N cylinder lateral area {:?} must stay near 2*pi (~6.28)",
         conv.lateral_area
     );
@@ -541,6 +541,37 @@ fn der_15011_and_der_15012_review_refusal_regressions() {
         audit_closed_surface_gauss_bonnet(5, &valid_tet, &unit_links, true, false, 40, 8),
         Err(GeoRefused::InvalidTable {
             reason: "vertex link is empty or has degree below 3",
+        })
+    );
+
+    // 3. Public-API regressions for reversed intervals and zero/mismatched SqLinkTable constructors
+    assert_eq!(
+        RatInterval::new(q_int(1), q_int(0)),
+        Err(GeoRefused::InvalidBracket)
+    );
+    assert!(matches!(
+        SqLinkTable::new(vec![]),
+        Err(GeoRefused::DomainBound {
+            param: "simplex_vertices",
+            given: 0,
+            ..
+        })
+    ));
+    assert!(matches!(
+        SqLinkTable::with_dim_checked(0, vec![vec![q_int(0)]]),
+        Err(GeoRefused::DomainBound {
+            param: "simplex_vertices",
+            given: 1,
+            ..
+        })
+    ));
+    assert_eq!(
+        SqLinkTable::with_dim_checked(
+            3,
+            vec![vec![q_int(0), q_int(1)], vec![q_int(1), q_int(0)]]
+        ),
+        Err(GeoRefused::InvalidTable {
+            reason: "simplex dimension inconsistent with squared-link matrix size",
         })
     );
 }

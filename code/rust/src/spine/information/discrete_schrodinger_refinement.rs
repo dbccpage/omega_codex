@@ -1206,7 +1206,8 @@ pub fn dense_k_n4_mat() -> GaussMat {
 
 pub fn fourier_mode_n4(k: usize) -> Vec<GaussRat> {
     let i_u = GaussRat::i_unit();
-    (0..4usize).map(|x| i_u.pow((k * x) % 4)).collect()
+    let k_mod = k % 4;
+    (0..4usize).map(|x| i_u.pow((k_mod * x) % 4)).collect()
 }
 
 /* =========================================================================
@@ -1216,8 +1217,8 @@ pub fn fourier_mode_n4(k: usize) -> Vec<GaussRat> {
 /// Exact closed rational interval `[lo, hi]` with `lo <= hi`.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct RatInterval {
-    pub lo: BigRational,
-    pub hi: BigRational,
+    lo: BigRational,
+    hi: BigRational,
 }
 
 impl RatInterval {
@@ -1226,6 +1227,21 @@ impl RatInterval {
             return Err(Refused::InvalidInterval);
         }
         Ok(Self { lo, hi })
+    }
+
+    pub fn lo(&self) -> &BigRational {
+        &self.lo
+    }
+
+    pub fn hi(&self) -> &BigRational {
+        &self.hi
+    }
+
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.lo > self.hi {
+            return Err(Refused::InvalidInterval);
+        }
+        Ok(())
     }
 
     pub fn point(x: BigRational) -> Self {
@@ -1300,6 +1316,7 @@ impl RatInterval {
     }
 
     pub fn inv(&self) -> Result<Self, Refused> {
+        self.validate()?;
         if !self.lo.is_positive() && !self.hi.is_negative() {
             return Err(Refused::DivisionByZero {
                 context: "RatInterval::inv contains zero",
@@ -1390,10 +1407,14 @@ impl ComplexInterval {
 /// Exact univariate rational polynomial for Chebyshev + Sturm root isolation.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct RatPoly {
-    pub coeffs: Vec<BigRational>,
+    coeffs: Vec<BigRational>,
 }
 
 impl RatPoly {
+    pub fn coeffs(&self) -> &[BigRational] {
+        &self.coeffs
+    }
+
     pub fn normalize(mut coeffs: Vec<BigRational>) -> Self {
         while coeffs.last().map_or(false, |c| c.is_zero()) {
             coeffs.pop();
@@ -1673,6 +1694,7 @@ pub fn isolate_pos_sqrt_interval(
     y: &RatInterval,
     target_bits: u32,
 ) -> Result<RatInterval, Refused> {
+    y.validate()?;
     if !y.lo.is_positive() || y.hi > BigRational::one() {
         return Err(Refused::RootIsolationFailed {
             detail: "sqrt radicand interval must lie in (0, 1]",
@@ -1729,44 +1751,75 @@ pub fn certify_small_angle_root_p(
     if !is_odd_prime_ge5(p) {
         return Err(Refused::InvalidPrime { p });
     }
-    let inner_bits = target_bits.checked_add(4).ok_or(Refused::Overflow {
-        op: "checked_add",
-        context: "certify_small_angle_root_p bits",
+    let p_u32 = u32::try_from(p).map_err(|_| Refused::Overflow {
+        op: "u32::try_from",
+        context: "certify_small_angle_root_p p",
     })?;
-    // 1. Isolate cos(pi / (2p)) as largest root of T_p(x).
+    let p_bits = (u32::BITS - p_u32.leading_zeros()).max(4);
+    let base_guard = p_bits.checked_add(4).ok_or(Refused::Overflow {
+        op: "checked_add",
+        context: "certify_small_angle_root_p guard",
+    })?;
     let tp = chebyshev_t(p);
-    let w_re = isolate_largest_root_in_unit_interval(&tp, inner_bits)?;
-    let one_iv = RatInterval::point(BigRational::one());
-    let w_im = isolate_pos_sqrt_interval(&one_iv.sub(&w_re.sq()), inner_bits)?;
-    let w_box = ComplexInterval { re: w_re, im: w_im };
-
-    // 2. Isolate cos(2 pi / p) as largest root of U_{(p-1)/2} + U_{(p-3)/2}.
     let mp = cos_2pi_over_p_poly(p)?;
-    let z_re = isolate_largest_root_in_unit_interval(&mp, inner_bits)?;
-    let z_im = isolate_pos_sqrt_interval(&one_iv.sub(&z_re.sq()), inner_bits)?;
-    let z_box = ComplexInterval { re: z_re, im: z_im };
+    let one_iv = RatInterval::point(BigRational::one());
+    let max_width = BigRational::new(BigInt::one(), pow2_bigint(target_bits));
 
-    // 3. Cross-check algebraic compatibility: w^4 overlaps z, and w^p contains i = (0, 1).
-    let w4 = w_box.pow(4);
-    if !w4.overlaps(&z_box) {
-        return Err(Refused::RootIsolationFailed {
-            detail: "w^4 box does not overlap z box",
-        });
-    }
-    let wp = w_box.pow(p);
-    if !wp.contains_point(&BigRational::zero(), &BigRational::one()) {
-        return Err(Refused::RootIsolationFailed {
-            detail: "w^p box does not contain i = (0, 1)",
-        });
+    for attempt in 0u32..=4u32 {
+        let extra = attempt.checked_mul(4).ok_or(Refused::Overflow {
+            op: "checked_mul",
+            context: "certify_small_angle_root_p retry",
+        })?;
+        let inner_bits = target_bits
+            .checked_add(base_guard)
+            .and_then(|v| v.checked_add(extra))
+            .ok_or(Refused::Overflow {
+                op: "checked_add",
+                context: "certify_small_angle_root_p bits",
+            })?;
+
+        // 1. Isolate cos(pi / (2p)) as largest root of T_p(x).
+        let w_re = isolate_largest_root_in_unit_interval(&tp, inner_bits)?;
+        let w_im = isolate_pos_sqrt_interval(&one_iv.sub(&w_re.sq()), inner_bits)?;
+        let w_box = ComplexInterval { re: w_re, im: w_im };
+
+        // 2. Isolate cos(2 pi / p) as largest root of U_{(p-1)/2} + U_{(p-3)/2}.
+        let z_re = isolate_largest_root_in_unit_interval(&mp, inner_bits)?;
+        let z_im = isolate_pos_sqrt_interval(&one_iv.sub(&z_re.sq()), inner_bits)?;
+        let z_box = ComplexInterval { re: z_re, im: z_im };
+
+        if w_box.re.width() <= max_width
+            && w_box.im.width() <= max_width
+            && z_box.re.width() <= max_width
+            && z_box.im.width() <= max_width
+        {
+            // 3. Cross-check algebraic compatibility: w^4 overlaps z, and w^p contains i = (0, 1).
+            let w4 = w_box.pow(4);
+            if !w4.overlaps(&z_box) {
+                return Err(Refused::RootIsolationFailed {
+                    detail: "w^4 box does not overlap z box",
+                });
+            }
+            let wp = w_box.pow(p);
+            if !wp.contains_point(&BigRational::zero(), &BigRational::one()) {
+                return Err(Refused::RootIsolationFailed {
+                    detail: "w^p box does not contain i = (0, 1)",
+                });
+            }
+
+            let p2 = rat_usize(ck_mul_usize(p, p, "p^2")?);
+            let lambda_box = one_iv.sub(&z_box.re).scale_rat(&p2);
+            return Ok(CertifiedSmallAngleRoot {
+                p,
+                w_box,
+                z_box,
+                lambda_box,
+            });
+        }
     }
 
-    let p2 = rat_usize(ck_mul_usize(p, p, "p^2")?);
-    let lambda_box = one_iv.sub(&z_box.re).scale_rat(&p2);
-    Ok(CertifiedSmallAngleRoot {
-        p,
-        w_box,
-        z_box,
-        lambda_box,
+    Err(Refused::RootIsolationFailed {
+        detail: "certified root box width exceeds target precision",
     })
 }
 
@@ -2284,5 +2337,10 @@ mod unit_tests {
         );
         assert!(is_odd_prime_ge5(5));
         assert!(is_odd_prime_ge5(17));
+        let bad_iv = RatInterval {
+            lo: rat_i64(1),
+            hi: rat_i64(0),
+        };
+        assert_eq!(bad_iv.inv(), Err(Refused::InvalidInterval));
     }
 }
