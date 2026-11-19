@@ -45,8 +45,8 @@ const MINIMALITY_MUTATIONS: &[Mutation] = &[
     ),
     (
         "M04_ltm_partner_rel_interprets_u0",
-        "theorem interpretsU0_iff (c : LeftTailCandidate) :\n    interpretsU0 c ↔\n      (c = .u0Floor ∨ c = .u0FieldEliminated ∨ c = .orientedInitial) := by",
-        "theorem interpretsU0_iff (c : LeftTailCandidate) :\n    interpretsU0 c ↔\n      (c = .cand2PartnerRel ∨ c = .u0Floor ∨ c = .u0FieldEliminated ∨ c = .orientedInitial) := by",
+        "theorem interpretsU0_iff (c : LeftTailCandidate) (hc : c ≠ .cand2PartnerUnique) :\n    interpretsU0 c ↔ c.verdict = .constructivelyInterprets := by",
+        "theorem interpretsU0_iff (c : LeftTailCandidate) (hc : c ≠ .cand2PartnerUnique) :\n    interpretsU0 c ↔ (c.verdict = .constructivelyInterprets ∨ c = .cand2PartnerRel) := by",
     ),
 ];
 

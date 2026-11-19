@@ -17,7 +17,7 @@ Terms (what must hold for the result to count):
   supplied derivative rules `dt E = ((i/ħ) · dt φ) * E` and `dx j E = ((i/ħ) · dx j φ) * E`.
   Analytic regularity, open domains, real wavefunctions, and integration by parts are NOT
   established here; only the exact differential-algebra identities and constructive power-series
-  Gaussian counterexamples are proved.
+  Gaussian counterexamples are derived in this algebraic setting.
 
 Results (discharging `OWE-3012` through `OWE-3018`):
 * `branch_residual_identity` (`OWE-3013`): for `ψ = a * E` and `ρ = a * a`, with no term dropped,

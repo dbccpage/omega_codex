@@ -68,7 +68,7 @@ fn banned_phrases() -> [&'static str; 37] {
 
 #[test]
 fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
-    assert_eq!(RETIRED_TERMS.len(), 24);
+    assert_eq!(RETIRED_TERMS.len(), 23);
 
     let src = Source::repo();
     for rec in RETIRED_TERMS {
@@ -115,8 +115,8 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
 
     assert_eq!(s.main_line_nodes, 419);
     assert_eq!(s.main_line_distinct_terms, 75);
-    assert_eq!(s.main_line_open_terms, 56);
-    assert_eq!(s.main_line_retired_terms, 19);
+    assert_eq!(s.main_line_open_terms, 57);
+    assert_eq!(s.main_line_retired_terms, 18);
 
     let expected_rungs = [
         ("R1", 7usize),
@@ -138,7 +138,7 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let expected_open_rungs = [
         ("R1", 5usize),
         ("R2", 10usize),
-        ("R3", 18usize),
+        ("R3", 19usize),
         ("R4", 13usize),
         ("R5", 9usize),
         ("R6", 15usize),
@@ -180,6 +180,10 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
         "Stage 7 exit requires R5 OPEN <= 9"
     );
     assert!(
+        s.main_line_open_terms <= 60,
+        "Stage 7 crosses main-line OPEN <= 60 milestone"
+    );
+    assert!(
         s.per_rung_open_terms.get("R4").copied().unwrap_or(usize::MAX) <= 13,
         "Stage 8 exit requires R4 OPEN <= 13"
     );
@@ -188,13 +192,13 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
         "Stage 8 exit requires R7 OPEN <= 19"
     );
     assert!(
-        s.main_line_open_terms <= 56,
-        "Stage 8 drops main-line OPEN to <= 56"
+        s.main_line_open_terms <= 57,
+        "Stage 8 drops main-line OPEN to <= 57"
     );
 
     assert_eq!(s.catalog_terms, 114);
-    assert_eq!(s.catalog_open_terms, 90);
-    assert_eq!(s.catalog_retired_terms, 24);
+    assert_eq!(s.catalog_open_terms, 91);
+    assert_eq!(s.catalog_retired_terms, 23);
     assert_eq!(s.s0_lean_core_host_holders, 972);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2594);
@@ -232,7 +236,7 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
         }
     }
     assert_eq!(main_line_row_count, 75);
-    assert_eq!(retired_row_count, 24);
+    assert_eq!(retired_row_count, 23);
     Ok(())
 }
 

@@ -123,7 +123,7 @@ pub fn enc_input(rules: &Rules, s: &[u32], t: &[u32], c: &[Move]) -> Vec<bool> {
     v
 }
 
-/// The instance without the certificate. -/
+/// The instance without the certificate.
 pub fn enc_instance(rules: &Rules, s: &[u32], t: &[u32]) -> Vec<bool> {
     let mut v = enc_rules(rules);
     v.extend(enc_list(s));

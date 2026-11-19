@@ -130,6 +130,14 @@ pub fn transitive_closure(n: usize, sub: &[Vec<bool>]) -> Vec<Vec<bool>> {
 /// Exact Mobius matrix `mu[u][v]` on a topologically ordered strict poset `rel` (`rel[u][v] => u < v`).
 pub fn mobius_matrix_topological(n: usize, rel: &[Vec<bool>]) -> Vec<Vec<i64>> {
     assert_square_rel(n, rel, "mobius_matrix_topological");
+    for u in 0..n {
+        for v in 0..=u {
+            assert!(
+                !rel[u][v],
+                "mobius_matrix_topological: relation must be strictly upper-triangular (rel[{u}][{v}] is true)"
+            );
+        }
+    }
     let mut mu = vec![vec![0i64; n]; n];
     for i in 0..n {
         mu[i][i] = 1;

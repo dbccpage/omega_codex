@@ -241,8 +241,13 @@ pub fn evaluate_guarded_query(
         .collect();
     let eff = if required_witnesses >= 2 {
         let cust = custody_verified_witness_count(custody_log, subject, predicate, reports);
-        let stat = effective_pair_witness_count(subject, predicate, &verified_reports, joint_errors);
-        cust.min(stat)
+        if joint_errors.is_valid() && joint_errors.is_stat_independent() {
+            let stat =
+                effective_pair_witness_count(subject, predicate, &verified_reports, joint_errors);
+            cust.min(stat)
+        } else {
+            cust.min(1)
+        }
     } else {
         custody_verified_witness_count(custody_log, subject, predicate, reports)
     };

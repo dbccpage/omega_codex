@@ -52,9 +52,15 @@ counts, and semantic interpretation obligations into `U0`, evaluating Candidates
      `cand4_full_swap_fixes_empty`).
 
 5. **Candidate 5 (Master `C_left_tail` bill yardstick minimality of `U0`):**
-   - Among all bills in `LeftTailCandidate`, semantic `interpretsU0` holds exclusively for
-     `u0Floor`, `u0FieldEliminated` (`DER-801`), and `orientedInitial`; every `U0`-interpreting
-     bill has `twonessRank = 1`, and `extraPrice = 0` singles out `u0Floor` and
+   - `LeftTailCandidate` enumerates all 14 bills of `C_left_tail` across Candidates 1 through 5
+     with `(twonessRank, extraPrice)` costs and three-way constructive `LeftTailVerdict`
+     (`.refutedCountermodel`, `.requiresChoicePrice`, `.constructivelyInterprets`).
+   - Uniform `Type`-valued reconstruction of `Ends` from `RelPartner + PartnerUnique` without
+     `FunctionalPartner` or `DecidableEq` extracts `UniqueChoiceBool`
+     (`partnerUnique_uniform_ends_implies_uniqueChoiceBool`).
+   - Across all 13 definite-verdict bills (`c ≠ .cand2PartnerUnique`), `interpretsU0 c` matches
+     `c.verdict = .constructivelyInterprets` (`interpretsU0_iff`); every constructively
+     `U0`-interpreting bill has `twonessRank = 1`, and `extraPrice = 0` singles out `u0Floor` and
      `u0FieldEliminated` (`u0_minimal_in_c_left_tail`).
 
 Terms used: `S0_lean_core_host`.
@@ -771,17 +777,29 @@ def EndsNoInvol.toEnds {X : Type} (e : EndsNoInvol X) : Ends X where
   free := e.free
   oneOrbit := e.oneOrbit
 
-/-- Explicit finite enumeration of the pre-frozen Stage 1 comparison class `C_left_tail`. -/
+/-- Explicit finite enumeration of the 14 bills in the Stage 1 comparison class `C_left_tail`. -/
 inductive LeftTailCandidate where
   | trivial
   | cand1ApartProp
   | cand1ApartType
+  | cand1ApartTight
   | cand2PartnerRel
+  | cand2PartnerUnique
+  | cand2PartnerFunc
   | cand3LocalBundle
+  | cand3LocalTrivialHolonomy
   | cand4OneMarkRewrite
+  | cand4TwoWordOrbit
   | u0Floor
   | u0FieldEliminated
   | orientedInitial
+deriving DecidableEq
+
+/-- Constructive status of each `C_left_tail` bill over `S0_lean_core_host`. -/
+inductive LeftTailVerdict where
+  | refutedCountermodel
+  | requiresChoicePrice
+  | constructivelyInterprets
 deriving DecidableEq
 
 /-- Raw syntactic field count of each bill presentation (shorter count never substitutes for
@@ -790,43 +808,149 @@ def LeftTailCandidate.fieldSize : LeftTailCandidate → Nat
   | .trivial => 1
   | .cand1ApartProp => 7
   | .cand1ApartType => 8
+  | .cand1ApartTight => 8
   | .cand2PartnerRel => 5
+  | .cand2PartnerUnique => 6
+  | .cand2PartnerFunc => 7
   | .cand3LocalBundle => 11
+  | .cand3LocalTrivialHolonomy => 12
   | .cand4OneMarkRewrite => 2
+  | .cand4TwoWordOrbit => 4
   | .u0Floor => 4
   | .u0FieldEliminated => 3
   | .orientedInitial => 5
 
-/-- Pre-frozen two-ness rank (`0` if satisfiable on `Unit`, `1` if every model forces `Two`). -/
+/-- Two-ness rank (`0` if satisfiable on `Unit`, `1` if every model forces `Two`). -/
 def LeftTailCandidate.twonessRank : LeftTailCandidate → Nat
   | .trivial => 0
   | .cand1ApartProp => 1
   | .cand1ApartType => 1
+  | .cand1ApartTight => 1
   | .cand2PartnerRel => 1
+  | .cand2PartnerUnique => 1
+  | .cand2PartnerFunc => 1
   | .cand3LocalBundle => 1
+  | .cand3LocalTrivialHolonomy => 1
   | .cand4OneMarkRewrite => 1
+  | .cand4TwoWordOrbit => 1
   | .u0Floor => 1
   | .u0FieldEliminated => 1
   | .orientedInitial => 1
 
-/-- Extra R1/R2 terms or orientation/decision prices beyond `S0_lean_core_host + U0_free_single_orbit`
-paid by a `U0`-interpreting bill (`0` for `U0` and its `DER-801` presentation, `2` for pointed
-orientation + decidable carrier equality in `localBill`). -/
+/-- Extra R1/R2 terms or orientation/decision prices beyond `S0_lean_core_host + U0_free_single_orbit`. -/
 def LeftTailCandidate.extraPrice : LeftTailCandidate → Nat
+  | .trivial => 0
+  | .cand1ApartProp => 1
+  | .cand1ApartType => 2
+  | .cand1ApartTight => 1
+  | .cand2PartnerRel => 2
+  | .cand2PartnerUnique => 1
+  | .cand2PartnerFunc => 2
+  | .cand3LocalBundle => 2
+  | .cand3LocalTrivialHolonomy => 2
+  | .cand4OneMarkRewrite => 2
+  | .cand4TwoWordOrbit => 2
   | .u0Floor => 0
   | .u0FieldEliminated => 0
   | .orientedInitial => 2
-  | _ => 1
+
+/-- Declared constructive verdict for each of the 14 `C_left_tail` bills. -/
+def LeftTailCandidate.verdict : LeftTailCandidate → LeftTailVerdict
+  | .trivial => .refutedCountermodel
+  | .cand1ApartProp => .refutedCountermodel
+  | .cand1ApartType => .refutedCountermodel
+  | .cand1ApartTight => .constructivelyInterprets
+  | .cand2PartnerRel => .refutedCountermodel
+  | .cand2PartnerUnique => .requiresChoicePrice
+  | .cand2PartnerFunc => .constructivelyInterprets
+  | .cand3LocalBundle => .refutedCountermodel
+  | .cand3LocalTrivialHolonomy => .constructivelyInterprets
+  | .cand4OneMarkRewrite => .refutedCountermodel
+  | .cand4TwoWordOrbit => .constructivelyInterprets
+  | .u0Floor => .constructivelyInterprets
+  | .u0FieldEliminated => .constructivelyInterprets
+  | .orientedInitial => .constructivelyInterprets
+
+/-- Uniform `Type`-valued reconstruction of `Ends` from `RelPartner` plus `PartnerUnique`
+without `FunctionalPartner` or `DecidableEq` extracts `UniqueChoiceBool`. -/
+theorem partnerUnique_uniform_ends_implies_uniqueChoiceBool
+    (lift : ∀ (Z : Type) (R : RelPartner Z), PartnerUnique R → Ends Z) :
+    UniqueChoiceBool := by
+  intro X R htot huniq
+  let F (x : X) : Type :=
+    { p : Bool × Bool // (p.1 = false ∧ p.2 = false) ∨ (p.1 = true ∧ R x p.2) }
+  let base (x : X) : F x := ⟨(false, false), Or.inl ⟨rfl, rfl⟩⟩
+  let rel (x : X) : RelPartner (F x) :=
+    { partner := fun u v => u.val.1 ≠ v.val.1
+      irrefl := fun _ h => h rfl
+      symm := fun _ _ h => h.symm
+      total := fun u => by
+        rcases u with ⟨⟨b1, _⟩, _⟩
+        cases b1
+        · obtain ⟨b, hb⟩ := htot x
+          exact ⟨⟨(true, b), Or.inr ⟨rfl, hb⟩⟩, Bool.noConfusion⟩
+        · exact ⟨base x, Bool.noConfusion⟩
+      orbitCover := ⟨base x, fun u => by
+        rcases u with ⟨⟨b1, b2⟩, hu⟩
+        cases b1
+        · rcases hu with ⟨_, hb2⟩ | ⟨hbad, _⟩
+          · exact Or.inl (Subtype.ext (congrArg (Prod.mk false) hb2))
+          · exact Bool.noConfusion hbad
+        · exact Or.inr (Or.inl Bool.noConfusion)⟩ }
+  have hu (x : X) : PartnerUnique (rel x) := by
+    intro u v w huv huw
+    rcases u with ⟨⟨bu, _⟩, _⟩
+    rcases v with ⟨⟨bv1, bv2⟩, hv⟩
+    rcases w with ⟨⟨bw1, bw2⟩, hw⟩
+    apply Subtype.ext
+    cases bu <;> cases bv1 <;> cases bw1
+    · exact False.elim (huv rfl)
+    · exact False.elim (huv rfl)
+    · exact False.elim (huw rfl)
+    · rcases hv with ⟨hbad, _⟩ | ⟨_, hrv⟩
+      · exact Bool.noConfusion hbad
+      · rcases hw with ⟨hbad, _⟩ | ⟨_, hrw⟩
+        · exact Bool.noConfusion hbad
+        · exact congrArg (Prod.mk true) (huniq x bv2 bw2 hrv hrw)
+    · rcases hv with ⟨_, hbv⟩ | ⟨hbad, _⟩
+      · rcases hw with ⟨_, hbw⟩ | ⟨hbad, _⟩
+        · exact congrArg (Prod.mk false) (hbv.trans hbw.symm)
+        · exact Bool.noConfusion hbad
+      · exact Bool.noConfusion hbad
+    · exact False.elim (huw rfl)
+    · exact False.elim (huv rfl)
+    · exact False.elim (huv rfl)
+  refine ⟨fun x => ((lift (F x) (rel x) (hu x)).swap (base x)).val.2, fun x => ?_⟩
+  let sx := (lift (F x) (rel x) (hu x)).swap (base x)
+  have hne : sx ≠ base x := (lift (F x) (rel x) (hu x)).free (base x)
+  rcases hsx : sx with ⟨⟨b1, b2⟩, hp⟩
+  cases b1
+  · rcases hp with ⟨_, hb2⟩ | ⟨hbad, _⟩
+    · have hbase : sx = base x := hsx.trans (Subtype.ext (congrArg (Prod.mk false) hb2))
+      exact False.elim (hne hbase)
+    · exact Bool.noConfusion hbad
+  · rcases hp with ⟨hbad, _⟩ | ⟨_, hrx⟩
+    · exact Bool.noConfusion hbad
+    · change R x sx.val.2
+      rw [hsx]
+      exact hrx
 
 /-- Semantic interpretation obligation of each candidate in `C_left_tail` into `Ends` (`U0`). -/
 def interpretsU0 : LeftTailCandidate → Prop
   | .trivial => ∀ X : Type, AtMostOne X → Nonempty (Ends X)
   | .cand1ApartProp => ∀ X : Type, Nonempty (W0Prop X) → Nonempty (Ends X)
   | .cand1ApartType => ∀ X : Type, Nonempty (W0Type X) → Nonempty (Ends X)
+  | .cand1ApartTight => ∀ X : Type, (∃ W : W0Prop X, TypeTight W.toTypeApart) → Nonempty (Ends X)
   | .cand2PartnerRel => ∀ X : Type, Nonempty (RelPartner X) → Nonempty (Ends X)
+  | .cand2PartnerUnique => ∀ X : Type, (∃ R : RelPartner X, PartnerUnique R) → Nonempty (Ends X)
+  | .cand2PartnerFunc =>
+      ∀ X : Type, (∃ R : RelPartner X, PartnerUnique R ∧ Nonempty (FunctionalPartner R)) → Nonempty (Ends X)
   | .cand3LocalBundle => ∀ B : LocalTwoBundle, Nonempty B.V → Nonempty (Ends (GlobalSection B))
+  | .cand3LocalTrivialHolonomy =>
+      ∀ f0 f1 f2 : Bool, xor (xor f0 f1) f2 = false → Nonempty (Ends (GlobalSection (cycle3Bundle f0 f1 f2)))
   | .cand4OneMarkRewrite =>
       ∃ f : Word1 → Word1, (∀ w : Word1, f w ≠ w) ∧ ∃ a : Word1, ∀ w : Word1, w = a ∨ w = f a
+  | .cand4TwoWordOrbit => Nonempty (Ends TwoWordCarrier)
   | .u0Floor => ∀ X : Type, Nonempty (Ends X) → Nonempty (Ends X)
   | .u0FieldEliminated => ∀ X : Type, Nonempty (EndsNoInvol X) → Nonempty (Ends X)
   | .orientedInitial => ∀ P : PtdRel, localBill P → Nonempty (Ends P.X)
@@ -863,64 +987,59 @@ theorem localBill_gives_ends (P : PtdRel) (hl : localBill P) : Nonempty (Ends P.
         rfl⟩
   }⟩
 
-/-- Exact classification of `interpretsU0` across all 9 members of `C_left_tail`. -/
-theorem interpretsU0_iff (c : LeftTailCandidate) :
-    interpretsU0 c ↔
-      (c = .u0Floor ∨ c = .u0FieldEliminated ∨ c = .orientedInitial) := by
+/-- Exact classification of `interpretsU0` across all 13 definite-verdict bills (`c ≠ .cand2PartnerUnique`). -/
+theorem interpretsU0_iff (c : LeftTailCandidate) (hc : c ≠ .cand2PartnerUnique) :
+    interpretsU0 c ↔ c.verdict = .constructivelyInterprets := by
   cases c
   · constructor
     · intro h
       exact False.elim (unit_has_no_ends (h Unit unit_mark_atMostOne))
-    · rintro (h | h | h) <;> cases h
+    · intro h; cases h
   · constructor
     · intro h
       exact False.elim (tri_has_no_ends (h Tri ⟨triW0Prop⟩))
-    · rintro (h | h | h) <;> cases h
+    · intro h; cases h
   · constructor
     · intro h
       exact False.elim (tri_has_no_ends (h Tri ⟨triW0Type⟩))
-    · rintro (h | h | h) <;> cases h
+    · intro h; cases h
+  · exact ⟨fun _ => rfl, fun _ X h => (w0Prop_iff_ends_with_tight X).mpr h⟩
   · constructor
     · intro h
       exact False.elim (boolProd_has_no_ends (h (Bool × Bool) ⟨k22Partner⟩))
-    · rintro (h | h | h) <;> cases h
+    · intro h; cases h
+  · exact False.elim (hc rfl)
+  · exact ⟨fun _ => rfl, fun _ X ⟨R, hu, ⟨fp⟩⟩ => relPartner_func_gives_ends R hu fp⟩
   · constructor
     · intro h
       exact False.elim (cand3_twisted_cycle3_no_sections.2.2.2 (h twistedCycle3Bundle ⟨.t0⟩))
-    · rintro (h | h | h) <;> cases h
+    · intro h; cases h
+  · exact ⟨fun _ => rfl, fun _ f0 f1 f2 heven => (cycle3_sections_ends_iff_even_holonomy f0 f1 f2).mpr heven⟩
   · constructor
     · rintro ⟨f, hfree, horbit⟩
       exact False.elim (word1_has_no_ends ⟨EndsNoInvol.toEnds ⟨f, hfree, horbit⟩⟩)
-    · rintro (h | h | h) <;> cases h
-  · exact ⟨fun _ => Or.inl rfl, fun _ _ h => h⟩
-  · exact ⟨fun _ => Or.inr (Or.inl rfl), fun _ _ ⟨e⟩ => ⟨e.toEnds⟩⟩
-  · exact ⟨fun _ => Or.inr (Or.inr rfl), fun _ => localBill_gives_ends⟩
+    · intro h; cases h
+  · exact ⟨fun _ => rfl, fun _ => twoWord_orbit_gives_ends⟩
+  · exact ⟨fun _ => rfl, fun _ _ h => h⟩
+  · exact ⟨fun _ => rfl, fun _ _ ⟨e⟩ => ⟨e.toEnds⟩⟩
+  · exact ⟨fun _ => rfl, fun _ => localBill_gives_ends⟩
 
-/-- Stage 1 Verdict B: inside pre-frozen `C_left_tail`, every candidate interpreting `U0`
-pays `twonessRank = 1`, none of Candidates 1..4 or `trivial` interprets `U0` without adding its
-missing price, and `U0` (`u0Floor` / `u0FieldEliminated`) achieves the unique minimum
-`extraPrice = 0`. -/
+/-- Stage 1 Verdict B: inside `C_left_tail`, every constructively `U0`-interpreting bill
+pays `twonessRank = 1`, none of the 6 countermodel bills interprets `U0`, and `U0`
+(`u0Floor` / `u0FieldEliminated`) achieves the unique minimum `extraPrice = 0`. -/
 theorem u0_minimal_in_c_left_tail :
-    (∀ c : LeftTailCandidate, interpretsU0 c → c.twonessRank = 1) ∧
+    (∀ c : LeftTailCandidate, c.verdict = .constructivelyInterprets → c.twonessRank = 1) ∧
       (∀ c : LeftTailCandidate,
-        (interpretsU0 c ∧ c.extraPrice = 0) ↔
+        (c.verdict = .constructivelyInterprets ∧ c.extraPrice = 0) ↔
           (c = .u0Floor ∨ c = .u0FieldEliminated)) ∧
       (LeftTailCandidate.cand4OneMarkRewrite.fieldSize < LeftTailCandidate.u0FieldEliminated.fieldSize ∧
         ¬ interpretsU0 .cand4OneMarkRewrite) := by
   refine ⟨?_, ?_, ⟨by decide, fun h => by
-    rcases (interpretsU0_iff .cand4OneMarkRewrite).mp h with h1 | h2 | h3 <;>
-      first | cases h1 | cases h2 | cases h3⟩⟩
+    have hv := (interpretsU0_iff .cand4OneMarkRewrite (by decide)).mp h
+    cases hv⟩⟩
   · intro c hc
-    rcases (interpretsU0_iff c).mp hc with rfl | rfl | rfl <;> rfl
+    cases c <;> first | rfl | cases hc
   · intro c
-    constructor
-    · rintro ⟨hc, hp⟩
-      rcases (interpretsU0_iff c).mp hc with rfl | rfl | rfl
-      · exact Or.inl rfl
-      · exact Or.inr rfl
-      · cases hp
-    · rintro (rfl | rfl)
-      · exact ⟨(interpretsU0_iff .u0Floor).mpr (Or.inl rfl), rfl⟩
-      · exact ⟨(interpretsU0_iff .u0FieldEliminated).mpr (Or.inr (Or.inl rfl)), rfl⟩
+    cases c <;> decide
 
 end WitnessedDifference.LeftTailMinimality

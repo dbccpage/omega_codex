@@ -174,6 +174,7 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
                 "w0Prop_iff_ends_with_tight",
                 "cand1_tri_countermodel",
                 "cand2_k22_countermodel",
+                "partnerUnique_uniform_ends_implies_uniqueChoiceBool",
                 "cand3_twisted_cycle3_no_sections",
                 "interpretsU0_iff",
                 "u0_minimal_in_c_left_tail",
@@ -204,37 +205,18 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
     },
     RetirementReceipt {
         term: "decidable_carrier_equality_terms",
-        fate: RetiredFate::Needed {
-            derivation: "DER-14102",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-403",
         },
         evidence: Some(RetirementEvidence {
-            commit: "91f9b6a93bb6cf8db38eae8c165b96c6ef2cfb7b",
-            lean_file: "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+            commit: "dfe9bdce495cbcc0385a20ba3cd8d5e2d246ea08",
+            lean_file: "lean4/WitnessedDifference/HornAbovePointConverse.lean",
             lean_theorems: &[
-                "pointed_initial_iff_decidableEq",
-                "u0_decidableEq_schema_iff_uniqueChoiceBool",
-                "carrier_decidableEq_schema_iff_boolComp",
+                "transfers_above_point_imp_entails_forces_singleton",
+                "transfers_above_point_iff_entails_forces_singleton",
             ],
             host_soundness_deps: &["propext", "Quot.sound"],
-            rust_replay: "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
-        }),
-    },
-    RetirementReceipt {
-        term: "undone_excluded_middle_terms",
-        fate: RetiredFate::Needed {
-            derivation: "DER-14102",
-        },
-        evidence: Some(RetirementEvidence {
-            commit: "91f9b6a93bb6cf8db38eae8c165b96c6ef2cfb7b",
-            lean_file: "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
-            lean_theorems: &[
-                "observer_cotransitivity_iff_wlem",
-                "observer_stability_iff_dne",
-                "undone_totality_schema_iff_em",
-                "relUndone_decidable_of_enumerated",
-            ],
-            host_soundness_deps: &["propext"],
-            rust_replay: "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
+            rust_replay: "code/rust/tests/spine/supply.rs",
         }),
     },
     RetirementReceipt {

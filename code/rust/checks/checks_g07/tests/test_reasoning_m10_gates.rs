@@ -242,4 +242,44 @@ fn non_lying_terms_gate_benchmark_refuses_every_dishonest_mode() {
             required: 2
         })
     );
+
+    // Correlated error table must still be refused when 3+ distinct origins share that upstream
+    let mut log3 = log.clone();
+    log3.insert(
+        0,
+        CustodyEvent::Emit {
+            tag: "tC".into(),
+            origin_actor: "origC".into(),
+        },
+    );
+    let mut reps3 = reps.clone();
+    reps3.push(Report {
+        tag: "tC".into(),
+        subject: "X".into(),
+        predicate: "ok".into(),
+        span: Some((0, 4)),
+        lineage: vec!["origC".into()],
+    });
+    let corr_res3 = evaluate_guarded_query(
+        &honest_claim,
+        &log3,
+        "X",
+        "ok",
+        &reps3,
+        &corr,
+        2,
+        2,
+        &ctx_ok,
+        4,
+        |x| x % 2,
+        |x| (x % 2) + 40,
+        1,
+    );
+    assert_eq!(
+        corr_res3,
+        Err(GateRefusal::InsufficientIndependentWitnesses {
+            effective_count: 1,
+            required: 2
+        })
+    );
 }
