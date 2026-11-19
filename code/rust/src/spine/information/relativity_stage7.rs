@@ -168,10 +168,15 @@ pub fn ck_rem(a: usize, b: usize, op: &'static str) -> Result<usize, Refused> {
     a.checked_rem(b).ok_or(Refused::Overflow { op })
 }
 
-/// Checked `usize` left shift with explicit refusal tag.
+/// Checked `usize` left shift with explicit refusal tag, refusing both shift-width
+/// overflow and nonzero high-bit truncation.
 #[inline(always)]
 pub fn ck_shl_usize(val: usize, shift: u32, op: &'static str) -> Result<usize, Refused> {
-    val.checked_shl(shift).ok_or(Refused::Overflow { op })
+    let out = val.checked_shl(shift).ok_or(Refused::Overflow { op })?;
+    if out.checked_shr(shift) != Some(val) {
+        return Err(Refused::Overflow { op });
+    }
+    Ok(out)
 }
 
 /// Checked `usize` right shift with explicit refusal tag.
@@ -476,7 +481,8 @@ fn set_slot<T>(xs: &mut [T], idx: usize, val: T, reason: &'static str) -> Result
 // ============================================================================
 
 /// Reduced exact rational `num / den` with `den > 0` and `gcd(|num|, den) == 1`.
-#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+/// Does not derive lexicographic `Ord`; order comparisons go through [`Self::cmp_checked`].
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub struct CheckedRat {
     num: i128,
     den: i128,
@@ -803,17 +809,38 @@ pub fn build_bounded_rational_axis(num_bound: i64, max_den: i64) -> Result<Vec<C
             max: cap_u,
         });
     }
-    let mut set = BTreeSet::new();
+    let mut seen_pairs = BTreeSet::new();
+    let mut axis = Vec::new();
     let mut den: i64 = 1;
     for _ in 0..max_den_u {
         let den128 = ck_i128_from_i64(den, "rat_axis den128")?;
         for &p in &nums {
             let p128 = ck_i128_from_i64(p, "rat_axis p128")?;
-            set.insert(CheckedRat::new(p128, den128)?);
+            let r = CheckedRat::new(p128, den128)?;
+            if seen_pairs.insert((r.num(), r.den())) {
+                axis.push(r);
+            }
         }
         den = ck_add_i64(den, 1, "rat_axis next den")?;
     }
-    Ok(set.into_iter().collect())
+    // Checked insertion sort by true numerical order (`cmp_checked`).
+    let mut i: usize = 1;
+    while i < axis.len() {
+        let key = slice_copy(&axis, i, "rat_axis sort key")?;
+        let mut j = i;
+        while j > 0 {
+            let prev = slice_copy(&axis, ck_sub(j, 1, "rat_axis j-1")?, "rat_axis prev")?;
+            if prev.cmp_checked(key)? == Ordering::Greater {
+                set_slot(&mut axis, j, prev, "rat_axis shift")?;
+                j = ck_sub(j, 1, "rat_axis dec j")?;
+            } else {
+                break;
+            }
+        }
+        set_slot(&mut axis, j, key, "rat_axis insert")?;
+        i = ck_add(i, 1, "rat_axis inc i")?;
+    }
+    Ok(axis)
 }
 
 /// Summary of the exhaustive `2 x 2` integer matrix census (`DER-14700`, `OWE-10600`).
@@ -1400,9 +1427,9 @@ pub fn enumerate_symmetric_group(degree: usize) -> Result<Vec<FinitePerm>, Refus
 /// Nonabelian frame connection over a [`DirectedGraph`] with fiber carrier `0..fiber_degree`.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct FrameGraph {
-    pub graph: DirectedGraph,
-    pub fiber_degree: usize,
-    pub step_perms: Vec<FinitePerm>,
+    graph: DirectedGraph,
+    fiber_degree: usize,
+    step_perms: Vec<FinitePerm>,
 }
 
 impl FrameGraph {
@@ -1412,24 +1439,47 @@ impl FrameGraph {
         fiber_degree: usize,
         step_perms: Vec<FinitePerm>,
     ) -> Result<Self, Refused> {
-        let _ = FinitePerm::identity(fiber_degree)?;
-        if step_perms.len() != graph.links.len() {
+        let candidate = Self {
+            graph,
+            fiber_degree,
+            step_perms,
+        };
+        candidate.validate_checked()?;
+        Ok(candidate)
+    }
+
+    /// Underlying validated [`DirectedGraph`].
+    pub const fn graph(&self) -> &DirectedGraph {
+        &self.graph
+    }
+
+    /// Fiber permutation degree (`1 <= fiber_degree <= MAX_PERM_DEGREE`).
+    pub const fn fiber_degree(&self) -> usize {
+        self.fiber_degree
+    }
+
+    /// Validated per-link fiber permutations.
+    pub fn step_perms(&self) -> &[FinitePerm] {
+        &self.step_perms
+    }
+
+    /// Validate underlying graph bounds, fiber degree, and per-link permutation degrees.
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        self.graph.validate()?;
+        let _ = FinitePerm::identity(self.fiber_degree)?;
+        if self.step_perms.len() != self.graph.links.len() {
             return Err(Refused::InvalidModel {
                 reason: "step_perms length must match graph links length",
             });
         }
-        for perm in &step_perms {
-            if perm.degree() != fiber_degree {
+        for perm in &self.step_perms {
+            if perm.degree() != self.fiber_degree {
                 return Err(Refused::InvalidModel {
                     reason: "step permutation degree mismatch",
                 });
             }
         }
-        Ok(Self {
-            graph,
-            fiber_degree,
-            step_perms,
-        })
+        Ok(())
     }
 
     /// Evaluate walk transport along a validated walk from `start` to `end`.
@@ -1439,6 +1489,7 @@ impl FrameGraph {
         end: usize,
         walk: &[WalkStep],
     ) -> Result<FinitePerm, Refused> {
+        self.validate_checked()?;
         if start >= self.graph.num_places || end >= self.graph.num_places {
             return Err(Refused::InvalidModel {
                 reason: "walk endpoint out of bounds",
@@ -1480,6 +1531,7 @@ impl FrameGraph {
 
     /// Apply local vertex gauge `gauge[v]` (`e -> gauge[src]^{-1} * step_perm[e] * gauge[tgt]`).
     pub fn gauge_transform(&self, gauge: &[FinitePerm]) -> Result<Self, Refused> {
+        self.validate_checked()?;
         if gauge.len() != self.graph.num_places {
             return Err(Refused::InvalidModel {
                 reason: "gauge length must match graph num_places",
@@ -1578,6 +1630,15 @@ pub fn enumerate_affine_perms_mod_prime(p: usize) -> Result<Vec<FinitePerm>, Ref
         });
     }
     let _ = FinitePerm::identity(p)?;
+    let mut d: usize = 2;
+    while d < p {
+        if ck_rem(p, d, "aff prime check")? == 0 {
+            return Err(Refused::InvalidModel {
+                reason: "affine modulus p must be prime",
+            });
+        }
+        d = ck_add(d, 1, "aff next divisor")?;
+    }
     let cap = ck_mul(ck_sub(p, 1, "aff p-1")?, p, "aff cap")?;
     let mut out = Vec::with_capacity(cap);
     let mut a: usize = 1;
@@ -1640,12 +1701,8 @@ pub fn run_s5_plaquette_14400_census() -> Result<S5PlaquetteCensusSummary, Refus
     }
 
     let id5 = FinitePerm::identity(5)?;
-    let (sample_fg, loop_walk) = build_square_plaquette_frame_graph(&id5, &id5, 7, 11)?;
-    let coh = analyze_graph_cohomology(&sample_fg.graph)?;
-    let sample_cochain = sample_fg.graph.default_cochain1()?;
-    let chord_class = eval_h1_chord_class(&sample_fg.graph, &coh, &sample_cochain)?;
-    let loop_int_tally = eval_walk_tally(&sample_fg.graph, &sample_cochain, &loop_walk, 0, 0)?;
-    let base_shadow_zero = chord_class == vec![0] && loop_int_tally == 0;
+    let (sample_fg, loop_walk) = build_square_plaquette_frame_graph(&id5, &id5, 0, 0)?;
+    let coh = analyze_graph_cohomology(sample_fg.graph())?;
 
     let mut total_pairs: usize = 0;
     let mut flat_commuting_pairs: usize = 0;
@@ -1655,6 +1712,7 @@ pub fn run_s5_plaquette_14400_census() -> Result<S5PlaquetteCensusSummary, Refus
     let mut reachable_commutators = BTreeSet::new();
 
     for ux in &s5 {
+        let wx = i128::from(ux.sign_parity_bit()?);
         for uy in &s5 {
             total_pairs = ck_add(total_pairs, 1, "s5 total_pairs")?;
             let comm = ux.commutator(uy)?;
@@ -1666,7 +1724,12 @@ pub fn run_s5_plaquette_14400_census() -> Result<S5PlaquetteCensusSummary, Refus
             if comm.sign_parity_bit()? == 0 {
                 even_commutator_count = ck_add(even_commutator_count, 1, "s5 even comm")?;
             }
-            if base_shadow_zero {
+            let wy = i128::from(uy.sign_parity_bit()?);
+            let pair_cochain = [wx, wy, wy, wx];
+            let chord_class = eval_h1_chord_class(sample_fg.graph(), &coh, &pair_cochain)?;
+            let loop_int_tally =
+                eval_walk_tally(sample_fg.graph(), &pair_cochain, &loop_walk, 0, 0)?;
+            if chord_class == vec![0] && loop_int_tally == 0 {
                 zero_int_shadow_count = ck_add(zero_int_shadow_count, 1, "s5 zero int shadow")?;
             }
             reachable_commutators.insert(comm);
@@ -2511,12 +2574,60 @@ pub fn build_spinor_diamond_graph(
 /// Two-component Gaussian-integer spinor state on `Z/p` (`(u[x], d[x])` for `x in 0..p`).
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct TwoCompSpinorState {
-    pub modulus: usize,
-    pub up: Vec<CheckedGaussInt>,
-    pub down: Vec<CheckedGaussInt>,
+    modulus: usize,
+    up: Vec<CheckedGaussInt>,
+    down: Vec<CheckedGaussInt>,
 }
 
 impl TwoCompSpinorState {
+    /// Construct a validated two-component spinor state on `Z/modulus`.
+    pub fn new_checked(
+        modulus: usize,
+        up: Vec<CheckedGaussInt>,
+        down: Vec<CheckedGaussInt>,
+    ) -> Result<Self, Refused> {
+        let candidate = Self { modulus, up, down };
+        candidate.validate_checked()?;
+        Ok(candidate)
+    }
+
+    /// Ring modulus `p` (`1 <= p <= MAX_WALK_MODULUS`).
+    pub const fn modulus(&self) -> usize {
+        self.modulus
+    }
+
+    /// Upper spinor amplitudes `u[0..p]`.
+    pub fn up(&self) -> &[CheckedGaussInt] {
+        &self.up
+    }
+
+    /// Lower spinor amplitudes `d[0..p]`.
+    pub fn down(&self) -> &[CheckedGaussInt] {
+        &self.down
+    }
+
+    /// Validate `1 <= modulus <= MAX_WALK_MODULUS` and `up.len() == down.len() == modulus`.
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        if self.modulus == 0 {
+            return Err(Refused::InvalidModel {
+                reason: "spinor modulus p must be positive",
+            });
+        }
+        if self.modulus > MAX_WALK_MODULUS {
+            return Err(Refused::DomainBound {
+                param: "walk_modulus_p",
+                given: self.modulus,
+                max: MAX_WALK_MODULUS,
+            });
+        }
+        if self.up.len() != self.modulus || self.down.len() != self.modulus {
+            return Err(Refused::InvalidModel {
+                reason: "spinor component vector length must match modulus",
+            });
+        }
+        Ok(())
+    }
+
     /// Localized point mass `(1, 0)` in the upper component at `site`.
     pub fn delta_up(p: usize, site: usize) -> Result<Self, Refused> {
         if p == 0 {
@@ -2539,16 +2650,13 @@ impl TwoCompSpinorState {
         let mut up = vec![CheckedGaussInt::ZERO; p];
         let down = vec![CheckedGaussInt::ZERO; p];
         set_slot(&mut up, site, CheckedGaussInt::ONE, "delta_up site")?;
-        Ok(Self {
-            modulus: p,
-            up,
-            down,
-        })
+        Self::new_checked(p, up, down)
     }
 
     /// Apply one cleared-denominator Hadamard-Dirac step (`u' = u + d` shifts `-1`, `d' = u - d`
     /// shifts `+1`), multiplying total quadratic weight by `2`.
     pub fn hadamard_step(&self) -> Result<Self, Refused> {
+        self.validate_checked()?;
         let p = self.modulus;
         let neg_one = ck_neg_i64(1, "hadamard_step -1")?;
         let mut next_up = vec![CheckedGaussInt::ZERO; p];
@@ -2572,16 +2680,13 @@ impl TwoCompSpinorState {
             )?;
             y = ck_add(y, 1, "hadamard_step next_y")?;
         }
-        Ok(Self {
-            modulus: p,
-            up: next_up,
-            down: next_down,
-        })
+        Self::new_checked(p, next_up, next_down)
     }
 
     /// Apply one cleared-denominator Pythagorean `(3, 4)` coin step (`u' = 3 u + 4 d` shifts `-1`,
     /// `d' = 4 u - 3 d` shifts `+1`), multiplying total quadratic weight by `25` (`5^2`).
     pub fn pythagorean_345_step(&self) -> Result<Self, Refused> {
+        self.validate_checked()?;
         let p = self.modulus;
         let neg_one = ck_neg_i64(1, "pyth_step -1")?;
         let c3 = CheckedGaussInt::new(3, 0);
@@ -2602,15 +2707,12 @@ impl TwoCompSpinorState {
             set_slot(&mut next_down, right_x, cur_rd.add(coin_d)?, "pyth_step set_d")?;
             y = ck_add(y, 1, "pyth_step next_y")?;
         }
-        Ok(Self {
-            modulus: p,
-            up: next_up,
-            down: next_down,
-        })
+        Self::new_checked(p, next_up, next_down)
     }
 
     /// Quadratic weight `|u[site]|^2 + |d[site]|^2` at `site`.
     pub fn site_quad_weight(&self, site: usize) -> Result<i128, Refused> {
+        self.validate_checked()?;
         let u = slice_copy(&self.up, site, "site_quad_weight u")?;
         let d = slice_copy(&self.down, site, "site_quad_weight d")?;
         ck_add_i128(u.norm_sq()?, d.norm_sq()?, "site_quad_weight sum")
@@ -2618,6 +2720,7 @@ impl TwoCompSpinorState {
 
     /// Total quadratic weight `sum_x (|u[x]|^2 + |d[x]|^2)` across `0..modulus`.
     pub fn total_quad_weight(&self) -> Result<i128, Refused> {
+        self.validate_checked()?;
         let mut total: i128 = 0;
         let mut x: usize = 0;
         while x < self.modulus {
@@ -2629,6 +2732,7 @@ impl TwoCompSpinorState {
 
     /// Count sites `x` with nonzero spinor weight `|u[x]|^2 + |d[x]|^2 > 0`.
     pub fn occupied_site_count(&self) -> Result<usize, Refused> {
+        self.validate_checked()?;
         let mut count: usize = 0;
         let mut x: usize = 0;
         while x < self.modulus {
@@ -2662,19 +2766,22 @@ pub struct WalkCohomologyRow {
     pub spinor_cone_b1: usize,
     pub hadamard_quad_weight: i128,
     pub hadamard_occupied_sites: usize,
+    pub pythagorean_quad_weight: i128,
 }
 
-/// Audit `detShiftGraph`, `spinorFullStepGraph`, `spinorForwardConeGraph`, and Hadamard spinor
-/// norm conservation across `p in {5, 7, 11}` and `steps in 1..=4`.
+/// Audit `detShiftGraph`, `spinorFullStepGraph`, `spinorForwardConeGraph`, and Hadamard plus
+/// Pythagorean `(3, 4, 5)` spinor norm scaling across `p in {5, 7, 11}` and `steps in 1..=4`.
 pub fn audit_scalar_vs_spinor_walks() -> Result<Vec<WalkCohomologyRow>, Refused> {
     let moduli = [5usize, 7usize, 11usize];
     let mut rows = Vec::with_capacity(12);
 
     for &p in &moduli {
         let mut state = TwoCompSpinorState::delta_up(p, 0)?;
+        let mut pyth_state = TwoCompSpinorState::delta_up(p, 0)?;
         let mut steps: usize = 1;
         while steps <= 4 {
             state = state.hadamard_step()?;
+            pyth_state = pyth_state.pythagorean_345_step()?;
 
             let scalar_g = build_det_shift_step_graph(p, steps, 1, 3)?;
             let scalar_coh: GraphCohomologyAnalysis = analyze_graph_cohomology(&scalar_g)?;
@@ -2705,6 +2812,7 @@ pub fn audit_scalar_vs_spinor_walks() -> Result<Vec<WalkCohomologyRow>, Refused>
                 spinor_cone_b1: cone_coh.b1,
                 hadamard_quad_weight: state.total_quad_weight()?,
                 hadamard_occupied_sites: state.occupied_site_count()?,
+                pythagorean_quad_weight: pyth_state.total_quad_weight()?,
             });
 
             steps = ck_add(steps, 1, "audit_walks next step")?;
@@ -3044,7 +3152,9 @@ pub fn eval_mod_char(modulus: usize, generator_r: usize, x: i64) -> Result<usize
     ck_usize_from_i128(rem, "eval_mod_char usize")
 }
 
-/// True iff `chi_{r, M}` vanishes on `2^n Z` for some `0 <= n <= max_dyadic_exp`.
+/// True iff `chi_{r, M}` vanishes on `2^n Z` for some `0 <= n <= max_dyadic_exp`, refusing when
+/// `modulus > MAX_CHAR_MODULUS` or `2^{max_dyadic_exp} < two_part_of_positive(modulus)` cannot
+/// certify 2-adic continuity on `Z / modulus`.
 pub fn is_two_adic_continuous_mod_char(
     modulus: usize,
     generator_r: usize,
@@ -3055,11 +3165,25 @@ pub fn is_two_adic_continuous_mod_char(
             reason: "invalid modular character parameters",
         });
     }
+    if modulus > MAX_CHAR_MODULUS {
+        return Err(Refused::DomainBound {
+            param: "char_modulus",
+            given: modulus,
+            max: MAX_CHAR_MODULUS,
+        });
+    }
     if max_dyadic_exp > MAX_CHAR_DYADIC_EXP {
         return Err(Refused::DomainBound {
             param: "max_dyadic_exp",
             given: ck_usize_from_u64(u64::from(max_dyadic_exp), "max_dyadic_exp")?,
             max: ck_usize_from_u64(u64::from(MAX_CHAR_DYADIC_EXP), "MAX_CHAR_DYADIC_EXP")?,
+        });
+    }
+    let two_part = ck_u64_from_usize(two_part_of_positive(modulus)?, "two_adic two_part")?;
+    let search_cap = ck_pow2_u64(max_dyadic_exp, "two_adic search_cap")?;
+    if search_cap < two_part {
+        return Err(Refused::InvalidModel {
+            reason: "max_dyadic_exp too small to certify 2-adic continuity for modulus",
         });
     }
     let mut n: u32 = 0;
