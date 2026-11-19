@@ -1,0 +1,117 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SwarmClaimLedgerContract.lean",
+  "source_sha256": "7803b528db0b7044664b2c4488aec11951024d41aae614aadaee2ae57a0b7ada",
+  "direct_imports": {
+    "lean4/Reasoning/ClaimTerms.lean": "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f",
+    "lean4/WitnessedDifference/EngineReasoningGates.lean": "79b68d9c2deb0ecd078f948c54fd26f31336c33242e5bb35769bf3f8e5eedf6a"
+  },
+  "import_closure": {
+    "lean4/Reasoning/ClaimTerms.lean": "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f",
+    "lean4/Reasoning/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
+    "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
+    "lean4/WitnessedDifference/EngineReasoningGates.lean": "79b68d9c2deb0ecd078f948c54fd26f31336c33242e5bb35769bf3f8e5eedf6a",
+    "lean4/WitnessedDifference/RecordDetermination.lean": "448c88a2e7b73cdb2fb81d77765d87ac3eb9bfffb54fd9d26422d43e5d2321c8",
+    "lean4/WitnessedDifference/UniversalImageDescent.lean": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 26,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "elevateClaim_accepted_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elevateClaim_without_localCheck_refused": [],
+    "elevateClaim_missing_receipt_refused": [],
+    "elevateClaim_changed_statement_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ledgerValidBool_record": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_nil_of_all_false": [
+      "propext"
+    ],
+    "claims_raised_without_local_check_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exhaustion_never_verifiedRefutation": [
+      "propext"
+    ],
+    "zero_silent_runs_of_batchAccounted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "silent_run_breaks_batchAccounted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_partition_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_accounting_closed_plus_abstained_eq_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_cons_true": [
+      "propext"
+    ],
+    "filter_cons_false": [
+      "propext"
+    ],
+    "total_accounting_abstention_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "microdollarsPerClosedOpt_zero": [
+      "propext"
+    ],
+    "microdollarsPerClosedOpt_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "heldOutDisjointBool_iff_heldOutDisjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "heldOut_non_leakage_of_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "heldOut_leakage_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "woland_separation_of_accepted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "woland_shared_checker_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "woland_cross_gate_shared_id_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stage9_partition32_valid": [],
+    "stage9_batch32_contract_exact": [
+      "propext"
+    ],
+    "stage9_woland_and_elevation_controls": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

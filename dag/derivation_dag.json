@@ -7015,6 +7015,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.AtMostNProbeCount",
+      "source": "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+      "receipt": "dag/derivations/witnessed_difference/wdp_at_most_n_probe_count_verification.json",
+      "theorems_checked": 63,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RungDemandAndClassCount",
+      "source": "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+      "receipt": "dag/derivations/witnessed_difference/wdp_rung_demand_and_class_count_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SwarmClaimLedgerContract",
+      "source": "lean4/WitnessedDifference/SwarmClaimLedgerContract.lean",
+      "receipt": "dag/derivations/witnessed_difference/wdp_swarm_claim_ledger_contract_verification.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -32918,10 +32948,10 @@
       "id": "OWE-19",
       "code": "PROBE-ACQUISITION-AT-MOST-N-CLASSES-COUNT",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Probe acquisition count under an at-most-N-classes promise: N(N-1)/2 + (n-N)(N-1) for every n and N",
-      "statement": "OWED: For all 1 <= N <= n, let A(n,N) be the actors p : Nat -> Nat that have at most N classes on 0..n-1 (FamilyKnowledge.information on the range at most N). Task: produce an evaluator sharp on 0..n-1 for every actor in A(n,N); comparison class: adaptive equality-probe protocols with an external rule building the evaluator from the final transcript; cost measure: number of probes asked, worst case over A(n,N). The owed statement is that this worst-case cost equals N(N-1)/2 + (n-N)(N-1), the promisedCount of ProbeAcquisition (an upper bound from a protocol comparing each new point with one representative of each known class, and a lower bound from an adversary), and, in the same row, that the exactly-N class gives the same count for every N < n. Carried in DER-122: the unpromised worst-case cost n(n-1)/2 (acquisition_cost_exact, lower_bound), and the refutation of the exactly-N reading at n = N = 2 (promised_count_refuted); the at-most-N value was checked only in a finite game model for n <= 6. Source: 19L57G1@217130a research/actor_institution/CLAIMS.md rows AI-19c and AI-19o, model.py acquisition_values. Admission: protocol and rule are supplied external functions, the promise is a hypothesis predicate on actors, DecidableEq on Nat; until discharged the count may not be cited for any n or N outside the finite model. Discharge: a core-only Lean theorem for all n and N stating the equality above (both bounds), or a carried countermodel at some (n, N).",
+      "statement": "Discharged constructively by DER-14850 (WitnessedDifference.AtMostNProbeCount, retiring at_most_n_probe_count_terms on R4 as DISCHARGED_BY DER-14850): defines cappedProbeProto paired with promise-aware cappedEval := closureEval (promiseCompleteTr N n T), establishing atMostNBound_eq_promisedCount, at_most_n_upper_bound, and exactly_n_upper_bound for all 1 <= N <= n together with the Chartrand-Geller matching adaptive lower bounds at_most_n_lower_bound and exactly_n_lower_bound_lt for 1 <= N < n (at_most_n_cost_exact, exactly_n_cost_exact), separating promise-blind closureEval at N = 2, n = 3 (closureEval_insufficient_at_n3_N2), and checking all 503 canonical partitions across 18 cells N = 1..4, n = N..6 (capped_proto_18_cell_census). Source: 19L57G1@217130a research/actor_institution/CLAIMS.md rows AI-19c and AI-19o.",
       "research_map_refs": [
         "N15",
         "N16"
@@ -32940,7 +32970,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
-          "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md"
+          "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md",
+          "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md"
         ]
       }
     },
@@ -32982,10 +33013,10 @@
       "id": "OWE-21",
       "code": "RUNG-REGIME-DEMAND-DECISION-PROCEDURE",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Decision procedure for a stake demand at a rung regime over its finitely many well-formed contexts",
-      "statement": "OWED: For every RungRegime r and every declared Stake S, a Boolean function demandDecide S r is owed with demandDecide S r = true if and only if HasDemand S r, built from an explicit enumeration of the well-formed contexts of r (form index below the form count, slot list of the form's arity with at least one hole, every filled slot an admitted datum) and a completeness argument for that list. The enumeration is finite because the form is bounded by the form list, the slot count by the arity and each slot by the data count. Carried: HasDemand, Demand, separable and collapsed as propositions with transport under isomorphism (DER-106: hasDemand_iso_of_uniform, collapsed_iff_not_separable) and demand locality and inertia (DER-136: demand_depends_only_on_label, demand_iff_apart_of_no_insts); the computed first index of WdpBatch10 reads only unary contexts. For the four-field Regime4 the enumeration and its completeness are carried (MinimalSeparation: allWfCtxs4, mem_allWfCtxs4_iff, collapsed4_iff_collapsed4Bool); the owed item is the same enumeration for RungRegime, whose contexts are read through derivableRung with rules. Such a decision also decides collapse on RungRegime (take the stake that is apart at one pair and free elsewhere). Source: 19L57G1@217130a research/second_index/STATUS.md (X-1) and research/second_index/lean/SecondIndex/Index.lean (first_demand_exists_when_a_demand_is_decidable). Admission: decidability of HasDemand S r is admitted as an instance argument or by excluded middle on HasDemand, so a use that needs HasDemand decided carries it as a hypothesis. Discharge: a core-only Lean definition of demandDecide with a theorem of the iff above for every S and r.",
+      "statement": "Discharged constructively by DER-14851 (WitnessedDifference.RungDemandAndClassCount, retiring demand_decidability_terms on R7 as DISCHARGED_BY DER-14851): constructs explicit finite context enumeration allWfContexts (mem_allWfContexts_iff) across all forms and arities of any RungRegime r and choice-free Boolean deciders separableGeneralBool_iff_separable, collapsedGeneralBool_iff_collapsed, honourGeneralBool_iff_honour, demandAtPairGeneralBool_iff_demand, hasDemandGeneralBool_iff_hasDemand, and firstDemandIndexGeneralOpt_eq_some_iff_isFirstDemandIndex, agreeing with UnaryCheckConverse on AllUnaryForms while separating binaryForm and checking 512 data = 3 binary tables and 256 data = 2 mixed-arity [1, 2] regimes. Source: 19L57G1@217130a research/second_index/STATUS.md (X-1).",
       "research_map_refs": [
         "N12",
         "N27",
@@ -33004,7 +33035,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md"
         ]
       }
     },
@@ -33164,10 +33196,10 @@
       "id": "OWE-27",
       "code": "RUNG-REGIME-CLASS-COUNT-REPRESENTATIVE-LIST-LENGTH",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Class count of a rung regime as a number: equal length of any two representative lists",
-      "statement": "OWED: For every RungRegime r and any two lists l and l' with Reps r l and Reps r l', l.length = l'.length, so that the class count of r is a number. The decision of collapse on RungRegime is the item of the demand-decision node (RUNG-REGIME-DEMAND-DECISION-PROCEDURE) and is not restated here; this item may be reached through that decision or through a counting argument that does not decide collapse (symmetry and transitivity of collapse with a pigeonhole count; transitivity of collapse is not carried on RungRegime). Already carried: Reps and reps_iso (DER-137), which carries a representative list along Iso with its length, and separable_iso and collapsed_iso (DER-106); TwoNessFloor states that no equal-length statement is made for two representative lists of one regime. Source: 19L57G1@217130a research/second_profile/CLAIM_LEDGER.md row PRF-9 and STATUS.md item T-1, which names both routes; the rectangle count is a finite computation and is not a statement for all regimes. Admission: excluded middle on collapsed (which quantifies over every context) to compare two representative lists, or a supplied decision of collapse as a hypothesis. Discharge: a core-only Lean theorem that Reps r l and Reps r l' give l.length = l'.length for all r, l, l', or a carried regime with two representative lists of different lengths.",
+      "statement": "Discharged constructively by DER-14851 (WitnessedDifference.RungDemandAndClassCount, retiring class_count_representative_length_terms on R7 as DISCHARGED_BY DER-14851): establishes collapsed_equivalence and constructs explicit representative projection mapToRep with injectivity mapToRep_inj and mutual length inequalities reps_length_le yielding class_rep_list_length_eq (xs.length = ys.length for all TwoNessFloor.Reps r xs and Reps r ys), nodup_complete_reps_length_eq, reps_length_eq_classCount, classCount_iso, and holdsTwo_iff_two_le_classCount, verified on repPairRegime ([0, 1] vs [0, 2], classCount = 2) and across 256 mixed-arity regimes. Source: 19L57G1@217130a research/second_profile/CLAIM_LEDGER.md row PRF-9 and STATUS.md item T-1.",
       "research_map_refs": [
         "N26",
         "N29",
@@ -33186,7 +33218,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md"
         ]
       }
     },
@@ -128607,6 +128640,238 @@
           "code/rust/src/spine/information/reasoning_gates_stage8.rs"
         ]
       }
+    },
+    {
+      "id": "DER-14850",
+      "code": "LEARNING-SWARM-STAGE9-AT-MOST-N-PROBE-COUNT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Constructive at-most-N probe acquisition protocol, Chartrand-Geller lower bound, and 18-cell census discharging OWE-19 on R4",
+      "statement": "In lean4/WitnessedDifference/AtMostNProbeCount.lean (formal distinction and operational specification on the ProbeAcquisition carrier; imports WitnessedDifference.ProbeAcquisition and WitnessedDifference.TranscriptEvaluatorConverse; dependencies within propext and Quot.sound): defines the adaptive protocol cappedProbeProto paired with promise-aware evaluator cappedEval := closureEval (promiseCompleteTr N n T), establishing atMostNBound_eq_promisedCount, at_most_n_upper_bound, and exactly_n_upper_bound for all 1 <= N <= n together with the Chartrand-Geller matching adaptive lower bounds at_most_n_lower_bound and exactly_n_lower_bound_lt for 1 <= N < n (at_most_n_cost_exact and exactly_n_cost_exact, discharging OWE-19 at_most_n_probe_count_terms on R4 as DISCHARGED_BY DER-14850), separating raw promise-blind closureEval at N = 2, n = 3 (closureEval_insufficient_at_n3_N2), and verifying all 503 canonical restricted-growth partitions across 18 cells N = 1..4, n = N..6 (capped_proto_18_cell_census), replayed with minimax probe depth and adaptive adversary checks in code/rust/src/spine/information/learning_swarm_stage9.rs.",
+      "research_map_refs": [
+        "N15",
+        "N16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+        "lean_module": "WitnessedDifference.AtMostNProbeCount",
+        "receipt_json": "dag/derivations/witnessed_difference/wdp_at_most_n_probe_count_verification.json",
+        "lean_theorems": [
+          "atMostNBound_eq_promisedCount",
+          "atMostClasses_iff_information_le",
+          "atMostClasses_of_exactlyClasses",
+          "findIdxNat_lt_of_mem",
+          "findIdxNat_inj",
+          "exists_bounded_coloring_of_atMostClasses",
+          "atMostClasses_of_bounded",
+          "getD_mem_of_lt",
+          "getD_append_left",
+          "getD_append_singleton_eq",
+          "nodup_map_range",
+          "two_mul_choose2",
+          "choose2_succ",
+          "subBound_mono_le",
+          "runState_append",
+          "promiseCompleteTrAux_append",
+          "promiseCompleteTrAux_fst_gen",
+          "promiseCompleteTrAux_fst",
+          "probePotential_le_bound",
+          "validProbeRun_zero",
+          "validProbeRun_step",
+          "validProbeRun_all",
+          "getD_findIdxNat",
+          "rep_inj_of_distinct",
+          "at_most_n_upper_bound",
+          "exactly_n_upper_bound",
+          "foldl_add_init",
+          "foldl_add_split",
+          "foldl_add_one",
+          "foldl_add_lt_implies_exists",
+          "foldl_add_le_of_le",
+          "foldl_add_sub_one",
+          "foldl_range_indicator",
+          "mem_foldr_append_nat",
+          "mem_allBoundedLists_iff",
+          "getD_map_range",
+          "canSeparateBool_iff",
+          "consistent_runP_of_advRun",
+          "advRun_spec",
+          "surjOn_to_exactlyClasses",
+          "missingColors_nil_iff",
+          "exists_surj_coloring",
+          "sum_classMembers_aux",
+          "foldl_allPairs_indicator",
+          "sum_linksBetween",
+          "foldl_range_const",
+          "sum_pair_sizes",
+          "mem_of_mem_del",
+          "ne_of_mem_del_nodup",
+          "nodup_del_of_nodup",
+          "numClasses_cls_ge",
+          "two_le_dd_implies_distinct",
+          "two_colorings_of_few_links",
+          "at_most_n_lower_bound",
+          "exactly_n_lower_bound_lt",
+          "at_most_n_cost_exact",
+          "exactly_n_cost_exact",
+          "cls_eq_id_of_all_false",
+          "cls_cons_self_true",
+          "cls_eq_id_of_false_or_diag",
+          "canSeparateBool_two_three_le_one",
+          "closureEval_insufficient_at_n3_N2",
+          "capped_proto_18_cell_census"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+          "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md"
+        ],
+        "rust_correspondence": "Replays cappedProbeProto + cappedEval across all 503 canonical partitions in the 18 cells N = 1..=4, n = N..=6, verifies promise-blind closureEval insufficiency at (N=1,n=2) and (N=2,n=3), runs Chartrand-Geller adaptive adversaries at budget bound - 1, and checks minimax depth for n <= 4.",
+        "rust_modules": [
+          "code/rust/src/spine/information/learning_swarm_stage9.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14851",
+      "code": "LEARNING-SWARM-STAGE9-RUNG-DEMAND-AND-CLASS-COUNT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Constructive general-arity rung demand decidability and representative-list class-count invariance discharging OWE-21 and OWE-27 on R7",
+      "statement": "In lean4/WitnessedDifference/RungDemandAndClassCount.lean (formal distinction and operational specification on WdpBatch9.RungRegime and RungIso; imports WitnessedDifference.RungIso, WitnessedDifference.UnaryCheckConverse, and WitnessedDifference.TwoNessFloor; dependencies within propext and Quot.sound): constructs explicit finite context enumeration allWfContexts (mem_allWfContexts_iff) across arbitrary arities and choice-free Boolean deciders separableGeneralBool_iff_separable, collapsedGeneralBool_iff_collapsed, honourGeneralBool_iff_honour, demandAtPairGeneralBool_iff_demand, hasDemandGeneralBool_iff_hasDemand, and firstDemandIndexGeneralOpt_eq_some_iff_isFirstDemandIndex (discharging OWE-21 demand_decidability_terms on R7 as DISCHARGED_BY DER-14851), plus constructive representative projection mapToRep and mutual injections reps_length_le establishing class_rep_list_length_eq, nodup_complete_reps_length_eq, reps_length_eq_classCount, classCount_iso, and holdsTwo_iff_two_le_classCount (discharging OWE-27 class_count_representative_length_terms on R7 as DISCHARGED_BY DER-14851), alongside binaryForm separation controls, repPairRegime ([0, 1] vs [0, 2]), 512 data = 3 binary regimes, and 256 data = 2 mixed-arity [1, 2] regimes replayed in code/rust/src/spine/information/learning_swarm_stage9.rs.",
+      "research_map_refs": [
+        "N12",
+        "N26",
+        "N27",
+        "N28",
+        "N29",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+        "lean_module": "WitnessedDifference.RungDemandAndClassCount",
+        "receipt_json": "dag/derivations/witnessed_difference/wdp_rung_demand_and_class_count_verification.json",
+        "lean_theorems": [
+          "mem_foldr_append_ctx",
+          "mem_allSlotOptions_iff",
+          "mem_allSlotLists_iff",
+          "mem_allWfContexts_iff",
+          "bne_decide_iff_not_iff",
+          "separableGeneralBool_iff_separable",
+          "collapsedGeneralBool_iff_collapsed",
+          "honourGeneralBool_iff_honour",
+          "demandAtPairGeneralBool_iff_demand",
+          "hasDemandGeneralBool_iff_hasDemand",
+          "firstDemandIndexGeneralOpt_eq_some_iff_isFirstDemandIndex",
+          "hasDemandGeneralBool_eq_orderedHasDemandBool_of_allUnary",
+          "hasDemandGeneralBool_eq_hasDemandBool_of_symmetric",
+          "collapsed_equivalence",
+          "pairwise_separable_iff",
+          "reps_iff_noDupCompleteReps",
+          "mapToRep_spec",
+          "mapToRep_inj",
+          "nodup_map_inj_on",
+          "reps_length_le",
+          "class_rep_list_length_eq",
+          "nodup_complete_reps_length_eq",
+          "hasEarlierCollapsedBool_iff",
+          "hasEarlierCollapsedBool_false_iff",
+          "exists_canonRep_le",
+          "nodup_range_nat",
+          "reps_canonReps",
+          "reps_length_eq_classCount",
+          "classCount_iso",
+          "classCount_le_data",
+          "classCount_pos_of_pos",
+          "holdsTwo_iff_two_le_classCount",
+          "binary_form_separates_general_from_unary_demand",
+          "rep_list_length_invariance_fixture",
+          "mixed_arity_and_binary_data3_censuses"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+          "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md"
+        ],
+        "rust_correspondence": "Exhaustively replays the 512-regime data = 3 binary census (16 collapsed / 496 separated), 256-regime data = 2 mixed-arity [1, 2] census (148 holdsTwo, 108 apartDemand, 148 sameDemand, 84 unary divergences), 272 arity-1 general-vs-unary parity checks, and representative-list length invariance across 256 mixed-arity regimes plus repPairRegime.",
+        "rust_modules": [
+          "code/rust/src/spine/information/learning_swarm_stage9.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14852",
+      "code": "LEARNING-SWARM-STAGE9-CLAIM-LEDGER-CONTRACT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Receipt-keeping swarm claim ledger contract, zero-silence abstention accounting, frozen held-out non-leakage, and Woland checker separation",
+      "statement": "In lean4/WitnessedDifference/SwarmClaimLedgerContract.lean (formal operational specification and claim contract; imports Reasoning.ClaimTerms and WitnessedDifference.EngineReasoningGates; dependencies within propext and Quot.sound): verifies local-checker elevation (elevateClaim_accepted_spec, elevateClaim_without_localCheck_refused, elevateClaim_missing_receipt_refused, elevateClaim_changed_statement_refused, claims_raised_without_local_check_zero), mandatory zero-silence closed-plus-abstained batch accounting (exhaustion_never_verifiedRefutation, total_accounting_closed_plus_abstained_eq_total, total_accounting_abstention_split, zero_silent_runs_of_batchAccounted, silent_run_breaks_batchAccounted) with checked microdollarsPerClosedOpt, frozen held-out non-leakage (heldOutDisjointBool_iff_heldOutDisjoint, heldOut_non_leakage_of_disjoint, heldOut_leakage_refused), and distinct-checker Woland separation (woland_separation_of_accepted, woland_shared_checker_refused, woland_cross_gate_shared_id_refused) instantiated on the canonical 32 = 16 + 16 obligation manifest (6 closed, 26 abstained = 4 verified refutations + 22 exhaustion, 0 silent, 3,300,000 total microdollars, 550,000 microdollars per closed problem, omega = 101 != woland = 202), replayed in code/rust/src/spine/information/learning_swarm_stage9.rs and omega_solvers::router_swarm_learning_client in anomalon.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SwarmClaimLedgerContract.lean",
+        "lean_module": "WitnessedDifference.SwarmClaimLedgerContract",
+        "receipt_json": "dag/derivations/witnessed_difference/wdp_swarm_claim_ledger_contract_verification.json",
+        "lean_theorems": [
+          "elevateClaim_accepted_spec",
+          "elevateClaim_without_localCheck_refused",
+          "elevateClaim_missing_receipt_refused",
+          "elevateClaim_changed_statement_refused",
+          "ledgerValidBool_record",
+          "filter_nil_of_all_false",
+          "claims_raised_without_local_check_zero",
+          "exhaustion_never_verifiedRefutation",
+          "zero_silent_runs_of_batchAccounted",
+          "silent_run_breaks_batchAccounted",
+          "filter_partition_sum",
+          "total_accounting_closed_plus_abstained_eq_total",
+          "filter_cons_true",
+          "filter_cons_false",
+          "total_accounting_abstention_split",
+          "microdollarsPerClosedOpt_zero",
+          "microdollarsPerClosedOpt_pos",
+          "heldOutDisjointBool_iff_heldOutDisjoint",
+          "heldOut_non_leakage_of_disjoint",
+          "heldOut_leakage_refused",
+          "woland_separation_of_accepted",
+          "woland_shared_checker_refused",
+          "woland_cross_gate_shared_id_refused",
+          "stage9_partition32_valid",
+          "stage9_batch32_contract_exact",
+          "stage9_woland_and_elevation_controls"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+          "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md"
+        ],
+        "rust_correspondence": "Replays the frozen 32-obligation ready manifest (16 adaptive + 16 held-out), SHA-256 digest binding, Hella prompt routing with 13 do_not_stake isolations at 0 calls, 6 closed + 26 abstained (4 verified refutations + 22 exhaustion), Woland PFP audit (4 = 2 + 2), all contract refusal receipts, and checked integer arithmetic.",
+        "rust_modules": [
+          "code/rust/src/spine/information/learning_swarm_stage9.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -176345,6 +176610,96 @@
       "to": "OWE-22",
       "kind": "extends_to",
       "note": "Constructively discharges OWE-22 across all well-formed arity-one RungRegime carriers via single-hole context collapse, retiring unary_check_converse_terms on R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14850",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, lists, decidable equality, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-122",
+      "to": "DER-14850",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.ProbeAcquisition for Tr, Eval, Proto, runP, Consistent, Sharp, and promisedCount."
+    },
+    {
+      "from": "DER-14801",
+      "to": "DER-14850",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.TranscriptEvaluatorConverse for cls, closureEval, and cls_merges_mem_true."
+    },
+    {
+      "from": "DER-14850",
+      "to": "OWE-19",
+      "kind": "extends_to",
+      "note": "Constructively discharges OWE-19 across all 1 <= N <= n (and N < n exact-N classes) via cappedProbeProto + cappedEval and Chartrand-Geller lower bounds, retiring at_most_n_probe_count_terms on R4."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14851",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, lists, Booleans, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-14851",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.RungIso for RungRegime, wfCtx, separable, collapsed, honour, Demand, HasDemand, and Iso."
+    },
+    {
+      "from": "DER-137",
+      "to": "DER-14851",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.TwoNessFloor for Reps, reps_iso, and HoldsTwo."
+    },
+    {
+      "from": "DER-14802",
+      "to": "DER-14851",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.UnaryCheckConverse for AllUnaryForms, orderedHasDemandBool, hasDemandBool, and firstDemandIndexOpt alignment."
+    },
+    {
+      "from": "DER-14851",
+      "to": "OWE-21",
+      "kind": "extends_to",
+      "note": "Constructively discharges OWE-21 across all RungRegime arities and stakes via allWfContexts and hasDemandGeneralBool_iff_hasDemand, retiring demand_decidability_terms on R7."
+    },
+    {
+      "from": "DER-14851",
+      "to": "OWE-27",
+      "kind": "extends_to",
+      "note": "Constructively discharges OWE-27 via mapToRep mutual injections establishing class_rep_list_length_eq for all TwoNessFloor.Reps lists, retiring class_count_representative_length_terms on R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14852",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, lists, Booleans, propext, and Quot.sound."
+    },
+    {
+      "from": "DER-13000",
+      "to": "DER-14852",
+      "kind": "derives",
+      "note": "Imports Reasoning.ClaimTerms for ClaimTerms.Book, nodeOk, and splice_ok_iff."
+    },
+    {
+      "from": "DER-14800",
+      "to": "DER-14852",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.EngineReasoningGates for GateVerdict, GateRefusalReceipt, and evalWolandCrossGate_refuses_shared_id."
+    },
+    {
+      "from": "DER-14852",
+      "to": "OWE-11000",
+      "kind": "extends_to",
+      "note": "Formalizes Stage 9 receipt-gated claim elevation and held-out accounting alongside anomalon Draft PR #1714; live Woland bout runs remain open."
+    },
+    {
+      "from": "DER-14852",
+      "to": "OWE-11002",
+      "kind": "extends_to",
+      "note": "Connects EngineReasoningGates and SwarmClaimLedgerContract toward engine-side descent gating; joint_states_needed engine sizing remains open."
     }
   ],
   "terms_catalog": {
@@ -176465,7 +176820,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 862,
+      "count": 865,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -176478,9 +176833,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 862 derived results (checked by 17424 constructive Lean 4.33.0 theorems across 659 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2594 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3542-node derivation DAG is explicitly typed as DERIVED (862), OWED (2670), or IMAGINED (10), all 17424 theorems across 659 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 865 derived results (checked by 17548 constructive Lean 4.33.0 theorems across 662 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2591 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3545-node derivation DAG is explicitly typed as DERIVED (865), OWED (2670), or IMAGINED (10), all 17548 theorems across 662 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

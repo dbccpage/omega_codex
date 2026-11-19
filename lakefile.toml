@@ -696,6 +696,9 @@ roots = [
   "WitnessedDifference.EngineReasoningGates",
   "WitnessedDifference.TranscriptEvaluatorConverse",
   "WitnessedDifference.UnaryCheckConverse",
+  "WitnessedDifference.AtMostNProbeCount",
+  "WitnessedDifference.RungDemandAndClassCount",
+  "WitnessedDifference.SwarmClaimLedgerContract",
 ]
 
 [[lean_lib]]

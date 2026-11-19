@@ -503,3 +503,8 @@ required-features = ["grp_c"]
 name = "test_reasoning_gates_stage8"
 path = "tests/test_reasoning_gates_stage8.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_learning_swarm_stage9"
+path = "tests/test_learning_swarm_stage9.rs"
+required-features = ["grp_c"]
