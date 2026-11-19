@@ -43,6 +43,10 @@ fn fin3_has_partner_relation_and_zero_free_involutions_or_equivariant_selectors(
     // Positive control on 2 points: swap [1, 0] IS a free involution and equivariant selector.
     let swap2 = [1usize, 0];
     assert!((0..2).all(|x| swap2[swap2[x]] == x && swap2[x] != x));
+
+    // Out-of-range array entries (>= 3) return false cleanly without indexing panic.
+    assert!(!is_free_involution_fin3(&[3, 0, 0]));
+    assert!(!is_equivariant_partner_selector_fin3(&[3, 0, 1]));
 }
 
 #[test]

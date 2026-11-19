@@ -280,9 +280,31 @@ pub fn is_tight(apart: &[Vec<bool>]) -> Result<bool, Refused> {
     Ok(true)
 }
 
-/// Count equivalence classes of `same(x, y) := !apart(x, y)` when `apart` is cotransitive.
+/// Check `TypeApart` (`irrefl` and `symm`) on a square binary table.
+pub fn is_symm_irrefl(apart: &[Vec<bool>]) -> Result<bool, Refused> {
+    let n = validate_square_table(apart, "apart table must be square in is_symm_irrefl")?;
+    for x in 0..n {
+        if matrix_entry(apart, x, x)? {
+            return Ok(false);
+        }
+        for y in 0..n {
+            if matrix_entry(apart, x, y)? != matrix_entry(apart, y, x)? {
+                return Ok(false);
+            }
+        }
+    }
+    Ok(true)
+}
+
+/// Count equivalence classes of `same(x, y) := !apart(x, y)` when `apart` is a
+/// symmetric, irreflexive, cotransitive apartness relation.
 pub fn count_same_fibres(apart: &[Vec<bool>]) -> Result<usize, Refused> {
     let n = validate_square_table(apart, "apart table must be square in count_same_fibres")?;
+    if !is_symm_irrefl(apart)? || !is_cotransitive(apart)? {
+        return Err(Refused::InvalidModel {
+            reason: "count_same_fibres requires symmetric irreflexive cotransitive apart table",
+        });
+    }
     let mut visited = vec![false; n];
     let mut fibres: usize = 0;
     for x in 0..n {
@@ -299,7 +321,7 @@ pub fn count_same_fibres(apart: &[Vec<bool>]) -> Result<usize, Refused> {
     Ok(fibres)
 }
 
-/// Check `W0Prop` (`apartSwap`, `returnSame`, `oneOrbit`) on `(apart, swap)`.
+/// Check `W0Prop` (`TypeApart` + `apartSwap`, `returnSame`, `oneOrbit`) on `(apart, swap)`.
 pub fn is_w0_prop(apart: &[Vec<bool>], swap: &[usize]) -> Result<bool, Refused> {
     let n = validate_square_table(apart, "apart table must be square in is_w0_prop")?;
     if swap.len() != n {
@@ -310,6 +332,12 @@ pub fn is_w0_prop(apart: &[Vec<bool>], swap: &[usize]) -> Result<bool, Refused> 
         if sx >= n {
             return Err(Refused::InvalidModel { reason: "swap target out of range" });
         }
+    }
+    if !is_symm_irrefl(apart)? {
+        return Ok(false);
+    }
+    for x in 0..n {
+        let sx = *slice_ref(swap, x, "is_w0_prop sx")?;
         if !matrix_entry(apart, x, sx)? {
             return Ok(false);
         }
@@ -337,10 +365,11 @@ pub fn is_w0_prop(apart: &[Vec<bool>], swap: &[usize]) -> Result<bool, Refused> 
 }
 
 /// Count pointed pairs `(a, b)` making `(apart, a, b)` a `W0Type` model:
-/// `apart(a, b)`, `Cotrans(apart)`, and `twoFibre: forall z, !(apart(a, z) && apart(z, b))`.
+/// `TypeApart(apart)`, `apart(a, b)`, `Cotrans(apart)`, and
+/// `twoFibre: forall z, !(apart(a, z) && apart(z, b))`.
 pub fn count_w0_type_pointed(apart: &[Vec<bool>]) -> Result<usize, Refused> {
     let n = validate_square_table(apart, "apart table must be square in count_w0_type_pointed")?;
-    if !is_cotransitive(apart)? {
+    if !is_symm_irrefl(apart)? || !is_cotransitive(apart)? {
         return Ok(0);
     }
     let mut count: usize = 0;
@@ -372,7 +401,7 @@ pub fn w0_type_bool_readout(apart: &[Vec<bool>], a: usize, b: usize) -> Result<V
     if a >= n || b >= n {
         return Err(Refused::InvalidModel { reason: "w0_type_bool_readout endpoint out of bounds" });
     }
-    if !matrix_entry(apart, a, b)? || !is_cotransitive(apart)? {
+    if !is_symm_irrefl(apart)? || !matrix_entry(apart, a, b)? || !is_cotransitive(apart)? {
         return Err(Refused::InvalidModel { reason: "w0_type_bool_readout requires cotransitive apart(a, b)" });
     }
     let mut out = Vec::with_capacity(n);

@@ -208,5 +208,9 @@ fn relativity_and_gravity_reject_overflows_and_ragged_relations() {
     // Ragged relation tables and i64::MIN fold negation panic cleanly.
     assert!(std::panic::catch_unwind(|| is_strict_poset(2, &[vec![false]])).is_err());
     assert!(std::panic::catch_unwind(|| hasse_cover(2, &[vec![false, false]])).is_err());
+    assert!(std::panic::catch_unwind(|| {
+        mobius_matrix_topological(2, &[vec![false, false], vec![true, false]])
+    })
+    .is_err());
     assert!(std::panic::catch_unwind(|| fold_turn_4([0, i64::MIN, 0])).is_err());
 }

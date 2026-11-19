@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/BlackHoles/FibreSizeInvariance.lean",
-  "source_sha256": "eddfb12015c248d444d37ac9eb05cc9074f39426285f48106a3d5ef5993069e7",
+  "source_sha256": "81086477173ae7611154ad373b494128f74f20fcf397c2a7fd31470af9f8e121",
   "direct_imports": {
     "lean4/BlackHoles/ReportFibre.lean": "5c066873f06c7d72c471fcf6220d7d2e15e14aec925c7ad8174c77e987cf50ec"
   },

@@ -13,7 +13,7 @@ predicate `c.accepts : List Bool → Bool`.
 
 Main results:
 1. **Global consistency implies pairwise and `k`-wise consistency**:
-   * `wolandGlobalOk n cs = true` guarantees an assignment accepted by every local claim in `cs`,
+   * `wolandGlobalOk n cs = true` witnesses an assignment accepted by every local claim in `cs`,
      which implies `pairwiseOk n cs = true` (`global_implies_pairwise`).
 2. **Pairwise consistency does NOT imply global consistency**:
    * Three-context loop `frustratedTriangle` (`x0 = x1`, `x1 = x2`, `x2 ≠ x0`): every pair of

@@ -211,7 +211,7 @@ def checkZeroGapCert (m n : Nat) (w c : Nat → Q) (B : Nat → Nat → Q)
   (List.range n).all (fun j => decide (qSum m (fun i => yStar i * B i j) = 0)) &&
   decide (dualObj m yStar c = l1Residual m n w c B xStar)
 
-/-- One-pass certificate verification guarantees global primal optimality over all `x : Nat → Q`. -/
+/-- One-pass certificate verification certifies global primal optimality over all `x : Nat → Q`. -/
 theorem zero_gap_certifies_global_min (m n : Nat) (w c : Nat → Q) (B : Nat → Nat → Q)
     (xStar yStar : Nat → Q) (hcert : checkZeroGapCert m n w c B xStar yStar = true)
     (x : Nat → Q) :

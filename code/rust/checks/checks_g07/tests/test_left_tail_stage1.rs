@@ -477,6 +477,32 @@ fn explicit_refusal_paths_overflow_domain_and_arity() {
             reason: "relation column count mismatch in count_equivariant_selectors"
         })
     );
+
+    // Asymmetric or reflexive apart tables violate `TypeApart` (`irrefl` + `symm`)
+    let asym = vec![vec![false, true], vec![false, false]];
+    let refl_bad = vec![vec![true]];
+    let non_cotrans = vec![
+        vec![false, true, false],
+        vec![true, false, false],
+        vec![false, false, false],
+    ];
+    assert_eq!(
+        omega_codex_kernels::spine::information::left_tail_stage1::count_w0_type_pointed(&asym),
+        Ok(0)
+    );
+    assert_eq!(is_w0_prop(&asym, &[1, 0]), Ok(false));
+    assert!(matches!(
+        w0_type_bool_readout(&asym, 0, 1),
+        Err(Refused::InvalidModel { .. })
+    ));
+    assert!(matches!(
+        count_same_fibres(&refl_bad),
+        Err(Refused::InvalidModel { .. })
+    ));
+    assert!(matches!(
+        count_same_fibres(&non_cotrans),
+        Err(Refused::InvalidModel { .. })
+    ));
 }
 
 #[test]

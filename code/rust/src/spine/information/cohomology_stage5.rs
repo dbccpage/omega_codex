@@ -325,32 +325,40 @@ pub struct DirectedGraph {
 impl DirectedGraph {
     /// Construct a bounds-checked finite directed graph.
     pub fn new_checked(num_places: usize, links: Vec<GraphLink>) -> Result<Self, Refused> {
-        if num_places > MAX_GRAPH_PLACES {
+        let out = Self { num_places, links };
+        out.validate()?;
+        Ok(out)
+    }
+
+    /// Validate domain caps and endpoint bounds on `self`.
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.num_places > MAX_GRAPH_PLACES {
             return Err(Refused::DomainBound {
                 param: "num_places",
-                given: num_places,
+                given: self.num_places,
                 max: MAX_GRAPH_PLACES,
             });
         }
-        if links.len() > MAX_GRAPH_LINKS {
+        if self.links.len() > MAX_GRAPH_LINKS {
             return Err(Refused::DomainBound {
                 param: "num_links",
-                given: links.len(),
+                given: self.links.len(),
                 max: MAX_GRAPH_LINKS,
             });
         }
-        for lnk in &links {
-            if lnk.src >= num_places || lnk.tgt >= num_places {
+        for lnk in &self.links {
+            if lnk.src >= self.num_places || lnk.tgt >= self.num_places {
                 return Err(Refused::InvalidModel {
                     reason: "DirectedGraph link endpoint out of place range",
                 });
             }
         }
-        Ok(Self { num_places, links })
+        Ok(())
     }
 
     /// Extract the built-in 1-cochain `w` from link tallies as `Vec<i128>`.
     pub fn default_cochain1(&self) -> Result<Vec<i128>, Refused> {
+        self.validate()?;
         let mut out = Vec::with_capacity(self.links.len());
         for lnk in &self.links {
             out.push(ck_i128_from_i64(lnk.tally, "default_cochain1 tally")?);
@@ -401,8 +409,196 @@ pub struct GraphCohomologyAnalysis {
     pub euler_poincare_rhs: i128,
 }
 
+impl GraphCohomologyAnalysis {
+    /// Validate internal spanning-forest, Betti-rank, and chord-basis invariants.
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.num_places > MAX_GRAPH_PLACES {
+            return Err(Refused::DomainBound {
+                param: "num_places",
+                given: self.num_places,
+                max: MAX_GRAPH_PLACES,
+            });
+        }
+        if self.num_links > MAX_GRAPH_LINKS {
+            return Err(Refused::DomainBound {
+                param: "num_links",
+                given: self.num_links,
+                max: MAX_GRAPH_LINKS,
+            });
+        }
+        if self.b0 != self.comp_count
+            || self.uf_comp_count != self.comp_count
+            || self.comp_count > self.num_places
+        {
+            return Err(Refused::InvalidModel {
+                reason: "GraphCohomologyAnalysis component count invariant violated",
+            });
+        }
+        let exp_forest = ck_sub(self.num_places, self.comp_count, "GraphCohomologyAnalysis n - c")?;
+        if self.rank_d0 != exp_forest || self.forest_links.len() != exp_forest {
+            return Err(Refused::InvalidModel {
+                reason: "GraphCohomologyAnalysis forest rank invariant violated",
+            });
+        }
+        let m_plus_c = ck_add(self.num_links, self.comp_count, "GraphCohomologyAnalysis m + c")?;
+        let exp_b1 = ck_sub(m_plus_c, self.num_places, "GraphCohomologyAnalysis m + c - n")?;
+        if self.b1 != exp_b1 {
+            return Err(Refused::InvalidModel {
+                reason: "GraphCohomologyAnalysis b1 rank invariant violated",
+            });
+        }
+        if self.comp_roots.len() != self.comp_count
+            || self.comp_of_place.len() != self.num_places
+            || self.root_of_place.len() != self.num_places
+            || self.is_forest_link.len() != self.num_links
+            || self.tree_routes.len() != self.num_places
+            || self.chord_links.len() != self.b1
+            || self.chord_cycles.len() != self.b1
+        {
+            return Err(Refused::InvalidModel {
+                reason: "GraphCohomologyAnalysis slice length mismatch",
+            });
+        }
+        for &cid in &self.comp_of_place {
+            if cid >= self.comp_count {
+                return Err(Refused::InvalidModel {
+                    reason: "GraphCohomologyAnalysis component id out of range",
+                });
+            }
+        }
+        for &r in &self.root_of_place {
+            if r >= self.num_places
+                || slice_copy(&self.root_of_place, r, "GraphCohomologyAnalysis root idemp")? != r
+            {
+                return Err(Refused::InvalidModel {
+                    reason: "GraphCohomologyAnalysis root_of_place is not idempotent in range",
+                });
+            }
+        }
+        for (idx, &fe) in self.forest_links.iter().enumerate() {
+            if fe >= self.num_links
+                || !slice_copy(&self.is_forest_link, fe, "GraphCohomologyAnalysis forest flag")?
+            {
+                return Err(Refused::InvalidModel {
+                    reason: "GraphCohomologyAnalysis invalid forest link entry",
+                });
+            }
+            if idx > 0 {
+                let prev = slice_copy(
+                    &self.forest_links,
+                    ck_sub(idx, 1, "GraphCohomologyAnalysis prev forest")?,
+                    "GraphCohomologyAnalysis read prev forest",
+                )?;
+                if prev >= fe {
+                    return Err(Refused::InvalidModel {
+                        reason: "GraphCohomologyAnalysis forest_links must be strictly increasing",
+                    });
+                }
+            }
+        }
+        for (idx, &ce) in self.chord_links.iter().enumerate() {
+            if ce >= self.num_links
+                || slice_copy(&self.is_forest_link, ce, "GraphCohomologyAnalysis chord flag")?
+            {
+                return Err(Refused::InvalidModel {
+                    reason: "GraphCohomologyAnalysis invalid chord link entry",
+                });
+            }
+            if idx > 0 {
+                let prev = slice_copy(
+                    &self.chord_links,
+                    ck_sub(idx, 1, "GraphCohomologyAnalysis prev chord")?,
+                    "GraphCohomologyAnalysis read prev chord",
+                )?;
+                if prev >= ce {
+                    return Err(Refused::InvalidModel {
+                        reason: "GraphCohomologyAnalysis chord_links must be strictly increasing",
+                    });
+                }
+            }
+        }
+        let mut forest_true_count: usize = 0;
+        for &flag in &self.is_forest_link {
+            if flag {
+                forest_true_count =
+                    ck_add(forest_true_count, 1, "GraphCohomologyAnalysis forest count")?;
+            }
+        }
+        if forest_true_count != exp_forest {
+            return Err(Refused::InvalidModel {
+                reason: "GraphCohomologyAnalysis is_forest_link count mismatch",
+            });
+        }
+        for (idx, cyc) in self.chord_cycles.iter().enumerate() {
+            let expected_chord = slice_copy(
+                &self.chord_links,
+                idx,
+                "GraphCohomologyAnalysis expected chord",
+            )?;
+            if cyc.chord_index != idx
+                || cyc.chord_link != expected_chord
+                || cyc.root_place >= self.num_places
+                || cyc.chain1_coeffs.len() != self.num_links
+            {
+                return Err(Refused::InvalidModel {
+                    reason: "GraphCohomologyAnalysis malformed ChordBasisCycle",
+                });
+            }
+            for &other_chord in &self.chord_links {
+                let c_val = slice_copy(
+                    &cyc.chain1_coeffs,
+                    other_chord,
+                    "GraphCohomologyAnalysis chord coeff",
+                )?;
+                let exp_c = if other_chord == expected_chord { 1_i128 } else { 0_i128 };
+                if c_val != exp_c {
+                    return Err(Refused::InvalidModel {
+                        reason: "GraphCohomologyAnalysis chord basis Kronecker delta violated",
+                    });
+                }
+            }
+        }
+        Ok(())
+    }
+
+    /// Validate that `self` is a valid spanning-forest cohomology analysis of `graph`.
+    pub fn validate_for(&self, graph: &DirectedGraph) -> Result<(), Refused> {
+        graph.validate()?;
+        self.validate()?;
+        if self.num_places != graph.num_places || self.num_links != graph.links.len() {
+            return Err(Refused::InvalidModel {
+                reason: "GraphCohomologyAnalysis dimensions do not match DirectedGraph",
+            });
+        }
+        for lnk in &graph.links {
+            let rs = slice_copy(&self.root_of_place, lnk.src, "validate_for root src")?;
+            let rt = slice_copy(&self.root_of_place, lnk.tgt, "validate_for root tgt")?;
+            if rs != rt {
+                return Err(Refused::InvalidModel {
+                    reason: "GraphCohomologyAnalysis link endpoints do not share component root",
+                });
+            }
+        }
+        let zeros = vec![0_i128; self.num_links];
+        for v in 0..self.num_places {
+            let r = slice_copy(&self.root_of_place, v, "validate_for place root")?;
+            let route = slice_ref(&self.tree_routes, v, "validate_for tree route")?;
+            for st in route {
+                if !slice_copy(&self.is_forest_link, st.link_idx, "validate_for route forest")? {
+                    return Err(Refused::InvalidModel {
+                        reason: "GraphCohomologyAnalysis tree_route uses non-forest link",
+                    });
+                }
+            }
+            let _ = eval_walk_tally(graph, &zeros, route, r, v)?;
+        }
+        Ok(())
+    }
+}
+
 /// Evaluate `coboundary0(G, phi)[e] = phi[tgt(e)] - phi[src(e)]` (`DER-14500`).
 pub fn graph_coboundary0(graph: &DirectedGraph, phi: &[i128]) -> Result<Vec<i128>, Refused> {
+    graph.validate()?;
     if phi.len() != graph.num_places {
         return Err(Refused::InvalidModel {
             reason: "graph_coboundary0 0-cochain length mismatch",
@@ -419,6 +615,7 @@ pub fn graph_coboundary0(graph: &DirectedGraph, phi: &[i128]) -> Result<Vec<i128
 
 /// Explicit `m x n` integer matrix for `coboundary0 : Z^n -> Z^m`.
 pub fn graph_d0_matrix(graph: &DirectedGraph) -> Result<Vec<Vec<i128>>, Refused> {
+    graph.validate()?;
     let n = graph.num_places;
     let m = graph.links.len();
     let neg_one = ck_sub_i128(0, 1, "graph_d0_matrix neg_one")?;
@@ -439,6 +636,7 @@ pub fn check_h0_cocycle_and_component_constancy(
     analysis: &GraphCohomologyAnalysis,
     phi: &[i128],
 ) -> Result<(bool, bool), Refused> {
+    analysis.validate_for(graph)?;
     if phi.len() != graph.num_places {
         return Err(Refused::InvalidModel {
             reason: "check_h0_cocycle phi length mismatch",
@@ -460,6 +658,7 @@ pub fn check_h0_cocycle_and_component_constancy(
 
 /// Independent constructive union-find connected-component counter on `0..num_places`.
 pub fn union_find_comp_count(graph: &DirectedGraph) -> Result<usize, Refused> {
+    graph.validate()?;
     let n = graph.num_places;
     let mut parent = Vec::with_capacity(n);
     for i in 0..n {
@@ -531,12 +730,13 @@ pub fn eval_walk_tally(
     start_place: usize,
     end_place: usize,
 ) -> Result<i128, Refused> {
+    graph.validate()?;
     if cochain1.len() != graph.links.len() {
         return Err(Refused::InvalidModel {
             reason: "eval_walk_tally cochain1 length mismatch",
         });
     }
-    if graph.num_places > 0 && (start_place >= graph.num_places || end_place >= graph.num_places) {
+    if start_place >= graph.num_places || end_place >= graph.num_places {
         return Err(Refused::InvalidModel {
             reason: "eval_walk_tally endpoint out of range",
         });
@@ -575,6 +775,7 @@ pub fn eval_walk_tally(
 /// Constructive BFS connected-component counter, spanning-forest extractor,
 /// chord-cycle basis extractor, and exact Betti rank verifier (`DER-14500`).
 pub fn analyze_graph_cohomology(graph: &DirectedGraph) -> Result<GraphCohomologyAnalysis, Refused> {
+    graph.validate()?;
     let n = graph.num_places;
     let m = graph.links.len();
 
@@ -849,7 +1050,8 @@ pub fn eval_h1_chord_class(
     analysis: &GraphCohomologyAnalysis,
     cochain1: &[i128],
 ) -> Result<Vec<i128>, Refused> {
-    if cochain1.len() != graph.links.len() || analysis.num_links != graph.links.len() {
+    analysis.validate_for(graph)?;
+    if cochain1.len() != graph.links.len() {
         return Err(Refused::InvalidModel {
             reason: "eval_h1_chord_class cochain1 length mismatch",
         });
@@ -887,6 +1089,7 @@ pub fn cochain1_from_chord_class(
     analysis: &GraphCohomologyAnalysis,
     class_coords: &[i128],
 ) -> Result<Vec<i128>, Refused> {
+    analysis.validate()?;
     if class_coords.len() != analysis.b1 {
         return Err(Refused::InvalidModel {
             reason: "cochain1_from_chord_class coordinate length mismatch",
@@ -1161,8 +1364,29 @@ impl Z2CechSystem {
         })
     }
 
+    /// Validate domain caps and internal consistency of `contexts`, `d0_rows`,
+    /// `var_degrees`, and `all_even_degrees`.
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.num_ctxs != self.contexts.len() {
+            return Err(Refused::InvalidModel {
+                reason: "Z2CechSystem num_ctxs does not match contexts.len()",
+            });
+        }
+        let expected = Self::from_contexts_checked(self.num_vars, self.contexts.clone())?;
+        if self.d0_rows != expected.d0_rows
+            || self.var_degrees != expected.var_degrees
+            || self.all_even_degrees != expected.all_even_degrees
+        {
+            return Err(Refused::InvalidModel {
+                reason: "Z2CechSystem derived fields do not match contexts incidence",
+            });
+        }
+        Ok(())
+    }
+
     /// Evaluate `d0(x) in F_2^{num_ctxs}` on a variable valuation `x in F_2^{num_vars}`.
     pub fn eval_d0(&self, x: &[u8]) -> Result<Vec<u8>, Refused> {
+        self.validate()?;
         if x.len() != self.num_vars {
             return Err(Refused::InvalidModel {
                 reason: "Z2CechSystem::eval_d0 valuation length mismatch",
@@ -1190,6 +1414,7 @@ impl Z2CechSystem {
 
     /// Evaluate `d0^T(y) in F_2^{num_vars}` on a context mask `y in F_2^{num_ctxs}`.
     pub fn eval_d0_transpose(&self, y: &[u8]) -> Result<Vec<u8>, Refused> {
+        self.validate()?;
         if y.len() != self.num_ctxs {
             return Err(Refused::InvalidModel {
                 reason: "Z2CechSystem::eval_d0_transpose mask length mismatch",
@@ -1247,10 +1472,24 @@ pub enum Z2TargetDecision {
     },
 }
 
+impl Z2RankAnalysis {
+    /// Validate that `self` equals the canonical `F_2` Gaussian elimination analysis of `sys`.
+    pub fn validate_for(&self, sys: &Z2CechSystem) -> Result<(), Refused> {
+        let expected = analyze_z2_cech(sys)?;
+        if *self != expected {
+            return Err(Refused::InvalidModel {
+                reason: "Z2RankAnalysis does not match canonical F_2 RREF of Z2CechSystem",
+            });
+        }
+        Ok(())
+    }
+}
+
 /// Compute exact `F_2` row-reduction of `[d0 | I_{num_ctxs}]`, extracting `rank(d0)`,
 /// `dim ker(d0)`, `dim im(d0)`, `dim H^1`, a verified basis of `ker(d0)`, and a verified
 /// basis of `ker(d0^T) = (im d0)^perp` (`DER-14501`).
 pub fn analyze_z2_cech(sys: &Z2CechSystem) -> Result<Z2RankAnalysis, Refused> {
+    sys.validate()?;
     let r_count = sys.num_ctxs;
     let c_count = sys.num_vars;
     let mut rref = sys.d0_rows.clone();
@@ -1395,7 +1634,8 @@ pub fn solve_z2_target(
     analysis: &Z2RankAnalysis,
     target: &[u8],
 ) -> Result<Z2TargetDecision, Refused> {
-    if target.len() != sys.num_ctxs || analysis.num_ctxs != sys.num_ctxs {
+    analysis.validate_for(sys)?;
+    if target.len() != sys.num_ctxs {
         return Err(Refused::InvalidModel {
             reason: "solve_z2_target target length mismatch",
         });
@@ -1455,6 +1695,7 @@ pub fn count_local_context_sections(
     sys: &Z2CechSystem,
     target: &[u8],
 ) -> Result<Vec<usize>, Refused> {
+    sys.validate()?;
     if target.len() != sys.num_ctxs {
         return Err(Refused::InvalidModel {
             reason: "count_local_context_sections target length mismatch",
@@ -1516,6 +1757,7 @@ pub fn count_local_context_sections(
 pub fn verify_all_even_odd_contexts_obstruction(
     sys: &Z2CechSystem,
 ) -> Result<(Vec<u8>, Z2TargetDecision), Refused> {
+    sys.validate()?;
     if !sys.all_even_degrees || ck_rem(sys.num_ctxs, 2, "all_even odd ctxs")? != 1 {
         return Err(Refused::InvalidModel {
             reason: "system does not satisfy AllEven + odd num_ctxs hypotheses",
@@ -2587,35 +2829,61 @@ impl SimplicialComplex {
         num_vertices: usize,
         mut simplices_by_dim: Vec<Vec<Vec<usize>>>,
     ) -> Result<Self, Refused> {
-        if num_vertices > MAX_SIMPLICIAL_VERTICES {
+        for list in &mut simplices_by_dim {
+            list.sort();
+            list.dedup();
+        }
+        let out = Self {
+            name,
+            num_vertices,
+            simplices_by_dim,
+        };
+        out.validate()?;
+        Ok(out)
+    }
+
+    /// Validate domain caps, sorted deduplicated simplex bases, vertex bounds, and
+    /// downward face closure on `self`.
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.num_vertices > MAX_SIMPLICIAL_VERTICES {
             return Err(Refused::DomainBound {
                 param: "simplicial_num_vertices",
-                given: num_vertices,
+                given: self.num_vertices,
                 max: MAX_SIMPLICIAL_VERTICES,
             });
         }
-        if simplices_by_dim.is_empty()
-            || ck_sub(simplices_by_dim.len(), 1, "simplicial max_dim")? > MAX_SIMPLICIAL_DIM
+        if self.simplices_by_dim.is_empty()
+            || ck_sub(self.simplices_by_dim.len(), 1, "simplicial max_dim")? > MAX_SIMPLICIAL_DIM
         {
             return Err(Refused::DomainBound {
                 param: "simplicial_dim_levels",
-                given: simplices_by_dim.len(),
+                given: self.simplices_by_dim.len(),
                 max: MAX_SIMPLICIAL_DIM,
             });
         }
 
-        for (dim, list) in simplices_by_dim.iter_mut().enumerate() {
+        for (dim, list) in self.simplices_by_dim.iter().enumerate() {
             let expected_len = ck_add(dim, 1, "simplex tuple len")?;
-            list.sort();
-            list.dedup();
-            for simp in list.iter() {
+            for (s_idx, simp) in list.iter().enumerate() {
+                if s_idx > 0 {
+                    let prev_simp = slice_ref(
+                        list,
+                        ck_sub(s_idx, 1, "simplex prev idx")?,
+                        "simplex prev tuple",
+                    )?;
+                    if prev_simp >= simp {
+                        return Err(Refused::InvalidModel {
+                            reason: "SimplicialComplex simplices_by_dim must be strictly sorted",
+                        });
+                    }
+                }
                 if simp.len() != expected_len {
                     return Err(Refused::InvalidModel {
                         reason: "simplex tuple length does not match dimension + 1",
                     });
                 }
                 for (pos, &v) in simp.iter().enumerate() {
-                    if v >= num_vertices {
+                    if v >= self.num_vertices {
                         return Err(Refused::InvalidModel {
                             reason: "simplex vertex index out of range",
                         });
@@ -2637,10 +2905,10 @@ impl SimplicialComplex {
         }
 
         // Verify downward face closure.
-        for dim in 1..simplices_by_dim.len() {
+        for dim in 1..self.simplices_by_dim.len() {
             let prev_dim = ck_sub(dim, 1, "face closure prev_dim")?;
-            let cur_list = slice_ref(&simplices_by_dim, dim, "face closure cur")?;
-            let prev_list = slice_ref(&simplices_by_dim, prev_dim, "face closure prev")?;
+            let cur_list = slice_ref(&self.simplices_by_dim, dim, "face closure cur")?;
+            let prev_list = slice_ref(&self.simplices_by_dim, prev_dim, "face closure prev")?;
             for simp in cur_list {
                 for slot in 0..simp.len() {
                     let face = delete_slot(simp, slot)?;
@@ -2653,11 +2921,7 @@ impl SimplicialComplex {
             }
         }
 
-        Ok(Self {
-            name,
-            num_vertices,
-            simplices_by_dim,
-        })
+        Ok(())
     }
 
     /// Build the full `dim_n`-simplex `Delta^{dim_n}` on `dim_n + 1` vertices.
@@ -2678,6 +2942,7 @@ impl SimplicialComplex {
 
     /// Build the explicit integer coboundary matrix `d_k : C^k(K; Z) -> C^{k+1}(K; Z)`.
     pub fn coboundary_matrix(&self, k: usize) -> Result<(Vec<Vec<i128>>, usize), Refused> {
+        self.validate()?;
         let kp1 = ck_add(k, 1, "coboundary_matrix k + 1")?;
         let ck_list = slice_ref(&self.simplices_by_dim, k, "coboundary_matrix ck")?;
         let num_cols = ck_list.len();
@@ -3112,6 +3377,7 @@ pub struct SimplicialCohomologyReport {
 pub fn analyze_simplicial_cohomology(
     complex: &SimplicialComplex,
 ) -> Result<SimplicialCohomologyReport, Refused> {
+    complex.validate()?;
     let num_levels = complex.simplices_by_dim.len();
     let max_dim = ck_sub(num_levels, 1, "simplicial report max_dim")?;
 
