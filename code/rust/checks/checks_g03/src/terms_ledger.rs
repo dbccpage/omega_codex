@@ -508,6 +508,104 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             rust_replay: "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
         }),
     },
+    RetirementReceipt {
+        term: "lorentzian_interval_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14700",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
+            lean_file: "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+            lean_theorems: &[
+                "null_keeping_linear_iff",
+                "quad11_calibrated_eq_squaredInterval",
+                "dilate_two_cone_countermodel",
+                "quarticConeReadout_same_future_cone",
+                "quarticConeReadout_not_boost_invariant",
+                "owe10600_interval_calibration_summary",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "ruler_presentation_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14701",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
+            lean_file: "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+            lean_theorems: &[
+                "abelianShadow_vanishes_on_commutator",
+                "commutator_plaquette_h1_zero",
+                "z5_commutator_nontrivial_invisible",
+                "fold4_commutator_nontrivial_invisible",
+                "independent_end_relabel_trivializes_z5Witness",
+                "shared_end_relabel_cannot_trivialize_z5Witness",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "declared_scalar_walk_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14702",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
+            lean_file: "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+            lean_theorems: &[
+                "scalar_unitary_walk_single_branch",
+                "detShiftGraph_compCount",
+                "detShiftGraph_all_h1_zero",
+                "spinorWalk_left_unitary",
+                "spinorWalk_right_unitary",
+                "spinorWalk_nontrivial_mixing",
+                "spinorDiamond_nonzero_h1",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "dyadic_integer_thread_selection_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14703",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
+            lean_file: "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+            lean_theorems: &[
+                "intThread_add",
+                "intThread_injective",
+                "not_isIntegerThread_thirdThread",
+                "thirdThread_prefix_indistinguishable",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "integer_thread_discrete_topology_terms",
+        fate: RetiredFate::Needed {
+            derivation: "DER-14703",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "bdce5a2d5a4eed4684d0f76f9b4b07441a618eac",
+            lean_file: "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+            lean_theorems: &[
+                "discreteContinuous_all",
+                "dyadicModChar_twoAdicContinuous",
+                "twoAdicContinuous_mod3_trivial",
+                "not_twoAdicContinuous_mod3Generator",
+                "owe47_two_terms_prices_summary",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+        }),
+    },
 ];
 
 /// Rendered fate of one catalog term row.
