@@ -1,0 +1,1651 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+  "source_sha256": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 465,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "f_add_left_comm": [],
+    "f_mul_left_comm": [],
+    "f_add_neg_cancel_left": [],
+    "f_neg_add_cancel_left": [],
+    "f_cancel_1": [],
+    "f_cancel_1b": [],
+    "f_cancel_2": [],
+    "f_cancel_2b": [],
+    "f_cancel_3": [],
+    "f_cancel_3b": [],
+    "f_cancel_4": [],
+    "f_cancel_4b": [],
+    "f_cancel_5": [],
+    "f_cancel_5b": [],
+    "f_cancel_6": [],
+    "f_cancel_6b": [],
+    "f_ncancel_1": [],
+    "f_ncancel_1b": [],
+    "f_ncancel_2": [],
+    "f_ncancel_2b": [],
+    "f_ncancel_3": [],
+    "f_ncancel_3b": [],
+    "f_ncancel_4": [],
+    "f_ncancel_4b": [],
+    "f_ncancel_5": [],
+    "f_ncancel_5b": [],
+    "f_ncancel_6": [],
+    "f_ncancel_6b": [],
+    "f_two_mul": [],
+    "f_mul_two": [],
+    "f_eq_of_sub_eq_zero": [],
+    "q_ncancel_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_1b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_2b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_3b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_4b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_5b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_ncancel_6b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_eq_of_add_right": [],
+    "q_eq_of_add_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_ofNat_add": [],
+    "f_ofNat_mul": [],
+    "natToQ_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_le_natToQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_of_lt_of_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_add_le_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul_of_nonneg_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul_of_nonneg_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_le_div_of_pos_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_of_two_mul_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "powQ_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "powQ_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "powQ_div": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gzero_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_neg_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gsub_eq_add_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gsub_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gzero_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gsub_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gneg_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gscale_eq_gmul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_gscale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_gone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_pos_of_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_ginv_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ginv_gmul_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_ginv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_add_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_sub_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinAux_congr": [],
+    "sumFin_congr": [],
+    "sumFinAux_zero": [],
+    "sumFin_zero": [],
+    "sumFinAux_add": [],
+    "sumFin_add": [],
+    "sumFinAux_hom": [],
+    "sumFin_hom": [],
+    "sumFinAux_swap": [],
+    "sumFin_swap": [],
+    "sumFinAux_delta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFin_delta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFin_delta_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFin_bij": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_mul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_mul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_delta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_bij": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_le_sumFinQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_le_of_nonneg_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_eq_zero_of_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_even_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_even_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_mul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_mul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_delta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_delta_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_re": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_im": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_gneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_gsub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinG_gscale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matMul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matMul_id_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matMul_id_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_scaleG": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_scaleQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_matAdd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_matSub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_matScaleG": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elemSwap_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elemSwap_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elemScale_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elemScale_inv_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elemScale_inv_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elemAddMul_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elemAddMul_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findPivotAux_some": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findPivotAux_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_pivot_absurd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elimRowsAux_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invertInjective_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invertInjective_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_add_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_add_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_sub_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_sub_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_scaleQ_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_scaleQ_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_add_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_add_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_sub_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_sub_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_scaleQ_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_scaleQ_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countNormSq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanNormSq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countNormSq_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanNormSq_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countNormSq_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countNormSq_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanNormSq_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanNormSq_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countNormSq_scaleG": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanNormSq_scaleG": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_i_skew": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanNormSq_sumVec_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftR_shiftL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftL_shiftR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_lapMat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_shiftR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_shiftL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_lapOp_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_lapOp_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_cayleyGenMat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayleyGenOp_eq_i_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_cayleyGen_skew": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countInnerR_cayleyGen_self_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realInnerN_cayleyGen_self_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanNormSq_id_plus_gen": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanNormSq_id_minus_gen": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countNormSq_id_plus_gen": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idPlusGenMat_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayleyResolvent_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayleyResolvent_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayleyStep_eq_sub_resolvent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_resolvent_contraction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "resolvent_contraction_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_cayley_norm_preserving": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayleyIter_norm_preserving": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley_countNormSq_preserving": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lapOp_comm_resolvent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayleyGen_comm_resolvent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lapOp_comm_cayleyStep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lapOp_comm_cayleyIter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_fixed_chord_midpoint_variation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_fixed_chord_midpoint_stationarity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley_sub_taylor2_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_one_step_taylor_remainder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley_time_double_one_step_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley_time_double_one_step_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterOp_sub_telescope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayleyIter_two_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayleyIter_eq_iterOp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_time_doubling_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_restriction_norm_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftR_even_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftL_even_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_spatial_stencil_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley_spatial_one_step_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley_spatial_one_step_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spatial_iter_telescope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_spatial_doubling_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley1_denom_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley1_norm_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_one_mode_cayley_substep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15000_one_mode_taylor_enclosure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "denseK4_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterOp_denseK4_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_n4_column0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_n4_modes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_n4_non_unitary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_n4_no_scalar_positive_power": [
+      "propext",
+      "Quot.sound"
+    ],
+    "IsOddPrime.ge1": [],
+    "IsOddPrime.pos": [],
+    "extGcd_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_gcd_eq_one_of_isOddPrime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "modInv_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "modInv_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_mod_ne_zero_of_isOddPrime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_nil": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_padd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_pneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_pscale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinAux_embed": [],
+    "sumFin_succ": [],
+    "sumFinQ_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_succ_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_pmul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_pmul_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinQ_triangle_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_pmul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_pmul_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_pone_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_phi4pListFrom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_phi4pList_deg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pcoeff_phi4pList_above": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi4pRel_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi4pRel_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi4pRel_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi4pRel_of_pcoeff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cadd_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cadd_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cadd_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "czero_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cadd_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cneg_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cneg_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cneg_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmul_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cone_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmul_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "czero_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmul_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmul_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cadd_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cneg_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmul_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cofQ_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cofQ_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cofQ_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cofQ_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cofQ_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cpow_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cpow_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cpow_mul_distrib": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cpow_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maxNonzeroIdx_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maxNonzeroIdx_some": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cofQ_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_mul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_mul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_delta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_bij": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalCyclo_padd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalCyclo_pscale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalCyclo_pmul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalCyclo_cW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalCyclo_eq_of_pcoeff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalCyclo_phi4p_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalCyclo_phi4p_cW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi4p_telescoping": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cW_pow_2p": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cW_pow_4p": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cW_mul_cWInv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalCyclo_phi4p_cWInv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_cofQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_cW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_cpow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_sumFinC": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cpow_cneg_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cZ_pow_p": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cZ_pow_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cZ_mul_cconj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cconj_cZ_eq_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_cyclo_relations": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinC_z_mul_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_gauss_sum_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_dense_V_eigenvalue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "denseVC_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "denseVC_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "denseVC_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterOpC_denseVC_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterOpC_denseVC_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterOpC_denseVC_chi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fourier_inversion_C": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_dense_V_pow_p_eq_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_dense_V_delta0_site0_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countNormSq_delta0G": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countNormSq_lapOp_delta0G": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_rough_site0_discrepancy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToF_zero": [],
+    "natToF_succ": [],
+    "f_mul_eq_zero": [
+      "propext"
+    ],
+    "f_add_le_add": [],
+    "f_add_nonneg": [],
+    "f_add_pos_of_pos_of_nonneg": [
+      "propext"
+    ],
+    "f_sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_sq_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_le_of_sq_le_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_le_of_mul_le_mul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_le_of_mul_le_mul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_div_le_div_of_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_le_div_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "f_div_le_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToF_pos": [
+      "propext"
+    ],
+    "natToF_nonneg": [
+      "propext"
+    ],
+    "natToF_add": [],
+    "natToF_mul": [
+      "propext"
+    ],
+    "natToF_le": [
+      "propext"
+    ],
+    "f_ofNat_eq_natToF": [],
+    "f_two_pos": [
+      "propext"
+    ],
+    "f_four_pos": [
+      "propext"
+    ],
+    "complexOf_ext": [],
+    "cnormF_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnormF_pos_of_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnormF_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnormF_conj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnormF_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnormF_pow_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmulF_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmulF_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "caddF_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "caddF_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "caddF_zero": [
+      "propext"
+    ],
+    "czeroF_add": [
+      "propext"
+    ],
+    "cmulF_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmulF_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmulF_one": [
+      "propext"
+    ],
+    "coneF_mul": [
+      "propext"
+    ],
+    "cmulF_zero": [
+      "propext"
+    ],
+    "cmulF_cinvF_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cpowF_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cpowF_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnormF_add_le_two_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinF_congr": [],
+    "sumFinF_succ": [],
+    "sumFinCF_congr": [],
+    "sumFinCF_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinCF_succ": [],
+    "sumFinCF_re": [],
+    "sumFinCF_im": [],
+    "sumFinCF_mul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFinF_add": [],
+    "sumFinF_mul_left": [],
+    "sumFinF_nonneg": [],
+    "sumFinF_le_sumFinF": [],
+    "sumFinF_const": [
+      "propext"
+    ],
+    "sumFinF_sq_le_mul_sum_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnormF_sumFinCF_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley1F_denom_ne_zero": [
+      "propext"
+    ],
+    "cayley1F_norm_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley1F_one_sub_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley1F_substep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_k2_k12_le_pow5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cayley1F_iter_telescope_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cpowF_z_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lapOpF_chi0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lapOpF_chi1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lapOpF_linear_comb": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lapOpF_twoModeState": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isCayleyStepF_twoModeState": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readoutProbF_twoModeState": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_smooth_regularity_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_smooth_one_slice_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_smooth_fixed_time_negative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15002_geometric_sum_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15002_parallelogram_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15002_explicit_gap_cancellation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15002_first_quadrant_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadExt_ext": [],
+    "qNorm_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qInv_mul_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qInv_zero": [
+      "propext"
+    ],
+    "qext_add": [],
+    "qext_sub": [],
+    "qext_mul": [],
+    "qext_neg": [],
+    "qext_zero": [],
+    "qext_one": [],
+    "qInv_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qOfInt_neg": [
+      "propext"
+    ],
+    "quadNonneg_zero": [
+      "propext"
+    ],
+    "quadNonneg_one": [
+      "propext"
+    ],
+    "quadNonneg_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadNonneg_antisymm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadNonneg_add_mixed_a": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadNonneg_add_mixed_b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadNonneg_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadNonneg_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadExt_mul_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_nat_sq_mul_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_nat_sq_mul_five": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_not_sq_Q": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_not_sq_Q": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_p5_bundle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_small_angle_embedding_p5_inhabited": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15002_countermodel_k1_q": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15002_countermodel_k2_sqrt2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "der15001_out_of_band_sampling_negative": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

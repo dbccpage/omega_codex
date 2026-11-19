@@ -6923,6 +6923,58 @@
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json"
     },
     {
+      "module": "WitnessedDifference.FiniteCorrespondenceGate",
+      "namespace": "WitnessedDifference.FiniteCorrespondenceGate.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "Reasoning.ReportDescent",
+        "WitnessedDifference.LocalGlobalObstructionSchema",
+        "WitnessedDifference.NonabelianCurvatureShadow",
+        "WitnessedDifference.FiniteHermitianization",
+        "BlackHoles.HappyMincut"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.DiscreteSchrodingerRefinement",
+      "namespace": "WitnessedDifference.DiscreteSchrodingerRefinement.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost",
+        "WitnessedDifference.ConstructiveOrderedField"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.CayleyMengerSchlafli",
+      "namespace": "WitnessedDifference.CayleyMengerSchlafli.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.CurvatureRefinement",
+      "namespace": "WitnessedDifference.CurvatureRefinement.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.CayleyMengerSchlafli"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.LorentzSprinklingObstruction",
+      "namespace": "WitnessedDifference.LorentzSprinklingObstruction.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.CausalOrder",
+        "WitnessedDifference.MyrheimMeyer"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json"
+    },
+    {
       "module": "WitnessedDifference.EngineReasoningGates",
       "namespace": "WitnessedDifference.EngineReasoningGates.",
       "allowed_axioms": ["propext", "Quot.sound"],

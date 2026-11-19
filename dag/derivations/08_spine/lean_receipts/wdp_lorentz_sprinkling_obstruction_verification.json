@@ -1,0 +1,760 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+  "source_sha256": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
+  "direct_imports": {
+    "lean4/WitnessedDifference/CausalOrder.lean": "5405c7bd99aa7a4d43f5c2ed47974623d0d27253e1f98f0a61d1de01670f62ed",
+    "lean4/WitnessedDifference/MyrheimMeyer.lean": "4b8bd856d67ffc19ac03b145f1c00e298432efef86368523747cc4e612d129e8"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/CausalOrder.lean": "5405c7bd99aa7a4d43f5c2ed47974623d0d27253e1f98f0a61d1de01670f62ed",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/MyrheimMeyer.lean": "4b8bd856d67ffc19ac03b145f1c00e298432efef86368523747cc4e612d129e8",
+    "lean4/WitnessedDifference/RationalBoostGroup.lean": "17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9",
+    "lean4/WitnessedDifference/RationalLorentzBoost.lean": "e9f5a0d7fac5cb42d046a2c1c58ad736b3ad173e8daf7aed27ab437c204a5521"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 193,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "nat_lt_of_mul_lt_mul_right": [],
+    "nodup_range_core": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_eq_nil_of_forall": [
+      "propext"
+    ],
+    "filter_eq_self_of_forall": [
+      "propext"
+    ],
+    "q_lt_irrefl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_not_lt_of_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_of_not_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_of_not_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_antisymm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_sub_pos_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_add_pos_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_of_lt_of_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_of_le_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_add_le_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul_of_nonneg_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul_of_nonneg_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_lt_mul_of_pos_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_lt_mul_of_pos_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_of_mul_lt_mul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_le_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_div_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_lt_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_neg_le_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_neg_pos_of_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_cancel_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_cancel_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_two_eq_natToQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_gt_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_lt_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_bernoulli": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_of_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_of_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_pos_of_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_qAbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_le_qAbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_add_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_sub_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_mul_of_pos_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qAbs_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_qMin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rawFloorNat_resp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qFloorNat_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lt_qFloorNat_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qFloorNat_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listQSum_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listQSum_map_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listQSum_map_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listQSum_map_mul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listQSum_map_mul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listQSum_map_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listQSum_map_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listQSum_map_natToQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listNatSum_append": [
+      "propext"
+    ],
+    "listNatSum_map_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listNatSum_map_mul_left": [
+      "propext"
+    ],
+    "listNatSum_map_mul_right": [
+      "propext"
+    ],
+    "listNatSum_map_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listNatSum_flatMap": [
+      "propext"
+    ],
+    "listNatSum_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listNatSum_map_congr": [
+      "propext"
+    ],
+    "list_filter_length_eq_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_split_of_mem": [
+      "propext"
+    ],
+    "nodup_le_length_of_subset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_eq_of_nodup_mem_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_sum_flatMap": [
+      "propext"
+    ],
+    "list_map_val_finRange": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_map_of_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_eq_of_bij": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nullToEvent_uCoord": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nullToEvent_vCoord": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nullToEvent_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "event_eq_zero_of_uv_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterBoost_mem_of_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterBoost_lightcone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_mul_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterBoost_inj_of_nonzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_boost_closed_subset_origin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expanding_u_ray_box_escape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inverse_boost_v_ray_box_escape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threeFifths_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contracting_null_ray_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lattice_one_step_not_integer_multiple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dvd_two_pow_one_or_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gcd_two_pow_eq_one_of_odd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_dvd_of_odd_mul_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threeFifths_iter_unit_timelike_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gridSites_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "siteComparable_symm": [],
+    "allTuples_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "range_filter_le_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "range_filter_ge_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "range_filter_eq_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "siteDeg_grid_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_range_succ": [
+      "propext"
+    ],
+    "sum_range_rev": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_range_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_range_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_range_centered_int_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grid_K1_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "siteDeg_centered_Q": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grid_centered_dev_sq_Q": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grid_K2_closed_Q": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_filter_over_sites": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_tuple_filter_deg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_allTuples_relCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_tuple_filter_deg_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_allTuples_degSum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_allTuples_degSum_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_allTuples_degSum_mul_relCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_allTuples_relCount_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanR_eq_pGrid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grid_moments_concrete_witnesses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pGrid_square_bias_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meanSqR_eq_pGrid_sq_add_varGrid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "varGrid_uniform_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "varGrid_sharp_at_N2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tailFrac_chebyshev_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boostEvent_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boost_preserves_eventWeakComparable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boost_pushforward_preserves_tuple_hatR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boosted_grid_resampling_and_collapse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fact_pos": [],
+    "ext": [
+      "Quot.sound"
+    ],
+    "inj": [],
+    "comp_assoc": [
+      "Quot.sound"
+    ],
+    "comp_id": [
+      "Quot.sound"
+    ],
+    "id_comp": [
+      "Quot.sound"
+    ],
+    "comp_symm": [
+      "Quot.sound"
+    ],
+    "symm_comp": [
+      "Quot.sound"
+    ],
+    "swapFun_invol": [],
+    "swapFin_left": [
+      "propext"
+    ],
+    "swapFin_right": [],
+    "swapFin_other": [
+      "propext"
+    ],
+    "swapFin_self_comp": [
+      "Quot.sound"
+    ],
+    "liftPerm_last": [
+      "propext",
+      "Quot.sound"
+    ],
+    "liftPerm_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "consPerm_last": [
+      "propext",
+      "Quot.sound"
+    ],
+    "consPerm_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allPerms_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allPerms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_flatMap_of_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_allPerms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allPermPairs_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allPermPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_allPermPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boost_preserves_rank_pairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nullRescale_preserves_rank_pairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "permPairComparable_symm": [],
+    "mem_pairsLt_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_pairsLt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finRange_filter_gt_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_mul_pairsLt_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_mul_permRelCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "permRelCount_relabel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relabel_bijection_preserves_relCount_and_dist": [
+      "propext",
+      "Quot.sound"
+    ],
+    "permPairComparable_swap_second": [
+      "propext",
+      "Quot.sound"
+    ],
+    "perm_pair_comparability_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "perm_disjoint_pair_quarter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "perm_triple_overlap_five_eighteenths": [
+      "propext",
+      "Quot.sound"
+    ],
+    "random2d_expected_relCount_and_frac": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mkOrderedPair_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_overlap_for_fixed_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "random2d_exact_variance": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

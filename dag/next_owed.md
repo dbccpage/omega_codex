@@ -49,7 +49,7 @@ Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-07 | 46 | 4 | Operational Internal Witness Acquisition and Endogenous Rule Invocation (N21) |
-| OWE-120 | 1 | 4 | The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary P… |
+| OWE-120 | 1 | 7 | The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary P… |
 | OWE-36 | 1 | 2 | Totality of the Three-Outcome Leftover Classification After an Identification or Removal |
 | OWE-38 | 1 | 1 | Clique-Size Lower Bound on the Split Number of a State of the Carrying-Map Change System |
 | OWE-06 | 0 | 4 | Genesis-to-Window Multiplicity and Finite Carrier Selection Bridge |
@@ -139,8 +139,8 @@ Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
 |---|---:|---:|---|
 | OWE-09 | 5 | 5 | Cross-Orbit Positive Cochain Weight Ratio Selection on Non-Transitive Quotients (OQ-07 / RT-11) |
 | OWE-10706 | 1 | 1 | Any limit: refinement of box or simplicial complexes toward a smooth geometry |
+| OWE-10701 | 0 | 3 | Simplicial Regge step with length-dependent angles, and a boundary term |
 | OWE-58 | 0 | 2 | Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes |
-| OWE-10701 | 0 | 2 | Simplicial Regge step with length-dependent angles, and a boundary term |
 | OWE-9030 | 0 | 1 | On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced … |
 | OWE-9301 | 0 | 1 | Least shift sum against Phi_1 for tables that are not antisymmetric |
 

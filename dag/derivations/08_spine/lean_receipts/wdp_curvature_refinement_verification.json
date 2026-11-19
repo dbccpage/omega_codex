@@ -1,0 +1,273 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/CurvatureRefinement.lean",
+  "source_sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 62,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "q_le_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_of_le_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_lt_of_lt_of_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_add_le_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_sub_le_sub_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_sub_le_sub_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul_of_nonneg_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul_of_nonneg_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_le_div_of_le_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_le_div_of_le_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_le_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_div_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_lt_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_natToQ_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_natToQ_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_natToQ_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_natToQ_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_natToQ_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_intToQ_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_nat_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lifted_triangle_complex_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_surface_gauss_bonnet_full_turn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tetrahedron_gauss_bonnet_two_full_turns": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus_cap_intrinsic_data_in_quadExt3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus_cap_global_deficit_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus_cap_apex_curvature_blowup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus_cap_blowup_unbounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus_cap_distance_distortion_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_add_sq_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stereoNorth_on_sphere": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stereoSouth_on_sphere": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eqParam_on_sphere": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rotQuad_preserves_norm_and_z": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hemiEqSite_on_sphere": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sqDist3_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stereo_chord_sq_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eqParam_chord_sq_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eqParam_step_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "north_grid_min_z": [
+      "propext",
+      "Quot.sound"
+    ],
+    "supporting_normal_eq_zone_upper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "convex_face_link_sq_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "convex_face_sin_sq_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eq_zone_lower_voronoi_dominance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "symmetric_hemisphere_deficit_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hemisphere_two_sided_discrepancy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hemisphere_refutes_quadratic_rate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_div_cancel_den": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_corner_den_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_corner_sites_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_corner_chord_sq_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_max_link_sq_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_3d_area_sq_ge_xy_proj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_xy_area_interior_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_corner_area_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_corner_area_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_xy_area_corner_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_area_ge_quarter_N": [
+      "propext",
+      "Quot.sound"
+    ],
+    "schwarzLantern_excess_over_two_pi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "regular_schwarzLantern_interior_deficit_zero": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

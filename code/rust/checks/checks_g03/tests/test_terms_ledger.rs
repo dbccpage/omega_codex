@@ -211,7 +211,7 @@ fn stage_10_numbers_retirements_and_row_invariants() -> Result<(), String> {
     assert_eq!(s.catalog_terms, 114);
     assert_eq!(s.catalog_open_terms, 88);
     assert_eq!(s.catalog_retired_terms, 26);
-    assert_eq!(s.s0_lean_core_host_holders, 978);
+    assert_eq!(s.s0_lean_core_host_holders, 989);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2591);
     assert_eq!(s.ready_obligations, 2235);
@@ -640,6 +640,34 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "experiments/swarm3/problems/relativity_02_nonabelian_curvature_vs_abelian_shadow.md",
         "experiments/swarm3/problems/relativity_03_scalar_walk_step_graph_cohomology.md",
         "experiments/swarm3/problems/relativity_04_dyadic_thread_selection_and_topology.md",
+        "code/rust/src/spine/information/finite_correspondence_gate.rs",
+        "code/rust/checks/checks_g07/tests/test_finite_correspondence_gate.rs",
+        "code/rust/checks/checks_g09/tests/test_finite_correspondence_gate_mutations.rs",
+        "lean4/WitnessedDifference/FiniteCorrespondenceGate.lean",
+        "dag/derivations/08_spine/der_15009_finite_correspondence_gate.md",
+        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+        "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
+        "code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs",
+        "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+        "dag/derivations/08_spine/der_15000_cayley_refinement.md",
+        "dag/derivations/08_spine/der_15001_dense_action_scaling.md",
+        "dag/derivations/08_spine/der_15002_cancellation_gap.md",
+        "code/rust/src/spine/information/cayley_menger_schlafli.rs",
+        "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
+        "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs",
+        "lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+        "lean4/WitnessedDifference/CurvatureRefinement.lean",
+        "dag/derivations/08_spine/der_15010_quadext_cayley_menger.md",
+        "dag/derivations/08_spine/der_15011_rational_schlafli_stiffness.md",
+        "dag/derivations/08_spine/der_15012_curvature_refinement_lantern.md",
+        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+        "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+        "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
+        "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+        "dag/derivations/08_spine/der_15030_finite_boost_nogo.md",
+        "dag/derivations/08_spine/der_15031_boost_escape_lattice.md",
+        "dag/derivations/08_spine/der_15032_uniform_grid_sprinkling.md",
+        "dag/derivations/08_spine/der_15033_random_2d_order.md",
         "code/rust/src/spine/information/reasoning_gates_stage8.rs",
         "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
         "code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
