@@ -20,12 +20,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "fa780457a430d7c5ef5e4fee7ee7d6604674ef5b",
+  "commit": "ec59c495ba03f9afe8e3057cceb4d6e450addca9",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.99.0",
   "platform": "windows-x86_64",
-  "recorded_at": "2026-11-19T18:48:46+00:00",
+  "recorded_at": "2026-11-19T23:05:18+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -34,9 +34,9 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs": "873a577070c2838b6a1dfed92a9b647562285efb20a6d94c050de925c0966af6",
-    "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json": "fa5fec224c9e47e5c6811f15fe4db534a354f3ed49dc4435eb007617de834dfc",
+    "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json": "9e9c50b8d196af3e039a82f6b897f599902ac6d052e8e295b6e3f85882805a6c",
     "lean4/BlackHoles/HappyMincut.lean": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
-    "lean4/BlackHoles/HappyThreeReadings.lean": "df5580aebde87ddd000754bb803e4306dd666f48db75c4162277d37668b6657b",
+    "lean4/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
     "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
     "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
     "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",

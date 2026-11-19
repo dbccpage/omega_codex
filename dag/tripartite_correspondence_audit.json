@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3559 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 751 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2785 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3566 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 758 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2785 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 751 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 413 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 758 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 420 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2591 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3559,
-    "perfected_count": 751,
+    "total_nodes": 3566,
+    "perfected_count": 758,
     "conditionally_perfected_count": 23,
     "non_perfected_count": 2785,
     "bucket_counts": {
-      "DERIVED": 878,
+      "DERIVED": 885,
       "OWED": 2671,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 867,
+      "lean_verified": 874,
       "lean_partial": 3,
       "lean_missing": 2689,
-      "checks_present": 906,
+      "checks_present": 913,
       "checks_missing": 2653,
-      "gated_nodes": 323,
-      "gated_execution_verified": 187,
+      "gated_nodes": 330,
+      "gated_execution_verified": 194,
       "gated_recorded_under_python": 99,
-      "rust_mechanized": 413,
-      "prose_documented": 3559,
+      "rust_mechanized": 420,
+      "prose_documented": 3566,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 891
+      "nodes_with_ungated_checks": 898
     },
-    "lean_formalized_total_theorems": 18641,
-    "lean_formalized_total_modules": 669,
-    "unique_rust_checks": 630,
-    "nodes_with_rust_checks_count": 906,
+    "lean_formalized_total_theorems": 19118,
+    "lean_formalized_total_modules": 672,
+    "unique_rust_checks": 636,
+    "nodes_with_rust_checks_count": 913,
     "rust_verified": true,
-    "rust_files_present": 1345,
-    "rust_mechanized_nodes_count": 413
+    "rust_files_present": 1354,
+    "rust_mechanized_nodes_count": 420
   },
   "perfected_nodes": [
     "DER-52",
@@ -803,7 +803,14 @@
     "DER-15030",
     "DER-15031",
     "DER-15032",
-    "DER-15033"
+    "DER-15033",
+    "DER-15020",
+    "DER-15021",
+    "DER-15022",
+    "DER-15040",
+    "DER-15041",
+    "DER-15042",
+    "DER-15050"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -275971,6 +275978,1122 @@
             "N24",
             "N25",
             "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15020",
+      "code": "HYPOTHESIS-H-T1C-RESIDUE-REFINEMENT",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Regime A reasoning refinement: residue monotonicity, separating-step progress, sharp n-1 worst case, and decreasing-multiplicity optimal binary coding (H_refinement reasoning leg)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ResidueRefinement",
+          "source_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 100,
+          "theorems": [
+            "perm_sum_map",
+            "sum_map_le_sum_map",
+            "sum_map_eq_sum_map",
+            "sum_map_add",
+            "sum_map_const",
+            "sum_map_mul_left",
+            "sum_map_eq_zero_iff",
+            "sum_map_strict_drop_one",
+            "sum_map_strict_drop_two",
+            "filter_length_le_of_imp",
+            "filter_length_lt_of_imp",
+            "filter_length_add_not",
+            "filter_eq_of_pred_eq",
+            "filter_length_eq_zero_iff",
+            "foldl_max_ge_init",
+            "foldl_max_ge_mem",
+            "foldl_max_le",
+            "nodup_get_inj",
+            "perm_cons_eraseFirst",
+            "perm_of_nodup_mem_iff",
+            "nodup_length_le_of_subset",
+            "nodup_flatMap_of_disjoint",
+            "find?_some_spec",
+            "find?_none_spec",
+            "nat_le_two_pow",
+            "same_appendReport_iff",
+            "sameBool_eq_true_iff",
+            "same_refl",
+            "same_symm",
+            "same_trans",
+            "mem_fibreOf_iff",
+            "fibreOf_eq_of_same",
+            "isClassRep_eq_true_iff",
+            "residueCount_eq_zero_iff_recoverable",
+            "boundary_cases_residue_and_class",
+            "residueCount_append_le",
+            "classCount_le_n",
+            "classCount_append_ge",
+            "findLeastFrom_spec",
+            "leastInPred_spec",
+            "separatingStep_progress",
+            "firstConflictPair_some_of_pos",
+            "firstConflictIndicator_separating",
+            "continuation_policy_terminates_le_n_sub_classCount",
+            "singletonPrefix_same_iff",
+            "finRange_ge_count",
+            "singletonPrefix_residueCount",
+            "singletonPrefix_sharp_n_sub_one",
+            "distinctValsIn_aux_spec",
+            "distinctValsIn_nodup",
+            "mem_distinctValsIn_iff",
+            "find_range'_spec",
+            "le_two_pow_minBits",
+            "minBits_le_of_le_two_pow",
+            "minBits_small_values",
+            "bitsToFin_injective",
+            "findRecordWithVal_spec",
+            "transcript_lower_bound",
+            "insertByDesc_perm",
+            "sortByDesc_perm",
+            "insertByDesc_sorted",
+            "sortByDesc_sorted",
+            "evenSub_nil",
+            "oddSub_nil",
+            "evenSub_singleton",
+            "oddSub_singleton",
+            "evenSub_cons_cons",
+            "oddSub_cons_cons",
+            "list_two_step_ind",
+            "evenSub_map",
+            "oddSub_map",
+            "evenSub_oddSub_lengths",
+            "evenSub_oddSub_perm",
+            "alternating_sum_bounds",
+            "headD_sq_le_sum_sq",
+            "nat_parallelogram_sq",
+            "indexIn_even_iff_mem_evenSub",
+            "valWeight_cons",
+            "sum_valWeight_eq_length",
+            "listResidue_add_sumSq_eq_len_sq",
+            "single_fibre_alternating_halving",
+            "residueCount_eq_sum_classReps",
+            "alternatingBit_simultaneous_halving",
+            "iterAlternating_residue_exp_decay",
+            "iterAlternating_maxFibreValues_le_one",
+            "recoverable_of_maxFibreValues_le_one",
+            "iterAlternating_exact_optimal_termination",
+            "mult20_countercheck_certified",
+            "q_le_refl",
+            "q_le_trans",
+            "q_add_le_add",
+            "q_mul_le_mul_of_nonneg_left",
+            "q_mul_le_mul_of_nonneg_right",
+            "natToQ_nonneg",
+            "natToQ_pos",
+            "natToQ_add",
+            "natToQ_mul",
+            "natToQ_le",
+            "residueCount_le_sq",
+            "iterAlternating_normalized_rate_q"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+            "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
+              "commit": "ec59c495ba03f9afe8e3057cceb4d6e450addca9",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_residue_refinement_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_residue_refinement.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/residue_refinement.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15020_residue_refinement.md"
+          ],
+          "research_map_refs": [
+            "N16",
+            "N28",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15021",
+      "code": "HYPOTHESIS-H-T1C-SAMPLE-VS-DRIFT",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Regime B fixed-population sample coverage bounds vs Regime C row-preserving record-growth drift stalls (H_refinement reasoning leg)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ResidueRefinement",
+          "source_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 28,
+          "theorems": [
+            "qPow_succ",
+            "qPow_nonneg",
+            "qPow_mono",
+            "sampleDecode_sound",
+            "sampleDecode_visited_exact",
+            "unvisitedCount_mono",
+            "distinct_draws_cover_all_fibres",
+            "distinct_draws_sharp_of_min_fibre",
+            "distinct_draws_worst_case_sharp",
+            "list_filter_true",
+            "distinct_draws_single_fibre_sharp",
+            "nat_bernoulli_inv_bound",
+            "q_one_sub_pow_mul_le_one",
+            "q_one_sub_pow_le_inv",
+            "named_fibre_miss_bound",
+            "expected_missing_mass_bound",
+            "all_fibre_union_miss_bound",
+            "two_equiprobable_fibres_refutes_unscaled_all_fibre_bound",
+            "fact_pos",
+            "fallFact_eq_zero_of_lt",
+            "fallFact_succ_recurrence",
+            "choose_mul_fact_eq_fallFact",
+            "without_replacement_binomial_le_iid",
+            "record_append_residue_law",
+            "duplicate_channel_stall",
+            "drift_return_family_quadratic_residue",
+            "drift_return_refutes_every_polynomial_decay",
+            "fixed_capacity_modulo_collision"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+            "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
+              "commit": "ec59c495ba03f9afe8e3057cceb4d6e450addca9",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_residue_refinement_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_residue_refinement.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/residue_refinement.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15021_sample_vs_drift.md"
+          ],
+          "research_map_refs": [
+            "N16",
+            "N28",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15022",
+      "code": "HYPOTHESIS-H-T1C-CONTINUATION-RECOVERY",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Exploratory finite operational continuation recovery and minimal supplementary channel cardinality (H_participation operational slice; OWE-11004 stays open)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ResidueRefinement",
+          "source_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "findContinuation_spec",
+            "continuation_descends_iff_fibre_constant",
+            "recoversContinuation_iff_joint_fibre_constant",
+            "continuation_channel_lower_bound",
+            "twoState_continuation_recovery_exact_min",
+            "threeState_continuation_recovery_exact_min"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+            "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
+              "commit": "ec59c495ba03f9afe8e3057cceb4d6e450addca9",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_residue_refinement_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_residue_refinement.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/residue_refinement.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15022_continuation_recovery.md"
+          ],
+          "research_map_refs": [
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15040",
+      "code": "HYPOTHESIS-H-T3-HAPPY-SIGNED-REFERENCE",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Signed 20-qubit HaPPY stabilizer reference, Bell contraction Y^T = -Y, frozen PartnerCert ReportDescent bounds, and three discriminating controls (H_bridge slice 1/3)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "BlackHoles.HappyThreeReadings",
+          "source_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+          "receipt_file": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 126,
+          "theorems": [
+            "xorB_length",
+            "bool_xor_4",
+            "dotB_xor_left",
+            "dotB_xor_right",
+            "dotB_rep_false_left",
+            "dotB_rep_false_right",
+            "natToBools_length",
+            "boolsToNat_lt",
+            "bit_add_two_div",
+            "natToBools_boolsToNat",
+            "boolsToNat_inj",
+            "pauli_mul_matches_2x2_matrices",
+            "canonicalSignedGens20_eq_lit",
+            "canonicalSignedGens20_matches_boundaryGens20",
+            "firstBit40Fast_ok",
+            "nzPop24_eq",
+            "nzPop20_eq",
+            "nat_div2_lt",
+            "natToBools_zero",
+            "testBit_zero_eq",
+            "bit0_shiftRight_eq",
+            "mod2_beq1_xor",
+            "natToBools_xor",
+            "and_mod_two_pow",
+            "and_div_two_pow",
+            "testBit_15",
+            "mod16_eq_and15",
+            "natToBools_4_split",
+            "xor_mod2_eq_add_mod2",
+            "popBoolList_cons",
+            "popBoolList_append",
+            "popBoolList_4_mod16",
+            "popBoolList_4_eq",
+            "popBoolList_natToBools_20",
+            "pop24_lt_2_20",
+            "and_beq1_eq",
+            "sp_step_dph_cases",
+            "spMulAuxFast_natToBools",
+            "spMulFast_unpack",
+            "boolAt_natToBools",
+            "spFirstXZ_replicate_false",
+            "spnFirstXZ_go_eq",
+            "spnFirstXZ_lt",
+            "natToBools_any_true",
+            "reduceFold_unpack",
+            "spnBuildBasis20_unpack",
+            "spContainsFast_unpack",
+            "canBasisNat20_bounds",
+            "spnBuildBasis20_eq_nat",
+            "unpackBasis20_eq_lit",
+            "canGensNat20_matches_lit",
+            "canonicalBasisFast20_eq_lit",
+            "zero_contraction_refused_example",
+            "sew_full_happy_patch_matches_canonical",
+            "bulk_f0_ok",
+            "bulk_t0_ok",
+            "bulk_f2_ok",
+            "bulk_t2_ok",
+            "bulk_f6_ok",
+            "bulk_t15_ok",
+            "bulkSideCached_eq",
+            "buildCutSidesCached_eq",
+            "resew_canonical_and_y_transpose_required",
+            "pent5Nat_matches_pentagonSigned5",
+            "evalRowsB_lt",
+            "xorComboB_length",
+            "dotB_xorComboB",
+            "dotB_xor_listZeroB",
+            "nat_beq_self",
+            "dotB_xor_unitB",
+            "list_all_enum_at",
+            "list_all_range_at",
+            "listGetD_mem",
+            "listGetD_map",
+            "natToBools_evalRowsB",
+            "natToBools_evalRowsB_map",
+            "partnerCert_sound_answers",
+            "boolsToNat_natToBools",
+            "xorB_cancel_right",
+            "eq_of_boolAt_eq",
+            "partnerCert_sound_lower_bound",
+            "reduceNat_cons",
+            "reduceStep_eq",
+            "testBit_two_pow_eq",
+            "land_two_pow_bne_zero",
+            "land_two_pow_eq_zero_iff",
+            "xor_land_two_pow_eq_zero",
+            "reduceStep_xor_pow2",
+            "lowestBit_is_pow2",
+            "reduceNat_zero",
+            "reduceNat_xor",
+            "reduceNat_clears_pivots",
+            "reduceNat_eq_self_of_clear",
+            "reduceNat_mem_zero",
+            "validBasis_insertPivotNat",
+            "reduceNat_insertPivotNat_zero",
+            "reduceNat_insertPivotNat_self",
+            "inSpanNat_mono",
+            "reduceNat_xor_inSpan",
+            "foldl_insertPivotNat_spec",
+            "inSpanNat_iff_reduceNat_zero",
+            "coordsBasis_lt",
+            "reduceNat_evalBasis_zero",
+            "evalBasis_inj",
+            "evalBasis_coordsBasis",
+            "two_pow_le_imp_le",
+            "validBasis_length_le_of_kernel_imp",
+            "gf2RankNat_eq_of_span_eq",
+            "packBoolRow_eq_boolsToNat",
+            "mod_two_beq_one_eq_testBit_zero",
+            "natToBools_xor_eq",
+            "xor_lt_two_pow",
+            "packBoolRow_xorB",
+            "packBoolRow_replicate_false",
+            "inSpanNat_pack_xorComboB",
+            "dotB_natToBools_inSpan_false",
+            "unitDotSpecB_at",
+            "foldl_insertPivotNat_append_indep",
+            "mem_exists_listGetD",
+            "partnerCert_gf2RankB_additivity",
+            "rank_add_memory",
+            "control1_unfiltered_bell_1_to_4",
+            "control2_symplectic_loss_separates_m_partner_from_s_qm",
+            "control2_symplectic_loss_report_descent",
+            "complement_report_parity_obstruction",
+            "control3_complement_report_disagrees_200_odd_intervals"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+            "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
+              "commit": "ec59c495ba03f9afe8e3057cceb4d6e450addca9",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_happy_three_readings_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/happy_three_readings.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15040_happy_signed_reference.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15041",
+      "code": "HYPOTHESIS-H-T3-HAPPY-JOINT-AUDIT",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Complete 380-interval and 410-minimizer-pair HaPPY joint audit, 16 kernel-verified PartnerCert witnesses, and tie-sensitivity analysis (H_bridge slice 2/3)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "BlackHoles.HappyThreeReadings",
+          "source_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+          "receipt_file": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 138,
+          "theorems": [
+            "upd_lt",
+            "upd_eq",
+            "upd_gt",
+            "updList_updList",
+            "bfStep0_step_eq",
+            "bfStep0_eq_bestFor5",
+            "bfStep0_combine",
+            "bfStep0_shift",
+            "bfStep0_cost_le",
+            "fbStep0_eq",
+            "fbStep1_eq",
+            "fbStep2_eq",
+            "fbStep3_eq",
+            "foldBest32_eq_bestFor5",
+            "allMinMasks64OfCounts_eq_minMasksOfCounts",
+            "bool_eq_of_iff",
+            "sub_lt_iff_of_le",
+            "inIntFast_eq_inContiguousInterval",
+            "mod20_ge",
+            "inContiguousInterval_shift4",
+            "boundaryGens20Lit_eq_can",
+            "boundaryGens20Lit_eq_boundaryGens20",
+            "xorComboNat_go_nil",
+            "xorComboNat_go_acc",
+            "xorB_rep_false_left",
+            "xorComboB_eq_natToBools",
+            "listGetD_map_nat",
+            "dotB_append",
+            "dotB_4_mod16",
+            "dotB_4_mod16_eq",
+            "dotB_natToBools_20",
+            "unitDotSpecB_eq_enum",
+            "listEnumAux_map",
+            "verifyPartnerCertNat_sound",
+            "bdryColMasks40Lit_eq",
+            "and_xor_distrib_nat",
+            "xorComboNat_go_map_and",
+            "xorComboNat_map_and",
+            "xorComboNat_step",
+            "testBit_colMask_step",
+            "xorComboNat_testBit_eq_dotB",
+            "xorComboNat_bdry_testBit",
+            "xorComboNat_go_lt_pow2",
+            "xorComboNat_lt_pow2",
+            "bdry_lt_2_40",
+            "listEnumAux_append",
+            "listEnum_range_map",
+            "active_cols_iff_rowsA_zero",
+            "mincut76_masks_s_of",
+            "mincut76_masks_s0_ok",
+            "mincut76_masks_s1_ok",
+            "mincut76_masks_s2_ok",
+            "mincut76_masks_s3_ok",
+            "range20_eq_chunks",
+            "allIntervals380_eq_chunks",
+            "bestStep_fst",
+            "bestStep_base",
+            "minMasksOfCounts_fst_eq",
+            "intervalMincut_of_counts_eq",
+            "mincutChunk_eq_fast",
+            "pair_beq_same_snd",
+            "foldl_map_pair_len",
+            "d5Orbit_len_eq",
+            "d5SizesChunk_of_fast",
+            "filter_range4_ext",
+            "min_sub_max_add4",
+            "max_add4",
+            "blockOverlap20_lt16_fast",
+            "blockOverlap20_16_fast",
+            "aCountsFast_shift4",
+            "happyCounts_shift4",
+            "happyCounts_chunk_step",
+            "happyCounts_eq_fast",
+            "happyCountsFast_c0_ok",
+            "happyCounts_c0_ok",
+            "happyCounts_c1_ok",
+            "happyCounts_c2_ok",
+            "happyCounts_c3_ok",
+            "happyCounts_c4_ok",
+            "bestFor5Step_props",
+            "bestFor5_eq_steps",
+            "bestFor5_summary",
+            "insertSortedUnique_mem",
+            "insertSortedUnique_len_of_not_mem",
+            "mergeSortedNats_mem",
+            "mergeSortedNats_len_disj",
+            "minMasksOfCounts_summary",
+            "minMasksOfCounts_rot",
+            "list_foldl_ext_map",
+            "list_filter_len_ext_map",
+            "mincutChunkFast_of_shift",
+            "allIntervalsChunk_shift",
+            "mincutChunkFast_step",
+            "mincutFast_c0_ok",
+            "mincutFast_c1_ok",
+            "mincutFast_c2_ok",
+            "mincutFast_c3_ok",
+            "mincutFast_c4_ok",
+            "mincut_c0_ok",
+            "mincut_c1_ok",
+            "mincut_c2_ok",
+            "mincut_c3_ok",
+            "mincut_c4_ok",
+            "baseline_part1_ok",
+            "repDef5_ok",
+            "repEq6_ok",
+            "baseline_part4_ok",
+            "happy_baseline_380_410_and_d5_orbits_exact",
+            "witnessCert01_ok",
+            "witnessCert02_ok",
+            "witnessCert03_ok",
+            "witnessCert04_ok",
+            "witnessCert05_ok",
+            "witnessCert06_ok",
+            "witnessCert07_ok",
+            "witnessCert08_ok",
+            "witnessCert09_ok",
+            "witnessCert10_ok",
+            "witnessCert11_ok",
+            "witnessCert12_ok",
+            "witnessCert13_ok",
+            "witnessCert14_ok",
+            "witnessCert15_ok",
+            "witnessCert16_ok",
+            "witnessCerts16_specs_ok",
+            "witnessCerts16_all_valid",
+            "witnessCerts16_full_happy_binding_and_specs_ok",
+            "partnerCert_of_compact",
+            "witnessCerts16_all_partner_ok",
+            "list_take_map",
+            "list_drop_map",
+            "summarizeWitnessAuditsCore_meta",
+            "witnessCerts16_summary_core_ok",
+            "happy_witness_summary_eq",
+            "happy_witness_audit_exact",
+            "happy_baseline_380_410_exact",
+            "happy_allIntervals380_mincut_matches_minMasksNoMod",
+            "happy_witness_pairs_report_descent_bounds"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+            "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
+              "commit": "ec59c495ba03f9afe8e3057cceb4d6e450addca9",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_happy_three_readings_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/happy_three_readings.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15041_happy_joint_audit.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15042",
+      "code": "HYPOTHESIS-H-T3-HAPPY-MECHANISMS-ORBITS",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "HaPPY deficit mechanism classification, strict F_2 cohomology gate on star_6 vs C_3, |D_5| = 10 orbit partition, and TFQM / Gate 0 Regge-to-cut scope (H_bridge slice 3/3)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "BlackHoles.HappyThreeReadings",
+          "source_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+          "receipt_file": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 44,
+          "theorems": [
+            "allIntervalsChunk_s_lt_20",
+            "mem_of_contains_true",
+            "foldl_dedup_nodup_len",
+            "orb10_elt_inj",
+            "list_nodup_map_on",
+            "d5RawLen_ne_mod4",
+            "d5RawLen_eq_mod4_ok",
+            "d5RawLen_all_5_or_10",
+            "d5SizesChunk_of_raw",
+            "d5_c0_ok",
+            "d5_c1_ok",
+            "d5_c2_ok",
+            "d5_c3_ok",
+            "d5_c4_ok",
+            "baseline_part2_ok",
+            "d5GroupGenMap_ok",
+            "d5GroupStabRotMap_eq",
+            "d5GroupStabReflMap_eq",
+            "d5GroupStabNat_bounds",
+            "d5GroupStabRotNat_ok",
+            "d5GroupStabReflNat_ok",
+            "list_all_comp_fun",
+            "d5GroupStabRot_ok",
+            "d5GroupStabRefl_ok",
+            "baseline_part3_ok",
+            "happy_d5_orbits_and_covariance_reps",
+            "happy_witness_identities_ties_and_mechanisms",
+            "allBoolVecs_length",
+            "dotB_false5",
+            "star6_d0_section",
+            "star6_no_witness",
+            "checkCohomologyWitness_shapes_sound",
+            "malformed_cohomology_dim_rejected",
+            "cohomology_gate_star6_trivial_vs_c3_witness",
+            "bad_reflection_off_by_one_breaks_deficit",
+            "q_lit_lt",
+            "tfqm_renyi_defect_formula",
+            "q_sub_pos",
+            "q_pos_of_gt_one",
+            "tfqm_renyi_defect_pos_of_gt_one",
+            "tfqm_exact_renyi_defects_one_fourth_one_third_three_eighths",
+            "tfqm_code_orthogonal_codimensions",
+            "happy_disconnected_mutual_information_witnesses",
+            "gate0_regge_to_cut_scope_separation"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+            "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
+              "commit": "ec59c495ba03f9afe8e3057cceb4d6e450addca9",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_happy_three_readings_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/happy_three_readings.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N28",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15050",
+      "code": "HYPOTHESIS-H-T4-ENGINE-OBSTRUCTION-GATE",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Wave 2 Test 4 Lean adapter and anomalon#1715 provenance link: image-scoped Factor/MinResidue decision, Stage A/B separation, and F_2 dual-mask soundness (H_transfer; OWE-11000 stays open)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.EngineObstructionGate",
+          "source_file": "lean4/WitnessedDifference/EngineObstructionGate.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 35,
+          "theorems": [
+            "lookupRow_nil",
+            "mem_of_lookupRow_eq_some",
+            "lookupRow_eq_none_iff_not_mem_keys",
+            "lookupRow_append_of_some",
+            "lookupRow_append_of_none",
+            "factor_empty_over_empty_carrier",
+            "factor_unseen_none",
+            "factor_implies_fibre_constant",
+            "factor_minResidue_exclusive",
+            "minResidue_unique_pair",
+            "findCollisionJ_some",
+            "findCollisionJ_none",
+            "findMinCollisionFrom_some",
+            "findMinCollisionFrom_none",
+            "buildFactorRowsAux_spec",
+            "nonempty_factor_iff_fibre_constant",
+            "nonempty_minResidue_iff_not_fibre_constant",
+            "stageA_refusal_never_emits_stageB",
+            "stageB_total_when_stageA_ok",
+            "factor_iff_recoverable_and_descends",
+            "adapter_to_localGlobalObstructionSchema",
+            "adapter_r12_decideTable",
+            "xorList_map_xor",
+            "xorList_map_false",
+            "xorList_map_and_left",
+            "xorList_map_and_right",
+            "xorList_swap",
+            "dotF2_zero_left",
+            "dotF2_transpose",
+            "parity_dual_mask_sound",
+            "parity_solution_dual_mask_exclusive",
+            "cycle3_parity_dual_mask_witness",
+            "mermin_peres_parity_separation",
+            "conjunction_witness_obstruction_exclusive",
+            "conjunction_requires_both_positive"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+            "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs",
+              "commit": "5c5ff11cb3dc94b2aee2417963df01b26f207489",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_engine_obstruction_gate_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/engine_obstruction_gate.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N28"
           ],
           "all_docs_exist": true
         }

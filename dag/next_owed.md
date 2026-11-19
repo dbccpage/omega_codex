@@ -149,10 +149,10 @@ Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-11002 | 0 | 5 | Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descend… |
-| OWE-11000 | 0 | 3 | The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it re… |
+| OWE-11000 | 0 | 4 | The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it re… |
+| OWE-11004 | 0 | 2 | Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count |
 | OWE-121 | 0 | 1 | The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Aut… |
 | OWE-11003 | 0 | 1 | Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms |
-| OWE-11004 | 0 | 1 | Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count |
 
 ## B-AUDIT
 
