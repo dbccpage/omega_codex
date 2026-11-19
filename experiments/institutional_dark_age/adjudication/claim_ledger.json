@@ -1,0 +1,161 @@
+{
+  "schema": "claim-adjudication-ledger/1",
+  "repo_anchor": "dbccpage/omega_codex@40baab7b09c37182eba90b447afddadae48c2daa",
+  "vocabulary_rule": "terms_not_admission",
+  "claims": [
+    {
+      "id": "CL-01",
+      "source": "dossier / institutional_dark_age_review.md",
+      "quantified_statement": "On finite nonempty K with decidable equality and predeclared q: K -> A, a decoder d: R -> A exists iff r is fiber-constant for q on K.",
+      "assumptions": ["T-02", "T-03"],
+      "upstream_anchor": "InstitutionsCore.recoverable_iff_fiber_constant",
+      "check_status": "verified_lean_and_rust",
+      "category": "already_in_omega_codex",
+      "evidence_label": "PROVED",
+      "disposition": "RETAIN_NARROWED"
+    },
+    {
+      "id": "CL-02",
+      "source": "dossier / R2",
+      "quantified_statement": "Duplicate witnesses preserve split fibers; narrative linking copy volume to lowered intelligence has no model basis.",
+      "assumptions": ["T-02"],
+      "upstream_anchor": "Papers009to014.duplicated_witnesses_cannot_resolve_split_fiber",
+      "check_status": "split_persistence_verified; volume_thesis_refuted",
+      "category": "split_theorem_vs_refuted_narrative",
+      "evidence_label": "REFUTED_FOR_VOLUME_THESIS",
+      "disposition": "SPLIT_RETAIN_NARROW_REJECT_NARRATIVE"
+    },
+    {
+      "id": "CL-03",
+      "source": "dossier / R1 / Grok R2",
+      "quantified_statement": "Grok R2 high-bit->parity fails on {0,1}; minimal 3-state {L,M,R} 3-cut chain gives 2->1->0 recovery.",
+      "assumptions": ["T-02", "T-03"],
+      "upstream_anchor": "InstitutionsCore",
+      "check_status": "lean_3_theorems_and_rust_exhaustive_min_size_3",
+      "category": "counterexample_and_minimal_witness",
+      "evidence_label": "FORMALLY CHECKED",
+      "disposition": "REJECT_GROK_R2_RETAIN_3STATE"
+    },
+    {
+      "id": "CL-04",
+      "source": "dossier / R4 / AST-01 / REPAIR-01",
+      "quantified_statement": "With unticked cover on M and protected ArchiveRoot + injective Mail, 2-attempt bounded retry rescues M WriteDenied -> Append [0,1] at 1 total read debit while erased/forged/denied fail distinctly; R1 copy multiplicity & Cut-3 dest leak conceded.",
+      "assumptions": ["T-02", "T-03", "T-05", "T-08", "T-09"],
+      "upstream_anchor": "InstitutionalCorrection; CheckedArchive",
+      "check_status": "lean_15_theorems_rust_5of5_repair01_retry",
+      "category": "candidate_derivation_CAND-01",
+      "evidence_label": "FORMALLY CHECKED",
+      "disposition": "RETAIN_REPAIRED_CORE"
+    },
+    {
+      "id": "CL-05",
+      "source": "dossier / AST-02 / REPAIR-01",
+      "quantified_statement": "Weighted set cover + Strict vs SignedOff 2-case split + G/F/T comparator hierarchy under path and union bills (W4: 3/3 vs 3/3 vs 2/3; per_fiber: inf vs 1 vs 1; unlock: inf vs inf vs 2).",
+      "assumptions": ["T-02", "T-03", "T-04", "T-06", "T-07"],
+      "upstream_anchor": "AdaptiveQueries; ReportClosure; DER-13002; DER-13004",
+      "check_status": "lean_9_theorems_rust_comparators_repair01_plans_ast02",
+      "category": "candidate_derivation_CAND-03",
+      "evidence_label": "FORMALLY CHECKED",
+      "disposition": "RETAIN_FINITE_HIERARCHY"
+    },
+    {
+      "id": "CL-06",
+      "source": "dossier / AST-02",
+      "quantified_statement": "Pair-cover characterizes global panel; bundle bans yield 3-case impossibility without uniformly bad pair.",
+      "assumptions": ["T-02", "T-06"],
+      "upstream_anchor": "ReportClosure.closure_iff",
+      "check_status": "lean_observer_completion_verified",
+      "category": "already_in_omega_codex_plus_witness",
+      "evidence_label": "FORMALLY CHECKED",
+      "disposition": "RETAIN"
+    },
+    {
+      "id": "CL-07",
+      "source": "dossier / R5 / AST-04 narrow",
+      "quantified_statement": "Keyed Cut-1 archive retains public {A,B} recovery across Cuts 1-3; 3-way split separates missing data, broken key correspondence / coherent unpinned forgery, and 0-debit AccessDenied.",
+      "assumptions": ["T-05"],
+      "upstream_anchor": "CheckedArchive; Papers009to014",
+      "check_status": "lean_archive_and_root_theorems_rust_root_pin",
+      "category": "candidate_derivation_CAND-02",
+      "evidence_label": "FORMALLY CHECKED",
+      "disposition": "RETAIN_WITH_PROTECTED_ROOT_REJECT_PUBLIC_LOSS"
+    },
+    {
+      "id": "CL-08",
+      "source": "dossier / R3 / Grok R3",
+      "quantified_statement": "qA && qB fails everywhere; unticked cover on M yields valid false consensus on B.",
+      "assumptions": ["T-02", "T-03"],
+      "upstream_anchor": "InstitutionalCorrection",
+      "check_status": "lean_witness_band_M_falsifies_unticked_B",
+      "category": "counterexample_and_replacement",
+      "evidence_label": "FORMALLY CHECKED",
+      "disposition": "REJECT_AND_CONJUNCTION_RETAIN_UNTICKED_M"
+    },
+    {
+      "id": "CL-09",
+      "source": "dossier",
+      "quantified_statement": "Timed/budgeted plan splits & guarded spend invariance hold in 40baab7b; civilizational irreversibility unsupported.",
+      "assumptions": ["T-04"],
+      "upstream_anchor": "AdaptiveQueries.timed_feasible_split; CertifiedGuardedTransitionPlanner",
+      "check_status": "upstream_lean_replayed",
+      "category": "already_in_omega_codex_vs_conjecture",
+      "evidence_label": "PROVED",
+      "disposition": "RETAIN_FINITE_TIMING_REJECT_NARRATIVE"
+    },
+    {
+      "id": "CL-10",
+      "source": "dossier / R6 / Grok Q4",
+      "quantified_statement": "Precommitment blocks selective-K gaming; Grok Q4 arbitrary split-rate for any r refuted by injective r=[0,1,2]; AST-03 adequacy open.",
+      "assumptions": ["T-02", "T-10"],
+      "upstream_anchor": "Papers009to014.scopedWarrant_weakening",
+      "check_status": "counterexample_r012_verified; ast03_not_run",
+      "category": "refutation_and_open_question",
+      "evidence_label": "CONJECTURE",
+      "disposition": "WEAKEN_DEFER_AST03"
+    },
+    {
+      "id": "CL-11",
+      "source": "dossier / R7 / AST-08 / REPAIR-01",
+      "quantified_statement": "Unconditional capability diagnosis from public sort, grant register (when credit=0), or schema inventory (under StaleKeep) is impossible; repair != prior-retention diagnosis.",
+      "assumptions": ["T-09", "T-10"],
+      "upstream_anchor": "InquiryBoundary.present_can_be_invalid",
+      "check_status": "lean_3_theorems_rust_test_case7_conceded_in_repair01",
+      "category": "candidate_derivation_CAND-04",
+      "evidence_label": "FORMALLY CHECKED",
+      "disposition": "RETAIN_LIMITATION_CONCEDE_UNCONDITIONAL_DIAGNOSIS"
+    },
+    {
+      "id": "CL-12",
+      "source": "dossier / AST-06",
+      "quantified_statement": "omega_codex 40baab7b Lean modules compile (14 jobs); der_13010 has symbol-name drift & SuppressionEdition omits distinct-voice guard; live 27-case strong comparator benchmark NOT_RUN.",
+      "assumptions": ["T-01"],
+      "upstream_anchor": "der_13010; SuppressionEdition; blind_source.rs",
+      "check_status": "lean_build_pass_and_source_audit; live_bench_not_run",
+      "category": "source_audit_and_queued_followup",
+      "evidence_label": "SOURCE-REPORTED",
+      "disposition": "WEAKEN_REPORT_DRIFT_QUEUE_AST06"
+    },
+    {
+      "id": "CL-13",
+      "source": "dossier / AST-07 / sources",
+      "quantified_statement": "Empirical 100-article news pilot & rhetorical causal claim linking information volume to lower intelligence.",
+      "assumptions": ["T-11"],
+      "upstream_anchor": "none",
+      "check_status": "not_run",
+      "category": "rejected_rhetoric_and_queued_empirical",
+      "evidence_label": "REFUTED",
+      "disposition": "REJECT_CAUSAL_RHETORIC_LEAVE_AST07_NOT_RUN"
+    },
+    {
+      "id": "AST08-ADV-08",
+      "source": "AST-08 / REPAIR-01",
+      "quantified_statement": "colludingReport i w = !w is invertible via Bool.not, so literal un-inverted decoding fails without being an information-theoretic lower bound; store self-digest misses coherent replacement unless checked against separately protected ArchiveRoot.",
+      "assumptions": ["T-05"],
+      "upstream_anchor": "InstitutionalCorrection.lean:770-794; CheckedArchive",
+      "check_status": "lean_and_rust_verified",
+      "category": "adversarial_scope_correction",
+      "evidence_label": "FORMALLY CHECKED",
+      "disposition": "RETAIN_EXPLICITLY"
+    }
+  ]
+}
