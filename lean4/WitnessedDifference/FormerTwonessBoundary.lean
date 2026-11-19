@@ -45,10 +45,12 @@ namespace WitnessedDifference.FormerTwonessBoundary
 
 open Unnamed (Ends)
 open WitnessedDifference.ApartnessSchemaPrices (DNE)
-open WitnessedDifference.FormerClosure (W Formed atMostOne_plift atMostOne_w formed_atMostOne)
+open WitnessedDifference.FormerClosure
+  (W Formed atMostOne_plift atMostOne_w formed_atMostOne
+   sigma_index_needed pi_fibres_needed wtype_shape_needed)
 open WitnessedDifference.TwonessSupply
   (AtMostOne Two ne_iff_bool_embeds two_iff_bool_embeds atMostOne_of_onto atMostOne_quot
-   bool_two sum_two option_two prop_two)
+   bool_two sum_two option_two prop_two not_two_of_atMostOne floor_supply_iff_bool_embeds)
 
 /-- Explicit off-diagonal pair supply (`S1_off_diagonal_pair_witness` shape on `A : Type`). -/
 def OffDiagonalPair (A : Type) : Prop :=
@@ -336,5 +338,93 @@ theorem not_atMostOne_to_offDiagonal_iff_dne :
     apply dne (x = y)
     intro hne
     exact hno ⟨x, y, hne⟩
+
+/-! ## Five entry readings, and the side conditions that let two points in -/
+
+/-- Inhabited irreflexive relation on `A`, the fourth entry reading of the frozen claim. -/
+def IrreflWitness (A : Type) : Prop :=
+  ∃ r : A → A → Prop, NineReadings.Irrefl r ∧ ∃ x y : A, r x y
+
+/-- Image of some map whose subtype fails `AtMostOne`, the fifth entry reading. -/
+def ImageNotAtMostOne (A : Type) : Prop :=
+  ∃ (B : Type) (f : B → A), ¬ AtMostOne { a : A // ∃ b : B, f b = a }
+
+/-- `Two`, an off-diagonal pair, an injective `Bool` map, an injective `Sum Unit Unit` map,
+and an inhabited irreflexive relation agree for every `A : Type`, with no choice principle. -/
+theorem constructive_twoness_entry (A : Type) :
+    (Two A ↔ OffDiagonalPair A) ∧
+      (Two A ↔ BoolEmbeds A) ∧
+      (Two A ↔ SumUnitEmbeds A) ∧
+      (Two A ↔ IrreflWitness A) := by
+  have hentry := twoness_entry_equivalences A
+  refine ⟨Iff.rfl, two_iff_bool_embeds A, (two_iff_bool_embeds A).trans hentry.2.1, ?_⟩
+  exact (two_iff_bool_embeds A).trans (floor_supply_iff_bool_embeds A).symm
+
+theorem oneClosed_no_irrefl_witness {A : Type} (hc : OneClosed A) : ¬ IrreflWitness A := by
+  intro h
+  exact not_two_of_atMostOne (oneClosed_atMostOne hc) ((constructive_twoness_entry A).2.2.2.mpr h)
+
+theorem imageNotAtMostOne_of_two {A : Type} (h : Two A) : ImageNotAtMostOne A := by
+  obtain ⟨x, y, hxy⟩ := h
+  let f : Bool → A := fun b => cond b y x
+  refine ⟨Bool, f, ?_⟩
+  intro hat
+  exact hxy (congrArg Subtype.val (hat ⟨x, ⟨false, rfl⟩⟩ ⟨y, ⟨true, rfl⟩⟩))
+
+theorem imageNotAtMostOne_iff_not_atMostOne {A : Type} :
+    ImageNotAtMostOne A ↔ ¬ AtMostOne A := by
+  constructor
+  · rintro ⟨_, _, hnot⟩ hat
+    apply hnot
+    intro u v
+    exact Subtype.ext (hat u.val v.val)
+  · intro hnot
+    refine ⟨A, id, ?_⟩
+    intro hat
+    apply hnot
+    intro x y
+    exact congrArg Subtype.val (hat ⟨x, ⟨x, rfl⟩⟩ ⟨y, ⟨y, rfl⟩⟩)
+
+/-- Sending `ImageNotAtMostOne A` to `Two A` for every `A` is equivalent to `DNE`.
+The frozen five-way reading is therefore not a zero-choice equivalence. -/
+theorem imageNotAtMostOne_to_two_schema_iff_dne :
+    (∀ A : Type, ImageNotAtMostOne A → OffDiagonalPair A) ↔ DNE := by
+  constructor
+  · intro h
+    refine (not_atMostOne_to_offDiagonal_iff_dne).mp ?_
+    intro A hna
+    exact h A ((imageNotAtMostOne_iff_not_atMostOne).mpr hna)
+  · intro dne A himg
+    obtain ⟨_, _, hnot⟩ := himg
+    obtain ⟨u, v, huv⟩ := (not_atMostOne_to_offDiagonal_iff_dne).mpr dne _ hnot
+    exact ⟨u.val, v.val, fun eq => huv (Subtype.ext eq)⟩
+
+/-- `Two A ↔ ImageNotAtMostOne A` for every `A` holds exactly when `DNE` holds.
+One direction, `Two` to `ImageNotAtMostOne`, is `imageNotAtMostOne_of_two` and uses no choice. -/
+theorem two_iff_imageNotAtMostOne_schema_iff_dne :
+    (∀ A : Type, Two A ↔ ImageNotAtMostOne A) ↔ DNE := by
+  constructor
+  · intro h
+    refine imageNotAtMostOne_to_two_schema_iff_dne.mp ?_
+    intro A himg
+    exact (h A).mpr himg
+  · intro dne A
+    refine ⟨imageNotAtMostOne_of_two, ?_⟩
+    intro himg
+    exact (imageNotAtMostOne_to_two_schema_iff_dne.mpr dne) A himg
+
+/-- Dropping `OneClosed` on a `Sigma` index, a `Pi` fibre, or a `W` shape admits two points,
+so those carriers lie outside `OneClosed`. -/
+theorem dropped_side_conditions_outside_oneClosed :
+    ¬ OneClosed (Σ _ : Bool, Unit) ∧
+      ¬ OneClosed (∀ _ : Unit, Bool) ∧
+      ¬ OneClosed (W Bool (fun _ => Empty)) := by
+  refine ⟨?_, ?_, ?_⟩
+  · intro h
+    exact not_two_of_atMostOne (oneClosed_atMostOne h) sigma_index_needed
+  · intro h
+    exact not_two_of_atMostOne (oneClosed_atMostOne h) pi_fibres_needed
+  · intro h
+    exact not_two_of_atMostOne (oneClosed_atMostOne h) wtype_shape_needed
 
 end WitnessedDifference.FormerTwonessBoundary

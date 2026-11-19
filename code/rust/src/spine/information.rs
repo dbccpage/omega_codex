@@ -97,6 +97,7 @@ pub mod higher_categories_stage4;
 pub mod cohomology_stage5;
 pub mod quantum_stage6;
 pub mod relativity_stage7;
+pub mod reasoning_gates_stage8;
 pub mod report_descent;
 pub mod report_closure;
 pub mod gaussian_readout;
