@@ -43775,3 +43775,87 @@ In lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, c
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_15033_random_2d_order.md) · [Lean](../lean4/WitnessedDifference/LorentzSprinklingObstruction.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json) · [Rust module](../code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Built on: [DER-12610](#der-12610), [DER-12612](#der-12612), [DER-15032](#der-15032)
+
+<a id="der-15020"></a>
+
+## DER-15020 · Regime A reasoning refinement: residue monotonicity, separating-step progress, sharp n-1 worst case, and decreasing-multiplicity optimal binary coding (H_refinement reasoning leg)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Internal metatheory
+
+In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c, claim_version v1, dependencies within propext and Quot.sound): certifies zero-residue recoverability equivalence, residue monotonicity and separating-step drop R' + 2 <= R with c + 1 <= c' <= n, continuation-policy termination in at most n - classCount F_0 steps matched sharply at t = n - 1 by singletonPrefix, exact binary transcript lower bound minBits(maxFibreValues F a) <= b, constructive decreasing-multiplicity alternatingBit achieving simultaneous 2*R' <= R and 2*D' <= D + 1 with 2^t R_t <= R_0, normalized rational rate R_t / n^2 <= 1 / 2^t <= 1 / t, exact optimal termination at t = minBits D, and the n = 20 multiplicity-imbalance countercheck (R_0 = 332, naive split = 204 > 166, alternatingBit = 132 <= 166). Scoped strictly as labelled-table coding on fixed Fin n.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_15020_residue_refinement.md) · [Lean](../lean4/WitnessedDifference/ResidueRefinement.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json) · [Rust module](../code/rust/src/spine/information/residue_refinement.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_residue_refinement.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-13004](#der-13004), [DER-13002](#der-13002), [DER-13010](#der-13010), [TFQ-0617](#tfq-0617)
+
+<a id="der-15021"></a>
+
+## DER-15021 · Regime B fixed-population sample coverage bounds vs Regime C row-preserving record-growth drift stalls (H_refinement reasoning leg)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Internal metatheory
+
+In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c, claim_version v1, dependencies within propext and Quot.sound): certifies constructive Option Int sampleDecode soundness, visited exactness, unvisitedCount monotonicity, sharp n - w_min + 1 distinct-draw coverage, exact rational Bernoulli hyperbolic bounds (1 - p)^N <= 1 / (1 + N p) across three explicitly separated miss measures (named-fibre miss, expected missing mass, and c-scaled all-fibre union miss with the c = 2 equiprobable countercheck refuting the unscaled bound), and without-replacement binomial domination C(n - w, N) n^N <= C(n, N) (n - w)^N; contrasts Regime C record-append accounting R_{N+1} = R_N + 2 * conflictsWithLast, duplicate-channel stall R_t = 2, quadratic drift return family R_N = N(N - 1) refuting every C / N^k (k >= 1) polynomial decay bound, and fixed-capacity b-bit modulo collision.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_15021_sample_vs_drift.md) · [Lean](../lean4/WitnessedDifference/ResidueRefinement.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json) · [Rust module](../code/rust/src/spine/information/residue_refinement.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_residue_refinement.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-13004](#der-13004), [DER-13002](#der-13002), [TFQ-0617](#tfq-0617), [DER-15020](#der-15020)
+
+<a id="der-15022"></a>
+
+## DER-15022 · Exploratory finite operational continuation recovery and minimal supplementary channel cardinality (H_participation operational slice; OWE-11004 stays open)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Internal metatheory
+
+In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c exploratory operational slice, claim_version v1, dependencies within propext and Quot.sound): certifies constructive continuation descent equivalence via bounded lookup findContinuation, joint supplementary recovery equivalence, the exact pigeonhole cardinality lower bound j <= m via ReportDescent.fin_injective_le, and minimal-cardinality witnesses at n = 2 (m_min = 2) and n = 3 (m_min = 3). Carries zero interpretive or experiential claims; OWE-11004 stays strictly open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_15022_continuation_recovery.md) · [Lean](../lean4/WitnessedDifference/ResidueRefinement.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json) · [Rust module](../code/rust/src/spine/information/residue_refinement.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_residue_refinement.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-13004](#der-13004), [DER-13002](#der-13002), [DER-15020](#der-15020) · Bears on: [OWE-11004](#owe-11004)
+
+<a id="der-15040"></a>
+
+## DER-15040 · Signed 20-qubit HaPPY stabilizer reference, Bell contraction Y^T = -Y, frozen PartnerCert ReportDescent bounds, and three discriminating controls (H_bridge slice 1/3)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 1/3, claim_version v1, dependencies within propext and Quot.sound): constructs the phase-carrying Z/4 signed Pauli group checked against 2 x 2 Gaussian-integer matrices, establishes canonicalSignedGens20 consistency with unsigned boundaryGens20, zero-contraction Bell refusal, 6-pentagon sewing, and the Y^T = -Y transpose requirement; certifies PartnerCert ReportDescent Answers upper and 2^M_partner <= K lower memory bounds and rank-deficit identities; and verifies Controls 1..3 (unfiltered Bell wires c = 1..4, two-wire symplectic separation M_partner = 0 vs S_QM = 1 at t = 1, and literal complement-report parity disagreement on all 200 odd intervals).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_15040_happy_signed_reference.md) · [Lean](../lean4/BlackHoles/HappyThreeReadings.lean) · [Lean receipt](../dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json) · [Rust module](../code/rust/src/spine/information/happy_three_readings.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_happy_three_readings.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-12801](#der-12801), [DER-13002](#der-13002), [DER-13004](#der-13004), [DER-14502](#der-14502), [TFQ-0617](#tfq-0617)
+
+<a id="der-15041"></a>
+
+## DER-15041 · Complete 380-interval and 410-minimizer-pair HaPPY joint audit, 16 kernel-verified PartnerCert witnesses, and tie-sensitivity analysis (H_bridge slice 2/3)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 2/3, claim_version v1, dependencies within propext and Quot.sound): reconciles all 380 contiguous proper boundary intervals (340 equalities, 40 unit deficits, cut histogram [50, 90, 110, 100, 30], deficit lengths [5, 10, 10, 10, 5]) with all 410 minimizing (start, len, mask) pairs across 64 bulk masks per interval (30 tied intervals, 70 deficit minimizer pairs); certifies 16 compact PartnerCert witnesses bound to minMasksNoMod and buildCutSidesCached with 2^M_partner <= K lower bounds over Fin (2^20); and separates tie invariance of M_partner from tie asymmetry of (u, v) and side-B probe defect d_0_b. Exhaustively verified in Rust across all 410/410 pairs.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_15041_happy_joint_audit.md) · [Lean](../lean4/BlackHoles/HappyThreeReadings.lean) · [Lean receipt](../dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json) · [Rust module](../code/rust/src/spine/information/happy_three_readings.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_happy_three_readings.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-12801](#der-12801), [DER-13002](#der-13002), [DER-13004](#der-13004), [DER-15040](#der-15040)
+
+<a id="der-15042"></a>
+
+## DER-15042 · HaPPY deficit mechanism classification, strict F_2 cohomology gate on star_6 vs C_3, |D_5| = 10 orbit partition, and TFQM / Gate 0 Regge-to-cut scope (H_bridge slice 3/3)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 3/3, claim_version v1, dependencies within propext and Quot.sound): classifies all 70/70 Rust deficit pairs and 8 Lean orbit representatives as Mechanism A (c_grav - dim E = 1) paired with Mechanism C (E-probe collision d_0_e = 1) with zero redundancy (dim ker f = 0), zero symplectic pairing (t = 0), and zero global collision (d_0_all = 0); verifies H^1(star_6; F_2) = 0 against positive C_3 and twoLoopOneFace cohomology witnesses; certifies |D_5| = 10 invariance, 5 deficit orbits [10, 10, 5, 10, 5], covariance, and the reflection off-by-one control; and ports TFQM@8938928218 Renyi defect / codimension algebra and Gate 0 W_6 Regge squared-area separation 9/8 vs 3/2 over Q.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md) · [Lean](../lean4/BlackHoles/HappyThreeReadings.lean) · [Lean receipt](../dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json) · [Rust module](../code/rust/src/spine/information/happy_three_readings.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_happy_three_readings.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-12801](#der-12801), [DER-14502](#der-14502), [TFQ-0617](#tfq-0617), [DER-15009](#der-15009), [DER-15040](#der-15040), [DER-15041](#der-15041)
+
+<a id="der-15050"></a>
+
+## DER-15050 · Wave 2 Test 4 Lean adapter and anomalon#1715 provenance link: image-scoped Factor/MinResidue decision, Stage A/B separation, and F_2 dual-mask soundness (H_transfer; OWE-11000 stays open)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Internal metatheory
+
+In lean4/WitnessedDifference/EngineObstructionGate.lean (Wave 2 Test 4, claim_version v1, 35 checked theorems, dependencies within propext and Quot.sound): defines image-scoped deduplicated Factor q a (none on unseen reports, valid over Empty at n = 0), unique lex-first MinResidue q a, total constructive decideTable, and 3-way Stage A / Stage B separation; constructs explicit adapters to ReportClosure.Recoverable, ReportDescent.Descends, and LocalGlobalObstructionSchema.reasoningClosureInstance verified on r12 vs a3; certifies F_2 parity dual-mask soundness, C_3 and 6x9 Mermin-Peres witnesses, and declared conjunction soundness; and binds cross-repo provenance to anomalon Draft PR #1715 (da87c7b3dea, frozen 60-case benchmark Total=60, TP=21, TN=39, FP=0, FN=0) with pinned git blob 17dab78b:dag/derivation_dag.json SHA-256 verification. OWE-11000 stays explicitly open pending merge and deployment onto anomalon main.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_15050_engine_obstruction_gate.md) · [Lean](../lean4/WitnessedDifference/EngineObstructionGate.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json) · [Rust module](../code/rust/src/spine/information/engine_obstruction_gate.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-13000](#der-13000), [DER-13002](#der-13002), [DER-13004](#der-13004), [DER-14502](#der-14502) · Bears on: [OWE-11000](#owe-11000)

@@ -187,7 +187,7 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
     assert_eq!(s.catalog_terms, 114);
     assert_eq!(s.catalog_open_terms, 93);
     assert_eq!(s.catalog_retired_terms, 21);
-    assert_eq!(s.s0_lean_core_host_holders, 980);
+    assert_eq!(s.s0_lean_core_host_holders, 987);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2596);
     assert_eq!(s.ready_obligations, 2240);
@@ -644,6 +644,25 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "dag/derivations/08_spine/der_15031_boost_escape_lattice.md",
         "dag/derivations/08_spine/der_15032_uniform_grid_sprinkling.md",
         "dag/derivations/08_spine/der_15033_random_2d_order.md",
+        "code/rust/src/spine/information/residue_refinement.rs",
+        "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+        "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
+        "lean4/WitnessedDifference/ResidueRefinement.lean",
+        "dag/derivations/08_spine/der_15020_residue_refinement.md",
+        "dag/derivations/08_spine/der_15021_sample_vs_drift.md",
+        "dag/derivations/08_spine/der_15022_continuation_recovery.md",
+        "code/rust/src/spine/information/happy_three_readings.rs",
+        "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+        "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
+        "lean4/BlackHoles/HappyThreeReadings.lean",
+        "dag/derivations/08_spine/der_15040_happy_signed_reference.md",
+        "dag/derivations/08_spine/der_15041_happy_joint_audit.md",
+        "dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md",
+        "code/rust/src/spine/information/engine_obstruction_gate.rs",
+        "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+        "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs",
+        "lean4/WitnessedDifference/EngineObstructionGate.lean",
+        "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md",
     ] {
         let text = src
             .read_text(rel)?
