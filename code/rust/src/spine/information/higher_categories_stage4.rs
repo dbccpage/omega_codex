@@ -291,7 +291,7 @@ impl CompactBij {
                     reason: "CompactBij failed two-sided inverse law",
                 });
             }
-            i += 1;
+            i = ck_add(i, 1, "CompactBij validate step")?;
         }
         while i < 6 {
             if *self.fwd.get(i).ok_or(Refused::InvalidModel {
@@ -305,7 +305,7 @@ impl CompactBij {
                     reason: "CompactBij non-zero padding outside 0..size",
                 });
             }
-            i += 1;
+            i = ck_add(i, 1, "CompactBij validate pad step")?;
         }
         Ok(())
     }
@@ -1516,42 +1516,51 @@ impl FiniteHFamily {
         objects: Vec<HeteroFamilyObj>,
         arrows: Vec<DeclaredFamilyArrow>,
     ) -> Result<FiniteHFamily, Refused> {
-        if objects.is_empty() || objects.len() > 8 {
+        let fam = FiniteHFamily { objects, arrows };
+        fam.validate()?;
+        Ok(fam)
+    }
+
+    /// Validate domain caps, lawful object observers, and valid arrow `FiniteWPath`
+    /// isomorphisms matching their declared source/target objects.
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.objects.is_empty() || self.objects.len() > 8 {
             return Err(Refused::DomainBound {
                 param: "hfamily_objects",
-                given: objects.len(),
+                given: self.objects.len(),
                 max: 8,
             });
         }
-        if arrows.len() > 12 {
+        if self.arrows.len() > 12 {
             return Err(Refused::DomainBound {
                 param: "hfamily_arrows",
-                given: arrows.len(),
+                given: self.arrows.len(),
                 max: 12,
             });
         }
-        for obj in &objects {
+        for obj in &self.objects {
             if !obj.obs.is_lawful()? {
                 return Err(Refused::InvalidModel {
                     reason: "FiniteHFamily object observer is not lawful",
                 });
             }
         }
-        for arr in &arrows {
+        for arr in &self.arrows {
             arr.iso.validate_checked()?;
-            let src_obj = slice_ref(&objects, arr.src, "FiniteHFamily arrow src")?;
-            let tgt_obj = slice_ref(&objects, arr.tgt, "FiniteHFamily arrow tgt")?;
+            let src_obj = slice_ref(&self.objects, arr.src, "FiniteHFamily arrow src")?;
+            let tgt_obj = slice_ref(&self.objects, arr.tgt, "FiniteHFamily arrow tgt")?;
             if *arr.iso.src() != src_obj.obs || *arr.iso.tgt() != tgt_obj.obs {
                 return Err(Refused::InvalidModel {
                     reason: "FiniteHFamily arrow iso endpoints do not match declared objects",
                 });
             }
         }
-        Ok(FiniteHFamily { objects, arrows })
+        Ok(())
     }
 
     /// All admissible pairs `NonZeroPair(obs_a)` at object `obj_idx`.
     pub fn nonzero_pairs(&self, obj_idx: usize) -> Result<Vec<(usize, usize)>, Refused> {
+        self.validate()?;
         let obj = slice_ref(&self.objects, obj_idx, "nonzero_pairs obj")?;
         let mut pairs = Vec::new();
         for t in 0..obj.obs.n {
@@ -1584,6 +1593,7 @@ pub struct FiniteWalk {
 impl FiniteWalk {
     /// Empty walk `Walk.nil a`.
     pub fn nil(family: &FiniteHFamily, obj: usize) -> Result<FiniteWalk, Refused> {
+        family.validate()?;
         let _ = slice_ref(&family.objects, obj, "FiniteWalk::nil obj")?;
         Ok(FiniteWalk {
             src: obj,
@@ -1594,6 +1604,7 @@ impl FiniteWalk {
 
     /// Single forward arrow walk `Walk.fwd h (Walk.nil tgt)`.
     pub fn one_fwd(family: &FiniteHFamily, arrow_idx: usize) -> Result<FiniteWalk, Refused> {
+        family.validate()?;
         let arr = slice_ref(&family.arrows, arrow_idx, "FiniteWalk::one_fwd arrow")?;
         Ok(FiniteWalk {
             src: arr.src,
@@ -1604,6 +1615,7 @@ impl FiniteWalk {
 
     /// Single backward arrow walk `Walk.bwd h (Walk.nil src)`.
     pub fn one_bwd(family: &FiniteHFamily, arrow_idx: usize) -> Result<FiniteWalk, Refused> {
+        family.validate()?;
         let arr = slice_ref(&family.arrows, arrow_idx, "FiniteWalk::one_bwd arrow")?;
         Ok(FiniteWalk {
             src: arr.tgt,
@@ -1654,6 +1666,7 @@ impl FiniteWalk {
 
     /// Interpret `self` as a witnessed 1-path `walkIso : Walk D a b -> WPath (obs a) (obs b)`.
     pub fn walk_iso(&self, family: &FiniteHFamily) -> Result<FiniteWPath, Refused> {
+        family.validate()?;
         let src_obj = slice_ref(&family.objects, self.src, "walk_iso src")?;
         let tgt_obj = slice_ref(&family.objects, self.tgt, "walk_iso tgt")?;
         let mut cur_obj = self.src;
@@ -1737,6 +1750,7 @@ pub fn verify_respects_equations(
     family: &FiniteHFamily,
     equations: &[WalkEquation],
 ) -> Result<Vec<FiniteWPath2>, Refused> {
+    family.validate()?;
     let mut witnesses = Vec::with_capacity(equations.len());
     for (eq_idx, eq) in equations.iter().enumerate() {
         if eq.left.src != eq.right.src || eq.left.tgt != eq.right.tgt {
@@ -1783,6 +1797,7 @@ pub fn enumerate_bounded_walks(
     family: &FiniteHFamily,
     max_len: usize,
 ) -> Result<Vec<FiniteWalk>, Refused> {
+    family.validate()?;
     if max_len > 4 {
         return Err(Refused::DomainBound {
             param: "walk_max_len",
@@ -1839,6 +1854,7 @@ pub fn enumerate_bounded_walks(
 pub fn enumerate_natural_sections(
     family: &FiniteHFamily,
 ) -> Result<Vec<Vec<(usize, usize)>>, Refused> {
+    family.validate()?;
     let mut pair_choices: Vec<Vec<(usize, usize)>> = Vec::with_capacity(family.objects.len());
     for obj_idx in 0..family.objects.len() {
         pair_choices.push(family.nonzero_pairs(obj_idx)?);

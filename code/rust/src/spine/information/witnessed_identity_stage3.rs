@@ -2012,6 +2012,11 @@ pub fn transport_pair_readout(
 /// Canonical `Aut(P)`-orbit report `q : 0..n -> usize`, sending each carrier point `x`
 /// to the minimum carrier index `G.car.fwd[x]` over all `G in Aut(P)`.
 pub fn aut_orbit_report(p: &Stage3DiffObs) -> Result<Vec<usize>, Refused> {
+    if !p.is_lawful()? {
+        return Err(Refused::InvalidModel {
+            reason: "aut_orbit_report requires lawful Stage3DiffObs",
+        });
+    }
     let auts = p.automorphisms_checked()?;
     if auts.is_empty() {
         return Err(Refused::InvalidModel { reason: "aut_orbit_report saw empty Aut(P)" });
@@ -2033,6 +2038,11 @@ pub fn aut_orbit_report(p: &Stage3DiffObs) -> Result<Vec<usize>, Refused> {
 /// Verify the `IsOrbitReport` contract: `q[x] == q[y]` iff there exists `G in Aut(P)`
 /// with `G.car.fwd[x] == y`.
 pub fn verify_is_orbit_report(p: &Stage3DiffObs, q: &[usize]) -> Result<bool, Refused> {
+    if !p.is_lawful()? {
+        return Err(Refused::InvalidModel {
+            reason: "verify_is_orbit_report requires lawful Stage3DiffObs",
+        });
+    }
     if q.len() != p.n {
         return Err(Refused::InvalidModel { reason: "verify_is_orbit_report length mismatch" });
     }
@@ -2059,6 +2069,11 @@ pub fn verify_is_orbit_report(p: &Stage3DiffObs, q: &[usize]) -> Result<bool, Re
 /// Test whether `a : 0..n -> i64` is invariant along every self-path `G in Aut(P)`
 /// (`forall G in Aut(P), forall x, a[G.car.fwd[x]] == a[x]`).
 pub fn is_aut_invariant_readout(p: &Stage3DiffObs, a: &[i64]) -> Result<bool, Refused> {
+    if !p.is_lawful()? {
+        return Err(Refused::InvalidModel {
+            reason: "is_aut_invariant_readout requires lawful Stage3DiffObs",
+        });
+    }
     if a.len() != p.n {
         return Err(Refused::InvalidModel {
             reason: "is_aut_invariant_readout length mismatch",

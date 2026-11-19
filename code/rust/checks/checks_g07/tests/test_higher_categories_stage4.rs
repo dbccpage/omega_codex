@@ -564,13 +564,41 @@ fn explicit_refusal_paths_overflow_domain_and_witness_mismatches() {
         vec![HeteroFamilyObj {
             car_tag: CarrierTypeTag::BoolType,
             res_tag: ReadoutTypeTag::BoolReadout,
-            obs: off2,
+            obs: off2.clone(),
         }],
         vec![DeclaredFamilyArrow {
             src: 0,
             tgt: 0,
-            iso: id_xor2,
+            iso: id_xor2.clone(),
         }],
     )
     .is_err());
+
+    // Struct-literal FiniteHFamily and BoolTable2 bypasses are refused at every entry point:
+    let forged_fam = FiniteHFamily {
+        objects: vec![HeteroFamilyObj {
+            car_tag: CarrierTypeTag::BoolType,
+            res_tag: ReadoutTypeTag::BoolReadout,
+            obs: off2,
+        }],
+        arrows: vec![DeclaredFamilyArrow {
+            src: 0,
+            tgt: 0,
+            iso: id_xor2,
+        }],
+    };
+    assert!(omega_codex_kernels::spine::information::higher_categories_stage4::enumerate_natural_sections(&forged_fam).is_err());
+    assert!(related_closure_checked(&forged_fam, &[], 0).is_err());
+
+    let bad_b2 = BoolTable2 { mask: 0x10 };
+    assert_eq!(
+        bad_b2.eval(false, false),
+        Err(Refused::DomainBound {
+            param: "bool_table2_mask",
+            given: 16,
+            max: 15,
+        })
+    );
+    assert!(coboundary_of_table2(bad_b2).is_err());
+    assert!(rebracket_associator_wpath(bad_b2, strict_zero_table3()).is_err());
 }

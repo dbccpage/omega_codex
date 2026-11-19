@@ -464,4 +464,11 @@ fn explicit_refusal_paths_overflow_domain_and_malformed_models() {
         vec![0, 1],
     )
     .is_err());
+
+    // Well-formed but unlawful Stage3DiffObs must be refused by orbit-report and descent helpers
+    let unlawful_p = Stage3DiffObs::new_checked(1, 1, vec![0], 0).expect("well-formed");
+    assert_eq!(unlawful_p.is_lawful(), Ok(false));
+    assert!(omega_codex_kernels::spine::information::witnessed_identity_stage3::aut_orbit_report(&unlawful_p).is_err());
+    assert!(omega_codex_kernels::spine::information::witnessed_identity_stage3::verify_is_orbit_report(&unlawful_p, &[0]).is_err());
+    assert!(is_aut_invariant_readout(&unlawful_p, &[1]).is_err());
 }
