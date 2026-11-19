@@ -43644,6 +43644,102 @@ In lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean (core-only derivati
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `dyadic_integer_thread_selection_terms` (from [OWE-47](#owe-47)), `integer_thread_discrete_topology_terms` (from [OWE-47](#owe-47))
 - Built on: [DER-177](#der-177)
 
+<a id="der-14800"></a>
+
+## DER-14800 · Executable finite reasoning gates for descent, closure, walk holonomy, and record-fiber determination with five-vector adversarial refusal soundness
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/EngineReasoningGates.lean (core-only derivation, imports Reasoning.ClaimTerms, Reasoning.ObservationIdentity, Reasoning.ReportDescent, Reasoning.WalkHolonomy, Reasoning.ReportClosure, and WitnessedDifference.RecordDetermination, dependencies within propext and Quot.sound): constructs decidable finite engine gates returning GateVerdict Cert GateRefusalReceipt with bidirectional soundness and completeness bridges for report descent (evalDescentGate_iff_descends, 28/64 and 60/256 binary censuses), joint report-family closure (evalClosureGate_iff_closes, copy_protocol residue fixtures and 344/512 binary triples), rooted walk holonomy (evalHolonomyGate_iff_exact, evalHolonomyGate_iff_closedZero, reunion witness 38 refused, 19/125 exact triangles and 5/25 parallel loops), and pointwise record-fiber determination (not an agent mental state) paired with claim-terms-receipt digest binding, origin-deduplicated custody counting, distinct-checker Woland cross-verification, and zero false passes across all five adversarial attack classes (adversarial_all_classes_refused, adversarial_suite_zero_false_passes), mirrored in Rust with checked integer arithmetic in omega_codex and anomalon.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md) · [Lean](../lean4/WitnessedDifference/EngineReasoningGates.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_engine_reasoning_gates_verification.json) · [Rust module](../code/rust/src/spine/information/reasoning_gates_stage8.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-13000](#der-13000), [DER-13001](#der-13001), [DER-13002](#der-13002), [DER-13003](#der-13003), [DER-13004](#der-13004), [DER-160](#der-160), [DER-14500](#der-14500), [DER-14502](#der-14502)
+
+<a id="der-14801"></a>
+
+## DER-14801 · Constructive transcript-computed closure evaluator discharging OWE-18 across all partition-fixing probe transcripts
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean (core-only derivation, imports WitnessedDifference.ProbeAcquisition, dependencies within propext and Quot.sound): defines the structural-recursion component representative cls : Tr -> Nat -> Nat and closureEval : Tr -> Eval directly from the probe transcript without choosing a consistent actor, establishes closureEval_eq_true_iff_eqvSame, consistent_factors_cls, consistent_cls_of_consistent, fixes_implies_closureEval_acquires, closureEval_acquires_iff_fixes, fixes_iff_exists_sharp_eval, and fixesBool_iff_fixes across all n : Nat and T : Tr (discharging OWE-18 transcript_evaluator_converse_terms on R4), separates closureEval from raw sameT on chainTranscript3 and restricted (< n) closure on bridgeTranscript2, and checks exhaustive n = 3 (27 transcripts: 24 consistent, 17 fixing = 14 consistent + 3 vacuous, 6 raw sameT nontransitive) and n = 4 (729 transcripts: 470 consistent, 250 consistent fixing, 16/20 3-link positive spanning trees) censuses in Lean and Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md) · [Lean](../lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_transcript_evaluator_converse_verification.json) · [Rust module](../code/rust/src/spine/information/reasoning_gates_stage8.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-122](#der-122) · Discharges: [OWE-18](#owe-18)
+
+<a id="der-14802"></a>
+
+## DER-14802 · Single-hole context collapse and constructive arity-one unary Boolean separation converse discharging OWE-22 on R7
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Own language
+
+In lean4/WitnessedDifference/UnaryCheckConverse.lean (core-only derivation, imports WitnessedDifference.RungIso, dependencies within propext and Quot.sound): shows every well-formed context of an AllUnaryForms RungRegime has singleton hole slots [none] (wfCtx_allUnary_slots_eq_singleton_none), establishing unarySeparatedBool_iff_separable, unarySeparatedBool_false_iff_collapsed, not_unarySeparatedBool_iff_collapsed, honoursLabelBool_iff_honour, orderedHasDemandBool_iff_hasDemand, hasDemandBool_iff_hasDemand_of_symmetric, and firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex (discharging OWE-22 unary_check_converse_terms on R7), alongside binary-form, ill-formed, and asymmetric-stake sharpness controls and exhaustive data = 2 and data = 3 (272 unary regimes / 2,448 pairs with 0 discrepancies vs 496/512 per-pair binary discrepancies) censuses in Lean and Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md) · [Lean](../lean4/WitnessedDifference/UnaryCheckConverse.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_unary_check_converse_verification.json) · [Rust module](../code/rust/src/spine/information/reasoning_gates_stage8.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-106](#der-106) · Discharges: [OWE-22](#owe-22)
+
+<a id="der-14850"></a>
+
+## DER-14850 · Constructive at-most-N probe acquisition protocol, Chartrand-Geller lower bound, and 18-cell census discharging OWE-19 on R4
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/AtMostNProbeCount.lean (core-only derivation, imports WitnessedDifference.ProbeAcquisition and WitnessedDifference.TranscriptEvaluatorConverse, dependencies within propext and Quot.sound): defines the adaptive protocol cappedProbeProto and promise-aware evaluator cappedEval := closureEval (promiseCompleteTr N n T), establishing atMostNBound_eq_promisedCount, at_most_n_upper_bound, exactly_n_upper_bound, the Chartrand-Geller matching adaptive lower bounds at_most_n_lower_bound and exactly_n_lower_bound_lt, exact worst-case cost theorems at_most_n_cost_exact and exactly_n_cost_exact (discharging OWE-19 at_most_n_probe_count_terms on R4 as DISCHARGED_BY DER-14850), raw promise-blind separation closureEval_insufficient_at_n3_N2, and the 18-cell N = 1..4, n = N..6 canonical partition census capped_proto_18_cell_census (503 partitions, 100% sharp), replayed in Rust with minimax depth and adversary checks.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md) · [Lean](../lean4/WitnessedDifference/AtMostNProbeCount.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_at_most_n_probe_count_verification.json) · [Rust module](../code/rust/src/spine/information/learning_swarm_stage9.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-122](#der-122), [DER-14801](#der-14801) · Discharges: [OWE-19](#owe-19)
+
+<a id="der-14851"></a>
+
+## DER-14851 · Constructive general-arity rung demand decidability and class-count representative-list length invariance discharging OWE-21 and OWE-27 on R7
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Own language
+
+In lean4/WitnessedDifference/RungDemandAndClassCount.lean (core-only derivation, imports WitnessedDifference.RungIso, WitnessedDifference.UnaryCheckConverse, and WitnessedDifference.TwoNessFloor, dependencies within propext and Quot.sound): constructs finite context enumeration allWfContexts (mem_allWfContexts_iff) and choice-free Boolean deciders separableGeneralBool_iff_separable, collapsedGeneralBool_iff_collapsed, honourGeneralBool_iff_honour, demandAtPairGeneralBool_iff_demand, hasDemandGeneralBool_iff_hasDemand, and firstDemandIndexGeneralOpt_eq_some_iff_isFirstDemandIndex (discharging OWE-21 demand_decidability_terms on R7 as DISCHARGED_BY DER-14851), plus constructive representative projection mapToRep and mutual injections reps_length_le yielding class_rep_list_length_eq, nodup_complete_reps_length_eq, reps_length_eq_classCount, classCount_iso, and holdsTwo_iff_two_le_classCount (discharging OWE-27 class_count_representative_length_terms on R7 as DISCHARGED_BY DER-14851), verified across 512 data = 3 binary regimes, 256 data = 2 mixed-arity regimes, and repPairRegime in Lean and Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md) · [Lean](../lean4/WitnessedDifference/RungDemandAndClassCount.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_rung_demand_and_class_count_verification.json) · [Rust module](../code/rust/src/spine/information/learning_swarm_stage9.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-106](#der-106), [DER-137](#der-137), [DER-14802](#der-14802) · Discharges: [OWE-21](#owe-21), [OWE-27](#owe-27)
+
+<a id="der-14852"></a>
+
+## DER-14852 · Receipt-keeping swarm claim ledger contract, zero-silence abstention accounting, held-out non-leakage, and Woland checker separation
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/SwarmClaimLedgerContract.lean (core-only derivation, imports Reasoning.ClaimTerms and WitnessedDifference.EngineReasoningGates, dependencies within propext and Quot.sound): verifies local-checker elevation and claims_raised_without_local_check_zero, mandatory closed-plus-abstained batch accounting with exhaustion_never_verifiedRefutation and zero_silent_runs_of_batchAccounted, checked integer microdollarsPerClosedOpt, heldOutDisjointBool_iff_heldOutDisjoint with heldOut_non_leakage_of_disjoint and heldOut_leakage_refused, and distinct-checker Woland separation (woland_separation_of_accepted, woland_shared_checker_refused, woland_cross_gate_shared_id_refused) over the frozen 32 = 16 + 16 obligation manifest, connecting DER-13000 and DER-14800 toward OWE-11000 and OWE-11002 in omega_codex and anomalon (omega_solvers::router_swarm_learning_client).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md) · [Lean](../lean4/WitnessedDifference/SwarmClaimLedgerContract.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_swarm_claim_ledger_contract_verification.json) · [Rust module](../code/rust/src/spine/information/learning_swarm_stage9.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-13000](#der-13000), [DER-14800](#der-14800)
+
+<a id="der-14900"></a>
+
+## DER-14900 · Held-out-hash-bound self-update adoption gate, multi-step chain monotonicity, and unanchored diagonal self-certification obstruction on R7
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Own language
+
+In lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean (core-only derivation, imports InternalMetatheory, Reasoning.ClaimTerms, and WitnessedDifference.SwarmClaimLedgerContract, dependencies within propext and Quot.sound): defines EvalSnapshot, HeldOutEvalRecord, ValidSnapshot, AdoptUpdate, evaluateSelfUpdateGate, and AdoptChain anchored to frozen heldOutHash, establishing adoptUpdateBool_iff, evaluateSelfUpdateGate_accepted_iff, adoptUpdate_refl, adoptUpdate_trans, adoptChain_monotone_closed, adoptChain_zero_false_claims, record_toEvalSnapshot_valid_of_contracts, and five single-fault refusal theorems, paired with unanchored diagonal negatives (diagonal_unanchored_self_cert_obstruction, unanchored_partial_certifier_unsound_or_refuses, unanchored_self_cert_rejected_by_gate) and executable censuses over all 16 Fin 2 tables (0/16 self-certifying rows) and 256 snapshot pairs (3 accepted, 253 refused), replayed in Rust with checked integer arithmetic and SHA-256 refusal receipts.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md) · [Lean](../lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_self_update_adoption_gate_verification.json) · [Rust module](../code/rust/src/spine/own_language_stage10.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-17](#der-17), [DER-108](#der-108), [DER-188](#der-188), [DER-13000](#der-13000), [DER-14852](#der-14852)
+
+<a id="der-14901"></a>
+
+## DER-14901 · Finite Codex rewrite system checkerRules deciding ReachCertificate.check as a Reach judgement (first derived slice toward IMG-10 on R7)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Own language
+
+In lean4/WitnessedDifference/ReachCheckerAsReach.lean (core-only derivation, imports Computation.Rewriting and Computation.ReachCertificate, dependencies within propext and Quot.sound): constructs a fixed 57-mark alphabet and 278-rule deterministic single-active-mark rewrite system checkerRules with tape encoding encodeCheckerWord and terminal marks [acceptMark] and [refuseMark], establishing step_deterministic_of_active_le_one, reach_unique_nf, checker_accept_of_check_true, checker_refuse_of_check_false, reach_accept_implies_check_true, reachChecker_iff_check, and exists_reachChecker_iff_reach, plus kernel-decided fixtures (swapRules, bad rule/offset/target, truncated move/rule-index, and appendEmptyLhsRules clamping) and Rust step-by-step and zipper parity checks across 178,850 1-rule and 2,916 2-rule tuples as the first derived slice motivating IMG-10.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md) · [Lean](../lean4/WitnessedDifference/ReachCheckerAsReach.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_reach_checker_as_reach_verification.json) · [Rust module](../code/rust/src/spine/own_language_stage10.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-702](#der-702), [DER-703](#der-703) · Motivates: [IMG-10](#img-10)
+
 <a id="der-15009"></a>
 
 ## DER-15009 · Gate 0 (H_correspondence): finite translation descent, nonabelian shadow collisions, and Regge-to-cut correspondence limits

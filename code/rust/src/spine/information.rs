@@ -98,6 +98,8 @@ pub mod cohomology_stage5;
 pub mod quantum_stage6;
 pub mod relativity_stage7;
 pub mod finite_correspondence_gate;
+pub mod reasoning_gates_stage8;
+pub mod learning_swarm_stage9;
 pub mod report_descent;
 pub mod report_closure;
 pub mod gaussian_readout;

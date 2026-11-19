@@ -1,0 +1,568 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ReachCheckerAsReach.lean",
+  "source_sha256": "e01b18ba15934eeb722599dabbdec354d8d9794f9167d37b8ebef1768f4b5c38",
+  "direct_imports": {
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f"
+  },
+  "import_closure": {
+    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 156,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "allMarks_ok": [
+      "propext"
+    ],
+    "right_not_left_active": [
+      "propext"
+    ],
+    "mem_allActiveMarks_iff": [
+      "propext"
+    ],
+    "activeCount_append": [
+      "propext"
+    ],
+    "activeCount_zero_of_all_passive": [
+      "propext"
+    ],
+    "passive_of_activeCount_zero": [
+      "propext"
+    ],
+    "unique_snd_of_allDistinct_fst": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkerRules_mem_decomp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_checkerRules_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_checkerRules_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "markRulesOk_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkerRules_shape_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkerRules_unique_rhs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ruleShape_active_counts": [
+      "propext"
+    ],
+    "step_preserves_active_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_eq_split_len": [
+      "propext"
+    ],
+    "getElem?_append_eq_none_of_passive": [
+      "propext"
+    ],
+    "step_deterministic_of_active_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singleton_irreducible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "acceptMark_irreducible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refuseMark_irreducible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachN_tail": [],
+    "reach_to_reachN": [],
+    "reach_cases_head": [],
+    "reachN_unique_nf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_unique_nf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lookupPartner_mem": [],
+    "lookupRule2_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rmem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eq_u_or_wSep_of_isData": [
+      "propext"
+    ],
+    "eq_ruleMark_of_isRule": [
+      "propext"
+    ],
+    "eq_markedData_of_isMarked": [
+      "propext"
+    ],
+    "reach_step_mem": [
+      "propext"
+    ],
+    "reach_step_ctx": [
+      "propext"
+    ],
+    "reach_passRight": [
+      "propext"
+    ],
+    "reach_passRight_ctx": [
+      "propext"
+    ],
+    "reach_passLeft_rev": [
+      "propext"
+    ],
+    "reach_passLeft": [
+      "propext"
+    ],
+    "reach_passLeft_ctx": [
+      "propext"
+    ],
+    "reach_eraseLeft_rev": [
+      "propext"
+    ],
+    "reach_eraseLeft": [
+      "propext"
+    ],
+    "reach_eraseLeft_ctx": [
+      "propext"
+    ],
+    "reach_eraseRight": [
+      "propext"
+    ],
+    "reach_mapLeft_rev": [
+      "propext"
+    ],
+    "reach_mapLeft": [
+      "propext"
+    ],
+    "reach_mapLeft_ctx": [
+      "propext"
+    ],
+    "innerPassive_in_allPassive": [
+      "propext"
+    ],
+    "reach_wipeRefL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_wipeRefR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_wipeRefR_ctx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_wipeAccL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_wipeAccR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encodeWord_append": [
+      "propext"
+    ],
+    "encodeRules_append": [
+      "propext"
+    ],
+    "encodeNat_isData": [
+      "propext"
+    ],
+    "encodeWord_isData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "data_isRuleMark": [
+      "propext"
+    ],
+    "encodeRules_isRuleMark": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encodeRule_isRuleMark": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encodeCert_isData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "data_isInnerPassive": [
+      "propext"
+    ],
+    "rule_isInnerPassive": [
+      "propext"
+    ],
+    "markedData_isInnerPassive": [
+      "propext"
+    ],
+    "data_isActive_false": [
+      "propext"
+    ],
+    "rule_isActive_false": [
+      "propext"
+    ],
+    "innerPassive_append": [
+      "propext"
+    ],
+    "encodeCheckerWord_activeCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encodeNat_prefix_eq": [
+      "propext"
+    ],
+    "encodeWord_inj": [
+      "propext"
+    ],
+    "encodeWord_prefix_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encodeWord_stripPrefix_some": [
+      "propext"
+    ],
+    "encodeWord_stripPrefix_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "beq_uu": [],
+    "beq_su": [],
+    "if_beq_uu": [],
+    "if_beq_su": [],
+    "rtrans": [
+      "propext"
+    ],
+    "rcast": [
+      "propext"
+    ],
+    "rstep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_ruleMarks2": [
+      "propext"
+    ],
+    "passRight_ruleMarks2": [
+      "propext"
+    ],
+    "passLeft_ruleMarks_ctx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passRight_ruleMarks_ctx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_data_ctx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passRight_markedData_ctx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_data2": [
+      "propext"
+    ],
+    "passRight_markedData2": [
+      "propext"
+    ],
+    "passLeft_hSeekR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passRight_hBackToK_rules": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_hAdvR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passRight_hBackToStep_rules": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_rule_head_decomp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_hSeek_rule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_hAdv_rule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_checkR_nonempty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_base_hit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_base_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_adv_hit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_adv_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_lookup_rule_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase0_lookup_rule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_hStartMatch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase1_base": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase1_walk_to_curW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase1_walk_back": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase1_clamp_nil": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase1_step_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase1_seek_offset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_carryMatch": [
+      "propext"
+    ],
+    "passRight_hToRMatch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passRight_hMatchReadL_marked": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_carry_match": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_ret_match": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_match_prefix_success": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_fail_nil": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_fail_mismatch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_match_prefix_fail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_carryCopy": [
+      "propext"
+    ],
+    "passRight_hToRCopy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_copy_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_copy_word_success": [
+      "propext",
+      "Quot.sound"
+    ],
+    "map_unmark_markData": [
+      "propext"
+    ],
+    "passLeft_hResetR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_hResetW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "passLeft_hPullW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase2_cleanup_and_reset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getElem?_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "applyMove_reach_some": [
+      "propext",
+      "Quot.sound"
+    ],
+    "applyMove_reach_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_eq_nil_or_snoc": [],
+    "phase3_cmp_ws_nil": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase3_to_checkT": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase3_checkT_nil_refuse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase3_checkT_match_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase3_checkT_mismatch_refuse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase3_compare_loop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase3_erase_rules": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase3_final_compare_accept": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phase3_final_compare_refuse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_reach_some": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_reach_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checker_accept_of_check_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checker_refuse_of_check_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_accept_implies_check_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_accept_implies_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachChecker_iff_check": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_reachChecker_iff_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "detStepAux_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "detStep_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "detRun_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_accept_not_refuse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_refuse_not_accept": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_flatMap_sum": [
+      "propext"
+    ],
+    "stage10_reach_checker_rule_counts": [
+      "propext"
+    ],
+    "stage10_reach_checker_decided": [
+      "propext"
+    ],
+    "stage10_reach_checker_fixtures": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
