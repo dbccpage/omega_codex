@@ -603,6 +603,7 @@ roots = [
   "WitnessedDifference.NonabelianCurvatureShadow",
   "WitnessedDifference.ScalarWalkStepCohomology",
   "WitnessedDifference.DyadicThreadTopologyPrices",
+  "WitnessedDifference.FiniteCorrespondenceGate",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",
