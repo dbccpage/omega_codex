@@ -5,23 +5,23 @@
 
 use inquiry_boundary::archived_lean::{repository_root, strip_lean_comments};
 use inquiry_boundary::finite_decisions::query_sufficient;
-use inquiry_boundary::papers_009_011::assertion_audit::{
+use inquiry_boundary::assertion_audit::{
     audit_assertion, audit_summary_transport, classify_emission_mechanism,
     evaluate_compatible_family, invalidate_on_target_change, make_execution_receipt,
     AppendOnlyAssertionLedger, AuditContext, FORBIDDEN_HYPE_TOKENS,
 };
-use inquiry_boundary::papers_009_011::blind_source::{
+use inquiry_boundary::blind_source::{
     build_acceptance_corpus, matched_budget_competent_checklist, run_experiment,
     warrant_audited_evaluator, ProbeOracle, ProbeSession, DEFAULT_SEED,
     FORBIDDEN_SUBMISSION_KEYS,
 };
-use inquiry_boundary::papers_009_011::epistemic_witnesses::{fiber_warrant_holds, run_all_witnesses};
-use inquiry_boundary::papers_009_011::institution::ProofChecker;
-use inquiry_boundary::papers_009_011::institutional_correction::{
+use inquiry_boundary::epistemic_witnesses::{fiber_warrant_holds, run_all_witnesses};
+use inquiry_boundary::institution::ProofChecker;
+use inquiry_boundary::institutional_correction::{
     effective_independent_witnesses, run_institutional_correction_suite,
 };
-use inquiry_boundary::papers_009_011::py::{float_number, ratio, Object};
-use inquiry_boundary::papers_009_011::situated_inquiry::{
+use inquiry_boundary::py::{float_number, ratio, Object};
+use inquiry_boundary::situated_inquiry::{
     run_pedagogy_urgency_and_forcing_checks, run_situated_inquiry_suite,
 };
 use serde_json::{json, Value};
@@ -787,7 +787,7 @@ fn lean_free_suites_reproduce_committed_receipts_exactly() {
 
 #[test]
 fn receipt_comparison_detects_a_changed_count() {
-    use inquiry_boundary::papers_009_011::py::py_eq;
+    use inquiry_boundary::py::py_eq;
     let fresh = run_all_witnesses().unwrap();
     let receipt = committed("100_compressed_assertions_and_epistemic_integrity/receipts/epistemic_witnesses.json");
     assert!(py_eq(&fresh, &receipt));

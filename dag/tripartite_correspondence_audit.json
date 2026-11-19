@@ -255702,13 +255702,13 @@
               "code/cognitive_warfare/src/finite_decisions/oracle.rs",
               "code/cognitive_warfare/src/finite_decisions/replay.rs",
               "code/cognitive_warfare/src/papers_009_011.rs",
-              "code/cognitive_warfare/src/papers_009_011/assertion_audit.rs",
-              "code/cognitive_warfare/src/papers_009_011/blind_source.rs",
-              "code/cognitive_warfare/src/papers_009_011/epistemic_witnesses.rs",
-              "code/cognitive_warfare/src/papers_009_011/institution.rs",
-              "code/cognitive_warfare/src/papers_009_011/institutional_correction.rs",
-              "code/cognitive_warfare/src/papers_009_011/py.rs",
-              "code/cognitive_warfare/src/papers_009_011/situated_inquiry.rs"
+              "code/cognitive_warfare/src/assertion_audit.rs",
+              "code/cognitive_warfare/src/blind_source.rs",
+              "code/cognitive_warfare/src/epistemic_witnesses.rs",
+              "code/cognitive_warfare/src/institution.rs",
+              "code/cognitive_warfare/src/institutional_correction.rs",
+              "code/cognitive_warfare/src/py.rs",
+              "code/cognitive_warfare/src/situated_inquiry.rs"
             ]
           }
         },
@@ -258996,13 +258996,14 @@
               "code/cognitive_warfare/src/bin/replay_observer_context.rs",
               "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
               "code/cognitive_warfare/src/papers_009_011.rs",
-              "code/cognitive_warfare/src/papers_009_011/assertion_audit.rs",
-              "code/cognitive_warfare/src/papers_009_011/blind_source.rs",
-              "code/cognitive_warfare/src/papers_009_011/epistemic_witnesses.rs",
-              "code/cognitive_warfare/src/papers_009_011/institution.rs",
-              "code/cognitive_warfare/src/papers_009_011/institutional_correction.rs",
-              "code/cognitive_warfare/src/papers_009_011/py.rs",
-              "code/cognitive_warfare/src/papers_009_011/situated_inquiry.rs"
+              "code/cognitive_warfare/src/assertion_audit.rs",
+              "code/cognitive_warfare/src/blind_source.rs",
+              "code/cognitive_warfare/src/epistemic_witnesses.rs",
+              "code/cognitive_warfare/src/institution.rs",
+              "code/cognitive_warfare/src/institutional_correction.rs",
+              "code/cognitive_warfare/src/institutional_dark_age.rs",
+              "code/cognitive_warfare/src/py.rs",
+              "code/cognitive_warfare/src/situated_inquiry.rs"
             ]
           }
         },

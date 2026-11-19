@@ -15,7 +15,7 @@ use inquiry_boundary::archived_lean::{
     axioms_single_line, has_forbidden_keyword, lean_command, repository_root, run_checked,
     strip_lean_comments, Scratch,
 };
-use inquiry_boundary::papers_009_011::{
+use inquiry_boundary::{
     blind_source, epistemic_witnesses, institution::ProofChecker, institutional_correction,
     py::py_eq, situated_inquiry,
 };

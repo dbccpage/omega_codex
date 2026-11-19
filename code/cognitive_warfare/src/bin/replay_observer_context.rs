@@ -12,7 +12,7 @@
 use inquiry_boundary::archived_lean::{
     axioms_multi_line, has_forbidden_keyword, lean_command, run_checked, strip_flat_block_comments, Scratch,
 };
-use inquiry_boundary::papers_009_011::py::py_eq;
+use inquiry_boundary::py::py_eq;
 use serde_json::{json, Map, Value};
 use std::{
     env, fs,

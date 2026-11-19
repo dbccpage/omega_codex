@@ -1,0 +1,35 @@
+# Assumption Ledger & Participant Interface Access Matrix
+
+This ledger classifies every assumption / **term** used across the surviving finite institutional and observer-completion models as `CHOSEN`, `FORCED UNDER STATED TERMS`, or `OWED`, alongside each participant's exact accessible observations and write authorities. In accordance with `omega_codex/AGENTS.md` (2026-11-17), **terms** denote what must hold between the parties for a check or result to count (never "admission", "presupposition", "known condition", "first principles", or "transcendental").
+
+---
+
+## 1. Classification of Assumptions / Terms
+
+| ID | Term / Assumption | Classification | Scope & What It Permits / Prohibits |
+|---|---|---|---|
+| **T-01** | Lean `4.33.0` core host (`propext`, `Quot.sound` only; no Mathlib, no `Classical.choice`, no `sorry`) | **CHOSEN** (`S0_lean_core_host`) | Permits machine-checked proofs over explicit finite types and constructive quotient/list decoders; prohibits non-constructive choice over infinite domains. |
+| **T-02** | Finite carrier `K` (`Fin 3 = {L, M, R}` in institutional fixtures; enumerated finite rows in observer tables) and fixed predeclared question family `Q` | **CHOSEN** | Treats `K, Q` strictly as conditional test inputs (never universal states or global reality). |
+| **T-03** | Decidable equality on reports `R`, target answers `A`, and probe alphabets `P`, with nonempty `K` for non-vacuous evaluation | **FORCED UNDER STATED TERMS** | Empty `K` must evaluate to `INCONSISTENT` (`Papers009to014.empty_family_inconsistent`), never `supported` or zero-cost completion. Wait: without decidable equality, first-occurrence lookup decoding cannot be executed finitely. |
+| **T-04** | Exact integer/Boolean arithmetic with additive non-negative per-request costs and worst-case path budget | **CHOSEN** | Keeps budget exhaustion (`BudgetExhausted`) distinct from probe impossibility (`Impossible`). Does not evaluate expected/probabilistic costs (`OWED` if randomized models are added). |
+| **T-05** | Bounded immutable episode with exact snapshot binding, deterministic aligned `(key, cut)` archive tuples, separately protected issuance root pin (`ArchiveRoot` / `Archive._root`), and injective transport container (`Mail`) | **CHOSEN** | Permits distinguishing missing payloads (`MissingArchiveRow`), broken key correspondence (`BrokenCorrespondence`), coherent or incoherent store tampering (`Conflict`), and terminal access denials (`AccessDenied`), plus cross-handoff carried retry (`M -> [0,1]`, `R -> [0]`, total debits `1`). **Concession / Scope boundary:** Without a separately protected issuance root outside the mutable store, coherent `(band, digest)` replacement passes store-local self-checks (`protected_root_catches_coherent_store_forgery`). Does **not** verify public-key PKI signatures outside the toy digest rule (`OWED` for deployed signing). |
+| **T-06** | Blind interface separation: neither participants nor request interfaces see checker row indices or reference target columns | **FORCED UNDER STATED TERMS** | Prevents target-leakage cheating (`blind_source.rs` `FORBIDDEN_SUBMISSION_KEYS`). Any solver/procedure whose stopping rule or answer depends directly on the checker table fails validity. |
+| **T-07** | Two distinct availability semantics (`Strict` vs authenticated observable `SignedOff`) | **CHOSEN** | Forces separate feasibility verdicts whenever partial probes occur (`2`-case minimal split). Treating omitted database cells (`None`) as observable `Off` is **invalid**. |
+| **T-08** | Single-writer append-only revision ledger preserving `(key, q, rev, parent)` lineage | **CHOSEN** | Forces explicit separation between retained recoverability (`R_t`), operational denial (`write-denied`), and committed successor state (`[0, 1]`). |
+| **T-09** | Pre-review desk isolation (`no_public_browse_port` for late review clerk) & explicit `PortKind` configuration | **CHOSEN** | Needed to produce an internal Cut-3 desk obstruction on `(L, M)` while the public keyed archive continues to recover `{A, B}` cleanly. |
+| **T-10** | Fixed non-varying nuisance parameters during binary fixture diagnosis (e.g., `credit = 1` fixed when comparing grants; fresh non-stale retained values when comparing `Keep` vs `Drop`) | **OWED** (outside narrow pairwise fixtures) | Needed if someone tries to generalize register inspection (`AST-01`) or schema inspection (`AST-02` `Keep/Drop`) into an unconditional institutional capability test. |
+| **T-11** | Population-level longitudinal trend, calibrated empirical error rates, external ground truth beyond witness records, and cognition/intent attribution | **OWED** | Completely outside the finite models. Remains unestablished (`CONJECTURE` / `NOT_RUN` in `AST-05`, `AST-07`). |
+
+---
+
+## 2. Participant Observation & Write Access Matrix (`AST-01` & Extended Retry / Archive Model)
+
+| Participant | Observable Inputs & Read Access | Write / Action Authority | Explicitly **Excluded** Access (Must Not Leak) |
+|---|---|---|---|
+| **Registrar** | `(key, q, cover_tick)` only | Can issue `rev = 0` (`bit = cover_tick`) | Cannot inspect `band`, public batches, grant register, or checker table `REF` |
+| **Intake / Sort / Closing Clerks** | Incoming `WorkPayload` (`Intake(band)` -> `Sort(lane)` -> `Sealed`), incumbent `book`, unspent credit | Emits cut-stamped `Report` batch; passes reduced `WorkPayload` + book + credit to next desk | No personal cache after handoff; late closing clerk cannot browse earlier Cut-1 intake batches directly |
+| **Review Clerk** | Current desk `WorkPayload`, `book`, `credit`, ticket `(key, q, rev, sender)`, permitted `PortKind` replies (`Tab` or `BandPort` or `Denied`), local writer grant check on write attempt, carried `PaidEvidence` (in retry mode) | Can append `rev + 1` iff discrepancy established AND `writer_grant = true`; else records attempt note without mutating `book` | No unrestricted public archive browser; no reference table `REF` or case index `h`; denied port spends `0` credit and reveals no data |
+| **Ticket Sender** | `key`, `q`, current `rev` | Sends challenge ticket at chosen cut (`ticket_delivered = true/false`) | No proposed bit answer; ticket delivery carries no hidden promise that incumbent is wrong |
+| **Library / Public Reader** | All emitted public batches `(key, cut, dest, mark, q, bit)` aligned by `key` (in cumulative aligned mode) | Read-only | No write authority on `Desk.book`; loses recovery if Cut-1 data erased (`missing`) or keys stripped/permuted (`broken correspondence`) |
+| **External Capability Auditor** | Only explicitly declared audit interface (either public reports alone, OR register/schema inventory under stated terms, OR challenge-probe harness) | Read-only verdict (`AuthorityEffect: None`) | Cannot repair missing internal evidence unless separately running an intervention experiment (`repair != diagnosis`) |
+| **Fixture Checker (Test Harness Only)** | Selected synthetic inputs `h`, transition rules, `REF`, and resulting traces | Evaluates assertions offline | Strictly isolated from every institutional participant and runtime interface |

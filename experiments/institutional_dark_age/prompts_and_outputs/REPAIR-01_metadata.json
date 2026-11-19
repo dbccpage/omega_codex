@@ -1,0 +1,55 @@
+{
+    "call_id":  "REPAIR-01",
+    "started_utc":  "2026-11-19T06:19:04.8471949Z",
+    "completed_utc":  "2026-11-19T06:28:04.7980880Z",
+    "elapsed_seconds":  539.95,
+    "endpoint":  "https://api.openai.com/v1/responses",
+    "http_status":  200,
+    "response_id":  "resp_034e8a8088161144006afe94d9501c87d2a4061587e295c431",
+    "requested_model":  "gpt-6.2-astra",
+    "returned_model":  "gpt-6.2-astra",
+    "settings":  {
+                     "reasoning_effort":  "max",
+                     "max_output_tokens":  64000,
+                     "timeout_sec":  1800
+                 },
+    "returned_reasoning":  {
+                               "context":  "all_turns",
+                               "effort":  "max",
+                               "mode":  "standard",
+                               "summary":  null
+                           },
+    "status":  "completed",
+    "incomplete_details":  null,
+    "error":  null,
+    "usage":  {
+                  "input_tokens":  44924,
+                  "input_tokens_details":  {
+                                               "cache_write_tokens":  44921,
+                                               "cache_write_tokens_details":  {
+                                                                                  "ttl_12h_tokens":  0,
+                                                                                  "ttl_30m_tokens":  44921
+                                                                              },
+                                               "cached_tokens":  0
+                                           },
+                  "output_tokens":  27527,
+                  "output_tokens_details":  {
+                                                "reasoning_tokens":  19122
+                                            },
+                  "total_tokens":  72451
+              },
+    "safe_response_headers":  {
+                                  "x-request-id":  "req_9e8b33fd5f5647d08067b8ff96f70486",
+                                  "openai-processing-ms":  "538578",
+                                  "openai-version":  "2020-10-01",
+                                  "Date":  "Thu, 19 Nov 2026 06:28:03 GMT"
+                              },
+    "request_file":  "REPAIR-01_request.json",
+    "request_sha256":  "6ff5849d3f9211f5ab2552dce5587bb634895104f54e64cd6d0d4d7370513edc",
+    "response_file":  "REPAIR-01_response.json",
+    "response_sha256":  "af8aa37115db78907de5de59c07438c62ab6d65aae08a2aadfd51bb0ff40ed89",
+    "output_file":  "REPAIR-01_output.md",
+    "output_sha256":  "ef84e00ba8de38ab9de350de2022f9e570cceb9840e3479a2124cd11a3249a4d",
+    "input_chars":  168061,
+    "output_chars":  31708
+}
