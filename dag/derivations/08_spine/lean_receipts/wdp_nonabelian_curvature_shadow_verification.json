@@ -1,0 +1,167 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+  "source_sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RulerTransport.lean": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f",
+    "lean4/WitnessedDifference/FiniteGravityObstructions.lean": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed",
+    "lean4/WitnessedDifference/GraphTallyCohomology.lean": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75"
+  },
+  "import_closure": {
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "lean4/WitnessedDifference/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/FiniteGravityObstructions.lean": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed",
+    "lean4/WitnessedDifference/GraphTallyCohomology.lean": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75",
+    "lean4/WitnessedDifference/RulerTransport.lean": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 36,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "bij_ext": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bij_trans_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bij_rfl_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bij_trans_rfl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bij_trans_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bij_symm_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bij_symm_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bij_symm_trans_rev": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walkBij_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walkBij_reverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walkBij_gauge_covariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walkBij_closed_loop_conjugacy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flat_walkBij_potential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flat_iff_closed_loops_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abelianShadow_rfl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abelianShadow_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abelianShadow_vanishes_on_commutator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abelianShadowMod2_rfl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abelianShadowMod2_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abelianShadowMod2_vanishes_on_commutator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tallyWith_shadowCochain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "commutator_plaquette_h1_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walkBij_squareCommutatorFrame": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shadowCochain_squareCommutatorFrame_h1_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bouquet_commutator_walkBij_and_tally_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap01Perm_not_affine": [
+      "propext"
+    ],
+    "affineFlip01Perm_isAffine": [
+      "propext"
+    ],
+    "z5WitnessBij_matches_table": [
+      "propext"
+    ],
+    "z5_commutator_nontrivial_invisible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fold4_commutator_nontrivial_invisible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z5PermInt_involutive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z5PermInt_matches_witness": [
+      "propext"
+    ],
+    "independent_end_relabel_trivializes_z5Witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_mod5_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z5PlaqResidual_all_false": [
+      "propext"
+    ],
+    "shared_end_relabel_cannot_trivialize_z5Witness": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

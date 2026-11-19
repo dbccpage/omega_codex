@@ -6945,6 +6945,46 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.ConeIntervalCalibration",
+      "source": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_cone_interval_calibration_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.NonabelianCurvatureShadow",
+      "source": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_nonabelian_curvature_shadow_verification.json",
+      "theorems_checked": 36,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ScalarWalkStepCohomology",
+      "source": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_scalar_walk_step_cohomology_verification.json",
+      "theorems_checked": 40,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DyadicThreadTopologyPrices",
+      "source": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -34094,7 +34134,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
-      "statement": "OWED: Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a proper subgroup Z of Z_2; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reaching U(1) from here takes two separate admissions. (a1) Selection (dyadic_integer_thread_selection_terms): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes no dual. (a2) Retopologization (integer_thread_discrete_topology_terms): give the selected Z the discrete topology. Every character is then continuous, and the dual is U(1). This step, not the selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: for (a1), a Lean statement naming the integer selection as a hypothesis, with the inverse-of-three thread as the countermodel; for (a2), a statement that the characters of Z continuous for the 2-adic topology are those trivial on some 2^n Z (finite at each n), with the discrete topology as a separately named hypothesis under which the dual is U(1); for (b), the topology, the continuous dual and the completion as named hypotheses or constructions. Admissions: dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms.",
+      "statement": "OWED: Discrete-route terms (a1) dyadic_integer_thread_selection_terms and (a2) integer_thread_discrete_topology_terms are priced as NEEDED by DER-14703 (WitnessedDifference.DyadicThreadTopologyPrices: Thread abelian group, intThread injective subgroup embedding vs thirdThread prefix-indistinguishable non-integer witness not_isIntegerThread_thirdThread and thirdThread_prefix_indistinguishable, and TwoAdicContinuous vs DiscreteContinuous modular characters showing twoAdicContinuous_mod3_trivial while mod3Generator fails TwoAdicContinuous, replayed across M = 1..=16 with 48 2-adic vs 136 discrete characters); route (b) topological circle U(1) completion remains open. Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a proper subgroup Z of Z_2; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reaching U(1) from here takes two separate terms. (a1) Selection (dyadic_integer_thread_selection_terms): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes no dual. (a2) Retopologization (integer_thread_discrete_topology_terms): give the selected Z the discrete topology. Every character is then continuous, and the dual is U(1). This step, not the selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md.",
       "research_map_refs": [
         "N23",
         "N26",
@@ -34115,7 +34155,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
+          "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md",
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
         ]
       }
     },
@@ -123483,7 +123524,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Terms of the rational boost group: the interval t^2 - x^2 with c = 1, the linear boost form, and a^2 - b^2 = 1 are supplied",
-      "statement": "OWED: DER-9708 and DER-12600 hold on these terms: one spatial dimension, the interval t^2 - x^2 with c = 1, maps of the form (t, x) -> (a t - b x, a x - b t) over the rationals, and the normalization a^2 - b^2 = 1. None is derived from a step relation or a walk. Owed: a declared finite carrier and update (Milestone 6 sub-derivations 2 and 4) whose kept readout is this interval, or a decisive negative that no such walk in a stated class keeps it; until then the group of DER-12600 is a group of maps that keep a supplied cone.",
+      "statement": "OWED: Priced as NEEDED by DER-14700 (WitnessedDifference.ConeIntervalCalibration): rational 1+1 linear maps keeping null rays factor as Lorentz boost, spatial flip, and conformal dilation (null_keeping_linear_iff), quadraticity plus unit-clock normalization selects squaredInterval t x = t^2 - x^2 (quad11_calibrated_eq_squaredInterval), while dilate 2 and quarticConeReadout (t, x) = t^4 - x^4 share the exact null locus and FutureCausal order yet refute interval determination from cone order alone (dilate_two_cone_countermodel, quarticConeReadout_not_boost_invariant), retiring lorentzian_interval_terms as NEEDED DER-14700. DER-9708 and DER-12600 hold on these terms: one spatial dimension, the interval t^2 - x^2 with c = 1, maps of the form (t, x) -> (a t - b x, a x - b t) over the rationals, and the normalization a^2 - b^2 = 1. None is derived from a step relation or a walk without supplying quadraticity and clock calibration. Owed: a declared finite carrier and update (Milestone 6 sub-derivations 2 and 4) whose kept readout is this interval, or a decisive negative that no such walk in a stated class keeps it; until then the group of DER-12600 is a group of maps that keep a supplied calibrated interval.",
       "research_map_refs": [
         "RT-07"
       ],
@@ -123500,7 +123541,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/09_information/rational_boost_group/README.md"
+          "dag/derivations/09_information/rational_boost_group/README.md",
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
         ]
       }
     },
@@ -123615,7 +123657,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Terms of the scalar walk: one Gaussian-rational amplitude per site of Z/p, a translation-invariant nearest-neighbour update, the norm re^2 + im^2 and graph distance |j| are declared",
-      "statement": "OWED: DER-12602 holds on this declared architecture: one amplitude per site in the Gaussian rationals, sites Z read through p-periodic data, the update (U f)(x) = a f(x-1) + b f(x) + c f(x+1) with its adjoint, the squared norm re^2 + im^2, and graph distance |j| wrapping round Z/p. None of these is derived from a step relation here. Owed: a reason, from earlier nodes, for this carrier and update, or the declared architecture with extra internal components that DER-12602 shows mixing needs (the two-component coined walk is a Rust control only).",
+      "statement": "OWED: Priced as NEEDED by DER-14702 (WitnessedDifference.ScalarWalkStepCohomology): every 1-component norm-preserving nearest-neighbour walk on Z/p (p >= 5) induces a deterministic shift graph detShiftGraph of p isolated chains with Stage 5 cycle rank b1 = 0 and trivial H1Class (detShiftGraph_all_h1_zero), whereas the 2-component Pythagorean spinor walk on Int -> G x G satisfies two-sided operator unitarity, mixes nontrivially onto two sites, and induces nonzero diamond H1Class interference holonomy (spinorDiamond_nonzero_h1), retiring declared_scalar_walk_terms as NEEDED DER-14702. DER-12602 holds on this declared 1-component architecture: one amplitude per site in the Gaussian rationals, sites Z read through p-periodic data, the update (U f)(x) = a f(x-1) + b f(x) + c f(x+1) with its adjoint, the squared norm re^2 + im^2, and graph distance |j| wrapping round Z/p. Owed: a reason, from earlier nodes, deriving this carrier, update, squared norm, and graph distance rather than supplying them as declared architecture.",
       "research_map_refs": [
         "RT-07"
       ],
@@ -123632,7 +123674,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/09_information/scalar_walk_no_mixing/README.md"
+          "dag/derivations/09_information/scalar_walk_no_mixing/README.md",
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
         ]
       }
     },
@@ -123841,7 +123884,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same",
-      "statement": "OWED: DER-12703 takes as terms that the permitted presentation changes of a step cost are one relabelling of the sites acting on both ends, onsite terms on each end, and a constant. Owed: say from what the step is (a map from a space to itself, not between two spaces) why one relabelling must act on both ends, and whether diagonal gauge and onsite factors that change the dynamics (PR #293 separates these) are rightly merged here at the level of the readout.",
+      "statement": "OWED: Priced as NEEDED by DER-14701 (WitnessedDifference.NonabelianCurvatureShadow): relaxing shared site relabelling c(sigma x, sigma u) to independent source/target relabellings (id, z5PermInt) trivializes k * x * z5PermInt u and its plaq readout back to k * x * u (independent_end_relabel_trivializes_z5Witness), whereas 0/120 shared permutations on Fin 5 trivialize plaq of z5Witness modulo 5 across nonzero k, q (shared_end_relabel_cannot_trivialize_z5Witness), retiring ruler_presentation_terms as NEEDED DER-14701. DER-12703 takes as terms that the permitted presentation changes of a step cost are one relabelling of the sites acting on both ends, onsite terms on each end, and a constant. Owed: say from what the step is (a map from a space to itself, not between two spaces) why one relabelling must act on both ends, and whether diagonal gauge and onsite factors that change the dynamics (PR #293 separates these) are rightly merged here at the level of the readout.",
       "research_map_refs": [
         "N28",
         "N30"
@@ -123860,7 +123903,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md",
-          "dag/derivations/03_finite_obstruction/gravity/README.md"
+          "dag/derivations/03_finite_obstruction/gravity/README.md",
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
         ]
       }
     },
@@ -128056,6 +128100,279 @@
         "rust_correspondence": "Constructs F_2 RREF coboundary right-inverses and verifies retract(retract(t)) == retract(t), xor-linearity across all target pairs, and retract(t) == t <=> class == 0 across all 64 Mermin-Peres, 16 GHZ, 8 3-window Specker, 16 4-cycle, and 8 3-path targets.",
         "rust_modules": [
           "code/rust/src/spine/information/quantum_stage6.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14700",
+      "code": "RELATIVITY-STAGE7-CONE-INTERVAL-CALIBRATION",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Rational 1+1 cone-keeping linear maps, conditional quadratic interval calibration, and conformal and quartic cone-only countermodels separating OWE-10600",
+      "statement": "In lean4/WitnessedDifference/ConeIntervalCalibration.lean (formal algebraic classification and countermodels over Q; imports WitnessedDifference.ConeDilation; dependencies within propext and Quot.sound): classifies rational 2x2 maps lin2 a b c d sending (1, 1) and (1, -1) into NullCone into two Lorentz-dilation branches and two rank-1 collapse branches (null_image_four_branch_iff), isolates (d = a /\\ c = b) \\/ (d = -a /\\ c = -b) under null-ray pair keeping (null_ray_pair_linear_iff) with uniform interval scaling a^2 - b^2 (interval_lin2_null_keeping), iff-wise NullCone keeping (null_keeping_linear_iff), and orthochronous FutureCausal keeping (future_cone_keeping_of_lorentz_dilate); recovers squaredInterval t x = t^2 - x^2 uniquely among binary quadratic forms quad11 A B C from null vanishing plus unit-clock normalization quad11 A B C 1 0 = 1 (quad11_null_iff, quad11_unique_calibrated, quad11_calibrated_eq_squaredInterval); and exhibits dilate 2 (dilate_two_cone_countermodel) and quarticConeReadout (t, x) = t^4 - x^4 (quarticConeReadout_factor, quarticConeReadout_null_iff, quarticConeReadout_same_future_cone, quarticConeReadout_not_boost_invariant, owe10600_interval_calibration_summary) sharing the exact null locus and FutureCausal order while refuting interval determination from cone order alone, retiring lorentzian_interval_terms on OWE-10600 as NEEDED DER-14700. Integer-only Rust replay in code/rust/src/spine/information/relativity_stage7.rs audits all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 rational displacements (289 forward-null, 161 two-branch, 128 NullCone-iff, 32 CO+(1,1), 4 O(1,1), 2 O+(1,1)) and all 729 quadratic forms.",
+      "research_map_refs": [
+        "N32",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "lorentzian_interval_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+        "lean_module": "WitnessedDifference.ConeIntervalCalibration",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_cone_interval_calibration_verification.json",
+        "lean_theorems": [
+          "sq_eq_sq_iff",
+          "eq_of_two_mul_eq",
+          "lt_iff_sub_pos",
+          "neg_pos_of_not_nonneg",
+          "le_trans_q",
+          "lt_of_lt_of_le_q",
+          "nonneg_of_sum_nonneg_mul_nonneg",
+          "nullCone_one_one",
+          "nullCone_one_neg_one",
+          "not_nullCone_one_zero",
+          "null_image_four_branch_iff",
+          "null_ray_pair_linear_iff",
+          "interval_lin2_null_keeping",
+          "null_keeping_linear_iff",
+          "future_cone_keeping_of_lorentz_dilate",
+          "quad11_null_iff",
+          "quad11_unique_calibrated",
+          "quad11_calibrated_eq_squaredInterval",
+          "dilate_two_cone_countermodel",
+          "quarticConeReadout_factor",
+          "quarticConeReadout_null_iff",
+          "quarticConeReadout_same_future_cone",
+          "quarticConeReadout_not_boost_invariant",
+          "owe10600_interval_calibration_summary"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+          "code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
+        ],
+        "rust_correspondence": "Exhaustively scans all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 reduced rational displacements, all 729 binary quadratic forms quad11 on {-4..4}^3, and the dilate(2) and t^4 - x^4 cone-only countermodels.",
+        "rust_modules": [
+          "code/rust/src/spine/information/relativity_stage7.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14701",
+      "code": "RELATIVITY-STAGE7-NONABELIAN-CURVATURE-SHADOW",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Nonabelian frame-graph connection holonomy, vanishing abelian H1Class shadow on S_5 and SO(4) commutator curvature, and OWE-10707 shared-end relabelling necessity",
+      "statement": "In lean4/WitnessedDifference/NonabelianCurvatureShadow.lean (formal finite graph connection holonomy and abelianization quotient; imports WitnessedDifference.RulerTransport, WitnessedDifference.FiniteGravityObstructions, and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 refinements swap01Perm_not_affine, affineFlip01Perm_isAffine, twoGenBouquetGraph, and shared_end_relabel_cannot_trivialize_z5Witness): defines signed-walk FrameGraph transport walkBij and vertex gauge transformations gaugeTransform establishing walkBij_gauge_covariant, walkBij_closed_loop_conjugacy, and rooted flat_iff_closed_loops_id; establishes abelianShadow_vanishes_on_commutator and abelianShadowMod2_vanishes_on_commutator so commutator loops on squareCommutatorFrame and twoGenBouquetGraph induce zeroClass in Stage 5 H1Class (commutator_plaquette_h1_zero, shadowCochain_squareCommutatorFrame_h1_zero, bouquet_commutator_walkBij_and_tally_zero); constructs nonzero-curvature Fin 5 A_5 commutator plaquettes [swap01Bij, z5WitnessBij] = (0 1 2) and [affineFlip01Bij, z5WitnessBij] = (0 4)(1 2) (z5_commutator_nontrivial_invisible) plus the 4D V4 foldTurn4 commutator plaquette moving e4_1 to -e4_0 (fold4_commutator_nontrivial_invisible), all invisible to every abelian Int and Z/2 shadow; and establishes independent_end_relabel_trivializes_z5Witness alongside shared_end_relabel_cannot_trivialize_z5Witness, retiring ruler_presentation_terms on OWE-10707 as NEEDED DER-14701. Integer-only Rust replay audits all 14,400 S_5 x S_5 pairs (840 flat + 13,560 curved, [S_5, S_5] = A_5 of size 60) and 144 / 576 / 2,304 SO(4, Z) foldTurn4 pairs (48 + 96 distinct-operator split).",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "ruler_presentation_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+        "lean_module": "WitnessedDifference.NonabelianCurvatureShadow",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_nonabelian_curvature_shadow_verification.json",
+        "lean_theorems": [
+          "bij_ext",
+          "bij_trans_assoc",
+          "bij_rfl_trans",
+          "bij_trans_rfl",
+          "bij_trans_symm",
+          "bij_symm_trans",
+          "bij_symm_symm",
+          "bij_symm_trans_rev",
+          "walkBij_append",
+          "walkBij_reverse",
+          "walkBij_gauge_covariant",
+          "walkBij_closed_loop_conjugacy",
+          "flat_walkBij_potential",
+          "flat_iff_closed_loops_id",
+          "abelianShadow_rfl",
+          "abelianShadow_symm",
+          "abelianShadow_vanishes_on_commutator",
+          "abelianShadowMod2_rfl",
+          "abelianShadowMod2_symm",
+          "abelianShadowMod2_vanishes_on_commutator",
+          "tallyWith_shadowCochain",
+          "commutator_plaquette_h1_zero",
+          "walkBij_squareCommutatorFrame",
+          "shadowCochain_squareCommutatorFrame_h1_zero",
+          "bouquet_commutator_walkBij_and_tally_zero",
+          "swap01Perm_not_affine",
+          "affineFlip01Perm_isAffine",
+          "z5WitnessBij_matches_table",
+          "z5_commutator_nontrivial_invisible",
+          "fold4_commutator_nontrivial_invisible",
+          "z5PermInt_involutive",
+          "z5PermInt_matches_witness",
+          "independent_end_relabel_trivializes_z5Witness",
+          "cancel_mod5_left",
+          "z5PlaqResidual_all_false",
+          "shared_end_relabel_cannot_trivialize_z5Witness"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+          "code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
+        ],
+        "rust_correspondence": "Exhaustively scans all 14,400 S_5 x S_5 commutator pairs (840 flat + 13,560 curved, image A_5 of size 60, zero parity and Stage 5 H1Class shadows), Aff(5)\\S_5/Aff(5) double cosets [20, 100] with 0/120 shared vs collapsed independent relabellings, and 12/24/48 SO(4, Z) foldTurn4 plaquette censuses.",
+        "rust_modules": [
+          "code/rust/src/spine/information/relativity_stage7.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14702",
+      "code": "RELATIVITY-STAGE7-SCALAR-WALK-STEP-COHOMOLOGY",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Zero step-graph H1Class cycle rank of 1-component norm-preserving scalar walks vs unitary 2-component Pythagorean spinor diamond interference separating OWE-10601",
+      "statement": "In lean4/WitnessedDifference/ScalarWalkStepCohomology.lean (formal step-graph cycle-rank obstruction and two-component Gaussian-rational walk construction; imports WitnessedDifference.ScalarWalkNoMixing and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound): combines ScalarWalkNoMixing.no_mixing (scalar_unitary_walk_single_branch) with Stage 5 spanning-forest cohomology on detShiftGraph p hp T d : Graph ((T + 1) * p) (T * p) to establish compCount = p isolated chains (detShiftGraph_compCount), k = 0 chords, and vanishing H1Class for every link tally of any 1-component norm-preserving walk on Z/p for p >= 5 (detShiftGraph_all_h1_zero, detShiftGraph_every_tally_exact); and constructs spinorWalk over TwoCompState := Int -> G x G with Pythagorean rational coin [[3/5, 4/5], [-4/5, 3/5]] satisfying pythCoin_preserves_norm, spinorWalk_periodic, two-sided unitarity (spinorWalk_left_unitary, spinorWalk_right_unitary), nontrivial mixing onto two sites on Z/p for p >= 5 (spinorWalk_nontrivial_mixing, spinorWalk_two_step_recombines), and nonzero Stage 5 H1Class on spinorDiamondGraph (spinorDiamond_compCount, spinorDiamond_nonzero_h1), retiring declared_scalar_walk_terms on OWE-10601 as NEEDED DER-14702. Integer-only Rust replay evaluates step-graph H^1 ranks across p in {5, 7, 11} and T = 1..=4 (b1 = 0 scalar vs b1 > 0 spinor), Hadamard weight 2^T, and Pythagorean scale 25^T.",
+      "research_map_refs": [
+        "N29",
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "declared_scalar_walk_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+        "lean_module": "WitnessedDifference.ScalarWalkStepCohomology",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_scalar_walk_step_cohomology_verification.json",
+        "lean_theorems": [
+          "scalar_unitary_walk_single_branch",
+          "modShift_val_int",
+          "modShift_zero",
+          "modShift_add",
+          "initSiteAt_shiftPos",
+          "shiftPos_initSiteAt",
+          "shiftPos_succ",
+          "vert_lt",
+          "link_lt",
+          "div_lt_of_lt_mul",
+          "add_mul_div_right_local",
+          "add_mul_mod_right_local",
+          "detRootFin_mk",
+          "detRootOf_same_link",
+          "detRootOf_walk_invariant",
+          "vert_eq_traj",
+          "usesOnlyForest_none",
+          "isCompMin_detShiftGraph",
+          "finCount_lt_prefix",
+          "detShiftGraph_compCount",
+          "walk_fwd_heq",
+          "detTreeRoute_traj_heq",
+          "castWalk_heq",
+          "walk_append_left_heq",
+          "detTreeRoute_step_aux",
+          "detTreeRoute_step",
+          "detShiftGraph_all_h1_zero",
+          "detShiftGraph_every_tally_exact",
+          "orth_pair_sq",
+          "add_four_rearrange",
+          "pythCoin_preserves_norm",
+          "adjPythCoin_pythCoin",
+          "pythCoin_adjPythCoin",
+          "spinorWalk_periodic",
+          "spinorWalk_left_unitary",
+          "spinorWalk_right_unitary",
+          "spinorWalk_nontrivial_mixing",
+          "spinorWalk_two_step_recombines",
+          "spinorDiamond_compCount",
+          "spinorDiamond_nonzero_h1"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+          "code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
+        ],
+        "rust_correspondence": "Computes Stage 5 H^1(G; Z) ranks on scalar 1-branch vs 2-component spinor full-lattice and forward-cone step graphs over Z/p (p in {5, 7, 11}, T = 1..=4), Hadamard interference profiles (2^T), cleared-denominator Pythagorean (3, 4) norm conservation (25^T), and spinorDiamondGraph H1Class.",
+        "rust_modules": [
+          "code/rust/src/spine/information/relativity_stage7.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-14703",
+      "code": "RELATIVITY-STAGE7-DYADIC-THREAD-TOPOLOGY-PRICES",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Dyadic Thread abelian group, prefix-indistinguishable thirdThread non-integer witness, and 2-adic vs discrete modular character dichotomy pricing OWE-47 on R5",
+      "statement": "In lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean (formal abelian-group and modular-character separations on the dyadic dual tower; imports FiniteToContinuum.DyadicDualThreads; dependencies within propext and Quot.sound): equips compatible character threads Thread with levelwise abelian group laws (Thread.ext, addThread_assoc, addThread_comm, zeroThread_add, add_zeroThread, add_negThread, negThread_add), establishes intThread : Int -> Thread as an injective group homomorphism (intThread_zero, intThread_add, intThread_neg, intThread_injective) whose image subgroup IsIntegerThread excludes thirdThread while matching every finite prefix 0..N (not_isIntegerThread_thirdThread, thirdThread_prefix_indistinguishable), and compares TwoAdicContinuous vs DiscreteContinuous modular additive characters ModChar M, showing every dyadic character ModChar (2^k) is TwoAdicContinuous (dyadicModChar_twoAdicContinuous), every TwoAdicContinuous character in ModChar 3 vanishes (twoAdicContinuous_mod3_trivial), and mod3Generator : ModChar 3 is a nontrivial discrete character failing TwoAdicContinuous (mod3Generator_one, not_twoAdicContinuous_mod3Generator, owe47_two_terms_prices_summary), retiring both dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms on OWE-47 as NEEDED DER-14703. Integer-only Rust replay checks dyadic prefixes up to n = 16 (2^16 = 65,536) and enumerates Hom_2adic(Z, Z/M) vs Hom_discrete(Z, Z/M) across M = 1..=16 (48 2-adic vs 136 discrete, 88 discrete-only).",
+      "research_map_refs": [
+        "N23",
+        "N26",
+        "OQ-05"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "dyadic_integer_thread_selection_terms",
+        "integer_thread_discrete_topology_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+        "lean_module": "WitnessedDifference.DyadicThreadTopologyPrices",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json",
+        "lean_theorems": [
+          "Thread.ext",
+          "addThread_assoc",
+          "addThread_comm",
+          "zeroThread_add",
+          "add_zeroThread",
+          "add_negThread",
+          "negThread_add",
+          "intThread_val_int",
+          "intThread_zero",
+          "intThread_add",
+          "intThread_neg",
+          "intThread_injective",
+          "isIntegerThread_zero",
+          "isIntegerThread_add",
+          "isIntegerThread_neg",
+          "not_isIntegerThread_thirdThread",
+          "thirdThread_prefix_indistinguishable",
+          "modChar_zero",
+          "discreteContinuous_all",
+          "modChar_nat_mul",
+          "dyadicModChar_twoAdicContinuous",
+          "two_pow_mod3_alt",
+          "four_pow_mod3_one",
+          "twoAdicContinuous_mod3_trivial",
+          "mod3Generator_one",
+          "not_twoAdicContinuous_mod3Generator",
+          "owe47_two_terms_prices_summary"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
+          "code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
+        ],
+        "rust_correspondence": "Evaluates DyadicThreadPrefix group operations and third(n) prefixes up to n = 16 (2^16 = 65,536, 1,089 integer pairs) and enumerates all modular characters across M = 1..=16 (136 discrete, 48 2-adic, 88 discrete-only).",
+        "rust_modules": [
+          "code/rust/src/spine/information/relativity_stage7.rs"
         ]
       }
     }
@@ -175586,6 +175903,126 @@
       "to": "DER-14603",
       "kind": "derives",
       "note": "Imports WitnessedDifference.LocalGlobalObstructionSchema to equate fixed points of ClassicalRetraction with contextualityInstance.GlobalExists."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14700",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core integers, rationals, pairs, propext, and Quot.sound."
+    },
+    {
+      "from": "OWE-10600",
+      "to": "DER-14700",
+      "kind": "supplies_terms",
+      "note": "Supplies lorentzian_interval_terms tested, calibrated under quadraticity + clock unit, and separated from cone order alone by dilate 2 and quarticConeReadout."
+    },
+    {
+      "from": "DER-12600",
+      "to": "DER-14700",
+      "kind": "derives",
+      "note": "Imports RationalBoostGroup (via ConeDilation) for squaredInterval, NullCone, FutureCausal, and normalized rational boosts."
+    },
+    {
+      "from": "DER-12601",
+      "to": "DER-14700",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.ConeDilation for dilate and conformal cone-keeping scale separation."
+    },
+    {
+      "from": "DER-14700",
+      "to": "IMG-02",
+      "kind": "motivates_bridge",
+      "note": "Classifies 1+1 cone-keeping linear maps as Lorentz boost, spatial flip, and conformal dilation and prices clock-calibrated quadratic intervals toward IMG-02."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14701",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, integers, finite bijections, propext, and Quot.sound."
+    },
+    {
+      "from": "OWE-10707",
+      "to": "DER-14701",
+      "kind": "supplies_terms",
+      "note": "Supplies ruler_presentation_terms (shared site relabelling on both ends of a step) separated from independent end relabelling on z5Witness."
+    },
+    {
+      "from": "DER-12703",
+      "to": "DER-14701",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.RulerTransport for plaq, isAffine, and z5Witness."
+    },
+    {
+      "from": "DER-12710",
+      "to": "DER-14701",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.FiniteGravityObstructions for 4D V4 foldTurn4 operators."
+    },
+    {
+      "from": "DER-14500",
+      "to": "DER-14701",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.GraphTallyCohomology for H1Class and zeroClass vanishing on commutator plaquette shadows."
+    },
+    {
+      "from": "DER-14701",
+      "to": "IMG-07",
+      "kind": "motivates_bridge",
+      "note": "Formulates nonabelian signed-walk FrameGraph holonomy, vertex gauge conjugacy, and [G, G] commutator curvature invisible to abelian H1Class shadows toward IMG-07."
+    },
+    {
+      "from": "DER-14701",
+      "to": "IMG-08",
+      "kind": "motivates_bridge",
+      "note": "Exhibits intersecting 4D SO(4, Z) foldTurn4 commutator plaquettes carrying order-3 frame curvature with zero abelian tally shadow toward IMG-08."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14702",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, integers, Gaussian rationals, propext, and Quot.sound."
+    },
+    {
+      "from": "OWE-10601",
+      "to": "DER-14702",
+      "kind": "supplies_terms",
+      "note": "Supplies declared_scalar_walk_terms (1-component nearest-neighbour Z/p walk architecture) separated from the 2-component Pythagorean spinor walk."
+    },
+    {
+      "from": "DER-12602",
+      "to": "DER-14702",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.ScalarWalkNoMixing for no_mixing on 1-component norm-preserving Z/p walks."
+    },
+    {
+      "from": "DER-14500",
+      "to": "DER-14702",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.GraphTallyCohomology for SpanningForestData, compCount, and H1Class separating b1 = 0 scalar shift graphs from b1 = 1 spinor diamonds."
+    },
+    {
+      "from": "DER-14702",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Contrasts zero-cycle-rank 1-component scalar shift graphs with two-component unitary spinor diamond interference loops toward IMG-03."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-14703",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core naturals, integers, modular characters, propext, and Quot.sound."
+    },
+    {
+      "from": "OWE-47",
+      "to": "DER-14703",
+      "kind": "supplies_terms",
+      "note": "Supplies dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms priced separately by thirdThread and mod3Generator."
+    },
+    {
+      "from": "DER-177",
+      "to": "DER-14703",
+      "kind": "derives",
+      "note": "Imports FiniteToContinuum.DyadicDualThreads for Thread, intThread, and thirdThread."
     }
   ],
   "terms_catalog": {
@@ -175706,7 +176143,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 855,
+      "count": 859,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -175719,9 +176156,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 855 derived results (checked by 17203 constructive Lean 4.33.0 theorems across 652 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 859 derived results (checked by 17330 constructive Lean 4.33.0 theorems across 656 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2596 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3535-node derivation DAG is explicitly typed as DERIVED (855), OWED (2670), or IMAGINED (10), all 17203 theorems across 652 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3539-node derivation DAG is explicitly typed as DERIVED (859), OWED (2670), or IMAGINED (10), all 17330 theorems across 656 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

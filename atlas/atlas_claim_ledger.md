@@ -43595,3 +43595,51 @@ In lean4/WitnessedDifference/ClassicalZeroClassRetract.lean (core-only derivatio
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14600_quantum_stage6.md) · [Lean](../lean4/WitnessedDifference/ClassicalZeroClassRetract.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_classical_zero_class_retract_verification.json) · [Rust module](../code/rust/src/spine/information/quantum_stage6.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_quantum_stage6.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Built on: [DER-14501](#der-14501), [DER-14502](#der-14502)
+
+<a id="der-14700"></a>
+
+## DER-14700 · Rational 1+1 cone-keeping linear maps, conditional quadratic interval calibration, and conformal and quartic cone-only countermodels separating OWE-10600
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/ConeIntervalCalibration.lean (core-only derivation, imports WitnessedDifference.ConeDilation, dependencies within propext and Quot.sound): classifies 1+1 rational linear maps keeping null rays into Lorentz-dilation and rank-1 collapse branches (null_image_four_branch_iff, null_ray_pair_linear_iff, interval_lin2_null_keeping, null_keeping_linear_iff, future_cone_keeping_of_lorentz_dilate), recovers squaredInterval t x = t^2 - x^2 from null vanishing plus quadraticity and unit-clock normalization (quad11_null_iff, quad11_unique_calibrated, quad11_calibrated_eq_squaredInterval), and exhibits dilate 2 and quarticConeReadout (t, x) = t^4 - x^4 as cone-preserving countermodels refuting interval determination from causal order alone (dilate_two_cone_countermodel, quarticConeReadout_same_future_cone, quarticConeReadout_not_boost_invariant, retiring lorentzian_interval_terms on OWE-10600 as NEEDED DER-14700), backed by exhaustive Rust replay across all 6,561 integer 2x2 matrices on {-4..4}^4 and 729 quadratic forms.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14700_relativity_stage7.md) · [Lean](../lean4/WitnessedDifference/ConeIntervalCalibration.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_cone_interval_calibration_verification.json) · [Rust module](../code/rust/src/spine/information/relativity_stage7.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_relativity_stage7.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `lorentzian_interval_terms` (from [OWE-10600](#owe-10600))
+- Built on: [DER-12600](#der-12600), [DER-12601](#der-12601) · Bears on: [IMG-02](#img-02)
+
+<a id="der-14701"></a>
+
+## DER-14701 · Nonabelian frame-graph connection holonomy, vanishing abelian H1Class shadow on S_5 and SO(4) commutator curvature, and OWE-10707 shared-end relabelling necessity
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Obstruction geometry
+
+In lean4/WitnessedDifference/NonabelianCurvatureShadow.lean (core-only derivation, imports WitnessedDifference.RulerTransport, WitnessedDifference.FiniteGravityObstructions, and WitnessedDifference.GraphTallyCohomology, dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 refinements swap01Perm_not_affine, affineFlip01Perm_isAffine, twoGenBouquetGraph, and shared_end_relabel_cannot_trivialize_z5Witness): establishes signed-walk FrameGraph gauge conjugacy and rooted flatness (walkBij_closed_loop_conjugacy, flat_iff_closed_loops_id), shows every Int and Z/2 abelian shadow vanishes on commutator plaquettes and induces zeroClass in Stage 5 H1Class (abelianShadow_vanishes_on_commutator, commutator_plaquette_h1_zero, bouquet_commutator_walkBij_and_tally_zero), constructs explicit nonzero-curvature Fin 5 A_5 and V4 foldTurn4 commutator plaquettes invisible to all abelian shadows (z5_commutator_nontrivial_invisible, fold4_commutator_nontrivial_invisible), and separates independent from shared step-end relabelling on z5Witness (independent_end_relabel_trivializes_z5Witness, shared_end_relabel_cannot_trivialize_z5Witness, retiring ruler_presentation_terms on OWE-10707 as NEEDED DER-14701), backed by exhaustive 14,400-pair S_5 (840 flat + 13,560 curved) and 144-pair SO(4, Z) foldTurn4 (48 flat + 96 curved) censuses in Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14700_relativity_stage7.md) · [Lean](../lean4/WitnessedDifference/NonabelianCurvatureShadow.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_nonabelian_curvature_shadow_verification.json) · [Rust module](../code/rust/src/spine/information/relativity_stage7.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_relativity_stage7.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `ruler_presentation_terms` (from [OWE-10707](#owe-10707))
+- Built on: [DER-12703](#der-12703), [DER-12710](#der-12710), [DER-14500](#der-14500) · Bears on: [IMG-07](#img-07), [IMG-08](#img-08)
+
+<a id="der-14702"></a>
+
+## DER-14702 · Zero step-graph H1Class cycle rank of 1-component norm-preserving scalar walks vs unitary 2-component Pythagorean spinor diamond interference separating OWE-10601
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/ScalarWalkStepCohomology.lean (core-only derivation, imports WitnessedDifference.ScalarWalkNoMixing and WitnessedDifference.GraphTallyCohomology, dependencies within propext and Quot.sound): combines ScalarWalkNoMixing.no_mixing with Stage 5 spanning-forest cohomology on detShiftGraph p hp T d to establish compCount = p isolated chains, cycle rank k = 0, and vanishing H1Class for every link tally of any 1-component norm-preserving nearest-neighbour walk on Z/p for p >= 5 (detShiftGraph_compCount, detShiftGraph_all_h1_zero, detShiftGraph_every_tally_exact); and constructs the unitary 2-component Pythagorean spinor walk on Int -> G x G mixing a localized state onto two sites and carrying nonzero H1Class on spinorDiamondGraph (spinorWalk_left_unitary, spinorWalk_right_unitary, spinorWalk_nontrivial_mixing, spinorDiamond_nonzero_h1, retiring declared_scalar_walk_terms on OWE-10601 as NEEDED DER-14702), backed by step-graph H^1 censuses over p in {5, 7, 11}, T = 1..=4 in Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14700_relativity_stage7.md) · [Lean](../lean4/WitnessedDifference/ScalarWalkStepCohomology.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_scalar_walk_step_cohomology_verification.json) · [Rust module](../code/rust/src/spine/information/relativity_stage7.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_relativity_stage7.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `declared_scalar_walk_terms` (from [OWE-10601](#owe-10601))
+- Built on: [DER-12602](#der-12602), [DER-14500](#der-14500) · Bears on: [IMG-03](#img-03)
+
+<a id="der-14703"></a>
+
+## DER-14703 · Dyadic Thread abelian group, prefix-indistinguishable thirdThread non-integer witness, and 2-adic vs discrete modular character dichotomy pricing OWE-47 on R5
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Presentation
+
+In lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean (core-only derivation, imports FiniteToContinuum.DyadicDualThreads, dependencies within propext and Quot.sound): equips compatible dyadic threads Thread with an abelian group structure embedding Int injectively via intThread while separating thirdThread despite matching every finite prefix (intThread_injective, not_isIntegerThread_thirdThread, thirdThread_prefix_indistinguishable), and separates TwoAdicContinuous from DiscreteContinuous modular characters ModChar M via dyadicModChar_twoAdicContinuous, twoAdicContinuous_mod3_trivial, and not_twoAdicContinuous_mod3Generator (retiring both dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms on OWE-47 as NEEDED DER-14703), backed by 2^16 prefix checks and the exhaustive M = 1..=16 character census (48 2-adic vs 136 discrete, 88 discrete-only) in Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14700_relativity_stage7.md) · [Lean](../lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json) · [Rust module](../code/rust/src/spine/information/relativity_stage7.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_relativity_stage7.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `dyadic_integer_thread_selection_terms` (from [OWE-47](#owe-47)), `integer_thread_discrete_topology_terms` (from [OWE-47](#owe-47))
+- Built on: [DER-177](#der-177)

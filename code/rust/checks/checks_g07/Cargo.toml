@@ -493,3 +493,8 @@ required-features = ["grp_c"]
 name = "test_quantum_stage6"
 path = "tests/test_quantum_stage6.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_relativity_stage7"
+path = "tests/test_relativity_stage7.rs"
+required-features = ["grp_c"]
