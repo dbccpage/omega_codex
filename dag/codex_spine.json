@@ -3423,6 +3423,17 @@
     "DER-14700": "B-PHYS",
     "DER-14701": "B-GEO",
     "DER-14702": "B-PHYS",
-    "DER-14703": "R5"
+    "DER-14703": "R5",
+    "DER-15009": "B-GEO",
+    "DER-15000": "B-PHYS",
+    "DER-15001": "B-PHYS",
+    "DER-15002": "B-PHYS",
+    "DER-15010": "B-GEO",
+    "DER-15011": "B-GEO",
+    "DER-15012": "B-GEO",
+    "DER-15030": "B-PHYS",
+    "DER-15031": "B-PHYS",
+    "DER-15032": "B-PHYS",
+    "DER-15033": "B-PHYS"
   }
 }

@@ -57,11 +57,11 @@ pub fn pop_edge(data: &mut J, from: &str, to: &str) -> (usize, J) {
 
 pub fn assert_canonical_counts(summary: &Summary) {
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 3539);
-    assert_eq!(summary.total_edges, 7941);
-    assert_eq!(summary.supplies_terms_edges, 3691);
+    assert_eq!(summary.total_nodes, 3550);
+    assert_eq!(summary.total_edges, 7982);
+    assert_eq!(summary.supplies_terms_edges, 3702);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 859), ("IMAGINED", 10), ("OWED", 2670)]);
+    assert_eq!(counts, vec![("DERIVED", 870), ("IMAGINED", 10), ("OWED", 2670)]);
 }
 
 /// Baseline valid; the mutation is refused with a message that holds `expect` in order; the
