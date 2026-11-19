@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/BlackHoles/HappyThreeReadings.lean",
-  "source_sha256": "df5580aebde87ddd000754bb803e4306dd666f48db75c4162277d37668b6657b",
+  "source_sha256": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
   "direct_imports": {
     "lean4/BlackHoles/HappyMincut.lean": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
     "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
@@ -32,7 +32,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 267,
+  "theorems_checked": 308,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -301,6 +301,156 @@
     ],
     "eq_of_boolAt_eq": [],
     "partnerCert_sound_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceNat_cons": [
+      "propext"
+    ],
+    "reduceStep_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "testBit_two_pow_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "land_two_pow_bne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "land_two_pow_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xor_land_two_pow_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceStep_xor_pow2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lowestBit_is_pow2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceNat_zero": [
+      "propext"
+    ],
+    "reduceNat_xor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceNat_clears_pivots": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceNat_eq_self_of_clear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceNat_mem_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "validBasis_insertPivotNat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceNat_insertPivotNat_zero": [
+      "propext"
+    ],
+    "reduceNat_insertPivotNat_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inSpanNat_mono": [
+      "propext"
+    ],
+    "reduceNat_xor_inSpan": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_insertPivotNat_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inSpanNat_iff_reduceNat_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coordsBasis_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceNat_evalBasis_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalBasis_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalBasis_coordsBasis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_le_imp_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "validBasis_length_le_of_kernel_imp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf2RankNat_eq_of_span_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packBoolRow_eq_boolsToNat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod_two_beq_one_eq_testBit_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToBools_xor_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xor_lt_two_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packBoolRow_xorB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packBoolRow_replicate_false": [
+      "propext"
+    ],
+    "inSpanNat_pack_xorComboB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotB_natToBools_inSpan_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitDotSpecB_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_insertPivotNat_append_indep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_exists_listGetD": [
+      "propext"
+    ],
+    "partnerCert_gf2RankB_additivity": [
       "propext",
       "Quot.sound"
     ],
@@ -902,6 +1052,13 @@
     "happy_witness_pairs_report_descent_bounds": [
       "propext",
       "Quot.sound"
+    ],
+    "checkCohomologyWitness_shapes_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "malformed_cohomology_dim_rejected": [
+      "propext"
     ],
     "allBoolVecs_length": [
       "propext",

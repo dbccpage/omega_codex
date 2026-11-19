@@ -46,10 +46,17 @@ fibre is unvisited, and `unvisitedCount q samples` counting records in unvisited
 1. `sampleDecode_sound`: every `some v` answer equals `a x`.
 2. `sampleDecode_visited_exact`: every visited fibre decodes to `some (a x)`.
 3. `unvisitedCount_mono`: extending `samples` never increases `unvisitedCount`.
-4. `distinct_draws_cover_all_fibres` and `distinct_draws_worst_case_sharp`: if every fibre has
+4. `distinct_draws_cover_all_fibres`, `distinct_draws_sharp_of_min_fibre`,
+   `distinct_draws_worst_case_sharp`, and `distinct_draws_single_fibre_sharp`: if every fibre has
    size `>= w_min` (`w_min >= 1`), any duplicate-free list of at least `n - w_min + 1` records
-   achieves `unvisitedCount = 0`; this threshold is sharp at `n - w_min`, where sampling all
-   records outside a fibre of size `w_min` leaves `w_min` records unvisited.
+   achieves `unvisitedCount = 0`. Conversely, for ANY report map `q` with minimum fibre size
+   `>= w_min` and an achieved fibre of exact size `w_min`, sampling all `n - w_min` records outside
+   that fibre leaves `w_min > 0` records unvisited (`distinct_draws_sharp_of_min_fibre`). Realizing
+   an explicit witness requires either `2 * w_min <= n` (2-fibre witness
+   `distinct_draws_worst_case_sharp`, certifying `forall x, w_min <= |fibre(x)|`) or `w_min = n`
+   (single-fibre constant witness `distinct_draws_single_fibre_sharp`, `0` draws leaving `n`
+   unvisited); intermediate pairs `n / 2 < w_min < n` (such as `(n, w_min) = (3, 2)`) admit no
+   partition of `n` into fibres all of size `>= w_min`.
 
 ### Regime B2 — Three Separated Probabilistic Miss Measures and Binomial Domination
 

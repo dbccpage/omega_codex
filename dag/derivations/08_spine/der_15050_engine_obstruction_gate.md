@@ -105,8 +105,10 @@ zero `native_decide`).
 
 Local `omega_codex` Rust verification:
 - Kernel mirror: `code/rust/src/spine/information/engine_obstruction_gate.rs` (zero floats, zero
-  `unwrap`/`expect`/`panic!`, 100% checked arithmetic and bounds-checked slice lookups returning
-  typed `Refused`).
+  `unwrap`/`expect`/`panic!`, total equivalence `Eq` bounds on generic `Q, A` verified by a
+  `compile_fail` doctest, `validate_provenance_metadata` separated from strict pinned
+  `verify_provenance_receipt`, and 100% checked arithmetic and bounds-checked slice lookups
+  returning typed `Refused`).
 - Finite check suite: `code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs` (4 tests
   covering `decide_table`, Stage A precedence, `F_2` parity & conjunction, pinned git blob SHA-256
   check of `17dab78b:dag/derivation_dag.json`, pinned `anomalon#1715` provenance, and typed

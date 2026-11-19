@@ -364,10 +364,16 @@ def rankDropBAux : Nat → List (List Bool) → Nat → Nat
       let (found, next) := splitFirstColStep rows []
       rankDropBAux fuel next (if found then rk + 1 else rk)
 
+def reduceStep (pm b cur : Nat) : Nat :=
+  if cur == 0 then 0 else if (cur &&& pm) != 0 then cur ^^^ b else cur
+
+def reduceNat (basis : List (Nat × Nat)) (r : Nat) : Nat :=
+  basis.foldr (fun (pm, b) cur => reduceStep pm b cur) r
+
 def insertPivotNat (basis : List (Nat × Nat)) (r : Nat) : List (Nat × Nat) :=
   if r == 0 then basis
   else
-    let rRed := basis.foldr (fun (pm, b) cur => if cur == 0 then 0 else if (cur &&& pm) != 0 then cur ^^^ b else cur) r
+    let rRed := reduceNat basis r
     if rRed == 0 then basis else (rRed ^^^ (rRed &&& (rRed - 1)), rRed) :: basis
 
 def gf2RankNat (rows : List Nat) : Nat :=
@@ -2286,14 +2292,893 @@ theorem partnerCert_sound_lower_bound (n : Nat) (qRows tRows : List (List Bool))
       rw [he1, he2] at hdot_t
       rw [← hb1, ← hb2, hdot_t]
 
-theorem rank_add_memory (n c dimE lBDim : Nat) (qRows tRows : List (List Bool))
+/-! ### Exact `GF(2)` Rank Additivity for `PartnerCert` (`gf2RankB (qRows ++ tRows) = gf2RankB qRows + cert.memSel.length`) -/
+
+private theorem reduceNat_cons (pm b : Nat) (bs : List (Nat × Nat)) (x : Nat) :
+    reduceNat ((pm, b) :: bs) x = reduceStep pm b (reduceNat bs x) := rfl
+
+private theorem reduceStep_eq (pm b cur : Nat) :
+    reduceStep pm b cur = if (cur &&& pm) != 0 then cur ^^^ b else cur := by
+  dsimp only [reduceStep]
+  cases cur with
+  | zero =>
+      rw [Nat.zero_and]
+      rfl
+  | succ _ =>
+      rfl
+
+private theorem testBit_two_pow_eq (k i : Nat) :
+    (2 ^ k).testBit i = (k == i) := by
+  rw [Nat.testBit_two_pow]
+  cases h : (k == i) with
+  | true =>
+      have heq : k = i := beq_iff_eq.mp h
+      subst heq
+      exact decide_eq_true rfl
+  | false =>
+      have hne : k ≠ i := fun e => by rw [e, nat_beq_self] at h; cases h
+      exact decide_eq_false hne
+
+private theorem land_two_pow_bne_zero (x k : Nat) :
+    ((x &&& (2 ^ k)) != 0) = x.testBit k := by
+  cases h : x.testBit k with
+  | true =>
+      have hne : x &&& (2 ^ k) ≠ 0 := by
+        intro hz
+        have ht := congrArg (fun n => n.testBit k) hz
+        rw [Nat.testBit_and, h, testBit_two_pow_eq, nat_beq_self, Nat.zero_testBit] at ht
+        cases ht
+      exact bne_iff_ne.mpr hne
+  | false =>
+      have hz : x &&& (2 ^ k) = 0 := by
+        apply Nat.eq_of_testBit_eq
+        intro i
+        rw [Nat.testBit_and, testBit_two_pow_eq, Nat.zero_testBit]
+        cases hki : (k == i) with
+        | false => exact Bool.and_false _
+        | true =>
+            have heq : k = i := beq_iff_eq.mp hki
+            subst heq
+            rw [h]; rfl
+      rw [hz]; rfl
+
+private theorem land_two_pow_eq_zero_iff (x k : Nat) :
+    (x &&& (2 ^ k)) = 0 ↔ x.testBit k = false := by
+  have h := land_two_pow_bne_zero x k
+  constructor
+  · intro hz; rw [hz] at h; simpa using h.symm
+  · intro hf
+    rw [hf] at h
+    cases hz : (x &&& (2 ^ k)) with
+    | zero => rfl
+    | succ m =>
+        have : (Nat.succ m != 0) = true := bne_iff_ne.mpr (Nat.succ_ne_zero m)
+        rw [hz, this] at h
+        cases h
+
+private theorem xor_land_two_pow_eq_zero {u v k : Nat}
+    (hu : u &&& (2 ^ k) = 0) (hv : v &&& (2 ^ k) = 0) :
+    (u ^^^ v) &&& (2 ^ k) = 0 := by
+  rw [land_two_pow_eq_zero_iff] at hu hv ⊢
+  rw [Nat.testBit_xor, hu, hv]
+  rfl
+
+private theorem reduceStep_xor_pow2 (k b u v : Nat) :
+    reduceStep (2 ^ k) b (u ^^^ v) = reduceStep (2 ^ k) b u ^^^ reduceStep (2 ^ k) b v := by
+  rw [reduceStep_eq, reduceStep_eq, reduceStep_eq,
+      land_two_pow_bne_zero, land_two_pow_bne_zero, land_two_pow_bne_zero, Nat.testBit_xor]
+  cases u.testBit k <;> cases v.testBit k <;>
+    simp only [Bool.xor_false, Bool.xor_true, Bool.not_true, Bool.not_false, ↓reduceIte, Bool.false_eq_true] <;>
+    (apply Nat.eq_of_testBit_eq; intro i; simp only [Nat.testBit_xor];
+     cases u.testBit i <;> cases v.testBit i <;> cases b.testBit i <;> rfl)
+
+private theorem lowestBit_is_pow2 : ∀ (r : Nat), r ≠ 0 →
+    ∃ k, r ^^^ (r &&& (r - 1)) = 2 ^ k ∧ r.testBit k = true := by
+  intro r
+  induction r using Nat.strongRecOn with
+  | ind r ih =>
+      intro hr
+      cases hmod : r % 2 with
+      | zero =>
+          have hm0 : r / 2 ≠ 0 := by omega
+          have hlt : r / 2 < r := Nat.div_lt_self (Nat.pos_of_ne_zero hr) (by decide : 1 < 2)
+          rcases ih (r / 2) hlt hm0 with ⟨k, hpow, hbit⟩
+          refine ⟨k + 1, ?_, ?_⟩
+          · apply Nat.eq_of_testBit_eq
+            intro i
+            cases i with
+            | zero =>
+                have hr0 : r.testBit 0 = false := by
+                  rw [Nat.testBit_zero, hmod]; rfl
+                have hpow0 : (2 ^ (k + 1)).testBit 0 = false := by
+                  rw [testBit_two_pow_eq]; rfl
+                rw [Nat.testBit_xor, Nat.testBit_and, hr0, hpow0]
+                rfl
+            | succ j =>
+                have hsub : (r - 1) / 2 = r / 2 - 1 := by omega
+                rw [Nat.testBit_xor, Nat.testBit_and, Nat.testBit_succ, Nat.testBit_succ, hsub,
+                    ← Nat.testBit_and, ← Nat.testBit_xor, hpow, testBit_two_pow_eq, testBit_two_pow_eq]
+                cases hkj : (k == j) with
+                | true =>
+                    have heq : k = j := beq_iff_eq.mp hkj
+                    subst heq
+                    exact (nat_beq_self (k + 1)).symm
+                | false =>
+                    have hne_kj : k ≠ j := fun e => by rw [e, nat_beq_self] at hkj; cases hkj
+                    have hne : k + 1 ≠ j + 1 := fun h => hne_kj (Nat.succ.inj h)
+                    exact (beq_false_of_ne hne).symm
+          · rw [Nat.testBit_succ]; exact hbit
+      | succ rem =>
+          have hrem1 : r % 2 = 1 := by omega
+          refine ⟨0, ?_, ?_⟩
+          · apply Nat.eq_of_testBit_eq
+            intro i
+            cases i with
+            | zero =>
+                have hr0 : r.testBit 0 = true := by
+                  rw [Nat.testBit_zero, hrem1]; rfl
+                have hr10 : (r - 1).testBit 0 = false := by
+                  rw [Nat.testBit_zero]
+                  have h0 : (r - 1) % 2 = 0 := by omega
+                  rw [h0]; rfl
+                rw [Nat.testBit_xor, Nat.testBit_and, hr0, hr10, testBit_two_pow_eq]
+                rfl
+            | succ j =>
+                have hsub : (r - 1) / 2 = r / 2 := by omega
+                rw [Nat.testBit_xor, Nat.testBit_and, Nat.testBit_succ, Nat.testBit_succ, hsub,
+                    Bool.and_self, Bool.xor_self, testBit_two_pow_eq]
+                rfl
+          · rw [Nat.testBit_zero, hrem1]; rfl
+
+private def ValidBasis : List (Nat × Nat) → Prop
+  | [] => True
+  | (pm, b) :: bs =>
+      ValidBasis bs ∧
+      (∃ k, pm = 2 ^ k ∧ b.testBit k = true) ∧
+      (∀ p ∈ bs, b &&& p.1 = 0)
+
+private theorem reduceNat_zero (basis : List (Nat × Nat)) :
+    reduceNat basis 0 = 0 := by
+  induction basis with
+  | nil => rfl
+  | cons p bs ih =>
+      simp only [reduceNat, List.foldr_cons] at ih ⊢
+      rw [ih]; rfl
+
+private theorem reduceNat_xor : ∀ (basis : List (Nat × Nat)),
+    ValidBasis basis → ∀ u v, reduceNat basis (u ^^^ v) = reduceNat basis u ^^^ reduceNat basis v
+  | [], _, _, _ => rfl
+  | (pm, b) :: bs, ⟨hbs, ⟨k, hpm, _⟩, _⟩, u, v => by
+      rw [reduceNat_cons, reduceNat_cons, reduceNat_cons, reduceNat_xor bs hbs u v, hpm]
+      exact reduceStep_xor_pow2 k b (reduceNat bs u) (reduceNat bs v)
+
+private theorem reduceNat_clears_pivots : ∀ (basis : List (Nat × Nat)),
+    ValidBasis basis → ∀ x, ∀ p ∈ basis, reduceNat basis x &&& p.1 = 0
+  | [], _, _, _, hp => nomatch hp
+  | (pm, b) :: bs, ⟨hbs, ⟨k, hpm, hbit⟩, hclear⟩, x, p, hp => by
+      rw [reduceNat_cons]
+      have hprev := reduceNat_clears_pivots bs hbs x
+      rw [reduceStep_eq, hpm, land_two_pow_bne_zero]
+      rcases List.mem_cons.mp hp with rfl | hp'
+      · cases hxb : (reduceNat bs x).testBit k with
+        | false =>
+            simp only [Bool.false_eq_true, ↓reduceIte]
+            rw [hpm]
+            exact (land_two_pow_eq_zero_iff _ k).mpr hxb
+        | true =>
+            simp only [↓reduceIte]
+            rw [hpm, land_two_pow_eq_zero_iff, Nat.testBit_xor, hxb, hbit]
+            rfl
+      · have hpx : reduceNat bs x &&& p.1 = 0 := hprev p hp'
+        have hpb : b &&& p.1 = 0 := hclear p hp'
+        cases (reduceNat bs x).testBit k with
+        | false =>
+            simp only [Bool.false_eq_true, ↓reduceIte]
+            exact hpx
+        | true =>
+            simp only [↓reduceIte]
+            apply Nat.eq_of_testBit_eq
+            intro i
+            have hx0 := congrArg (fun n => n.testBit i) hpx
+            have hb0 := congrArg (fun n => n.testBit i) hpb
+            rw [Nat.testBit_and, Nat.zero_testBit] at hx0 hb0 ⊢
+            rw [Nat.testBit_xor, Bool.and_xor_distrib_right, hx0, hb0]
+            rfl
+
+private theorem reduceNat_eq_self_of_clear : ∀ (basis : List (Nat × Nat)) (x : Nat),
+    (∀ p ∈ basis, x &&& p.1 = 0) → reduceNat basis x = x
+  | [], _, _ => rfl
+  | (pm, b) :: bs, x, hclear => by
+      rw [reduceNat_cons]
+      have htail : reduceNat bs x = x :=
+        reduceNat_eq_self_of_clear bs x (fun p hp => hclear p (List.mem_cons_of_mem _ hp))
+      rw [htail, reduceStep_eq]
+      have h0 : x &&& pm = 0 := hclear (pm, b) List.mem_cons_self
+      rw [h0]; rfl
+
+private theorem reduceNat_mem_zero : ∀ (basis : List (Nat × Nat)),
+    ValidBasis basis → ∀ p ∈ basis, reduceNat basis p.2 = 0
+  | [], _, _, hp => nomatch hp
+  | (pm, b) :: bs, ⟨hbs, ⟨k, hpm, hbit⟩, hclear⟩, p, hp => by
+      rw [reduceNat_cons]
+      rcases List.mem_cons.mp hp with rfl | hp'
+      · dsimp only
+        rw [reduceNat_eq_self_of_clear bs b hclear, reduceStep_eq, hpm, land_two_pow_bne_zero, hbit,
+            if_pos rfl, Nat.xor_self]
+      · rw [reduceNat_mem_zero bs hbs p hp']
+        rfl
+
+private theorem validBasis_insertPivotNat (basis : List (Nat × Nat)) (hb : ValidBasis basis) (r : Nat) :
+    ValidBasis (insertPivotNat basis r) := by
+  dsimp only [insertPivotNat]
+  cases hr : (r == 0) with
+  | true => rw [if_pos rfl]; exact hb
+  | false =>
+      rw [if_neg Bool.false_ne_true]
+      cases hred : (reduceNat basis r == 0) with
+      | true => rw [if_pos rfl]; exact hb
+      | false =>
+          rw [if_neg Bool.false_ne_true]
+          have hne : reduceNat basis r ≠ 0 := fun h => by rw [h] at hred; cases hred
+          exact ⟨hb, lowestBit_is_pow2 _ hne, reduceNat_clears_pivots basis hb r⟩
+
+private theorem reduceNat_insertPivotNat_zero (basis : List (Nat × Nat)) (_hb : ValidBasis basis)
+    (r x : Nat) (hx : reduceNat basis x = 0) :
+    reduceNat (insertPivotNat basis r) x = 0 := by
+  dsimp only [insertPivotNat]
+  cases hr : (r == 0) with
+  | true => rw [if_pos rfl]; exact hx
+  | false =>
+      rw [if_neg Bool.false_ne_true]
+      cases hred : (reduceNat basis r == 0) with
+      | true => rw [if_pos rfl]; exact hx
+      | false =>
+          rw [if_neg Bool.false_ne_true, reduceNat_cons, hx]; rfl
+
+private theorem reduceNat_insertPivotNat_self (basis : List (Nat × Nat)) (_hb : ValidBasis basis) (r : Nat) :
+    reduceNat (insertPivotNat basis r) r = 0 := by
+  dsimp only [insertPivotNat]
+  cases hr : (r == 0) with
+  | true =>
+      have h0 : r = 0 := beq_iff_eq.mp hr
+      subst h0; rw [if_pos rfl]; exact reduceNat_zero basis
+  | false =>
+      rw [if_neg Bool.false_ne_true]
+      cases hred : (reduceNat basis r == 0) with
+      | true =>
+          rw [if_pos rfl]
+          exact beq_iff_eq.mp hred
+      | false =>
+          rw [if_neg Bool.false_ne_true, reduceNat_cons]
+          have hne : reduceNat basis r ≠ 0 := fun h => by rw [h] at hred; cases hred
+          rcases lowestBit_is_pow2 (reduceNat basis r) hne with ⟨k, hpow, hbit⟩
+          rw [reduceStep_eq, hpow, land_two_pow_bne_zero, hbit, if_pos rfl, Nat.xor_self]
+
+private inductive InSpanNat (rows : List Nat) : Nat → Prop where
+  | zero : InSpanNat rows 0
+  | mem {r : Nat} : r ∈ rows → InSpanNat rows r
+  | xor {x y : Nat} : InSpanNat rows x → InSpanNat rows y → InSpanNat rows (x ^^^ y)
+
+private theorem inSpanNat_mono {r1 r2 : List Nat} (h : ∀ x ∈ r1, InSpanNat r2 x)
+    {v : Nat} (hv : InSpanNat r1 v) : InSpanNat r2 v := by
+  induction hv with
+  | zero => exact InSpanNat.zero
+  | mem hm => exact h _ hm
+  | xor _ _ ih1 ih2 => exact InSpanNat.xor ih1 ih2
+
+private theorem reduceNat_xor_inSpan (rows : List Nat) :
+    ∀ (basis : List (Nat × Nat)),
+      (∀ p ∈ basis, InSpanNat rows p.2) →
+      ∀ x, InSpanNat rows (x ^^^ reduceNat basis x)
+  | [], _, x => by
+      simp only [reduceNat, List.foldr_nil, Nat.xor_self]
+      exact InSpanNat.zero
+  | (pm, b) :: bs, hmem, x => by
+      have ih := reduceNat_xor_inSpan rows bs (fun p hp => hmem p (List.mem_cons_of_mem _ hp)) x
+      have hb : InSpanNat rows b := hmem (pm, b) List.mem_cons_self
+      rw [reduceNat_cons, reduceStep_eq]
+      cases hcond : ((reduceNat bs x &&& pm) != 0) with
+      | false =>
+          simp only [Bool.false_eq_true, ↓reduceIte]
+          exact ih
+      | true =>
+          simp only [↓reduceIte]
+          have hcomb := InSpanNat.xor ih hb
+          simpa [Nat.xor_assoc] using hcomb
+
+private theorem foldl_insertPivotNat_spec (rows : List Nat) :
+    ∀ (xs : List Nat) (init : List (Nat × Nat)),
+      (∀ r ∈ xs, InSpanNat rows r) →
+      ValidBasis init →
+      (∀ p ∈ init, InSpanNat rows p.2) →
+      let out := xs.foldl insertPivotNat init
+      ValidBasis out ∧
+      (∀ p ∈ out, InSpanNat rows p.2) ∧
+      (∀ x, reduceNat init x = 0 → reduceNat out x = 0) ∧
+      (∀ r ∈ xs, reduceNat out r = 0)
+  | [], init, _, hvb, hsp =>
+      ⟨hvb, hsp, fun _ h => h, fun _ hr => nomatch hr⟩
+  | r :: rs, init, hxs, hvb, hsp => by
+      have hrSp : InSpanNat rows r := hxs r List.mem_cons_self
+      have hrsSp : ∀ y ∈ rs, InSpanNat rows y := fun y hy => hxs y (List.mem_cons_of_mem _ hy)
+      have hvb1 : ValidBasis (insertPivotNat init r) := validBasis_insertPivotNat init hvb r
+      have hsp1 : ∀ p ∈ insertPivotNat init r, InSpanNat rows p.2 := by
+        intro p hp
+        dsimp only [insertPivotNat] at hp
+        cases hr0 : (r == 0) with
+        | true =>
+            rw [hr0, if_pos rfl] at hp
+            exact hsp p hp
+        | false =>
+            rw [hr0, if_neg Bool.false_ne_true] at hp
+            cases hred0 : (reduceNat init r == 0) with
+            | true =>
+                rw [hred0, if_pos rfl] at hp
+                exact hsp p hp
+            | false =>
+                rw [hred0, if_neg Bool.false_ne_true] at hp
+                rcases List.mem_cons.mp hp with rfl | hp'
+                · dsimp only
+                  have hdiff := reduceNat_xor_inSpan rows init hsp r
+                  have hcomb := InSpanNat.xor hrSp hdiff
+                  have heq : r ^^^ (r ^^^ reduceNat init r) = reduceNat init r := by
+                    rw [← Nat.xor_assoc, Nat.xor_self, Nat.zero_xor]
+                  rwa [heq] at hcomb
+                · exact hsp p hp'
+      rcases foldl_insertPivotNat_spec rows rs (insertPivotNat init r) hrsSp hvb1 hsp1 with
+        ⟨hvbOut, hspOut, hpresOut, hmemOut⟩
+      refine ⟨hvbOut, hspOut, ?_, ?_⟩
+      · intro x hx
+        exact hpresOut x (reduceNat_insertPivotNat_zero init hvb r x hx)
+      · intro y hy
+        rcases List.mem_cons.mp hy with rfl | hy'
+        · exact hpresOut y (reduceNat_insertPivotNat_self init hvb y)
+        · exact hmemOut y hy'
+
+private theorem inSpanNat_iff_reduceNat_zero (rows : List Nat) (x : Nat) :
+    InSpanNat rows x ↔ reduceNat (rows.foldl insertPivotNat []) x = 0 := by
+  have hspec := foldl_insertPivotNat_spec rows rows [] (fun r hr => InSpanNat.mem hr) trivial
+    (fun _ hp => nomatch hp)
+  rcases hspec with ⟨hvb, hsp, _, hzero⟩
+  constructor
+  · intro hx
+    induction hx with
+    | zero => exact reduceNat_zero _
+    | mem hr => exact hzero _ hr
+    | xor _ _ ih1 ih2 =>
+        rw [reduceNat_xor _ hvb, ih1, ih2]; rfl
+  · intro hred
+    have hdiff := reduceNat_xor_inSpan rows _ hsp x
+    rw [hred, Nat.xor_zero] at hdiff
+    exact hdiff
+
+private def evalBasis : List (Nat × Nat) → Nat → Nat
+  | [], _ => 0
+  | (_, b) :: bs, mask => (if mask % 2 == 1 then b else 0) ^^^ evalBasis bs (mask / 2)
+
+private def coordsBasis : List (Nat × Nat) → Nat → Nat
+  | [], _ => 0
+  | (pm, b) :: bs, x =>
+      let bit := if (reduceNat bs x &&& pm) != 0 then 1 else 0
+      let x' := if bit == 1 then x ^^^ b else x
+      bit + 2 * coordsBasis bs x'
+
+private theorem coordsBasis_lt : ∀ (basis : List (Nat × Nat)) (x : Nat),
+    coordsBasis basis x < 2 ^ basis.length
+  | [], _ => Nat.zero_lt_one
+  | (pm, b) :: bs, x => by
+      dsimp only [coordsBasis, List.length_cons]
+      rw [Nat.pow_succ, Nat.mul_comm]
+      cases ((reduceNat bs x &&& pm) != 0) with
+      | false =>
+          have h01 : (0 == 1) = false := rfl
+          simp only [Bool.false_eq_true, ↓reduceIte, h01]
+          have ih := coordsBasis_lt bs x
+          omega
+      | true =>
+          have h11 : (1 == 1) = true := rfl
+          simp only [↓reduceIte, h11]
+          have ih := coordsBasis_lt bs (x ^^^ b)
+          omega
+
+private theorem reduceNat_evalBasis_zero : ∀ (basis : List (Nat × Nat)),
+    ValidBasis basis → ∀ mask, reduceNat basis (evalBasis basis mask) = 0
+  | [], _, _ => rfl
+  | (pm, b) :: bs, hvb, mask => by
+      dsimp only [evalBasis]
+      rw [reduceNat_xor ((pm, b) :: bs) hvb]
+      have h1 : reduceNat ((pm, b) :: bs) (if mask % 2 == 1 then b else 0) = 0 := by
+        cases (mask % 2 == 1) with
+        | false => exact reduceNat_zero _
+        | true => exact reduceNat_mem_zero ((pm, b) :: bs) hvb (pm, b) List.mem_cons_self
+      have h2 : reduceNat ((pm, b) :: bs) (evalBasis bs (mask / 2)) = 0 := by
+        simp only [reduceNat, List.foldr_cons]
+        have iht : reduceNat bs (evalBasis bs (mask / 2)) = 0 :=
+          reduceNat_evalBasis_zero bs hvb.1 (mask / 2)
+        show reduceStep pm b (reduceNat bs (evalBasis bs (mask / 2))) = 0
+        rw [iht]; rfl
+      rw [h1, h2]; rfl
+
+private theorem evalBasis_inj : ∀ (basis : List (Nat × Nat)),
+    ValidBasis basis → ∀ m1 m2, m1 < 2 ^ basis.length → m2 < 2 ^ basis.length →
+      evalBasis basis m1 = evalBasis basis m2 → m1 = m2
+  | [], _, m1, m2, hm1, hm2, _ => by
+      simp only [List.length_nil, Nat.pow_zero] at hm1 hm2
+      omega
+  | (pm, b) :: bs, ⟨hbs, ⟨k, hpm, hbit⟩, hclear⟩, m1, m2, hm1, hm2, heq => by
+      have hbne : b ≠ 0 := by
+        intro hb0; rw [hb0, Nat.zero_testBit] at hbit; cases hbit
+      have hred_eval : ∀ m, reduceNat bs (evalBasis ((pm, b) :: bs) m) = if m % 2 == 1 then b else 0 := by
+        intro m
+        dsimp only [evalBasis]
+        rw [reduceNat_xor bs hbs, reduceNat_evalBasis_zero bs hbs (m / 2), Nat.xor_zero]
+        cases (m % 2 == 1) with
+        | false => exact reduceNat_zero bs
+        | true => exact reduceNat_eq_self_of_clear bs b hclear
+      have hred_eq : (if m1 % 2 == 1 then b else 0) = (if m2 % 2 == 1 then b else 0) := by
+        rw [← hred_eval m1, ← hred_eval m2, heq]
+      have hmod : m1 % 2 = m2 % 2 := by
+        cases h1 : (m1 % 2 == 1) <;> cases h2 : (m2 % 2 == 1)
+        · have h1ne : m1 % 2 ≠ 1 := fun e => by rw [e] at h1; cases h1
+          have h2ne : m2 % 2 ≠ 1 := fun e => by rw [e] at h2; cases h2
+          omega
+        · rw [h1, h2, if_neg Bool.false_ne_true, if_pos rfl] at hred_eq
+          exact False.elim (hbne hred_eq.symm)
+        · rw [h1, h2, if_pos rfl, if_neg Bool.false_ne_true] at hred_eq
+          exact False.elim (hbne hred_eq)
+        · have : m1 % 2 = 1 := beq_iff_eq.mp h1
+          have : m2 % 2 = 1 := beq_iff_eq.mp h2
+          omega
+      dsimp only [evalBasis] at heq
+      rw [hmod] at heq
+      have htail : evalBasis bs (m1 / 2) = evalBasis bs (m2 / 2) := by
+        have hx := congrArg (fun z => (if m2 % 2 == 1 then b else 0) ^^^ z) heq
+        simpa [← Nat.xor_assoc, Nat.xor_self, Nat.zero_xor] using hx
+      simp only [List.length_cons, Nat.pow_succ] at hm1 hm2
+      have hdiv := evalBasis_inj bs hbs (m1 / 2) (m2 / 2) (by omega) (by omega) htail
+      omega
+
+private theorem evalBasis_coordsBasis : ∀ (basis : List (Nat × Nat)),
+    ValidBasis basis → ∀ x, reduceNat basis x = 0 → evalBasis basis (coordsBasis basis x) = x
+  | [], _, x, hx => by
+      dsimp [reduceNat] at hx
+      exact hx.symm
+  | (pm, b) :: bs, ⟨hbs, ⟨k, hpm, hbit⟩, hclear⟩, x, hx => by
+      simp only [reduceNat, List.foldr_cons] at hx
+      change reduceStep pm b (reduceNat bs x) = 0 at hx
+      rw [reduceStep_eq] at hx
+      dsimp only [coordsBasis, evalBasis]
+      cases htest : ((reduceNat bs x &&& pm) != 0) with
+      | false =>
+          have h01 : (0 == 1) = false := rfl
+          simp only [htest, Bool.false_eq_true, ↓reduceIte, h01] at hx ⊢
+          have hmod0 : ((0 + 2 * coordsBasis bs x) % 2 == 1) = false := by
+            have h0 : (0 + 2 * coordsBasis bs x) % 2 = 0 := by omega
+            rw [h0]; rfl
+          have hdiv0 : (0 + 2 * coordsBasis bs x) / 2 = coordsBasis bs x := by omega
+          rw [hmod0, hdiv0]
+          simp only [Bool.false_eq_true, ↓reduceIte, Nat.zero_xor]
+          exact evalBasis_coordsBasis bs hbs x hx
+      | true =>
+          have h11 : (1 == 1) = true := rfl
+          simp only [htest, ↓reduceIte, h11] at hx ⊢
+          have hmod1 : ((1 + 2 * coordsBasis bs (x ^^^ b)) % 2 == 1) = true := by
+            have h1 : (1 + 2 * coordsBasis bs (x ^^^ b)) % 2 = 1 := by omega
+            rw [h1]; rfl
+          have hdiv1 : (1 + 2 * coordsBasis bs (x ^^^ b)) / 2 = coordsBasis bs (x ^^^ b) := by omega
+          have hred_xb : reduceNat bs (x ^^^ b) = 0 := by
+            rw [reduceNat_xor bs hbs, reduceNat_eq_self_of_clear bs b hclear]
+            exact hx
+          rw [hmod1, hdiv1]
+          simp only [↓reduceIte]
+          rw [evalBasis_coordsBasis bs hbs (x ^^^ b) hred_xb,
+              Nat.xor_comm x b, ← Nat.xor_assoc, Nat.xor_self, Nat.zero_xor]
+
+private theorem two_pow_le_imp_le : ∀ {a b : Nat}, 2 ^ a ≤ 2 ^ b → a ≤ b
+  | 0, _, _ => Nat.zero_le _
+  | a + 1, 0, h => by
+      have : 2 ≤ 2 ^ (a + 1) := by
+        rw [Nat.pow_succ]
+        have : 1 ≤ 2 ^ a := Nat.one_le_two_pow
+        omega
+      omega
+  | a + 1, b + 1, h => by
+      rw [Nat.pow_succ, Nat.pow_succ] at h
+      exact Nat.succ_le_succ (two_pow_le_imp_le (by omega))
+
+private theorem validBasis_length_le_of_kernel_imp (b1 b2 : List (Nat × Nat))
+    (hb1 : ValidBasis b1) (hb2 : ValidBasis b2)
+    (himp : ∀ x, reduceNat b1 x = 0 → reduceNat b2 x = 0) :
+    b1.length ≤ b2.length := by
+  let f : Fin (2 ^ b1.length) → Fin (2 ^ b2.length) :=
+    fun m => ⟨coordsBasis b2 (evalBasis b1 m.val), coordsBasis_lt b2 _⟩
+  have hinj : ∀ m1 m2 : Fin (2 ^ b1.length), f m1 = f m2 → m1 = m2 := by
+    intro m1 m2 hfm
+    have hv : coordsBasis b2 (evalBasis b1 m1.val) = coordsBasis b2 (evalBasis b1 m2.val) :=
+      congrArg Fin.val hfm
+    have h1 : reduceNat b2 (evalBasis b1 m1.val) = 0 := himp _ (reduceNat_evalBasis_zero b1 hb1 m1.val)
+    have h2 : reduceNat b2 (evalBasis b1 m2.val) = 0 := himp _ (reduceNat_evalBasis_zero b1 hb1 m2.val)
+    have hev : evalBasis b1 m1.val = evalBasis b1 m2.val := by
+      rw [← evalBasis_coordsBasis b2 hb2 _ h1, ← evalBasis_coordsBasis b2 hb2 _ h2, hv]
+    exact Fin.ext (evalBasis_inj b1 hb1 m1.val m2.val m1.isLt m2.isLt hev)
+  exact two_pow_le_imp_le (fin_injective_le _ _ f hinj)
+
+private theorem gf2RankNat_eq_of_span_eq (r1 r2 : List Nat)
+    (heq : ∀ x, InSpanNat r1 x ↔ InSpanNat r2 x) :
+    gf2RankNat r1 = gf2RankNat r2 := by
+  have hb1 : ValidBasis (r1.foldl insertPivotNat []) :=
+    (foldl_insertPivotNat_spec r1 r1 [] (fun r hr => InSpanNat.mem hr) trivial (fun _ h => nomatch h)).1
+  have hb2 : ValidBasis (r2.foldl insertPivotNat []) :=
+    (foldl_insertPivotNat_spec r2 r2 [] (fun r hr => InSpanNat.mem hr) trivial (fun _ h => nomatch h)).1
+  have h12 : (r1.foldl insertPivotNat []).length ≤ (r2.foldl insertPivotNat []).length :=
+    validBasis_length_le_of_kernel_imp _ _ hb1 hb2 (fun x hx =>
+      (inSpanNat_iff_reduceNat_zero r2 x).mp ((heq x).mp ((inSpanNat_iff_reduceNat_zero r1 x).mpr hx)))
+  have h21 : (r2.foldl insertPivotNat []).length ≤ (r1.foldl insertPivotNat []).length :=
+    validBasis_length_le_of_kernel_imp _ _ hb2 hb1 (fun x hx =>
+      (inSpanNat_iff_reduceNat_zero r1 x).mp ((heq x).mpr ((inSpanNat_iff_reduceNat_zero r2 x).mpr hx)))
+  exact Nat.le_antisymm h12 h21
+
+private theorem packBoolRow_eq_boolsToNat : ∀ (bs : List Bool), packBoolRow bs = boolsToNat bs
+  | [] => rfl
+  | b :: bs => by
+      simp only [packBoolRow, boolsToNat, packBoolRow_eq_boolsToNat bs]
+      have hshl : boolsToNat bs <<< 1 = 2 * boolsToNat bs := by
+        rw [Nat.shiftLeft_eq, Nat.pow_one, Nat.mul_comm]
+      rw [hshl]
+      cases b with
+      | false =>
+          simp only [Bool.false_eq_true, ↓reduceIte, Nat.or_zero, Nat.zero_add]
+      | true =>
+          simp only [↓reduceIte]
+          apply Nat.eq_of_testBit_eq
+          intro i
+          cases i with
+          | zero =>
+              rw [Nat.testBit_or, Nat.testBit_zero, Nat.testBit_zero, Nat.testBit_zero]
+              have h0 : (2 * boolsToNat bs) % 2 = 0 := by omega
+              have h1 : (1 + 2 * boolsToNat bs) % 2 = 1 := by omega
+              have h2 : (1 : Nat) % 2 = 1 := rfl
+              rw [h0, h1, h2]; rfl
+          | succ j =>
+              rw [Nat.testBit_or, Nat.testBit_succ, Nat.testBit_succ, Nat.testBit_succ]
+              have h1 : (1 + 2 * boolsToNat bs) / 2 = boolsToNat bs := by omega
+              have h2 : (2 * boolsToNat bs) / 2 = boolsToNat bs := by omega
+              have h3 : (1 : Nat) / 2 = 0 := by decide
+              rw [h1, h2, h3, Nat.zero_testBit, Bool.or_false]
+
+private theorem mod_two_beq_one_eq_testBit_zero (z : Nat) :
+    (z % 2 == 1) = z.testBit 0 := by
+  rw [Nat.testBit_zero]
+  have hlt : z % 2 < 2 := Nat.mod_lt z (by decide : 0 < 2)
+  cases h : z % 2 with
+  | zero => rfl
+  | succ m =>
+      have hm : m = 0 := by omega
+      subst hm; rfl
+
+private theorem natToBools_xor_eq : ∀ (n x y : Nat),
+    natToBools n (x ^^^ y) = xorB (natToBools n x) (natToBools n y)
+  | 0, _, _ => rfl
+  | n + 1, x, y => by
+      simp only [natToBools, xorB]
+      have h0 : ((x ^^^ y) % 2 == 1) = xor (x % 2 == 1) (y % 2 == 1) := by
+        rw [mod_two_beq_one_eq_testBit_zero, mod_two_beq_one_eq_testBit_zero,
+            mod_two_beq_one_eq_testBit_zero, Nat.testBit_xor]
+      have hdiv : (x ^^^ y) / 2 = (x / 2) ^^^ (y / 2) := by
+        apply Nat.eq_of_testBit_eq
+        intro i
+        rw [Nat.testBit_xor, ← Nat.testBit_succ, ← Nat.testBit_succ, ← Nat.testBit_succ, Nat.testBit_xor]
+      rw [h0, hdiv, natToBools_xor_eq n (x / 2) (y / 2)]
+
+private theorem xor_lt_two_pow : ∀ {n x y : Nat}, x < 2 ^ n → y < 2 ^ n → x ^^^ y < 2 ^ n := by
+  intro n
+  induction n with
+  | zero =>
+      intro x y hx hy
+      simp only [Nat.pow_zero] at hx hy ⊢
+      have hx0 : x = 0 := by omega
+      have hy0 : y = 0 := by omega
+      subst hx0; subst hy0; decide
+  | succ k ih =>
+      intro x y hx hy
+      rw [Nat.pow_succ] at hx hy ⊢
+      have hdiv : (x ^^^ y) / 2 = (x / 2) ^^^ (y / 2) := by
+        apply Nat.eq_of_testBit_eq
+        intro i
+        rw [Nat.testBit_xor, ← Nat.testBit_succ, ← Nat.testBit_succ, ← Nat.testBit_succ, Nat.testBit_xor]
+      have hrec : (x ^^^ y) / 2 < 2 ^ k := by
+        rw [hdiv]
+        exact ih (by omega) (by omega)
+      omega
+
+private theorem packBoolRow_xorB (a b : List Bool) (h : a.length = b.length) :
+    packBoolRow (xorB a b) = packBoolRow a ^^^ packBoolRow b := by
+  rw [packBoolRow_eq_boolsToNat, packBoolRow_eq_boolsToNat, packBoolRow_eq_boolsToNat]
+  have hlt : boolsToNat a ^^^ boolsToNat b < 2 ^ a.length :=
+    xor_lt_two_pow (boolsToNat_lt a) (h ▸ boolsToNat_lt b)
+  rw [← boolsToNat_natToBools a.length _ hlt, natToBools_xor_eq,
+      natToBools_boolsToNat a, h, natToBools_boolsToNat b]
+
+private theorem packBoolRow_replicate_false : ∀ (n : Nat), packBoolRow (List.replicate n false) = 0
+  | 0 => rfl
+  | n + 1 => by
+      simp only [List.replicate_succ, packBoolRow, packBoolRow_replicate_false n]
+      rfl
+
+private theorem inSpanNat_pack_xorComboB (n : Nat) :
+    ∀ (rows : List (List Bool)) (mask : List Bool),
+      (rows.all (·.length == n)) = true →
+      InSpanNat (rows.map packBoolRow) (packBoolRow (xorComboB n rows mask))
+  | [], _, _ => by
+      simp only [xorComboB, packBoolRow_replicate_false]
+      exact InSpanNat.zero
+  | _ :: _, [], _ => by
+      simp only [xorComboB, packBoolRow_replicate_false]
+      exact InSpanNat.zero
+  | row :: rest, m :: ms, hall => by
+      simp only [List.all_cons, Bool.and_eq_true, beq_iff_eq] at hall
+      have h1 : (if m then row else List.replicate n false).length = n := by
+        cases m
+        · exact List.length_replicate
+        · exact hall.1
+      have h2 : (xorComboB n rest ms).length = n := xorComboB_length n rest ms hall.2
+      simp only [xorComboB]
+      rw [packBoolRow_xorB _ _ (h1.trans h2.symm)]
+      have ih := inSpanNat_pack_xorComboB n rest ms hall.2
+      have iht : InSpanNat ((row :: rest).map packBoolRow) (packBoolRow (xorComboB n rest ms)) :=
+        inSpanNat_mono (fun x hx => InSpanNat.mem (List.mem_cons_of_mem _ hx)) ih
+      cases m with
+      | false =>
+          simp only [Bool.false_eq_true, ↓reduceIte, packBoolRow_replicate_false, Nat.zero_xor]
+          exact iht
+      | true =>
+          simp only [↓reduceIte]
+          exact InSpanNat.xor (InSpanNat.mem List.mem_cons_self) iht
+
+private theorem dotB_natToBools_inSpan_false (n : Nat) (v : List Bool) (pref : List (List Bool))
+    (hlen : (pref.all (·.length == n)) = true)
+    (horth : ∀ p ∈ pref, dotB p v = false) :
+    ∀ x, InSpanNat (pref.map packBoolRow) x → dotB (natToBools n x) v = false := by
+  intro x hx
+  induction hx with
+  | zero =>
+      have hrep : natToBools n 0 = List.replicate n false := by
+        clear hlen horth
+        induction n with
+        | zero => rfl
+        | succ k ihk => simp only [natToBools, List.replicate_succ, ihk]; rfl
+      rw [hrep]
+      exact dotB_rep_false_left n v
+  | mem hm =>
+      rcases List.mem_map.mp hm with ⟨p, hp, rfl⟩
+      have hpl : p.length = n := beq_iff_eq.mp (List.all_eq_true.mp hlen p hp)
+      rw [packBoolRow_eq_boolsToNat, ← hpl, natToBools_boolsToNat]
+      exact horth p hp
+  | xor _ _ ih1 ih2 =>
+      rw [natToBools_xor_eq, dotB_xor_left _ _ _ (by rw [natToBools_length, natToBools_length]), ih1, ih2]
+      rfl
+
+private theorem unitDotSpecB_at (row : List Bool) (targetIdx : Nat) :
+    ∀ (vs : List (List Bool)) (off j : Nat),
+      unitDotSpecB row targetIdx off vs = true →
+      j < vs.length →
+      dotB row (listGetD vs j []) = ((off + j) == targetIdx)
+  | [], _, j, _, hj => False.elim (Nat.not_lt_zero _ hj)
+  | v :: vs, off, 0, hspec, _ => by
+      simp only [unitDotSpecB, Bool.and_eq_true] at hspec
+      simpa [listGetD, Nat.add_zero] using beq_iff_eq.mp hspec.1
+  | _ :: vs, off, j + 1, hspec, hj => by
+      simp only [unitDotSpecB, Bool.and_eq_true] at hspec
+      have h := unitDotSpecB_at row targetIdx vs (off + 1) j hspec.2 (Nat.lt_of_succ_lt_succ hj)
+      have hidx : off + 1 + j = off + (j + 1) := by omega
+      rw [hidx] at h
+      exact h
+
+private theorem foldl_insertPivotNat_append_indep (n : Nat) (dualVecs : List (List Bool)) :
+    ∀ (ms pref : List (List Bool)) (off : Nat),
+      (pref.all (·.length == n)) = true →
+      (ms.all (·.length == n)) = true →
+      off + ms.length ≤ dualVecs.length →
+      (∀ i, i < ms.length → ∀ p ∈ pref, dotB p (listGetD dualVecs (off + i) []) = false) →
+      (∀ j i, j < ms.length → i < ms.length →
+        dotB (listGetD ms j []) (listGetD dualVecs (off + i) []) = (i == j)) →
+      ((ms.map packBoolRow).foldl insertPivotNat ((pref.map packBoolRow).foldl insertPivotNat [])).length =
+        ((pref.map packBoolRow).foldl insertPivotNat []).length + ms.length
+  | [], pref, _, _, _, _, _, _ =>
+      (Nat.add_zero _).symm
+  | mr :: ms', pref, off, hplen, hmlen, hbound, hporth, hmunit => by
+      simp only [List.all_cons, Bool.and_eq_true, beq_iff_eq] at hmlen
+      let basis := (pref.map packBoolRow).foldl insertPivotNat []
+      let v0 := listGetD dualVecs (off + 0) []
+      have hmr_true : dotB mr v0 = true := by
+        have h := hmunit 0 0 (Nat.zero_lt_succ _) (Nat.zero_lt_succ _)
+        exact h
+      have hmr_ne_zero : packBoolRow mr ≠ 0 := by
+        intro h0
+        have hnat : natToBools n (packBoolRow mr) = mr := by
+          rw [packBoolRow_eq_boolsToNat, ← hmlen.1, natToBools_boolsToNat]
+        have hrep : natToBools n 0 = List.replicate n false := by
+          clear hplen hmlen hbound hporth hmunit hmr_true h0 hnat
+          induction n with
+          | zero => rfl
+          | succ k ihk => simp only [natToBools, List.replicate_succ, ihk]; rfl
+        rw [h0, hrep] at hnat
+        rw [← hnat, dotB_rep_false_left] at hmr_true
+        cases hmr_true
+      have hred_ne_zero : reduceNat basis (packBoolRow mr) ≠ 0 := by
+        intro hred0
+        have hsp := (inSpanNat_iff_reduceNat_zero (pref.map packBoolRow) (packBoolRow mr)).mpr hred0
+        have hfalse := dotB_natToBools_inSpan_false n v0 pref hplen
+          (hporth 0 (Nat.zero_lt_succ _)) (packBoolRow mr) hsp
+        rw [packBoolRow_eq_boolsToNat, ← hmlen.1, natToBools_boolsToNat] at hfalse
+        rw [hfalse] at hmr_true
+        cases hmr_true
+      have hstep_len : (insertPivotNat basis (packBoolRow mr)).length = basis.length + 1 := by
+        dsimp only [insertPivotNat]
+        have h1 : (packBoolRow mr == 0) = false := by
+          cases h : (packBoolRow mr == 0)
+          · rfl
+          · exact False.elim (hmr_ne_zero (beq_iff_eq.mp h))
+        have h2 : (reduceNat basis (packBoolRow mr) == 0) = false := by
+          cases h : (reduceNat basis (packBoolRow mr) == 0)
+          · rfl
+          · exact False.elim (hred_ne_zero (beq_iff_eq.mp h))
+        rw [h1, if_neg Bool.false_ne_true, h2, if_neg Bool.false_ne_true]
+        rfl
+      have hnext_basis :
+          insertPivotNat basis (packBoolRow mr) =
+          (((pref ++ [mr]).map packBoolRow).foldl insertPivotNat []) := by
+        simp only [basis, List.map_append, List.foldl_append, List.map_cons, List.map_nil,
+          List.foldl_cons, List.foldl_nil]
+      have hplen' : ((pref ++ [mr]).all (·.length == n)) = true := by
+        rw [List.all_append, hplen]
+        simp only [List.all_cons, List.all_nil, Bool.and_true, Bool.true_and, beq_iff_eq]
+        exact hmlen.1
+      have hbound' : (off + 1) + ms'.length ≤ dualVecs.length := by
+        simp only [List.length_cons] at hbound; omega
+      have hporth' : ∀ i, i < ms'.length → ∀ p ∈ pref ++ [mr],
+          dotB p (listGetD dualVecs ((off + 1) + i) []) = false := by
+        intro i hi p hp
+        have hidx : (off + 1) + i = off + (i + 1) := by omega
+        rw [hidx]
+        rcases List.mem_append.mp hp with hp' | hpmr
+        · exact hporth (i + 1) (Nat.succ_lt_succ hi) p hp'
+        · simp only [List.mem_singleton] at hpmr
+          subst hpmr
+          have hu := hmunit 0 (i + 1) (Nat.zero_lt_succ _) (Nat.succ_lt_succ hi)
+          have hne : ((i + 1) == 0) = false := rfl
+          rw [hne] at hu
+          exact hu
+      have hmunit' : ∀ j i, j < ms'.length → i < ms'.length →
+          dotB (listGetD ms' j []) (listGetD dualVecs ((off + 1) + i) []) = (i == j) := by
+        intro j i hj hi
+        have hidx : (off + 1) + i = off + (i + 1) := by omega
+        rw [hidx]
+        have hu := hmunit (j + 1) (i + 1) (Nat.succ_lt_succ hj) (Nat.succ_lt_succ hi)
+        have hbeq : ((i + 1) == (j + 1)) = (i == j) := by
+          cases h : (i == j) with
+          | true =>
+              have heq : i = j := beq_iff_eq.mp h
+              subst heq
+              exact nat_beq_self (i + 1)
+          | false =>
+              have hne : i ≠ j := fun e => by rw [e, nat_beq_self] at h; cases h
+              exact beq_false_of_ne (fun e => hne (Nat.succ.inj e))
+        rw [hbeq] at hu
+        exact hu
+      have ih := foldl_insertPivotNat_append_indep n dualVecs ms' (pref ++ [mr]) (off + 1)
+        hplen' hmlen.2 hbound' hporth' hmunit'
+      simp only [List.map_cons, List.foldl_cons, List.length_cons]
+      rw [show (pref.map packBoolRow).foldl insertPivotNat [] = basis from rfl,
+          hnext_basis, ih, ← hnext_basis, hstep_len]
+      omega
+
+private theorem mem_exists_listGetD {α : Type} (d : α) : ∀ (xs : List α) (x : α),
+    x ∈ xs → ∃ j, j < xs.length ∧ listGetD xs j d = x
+  | [], _, hx => nomatch hx
+  | a :: as, x, hx => by
+      rcases List.mem_cons.mp hx with rfl | hx'
+      · exact ⟨0, Nat.zero_lt_succ _, rfl⟩
+      · rcases mem_exists_listGetD d as x hx' with ⟨j, hj, hget⟩
+        exact ⟨j + 1, Nat.succ_lt_succ hj, hget⟩
+
+/-- Exact constructive `GF(2)` rank additivity theorem for any verified `PartnerCert`:
+`gf2RankB (qRows ++ tRows) = gf2RankB qRows + cert.memSel.length`. -/
+theorem partnerCert_gf2RankB_additivity (n : Nat) (qRows tRows : List (List Bool))
+    (cert : PartnerCert) (hcert : verifyPartnerCert n qRows tRows cert = true) :
+    gf2RankB (qRows ++ tRows) = gf2RankB qRows + cert.memSel.length := by
+  have hcert' := hcert
+  simp only [verifyPartnerCert, Bool.and_eq_true, beq_iff_eq] at hcert'
+  rcases hcert' with ⟨⟨⟨⟨⟨⟨⟨⟨⟨hqlenAll, htlenAll⟩, hsel⟩, hdlen⟩, _⟩, _⟩, _⟩, hqz⟩, hunit⟩, hrecon⟩
+  let memRows := cert.memSel.map (listGetD tRows · [])
+  have hmlenAll : (memRows.all (·.length == n)) = true := by
+    apply List.all_eq_true.mpr
+    intro mr hmr
+    rcases List.mem_map.mp hmr with ⟨idx, hidx, rfl⟩
+    have hidxLt : idx < tRows.length := decide_eq_true_iff.mp (List.all_eq_true.mp hsel idx hidx)
+    exact List.all_eq_true.mp htlenAll _ (listGetD_mem [] tRows idx hidxLt)
+  have hspan : ∀ x, InSpanNat ((qRows ++ tRows).map packBoolRow) x ↔
+      InSpanNat ((qRows ++ memRows).map packBoolRow) x := by
+    intro x
+    constructor
+    · apply inSpanNat_mono
+      intro y hy
+      rcases List.mem_map.mp hy with ⟨row, hrow, rfl⟩
+      rcases List.mem_append.mp hrow with hq | ht
+      · exact InSpanNat.mem (List.mem_map.mpr ⟨row, List.mem_append.mpr (Or.inl hq), rfl⟩)
+      · rcases mem_exists_listGetD [] tRows row ht with ⟨j, hj, hget⟩
+        have hrec := beq_iff_eq.mp (list_all_range_at
+          (fun idx => listGetD tRows idx [] ==
+            xorB (xorComboB n qRows (listGetD cert.qCoeffs idx []))
+                 (xorComboB n memRows (listGetD cert.mCoeffs idx [])))
+          tRows.length j hrecon hj)
+        rw [hget] at hrec
+        have hqLen : (xorComboB n qRows (listGetD cert.qCoeffs j [])).length = n :=
+          xorComboB_length n qRows _ hqlenAll
+        have hmLen : (xorComboB n memRows (listGetD cert.mCoeffs j [])).length = n :=
+          xorComboB_length n memRows _ hmlenAll
+        rw [hrec, packBoolRow_xorB _ _ (hqLen.trans hmLen.symm)]
+        have hqSp := inSpanNat_pack_xorComboB n qRows (listGetD cert.qCoeffs j []) hqlenAll
+        have hmSp := inSpanNat_pack_xorComboB n memRows (listGetD cert.mCoeffs j []) hmlenAll
+        exact InSpanNat.xor
+          (inSpanNat_mono (fun z hz => by
+            rcases List.mem_map.mp hz with ⟨r, hr, rfl⟩
+            exact InSpanNat.mem (List.mem_map.mpr ⟨r, List.mem_append.mpr (Or.inl hr), rfl⟩)) hqSp)
+          (inSpanNat_mono (fun z hz => by
+            rcases List.mem_map.mp hz with ⟨r, hr, rfl⟩
+            exact InSpanNat.mem (List.mem_map.mpr ⟨r, List.mem_append.mpr (Or.inr hr), rfl⟩)) hmSp)
+    · apply inSpanNat_mono
+      intro y hy
+      rcases List.mem_map.mp hy with ⟨row, hrow, rfl⟩
+      rcases List.mem_append.mp hrow with hq | hm
+      · exact InSpanNat.mem (List.mem_map.mpr ⟨row, List.mem_append.mpr (Or.inl hq), rfl⟩)
+      · rcases List.mem_map.mp hm with ⟨idx, hidx, rfl⟩
+        have hidxLt : idx < tRows.length := decide_eq_true_iff.mp (List.all_eq_true.mp hsel idx hidx)
+        exact InSpanNat.mem (List.mem_map.mpr ⟨_, List.mem_append.mpr (Or.inr (listGetD_mem [] tRows idx hidxLt)), rfl⟩)
+  have hrank_eq : gf2RankB (qRows ++ tRows) = gf2RankB (qRows ++ memRows) :=
+    gf2RankNat_eq_of_span_eq _ _ hspan
+  rw [hrank_eq]
+  dsimp [gf2RankB, gf2RankNat]
+  rw [List.map_append, List.foldl_append]
+  have hbound : 0 + memRows.length ≤ cert.dualVecs.length := by
+    simp only [memRows, List.length_map, Nat.zero_add, hdlen]; exact Nat.le_refl _
+  have hporth : ∀ i, i < memRows.length → ∀ p ∈ qRows,
+      dotB p (listGetD cert.dualVecs (0 + i) []) = false := by
+    intro i hi p hp
+    have hi' : i < cert.dualVecs.length := by
+      simp only [memRows, List.length_map] at hi; omega
+    have hallv := List.all_eq_true.mp hqz p hp
+    have hv := List.all_eq_true.mp hallv _ (listGetD_mem [] cert.dualVecs i hi')
+    rw [Nat.zero_add]
+    cases hb : dotB p (listGetD cert.dualVecs i []) with
+    | false => rfl
+    | true => rw [hb] at hv; cases hv
+  have hmunit : ∀ j i, j < memRows.length → i < memRows.length →
+      dotB (listGetD memRows j []) (listGetD cert.dualVecs (0 + i) []) = (i == j) := by
+    intro j i hj hi
+    have hi' : i < cert.dualVecs.length := by
+      simp only [memRows, List.length_map] at hi; omega
+    have hsp := list_all_enum_at (fun idx row => unitDotSpecB row idx 0 cert.dualVecs)
+      memRows 0 j [] hunit hj
+    simp only [Nat.zero_add] at hsp ⊢
+    have hat := unitDotSpecB_at (listGetD memRows j []) j cert.dualVecs 0 i hsp hi'
+    rw [Nat.zero_add] at hat
+    exact hat
+  have hadd := foldl_insertPivotNat_append_indep n cert.dualVecs memRows qRows 0
+    hqlenAll hmlenAll hbound hporth hmunit
+  rw [hadd]
+  simp only [memRows, List.length_map]
+
+theorem rank_add_memory (n c dimE : Nat) (qRows tRows : List (List Bool))
     (tSig : List Bool) (hsigLen : tSig.length = tRows.length)
     (cert : PartnerCert) (hcert : verifyPartnerCert n qRows tRows cert = true)
     (hleE : cert.memSel.length ≤ dimE) (hleC : dimE ≤ c) :
     let mPartner := cert.memSel.length
     let dimKerF := dimE - mPartner
-    let jointRank := lBDim + mPartner
+    let lBDim := gf2RankB qRows
+    let jointRank := gf2RankB (qRows ++ tRows)
     let memRows := cert.memSel.map (listGetD tRows · [])
+    jointRank = lBDim + mPartner ∧
     jointRank - lBDim = mPartner ∧
     c - mPartner = (c - dimE) + dimKerF ∧
     Answers
@@ -2306,7 +3191,8 @@ theorem rank_add_memory (n c dimE lBDim : Nat) (qRows tRows : List (List Bool))
         mem'
         (fun r : Fin (2 ^ n) => Int.ofNat (boolsToNat (xorB (tRows.map (dotB · (natToBools n r.val))) tSig))) →
       2 ^ mPartner ≤ K) := by
-  refine ⟨by omega, by omega,
+  have hadd := partnerCert_gf2RankB_additivity n qRows tRows cert hcert
+  refine ⟨hadd, by omega, by omega,
     partnerCert_sound_answers n qRows tRows tSig cert hcert, ?_⟩
   exact partnerCert_sound_lower_bound n qRows tRows tSig hsigLen cert hcert
 
@@ -5458,9 +6344,10 @@ theorem happy_witness_identities_ties_and_mechanisms :
   simpa [expectedHappyWitnessSummary] using h
 
 /-- All 16 kernel-audited HaPPY witness pairs (the 8 strict-deficit D_5 orbit-representative
-pairs, 6 equality-representative pairs, and 2 D_5-mapped (0, 10) images) inherit both
-Answers and ReportDescent.fibre_memory_bound (2^M_partner ≤ K) on Fin (2 ^ 20) via their
-verified PartnerCert certificates. -/
+pairs, 6 equality-representative pairs, and 2 D_5-mapped (0, 10) images) inherit exact
+`gf2RankB` additivity (`gf2RankB (qRows ++ tRows) = gf2RankB qRows + M_partner`),
+`Answers`, and `ReportDescent.fibre_memory_bound` (`2^M_partner ≤ K`) on `Fin (2 ^ 20)`
+via their verified `PartnerCert` certificates. -/
 theorem happy_witness_pairs_report_descent_bounds :
     match computeWitnessAudits16 with
     | none => False
@@ -5469,6 +6356,7 @@ theorem happy_witness_pairs_report_descent_bounds :
           let cert := r.partnerCert
           let memRows := cert.memSel.map (listGetD r.tRows · [])
           cert.memSel.length = r.mPartner ∧
+          gf2RankB (r.qRows ++ r.tRows) = gf2RankB r.qRows + r.mPartner ∧
           Answers
             (fun x : Fin (2 ^ 20) => evalRowsB r.qRows (natToBools 20 x.val))
             (fun x : Fin (2 ^ 20) => ⟨evalRowsB memRows (natToBools 20 x.val), evalRowsB_lt memRows (natToBools 20 x.val)⟩)
@@ -5495,7 +6383,9 @@ theorem happy_witness_pairs_report_descent_bounds :
       have hrOk := List.all_eq_true.mp hcerts r hr
       simp only [Bool.and_eq_true, beq_iff_eq] at hrOk
       rcases hrOk with ⟨⟨hsig, hlen⟩, hver⟩
-      refine ⟨hlen, partnerCert_sound_answers 20 r.qRows r.tRows r.tSig _ hver, ?_⟩
+      have hrank := partnerCert_gf2RankB_additivity 20 r.qRows r.tRows _ hver
+      rw [hlen] at hrank
+      refine ⟨hlen, hrank, partnerCert_sound_answers 20 r.qRows r.tRows r.tSig _ hver, ?_⟩
       intro K mem' hans
       rw [← hlen]
       exact partnerCert_sound_lower_bound 20 r.qRows r.tRows r.tSig hsig _ hver K mem' hans
@@ -5512,14 +6402,47 @@ structure CochainComplexF2 where
 def applyF2Mat (mat : List (List Bool)) (x : List Bool) : List Bool :=
   mat.map (dotB · x)
 
+def checkComplexShapes (sys : CochainComplexF2) : Bool :=
+  sys.d0.length == sys.n1 &&
+  sys.d0.all (·.length == sys.n0) &&
+  sys.d1.length == sys.n2 &&
+  sys.d1.all (·.length == sys.n1)
+
 def checkCohomologyWitness (sys : CochainComplexF2) (z w : List Bool) : Bool :=
+  let shapesOk := checkComplexShapes sys
   let d1d0Zero := (List.range sys.n0).all fun b =>
     !(applyF2Mat sys.d1 (applyF2Mat sys.d0 (unitBoolVec sys.n0 b))).any (· == true)
   let d1zZero := !(applyF2Mat sys.d1 z).any (· == true)
   let wd0Zero := (List.range sys.n0).all fun b =>
     !dotB w (applyF2Mat sys.d0 (unitBoolVec sys.n0 b))
   let wzOne := dotB w z
-  z.length == sys.n1 && w.length == sys.n1 && d1d0Zero && d1zZero && wd0Zero && wzOne
+  shapesOk && z.length == sys.n1 && w.length == sys.n1 && d1d0Zero && d1zZero && wd0Zero && wzOne
+
+theorem checkCohomologyWitness_shapes_sound (sys : CochainComplexF2) (z w : List Bool)
+    (h : checkCohomologyWitness sys z w = true) :
+    sys.d0.length = sys.n1 ∧
+    (∀ row ∈ sys.d0, row.length = sys.n0) ∧
+    sys.d1.length = sys.n2 ∧
+    (∀ row ∈ sys.d1, row.length = sys.n1) ∧
+    z.length = sys.n1 ∧ w.length = sys.n1 := by
+  dsimp only [checkCohomologyWitness, checkComplexShapes] at h
+  simp only [Bool.and_eq_true, beq_iff_eq] at h
+  rcases h with ⟨⟨⟨⟨⟨⟨⟨⟨⟨hd0l, hd0r⟩, hd1l⟩, hd1r⟩, hzl⟩, hwl⟩, _⟩, _⟩, _⟩, _⟩
+  exact ⟨hd0l,
+    fun row hrow => beq_iff_eq.mp (List.all_eq_true.mp hd0r row hrow),
+    hd1l,
+    fun row hrow => beq_iff_eq.mp (List.all_eq_true.mp hd1r row hrow),
+    hzl, hwl⟩
+
+def malformedCohomologyComplex : CochainComplexF2 :=
+  ⟨1, 2, 1,
+   [ [true], [false], [true] ],
+   [ [true, false, true] ]⟩
+
+theorem malformed_cohomology_dim_rejected :
+    checkComplexShapes malformedCohomologyComplex = false ∧
+    checkCohomologyWitness malformedCohomologyComplex [false, true] [false, true] = false := by
+  decide
 
 def star6Complex : CochainComplexF2 :=
   ⟨6, 5, 0,

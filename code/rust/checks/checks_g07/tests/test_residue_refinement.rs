@@ -17,11 +17,12 @@ use num_rational::BigRational;
 use num_traits::One;
 
 use omega_codex_kernels::spine::information::residue_refinement::{
-    audit_drift_return_family, audit_mult20_countercheck, audit_probabilistic_coverage,
-    binomial_bigint, ck_add_usize, ck_mul_usize, ck_sub_usize, compare_rationals, min_bits,
-    rat_div_checked, rat_from_i128, rat_from_usize, rat_pow, run_alternating_schedule,
-    sample_decode, unvisited_record_count, verify_without_replacement_grid, ContinuationTable,
-    FamTable, Refused, MAX_BINOM_N, MAX_CHANNELS, MAX_RECORDS, MAX_SAMPLE_DRAWS,
+    audit_distinct_draws_sharpness, audit_drift_return_family, audit_mult20_countercheck,
+    audit_probabilistic_coverage, binomial_bigint, ck_add_usize, ck_mul_usize, ck_sub_usize,
+    compare_rationals, min_bits, rat_div_checked, rat_from_i128, rat_from_usize, rat_pow,
+    run_alternating_schedule, sample_decode, unvisited_record_count,
+    verify_without_replacement_grid, ContinuationTable, FamTable, Refused, MAX_BINOM_N,
+    MAX_CHANNELS, MAX_RECORDS, MAX_SAMPLE_DRAWS,
 };
 
 #[test]
@@ -398,4 +399,97 @@ fn test1c_checked_arithmetic_ordering_and_refusal_paths() {
             max: MAX_CHANNELS,
         })
     );
+
+    // Finding 3 regressions: is_separating_step must refuse out-of-range channel symbols
+    // upfront (even if an earlier pair already separates).
+    let fr1_2 = FamTable::empty(2, 1).expect("n=2,r=1");
+    assert_eq!(
+        fr1_2.is_separating_step(&[10, 20], &[0, 1]),
+        Err(Refused::InvalidModel {
+            reason: "sep_channel_symbol_out_of_range",
+        })
+    );
+    let fr2_3 = FamTable::empty(3, 2).expect("n=3,r=2");
+    assert_eq!(
+        fr2_3.is_separating_step(&[10, 20, 30], &[0, 1, 2]),
+        Err(Refused::InvalidModel {
+            reason: "sep_channel_symbol_out_of_range",
+        })
+    );
+
+    // Finding 1 regressions: exact worst-case distinct-draw sharpness terms.
+    assert_eq!(
+        audit_distinct_draws_sharpness(3, 2),
+        Err(Refused::InvalidModel {
+            reason: "infeasible_min_fibre_size",
+        })
+    );
+    assert_eq!(
+        audit_distinct_draws_sharpness(5, 3),
+        Err(Refused::InvalidModel {
+            reason: "infeasible_min_fibre_size",
+        })
+    );
+    assert_eq!(
+        audit_distinct_draws_sharpness(3, 0),
+        Err(Refused::InvalidModel {
+            reason: "min_fibre_size_zero",
+        })
+    );
+    assert_eq!(
+        audit_distinct_draws_sharpness(3, 4),
+        Err(Refused::InvalidModel {
+            reason: "min_fibre_size_exceeds_n",
+        })
+    );
+    let w42 = audit_distinct_draws_sharpness(4, 2).expect("(4, 2) feasible");
+    assert_eq!(w42.draw_count, 2);
+    assert_eq!(w42.samples.len(), 2);
+    assert_eq!(w42.unvisited_count, 2);
+    assert_eq!(w42.min_fibre_size, 2);
+    assert!(w42.every_fibre_ge_w_min);
+
+    let w33 = audit_distinct_draws_sharpness(3, 3).expect("(3, 3) single-fibre feasible");
+    assert_eq!(w33.draw_count, 0);
+    assert!(w33.samples.is_empty());
+    assert_eq!(w33.unvisited_count, 3);
+    assert_eq!(w33.min_fibre_size, 3);
+    assert!(w33.every_fibre_ge_w_min);
+
+    // Improvement 3 regression: cached alternating_bit_channel matches uncached Lean
+    // `sortByDesc` right-fold insertion-sort semantics bit-for-bit on multi-fibre tied weights.
+    let fam_ties = FamTable::empty(14, 2)
+        .expect("f14")
+        .append(vec![0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1])
+        .expect("ch_ties");
+    // Fibre 0 indices: [0, 2, 4, 5, 7, 9, 12] -> values [10, 20, 10, 30, 20, 40, 30]
+    //   weights: 10->2, 20->2, 30->2, 40->1 (three-way tie at weight 2!).
+    // Fibre 1 indices: [1, 3, 6, 8, 10, 11, 13] -> values [5, 6, 7, 5, 8, 6, 5]
+    //   weights: 5->3, 6->2, 7->1, 8->1 (two-way tie at weight 1!).
+    let readout_ties = vec![10, 5, 20, 6, 10, 30, 7, 20, 5, 40, 8, 6, 30, 5];
+    let fast_bits = fam_ties
+        .alternating_bit_channel(&readout_ties)
+        .expect("cached alt");
+    // Direct uncached reference mirroring Lean `sortByDesc` per record `x`.
+    let mut ref_bits = Vec::with_capacity(14);
+    for x in 0..14usize {
+        let fib = fam_ties.fibre_of(x).expect("fib");
+        let mut vals: Vec<i128> = Vec::new();
+        for &y in &fib {
+            let v = readout_ties[y];
+            if !vals.contains(&v) {
+                vals.push(v);
+            }
+        }
+        let w = |t: i128| fib.iter().filter(|&&y| readout_ties[y] == t).count();
+        let mut sorted: Vec<i128> = Vec::new();
+        for &v in vals.iter().rev() {
+            let wv = w(v);
+            let pos = sorted.iter().position(|&u| w(u) < wv).unwrap_or(sorted.len());
+            sorted.insert(pos, v);
+        }
+        let idx = sorted.iter().position(|&v| v == readout_ties[x]).expect("pos");
+        ref_bits.push(idx % 2);
+    }
+    assert_eq!(fast_bits, ref_bits);
 }

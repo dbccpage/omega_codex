@@ -40,7 +40,8 @@ Wave 2 Test 3 (`H_bridge`, slice `1 / 3`) on the 6-pentagon, 20-boundary-qubit H
 Given `(qRows, tRows, tSig)` over `Fin (2^n)`:
 - `partnerCert_sound_answers` constructs a memory readout from `cert.memSel` rows (`|cert.memSel| = M_partner`) satisfying `Answers Q mem_cert T`.
 - `partnerCert_sound_lower_bound` exhibits dual perturbation vectors `y0, y1` via `verifyPartnerCert` showing that any `mem' : Fin (2^n) -> Fin K` satisfying `Answers Q mem' T` forces `2^M_partner <= K`.
-- `rank_add_memory` binds the rank-additivity identity `jointRank - lBDim = mPartner`, the deficit-split identity `c - mPartner = (c - dimE) + dimKerF` (where `dimKerF = dimE - mPartner`), and both upper and lower memory bounds in one theorem.
+- `partnerCert_gf2RankB_additivity` establishes constructive `GF(2)` rank additivity `gf2RankB (qRows ++ tRows) = gf2RankB qRows + cert.memSel.length` directly from `verifyPartnerCert` (using linearity of pivot reduction, explicit `evalBasis` / `coordsBasis` kernel bijection via `ReportDescent.fin_injective_le`, and dual-vector orthogonality with zero `Classical.choice`).
+- `rank_add_memory` binds the actual `GF(2)` rank-additivity identity `gf2RankB (qRows ++ tRows) = gf2RankB qRows + mPartner` (`jointRank - lBDim = mPartner` with `lBDim = gf2RankB qRows`), the deficit-split identity `c - mPartner = (c - dimE) + dimKerF` (where `dimKerF = dimE - mPartner`), and both upper and lower memory bounds in one theorem.
 
 ## 5. Three Mandatory Controls
 

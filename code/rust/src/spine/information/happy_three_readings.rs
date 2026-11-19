@@ -114,13 +114,28 @@ pub fn ck_bit(q: usize) -> Result<u128, CutRefused> {
 
 /// Exact reduced rational number `num / den` (`den > 0`, `gcd(|num|, den) = 1`),
 /// using strictly checked `i128` arithmetic and overflow-free `BigInt` ordering.
+///
+/// Direct struct literal construction is rejected because `num` and `den` are private:
+///
+/// ```compile_fail
+/// use omega_codex_kernels::spine::information::happy_three_readings::CheckedRat;
+/// let _unreduced = CheckedRat { num: 2, den: 4 };
+/// ```
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct CheckedRat {
-    pub num: i128,
-    pub den: i128,
+    num: i128,
+    den: i128,
 }
 
 impl CheckedRat {
+    pub const fn num(&self) -> i128 {
+        self.num
+    }
+
+    pub const fn den(&self) -> i128 {
+        self.den
+    }
+
     pub fn new(num: i128, den: i128) -> Result<Self, CutRefused> {
         if den == 0 {
             return Err(CutRefused::DivisionByZero { op: "rat_new" });
@@ -1778,6 +1793,128 @@ pub fn check_happy_baseline_counts() -> Result<(usize, usize, usize, usize), Cut
         }
     }
     Ok((380, eq_intervals, def_intervals, rows.len()))
+}
+
+/// Finite `F_2` cochain complex `F_2^{n0} --d0--> F_2^{n1} --d1--> F_2^{n2}`
+/// mirroring `BlackHoles.HappyThreeReadings.CochainComplexF2`.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct CochainComplexF2 {
+    pub n0: usize,
+    pub n1: usize,
+    pub n2: usize,
+    pub d0: Vec<Vec<bool>>,
+    pub d1: Vec<Vec<bool>>,
+}
+
+impl CochainComplexF2 {
+    /// Enforce exact matrix dimensions: `d0 : n1 x n0`, `d1 : n2 x n1`.
+    pub fn check_shapes(&self) -> bool {
+        self.d0.len() == self.n1
+            && self.d0.iter().all(|row| row.len() == self.n0)
+            && self.d1.len() == self.n2
+            && self.d1.iter().all(|row| row.len() == self.n1)
+    }
+}
+
+fn dot_bool_checked(a: &[bool], b: &[bool], context: &'static str) -> Result<bool, CutRefused> {
+    if a.len() != b.len() {
+        return Err(CutRefused::InvalidModel { reason: context });
+    }
+    let mut acc = false;
+    for i in 0..a.len() {
+        let ai = *ck_get(a, i, context)?;
+        let bi = *ck_get(b, i, context)?;
+        acc ^= ai && bi;
+    }
+    Ok(acc)
+}
+
+fn apply_f2_mat_checked(
+    mat: &[Vec<bool>],
+    x: &[bool],
+    context: &'static str,
+) -> Result<Vec<bool>, CutRefused> {
+    let mut out = Vec::with_capacity(mat.len());
+    for row in mat {
+        out.push(dot_bool_checked(row, x, context)?);
+    }
+    Ok(out)
+}
+
+/// Strict cohomology witness gate mirroring `BlackHoles.HappyThreeReadings.checkCohomologyWitness`:
+/// enforces all four matrix dimension invariants (`d0 : n1 x n0`, `d1 : n2 x n1`),
+/// `z.len() == n1`, `w.len() == n1`, `d_1 d_0 = 0`, `d_1 z = 0`, `w d_0 = 0`, and `w . z = 1`.
+pub fn check_cohomology_witness(
+    sys: &CochainComplexF2,
+    z: &[bool],
+    w: &[bool],
+) -> Result<bool, CutRefused> {
+    if !sys.check_shapes() || z.len() != sys.n1 || w.len() != sys.n1 {
+        return Ok(false);
+    }
+    for b in 0..sys.n0 {
+        let mut unit = vec![false; sys.n0];
+        *ck_get_mut(&mut unit, b, "cohom_unit")? = true;
+        let d0_b = apply_f2_mat_checked(&sys.d0, &unit, "cohom_d0")?;
+        let d1_d0_b = apply_f2_mat_checked(&sys.d1, &d0_b, "cohom_d1d0")?;
+        if d1_d0_b.iter().any(|&bit| bit) {
+            return Ok(false);
+        }
+        if dot_bool_checked(w, &d0_b, "cohom_wd0")? {
+            return Ok(false);
+        }
+    }
+    let d1_z = apply_f2_mat_checked(&sys.d1, z, "cohom_d1z")?;
+    if d1_z.iter().any(|&bit| bit) {
+        return Ok(false);
+    }
+    dot_bool_checked(w, z, "cohom_wz")
+}
+
+pub fn star6_complex() -> CochainComplexF2 {
+    CochainComplexF2 {
+        n0: 6,
+        n1: 5,
+        n2: 0,
+        d0: vec![
+            vec![true, true, false, false, false, false],
+            vec![true, false, true, false, false, false],
+            vec![true, false, false, true, false, false],
+            vec![true, false, false, false, true, false],
+            vec![true, false, false, false, false, true],
+        ],
+        d1: vec![],
+    }
+}
+
+pub fn c3_complex() -> CochainComplexF2 {
+    CochainComplexF2 {
+        n0: 3,
+        n1: 3,
+        n2: 0,
+        d0: vec![
+            vec![true, true, false],
+            vec![false, true, true],
+            vec![true, false, true],
+        ],
+        d1: vec![],
+    }
+}
+
+pub fn two_loop_one_face_complex() -> CochainComplexF2 {
+    CochainComplexF2 {
+        n0: 4,
+        n1: 5,
+        n2: 1,
+        d0: vec![
+            vec![true, true, false, false],
+            vec![false, true, true, false],
+            vec![true, false, true, false],
+            vec![false, false, true, true],
+            vec![true, false, false, true],
+        ],
+        d1: vec![vec![true, true, true, false, false]],
+    }
 }
 
 /// Star-6 `H^1` audit over `F_2`: verify `d_0 : F_2^6 -> F_2^5` is surjective (`H^1(star_6; F_2) = 0`),

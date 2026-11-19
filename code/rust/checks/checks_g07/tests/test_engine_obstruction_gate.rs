@@ -17,11 +17,11 @@ use sha2::{Digest, Sha256};
 
 use omega_codex_kernels::spine::information::engine_obstruction_gate::{
     ck_add_usize, decide_table, evaluate_conjunction, evaluate_gate, pinned_test4_provenance,
-    verify_factor_witness, verify_provenance_receipt, AuthorityEffect, ConjunctionDecision,
-    CrossRepoTest4Provenance, F2ParitySystem, GateDecision, ParityDecision, Refused,
-    StageARefusal, TableDecision, ANOMALON_COMMIT_SHA, ANOMALON_DRAFT_PR_URL,
-    FROZEN_BENCHMARK_MANIFEST_SHA256, MAX_PARITY_COLS, MAX_PARITY_ROWS, MAX_RECORDS,
-    PINNED_DERIVATION_DAG_SHA256,
+    validate_provenance_metadata, verify_factor_witness, verify_min_residue_witness,
+    verify_provenance_receipt, AuthorityEffect, ConjunctionDecision, CrossRepoTest4Provenance,
+    F2ParitySystem, GateDecision, ParityDecision, Refused, StageARefusal, TableDecision,
+    ANOMALON_COMMIT_SHA, ANOMALON_DRAFT_PR_URL, FROZEN_BENCHMARK_MANIFEST_SHA256,
+    MAX_PARITY_COLS, MAX_PARITY_ROWS, MAX_RECORDS, PINNED_DERIVATION_DAG_SHA256,
 };
 
 fn repo_root() -> PathBuf {
@@ -81,6 +81,14 @@ fn der15050_decide_table_empty_unseen_lex_min_and_r12_adapter() {
             assert_eq!(r.report, "r0");
             assert_eq!((r.readout_i, r.readout_j), (10, 11));
             assert_eq!(r.authority_effect, AuthorityEffect::None);
+            assert_eq!(verify_min_residue_witness(&comp_q, &comp_a, &r), Ok(true));
+            let mut non_min = r.clone();
+            non_min.i = 1;
+            non_min.j = 3;
+            non_min.report = "r1";
+            non_min.readout_i = 20;
+            non_min.readout_j = 21;
+            assert_eq!(verify_min_residue_witness(&comp_q, &comp_a, &non_min), Ok(false));
         }
         TableDecision::Factor(_) => panic!("colliding table must yield MinResidue"),
     }
@@ -323,13 +331,91 @@ fn der15050_pinned_provenance_live_dag_sha256_and_refusals() {
         })
     );
 
-    let mut bad_prov: CrossRepoTest4Provenance = prov;
+    let mut bad_prov: CrossRepoTest4Provenance = prov.clone();
     bad_prov.false_positives = 1;
     bad_prov.true_negatives = 38;
     assert_eq!(
         verify_provenance_receipt(&bad_prov),
         Err(Refused::InvalidModel {
             reason: "nonzero_fp_or_fn"
+        })
+    );
+
+    // Improvement 2 negative regressions: placeholder zeroes, wrong PR URL, and zero test counts
+    // must be rejected.
+    let zero_40 = "0000000000000000000000000000000000000000";
+    let zero_64 = "0000000000000000000000000000000000000000000000000000000000000000";
+
+    let mut zero_commit = prov.clone();
+    zero_commit.anomalon_commit_sha = zero_40;
+    assert_eq!(
+        validate_provenance_metadata(&zero_commit),
+        Err(Refused::InvalidModel {
+            reason: "invalid_anomalon_commit_sha"
+        })
+    );
+    assert_eq!(
+        verify_provenance_receipt(&zero_commit),
+        Err(Refused::InvalidModel {
+            reason: "invalid_anomalon_commit_sha"
+        })
+    );
+
+    let mut zero_dag = prov.clone();
+    zero_dag.pinned_derivation_dag_sha256 = zero_64;
+    assert_eq!(
+        verify_provenance_receipt(&zero_dag),
+        Err(Refused::InvalidModel {
+            reason: "invalid_pinned_dag_sha256"
+        })
+    );
+
+    let mut zero_manifest = prov.clone();
+    zero_manifest.frozen_benchmark_manifest_sha256 = zero_64;
+    assert_eq!(
+        verify_provenance_receipt(&zero_manifest),
+        Err(Refused::InvalidModel {
+            reason: "invalid_benchmark_manifest_sha256"
+        })
+    );
+
+    let mut wrong_pr = prov.clone();
+    wrong_pr.anomalon_pr_url = "https://github.com/dbccpage/anomalon/pull/999999";
+    assert_eq!(validate_provenance_metadata(&wrong_pr), Ok(()));
+    assert_eq!(
+        verify_provenance_receipt(&wrong_pr),
+        Err(Refused::InvalidModel {
+            reason: "anomalon_pr_url_mismatch"
+        })
+    );
+
+    let mut zero_rust = prov.clone();
+    zero_rust.rust_tests_passed = 0;
+    assert_eq!(
+        validate_provenance_metadata(&zero_rust),
+        Err(Refused::InvalidModel {
+            reason: "zero_test_count"
+        })
+    );
+    assert_eq!(
+        verify_provenance_receipt(&zero_rust),
+        Err(Refused::InvalidModel {
+            reason: "zero_test_count"
+        })
+    );
+
+    let mut zero_py = prov;
+    zero_py.python_tests_passed = 0;
+    assert_eq!(
+        validate_provenance_metadata(&zero_py),
+        Err(Refused::InvalidModel {
+            reason: "zero_test_count"
+        })
+    );
+    assert_eq!(
+        verify_provenance_receipt(&zero_py),
+        Err(Refused::InvalidModel {
+            reason: "zero_test_count"
         })
     );
 }

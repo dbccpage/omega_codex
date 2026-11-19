@@ -2511,49 +2511,149 @@ theorem distinct_draws_cover_all_fibres {n : Nat} {K : Type} [DecidableEq K]
     have hfib : w_min ≤ fib.length := hmin x
     omega
 
-/-- Sharpness of worst-case distinct draws at `n - w_min`: visiting all records outside a smallest
-fibre of size `w_min` leaves that entire fibre unvisited. -/
-theorem distinct_draws_worst_case_sharp (n w_min : Nat) (_hw_pos : 0 < w_min) (hw_le : w_min ≤ n) :
-    let q : Fin n → Fin 2 := fun x => if x.val < w_min then ⟨0, by decide⟩ else ⟨1, by decide⟩
-    let samples : List (Fin n) := (List.finRange n).filter fun x => decide (w_min ≤ x.val)
-    samples.Nodup ∧ samples.length = n - w_min ∧ unvisitedCount q samples = w_min := by
-  intro q samples
+/-- General table-level sharpness of worst-case distinct draws (`DER-15021`): for ANY report map `q`
+whose every fibre has size `≥ w_min` (`0 < w_min`) and any record `x0` whose fibre has exact size
+`w_min`, sampling all `n - w_min` records outside `x0`'s fibre is duplicate-free and leaves exactly
+`w_min > 0` records unvisited. -/
+theorem distinct_draws_sharp_of_min_fibre {n : Nat} {K : Type} [DecidableEq K]
+    (q : Fin n → K) (w_min : Nat) (hw_pos : 0 < w_min)
+    (_hmin : ∀ x : Fin n, w_min ≤ ((List.finRange n).filter fun y => decide (q y = q x)).length)
+    (x0 : Fin n)
+    (hx0 : ((List.finRange n).filter fun y => decide (q y = q x0)).length = w_min) :
+    let samples : List (Fin n) := (List.finRange n).filter fun y => !decide (q y = q x0)
+    samples.Nodup ∧ samples.length = n - w_min ∧
+      unvisitedCount q samples = w_min ∧ 0 < unvisitedCount q samples := by
+  intro samples
   have hnd : samples.Nodup := (List.nodup_finRange n).filter _
-  have hlen : samples.length = n - w_min := finRange_ge_count n w_min hw_le
+  have htot := filter_length_add_not (List.finRange n) (fun y => decide (q y = q x0))
+  rw [List.length_finRange, hx0] at htot
+  change w_min + samples.length = n at htot
+  have hlen : samples.length = n - w_min := by omega
   have hunvis : unvisitedCount q samples = w_min := by
     unfold unvisitedCount
     have hpred : ∀ x ∈ List.finRange n,
-        (!(samples.any fun y => decide (q y = q x))) = decide (x.val < w_min) := by
+        (!(samples.any fun y => decide (q y = q x))) = decide (q x = q x0) := by
       intro x _
-      by_cases hx : x.val < w_min
+      by_cases hx : q x = q x0
       · rw [decide_eq_true hx]
         have hany : (samples.any fun y => decide (q y = q x)) = false := by
           rw [List.any_eq_false]
           intro y hy
-          have hyge : w_min ≤ y.val := of_decide_eq_true (List.mem_filter.mp hy).2
-          have hqy : q y = ⟨1, by decide⟩ := if_neg (by omega)
-          have hqx : q x = ⟨0, by decide⟩ := if_pos hx
-          have hne : q y ≠ q x := by rw [hqy, hqx]; decide
+          have hne0 : q y ≠ q x0 := by
+            have hnot := (List.mem_filter.mp hy).2
+            intro heq; rw [decide_eq_true heq] at hnot; cases hnot
+          have hne : q y ≠ q x := fun heq => hne0 (heq.trans hx)
           rw [decide_eq_false hne]
           decide
         rw [hany]; rfl
       · rw [decide_eq_false hx]
         have hany : (samples.any fun y => decide (q y = q x)) = true := by
           rw [List.any_eq_true]
-          exact ⟨x, List.mem_filter.mpr ⟨List.mem_finRange x, decide_eq_true (by omega)⟩,
-            decide_eq_true rfl⟩
+          have hmem : x ∈ samples := List.mem_filter.mpr ⟨List.mem_finRange x, by rw [decide_eq_false hx]; rfl⟩
+          exact ⟨x, hmem, decide_eq_true rfl⟩
         rw [hany]; rfl
     rw [filter_eq_of_pred_eq _ _ _ hpred]
+    exact hx0
+  exact ⟨hnd, hlen, hunvis, by omega⟩
+
+/-- Explicit 2-fibre worst-case sharpness (`DER-15021`): whenever `0 < w_min` and `2 * w_min ≤ n`,
+the 2-fibre threshold map `q x := (x.val < w_min ? 0 : 1)` satisfies the minimum-fibre condition
+`∀ x, w_min ≤ |fibre(x)|` AND has `samples` of length `n - w_min` leaving `w_min > 0` unvisited. -/
+theorem distinct_draws_worst_case_sharp (n w_min : Nat) (hw_pos : 0 < w_min) (hw_two : 2 * w_min ≤ n) :
+    let q : Fin n → Fin 2 := fun x => if x.val < w_min then ⟨0, by decide⟩ else ⟨1, by decide⟩
+    let samples : List (Fin n) := (List.finRange n).filter fun x => decide (w_min ≤ x.val)
+    (∀ x : Fin n, w_min ≤ ((List.finRange n).filter fun y => decide (q y = q x)).length) ∧
+      samples.Nodup ∧ samples.length = n - w_min ∧ unvisitedCount q samples = w_min := by
+  intro q samples
+  have hw_le : w_min ≤ n := by omega
+  have hlen : samples.length = n - w_min := finRange_ge_count n w_min hw_le
+  have hflip : ((List.finRange n).filter fun x => !decide (x.val < w_min)) = samples := by
+    apply filter_eq_of_pred_eq
+    intro x _
+    by_cases h : x.val < w_min
+    · rw [decide_eq_true h, Bool.not_true, decide_eq_false (by omega)]
+    · rw [decide_eq_false h, Bool.not_false, decide_eq_true (by omega)]
+  have hlt_len : ((List.finRange n).filter fun x => decide (x.val < w_min)).length = w_min := by
     have htot := filter_length_add_not (List.finRange n) (fun x => decide (x.val < w_min))
-    have hflip : ((List.finRange n).filter fun x => !decide (x.val < w_min)) = samples := by
-      apply filter_eq_of_pred_eq
-      intro x _
-      by_cases h : x.val < w_min
-      · rw [decide_eq_true h, Bool.not_true, decide_eq_false (by omega)]
-      · rw [decide_eq_false h, Bool.not_false, decide_eq_true (by omega)]
     rw [hflip, hlen, List.length_finRange] at htot
     omega
-  exact ⟨hnd, hlen, hunvis⟩
+  have hfib_lt : ∀ x : Fin n, x.val < w_min →
+      ((List.finRange n).filter fun y => decide (q y = q x)) =
+        (List.finRange n).filter fun y => decide (y.val < w_min) := by
+    intro x hx
+    apply filter_eq_of_pred_eq
+    intro y _
+    have hqx : q x = ⟨0, by decide⟩ := if_pos hx
+    by_cases hy : y.val < w_min
+    · have hqy : q y = ⟨0, by decide⟩ := if_pos hy
+      rw [hqy, hqx, decide_eq_true rfl, decide_eq_true hy]
+    · have hqy : q y = ⟨1, by decide⟩ := if_neg hy
+      have hne : q y ≠ q x := by rw [hqy, hqx]; decide
+      rw [decide_eq_false hne, decide_eq_false hy]
+  have hfib_ge : ∀ x : Fin n, ¬(x.val < w_min) →
+      ((List.finRange n).filter fun y => decide (q y = q x)) = samples := by
+    intro x hx
+    apply filter_eq_of_pred_eq
+    intro y _
+    have hqx : q x = ⟨1, by decide⟩ := if_neg hx
+    by_cases hy : y.val < w_min
+    · have hqy : q y = ⟨0, by decide⟩ := if_pos hy
+      have hne : q y ≠ q x := by rw [hqy, hqx]; decide
+      rw [decide_eq_false hne, decide_eq_false (by omega)]
+    · have hqy : q y = ⟨1, by decide⟩ := if_neg hy
+      rw [hqy, hqx, decide_eq_true rfl, decide_eq_true (by omega)]
+  have hmin : ∀ x : Fin n, w_min ≤ ((List.finRange n).filter fun y => decide (q y = q x)).length := by
+    intro x
+    by_cases hx : x.val < w_min
+    · rw [hfib_lt x hx, hlt_len]; exact Nat.le_refl _
+    · rw [hfib_ge x hx, hlen]; omega
+  let x0 : Fin n := ⟨0, by omega⟩
+  have hx0_lt : x0.val < w_min := hw_pos
+  have hx0_len : ((List.finRange n).filter fun y => decide (q y = q x0)).length = w_min := by
+    rw [hfib_lt x0 hx0_lt, hlt_len]
+  have hsamples_eq : ((List.finRange n).filter fun y => !decide (q y = q x0)) = samples := by
+    apply filter_eq_of_pred_eq
+    intro y _
+    have hqx0 : q x0 = ⟨0, by decide⟩ := if_pos hx0_lt
+    by_cases hy : y.val < w_min
+    · have hqy : q y = ⟨0, by decide⟩ := if_pos hy
+      rw [hqy, hqx0, decide_eq_true rfl, Bool.not_true, decide_eq_false (by omega)]
+    · have hqy : q y = ⟨1, by decide⟩ := if_neg hy
+      have hne : q y ≠ q x0 := by rw [hqy, hqx0]; decide
+      rw [decide_eq_false hne, Bool.not_false, decide_eq_true (by omega)]
+  have hsharp := distinct_draws_sharp_of_min_fibre q w_min hw_pos hmin x0 hx0_len
+  dsimp only at hsharp
+  rw [hsamples_eq] at hsharp
+  exact ⟨hmin, hsharp.1, hsharp.2.1, hsharp.2.2.1⟩
+
+private theorem list_filter_true {α : Type} : ∀ (l : List α), l.filter (fun _ => true) = l
+  | [] => rfl
+  | a :: as => congrArg (a :: ·) (list_filter_true as)
+
+/-- Single-fibre sharpness at `w_min = n` (`0 < n`): on the constant report map, `n - n = 0` draws
+leaves all `n` records unvisited while every fibre has size `n`. -/
+theorem distinct_draws_single_fibre_sharp (n : Nat) (_hn : 0 < n) :
+    let q : Fin n → Fin 1 := fun _ => ⟨0, by decide⟩
+    let samples : List (Fin n) := []
+    (∀ x : Fin n, n ≤ ((List.finRange n).filter fun y => decide (q y = q x)).length) ∧
+      samples.Nodup ∧ samples.length = 0 ∧ unvisitedCount q samples = n := by
+  intro q samples
+  have hfib : ∀ x : Fin n, ((List.finRange n).filter fun y => decide (q y = q x)) = List.finRange n := by
+    intro x
+    have htrue : ((List.finRange n).filter fun y => decide (q y = q x)) =
+        (List.finRange n).filter (fun _ => true) := by
+      apply filter_eq_of_pred_eq; intro y _; exact decide_eq_true rfl
+    rw [htrue]
+    exact list_filter_true (List.finRange n)
+  have hmin : ∀ x : Fin n, n ≤ ((List.finRange n).filter fun y => decide (q y = q x)).length := by
+    intro x; rw [hfib x, List.length_finRange]; exact Nat.le_refl _
+  have hunvis : unvisitedCount q samples = n := by
+    unfold unvisitedCount
+    have htrue : ((List.finRange n).filter fun x => !(samples.any fun y => decide (q y = q x))) =
+        (List.finRange n).filter (fun _ => true) := by
+      apply filter_eq_of_pred_eq; intro x _; rfl
+    rw [htrue, list_filter_true, List.length_finRange]
+  exact ⟨hmin, List.nodup_nil, rfl, hunvis⟩
 
 /-! ### 2b. Regime B2 — Division-free Bernoulli bound, three probabilistic miss measures, and without-replacement binomial domination -/
 
@@ -3349,7 +3449,9 @@ theorem threeState_continuation_recovery_exact_min :
 #print axioms sampleDecode_visited_exact
 #print axioms unvisitedCount_mono
 #print axioms distinct_draws_cover_all_fibres
+#print axioms distinct_draws_sharp_of_min_fibre
 #print axioms distinct_draws_worst_case_sharp
+#print axioms distinct_draws_single_fibre_sharp
 #print axioms nat_bernoulli_inv_bound
 #print axioms q_one_sub_pow_mul_le_one
 #print axioms q_one_sub_pow_le_inv

@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/ResidueRefinement.lean",
-  "source_sha256": "793465a45c6e664cfe6abc83775ead47b8b6d29c0d0b6bf91785ca0b428f52a2",
+  "source_sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
   "direct_imports": {
     "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
     "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
@@ -19,7 +19,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 131,
+  "theorems_checked": 134,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -389,9 +389,17 @@
       "propext",
       "Quot.sound"
     ],
+    "distinct_draws_sharp_of_min_fibre": [
+      "propext",
+      "Quot.sound"
+    ],
     "distinct_draws_worst_case_sharp": [
       "propext",
       "Quot.sound"
+    ],
+    "list_filter_true": [],
+    "distinct_draws_single_fibre_sharp": [
+      "propext"
     ],
     "nat_bernoulli_inv_bound": [
       "propext",

@@ -299,6 +299,13 @@ impl FamTable {
                 reason: "sep_len_mismatch",
             });
         }
+        for &sym in q {
+            if sym >= self.r {
+                return Err(Refused::InvalidModel {
+                    reason: "sep_channel_symbol_out_of_range",
+                });
+            }
+        }
         for x in 0..self.n {
             let ax = *ck_get(readout, x, "sep_ax")?;
             let qx = *ck_get(q, x, "sep_qx")?;
@@ -353,6 +360,7 @@ impl FamTable {
 
     /// Constructive decreasing-multiplicity `alternatingBit` binary channel (mirroring
     /// `ResidueRefinement.alternatingBit` with exact first-appearance insertion-sort tie break).
+    /// Partitions records into fibres once and caches per-fibre multiplicities.
     pub fn alternating_bit_channel(&self, readout: &[i128]) -> Result<Vec<usize>, Refused> {
         self.validate()?;
         if self.r < 2 {
@@ -366,48 +374,57 @@ impl FamTable {
             });
         }
         let mut out = vec![0usize; self.n];
-        for x in 0..self.n {
-            let fib = self.fibre_of(x)?;
-            // Distinct values in first-appearance order.
-            let mut vals: Vec<i128> = Vec::new();
-            for &y in &fib {
-                let v = *ck_get(readout, y, "alt_val_y")?;
-                if !vals.contains(&v) {
-                    vals.push(v);
+        let mut visited = vec![false; self.n];
+        for rep in 0..self.n {
+            if *ck_get(&visited, rep, "alt_vis_rep")? {
+                continue;
+            }
+            let mut fib = Vec::new();
+            for y in rep..self.n {
+                if self.same(rep, y)? {
+                    *ck_get_mut(&mut visited, y, "alt_mark_y")? = true;
+                    fib.push(y);
                 }
             }
-            // Exact multiplicity of each value inside `fib`.
-            let weight = |target: i128| -> Result<usize, Refused> {
-                let mut w = 0usize;
-                for &y in &fib {
-                    if *ck_get(readout, y, "alt_w_y")? == target {
-                        w = ck_add_usize(w, 1, "alt_w_inc")?;
-                    }
+            // Distinct values in first-appearance order, with exact cached multiplicities.
+            let mut vals: Vec<i128> = Vec::new();
+            let mut weights: BTreeMap<i128, usize> = BTreeMap::new();
+            for &y in &fib {
+                let v = *ck_get(readout, y, "alt_val_y")?;
+                if let Some(w) = weights.get_mut(&v) {
+                    *w = ck_add_usize(*w, 1, "alt_w_inc")?;
+                } else {
+                    vals.push(v);
+                    weights.insert(v, 1);
                 }
-                Ok(w)
-            };
+            }
             // Mirror Lean's `sortByDesc` (right-fold insertion sort by strict `w u < w v`).
-            let mut sorted: Vec<i128> = Vec::with_capacity(vals.len());
+            let mut sorted: Vec<(i128, usize)> = Vec::with_capacity(vals.len());
             for &v in vals.iter().rev() {
-                let wv = weight(v)?;
+                let wv = *weights.get(&v).ok_or(Refused::InvalidModel {
+                    reason: "alt_weight_missing",
+                })?;
                 let mut pos = sorted.len();
                 for idx in 0..sorted.len() {
-                    let u = *ck_get(&sorted, idx, "alt_sort_u")?;
-                    if weight(u)? < wv {
+                    let &(_, wu) = ck_get(&sorted, idx, "alt_sort_u")?;
+                    if wu < wv {
                         pos = idx;
                         break;
                     }
                 }
-                sorted.insert(pos, v);
+                sorted.insert(pos, (v, wv));
             }
-            let ax = *ck_get(readout, x, "alt_ax")?;
-            let idx = sorted
-                .iter()
-                .position(|&v| v == ax)
-                .ok_or(Refused::InvalidModel {
-                    reason: "alt_ax_not_in_sorted",
+            let mut bit_of: BTreeMap<i128, usize> = BTreeMap::new();
+            for (idx, &(v, _)) in sorted.iter().enumerate() {
+                bit_of.insert(v, idx % 2);
+            }
+            for &y in &fib {
+                let ay = *ck_get(readout, y, "alt_ay")?;
+                let bit = *bit_of.get(&ay).ok_or(Refused::InvalidModel {
+                    reason: "alt_ay_not_in_sorted",
                 })?;
-            *ck_get_mut(&mut out, x, "alt_out_x")? = idx % 2;
+                *ck_get_mut(&mut out, y, "alt_out_y")? = bit;
+            }
         }
         Ok(out)
     }
@@ -576,6 +593,94 @@ pub fn unvisited_record_count(q: &[usize], samples: &[usize]) -> Result<usize, R
         }
     }
     Ok(count)
+}
+
+/// Exact worst-case distinct-draw sharpness witness mirroring
+/// `ResidueRefinement.distinct_draws_worst_case_sharp` (`2 * w_min <= n`) and
+/// `ResidueRefinement.distinct_draws_single_fibre_sharp` (`w_min == n`).
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct DistinctDrawsSharpnessWitness {
+    pub n: usize,
+    pub w_min: usize,
+    pub q: Vec<usize>,
+    pub samples: Vec<usize>,
+    pub draw_count: usize,
+    pub unvisited_count: usize,
+    pub min_fibre_size: usize,
+    pub every_fibre_ge_w_min: bool,
+}
+
+/// Construct and verify a finite report table `q` whose EVERY non-empty fibre has
+/// size at least `w_min` (`0 < w_min <= n`) together with `n - w_min` pairwise
+/// distinct draws leaving an entire fibre of size `w_min` unvisited.
+///
+/// Refuses infeasible intermediate parameters (`w_min < n` with `2 * w_min > n`,
+/// such as `(n = 3, w_min = 2)`), where no two-or-more-fibre partition of `n`
+/// elements can give every fibre size `>= w_min`.
+pub fn audit_distinct_draws_sharpness(
+    n: usize,
+    w_min: usize,
+) -> Result<DistinctDrawsSharpnessWitness, Refused> {
+    if n > MAX_RECORDS {
+        return Err(Refused::DomainBound {
+            param: "n",
+            given: n,
+            max: MAX_RECORDS,
+        });
+    }
+    if w_min == 0 {
+        return Err(Refused::InvalidModel {
+            reason: "min_fibre_size_zero",
+        });
+    }
+    if w_min > n {
+        return Err(Refused::InvalidModel {
+            reason: "min_fibre_size_exceeds_n",
+        });
+    }
+    let draw_count = ck_sub_usize(n, w_min, "sharp_draw_count")?;
+    let (q, samples) = if w_min == n {
+        // Single-fibre sharp regime: 0 draws leave all n = w_min records unvisited.
+        (vec![0usize; n], Vec::new())
+    } else {
+        let two_w = ck_mul_usize(2, w_min, "sharp_two_w")?;
+        if two_w > n {
+            return Err(Refused::InvalidModel {
+                reason: "infeasible_min_fibre_size",
+            });
+        }
+        // Two-fibre sharp regime: fibre 0 has size w_min, fibre 1 has size n - w_min >= w_min.
+        let mut q = Vec::with_capacity(n);
+        for i in 0..n {
+            q.push(if i < w_min { 0 } else { 1 });
+        }
+        let samples: Vec<usize> = (w_min..n).collect();
+        (q, samples)
+    };
+    let mut fibre_sizes: BTreeMap<usize, usize> = BTreeMap::new();
+    for &sym in &q {
+        let entry = fibre_sizes.entry(sym).or_insert(0);
+        *entry = ck_add_usize(*entry, 1, "sharp_fibre_sz")?;
+    }
+    let min_fibre_size = fibre_sizes
+        .values()
+        .copied()
+        .min()
+        .ok_or(Refused::InvalidModel {
+            reason: "sharp_no_fibres",
+        })?;
+    let every_fibre_ge_w_min = min_fibre_size >= w_min;
+    let unvisited_count = unvisited_record_count(&q, &samples)?;
+    Ok(DistinctDrawsSharpnessWitness {
+        n,
+        w_min,
+        q,
+        samples,
+        draw_count,
+        unvisited_count,
+        min_fibre_size,
+        every_fibre_ge_w_min,
+    })
 }
 
 /// Exact binomial coefficient `C(n, k)` in arbitrary-precision `BigInt`.

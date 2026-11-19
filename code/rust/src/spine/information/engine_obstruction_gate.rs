@@ -28,6 +28,10 @@ pub const PINNED_DERIVATION_DAG_SHA256: &str =
 /// Pinned frozen 60-case held-out benchmark input manifest SHA-256 digest.
 pub const FROZEN_BENCHMARK_MANIFEST_SHA256: &str =
     "984ead269fb5079c8a9cf7d0fb97592c8a5e11de8512239185ab28f308f222a8";
+/// Pinned minimum passing Rust test count recorded on `anomalon#1715`.
+pub const PINNED_MIN_RUST_TESTS: usize = 287;
+/// Pinned minimum passing Python test count recorded on `anomalon#1715`.
+pub const PINNED_MIN_PYTHON_TESTS: usize = 68;
 
 /// Enum-enforced `AuthorityEffect: None` marker.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -98,7 +102,7 @@ pub struct FactorWitness<Q, A> {
     pub authority_effect: AuthorityEffect,
 }
 
-impl<Q: PartialEq, A> FactorWitness<Q, A> {
+impl<Q: Eq, A> FactorWitness<Q, A> {
     pub fn lookup(&self, key: &Q) -> Option<&A> {
         for (k, v) in &self.rows {
             if k == key {
@@ -136,7 +140,17 @@ pub enum GateDecision<Q, A> {
 }
 
 /// Constructive Rust mirror of `EngineObstructionGate.decideTable`.
-pub fn decide_table<Q: Clone + PartialEq, A: Clone + PartialEq>(
+///
+/// Requires total equivalence (`Eq`) on both `Q` and `A` so partial/non-reflexive
+/// types (such as floating-point wrappers) cannot satisfy the finite table boundary:
+///
+/// ```compile_fail
+/// use omega_codex_kernels::spine::information::engine_obstruction_gate::decide_table;
+/// #[derive(Clone, PartialEq)]
+/// struct PartialOnly(u8);
+/// let _ = decide_table(&[PartialOnly(0)], &[0u8]);
+/// ```
+pub fn decide_table<Q: Clone + Eq, A: Clone + Eq>(
     reports: &[Q],
     readouts: &[A],
 ) -> Result<TableDecision<Q, A>, Refused> {
@@ -188,7 +202,7 @@ pub fn decide_table<Q: Clone + PartialEq, A: Clone + PartialEq>(
 }
 
 /// Constructive Rust mirror of `EngineObstructionGate.evaluateGate` (Stage A before Stage B).
-pub fn evaluate_gate<Q: Clone + PartialEq, A: Clone + PartialEq>(
+pub fn evaluate_gate<Q: Clone + Eq, A: Clone + Eq>(
     stage_a_error: Option<StageARefusal>,
     reports: &[Q],
     readouts: &[A],
@@ -203,7 +217,7 @@ pub fn evaluate_gate<Q: Clone + PartialEq, A: Clone + PartialEq>(
 }
 
 /// Independent checker verifying a [`FactorWitness`] against raw `(reports, readouts)`.
-pub fn verify_factor_witness<Q: PartialEq, A: PartialEq>(
+pub fn verify_factor_witness<Q: Eq, A: Eq>(
     reports: &[Q],
     readouts: &[A],
     witness: &FactorWitness<Q, A>,
@@ -237,6 +251,47 @@ pub fn verify_factor_witness<Q: PartialEq, A: PartialEq>(
         let ar = ck_get(readouts, r, "vf_hit_a")?;
         if witness.lookup(qr) != Some(ar) {
             return Ok(false);
+        }
+    }
+    Ok(true)
+}
+
+/// Independent checker verifying a lex-first [`MinResidueWitness`] against raw `(reports, readouts)`.
+pub fn verify_min_residue_witness<Q: Eq, A: Eq>(
+    reports: &[Q],
+    readouts: &[A],
+    witness: &MinResidueWitness<Q, A>,
+) -> Result<bool, Refused> {
+    if reports.len() != readouts.len() {
+        return Ok(false);
+    }
+    let n = reports.len();
+    if witness.i >= witness.j || witness.j >= n {
+        return Ok(false);
+    }
+    let qi = ck_get(reports, witness.i, "vmr_qi")?;
+    let qj = ck_get(reports, witness.j, "vmr_qj")?;
+    let ai = ck_get(readouts, witness.i, "vmr_ai")?;
+    let aj = ck_get(readouts, witness.j, "vmr_aj")?;
+    if qi != &witness.report
+        || qj != &witness.report
+        || ai != &witness.readout_i
+        || aj != &witness.readout_j
+        || ai == aj
+        || witness.authority_effect != AuthorityEffect::None
+    {
+        return Ok(false);
+    }
+    // Verify lexicographic minimality: no colliding pair (p, q) precedes (witness.i, witness.j).
+    for p in 0..=witness.i {
+        let qp = ck_get(reports, p, "vmr_qp")?;
+        let ap = ck_get(readouts, p, "vmr_ap")?;
+        let start_q = ck_add_usize(p, 1, "vmr_next_q")?;
+        let end_q = if p == witness.i { witness.j } else { n };
+        for q in start_q..end_q {
+            if ck_get(reports, q, "vmr_qq")? == qp && ck_get(readouts, q, "vmr_aq")? != ap {
+                return Ok(false);
+            }
         }
     }
     Ok(true)
@@ -470,7 +525,7 @@ pub enum ConjunctionDecision<Q, A> {
     RefusedParityDualMask(ParityDualMaskWitness),
 }
 
-pub fn evaluate_conjunction<Q: Clone + PartialEq, A: Clone + PartialEq>(
+pub fn evaluate_conjunction<Q: Clone + Eq, A: Clone + Eq>(
     reports: &[Q],
     readouts: &[A],
     parity: &F2ParitySystem,
@@ -517,6 +572,10 @@ pub fn is_lowercase_hex_of_len(s: &str, expected_len: usize) -> bool {
             .all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b))
 }
 
+pub fn is_nonzero_lowercase_hex_of_len(s: &str, expected_len: usize) -> bool {
+    is_lowercase_hex_of_len(s, expected_len) && s.bytes().any(|b| b != b'0')
+}
+
 pub const fn pinned_test4_provenance() -> CrossRepoTest4Provenance {
     CrossRepoTest4Provenance {
         anomalon_pr_url: ANOMALON_DRAFT_PR_URL,
@@ -528,30 +587,41 @@ pub const fn pinned_test4_provenance() -> CrossRepoTest4Provenance {
         true_negatives: 39,
         false_positives: 0,
         false_negatives: 0,
-        rust_tests_passed: 287,
-        python_tests_passed: 68,
+        rust_tests_passed: PINNED_MIN_RUST_TESTS,
+        python_tests_passed: PINNED_MIN_PYTHON_TESTS,
         anomalon_pr_is_draft: false,
         authority_effect: AuthorityEffect::None,
     }
 }
 
-pub fn verify_provenance_receipt(p: &CrossRepoTest4Provenance) -> Result<(), Refused> {
-    if !p.anomalon_pr_url.starts_with("https://github.com/dbccpage/anomalon/pull/") {
+/// Structural format validation for any `CrossRepoTest4Provenance` metadata record:
+/// checks PR URL format, non-zero lowercase hex SHA lengths, confusion-matrix sum &
+/// zero error counts, positive Rust/Python test counts, and `AuthorityEffect::None`.
+pub fn validate_provenance_metadata(p: &CrossRepoTest4Provenance) -> Result<(), Refused> {
+    let Some(pr_num) = p
+        .anomalon_pr_url
+        .strip_prefix("https://github.com/dbccpage/anomalon/pull/")
+    else {
+        return Err(Refused::InvalidModel {
+            reason: "invalid_anomalon_pr_url",
+        });
+    };
+    if pr_num.is_empty() || !pr_num.bytes().all(|b| b.is_ascii_digit()) {
         return Err(Refused::InvalidModel {
             reason: "invalid_anomalon_pr_url",
         });
     }
-    if !is_lowercase_hex_of_len(p.anomalon_commit_sha, 40) {
+    if !is_nonzero_lowercase_hex_of_len(p.anomalon_commit_sha, 40) {
         return Err(Refused::InvalidModel {
             reason: "invalid_anomalon_commit_sha",
         });
     }
-    if !is_lowercase_hex_of_len(p.pinned_derivation_dag_sha256, 64) {
+    if !is_nonzero_lowercase_hex_of_len(p.pinned_derivation_dag_sha256, 64) {
         return Err(Refused::InvalidModel {
             reason: "invalid_pinned_dag_sha256",
         });
     }
-    if !is_lowercase_hex_of_len(p.frozen_benchmark_manifest_sha256, 64) {
+    if !is_nonzero_lowercase_hex_of_len(p.frozen_benchmark_manifest_sha256, 64) {
         return Err(Refused::InvalidModel {
             reason: "invalid_benchmark_manifest_sha256",
         });
@@ -571,9 +641,65 @@ pub fn verify_provenance_receipt(p: &CrossRepoTest4Provenance) -> Result<(), Ref
             reason: "nonzero_fp_or_fn",
         });
     }
+    if p.rust_tests_passed == 0 || p.python_tests_passed == 0 {
+        return Err(Refused::InvalidModel {
+            reason: "zero_test_count",
+        });
+    }
     if p.authority_effect != AuthorityEffect::None {
         return Err(Refused::InvalidModel {
             reason: "invalid_authority_effect",
+        });
+    }
+    Ok(())
+}
+
+/// Strict pinned receipt verification: enforces [`validate_provenance_metadata`] AND exact
+/// agreement with the pinned `anomalon#1715` PR URL, commit SHA, pinned DAG/manifest digests,
+/// exact `60 / 21 / 39 / 0 / 0` held-out confusion matrix, pinned Rust/Python test floors,
+/// and non-draft PR status.
+pub fn verify_provenance_receipt(p: &CrossRepoTest4Provenance) -> Result<(), Refused> {
+    validate_provenance_metadata(p)?;
+    if p.anomalon_pr_url != ANOMALON_DRAFT_PR_URL {
+        return Err(Refused::InvalidModel {
+            reason: "anomalon_pr_url_mismatch",
+        });
+    }
+    if p.anomalon_commit_sha != ANOMALON_COMMIT_SHA {
+        return Err(Refused::InvalidModel {
+            reason: "anomalon_commit_sha_mismatch",
+        });
+    }
+    if p.pinned_derivation_dag_sha256 != PINNED_DERIVATION_DAG_SHA256 {
+        return Err(Refused::InvalidModel {
+            reason: "pinned_dag_sha256_mismatch",
+        });
+    }
+    if p.frozen_benchmark_manifest_sha256 != FROZEN_BENCHMARK_MANIFEST_SHA256 {
+        return Err(Refused::InvalidModel {
+            reason: "benchmark_manifest_sha256_mismatch",
+        });
+    }
+    if p.total_cases != 60
+        || p.true_positives != 21
+        || p.true_negatives != 39
+        || p.false_positives != 0
+        || p.false_negatives != 0
+    {
+        return Err(Refused::InvalidModel {
+            reason: "pinned_confusion_matrix_mismatch",
+        });
+    }
+    if p.rust_tests_passed < PINNED_MIN_RUST_TESTS
+        || p.python_tests_passed < PINNED_MIN_PYTHON_TESTS
+    {
+        return Err(Refused::InvalidModel {
+            reason: "test_count_below_pinned_floor",
+        });
+    }
+    if p.anomalon_pr_is_draft {
+        return Err(Refused::InvalidModel {
+            reason: "anomalon_pr_still_draft",
         });
     }
     Ok(())

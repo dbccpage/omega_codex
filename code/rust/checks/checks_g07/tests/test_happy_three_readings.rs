@@ -7,10 +7,12 @@ use std::collections::BTreeMap;
 use omega_codex_kernels::spine::information::happy_mincut::{boundary_gens, rank_on};
 use omega_codex_kernels::spine::information::happy_three_readings::{
     audit_cohomology_gate, audit_d5_orbits, audit_regge_to_cut_scope, build_cut_sides,
-    canonical_signed_boundary_gens20, check_happy_baseline_counts, ck_div_i128, ck_get,
-    contract_bell_pair, d5_map_interval, d5_map_mask, d5_map_qubit, gf2_rank_u128, resew_sides,
-    run_full_happy_audit, run_symplectic_loss_control, run_unfiltered_bell_control,
-    sew_full_happy_patch, signed_group_contains, CheckedRat, CutRefused, SignedPauli,
+    c3_complex, canonical_signed_boundary_gens20, check_cohomology_witness,
+    check_happy_baseline_counts, ck_div_i128, ck_get, contract_bell_pair, d5_map_interval,
+    d5_map_mask, d5_map_qubit, gf2_rank_u128, resew_sides, run_full_happy_audit,
+    run_symplectic_loss_control, run_unfiltered_bell_control, sew_full_happy_patch,
+    signed_group_contains, star6_complex, two_loop_one_face_complex, CheckedRat,
+    CochainComplexF2, CutRefused, SignedPauli,
 };
 
 #[test]
@@ -272,9 +274,44 @@ fn full_380_interval_and_410_minimizer_joint_audit() {
 
 #[test]
 fn cohomology_gate_d5_orbits_covariance_and_checked_rat() {
-    // 1. Strict cohomology gate
+    // 1. Strict cohomology gate (positive controls, star_6 exhaustive negative, and Finding 2 malformed-dim rejection)
     let (im_len, total_c1, c3_valid) = audit_cohomology_gate().unwrap();
     assert_eq!((im_len, total_c1, c3_valid), (32, 32, true));
+    assert_eq!(
+        check_cohomology_witness(&c3_complex(), &[true, false, false], &[true, true, true]),
+        Ok(true)
+    );
+    assert_eq!(
+        check_cohomology_witness(
+            &two_loop_one_face_complex(),
+            &[false, false, false, true, false],
+            &[false, false, true, true, true],
+        ),
+        Ok(true)
+    );
+    let star6 = star6_complex();
+    assert!(star6.check_shapes());
+    for z_mask in 0u8..32 {
+        let z: Vec<bool> = (0..5).map(|i| ((z_mask >> i) & 1) == 1).collect();
+        for w_mask in 0u8..32 {
+            let w: Vec<bool> = (0..5).map(|i| ((w_mask >> i) & 1) == 1).collect();
+            assert_eq!(check_cohomology_witness(&star6, &z, &w), Ok(false));
+        }
+    }
+    // Finding 2 regression: malformed complex where d0 has 3 rows (> n1 = 2) and d1 row has 3 cols (> n1 = 2)
+    // must be rejected rather than silently truncated.
+    let malformed = CochainComplexF2 {
+        n0: 1,
+        n1: 2,
+        n2: 1,
+        d0: vec![vec![true], vec![false], vec![true]],
+        d1: vec![vec![true, false, true]],
+    };
+    assert!(!malformed.check_shapes());
+    assert_eq!(
+        check_cohomology_witness(&malformed, &[false, true], &[false, true]),
+        Ok(false)
+    );
 
     // 2. D_5 orbits and covariance across all 10 group elements
     let rows = run_full_happy_audit().unwrap();
@@ -324,7 +361,11 @@ fn cohomology_gate_d5_orbits_covariance_and_checked_rat() {
         }
     }
 
-    // 3. CheckedRat arithmetic, BigInt ordering, and error paths
+    // 3. CheckedRat arithmetic, private-field invariants via accessors, BigInt ordering, and error paths
+    let red_pos = CheckedRat::new(2, 4).unwrap();
+    assert_eq!((red_pos.num(), red_pos.den()), (1, 2));
+    let red_neg = CheckedRat::new(2, -4).unwrap();
+    assert_eq!((red_neg.num(), red_neg.den()), (-1, 2));
     let r1 = CheckedRat::new(1, 3).unwrap();
     let r2 = CheckedRat::new(1, 2).unwrap();
     let r3 = CheckedRat::new(-1, 2).unwrap();
