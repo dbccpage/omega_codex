@@ -6760,7 +6760,7 @@
       "module": "WitnessedDifference.FormerTwonessBoundary",
       "source": "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_former_twoness_boundary_verification.json",
-      "theorems_checked": 22,
+      "theorems_checked": 29,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -40668,13 +40668,13 @@
       "code": "SPINE-R1-TWONESS-OUTSIDE-THREE-CLASSES",
       "title": "Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "research_map_refs": [
         "N03",
         "N05"
       ],
-      "statement": "OWED: DER-401, DER-12100, and DER-14101 establish AtMostOne closure across external Lean core former predicates, and DER-14200 internalizes that closure inside the reflected Tarski universe U F with decoding El : U F -> Type closed under empty, unit, floor, sigma, pi, subtype, quot, quotient, and wType, establishing noFloor_atMostOne, atMostOne_of_floor_atMostOne, universe_nonSubsingleton_iff_floor, and universe_two_iff_floor_two. Still open outside U F: an external metatheoretic or parametricity statement quantifying over arbitrary user-declared multi-constructor inductive types added to an open Lean 4 environment. Two-ness stays borrowed from the host (OWE-01, OWE-02, OWE-203) on rung 1 of the spine.",
+      "statement": "Discharged on the internal former-grammar reading by DER-14101 (WitnessedDifference.FormerTwonessBoundary). OneClosed carriers satisfy AtMostOne and admit zero off-diagonal pairs, zero injective Bool maps, zero Ends structures, and zero inhabited irreflexive relations (oneClosed_atMostOne, oneClosed_no_offDiagonal, oneClosed_no_bool_embeds, oneClosed_no_ends, oneClosed_no_irrefl_witness). For every carrier A, Two, OffDiagonalPair, BoolEmbeds, SumUnitEmbeds, and IrreflWitness agree with no choice (constructive_twoness_entry). Two yields ImageNotAtMostOne with no choice (imageNotAtMostOne_of_two). The schema sending ImageNotAtMostOne to OffDiagonalPair for every A, and the schema Two iff ImageNotAtMostOne for every A, each match DNE (imageNotAtMostOne_to_two_schema_iff_dne, two_iff_imageNotAtMostOne_schema_iff_dne). Dropping OneClosed on a Sigma index, a Pi fibre, or a W shape places those three carriers outside OneClosed (dropped_side_conditions_outside_oneClosed). Bool, Sum Unit Unit, Option Unit, and Prop stay outside OneClosed (entry_carriers_outside_oneClosed). The integer census in code/rust/src/spine/information/left_tail_stage1.rs evaluates former ASTs of depth at most 3, and OneClosed ASTs land only in {0, 1}. The external quantification over user-declared inductives in an open Lean 4 environment remains open as OWE-206.",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -40688,6 +40688,35 @@
         "doc_refs": [
           "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/08_spine/der_14200_code_universe_stage2.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-206",
+      "code": "SPINE-R1-TWONESS-HOST-ENVIRONMENT",
+      "title": "External quantification of two-ness over user-declared inductives in an open Lean 4 environment",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "statement": "OWED: DER-14101 checks OneClosed closure, the four choice-free entry readings, the DNE price of the image-subtype reading, and the three dropped side conditions. DER-14200 internalizes that closure inside the reflected universe U F. Still open: an external metatheoretic or parametricity statement quantifying over arbitrary user-declared multi-constructor inductive types added to an open Lean 4 environment. Two-ness stays borrowed from the host (OWE-01, OWE-02, OWE-203) on rung 1 of the spine.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/08_spine/codex_spine.md",
+          "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
+          "experiments/swarm3/problems/left_tail_06_owe201_formers.md"
         ]
       }
     },
@@ -126915,7 +126944,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry",
-      "statement": "In lean4/WitnessedDifference/FormerTwonessBoundary.lean (formal distinction only; imports FormerClosure and UnnamedStructure; dependencies within Quot.sound): defines the parameter-free inductive family OneClosed : Type -> Prop closed under Empty, PEmpty, Unit, PUnit, ULift, PLift P (for any P : Prop), Prod, PProd, Sigma, PSigma, Pi (arbitrary domain, OneClosed fibres), Subtype, Quot, Quotient, single-constructor W trees with OneClosed shape sort, onto images, and SingleFieldWrapper retracts. Every OneClosed A satisfies AtMostOne A (oneClosed_atMostOne), embeds DER-12100's Formed X when OneClosed X holds (formed_into_oneClosed), and admits zero off-diagonal pairs, zero injective Bool -> A maps, and zero Ends A structures (oneClosed_no_offDiagonal, oneClosed_no_bool_embeds, oneClosed_no_ends). For every A : Type, OffDiagonalPair A (term S1_off_diagonal_pair_witness on OWE-02), BoolEmbeds A, SumUnitEmbeds A, and OptionUnitEmbeds A are mutually equivalent without choice (twoness_entry_equivalences), and under DecidableEq A also match SubcarrierEnds A (subcarrierEnds_iff_offDiagonal), placing Bool, Sum Unit Unit, Option Unit, and Prop outside OneClosed (entry_carriers_outside_oneClosed). Promoting not (AtMostOne A) to OffDiagonalPair A across all A : Type is equivalent to DNE (not_atMostOne_to_offDiagonal_iff_dne). An external metatheorem over arbitrary user-declared inductives outside OneClosed remains open in OWE-201.",
+      "statement": "In lean4/WitnessedDifference/FormerTwonessBoundary.lean (formal distinction only; imports FormerClosure and UnnamedStructure; dependencies within Quot.sound): defines the parameter-free inductive family OneClosed : Type -> Prop closed under Empty, PEmpty, Unit, PUnit, ULift, PLift P (for any P : Prop), Prod, PProd, Sigma, PSigma, Pi (arbitrary domain, OneClosed fibres), Subtype, Quot, Quotient, single-constructor W trees with OneClosed shape sort, onto images, and SingleFieldWrapper retracts. Every OneClosed A satisfies AtMostOne A (oneClosed_atMostOne), embeds DER-12100's Formed X when OneClosed X holds (formed_into_oneClosed), and admits zero off-diagonal pairs, zero injective Bool -> A maps, and zero Ends A structures (oneClosed_no_offDiagonal, oneClosed_no_bool_embeds, oneClosed_no_ends). For every A : Type, OffDiagonalPair A (term S1_off_diagonal_pair_witness on OWE-02), BoolEmbeds A, SumUnitEmbeds A, and OptionUnitEmbeds A are mutually equivalent without choice (twoness_entry_equivalences), and under DecidableEq A also match SubcarrierEnds A (subcarrierEnds_iff_offDiagonal), placing Bool, Sum Unit Unit, Option Unit, and Prop outside OneClosed (entry_carriers_outside_oneClosed). Promoting not (AtMostOne A) to OffDiagonalPair A across all A : Type is equivalent to DNE (not_atMostOne_to_offDiagonal_iff_dne). Two, OffDiagonalPair, BoolEmbeds, SumUnitEmbeds, and an inhabited irreflexive relation agree for every A with no choice (constructive_twoness_entry), and OneClosed admits none of that relation (oneClosed_no_irrefl_witness). Two yields an image subtype outside AtMostOne with no choice (imageNotAtMostOne_of_two); that image reading matches failure of AtMostOne (imageNotAtMostOne_iff_not_atMostOne). The schema from ImageNotAtMostOne to OffDiagonalPair for every A, and the schema Two iff ImageNotAtMostOne for every A, each match DNE (imageNotAtMostOne_to_two_schema_iff_dne, two_iff_imageNotAtMostOne_schema_iff_dne). Dropping OneClosed on a Sigma index, a Pi fibre, or a W shape places those three carriers outside OneClosed (dropped_side_conditions_outside_oneClosed). An external metatheorem over arbitrary user-declared inductives outside OneClosed remains open in OWE-206.",
       "research_map_refs": [
         "N03",
         "N05"
@@ -126950,7 +126979,14 @@
           "twoness_entry_equivalences",
           "subcarrierEnds_iff_offDiagonal",
           "entry_carriers_outside_oneClosed",
-          "not_atMostOne_to_offDiagonal_iff_dne"
+          "not_atMostOne_to_offDiagonal_iff_dne",
+          "constructive_twoness_entry",
+          "oneClosed_no_irrefl_witness",
+          "imageNotAtMostOne_of_two",
+          "imageNotAtMostOne_iff_not_atMostOne",
+          "imageNotAtMostOne_to_two_schema_iff_dne",
+          "two_iff_imageNotAtMostOne_schema_iff_dne",
+          "dropped_side_conditions_outside_oneClosed"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
@@ -175822,8 +175858,20 @@
     {
       "from": "DER-14101",
       "to": "OWE-201",
+      "kind": "extends_to",
+      "note": "DER-14101 checks the internal OneClosed former grammar, the four choice-free entry readings, the DNE price of the image-subtype reading, and the three dropped side conditions. The external quantification stays open as OWE-206."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-206",
+      "kind": "supplies_terms",
+      "note": "stated in Lean 4.33 core (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-14101",
+      "to": "OWE-206",
       "kind": "motivates_bridge",
-      "note": "Closes all single-mode Lean core formers in OneClosed while external metatheoretic closure over arbitrary user inductives remains open."
+      "note": "The internal former grammar is checked in DER-14101. Quantification over user-declared inductives in an open Lean 4 environment stays open."
     },
     {
       "from": "DER-800",
@@ -176824,7 +176872,7 @@
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2670,
+      "count": 2671,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -176833,9 +176881,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 865 derived results (checked by 17548 constructive Lean 4.33.0 theorems across 662 modules with 100% theorem coverage and Rust check programs), 2670 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 865 derived results (checked by 17555 constructive Lean 4.33.0 theorems across 662 modules with 100% theorem coverage and Rust check programs), 2671 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2591 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3545-node derivation DAG is explicitly typed as DERIVED (865), OWED (2670), or IMAGINED (10), all 17548 theorems across 662 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3546-node derivation DAG is explicitly typed as DERIVED (865), OWED (2671), or IMAGINED (10), all 17555 theorems across 662 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

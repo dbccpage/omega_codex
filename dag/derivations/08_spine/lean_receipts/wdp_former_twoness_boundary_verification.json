@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
-  "source_sha256": "0456e05333f23761631e5020894b3e331e4b619b72b9179fce1552b0096a63db",
+  "source_sha256": "c1730ad2e4b9d2617bd7d6a09291266dbade85ca90960db4743ceccd703a65cc",
   "direct_imports": {
     "lean4/WitnessedDifference/FormerClosure.lean": "92af9c32f8fa064842d465e9b367c28527e58ef808b12c8be3b2bac0cfe1f3f3",
     "lean4/research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
@@ -20,7 +20,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 22,
+  "theorems_checked": 29,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -59,7 +59,18 @@
     "entry_carriers_outside_oneClosed": [
       "Quot.sound"
     ],
-    "not_atMostOne_to_offDiagonal_iff_dne": []
+    "not_atMostOne_to_offDiagonal_iff_dne": [],
+    "constructive_twoness_entry": [],
+    "oneClosed_no_irrefl_witness": [
+      "Quot.sound"
+    ],
+    "imageNotAtMostOne_of_two": [],
+    "imageNotAtMostOne_iff_not_atMostOne": [],
+    "imageNotAtMostOne_to_two_schema_iff_dne": [],
+    "two_iff_imageNotAtMostOne_schema_iff_dne": [],
+    "dropped_side_conditions_outside_oneClosed": [
+      "Quot.sound"
+    ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

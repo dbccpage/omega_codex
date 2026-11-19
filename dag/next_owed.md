@@ -33,7 +33,7 @@ Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-201 | 0 | 6 | Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a on… |
+| OWE-206 | 0 | 1 | External quantification of two-ness over user-declared inductives in an open Lean 4 environment |
 
 ## R2
 

@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3545 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 744 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2778 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3546 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 738 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2785 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 744 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 400 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 738 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 400 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2591 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,30 +21,30 @@
     ]
   },
   "summary": {
-    "total_nodes": 3545,
-    "perfected_count": 744,
+    "total_nodes": 3546,
+    "perfected_count": 738,
     "conditionally_perfected_count": 23,
-    "non_perfected_count": 2778,
+    "non_perfected_count": 2785,
     "bucket_counts": {
       "DERIVED": 865,
-      "OWED": 2670,
+      "OWED": 2671,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 854,
       "lean_partial": 3,
-      "lean_missing": 2688,
+      "lean_missing": 2689,
       "checks_present": 893,
-      "checks_missing": 2652,
+      "checks_missing": 2653,
       "gated_nodes": 310,
-      "gated_execution_verified": 180,
+      "gated_execution_verified": 174,
       "gated_recorded_under_python": 99,
       "rust_mechanized": 400,
-      "prose_documented": 3545,
+      "prose_documented": 3546,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 878
     },
-    "lean_formalized_total_theorems": 17548,
+    "lean_formalized_total_theorems": 17555,
     "lean_formalized_total_modules": 662,
     "unique_rust_checks": 620,
     "nodes_with_rust_checks_count": 893,
@@ -772,12 +772,6 @@
     "DER-13011",
     "DER-13012",
     "DER-13013",
-    "DER-14100",
-    "DER-14101",
-    "DER-14102",
-    "DER-14200",
-    "DER-14201",
-    "DER-14202",
     "DER-14300",
     "DER-14301",
     "DER-14302",
@@ -925,6 +919,7 @@
     "OWE-251",
     "OWE-200",
     "OWE-201",
+    "OWE-206",
     "OWE-202",
     "OWE-350",
     "DER-340",
@@ -3601,7 +3596,13 @@
     "OWE-8036",
     "OWE-11004",
     "OWE-10310",
-    "OWE-10900"
+    "OWE-10900",
+    "DER-14100",
+    "DER-14101",
+    "DER-14102",
+    "DER-14200",
+    "DER-14201",
+    "DER-14202"
   ],
   "nodes": [
     {
@@ -56335,14 +56336,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Two-ness outside the three comparison classes of DER-401: a host-wide statement that no construction from a one-point supply yields two distinct points",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-201). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-14101."
       ],
       "facets": {
         "lean_4": {
@@ -56380,6 +56379,74 @@
           "doc_files": [
             "dag/derivations/08_spine/codex_spine.md",
             "dag/derivations/08_spine/der_14200_code_universe_stage2.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-206",
+      "code": "SPINE-R1-TWONESS-HOST-ENVIRONMENT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "External quantification of two-ness over user-declared inductives in an open Lean 4 environment",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-206). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/08_spine/codex_spine.md",
+            "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
+            "experiments/swarm3/problems/left_tail_06_owe201_formers.md"
           ],
           "research_map_refs": [
             "N03",
@@ -269904,10 +269971,12 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Floor minimality of U0 inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -269973,23 +270042,16 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
-              "commit": "def6c70f69d07a386c09eea0d94bc7444a869b16",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_left_tail_stage1_mutations.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -270030,10 +270092,12 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -270041,7 +270105,7 @@
           "source_file": "lean4/WitnessedDifference/FormerTwonessBoundary.lean",
           "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_former_twoness_boundary_verification.json",
           "receipt_verified": true,
-          "theorems_count": 22,
+          "theorems_count": 29,
           "theorems": [
             "atMostOne_empty",
             "atMostOne_pempty",
@@ -270064,7 +270128,14 @@
             "twoness_entry_equivalences",
             "subcarrierEnds_iff_offDiagonal",
             "entry_carriers_outside_oneClosed",
-            "not_atMostOne_to_offDiagonal_iff_dne"
+            "not_atMostOne_to_offDiagonal_iff_dne",
+            "constructive_twoness_entry",
+            "oneClosed_no_irrefl_witness",
+            "imageNotAtMostOne_of_two",
+            "imageNotAtMostOne_iff_not_atMostOne",
+            "imageNotAtMostOne_to_two_schema_iff_dne",
+            "two_iff_imageNotAtMostOne_schema_iff_dne",
+            "dropped_side_conditions_outside_oneClosed"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -270086,23 +270157,16 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
-              "commit": "def6c70f69d07a386c09eea0d94bc7444a869b16",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_left_tail_stage1_mutations.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -270143,10 +270207,12 @@
       "layer": "2_SYMMETRY_QUOTIENT_AND_LOGIC",
       "title": "Choice, global decidable-equality, and generic RelUndone schema prices on U0 families and global Z/2-equivariant selector separations",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -270209,23 +270275,16 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
-              "commit": "def6c70f69d07a386c09eea0d94bc7444a869b16",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_left_tail_stage1_mutations.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -270266,10 +270325,12 @@
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Reflected Tarski code universe U F with decoding El : U F -> Type, choice-free host former equivalences, NoFloor closure, and exact internal floor two-ness entry",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -270327,23 +270388,16 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
-              "commit": "6ea0d4f54542cf26f4666ff4f70abddd6ef5f9ed",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_code_universe_stage2_mutations.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -270384,10 +270438,12 @@
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "W-code succession naturals and occurrence histories without host Nat or List, Type-valued step recursion and commutative cancellative addition, and cyclic non-initial obstruction",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -270464,23 +270520,16 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
-              "commit": "6ea0d4f54542cf26f4666ff4f70abddd6ef5f9ed",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_code_universe_stage2_mutations.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -270521,10 +270570,12 @@
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Commuting-translation event-list non-uniqueness vs run-injective sufficient uniqueness and all-states leftover-record to aggregate-totals step/potential homomorphism",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -270583,23 +270634,16 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
-              "commit": "6ea0d4f54542cf26f4666ff4f70abddd6ef5f9ed",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_code_universe_stage2_mutations.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
