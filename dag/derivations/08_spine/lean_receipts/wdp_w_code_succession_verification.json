@@ -12,7 +12,7 @@
     "lean4/WitnessedDifference/CodeUniverse.lean": "4d8ca9eb1a4c894a3cdb5936edfe5d28a6a05d036683654f81675ed66c6eb89c",
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "lean4/WitnessedDifference/FormerClosure.lean": "92af9c32f8fa064842d465e9b367c28527e58ef808b12c8be3b2bac0cfe1f3f3",
-    "lean4/WitnessedDifference/FormerTwonessBoundary.lean": "0456e05333f23761631e5020894b3e331e4b619b72b9179fce1552b0096a63db",
+    "lean4/WitnessedDifference/FormerTwonessBoundary.lean": "c1730ad2e4b9d2617bd7d6a09291266dbade85ca90960db4743ceccd703a65cc",
     "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
     "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
     "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
