@@ -498,3 +498,8 @@ required-features = ["grp_c"]
 name = "test_relativity_stage7"
 path = "tests/test_relativity_stage7.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_reasoning_gates_stage8"
+path = "tests/test_reasoning_gates_stage8.rs"
+required-features = ["grp_c"]

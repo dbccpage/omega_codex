@@ -6921,6 +6921,38 @@
         "FiniteToContinuum.DyadicDualThreads"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.EngineReasoningGates",
+      "namespace": "WitnessedDifference.EngineReasoningGates.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "Reasoning.ClaimTerms",
+        "Reasoning.ObservationIdentity",
+        "Reasoning.ReportDescent",
+        "Reasoning.WalkHolonomy",
+        "Reasoning.ReportClosure",
+        "WitnessedDifference.RecordDetermination"
+      ],
+      "receipt": "dag/derivations/witnessed_difference/wdp_engine_reasoning_gates_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.TranscriptEvaluatorConverse",
+      "namespace": "WitnessedDifference.TranscriptEvaluatorConverse.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.ProbeAcquisition"
+      ],
+      "receipt": "dag/derivations/witnessed_difference/wdp_transcript_evaluator_converse_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.UnaryCheckConverse",
+      "namespace": "WitnessedDifference.UnaryCheckConverse.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.RungIso"
+      ],
+      "receipt": "dag/derivations/witnessed_difference/wdp_unary_check_converse_verification.json"
     }
   ]
 }

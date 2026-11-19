@@ -693,6 +693,9 @@ roots = [
   "WitnessedDifference.NoSignallingCore",
   "WitnessedDifference.MyrheimMeyer",
   "WitnessedDifference.FiniteGravityObstructions",
+  "WitnessedDifference.EngineReasoningGates",
+  "WitnessedDifference.TranscriptEvaluatorConverse",
+  "WitnessedDifference.UnaryCheckConverse",
 ]
 
 [[lean_lib]]
