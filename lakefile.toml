@@ -695,6 +695,8 @@ roots = [
   "WitnessedDifference.NoSignallingCore",
   "WitnessedDifference.MyrheimMeyer",
   "WitnessedDifference.FiniteGravityObstructions",
+  "WitnessedDifference.CayleyMengerSchlafli",
+  "WitnessedDifference.CurvatureRefinement",
 ]
 
 [[lean_lib]]

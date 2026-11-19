@@ -508,3 +508,8 @@ required-features = ["grp_c"]
 name = "test_discrete_schrodinger_refinement"
 path = "tests/test_discrete_schrodinger_refinement.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_cayley_menger_schlafli"
+path = "tests/test_cayley_menger_schlafli.rs"
+required-features = ["grp_c"]
