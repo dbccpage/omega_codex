@@ -488,3 +488,8 @@ required-features = ["grp_c"]
 name = "test_cohomology_stage5"
 path = "tests/test_cohomology_stage5.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_quantum_stage6"
+path = "tests/test_quantum_stage6.rs"
+required-features = ["grp_c"]

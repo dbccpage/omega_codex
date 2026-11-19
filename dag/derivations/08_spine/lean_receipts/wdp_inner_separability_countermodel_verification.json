@@ -1,0 +1,157 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+  "source_sha256": "b194926645afc22af79c645b70f48e6cf195160288b18669511d802ff11af587",
+  "direct_imports": {
+    "lean4/WitnessedDifference/UnitCalibration.lean": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33",
+    "lean4/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
+    "lean4/Reasoning/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc"
+  },
+  "import_closure": {
+    "lean4/Reasoning/ObservationIdentity.lean": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
+    "lean4/WitnessedDifference/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+    "lean4/WitnessedDifference/CountingFailure.lean": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
+    "lean4/WitnessedDifference/InnerSeparability.lean": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0",
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839",
+    "lean4/WitnessedDifference/TwoMoves.lean": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
+    "lean4/WitnessedDifference/UnitCalibration.lean": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 35,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "qCoupled_zero": [],
+    "rCoupled_zero": [],
+    "four_mul_qCoupled_sq_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_nonneg_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qCoupled_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qCoupled_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qCoupled_inner_mix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rCoupled_outer_disjoint_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rCoupled_outer_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qCoupled_outer_keeps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rCoupled_outer_mix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qCoupled_unit_atom": [],
+    "qCoupled_coprimeCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_split_qCoupled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qCoupled_not_isotropic_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "owe10304_coupled_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessCount_dup_idem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dd_append_superset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessCount_append_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixLaw_double_eq_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countOnce_incompatible_with_mixLaw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "carrier_doubling_two_step_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_filterMap_distinctOriginList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessCount_distinctOriginList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unconstrainedCountCoupled_eq_qCoupled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unconstrainedCountCoupled_keeps_mixLaw_not_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "originPairCount_one_step_vs_two_step": [],
+    "originPairCount_not_mixLaw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slotDisjointAdd_iff_zero_and_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natAbs_double_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_natAbs_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_l1Pair_capacityConservation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1Pair_probeIndep_forward": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_l1Pair_probeIndep_reverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_l1Pair_reciprocity": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

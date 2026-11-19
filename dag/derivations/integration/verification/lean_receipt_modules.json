@@ -6838,6 +6838,50 @@
         "WitnessedDifference.Z2Associator"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.InnerSeparabilityCountermodel",
+      "namespace": "WitnessedDifference.InnerSeparabilityCountermodel.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.UnitCalibration",
+        "WitnessedDifference.TwoMoves",
+        "Reasoning.ObservationIdentity"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_inner_separability_countermodel_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.BornReadoutCharacterization",
+      "namespace": "WitnessedDifference.BornReadoutCharacterization.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "BornObserver.DiagonalRetraction",
+        "WitnessedDifference.InnerSeparability",
+        "WitnessedDifference.UnitCalibration",
+        "WitnessedDifference.InnerSeparabilityCountermodel",
+        "Reasoning.ReportDescent"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_born_readout_characterization_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.QuadraticPathHolonomy",
+      "namespace": "WitnessedDifference.QuadraticPathHolonomy.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.QuadraticPathSum",
+        "WitnessedDifference.GraphTallyCohomology"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_quadratic_path_holonomy_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ClassicalZeroClassRetract",
+      "namespace": "WitnessedDifference.ClassicalZeroClassRetract.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.CechContextCohomology",
+        "WitnessedDifference.LocalGlobalObstructionSchema"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_classical_zero_class_retract_verification.json"
     }
   ]
 }

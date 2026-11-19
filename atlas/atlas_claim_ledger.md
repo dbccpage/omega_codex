@@ -43547,3 +43547,51 @@ In lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean (core-only deriv
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14500_cohomology_stage5.md) · [Lean](../lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json) · [Rust module](../code/rust/src/spine/information/cohomology_stage5.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Built on: [DER-14500](#der-14500), [DER-14501](#der-14501), [DER-55](#der-55), [DER-206](#der-206), [DER-14402](#der-14402) · Bears on: [IMG-01](#img-01)
+
+<a id="der-14600"></a>
+
+## DER-14600 · Coupled positive-definite mixing readout separating OWE-10304, DER-13001 observation-count scope guards, and pairwise L1 TwoMoves countermodel separating OWE-15 and OWE-14
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean (core-only derivation, imports WitnessedDifference.UnitCalibration, WitnessedDifference.TwoMoves, and Reasoning.ObservationIdentity, dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 Guards A and B on DER-13001): constructs qCoupled (m, n) = m^2 - m n + 2 n^2 and rCoupled (a, b) = qCoupled a + qCoupled b satisfying strict positive definiteness, inner MixLaw qCoupled 2 1, outer disjoint additivity, outer swap, outer Keeps qCoupled qCoupled 2 1, unit-atom calibration, and CoprimeCount while refuting Split qCoupled (retiring inner_separability_terms on OWE-10304 as NEEDED DER-14600); bridges DER-13001 duplicate-idempotent witnessCount against MixLaw via countOnce_incompatible_with_mixLaw, carrier_doubling_two_step_obstruction, Guard A unconstrainedCountCoupled_keeps_mixLaw_not_split, and Guard B originPairCount_one_step_vs_two_step; and instantiates l1PairComparison : TwoMoves.Comparison on Int x Int refuting CapacityConservation and Reciprocity (retiring capacity_conservation_terms on OWE-15 and reciprocity_terms on OWE-14 as NEEDED DER-14600), backed by exhaustive Rust replay over all 729 binary quadratic forms on {-4..4}^3 and 625 vector pairs plus 136 probe pairs.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14600_quantum_stage6.md) · [Lean](../lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_inner_separability_countermodel_verification.json) · [Rust module](../code/rust/src/spine/information/quantum_stage6.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_quantum_stage6.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-12304](#der-12304), [DER-12305](#der-12305), [DER-82](#der-82), [DER-13001](#der-13001) · Bears on: [OWE-10304](#owe-10304)
+
+<a id="der-14601"></a>
+
+## DER-14601 · Born readout as the dephasing-descended, unit-calibrated, inner-separable mixing readout on Gaussian-integer states and three-pillar non-redundancy
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Physics and quantum comparisons
+
+Born readout = the dephasing-descended (DER-12400), unit-calibrated (DER-12305), inner-separable (DER-12304) mixing readout on terms S0_lean_core_host (OWE-01), inner_separability_terms (OWE-10304), mixing_weight_keeping_terms (OWE-10300), and coprime_counting_terms (OWE-10306). In lean4/WitnessedDifference/BornReadoutCharacterization.lean (core-only derivation, imports BornObserver.DiagonalRetraction, WitnessedDifference.InnerSeparability, WitnessedDifference.UnitCalibration, WitnessedDifference.InnerSeparabilityCountermodel, and Reasoning.ReportDescent, dependencies within propext and Quot.sound): connects pureDensity psi through dephase and cexp descent, establishes born_slot_characterization_iff and born_readout_characterization_iff characterizing bornTrace (pureDensity psi), and establishes non-redundancy countermodels quadRe_allOnes_not_dephase_descend, inner_separability_pillar_needed, and coprime_counting_pillar_needed (retiring coprime_counting_terms on OWE-10306 as NEEDED DER-14601), backed by Mat 2 and Mat 3 diagonal phase-conjugation sums 4^n * cexp(rho) and the 5-candidate readout audit in Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14600_quantum_stage6.md) · [Lean](../lean4/WitnessedDifference/BornReadoutCharacterization.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_born_readout_characterization_verification.json) · [Rust module](../code/rust/src/spine/information/quantum_stage6.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_quantum_stage6.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `inner_separability_terms` (from [OWE-10304](#owe-10304)), `mixing_weight_keeping_terms` (from [OWE-10300](#owe-10300)), `coprime_counting_terms` (from [OWE-10306](#owe-10306))
+- Built on: [DER-12400](#der-12400), [DER-12304](#der-12304), [DER-12305](#der-12305), [DER-14600](#der-14600), [DER-13002](#der-13002) · Bears on: [IMG-04](#img-04)
+
+<a id="der-14602"></a>
+
+## DER-14602 · Multiplicative walk-phase transport, degree-1 H1Class interference holonomy on step graphs, and time-sliced quadratic middle-sum identification
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/WitnessedDifference/QuadraticPathHolonomy.lean (core-only derivation, imports WitnessedDifference.QuadraticPathSum and WitnessedDifference.GraphTallyCohomology, dependencies within propext and Quot.sound; stakes no generic sign-problem claim and no numerical turn-scale constant): defines walkPhase C z turnLen G gamma := iph C z turnLen (Walk.tally gamma), establishing walkPhase_append, walkPhase_exact_indep (endpoint-only dependence when H1Class vanishes), relative_phase_eq_loop_tally, loop_phase_cohomologous_eq, quadDiamondGraph a chord coordinate 2 * a (quadDiamond_h1_coord, quadDiamond_exact_iff_a_zero), and quadMiddleGraph_sum_eq_quadratic_middle_sum_general, backed by integer-only Rust replay of step-graph H^1 cycle ranks over Z/n (n = 3, 4, 5, T = 2, 3) and cyclotomic middle sums.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14600_quantum_stage6.md) · [Lean](../lean4/WitnessedDifference/QuadraticPathHolonomy.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_quadratic_path_holonomy_verification.json) · [Rust module](../code/rust/src/spine/information/quantum_stage6.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_quantum_stage6.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `path_amplitude_carrier` (from [OWE-118](#owe-118))
+- Built on: [DER-347](#der-347), [DER-14500](#der-14500), [DER-11500](#der-11500) · Bears on: [IMG-03](#img-03)
+
+<a id="der-14603"></a>
+
+## DER-14603 · Contextuality as nonzero H1Z2 class and the classical sector as idempotent Z/2-linear zero-class retraction across Mermin-Peres, GHZ, and Specker covers
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/ClassicalZeroClassRetract.lean (core-only derivation, imports WitnessedDifference.CechContextCohomology and WitnessedDifference.LocalGlobalObstructionSchema, dependencies within propext and Quot.sound): constructs ClassicalRetraction sys projecting any Z/2 1-cochain onto im(sys.d0Mod2) with retractTarget_idem, retractTarget_eq_self_iff_class_zero, classZ2_contextualDefect_eq, contextualDefect_nonzero_iff_contextual, and retractTarget_eq_self_iff_globalExists, instantiated on Mermin-Peres, GHZ, and 3-window Specker covers and replayed exhaustively across all 64 Mermin-Peres (32 + 32), 16 GHZ (8 + 8), 8 Specker (4 + 4), 16 4-cycle (8 + 8), and 8 3-path (8 + 0) targets in Rust.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/08_spine/der_14600_quantum_stage6.md) · [Lean](../lean4/WitnessedDifference/ClassicalZeroClassRetract.lean) · [Lean receipt](../dag/derivations/08_spine/lean_receipts/wdp_classical_zero_class_retract_verification.json) · [Rust module](../code/rust/src/spine/information/quantum_stage6.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_quantum_stage6.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-14501](#der-14501), [DER-14502](#der-14502)

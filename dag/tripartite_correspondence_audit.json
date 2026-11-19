@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3531 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 735 nodes as unconditionally perfected, 18 nodes as conditionally perfected, and 2778 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3535 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 738 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 2778 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 735 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 386 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 738 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 390 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2596 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3531,
-    "perfected_count": 735,
-    "conditionally_perfected_count": 18,
+    "total_nodes": 3535,
+    "perfected_count": 738,
+    "conditionally_perfected_count": 19,
     "non_perfected_count": 2778,
     "bucket_counts": {
-      "DERIVED": 851,
+      "DERIVED": 855,
       "OWED": 2670,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 840,
+      "lean_verified": 844,
       "lean_partial": 3,
       "lean_missing": 2688,
-      "checks_present": 879,
+      "checks_present": 883,
       "checks_missing": 2652,
-      "gated_nodes": 296,
-      "gated_execution_verified": 166,
+      "gated_nodes": 300,
+      "gated_execution_verified": 170,
       "gated_recorded_under_python": 99,
-      "rust_mechanized": 386,
-      "prose_documented": 3531,
+      "rust_mechanized": 390,
+      "prose_documented": 3535,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 864
+      "nodes_with_ungated_checks": 868
     },
-    "lean_formalized_total_theorems": 17129,
-    "lean_formalized_total_modules": 648,
-    "unique_rust_checks": 612,
-    "nodes_with_rust_checks_count": 879,
+    "lean_formalized_total_theorems": 17203,
+    "lean_formalized_total_modules": 652,
+    "unique_rust_checks": 614,
+    "nodes_with_rust_checks_count": 883,
     "rust_verified": true,
-    "rust_files_present": 1318,
-    "rust_mechanized_nodes_count": 386
+    "rust_files_present": 1321,
+    "rust_mechanized_nodes_count": 390
   },
   "perfected_nodes": [
     "DER-52",
@@ -787,7 +787,10 @@
     "DER-14500",
     "DER-14501",
     "DER-14502",
-    "DER-14503"
+    "DER-14503",
+    "DER-14600",
+    "DER-14602",
+    "DER-14603"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -807,7 +810,8 @@
     "DER-12703",
     "DER-12410",
     "DER-12610",
-    "DER-12710"
+    "DER-12710",
+    "DER-14601"
   ],
   "non_perfected_nodes": [
     "OWE-01",
@@ -13348,9 +13352,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+            "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+            "dag/derivations/08_spine/der_14600_quantum_stage6.md"
           ],
           "research_map_refs": [
             "N20",
@@ -13419,9 +13424,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+            "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+            "dag/derivations/08_spine/der_14600_quantum_stage6.md"
           ],
           "research_map_refs": [
             "N20",
@@ -44391,7 +44397,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
-            "code/rust/checks/checks_g03/src/terms_ledger.rs": "5ab17e066d1f4c941c50dc3059ee6b3046be1e16a298688f0c63a706fb458ec2",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "379cf3b10e7dd87ef1e08c968ca281279e6ebc044fcfe824a49e1055cc6cfeea",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44522,7 +44528,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
-            "code/rust/checks/checks_g03/src/terms_ledger.rs": "5ab17e066d1f4c941c50dc3059ee6b3046be1e16a298688f0c63a706fb458ec2",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "379cf3b10e7dd87ef1e08c968ca281279e6ebc044fcfe824a49e1055cc6cfeea",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44553,7 +44559,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
-            "code/rust/checks/checks_g03/src/terms_ledger.rs": "5ab17e066d1f4c941c50dc3059ee6b3046be1e16a298688f0c63a706fb458ec2",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "379cf3b10e7dd87ef1e08c968ca281279e6ebc044fcfe824a49e1055cc6cfeea",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -44716,7 +44722,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
-            "code/rust/checks/checks_g03/src/terms_ledger.rs": "5ab17e066d1f4c941c50dc3059ee6b3046be1e16a298688f0c63a706fb458ec2",
+            "code/rust/checks/checks_g03/src/terms_ledger.rs": "379cf3b10e7dd87ef1e08c968ca281279e6ebc044fcfe824a49e1055cc6cfeea",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
             "code/rust/checks/checks_g03/src/validate.rs": "f1334b932da7b24abe657ec3171a61e3e3839dffd12034181631a20c1e744f31",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
@@ -265824,9 +265830,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/12_l1_to_l2/der_12304_inner_separability.md"
+            "dag/derivations/12_l1_to_l2/der_12304_inner_separability.md",
+            "dag/derivations/08_spine/der_14600_quantum_stage6.md"
           ],
           "research_map_refs": [
             "N29",
@@ -266066,9 +266073,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md"
+            "dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md",
+            "dag/derivations/08_spine/der_14600_quantum_stage6.md"
           ],
           "research_map_refs": [
             "N29",
@@ -271874,6 +271882,457 @@
             "N28",
             "N30",
             "OQ-02"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-14600",
+      "code": "QUANTUM-STAGE6-INNER-SEPARABILITY-AND-R4-COUNTERMODELS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Coupled positive-definite mixing readout separating OWE-10304, DER-13001 observation-count scope guards, and pairwise L1 TwoMoves countermodel separating OWE-15 and OWE-14",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.InnerSeparabilityCountermodel",
+          "source_file": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_inner_separability_countermodel_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 35,
+          "theorems": [
+            "qCoupled_zero",
+            "rCoupled_zero",
+            "four_mul_qCoupled_sq_sum",
+            "sq_nonneg_local",
+            "qCoupled_nonneg",
+            "qCoupled_eq_zero_iff",
+            "qCoupled_inner_mix",
+            "rCoupled_outer_disjoint_add",
+            "rCoupled_outer_swap",
+            "qCoupled_outer_keeps",
+            "rCoupled_outer_mix",
+            "qCoupled_unit_atom",
+            "qCoupled_coprimeCount",
+            "not_split_qCoupled",
+            "qCoupled_not_isotropic_square",
+            "owe10304_coupled_countermodel",
+            "witnessCount_dup_idem",
+            "dd_append_superset",
+            "witnessCount_append_self",
+            "mixLaw_double_eq_four",
+            "countOnce_incompatible_with_mixLaw",
+            "carrier_doubling_two_step_obstruction",
+            "mem_filterMap_distinctOriginList",
+            "witnessCount_distinctOriginList",
+            "unconstrainedCountCoupled_eq_qCoupled",
+            "unconstrainedCountCoupled_keeps_mixLaw_not_split",
+            "originPairCount_one_step_vs_two_step",
+            "originPairCount_not_mixLaw",
+            "slotDisjointAdd_iff_zero_and_split",
+            "natAbs_double_int",
+            "le_natAbs_int",
+            "not_l1Pair_capacityConservation",
+            "l1Pair_probeIndep_forward",
+            "not_l1Pair_probeIndep_reverse",
+            "not_l1Pair_reciprocity"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+            "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+              "commit": "ee629dd86329f8509f73abf2245b78f242510bb6",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_quantum_stage6_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/quantum_stage6.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_14600_quantum_stage6.md"
+          ],
+          "research_map_refs": [
+            "N20",
+            "N29",
+            "RT-07",
+            "RT-11"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-14601",
+      "code": "QUANTUM-STAGE6-BORN-READOUT-CHARACTERIZATION",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Born readout as the dephasing-descended, unit-calibrated, inner-separable mixing readout on Gaussian-integer states and three-pillar non-redundancy",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-10300, OWE-10304, OWE-10306. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming supplies_terms edge(s) from OWED provider(s): OWE-10300, OWE-10304, OWE-10306."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.BornReadoutCharacterization",
+          "source_file": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_born_readout_characterization_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 13,
+          "theorems": [
+            "dephase_pureDensity",
+            "pureDensity_hermitian",
+            "cexp_pureDensity_hermitian_pos",
+            "matrixReadout_descends_dephase_iff_cexp_invariant",
+            "matrixReadout_finite_report_descends",
+            "bornTrace_cexp",
+            "bornTrace_descends_dephase",
+            "bornTrace_pureDensity_eq_norm_sum",
+            "born_slot_characterization_iff",
+            "born_readout_characterization_iff",
+            "quadRe_allOnes_not_dephase_descend",
+            "inner_separability_pillar_needed",
+            "coprime_counting_pillar_needed"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+            "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+              "commit": "ee629dd86329f8509f73abf2245b78f242510bb6",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_quantum_stage6_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/quantum_stage6.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_14600_quantum_stage6.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "inner_separability_terms",
+          "mixing_weight_keeping_terms",
+          "coprime_counting_terms"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": [
+          "OWE-10304",
+          "OWE-10300",
+          "OWE-10306"
+        ]
+      }
+    },
+    {
+      "id": "DER-14602",
+      "code": "QUANTUM-STAGE6-QUADRATIC-PATH-HOLONOMY",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Multiplicative walk-phase transport, degree-1 H1Class interference holonomy on step graphs, and time-sliced quadratic middle-sum identification",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.QuadraticPathHolonomy",
+          "source_file": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_quadratic_path_holonomy_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "walkPhase_nil",
+            "walkPhase_append",
+            "walkPhase_exact_indep",
+            "relative_phase_eq_loop_tally",
+            "loop_phase_cohomologous_eq",
+            "quadDiamond_compCount",
+            "quadDiamond_h1_coord",
+            "quadDiamond_h1_nonzero",
+            "quadDiamond_exact_iff_a_zero",
+            "tally_eq_rec_left",
+            "midBranchWalk_tally",
+            "quadMiddleGraph_sum_eq_quadratic_middle_sum_general"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+            "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+              "commit": "ee629dd86329f8509f73abf2245b78f242510bb6",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_quantum_stage6_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/quantum_stage6.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_14600_quantum_stage6.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "path_amplitude_carrier"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-14603",
+      "code": "QUANTUM-STAGE6-CLASSICAL-ZERO-CLASS-RETRACT",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Contextuality as nonzero H1Z2 class and the classical sector as idempotent Z/2-linear zero-class retraction across Mermin-Peres, GHZ, and Specker covers",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ClassicalZeroClassRetract",
+          "source_file": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_classical_zero_class_retract_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "retractTarget_xor",
+            "retractTarget_zero",
+            "retractTarget_idem",
+            "retractTarget_glues",
+            "classZ2_retractTarget_zero",
+            "retractTarget_eq_self_iff_class_zero",
+            "classZ2_contextualDefect_eq",
+            "fin_exists_true_or_all_false",
+            "contextualDefect_nonzero_iff_contextual",
+            "retractTarget_eq_self_iff_globalExists",
+            "xor_six_rearrange",
+            "mpRetraction_defect_and_control",
+            "ghzRetraction_defect_and_control",
+            "speckerRetraction_single_context_defect"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
+            "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+              "commit": "ee629dd86329f8509f73abf2245b78f242510bb6",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_quantum_stage6_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/quantum_stage6.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/08_spine/der_14600_quantum_stage6.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "RT-04"
           ],
           "all_docs_exist": true
         }
