@@ -140,7 +140,11 @@ fn non_perfected_derived_baseline() {
     // crate test that exercises a Rust twin of it.
     // DER-12702 (exact 6j fixtures) is Rust only, with no Lean module.
     // Re-recording the 37 clean gated suites restored 51 nodes to perfected and 2 (DER-188,
-    // DER-191) to conditionally perfected, leaving the 98 non-perfected DERIVED nodes below.
+    // DER-191) to conditionally perfected.
+    // DER-14100, DER-14101, DER-14102, DER-14200, DER-14201 and DER-14202 keep
+    // historical mutation receipts bound to the previous FormerTwonessBoundary.lean
+    // bytes. The regenerated audit records GATED_RECEIPT_STALE, so those six stay
+    // non-perfected. That leaves the 104 non-perfected DERIVED nodes below.
     assert_eq!(
         derived_non_perfected,
         [
@@ -157,7 +161,8 @@ fn non_perfected_derived_baseline() {
             "DER-9337", "DER-9338", "DER-9339", "DER-9340", "DER-9341", "DER-9342", "DER-9343",
             "DER-9344", "DER-9345", "DER-9347", "DER-9348", "DER-9350", "DER-9351", "DER-9352",
             "DER-9356", "DER-10050", "DER-10051", "DER-10052", "DER-10053", "DER-10054", "DER-10055",
-            "DER-10601", "DER-12702",
+            "DER-10601", "DER-12702", "DER-14100", "DER-14101", "DER-14102",
+            "DER-14200", "DER-14201", "DER-14202",
         ]
     );
 }
