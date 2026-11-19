@@ -503,3 +503,8 @@ required-features = ["grp_c"]
 name = "test_finite_correspondence_gate"
 path = "tests/test_finite_correspondence_gate.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_discrete_schrodinger_refinement"
+path = "tests/test_discrete_schrodinger_refinement.rs"
+required-features = ["grp_c"]

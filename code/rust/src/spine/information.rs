@@ -116,3 +116,4 @@ pub mod summary_sufficiency;
 pub mod contextual_inconsistency;
 pub mod joint_error_lineage;
 pub mod omega_solvers_terms_gate_bench;
+pub mod discrete_schrodinger_refinement;

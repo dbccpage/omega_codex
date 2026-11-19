@@ -604,6 +604,7 @@ roots = [
   "WitnessedDifference.ScalarWalkStepCohomology",
   "WitnessedDifference.DyadicThreadTopologyPrices",
   "WitnessedDifference.FiniteCorrespondenceGate",
+  "WitnessedDifference.DiscreteSchrodingerRefinement",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",
