@@ -1185,6 +1185,144 @@ pub fn audit_stellar_regge_hessian() -> Result<StellarHessianAudit, GeoRefused> 
     })
 }
 
+/// Result of checking abstract `SchlafliAngleBridge` field equations alongside
+/// the additional positive-branch and determinant/factorial normalization laws
+/// needed for geometric realization (`DER-15011`).
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct SchlafliBridgeLawsReport {
+    pub abstract_bridge_satisfied: bool,
+    pub rt_b_positive: bool,
+    pub rt_p_positive_and_sq_match: bool,
+    pub vol_factor_positive_and_det_match: bool,
+    pub geometric_laws_satisfied: bool,
+}
+
+fn check_sq_matrix_dim(m: &[Vec<Q>], n: usize, what: &'static str) -> Result<(), GeoRefused> {
+    if m.len() != n {
+        return Err(GeoRefused::InvalidTable { reason: what });
+    }
+    for row in m {
+        if row.len() != n {
+            return Err(GeoRefused::InvalidTable { reason: what });
+        }
+    }
+    Ok(())
+}
+
+/// Checks whether a candidate `Q`-valued `SchlafliAngleBridge` tuple satisfies both
+/// the abstract `SchlafliAngleBridge` equations (`rtB^2 = B_ii`, `dCos_law`, `chain_rule`,
+/// `hinge_law`) and the additional geometric branch and normalization laws
+/// (`rtB_i > 0`, `rtP_ij > 0`, `rtP_ij^2 = P_ij`, `volFactor > 0`,
+/// `((d - 2)!)^2 * volFactor^2 = det(G)`).
+pub fn verify_schlafli_bridge_geometric_laws(
+    d: usize,
+    b_mat: &[Vec<Q>],
+    db_mat: &[Vec<Q>],
+    det_g: &Q,
+    vol_factor: &Q,
+    rt_b: &[Q],
+    rt_p: &[Vec<Q>],
+    d_cos: &[Vec<Q>],
+    d_theta: &[Vec<Q>],
+    hinge_content: &[Vec<Q>],
+) -> Result<SchlafliBridgeLawsReport, GeoRefused> {
+    if d < 2 {
+        return Err(GeoRefused::InvalidTable {
+            reason: "Schlafli bridge requires dimension d >= 2",
+        });
+    }
+    let n = ck_add_usize(d, 1)?;
+    if rt_b.len() != n {
+        return Err(GeoRefused::InvalidTable {
+            reason: "rt_b vector length mismatch",
+        });
+    }
+    check_sq_matrix_dim(b_mat, n, "b_mat dimension mismatch")?;
+    check_sq_matrix_dim(db_mat, n, "db_mat dimension mismatch")?;
+    check_sq_matrix_dim(rt_p, n, "rt_p dimension mismatch")?;
+    check_sq_matrix_dim(d_cos, n, "d_cos dimension mismatch")?;
+    check_sq_matrix_dim(d_theta, n, "d_theta dimension mismatch")?;
+    check_sq_matrix_dim(hinge_content, n, "hinge_content dimension mismatch")?;
+
+    let mut abstract_bridge_satisfied = true;
+    let mut rt_b_positive = true;
+    for i in 0..n {
+        let rbi = slice_get(rt_b, i, "rt_b_i")?;
+        let bii = mat_get(b_mat, i, i)?;
+        if bii.is_zero() || rbi.is_zero() || rbi * rbi != *bii {
+            abstract_bridge_satisfied = false;
+        }
+        if !rbi.is_positive() {
+            rt_b_positive = false;
+        }
+    }
+
+    let two = q_int(2);
+    let mut rt_p_positive_and_sq_match = true;
+    for i in 0..n {
+        for j in 0..n {
+            if i == j {
+                continue;
+            }
+            let rbi = slice_get(rt_b, i, "rt_b_i")?;
+            let rbj = slice_get(rt_b, j, "rt_b_j")?;
+            let rbij = rbi * rbj;
+            let rpij = mat_get(rt_p, i, j)?;
+            let bii = mat_get(b_mat, i, i)?;
+            let bjj = mat_get(b_mat, j, j)?;
+            let bij = mat_get(b_mat, i, j)?;
+            let dbii = mat_get(db_mat, i, i)?;
+            let dbjj = mat_get(db_mat, j, j)?;
+            let dbij = mat_get(db_mat, i, j)?;
+            let dcos_ij = mat_get(d_cos, i, j)?;
+            let dth_ij = mat_get(d_theta, i, j)?;
+            let h_ij = mat_get(hinge_content, i, j)?;
+
+            if rbij.is_zero() || bii.is_zero() || bjj.is_zero() || rpij.is_zero() {
+                abstract_bridge_satisfied = false;
+            } else {
+                let expected_dcos =
+                    -(dbij / &rbij) + (bij / (&two * &rbij)) * (dbii / bii + dbjj / bjj);
+                if *dcos_ij != expected_dcos {
+                    abstract_bridge_satisfied = false;
+                }
+                if -(rpij / &rbij) * dth_ij != *dcos_ij {
+                    abstract_bridge_satisfied = false;
+                }
+            }
+            if *h_ij != vol_factor * rpij {
+                abstract_bridge_satisfied = false;
+            }
+
+            let pij = bii * bjj - bij * bij;
+            if !rpij.is_positive() || rpij * rpij != pij {
+                rt_p_positive_and_sq_match = false;
+            }
+        }
+    }
+
+    let mut dm2_fact: usize = 1;
+    for factor in 2..=(d - 2) {
+        dm2_fact = ck_mul_usize(dm2_fact, factor)?;
+    }
+    let dm2_q = q_from_usize(dm2_fact)?;
+    let scaled_vol = &dm2_q * vol_factor;
+    let vol_factor_positive_and_det_match =
+        vol_factor.is_positive() && &scaled_vol * &scaled_vol == *det_g;
+    let geometric_laws_satisfied = abstract_bridge_satisfied
+        && rt_b_positive
+        && rt_p_positive_and_sq_match
+        && vol_factor_positive_and_det_match;
+
+    Ok(SchlafliBridgeLawsReport {
+        abstract_bridge_satisfied,
+        rt_b_positive,
+        rt_p_positive_and_sq_match,
+        vol_factor_positive_and_det_match,
+        geometric_laws_satisfied,
+    })
+}
+
 // ============================================================================
 // 4. Readout 1 & 2a: Metric Gauss-Bonnet & Flat Equilateral Torus Cap (DER-15012)
 // ============================================================================
@@ -1230,7 +1368,14 @@ pub fn audit_closed_surface_gauss_bonnet(
     prec_bits: u32,
     pairs: usize,
 ) -> Result<GaussBonnetAudit, GeoRefused> {
-    let mut link_set: BTreeSet<(usize, usize)> = BTreeSet::new();
+    if vertices < 4 || faces.is_empty() {
+        return Err(GeoRefused::InvalidTable {
+            reason: "closed surface requires at least 4 vertices and 4 faces",
+        });
+    }
+    let mut seen_faces: BTreeSet<(usize, usize, usize)> = BTreeSet::new();
+    let mut link_incidence: BTreeMap<(usize, usize), usize> = BTreeMap::new();
+    let mut vertex_links: Vec<BTreeMap<usize, Vec<usize>>> = vec![BTreeMap::new(); vertices];
     let mut vert_angle_sums: Vec<RatInterval> = vec![RatInterval::exact(Q::zero()); vertices];
 
     for &(u, v, w) in faces {
@@ -1239,12 +1384,25 @@ pub fn audit_closed_surface_gauss_bonnet(
                 reason: "invalid triangle vertex indices",
             });
         }
+        let mut tri = [u, v, w];
+        tri.sort_unstable();
+        if !seen_faces.insert((tri[0], tri[1], tri[2])) {
+            return Err(GeoRefused::InvalidTable {
+                reason: "duplicate triangle face in closed surface",
+            });
+        }
         let k_vw = (v.min(w), v.max(w));
         let k_wu = (w.min(u), w.max(u));
         let k_uv = (u.min(v), u.max(v));
-        link_set.insert(k_vw);
-        link_set.insert(k_wu);
-        link_set.insert(k_uv);
+        for k in [k_vw, k_wu, k_uv] {
+            let slot = link_incidence.entry(k).or_insert(0);
+            *slot = ck_add_usize(*slot, 1)?;
+        }
+        for (center, p, q) in [(u, v, w), (v, w, u), (w, u, v)] {
+            let adj = slice_get_mut(&mut vertex_links, center, "vert_link_mut")?;
+            adj.entry(p).or_default().push(q);
+            adj.entry(q).or_default().push(p);
+        }
 
         let a = link_sq.get(&k_vw).ok_or(GeoRefused::InvalidTable {
             reason: "missing link vw",
@@ -1276,12 +1434,72 @@ pub fn audit_closed_surface_gauss_bonnet(
         *sw = sw.add(&ang_w);
     }
 
-    let links = link_set.len();
+    let links = link_incidence.len();
     let f_count = faces.len();
     if ck_mul_usize(3, f_count)? != ck_mul_usize(2, links)? {
         return Err(GeoRefused::InvalidTable {
             reason: "closed triangulation incidence 3F = 2L violated",
         });
+    }
+    for &inc in link_incidence.values() {
+        if inc != 2 {
+            return Err(GeoRefused::InvalidTable {
+                reason: "link does not have exact two incident faces",
+            });
+        }
+    }
+    for adj in &vertex_links {
+        let total_nbrs = adj.len();
+        if total_nbrs < 3 {
+            return Err(GeoRefused::InvalidTable {
+                reason: "vertex link is empty or has degree below 3",
+            });
+        }
+        for nbrs in adj.values() {
+            if nbrs.len() != 2 || slice_get(nbrs, 0, "link_n0")? == slice_get(nbrs, 1, "link_n1")? {
+                return Err(GeoRefused::InvalidTable {
+                    reason: "vertex link is not a closed 2-regular cycle",
+                });
+            }
+        }
+        let start = *adj.keys().next().ok_or(GeoRefused::InvalidTable {
+            reason: "vertex link is empty",
+        })?;
+        let mut visited: BTreeSet<usize> = BTreeSet::new();
+        let mut prev: Option<usize> = None;
+        let mut cur = start;
+        loop {
+            if !visited.insert(cur) {
+                if cur == start {
+                    break;
+                }
+                return Err(GeoRefused::InvalidTable {
+                    reason: "vertex link is not a single closed cycle",
+                });
+            }
+            let nbrs = adj.get(&cur).ok_or(GeoRefused::InvalidTable {
+                reason: "vertex link missing vertex",
+            })?;
+            let n0 = *slice_get(nbrs, 0, "link_step_0")?;
+            let n1 = *slice_get(nbrs, 1, "link_step_1")?;
+            let next = match prev {
+                None => n0,
+                Some(p) if n0 == p => n1,
+                Some(p) if n1 == p => n0,
+                _ => {
+                    return Err(GeoRefused::InvalidTable {
+                        reason: "vertex link traversal mismatch",
+                    });
+                }
+            };
+            prev = Some(cur);
+            cur = next;
+        }
+        if visited.len() != total_nbrs {
+            return Err(GeoRefused::InvalidTable {
+                reason: "vertex link is disconnected (not a single closed cycle)",
+            });
+        }
     }
 
     let mut total_deficit = RatInterval::exact(Q::zero());

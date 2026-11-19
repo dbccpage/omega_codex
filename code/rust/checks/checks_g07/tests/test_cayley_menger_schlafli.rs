@@ -7,7 +7,8 @@ use omega_codex_kernels::spine::information::cayley_menger_schlafli::{
     audit_closed_surface_gauss_bonnet, audit_flat_torus_cap, audit_hemisphere_net,
     audit_schwarz_lantern, audit_stellar_regge_hessian, det_checked, evaluate_schlafli,
     leading_minors_checked, mat_inv, q_int, q_ratio, quad_ext_contains_sqrt, sqrt_interval,
-    verify_lifted_triangle_identity, GeoRefused, QuadExt, SqLinkTable, Q,
+    verify_lifted_triangle_identity, verify_schlafli_bridge_geometric_laws, GeoRefused, QuadExt,
+    SqLinkTable, Q,
 };
 use std::collections::BTreeMap;
 
@@ -439,5 +440,107 @@ fn der_15012_readout3_schwarz_lantern_and_mutation5() {
     assert!(
         conv.min_sin_sq > q_ratio(1, 4).expect("1/4"),
         "convergent m = N cylinder triangles keep angles bounded away from 0"
+    );
+}
+
+#[test]
+fn der_15011_and_der_15012_review_refusal_regressions() {
+    // 1. P1 SchlafliAngleBridge fake-normalization fixture (regular tetrahedron with all s_ij = 3/2):
+    // B_ii = 1, B_ij = -1/3, P_ij = 8/9, det(G) = 27/16.
+    // Setting rtB = rtP = volFactor = hingeContent = 1, dCos = -dB, dTheta = dB satisfies every
+    // abstract Q-valued SchlafliAngleBridge field, yet fails geometric normalization laws
+    // (rtP^2 = 1 != 8/9 and volFactor^2 = 1 != 27/16).
+    let three_halves = q_ratio(3, 2).expect("3/2");
+    let reg_tet = make_sym_table(
+        3,
+        &[
+            (0, 1, three_halves.clone()),
+            (0, 2, three_halves.clone()),
+            (0, 3, three_halves.clone()),
+            (1, 2, three_halves.clone()),
+            (1, 3, three_halves.clone()),
+            (2, 3, three_halves),
+        ],
+    );
+    let jet = make_sym_table(
+        3,
+        &[
+            (0, 1, q_int(1)),
+            (0, 2, q_int(-1)),
+            (1, 3, q_int(-1)),
+            (2, 3, q_int(1)),
+        ],
+    );
+    let audit = evaluate_schlafli(&reg_tet, &jet, false).expect("regular tet Schlafli");
+    assert_eq!(audit.det_gram, q_ratio(27, 16).expect("27/16"));
+    let neg_third = q_ratio(-1, 3).expect("-1/3");
+    let mut b_expected = vec![vec![neg_third; 4]; 4];
+    for (i, row) in b_expected.iter_mut().enumerate() {
+        row[i] = Q::one();
+    }
+    assert_eq!(audit.b_mat, b_expected);
+    for &(_, _, ref pij) in &audit.p_upper {
+        assert_eq!(*pij, q_ratio(8, 9).expect("8/9"));
+    }
+
+    let db = vec![
+        vec![q_int(0), q_int(1), q_int(-1), q_int(0)],
+        vec![q_int(1), q_int(0), q_int(0), q_int(-1)],
+        vec![q_int(-1), q_int(0), q_int(0), q_int(1)],
+        vec![q_int(0), q_int(-1), q_int(1), q_int(0)],
+    ];
+    let neg_db: Vec<Vec<Q>> = db
+        .iter()
+        .map(|row| row.iter().map(|v| -v).collect())
+        .collect();
+    let ones_4 = vec![Q::one(); 4];
+    let ones_4x4 = vec![vec![Q::one(); 4]; 4];
+    let law_report = verify_schlafli_bridge_geometric_laws(
+        3,
+        &audit.b_mat,
+        &db,
+        &audit.det_gram,
+        &Q::one(),
+        &ones_4,
+        &ones_4x4,
+        &neg_db,
+        &db,
+        &ones_4x4,
+    )
+    .expect("bridge check");
+    assert!(
+        law_report.abstract_bridge_satisfied,
+        "fake normalized fixture satisfies abstract Q bridge fields"
+    );
+    assert!(law_report.rt_b_positive);
+    assert!(
+        !law_report.rt_p_positive_and_sq_match,
+        "geometric normalization must reject rtP^2 = 1 != 8/9"
+    );
+    assert!(
+        !law_report.vol_factor_positive_and_det_match,
+        "geometric normalization must reject volFactor^2 = 1 != 27/16"
+    );
+    assert!(!law_report.geometric_laws_satisfied);
+
+    // 2. P2 closed-surface auditor refuses duplicate/nonclosed 4-face fixture and unused vertices
+    let malformed_faces = vec![(0, 1, 2), (0, 1, 2), (0, 1, 3), (0, 2, 3)];
+    let mut unit_links = BTreeMap::new();
+    for (u, v) in [(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)] {
+        unit_links.insert((u, v), Q::one());
+    }
+    assert_eq!(
+        audit_closed_surface_gauss_bonnet(4, &malformed_faces, &unit_links, true, false, 40, 8),
+        Err(GeoRefused::InvalidTable {
+            reason: "duplicate triangle face in closed surface",
+        })
+    );
+    // Also reject a valid tetrahedron when an unused 5th vertex is declared
+    let valid_tet = vec![(0, 1, 2), (0, 1, 3), (0, 2, 3), (1, 2, 3)];
+    assert_eq!(
+        audit_closed_surface_gauss_bonnet(5, &valid_tet, &unit_links, true, false, 40, 8),
+        Err(GeoRefused::InvalidTable {
+            reason: "vertex link is empty or has degree below 3",
+        })
     );
 }

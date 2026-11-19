@@ -10,11 +10,12 @@ use num_rational::BigRational;
 use num_traits::{One, Zero};
 use omega_codex_kernels::spine::information::discrete_schrodinger_refinement::{
     audit_der15000_case, audit_der15001_prime, audit_der15002_first_quadrant,
-    audit_der15002_rational_gap, audit_out_of_band_sampling, cancellation_gap_bound, cayley1,
-    ck_add_usize, ck_mul_usize, ck_sub_usize, dense_k_n4_mat, fourier_mode_n4, mean_norm_sq,
-    mutant_gapless_cancellation_refused, mutant_omitted_factor_two_fails,
-    mutant_reversed_fourier_sign_fails, mutant_unnormalized_k_violates_unitarity, pow2_bigint,
-    rat_frac, rat_i64, rat_pow, rat_usize, GaussMat, GaussRat, RatInterval, Refused,
+    audit_der15002_rational_gap, audit_out_of_band_sampling, audit_shrinking_gap_rational_family,
+    cancellation_gap_bound, cayley1, ck_add_usize, ck_mul_usize, ck_sub_usize, dense_k_n4_mat,
+    fourier_mode_n4, mean_norm_sq, mutant_gapless_cancellation_refused,
+    mutant_omitted_factor_two_fails, mutant_reversed_fourier_sign_fails,
+    mutant_unnormalized_k_violates_unitarity, pow2_bigint, rat_frac, rat_i64, rat_pow, rat_usize,
+    Cyclo4p, GaussMat, GaussRat, RatInterval, Refused,
 };
 
 #[test]
@@ -345,12 +346,42 @@ fn rust_oracle_mutation_controls_and_typed_refusals() {
         RatInterval::new(rat_i64(2), rat_i64(1)),
         Err(Refused::InvalidInterval)
     );
-    let singular = GaussMat {
-        n: 2,
-        rows: vec![
+    let singular = GaussMat::new(
+        2,
+        vec![
             vec![GaussRat::one(), GaussRat::one()],
             vec![GaussRat::one(), GaussRat::one()],
         ],
-    };
+    )
+    .expect("valid 2x2 GaussMat");
     assert_eq!(singular.invert(), Err(Refused::SingularMatrix { col: 1 }));
+
+    // Review boundary regressions: malformed GaussMat, malformed Cyclo4p, k = 0 refusal,
+    // and shrinking-gap Q(i) positive control.
+    assert_eq!(
+        GaussMat::new(1, vec![]),
+        Err(Refused::DimensionMismatch {
+            expected: 1,
+            actual: 0,
+        })
+    );
+    assert_eq!(
+        GaussMat::new(0, vec![]),
+        Err(Refused::NonPositiveParameter { name: "GaussMat::n" })
+    );
+    assert_eq!(
+        Cyclo4p::from_coeffs_checked(5, vec![BigRational::zero()]),
+        Err(Refused::DimensionMismatch {
+            expected: 8,
+            actual: 1,
+        })
+    );
+    assert_eq!(
+        mutant_gapless_cancellation_refused(0),
+        Err(Refused::NonPositiveParameter { name: "K" })
+    );
+    for m in [1usize, 2, 3, 4, 5, 8] {
+        let sg = audit_shrinking_gap_rational_family(m).expect("shrinking gap Q(i) family");
+        assert!(sg.decay_bounds_hold, "m={m}: shrinking gap still decays");
+    }
 }

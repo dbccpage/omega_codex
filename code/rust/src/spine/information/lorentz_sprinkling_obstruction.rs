@@ -19,6 +19,10 @@ use std::collections::BTreeMap;
 
 /// Maximum tuple count allowed in exhaustive `(Fin A x Fin B)^N` enumeration.
 pub const MAX_GRID_TUPLES: usize = 500_000;
+/// Maximum sample size `N` accepted by exhaustive grid-tuple moment enumeration.
+pub const MAX_GRID_SAMPLE_N: usize = 32;
+/// Maximum total pair comparisons `(A * B)^N * N * (N - 1) / 2` in grid-tuple enumeration.
+pub const MAX_GRID_PAIR_WORK: usize = 5_000_000;
 /// Maximum `N` allowed in exhaustive `S_N x S_N` enumeration (`5!^2 = 14,400`).
 pub const MAX_RANDOM_2D_N: usize = 5;
 /// Maximum step exponent `m` for `2^(2m) + 1` in `i128` (`2^100 < 2^127`).
@@ -664,6 +668,13 @@ pub fn enumerate_grid_tuples_moments(
     if n < 2 {
         return Err(Refused::InvalidModel { reason: "sample size N must be >= 2" });
     }
+    if n > MAX_GRID_SAMPLE_N {
+        return Err(Refused::DomainBound {
+            param: "sample_size_n",
+            given: n,
+            max: MAX_GRID_SAMPLE_N,
+        });
+    }
     if !eps.is_positive() {
         return Err(Refused::InvalidModel { reason: "eps must be positive" });
     }
@@ -676,13 +687,21 @@ pub fn enumerate_grid_tuples_moments(
             max: MAX_GRID_TUPLES,
         });
     }
+    let pairs_count = ck_mul_usize(n, ck_sub_usize(n, 1, "n_sub_1")?, "nn1")? / 2;
+    let total_pair_work = ck_mul_usize(total_tuples, pairs_count, "grid_total_pair_work")?;
+    if total_pair_work > MAX_GRID_PAIR_WORK {
+        return Err(Refused::DomainBound {
+            param: "total_pair_work",
+            given: total_pair_work,
+            max: MAX_GRID_PAIR_WORK,
+        });
+    }
     let mut sites: Vec<(usize, usize)> = Vec::with_capacity(d);
     for u in 0..a {
         for v in 0..b {
             sites.push((u, v));
         }
     }
-    let pairs_count = ck_mul_usize(n, ck_sub_usize(n, 1, "n_sub_1")?, "nn1")? / 2;
     let pairs_q = CheckedRat::from_usize(pairs_count)?;
     let total_q = CheckedRat::from_usize(total_tuples)?;
 
@@ -1056,5 +1075,250 @@ pub fn enumerate_random_2d_order(n: usize) -> Result<Random2dOrderReport, Refuse
         relabel_invariance_checked_perms,
         relabel_invariance_holds,
         histogram,
+    })
+}
+
+/// Separate semantic counterexample when `doppler != 1` is omitted (`DER-15030` M01 control):
+/// at `a = 1, b = 0` (`Normalized`), `S = [(1, 0)]` is forward-closed while `(1, 0) != (0, 0)`.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct IdentityBoostCounterexampleReport {
+    pub is_normalized: bool,
+    pub doppler_val: CheckedRat,
+    pub point_nonzero: bool,
+    pub forward_closed: bool,
+}
+
+pub fn audit_identity_boost_nonzero_closed_counterexample(
+) -> Result<IdentityBoostCounterexampleReport, Refused> {
+    let a = CheckedRat::one();
+    let b = CheckedRat::zero();
+    let is_normalized = is_normalized_boost(a, b)?;
+    let doppler_val = doppler(a, b)?;
+    let pt = EventTx::new(CheckedRat::one(), CheckedRat::zero());
+    let point_nonzero = pt != EventTx::origin();
+    let stepped = boost_event(a, b, pt)?;
+    let forward_closed = stepped == pt;
+    Ok(IdentityBoostCounterexampleReport {
+        is_normalized,
+        doppler_val,
+        point_nonzero,
+        forward_closed,
+    })
+}
+
+fn ck_binom_usize(n: usize, k: usize, op: &'static str) -> Result<usize, Refused> {
+    if k > n {
+        return Ok(0);
+    }
+    let k_eff = k.min(n - k);
+    let mut num: usize = 1;
+    let mut den: usize = 1;
+    for i in 0..k_eff {
+        num = ck_mul_usize(num, ck_sub_usize(n, i, op)?, op)?;
+        den = ck_mul_usize(den, ck_add_usize(i, 1, op)?, op)?;
+    }
+    Ok(num / den)
+}
+
+fn ck_falling_fact_usize(n: usize, k: usize, op: &'static str) -> Result<usize, Refused> {
+    if k > n {
+        return Ok(0);
+    }
+    let mut acc: usize = 1;
+    for i in 0..k {
+        acc = ck_mul_usize(acc, ck_sub_usize(n, i, op)?, op)?;
+    }
+    Ok(acc)
+}
+
+/// Finite bridge check between `DER-15032` grid tuples and `DER-15033` random 2D orders on
+/// `(Fin A x Fin B)^N` restricted to tuples with no repeated first or second coordinate (`A, B >= N`).
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct NoTieGridToRankFibresReport {
+    pub a: usize,
+    pub b: usize,
+    pub n: usize,
+    pub total_tuples: usize,
+    pub no_tie_tuples: usize,
+    pub expected_fibre_size: usize,
+    pub num_rank_pairs: usize,
+    pub all_fibres_exact_size: bool,
+    pub rel_count_matches_on_all_no_tie: bool,
+    pub retained_fraction: CheckedRat,
+    pub discarded_fraction: CheckedRat,
+    pub union_discard_bound: CheckedRat,
+    pub discard_bound_holds: bool,
+    pub no_tie_mean_r: CheckedRat,
+    pub no_tie_var_r: CheckedRat,
+}
+
+pub fn audit_no_tie_grid_to_rank_fibres(
+    a: usize,
+    b: usize,
+    n: usize,
+) -> Result<NoTieGridToRankFibresReport, Refused> {
+    if n < 2 {
+        return Err(Refused::InvalidModel { reason: "N must be >= 2" });
+    }
+    if n > MAX_RANDOM_2D_N {
+        return Err(Refused::DomainBound {
+            param: "n",
+            given: n,
+            max: MAX_RANDOM_2D_N,
+        });
+    }
+    if a < n || b < n {
+        return Err(Refused::InvalidModel { reason: "require A >= N and B >= N for no-tie tuples" });
+    }
+    let d = ck_mul_usize(a, b, "notie_d")?;
+    let total_tuples = ck_pow_usize(d, n, "notie_total_tuples")?;
+    if total_tuples > MAX_GRID_TUPLES {
+        return Err(Refused::DomainBound {
+            param: "total_tuples",
+            given: total_tuples,
+            max: MAX_GRID_TUPLES,
+        });
+    }
+
+    let binom_a = ck_binom_usize(a, n, "binom_a_n")?;
+    let binom_b = ck_binom_usize(b, n, "binom_b_n")?;
+    let expected_fibre_size = ck_mul_usize(binom_a, binom_b, "fibre_binom_prod")?;
+    let ff_a = ck_falling_fact_usize(a, n, "ff_a_n")?;
+    let ff_b = ck_falling_fact_usize(b, n, "ff_b_n")?;
+    let expected_no_tie = ck_mul_usize(ff_a, ff_b, "notie_expected")?;
+
+    let mut sites: Vec<(usize, usize)> = Vec::with_capacity(d);
+    for u in 0..a {
+        for v in 0..b {
+            sites.push((u, v));
+        }
+    }
+
+    let perms = generate_all_perms(n)?;
+    let num_rank_pairs = ck_mul_usize(perms.len(), perms.len(), "num_rank_pairs")?;
+    let mut fibre_counts: BTreeMap<(Vec<usize>, Vec<usize>), usize> = BTreeMap::new();
+    let mut no_tie_tuples: usize = 0;
+    let mut rel_count_matches_on_all_no_tie = true;
+    let mut sum_c: i128 = 0;
+    let mut sum_c_sq: i128 = 0;
+    let mut idxs: Vec<usize> = vec![0; n];
+
+    for _ in 0..total_tuples {
+        let mut tuple_pts: Vec<(usize, usize)> = Vec::with_capacity(n);
+        let mut has_tie = false;
+        for r in 0..n {
+            let sidx = *idxs
+                .get(r)
+                .ok_or(Refused::InvalidModel { reason: "notie index oob" })?;
+            let pt = *sites
+                .get(sidx)
+                .ok_or(Refused::InvalidModel { reason: "notie site oob" })?;
+            for &(pu, pv) in &tuple_pts {
+                if pu == pt.0 || pv == pt.1 {
+                    has_tie = true;
+                    break;
+                }
+            }
+            if has_tie {
+                break;
+            }
+            tuple_pts.push(pt);
+        }
+
+        if !has_tie {
+            no_tie_tuples = ck_add_usize(no_tie_tuples, 1, "notie_count")?;
+            let mut sigma = Vec::with_capacity(n);
+            let mut tau = Vec::with_capacity(n);
+            for i in 0..n {
+                let pi = *tuple_pts.get(i).ok_or(Refused::InvalidModel { reason: "pt i oob" })?;
+                let mut rk_u: usize = 0;
+                let mut rk_v: usize = 0;
+                for j in 0..n {
+                    let pj = *tuple_pts.get(j).ok_or(Refused::InvalidModel { reason: "pt j oob" })?;
+                    if pj.0 < pi.0 {
+                        rk_u = ck_add_usize(rk_u, 1, "rk_u")?;
+                    }
+                    if pj.1 < pi.1 {
+                        rk_v = ck_add_usize(rk_v, 1, "rk_v")?;
+                    }
+                }
+                sigma.push(rk_u);
+                tau.push(rk_v);
+            }
+
+            let mut c_site: usize = 0;
+            for i in 0..n {
+                let pi = *tuple_pts.get(i).ok_or(Refused::InvalidModel { reason: "c i oob" })?;
+                for j in ck_add_usize(i, 1, "notie_j")?..n {
+                    let pj = *tuple_pts.get(j).ok_or(Refused::InvalidModel { reason: "c j oob" })?;
+                    if site_comparable(pi, pj, ComparabilityMode::DistinctWeak) {
+                        c_site = ck_add_usize(c_site, 1, "c_site")?;
+                    }
+                }
+            }
+            let c_perm = perm_rel_count(&sigma, &tau)?;
+            if c_site != c_perm {
+                rel_count_matches_on_all_no_tie = false;
+            }
+            let entry = fibre_counts.entry((sigma, tau)).or_insert(0);
+            *entry = ck_add_usize(*entry, 1, "fibre_inc")?;
+
+            let ci = ck_i128_from_usize(c_site, "notie_ci")?;
+            sum_c = ck_add_i128(sum_c, ci, "notie_sum_c")?;
+            sum_c_sq = ck_add_i128(sum_c_sq, ck_mul_i128(ci, ci, "notie_ci_sq")?, "notie_sum_c_sq")?;
+        }
+
+        for pos in (0..n).rev() {
+            let digit = idxs
+                .get_mut(pos)
+                .ok_or(Refused::InvalidModel { reason: "notie odometer oob" })?;
+            *digit = ck_add_usize(*digit, 1, "notie_odometer_inc")?;
+            if *digit < d {
+                break;
+            }
+            *digit = 0;
+        }
+    }
+
+    let all_fibres_exact_size = no_tie_tuples == expected_no_tie
+        && fibre_counts.len() == num_rank_pairs
+        && fibre_counts.values().all(|&cnt| cnt == expected_fibre_size);
+
+    let total_q = CheckedRat::from_usize(total_tuples)?;
+    let no_tie_q = CheckedRat::from_usize(no_tie_tuples)?;
+    let retained_fraction = no_tie_q.div(total_q)?;
+    let discarded_fraction = CheckedRat::one().sub(retained_fraction)?;
+
+    let pairs_n = ck_mul_usize(n, ck_sub_usize(n, 1, "notie_nm1")?, "notie_nn1")? / 2;
+    let inv_a_plus_inv_b = CheckedRat::one()
+        .div(CheckedRat::from_usize(a)?)?
+        .add(CheckedRat::one().div(CheckedRat::from_usize(b)?)?)?;
+    let raw_union = CheckedRat::from_usize(pairs_n)?.mul(inv_a_plus_inv_b)?;
+    let union_discard_bound = CheckedRat::one().min_checked(raw_union)?;
+    let discard_bound_holds = discarded_fraction.le_checked(union_discard_bound)?;
+
+    let pairs_q = CheckedRat::from_usize(pairs_n)?;
+    let no_tie_mean_r = CheckedRat::from_i128(sum_c).div(pairs_q)?.div(no_tie_q)?;
+    let no_tie_mean_sq_r = CheckedRat::from_i128(sum_c_sq)
+        .div(pairs_q.mul(pairs_q)?)?
+        .div(no_tie_q)?;
+    let no_tie_var_r = no_tie_mean_sq_r.sub(no_tie_mean_r.mul(no_tie_mean_r)?)?;
+
+    Ok(NoTieGridToRankFibresReport {
+        a,
+        b,
+        n,
+        total_tuples,
+        no_tie_tuples,
+        expected_fibre_size,
+        num_rank_pairs,
+        all_fibres_exact_size,
+        rel_count_matches_on_all_no_tie,
+        retained_fraction,
+        discarded_fraction,
+        union_discard_bound,
+        discard_bound_holds,
+        no_tie_mean_r,
+        no_tie_var_r,
     })
 }

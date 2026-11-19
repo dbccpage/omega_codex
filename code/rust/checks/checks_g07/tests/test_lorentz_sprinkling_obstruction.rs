@@ -14,12 +14,14 @@
 //! - 4 killed executable semantic mutations + typed [`Refused`] boundary checks.
 
 use omega_codex_kernels::spine::information::lorentz_sprinkling_obstruction::{
-    audit_escape_and_lattice, audit_finite_boost_orbit, boost_event, boosted_a, boosted_b,
-    ck_add_i128, ck_div_i128, ck_mul_i128, doppler, enumerate_grid_tuples_moments,
-    enumerate_random_2d_order, escape_step_bound, event_tuple_hat_r, gamma_grid_closed,
-    is_normalized_boost, iter_boost, p_grid_closed, rank_pair_of_events, rect_grid_order_frac,
-    var_grid_closed, var_grid_dropped_overlap_mutant, CheckedRat, ComparabilityMode, EventTx,
-    Refused, MAX_BOOST_ITER_M, MAX_GRID_TUPLES, MAX_RANDOM_2D_N,
+    audit_escape_and_lattice, audit_finite_boost_orbit,
+    audit_identity_boost_nonzero_closed_counterexample, audit_no_tie_grid_to_rank_fibres,
+    boost_event, boosted_a, boosted_b, ck_add_i128, ck_div_i128, ck_mul_i128, doppler,
+    enumerate_grid_tuples_moments, enumerate_random_2d_order, escape_step_bound, event_tuple_hat_r,
+    gamma_grid_closed, is_normalized_boost, iter_boost, p_grid_closed, rank_pair_of_events,
+    rect_grid_order_frac, var_grid_closed, var_grid_dropped_overlap_mutant, CheckedRat,
+    ComparabilityMode, EventTx, Refused, MAX_BOOST_ITER_M, MAX_GRID_SAMPLE_N, MAX_GRID_TUPLES,
+    MAX_RANDOM_2D_N,
 };
 
 #[test]
@@ -318,4 +320,40 @@ fn killed_semantic_mutations_and_typed_refusals() {
         ),
         Err(Refused::InvalidModel { reason: "doppler must be positive and != 1" })
     );
+
+    // P2 work-budget regression: singleton grid (A=1, B=1) with N = 1_000_000 would have
+    // total_tuples = 1 <= MAX_GRID_TUPLES yet O(N^2) pair comparisons; must refuse immediately.
+    assert_eq!(
+        enumerate_grid_tuples_moments(1, 1, 1_000_000, ComparabilityMode::DistinctWeak, eps),
+        Err(Refused::DomainBound {
+            param: "sample_size_n",
+            given: 1_000_000,
+            max: MAX_GRID_SAMPLE_N,
+        })
+    );
+
+    // Separate semantic counterexample when `doppler != 1` is omitted (`M01` control)
+    let id_ce = audit_identity_boost_nonzero_closed_counterexample().expect("id counterexample");
+    assert!(id_ce.is_normalized);
+    assert_eq!(id_ce.doppler_val, CheckedRat::one());
+    assert!(id_ce.point_nonzero && id_ce.forward_closed);
+
+    // Executable finite grid-to-rank equal-fibre bridge checks (DER-15032 -> DER-15033)
+    for (a, b, n) in [(2usize, 2, 2), (3, 3, 2), (3, 4, 2), (3, 3, 3), (4, 4, 3)] {
+        let rep = audit_no_tie_grid_to_rank_fibres(a, b, n).expect("no-tie fibres");
+        assert!(
+            rep.all_fibres_exact_size,
+            "every S_{n} x S_{n} fibre must have exact size C({a},{n})*C({b},{n}) = {}",
+            rep.expected_fibre_size
+        );
+        assert!(rep.rel_count_matches_on_all_no_tie);
+        assert!(rep.discard_bound_holds);
+        assert_eq!(rep.no_tie_mean_r, CheckedRat::new(1, 2).expect("1/2"));
+        let expected_vr = CheckedRat::new(
+            2 * (n as i128) + 5,
+            18 * (n as i128) * ((n - 1) as i128),
+        )
+        .expect("expected vr");
+        assert_eq!(rep.no_tie_var_r, expected_vr);
+    }
 }
