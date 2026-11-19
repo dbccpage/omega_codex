@@ -67,8 +67,8 @@ fn banned_phrases() -> [&'static str; 37] {
 }
 
 #[test]
-fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
-    assert_eq!(RETIRED_TERMS.len(), 22);
+fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
+    assert_eq!(RETIRED_TERMS.len(), 24);
 
     let src = Source::repo();
     for rec in RETIRED_TERMS {
@@ -113,10 +113,10 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 416);
+    assert_eq!(s.main_line_nodes, 419);
     assert_eq!(s.main_line_distinct_terms, 75);
-    assert_eq!(s.main_line_open_terms, 58);
-    assert_eq!(s.main_line_retired_terms, 17);
+    assert_eq!(s.main_line_open_terms, 56);
+    assert_eq!(s.main_line_retired_terms, 19);
 
     let expected_rungs = [
         ("R1", 7usize),
@@ -139,10 +139,10 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
         ("R1", 5usize),
         ("R2", 10usize),
         ("R3", 18usize),
-        ("R4", 14usize),
+        ("R4", 13usize),
         ("R5", 9usize),
         ("R6", 15usize),
-        ("R7", 20usize),
+        ("R7", 19usize),
     ];
     for (rung, expected) in expected_open_rungs {
         assert_eq!(
@@ -180,17 +180,25 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
         "Stage 7 exit requires R5 OPEN <= 9"
     );
     assert!(
-        s.main_line_open_terms <= 58,
-        "Stage 7 drops main-line OPEN to <= 58"
+        s.per_rung_open_terms.get("R4").copied().unwrap_or(usize::MAX) <= 13,
+        "Stage 8 exit requires R4 OPEN <= 13"
+    );
+    assert!(
+        s.per_rung_open_terms.get("R7").copied().unwrap_or(usize::MAX) <= 19,
+        "Stage 8 exit requires R7 OPEN <= 19"
+    );
+    assert!(
+        s.main_line_open_terms <= 56,
+        "Stage 8 drops main-line OPEN to <= 56"
     );
 
     assert_eq!(s.catalog_terms, 114);
-    assert_eq!(s.catalog_open_terms, 92);
-    assert_eq!(s.catalog_retired_terms, 22);
-    assert_eq!(s.s0_lean_core_host_holders, 969);
+    assert_eq!(s.catalog_open_terms, 90);
+    assert_eq!(s.catalog_retired_terms, 24);
+    assert_eq!(s.s0_lean_core_host_holders, 972);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2596);
-    assert_eq!(s.ready_obligations, 2240);
+    assert_eq!(s.open_obligations, 2594);
+    assert_eq!(s.ready_obligations, 2238);
 
     assert_eq!(ledger.rows.len(), 114);
     let mut main_line_row_count: usize = 0;
@@ -224,7 +232,7 @@ fn stage_7_numbers_retirements_and_row_invariants() -> Result<(), String> {
         }
     }
     assert_eq!(main_line_row_count, 75);
-    assert_eq!(retired_row_count, 22);
+    assert_eq!(retired_row_count, 24);
     Ok(())
 }
 
@@ -616,6 +624,16 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "experiments/swarm3/problems/relativity_02_nonabelian_curvature_vs_abelian_shadow.md",
         "experiments/swarm3/problems/relativity_03_scalar_walk_step_graph_cohomology.md",
         "experiments/swarm3/problems/relativity_04_dyadic_thread_selection_and_topology.md",
+        "code/rust/src/spine/information/reasoning_gates_stage8.rs",
+        "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
+        "code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
+        "lean4/WitnessedDifference/EngineReasoningGates.lean",
+        "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+        "lean4/WitnessedDifference/UnaryCheckConverse.lean",
+        "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
+        "experiments/swarm3/families/reasoning_gates.md",
+        "experiments/swarm3/problems/reasoning_gates_01_four_gates_and_five_adversaries.md",
+        "experiments/swarm3/problems/reasoning_gates_02_evaluator_and_unary_converse_prices.md",
     ] {
         let text = src
             .read_text(rel)?

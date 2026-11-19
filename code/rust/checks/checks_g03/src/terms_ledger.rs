@@ -606,6 +606,56 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             rust_replay: "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
         }),
     },
+    RetirementReceipt {
+        term: "transcript_evaluator_converse_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14801",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "cd156452a36fd0c484176c8d90a60ff52749db12",
+            lean_file: "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+            lean_theorems: &[
+                "closureEval_eq_true_iff_eqvSame",
+                "consistent_factors_cls",
+                "consistent_cls_of_consistent",
+                "fixes_implies_closureEval_acquires",
+                "closureEval_acquires_iff_fixes",
+                "fixes_iff_exists_sharp_eval",
+                "fixesBool_iff_fixes",
+                "chain_transcript_separates_sameT",
+                "out_of_range_bridge_breaks_restricted_closure",
+                "partialTranscript_censuses_n3_and_n4",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "unary_check_converse_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14802",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "cd156452a36fd0c484176c8d90a60ff52749db12",
+            lean_file: "lean4/WitnessedDifference/UnaryCheckConverse.lean",
+            lean_theorems: &[
+                "wfCtx_allUnary_slots_eq_singleton_none",
+                "separable_implies_unarySeparatedBool_of_allUnary",
+                "unarySeparatedBool_iff_separable",
+                "unarySeparatedBool_false_iff_collapsed",
+                "not_unarySeparatedBool_iff_collapsed",
+                "honoursLabelBool_iff_honour",
+                "orderedHasDemandBool_iff_hasDemand",
+                "hasDemandBool_iff_hasDemand_of_symmetric",
+                "firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex",
+                "arity_two_breaks_converse",
+                "unary_vs_binary_regime_censuses",
+                "binary_form_data3_census_512",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
+        }),
+    },
 ];
 
 /// Rendered fate of one catalog term row.

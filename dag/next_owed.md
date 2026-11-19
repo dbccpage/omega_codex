@@ -9,17 +9,17 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
+Open obligations: 2594. Ready now: 2238. Second wave: 81. Still blocked: 275.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
 | R1 | 1 | 0 |
 | R2 | 5 | 0 |
 | R3 | 11 | 0 |
-| R4 | 9 | 0 |
+| R4 | 8 | 0 |
 | R5 | 3 | 2 |
 | R6 | 10 | 0 |
-| R7 | 15 | 0 |
+| R7 | 14 | 0 |
 | B-PHYS | 15 | 2 |
 | B-GEO | 6 | 0 |
 | B-GOV | 5 | 0 |
@@ -72,7 +72,6 @@ Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
 | OWE-43 | 2 | 1 | Matching construction one below the colour-window capacity threshold at every alphabet size and radius |
 | OWE-19 | 1 | 2 | Probe acquisition count under an at-most-N-classes promise: N(N-1)/2 + (n-N)(N-1) for every n and N |
 | OWE-116 | 1 | 1 | Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form o… |
-| OWE-18 | 0 | 1 | Evaluator computed from a partition-fixing probe transcript, sharp for every consistent actor |
 | OWE-9010 | 0 | 1 | Retention against every later report: mixed fibres plus pure query values, and the chromatic-number statement |
 
 ## R5
@@ -108,7 +107,6 @@ Open obligations: 2596. Ready now: 2240. Second wave: 81. Still blocked: 275.
 | OWE-27 | 0 | 2 | Class count of a rung regime as a number: equal length of any two representative lists |
 | OWE-52 | 0 | 2 | Cook-Levin: SAT is NP-complete under the Turing cost model (imported) |
 | OWE-119 | 0 | 2 | Hardness of the search over an admitted family of presentations against the unpresented problem: open |
-| OWE-22 | 0 | 1 | Converse of the unary Boolean separation check for rung regimes whose forms all have arity one |
 | OWE-24 | 0 | 1 | Behavioural simulation between engine declarations and whether the 144-member class has an initial member |
 | OWE-53 | 0 | 1 | q-colouring (q at least 3) and MAX-CUT are NP-complete (imported) |
 | OWE-54 | 0 | 1 | Turing step counts satisfy the declared cost-model laws with polynomial overhead |
