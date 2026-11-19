@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "fa780457a430d7c5ef5e4fee7ee7d6604674ef5b",
+  "commit": "5c5ff11cb3dc94b2aee2417963df01b26f207489",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.99.0",
   "platform": "windows-x86_64",
-  "recorded_at": "2026-11-19T18:45:03+00:00",
+  "recorded_at": "2026-11-19T20:55:58+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -32,7 +32,7 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs": "f939e04d1a51d5889e55362c759136a20a7facdcb905c3b46ef343c391e4ca80",
-    "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json": "6767863a2c2be6af6c14584115c2b03deeb766d27653fbd6ae4c9718254a3063",
+    "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json": "11fb185e5796bfd453c73df8794b36558ee2d9e38657d11812959ab660a09611",
     "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
     "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
     "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
@@ -40,7 +40,7 @@
     "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27",
     "lean4/WitnessedDifference/ComponentHolonomy.lean": "ada0d70ab05d857539f59aafe4af9efa75afc86f56dcc636ec2605b127041f70",
     "lean4/WitnessedDifference/ContextParityCertificates.lean": "61f34bc10109db9e7475776faa61485613ca0e8bb073d075e9e601d06976e57a",
-    "lean4/WitnessedDifference/EngineObstructionGate.lean": "38156ca598ecbe0c098b418e206c99e55b5304d22bb1890aa01a04f2b00fa195",
+    "lean4/WitnessedDifference/EngineObstructionGate.lean": "51b433aeb5264f56ba6b3ce045e46c8e8ada02a7230d494ff7903392699df9f0",
     "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/WitnessedDifference/FamilyRelations.lean": "9882a2fd3db1404d36ed2eb1faf6fbab6f5ae35ce67d485b405b982b903ec766",
     "lean4/WitnessedDifference/LocalCompatibility.lean": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
