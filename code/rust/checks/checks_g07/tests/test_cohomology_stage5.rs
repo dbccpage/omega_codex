@@ -742,35 +742,45 @@ fn stage5_checked_arithmetic_and_model_refusal_paths() {
         Err(Refused::InvalidModel { .. })
     ));
 
-    // Struct-literal FiniteHFamily with non-homomorphism arrow must be refused by holonomy audit.
+    // Non-homomorphism FiniteWPath is refused at construction, and struct-literal
+    // FiniteHFamily with mismatched arrow endpoints is refused by holonomy audit.
     let xor = omega_codex_kernels::spine::information::witnessed_identity_stage3::stage3_xor_obs();
-    let forged_iso =
-        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath {
-            src: xor.clone(),
-            tgt: xor.clone(),
-            car: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+    let off =
+        omega_codex_kernels::spine::information::witnessed_identity_stage3::stage3_off_image_obs();
+    assert!(
+        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath::from_parts_checked(
+            xor.clone(),
+            xor.clone(),
+            omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
                 vec![0, 1],
             )
             .expect("bij"),
-            res: omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+            omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
                 vec![1, 0],
             )
             .expect("flip"),
-        };
+        )
+        .is_err()
+    );
+    let mismatched_iso =
+        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath::id_path(
+            &xor,
+        )
+        .expect("id_xor");
     let forged_fam =
         omega_codex_kernels::spine::information::higher_categories_stage4::FiniteHFamily {
             objects: vec![
                 omega_codex_kernels::spine::information::higher_categories_stage4::HeteroFamilyObj {
                     car_tag: omega_codex_kernels::spine::information::higher_categories_stage4::CarrierTypeTag::BoolType,
                     res_tag: omega_codex_kernels::spine::information::higher_categories_stage4::ReadoutTypeTag::BoolReadout,
-                    obs: xor,
+                    obs: off,
                 },
             ],
             arrows: vec![
                 omega_codex_kernels::spine::information::higher_categories_stage4::DeclaredFamilyArrow {
                     src: 0,
                     tgt: 0,
-                    iso: forged_iso,
+                    iso: mismatched_iso,
                 },
             ],
         };
@@ -781,5 +791,109 @@ fn stage5_checked_arithmetic_and_model_refusal_paths() {
             2
         ),
         Err(Refused::InvalidModel { .. })
+    ));
+
+    // Empty graph (`num_places == 0`) has uninhabited place type, so eval_walk_tally must refuse
+    // any endpoint while solve_exact_potential on the empty cochain still succeeds cleanly.
+    let empty_g = DirectedGraph::new_checked(0, Vec::new()).expect("empty graph");
+    let empty_an = analyze_graph_cohomology(&empty_g).expect("empty graph analysis");
+    assert_eq!(solve_exact_potential(&empty_g, &empty_an, &[]), Ok(Vec::new()));
+    assert_eq!(
+        eval_walk_tally(&empty_g, &[], &[], 0, 0),
+        Err(Refused::InvalidModel {
+            reason: "eval_walk_tally endpoint out of range",
+        })
+    );
+    assert_eq!(
+        eval_walk_tally(&empty_g, &[], &[], 999, 999),
+        Err(Refused::InvalidModel {
+            reason: "eval_walk_tally endpoint out of range",
+        })
+    );
+
+    // Struct-literal bypass negative controls across DirectedGraph, GraphCohomologyAnalysis,
+    // Z2CechSystem, Z2RankAnalysis, and SimplicialComplex:
+    let bad_self_loop_graph = DirectedGraph {
+        num_places: 1,
+        links: vec![GraphLink { src: 99, tgt: 99, tally: 5 }],
+    };
+    assert!(matches!(
+        omega_codex_kernels::spine::information::cohomology_stage5::graph_d0_matrix(
+            &bad_self_loop_graph
+        ),
+        Err(Refused::InvalidModel { .. })
+    ));
+    let over_cap_graph = DirectedGraph {
+        num_places: MAX_GRAPH_PLACES + 1,
+        links: Vec::new(),
+    };
+    assert!(matches!(
+        analyze_graph_cohomology(&over_cap_graph),
+        Err(Refused::DomainBound { param: "num_places", .. })
+    ));
+    let mut forged_graph_an = analyze_graph_cohomology(&g).expect("chain analysis");
+    forged_graph_an.root_of_place = vec![0, 1, 2];
+    assert!(matches!(
+        check_h0_cocycle_and_component_constancy(&g, &forged_graph_an, &[0, 0, 0]),
+        Err(Refused::InvalidModel { .. })
+    ));
+
+    let forged_cech = Z2CechSystem {
+        num_vars: 1,
+        num_ctxs: 1,
+        contexts: vec![vec![0]],
+        d0_rows: vec![vec![0]],
+        var_degrees: vec![0],
+        all_even_degrees: true,
+    };
+    assert!(matches!(
+        verify_all_even_odd_contexts_obstruction(&forged_cech),
+        Err(Refused::InvalidModel { .. })
+    ));
+    let nonbit_cech = Z2CechSystem {
+        num_vars: 1,
+        num_ctxs: 1,
+        contexts: vec![vec![0]],
+        d0_rows: vec![vec![2]],
+        var_degrees: vec![1],
+        all_even_degrees: false,
+    };
+    assert!(matches!(
+        analyze_z2_cech(&nonbit_cech),
+        Err(Refused::InvalidModel { .. })
+    ));
+    let mut forged_sp_rk = analyze_z2_cech(&sp).expect("sp rank");
+    forged_sp_rk.dual_parity_basis.clear();
+    assert!(matches!(
+        solve_z2_target(&sp, &forged_sp_rk, &[0, 0, 0]),
+        Err(Refused::InvalidModel { .. })
+    ));
+
+    let unsorted_complex = SimplicialComplex {
+        name: "unsorted_0_simplices",
+        num_vertices: 3,
+        simplices_by_dim: vec![vec![vec![1], vec![0], vec![2]], vec![vec![0, 1]]],
+    };
+    assert!(matches!(
+        unsorted_complex.coboundary_matrix(0),
+        Err(Refused::InvalidModel { .. })
+    ));
+    let oob_complex = SimplicialComplex {
+        name: "oob_vertex",
+        num_vertices: 0,
+        simplices_by_dim: vec![vec![vec![99]]],
+    };
+    assert!(matches!(
+        analyze_simplicial_cohomology(&oob_complex),
+        Err(Refused::InvalidModel { .. })
+    ));
+    let empty_levels_complex = SimplicialComplex {
+        name: "empty_levels",
+        num_vertices: 0,
+        simplices_by_dim: Vec::new(),
+    };
+    assert!(matches!(
+        analyze_simplicial_cohomology(&empty_levels_complex),
+        Err(Refused::DomainBound { param: "simplicial_dim_levels", .. })
     ));
 }

@@ -68,8 +68,12 @@ pub fn ck_usize_from_u32(val: u32, op: &'static str) -> Result<usize, Refused> {
     usize::try_from(val).map_err(|_| Refused::Overflow { op })
 }
 
-/// Checked `u32` left shift with explicit refusal tag.
+/// Checked `u32` left shift with explicit refusal tag (rejecting both shift-width
+/// overflow and nonzero high-bit truncation).
 pub fn ck_shl_u32(val: u32, shift: u32, op: &'static str) -> Result<u32, Refused> {
+    if shift >= u32::BITS || (val != 0 && shift > val.leading_zeros()) {
+        return Err(Refused::Overflow { op });
+    }
     val.checked_shl(shift).ok_or(Refused::Overflow { op })
 }
 

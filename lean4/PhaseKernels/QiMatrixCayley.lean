@@ -3,7 +3,7 @@ import PhaseKernels.CayleyStep
 /-!
 # Matrices over `ℚ(i)` meet `StarAlg`, and `I + i H` is invertible for self-adjoint `H` (OWE-9504)
 
-`PhaseKernels.CayleyStep` (`DER-11507`) proves on any `StarAlg` that the Cayley step
+`PhaseKernels.CayleyStep` (`DER-11507`) establishes on any `StarAlg` that the Cayley step
 `U = (1 + i h)⁻¹ (1 − i h)` is unitary on both sides and conserves `h`, taking the existence of a
 two-sided inverse of `1 + i h` as an explicit term. `OWE-9504` asks to construct `n × n` matrices
 over `ℚ(i)` with the conjugate transpose as a `StarAlg` in Lean core and to show that `I + i H`

@@ -14,22 +14,23 @@ use omega_codex_kernels::spine::information::cohomology_stage5::{
     analyze_graph_cohomology, eval_h1_chord_class, solve_exact_potential, GraphLink, WalkStep,
 };
 use omega_codex_kernels::spine::information::relativity_stage7::{
-    audit_cone_interval_countermodels, audit_scalar_vs_spinor_walks, build_det_shift_step_graph,
-    build_spinor_diamond_graph, build_spinor_forward_cone_graph, build_spinor_full_step_graph,
-    build_square_plaquette_frame_graph, checked_sym_range_i64, ck_abs_i128, ck_abs_i64, ck_add,
-    ck_add_i128, ck_add_i64, ck_add_u64, ck_div, ck_div_i128, ck_div_i64, ck_gcd_i128, ck_gcd_i64,
-    ck_i128_from_i64, ck_i128_from_u64, ck_i128_from_usize, ck_i64_from_i128, ck_i64_from_u64,
-    ck_i64_from_usize, ck_mul, ck_mul_i128, ck_mul_i64, ck_mul_u64, ck_neg_i128, ck_neg_i64,
-    ck_pow2_u64, ck_rem, ck_rem_euclid_i128, ck_rem_euclid_i64, ck_rem_i128, ck_rem_i64,
-    ck_rem_u64, ck_shl_usize, ck_shr_usize, ck_sub, ck_sub_i128, ck_sub_i64, ck_sub_u64, ck_u32,
-    ck_u64_from_i128, ck_u64_from_i64, ck_u64_from_usize, ck_u8_from_usize, ck_usize_from_i128,
-    ck_usize_from_i64, ck_usize_from_u64, ck_usize_from_u8, eval_mod_char,
+    audit_cone_interval_countermodels, audit_scalar_vs_spinor_walks, build_bounded_rational_axis,
+    build_det_shift_step_graph, build_spinor_diamond_graph, build_spinor_forward_cone_graph,
+    build_spinor_full_step_graph, build_square_plaquette_frame_graph, checked_sym_range_i64,
+    ck_abs_i128, ck_abs_i64, ck_add, ck_add_i128, ck_add_i64, ck_add_u64, ck_div, ck_div_i128,
+    ck_div_i64, ck_gcd_i128, ck_gcd_i64, ck_i128_from_i64, ck_i128_from_u64, ck_i128_from_usize,
+    ck_i64_from_i128, ck_i64_from_u64, ck_i64_from_usize, ck_mul, ck_mul_i128, ck_mul_i64,
+    ck_mul_u64, ck_neg_i128, ck_neg_i64, ck_pow2_u64, ck_rem, ck_rem_euclid_i128,
+    ck_rem_euclid_i64, ck_rem_i128, ck_rem_i64, ck_rem_u64, ck_shl_usize, ck_shr_usize, ck_sub,
+    ck_sub_i128, ck_sub_i64, ck_sub_u64, ck_u32, ck_u64_from_i128, ck_u64_from_i64,
+    ck_u64_from_usize, ck_u8_from_usize, ck_usize_from_i128, ck_usize_from_i64, ck_usize_from_u64,
+    ck_usize_from_u8, enumerate_affine_perms_mod_prime, eval_mod_char,
     is_two_adic_continuous_mod_char, run_cone_matrix_6561_census, run_fold_turn4_plaquette_census,
     run_mod_char_census, run_quad11_calibration_census, run_s5_plaquette_14400_census,
-    standard_basis_v4, two_part_of_positive, verify_dyadic_thread_group_and_third, CheckedRat,
-    DyadicThreadPrefix, FinitePerm, FrameGraph, IntMat2, IntOp4, Refused, TwoCompSpinorState,
-    V4Vec, MAX_CHAR_DYADIC_EXP, MAX_CHAR_MODULUS, MAX_CONE_MATRIX_BOUND, MAX_DYADIC_LEVEL,
-    MAX_PERM_DEGREE, MAX_QUAD11_COEFF_BOUND, MAX_RAT_DEN_BOUND, MAX_RAT_NUM_BOUND,
+    standard_basis_v4, two_part_of_positive, verify_dyadic_thread_group_and_third, CheckedGaussInt,
+    CheckedRat, DyadicThreadPrefix, FinitePerm, FrameGraph, IntMat2, IntOp4, Refused,
+    TwoCompSpinorState, V4Vec, MAX_CHAR_DYADIC_EXP, MAX_CHAR_MODULUS, MAX_CONE_MATRIX_BOUND,
+    MAX_DYADIC_LEVEL, MAX_PERM_DEGREE, MAX_QUAD11_COEFF_BOUND, MAX_RAT_DEN_BOUND, MAX_RAT_NUM_BOUND,
     MAX_WALK_MODULUS, MAX_WALK_STEPS,
 };
 
@@ -170,12 +171,12 @@ fn der14701_nonabelian_s5_14400_and_fold_turn4_plaquette_censuses() {
     assert_eq!(hol.is_identity(), Ok(false));
     assert_eq!(hol.sign_parity_bit(), Ok(0));
     assert_eq!(hol.fixed_point_count(), Ok(2));
-    let coh = analyze_graph_cohomology(&fg.graph).expect("plaquette cohomology");
+    let coh = analyze_graph_cohomology(fg.graph()).expect("plaquette cohomology");
     assert_eq!(coh.b0, 1);
     assert_eq!(coh.b1, 1);
-    let fg_cochain = fg.graph.default_cochain1().expect("fg cochain");
+    let fg_cochain = fg.graph().default_cochain1().expect("fg cochain");
     assert_eq!(
-        eval_h1_chord_class(&fg.graph, &coh, &fg_cochain),
+        eval_h1_chord_class(fg.graph(), &coh, &fg_cochain),
         Ok(vec![0])
     );
 
@@ -234,6 +235,7 @@ fn der14702_scalar_vs_spinor_walk_step_graph_cohomology_and_norm() {
         assert_eq!(row.spinor_cone_b1, t * (t - 1) / 2);
 
         assert_eq!(row.hadamard_quad_weight, 1i128 << t);
+        assert_eq!(row.pythagorean_quad_weight, 25i128.pow(t as u32));
         if t >= 2 {
             assert!(row.spinor_full_b1 > 0);
             assert!(row.spinor_cone_b1 > 0);
@@ -343,6 +345,15 @@ fn stage7_checked_arithmetic_and_model_refusal_paths() {
     assert!(matches!(ck_div(5, 0, "div0"), Err(Refused::Overflow { .. })));
     assert!(matches!(ck_rem(5, 0, "rem0"), Err(Refused::Overflow { .. })));
     assert!(matches!(ck_shl_usize(1, 128, "shl"), Err(Refused::Overflow { .. })));
+    assert_eq!(
+        ck_shl_usize(1usize << (usize::BITS - 1), 1, "shl_hi"),
+        Err(Refused::Overflow { op: "shl_hi" })
+    );
+    assert_eq!(
+        ck_shl_usize(usize::MAX, 1, "shl_max"),
+        Err(Refused::Overflow { op: "shl_max" })
+    );
+    assert_eq!(ck_shl_usize(0, 7, "shl_zero"), Ok(0));
     assert!(matches!(ck_shr_usize(1, 128, "shr"), Err(Refused::Overflow { .. })));
     assert!(matches!(ck_u32(usize::MAX, "u32"), Err(Refused::Overflow { .. })));
     assert!(matches!(ck_u8_from_usize(256, "u8"), Err(Refused::Overflow { .. })));
@@ -423,6 +434,16 @@ fn stage7_checked_arithmetic_and_model_refusal_paths() {
         CheckedRat::new(1, 3).expect("1/3").lt_checked(CheckedRat::new(1, 2).expect("1/2")),
         Ok(true)
     );
+    let axis = build_bounded_rational_axis(2, 3).expect("bounded rational axis");
+    for pair in axis.windows(2) {
+        assert_eq!(
+            pair[0].lt_checked(pair[1]),
+            Ok(true),
+            "rational axis must be strictly increasing in numerical order: {:?} vs {:?}",
+            pair[0],
+            pair[1]
+        );
+    }
 
     assert!(matches!(
         FinitePerm::identity(0),
@@ -458,6 +479,17 @@ fn stage7_checked_arithmetic_and_model_refusal_paths() {
         Err(Refused::InvalidModel { .. })
     ));
     let fg1 = FrameGraph::new(g1, 2, vec![id2.clone()]).expect("fg1");
+    assert_eq!(fg1.fiber_degree(), 2);
+    assert_eq!(fg1.step_perms().len(), 1);
+    assert_eq!(fg1.validate_checked(), Ok(()));
+    assert!(matches!(
+        enumerate_affine_perms_mod_prime(4),
+        Err(Refused::InvalidModel { .. })
+    ));
+    assert!(matches!(
+        enumerate_affine_perms_mod_prime(6),
+        Err(Refused::InvalidModel { .. })
+    ));
     assert!(matches!(
         fg1.walk_holonomy(
             1,
@@ -507,6 +539,15 @@ fn stage7_checked_arithmetic_and_model_refusal_paths() {
         TwoCompSpinorState::delta_up(5, 5),
         Err(Refused::InvalidModel { .. })
     ));
+    assert!(matches!(
+        TwoCompSpinorState::new_checked(5, vec![CheckedGaussInt::ZERO; 5], vec![CheckedGaussInt::ZERO; 4]),
+        Err(Refused::InvalidModel { .. })
+    ));
+    let sp5 = TwoCompSpinorState::delta_up(5, 0).expect("sp5");
+    assert_eq!(sp5.modulus(), 5);
+    assert_eq!(sp5.up().len(), 5);
+    assert_eq!(sp5.down().len(), 5);
+    assert_eq!(sp5.validate_checked(), Ok(()));
 
     assert!(matches!(
         DyadicThreadPrefix::from_levels(vec![]),
@@ -539,6 +580,18 @@ fn stage7_checked_arithmetic_and_model_refusal_paths() {
     assert!(matches!(
         is_two_adic_continuous_mod_char(3, 1, MAX_CHAR_DYADIC_EXP + 1),
         Err(Refused::DomainBound { param: "max_dyadic_exp", .. })
+    ));
+    assert!(matches!(
+        is_two_adic_continuous_mod_char(MAX_CHAR_MODULUS + 1, 1, 5),
+        Err(Refused::DomainBound { param: "char_modulus", .. })
+    ));
+    assert!(matches!(
+        is_two_adic_continuous_mod_char(16, 1, 3),
+        Err(Refused::InvalidModel { .. })
+    ));
+    assert!(matches!(
+        run_mod_char_census(16, 3),
+        Err(Refused::InvalidModel { .. })
     ));
     assert!(matches!(
         run_mod_char_census(MAX_CHAR_MODULUS + 1, 4),
