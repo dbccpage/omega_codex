@@ -29,7 +29,9 @@ The runner knows no mathematics. The prompt it sends is two files joined:
 
 Families now: [phase_kernels](families/phase_kernels.md) (finite cyclic sites, the
 quantum intake), [learning_swarm](families/learning_swarm.md) (Stage 9 receipt-keeping
-learning swarm, R4/R7/B-GOV), and [none](families/none.md) (no background; calibration runs).
+learning swarm, R4/R7/B-GOV), [self_improvement](families/self_improvement.md) (Stage 10
+held-out adoption gates and Reach-checker-as-Reach, R7), and [none](families/none.md) (no
+background; calibration runs).
 To add a family, write `families/<name>.md` (lower case, digits and `_` only) and
 start each of its problems with `FAMILY: <name>`. Do not touch `contract.md` or the
 runner for a new family. A problem that names no family, two families, or a missing
@@ -171,3 +173,10 @@ engineering steps before automatic promotion of any result.
 - `adaptive_16_ids_sha256`: `d98f1e09d06e7bb8a07a183541cac53c595195cd0e1788242b504112054c29f3`
 - `heldout_16_ids_sha256`: `3c4146c3940d2b1f692543d8d721476b4820108a71dfbc82ff277da6825f28dc`
 - `manifest_32_ids_sha256`: `82ab771c77db0236b865413a591765c6e318226acb1ac59aac554711e00083a7`
+
+## Stage 10 self-improvement specs
+
+- Family: [families/self_improvement.md](families/self_improvement.md) (`R7`, `holds_on: ["S0_lean_core_host"]`, zero new open catalog terms)
+- Problem 1 (`DER-14900`): [problems/self_improvement_01_adoption_gate_and_diagonal.md](problems/self_improvement_01_adoption_gate_and_diagonal.md)
+- Problem 2 (`DER-14901`): [problems/self_improvement_02_reach_checker_as_reach.md](problems/self_improvement_02_reach_checker_as_reach.md)
+

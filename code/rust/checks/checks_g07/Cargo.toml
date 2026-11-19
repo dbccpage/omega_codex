@@ -508,3 +508,8 @@ required-features = ["grp_c"]
 name = "test_learning_swarm_stage9"
 path = "tests/test_learning_swarm_stage9.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_self_improvement_stage10"
+path = "tests/test_self_improvement_stage10.rs"
+required-features = ["grp_c"]

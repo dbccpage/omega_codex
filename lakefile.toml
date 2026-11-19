@@ -699,6 +699,8 @@ roots = [
   "WitnessedDifference.AtMostNProbeCount",
   "WitnessedDifference.RungDemandAndClassCount",
   "WitnessedDifference.SwarmClaimLedgerContract",
+  "WitnessedDifference.SelfUpdateAdoptionGate",
+  "WitnessedDifference.ReachCheckerAsReach",
 ]
 
 [[lean_lib]]
