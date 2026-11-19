@@ -120,3 +120,4 @@ pub mod joint_error_lineage;
 pub mod omega_solvers_terms_gate_bench;
 pub mod discrete_schrodinger_refinement;
 pub mod cayley_menger_schlafli;
+pub mod happy_three_readings;

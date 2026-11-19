@@ -1000,7 +1000,7 @@ roots = [
 [[lean_lib]]
 name = "BlackHoles"
 srcDir = "lean4"
-roots = ["BlackHoles.ReportFibre", "BlackHoles.FibreSizeInvariance", "BlackHoles.HappyMincut"]
+roots = ["BlackHoles.ReportFibre", "BlackHoles.FibreSizeInvariance", "BlackHoles.HappyMincut", "BlackHoles.HappyThreeReadings"]
 
 [[lean_lib]]
 name = "BornObserver"
