@@ -98,6 +98,7 @@ pub mod cohomology_stage5;
 pub mod quantum_stage6;
 pub mod relativity_stage7;
 pub mod finite_correspondence_gate;
+pub mod residue_refinement;
 pub mod report_descent;
 pub mod report_closure;
 pub mod gaussian_readout;

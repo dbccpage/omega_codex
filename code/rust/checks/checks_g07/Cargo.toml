@@ -518,3 +518,8 @@ required-features = ["grp_c"]
 name = "test_lorentz_sprinkling_obstruction"
 path = "tests/test_lorentz_sprinkling_obstruction.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_residue_refinement"
+path = "tests/test_residue_refinement.rs"
+required-features = ["grp_c"]
