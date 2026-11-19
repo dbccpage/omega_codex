@@ -43715,3 +43715,27 @@ In lean4/WitnessedDifference/SwarmClaimLedgerContract.lean (core-only derivation
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md) · [Lean](../lean4/WitnessedDifference/SwarmClaimLedgerContract.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_swarm_claim_ledger_contract_verification.json) · [Rust module](../code/rust/src/spine/information/learning_swarm_stage9.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Built on: [DER-13000](#der-13000), [DER-14800](#der-14800)
+
+<a id="der-14900"></a>
+
+## DER-14900 · Held-out-hash-bound self-update adoption gate, multi-step chain monotonicity, and unanchored diagonal self-certification obstruction on R7
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Own language
+
+In lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean (core-only derivation, imports InternalMetatheory, Reasoning.ClaimTerms, and WitnessedDifference.SwarmClaimLedgerContract, dependencies within propext and Quot.sound): defines EvalSnapshot, HeldOutEvalRecord, ValidSnapshot, AdoptUpdate, evaluateSelfUpdateGate, and AdoptChain anchored to frozen heldOutHash, establishing adoptUpdateBool_iff, evaluateSelfUpdateGate_accepted_iff, adoptUpdate_refl, adoptUpdate_trans, adoptChain_monotone_closed, adoptChain_zero_false_claims, record_toEvalSnapshot_valid_of_contracts, and five single-fault refusal theorems, paired with unanchored diagonal negatives (diagonal_unanchored_self_cert_obstruction, unanchored_partial_certifier_unsound_or_refuses, unanchored_self_cert_rejected_by_gate) and executable censuses over all 16 Fin 2 tables (0/16 self-certifying rows) and 256 snapshot pairs (3 accepted, 253 refused), replayed in Rust with checked integer arithmetic and SHA-256 refusal receipts.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md) · [Lean](../lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_self_update_adoption_gate_verification.json) · [Rust module](../code/rust/src/spine/own_language_stage10.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-17](#der-17), [DER-108](#der-108), [DER-188](#der-188), [DER-13000](#der-13000), [DER-14852](#der-14852)
+
+<a id="der-14901"></a>
+
+## DER-14901 · Finite Codex rewrite system checkerRules deciding ReachCertificate.check as a Reach judgement (first derived slice toward IMG-10 on R7)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Own language
+
+In lean4/WitnessedDifference/ReachCheckerAsReach.lean (core-only derivation, imports Computation.Rewriting and Computation.ReachCertificate, dependencies within propext and Quot.sound): constructs a fixed 57-mark alphabet and 278-rule deterministic single-active-mark rewrite system checkerRules with tape encoding encodeCheckerWord and terminal marks [acceptMark] and [refuseMark], establishing step_deterministic_of_active_le_one, reach_unique_nf, checker_accept_of_check_true, checker_refuse_of_check_false, reach_accept_implies_check_true, reachChecker_iff_check, and exists_reachChecker_iff_reach, plus kernel-decided fixtures (swapRules, bad rule/offset/target, truncated move/rule-index, and appendEmptyLhsRules clamping) and Rust step-by-step and zipper parity checks across 178,850 1-rule and 2,916 2-rule tuples as the first derived slice motivating IMG-10.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md) · [Lean](../lean4/WitnessedDifference/ReachCheckerAsReach.lean) · [Lean receipt](../dag/derivations/witnessed_difference/wdp_reach_checker_as_reach_verification.json) · [Rust module](../code/rust/src/spine/own_language_stage10.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs).
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-702](#der-702), [DER-703](#der-703) · Motivates: [IMG-10](#img-10)

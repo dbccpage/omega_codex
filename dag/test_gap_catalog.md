@@ -1,20 +1,20 @@
-# Two-Person Adversarial Test Gap Catalog across 3546 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3548 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3546 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3548 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3546 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3548 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3546 | 100.0% |
-| Unconditionally Perfected Nodes | 738 | 20.8% |
+| Total Derivation DAG Nodes Audited | 3548 | 100.0% |
+| Unconditionally Perfected Nodes | 740 | 20.9% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 23 | 0.6% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2785 | 78.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 216 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 218 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 208 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -4997,7 +4997,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (31 Nodes)
+### Layer: 5_INTERNAL_METATHEORY (32 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -5114,7 +5114,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checks validate Lean artifacts. Independent executable verification of the result remains open.
-- *Integration Seams*: Incoming edges: 3, Outgoing edges: 10.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 11.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -5922,6 +5922,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-14900` — SELF-IMPROVEMENT-STAGE10-ADOPTION-GATE: Held-out-hash-bound self-update adoption gate, multi-step chain monotonicity, and unanchored diagonal self-certification obstruction on R7
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 24 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs', 'code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 0_HOST_AND_ADMISSIONS (5 Nodes)
 
 #### `OWE-01` — S0-HOST-SUBSTRATE: Constructive Type-Theoretic Host Substrate (S0)
@@ -5941,7 +5951,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 975.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 977.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -42321,7 +42331,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 8, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['internal_syntax_encoding_terms'].
 
 **Missing Unit Tests**:
@@ -42352,7 +42362,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (104 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (105 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -46153,6 +46163,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs', 'code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-14901` — SELF-IMPROVEMENT-STAGE10-REACH-CHECKER-AS-REACH: Finite Codex rewrite system checkerRules deciding ReachCertificate.check as a Reach judgement (first derived slice toward IMG-10 on R7)
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 156 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs', 'code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -62679,6 +62699,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-14850` | `LEARNING-SWARM-STAGE9-AT-MOST-N-PROBE-COUNT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14851` | `LEARNING-SWARM-STAGE9-RUNG-DEMAND-AND-CLASS-COUNT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14852` | `LEARNING-SWARM-STAGE9-CLAIM-LEDGER-CONTRACT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 26 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14900` | `SELF-IMPROVEMENT-STAGE10-ADOPTION-GATE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 24 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14901` | `SELF-IMPROVEMENT-STAGE10-REACH-CHECKER-AS-REACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 156 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

@@ -12,6 +12,7 @@ pub mod succession;
 pub mod information;
 pub mod identity;
 pub mod own_language;
+pub mod own_language_stage10;
 pub mod check_search_cost;
 pub mod certificate_verifier;
 pub mod sign_cancellation;
