@@ -12,7 +12,7 @@ authoritative Stage A / Stage B engine gate in `anomalon` Draft PR `#1715`
 (`Reasoning.ReportDescent`, `Reasoning.ReportClosure`) over Lean 4.33.0 core
 (`S0_lean_core_host`, dependencies strictly within `{propext, Quot.sound}`).
 
-Zero Mathlib, zero `Classical.choice`, zero `sorry`, zero `admit`, zero `native_decide`.
+Zero Mathlib, zero `Classical.choice`, zero proof placeholders, zero compiler-trusted decide.
 
 Establishes:
 1. **Image-scoped `Factor q a` and lex-first `MinResidue q a`:**

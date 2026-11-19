@@ -1,0 +1,961 @@
+{
+  "verified": true,
+  "source": "lean4/BlackHoles/HappyThreeReadings.lean",
+  "source_sha256": "df5580aebde87ddd000754bb803e4306dd666f48db75c4162277d37668b6657b",
+  "direct_imports": {
+    "lean4/BlackHoles/HappyMincut.lean": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+    "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "import_closure": {
+    "lean4/BlackHoles/HappyMincut.lean": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
+    "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/CechContextCohomology.lean": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4",
+    "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27",
+    "lean4/WitnessedDifference/ComponentHolonomy.lean": "ada0d70ab05d857539f59aafe4af9efa75afc86f56dcc636ec2605b127041f70",
+    "lean4/WitnessedDifference/ContextParityCertificates.lean": "61f34bc10109db9e7475776faa61485613ca0e8bb073d075e9e601d06976e57a",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/FamilyRelations.lean": "9882a2fd3db1404d36ed2eb1faf6fbab6f5ae35ce67d485b405b982b903ec766",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocalCompatibility.lean": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
+    "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427",
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+    "lean4/WitnessedDifference/PresentationIdentity.lean": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+    "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean": "19627b8675f1c8c9c414af9847e86c29f0fcd70b3502385ea59bdf7929ad2d36",
+    "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 267,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "xorB_length": [
+      "propext"
+    ],
+    "bool_xor_4": [],
+    "dotB_xor_left": [
+      "propext"
+    ],
+    "dotB_xor_right": [
+      "propext"
+    ],
+    "dotB_rep_false_left": [
+      "propext"
+    ],
+    "dotB_rep_false_right": [
+      "propext"
+    ],
+    "natToBools_length": [],
+    "boolsToNat_lt": [
+      "propext"
+    ],
+    "bit_add_two_div": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToBools_boolsToNat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boolsToNat_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pauli_mul_matches_2x2_matrices": [
+      "propext"
+    ],
+    "canonicalSignedGens20_eq_lit": [
+      "propext"
+    ],
+    "canonicalSignedGens20_matches_boundaryGens20": [
+      "propext"
+    ],
+    "firstBit40Fast_ok": [
+      "propext"
+    ],
+    "nzPop24_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nzPop20_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_div2_lt": [
+      "propext"
+    ],
+    "natToBools_zero": [],
+    "testBit_zero_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bit0_shiftRight_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod2_beq1_xor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToBools_xor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "and_mod_two_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "and_div_two_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "testBit_15": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod16_eq_and15": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToBools_4_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xor_mod2_eq_add_mod2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "popBoolList_cons": [
+      "propext"
+    ],
+    "popBoolList_append": [
+      "propext"
+    ],
+    "popBoolList_4_mod16": [
+      "propext"
+    ],
+    "popBoolList_4_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "popBoolList_natToBools_20": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pop24_lt_2_20": [
+      "propext"
+    ],
+    "and_beq1_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sp_step_dph_cases": [],
+    "spMulAuxFast_natToBools": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spMulFast_unpack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boolAt_natToBools": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spFirstXZ_replicate_false": [
+      "propext"
+    ],
+    "spnFirstXZ_go_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spnFirstXZ_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToBools_any_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reduceFold_unpack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spnBuildBasis20_unpack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spContainsFast_unpack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canBasisNat20_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spnBuildBasis20_eq_nat": [
+      "propext"
+    ],
+    "unpackBasis20_eq_lit": [],
+    "canGensNat20_matches_lit": [],
+    "canonicalBasisFast20_eq_lit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_contraction_refused_example": [
+      "propext"
+    ],
+    "sew_full_happy_patch_matches_canonical": [
+      "propext"
+    ],
+    "bulk_f0_ok": [
+      "propext"
+    ],
+    "bulk_t0_ok": [
+      "propext"
+    ],
+    "bulk_f2_ok": [
+      "propext"
+    ],
+    "bulk_t2_ok": [
+      "propext"
+    ],
+    "bulk_f6_ok": [
+      "propext"
+    ],
+    "bulk_t15_ok": [
+      "propext"
+    ],
+    "bulkSideCached_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "buildCutSidesCached_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "resew_canonical_and_y_transpose_required": [
+      "propext"
+    ],
+    "pent5Nat_matches_pentagonSigned5": [
+      "propext"
+    ],
+    "evalRowsB_lt": [
+      "propext"
+    ],
+    "xorComboB_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotB_xorComboB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotB_xor_listZeroB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_beq_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotB_xor_unitB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_all_enum_at": [
+      "propext"
+    ],
+    "list_all_range_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listGetD_mem": [],
+    "listGetD_map": [],
+    "natToBools_evalRowsB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToBools_evalRowsB_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "partnerCert_sound_answers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boolsToNat_natToBools": [
+      "propext"
+    ],
+    "xorB_cancel_right": [
+      "propext"
+    ],
+    "eq_of_boolAt_eq": [],
+    "partnerCert_sound_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rank_add_memory": [
+      "propext",
+      "Quot.sound"
+    ],
+    "control1_unfiltered_bell_1_to_4": [
+      "propext"
+    ],
+    "control2_symplectic_loss_separates_m_partner_from_s_qm": [
+      "propext"
+    ],
+    "control2_symplectic_loss_report_descent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "upd_lt": [],
+    "upd_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "upd_gt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "updList_updList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bfStep0_step_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bfStep0_eq_bestFor5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bfStep0_combine": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bfStep0_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bfStep0_cost_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fbStep0_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fbStep1_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fbStep2_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fbStep3_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldBest32_eq_bestFor5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allMinMasks64OfCounts_eq_minMasksOfCounts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bool_eq_of_iff": [],
+    "sub_lt_iff_of_le": [
+      "propext"
+    ],
+    "inIntFast_eq_inContiguousInterval": [
+      "propext"
+    ],
+    "mod20_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inContiguousInterval_shift4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundaryGens20Lit_eq_can": [
+      "propext"
+    ],
+    "boundaryGens20Lit_eq_boundaryGens20": [
+      "propext"
+    ],
+    "xorComboNat_go_nil": [
+      "propext"
+    ],
+    "xorComboNat_go_acc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorB_rep_false_left": [
+      "propext"
+    ],
+    "xorComboB_eq_natToBools": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listGetD_map_nat": [],
+    "dotB_append": [
+      "propext"
+    ],
+    "dotB_4_mod16": [
+      "propext"
+    ],
+    "dotB_4_mod16_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotB_natToBools_20": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitDotSpecB_eq_enum": [
+      "propext"
+    ],
+    "listEnumAux_map": [],
+    "verifyPartnerCertNat_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bdryColMasks40Lit_eq": [
+      "propext"
+    ],
+    "and_xor_distrib_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorComboNat_go_map_and": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorComboNat_map_and": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorComboNat_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "testBit_colMask_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorComboNat_testBit_eq_dotB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorComboNat_bdry_testBit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorComboNat_go_lt_pow2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorComboNat_lt_pow2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bdry_lt_2_40": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listEnumAux_append": [
+      "propext"
+    ],
+    "listEnum_range_map": [
+      "propext"
+    ],
+    "active_cols_iff_rowsA_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut76_masks_s_of": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut76_masks_s0_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut76_masks_s1_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut76_masks_s2_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut76_masks_s3_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "range20_eq_chunks": [],
+    "allIntervals380_eq_chunks": [
+      "propext"
+    ],
+    "bestStep_fst": [
+      "propext"
+    ],
+    "bestStep_base": [
+      "propext"
+    ],
+    "minMasksOfCounts_fst_eq": [
+      "propext"
+    ],
+    "intervalMincut_of_counts_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincutChunk_eq_fast": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_beq_same_snd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_map_pair_len": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5Orbit_len_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5SizesChunk_of_fast": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_range4_ext": [
+      "propext"
+    ],
+    "min_sub_max_add4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "max_add4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blockOverlap20_lt16_fast": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blockOverlap20_16_fast": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aCountsFast_shift4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happyCounts_shift4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happyCounts_chunk_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happyCounts_eq_fast": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happyCountsFast_c0_ok": [],
+    "happyCounts_c0_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happyCounts_c1_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happyCounts_c2_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happyCounts_c3_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happyCounts_c4_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bestFor5Step_props": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bestFor5_eq_steps": [],
+    "bestFor5_summary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "insertSortedUnique_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "insertSortedUnique_len_of_not_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mergeSortedNats_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mergeSortedNats_len_disj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minMasksOfCounts_summary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minMasksOfCounts_rot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_foldl_ext_map": [
+      "propext"
+    ],
+    "list_filter_len_ext_map": [
+      "propext"
+    ],
+    "mincutChunkFast_of_shift": [
+      "propext"
+    ],
+    "allIntervalsChunk_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincutChunkFast_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincutFast_c0_ok": [
+      "propext"
+    ],
+    "mincutFast_c1_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincutFast_c2_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincutFast_c3_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincutFast_c4_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut_c0_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut_c1_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut_c2_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut_c3_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mincut_c4_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "baseline_part1_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allIntervalsChunk_s_lt_20": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_of_contains_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_dedup_nodup_len": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orb10_elt_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_nodup_map_on": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5RawLen_ne_mod4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5RawLen_eq_mod4_ok": [],
+    "d5RawLen_all_5_or_10": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5SizesChunk_of_raw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5_c0_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5_c1_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5_c2_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5_c3_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5_c4_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "baseline_part2_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5GroupGenMap_ok": [],
+    "d5GroupStabRotMap_eq": [
+      "propext"
+    ],
+    "d5GroupStabReflMap_eq": [
+      "propext"
+    ],
+    "d5GroupStabNat_bounds": [
+      "propext"
+    ],
+    "d5GroupStabRotNat_ok": [
+      "propext"
+    ],
+    "d5GroupStabReflNat_ok": [
+      "propext"
+    ],
+    "list_all_comp_fun": [
+      "propext"
+    ],
+    "d5GroupStabRot_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d5GroupStabRefl_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "baseline_part3_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repDef5_ok": [
+      "propext"
+    ],
+    "repEq6_ok": [
+      "propext"
+    ],
+    "baseline_part4_ok": [
+      "propext"
+    ],
+    "happy_baseline_380_410_and_d5_orbits_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "complement_report_parity_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessCert01_ok": [
+      "propext"
+    ],
+    "witnessCert02_ok": [
+      "propext"
+    ],
+    "witnessCert03_ok": [
+      "propext"
+    ],
+    "witnessCert04_ok": [
+      "propext"
+    ],
+    "witnessCert05_ok": [
+      "propext"
+    ],
+    "witnessCert06_ok": [
+      "propext"
+    ],
+    "witnessCert07_ok": [
+      "propext"
+    ],
+    "witnessCert08_ok": [
+      "propext"
+    ],
+    "witnessCert09_ok": [
+      "propext"
+    ],
+    "witnessCert10_ok": [
+      "propext"
+    ],
+    "witnessCert11_ok": [
+      "propext"
+    ],
+    "witnessCert12_ok": [
+      "propext"
+    ],
+    "witnessCert13_ok": [
+      "propext"
+    ],
+    "witnessCert14_ok": [
+      "propext"
+    ],
+    "witnessCert15_ok": [
+      "propext"
+    ],
+    "witnessCert16_ok": [
+      "propext"
+    ],
+    "witnessCerts16_specs_ok": [],
+    "witnessCerts16_all_valid": [
+      "propext"
+    ],
+    "witnessCerts16_full_happy_binding_and_specs_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "partnerCert_of_compact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessCerts16_all_partner_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_take_map": [],
+    "list_drop_map": [],
+    "summarizeWitnessAuditsCore_meta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessCerts16_summary_core_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happy_witness_summary_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happy_witness_audit_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "control3_complement_report_disagrees_200_odd_intervals": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happy_baseline_380_410_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happy_allIntervals380_mincut_matches_minMasksNoMod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happy_d5_orbits_and_covariance_reps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happy_witness_identities_ties_and_mechanisms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "happy_witness_pairs_report_descent_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allBoolVecs_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotB_false5": [
+      "propext"
+    ],
+    "star6_d0_section": [
+      "propext"
+    ],
+    "star6_no_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cohomology_gate_star6_trivial_vs_c3_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bad_reflection_off_by_one_breaks_deficit": [
+      "propext"
+    ],
+    "q_lit_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tfqm_renyi_defect_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_sub_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_pos_of_gt_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tfqm_renyi_defect_pos_of_gt_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tfqm_exact_renyi_defects_one_fourth_one_third_three_eighths": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tfqm_code_orthogonal_codimensions": [],
+    "happy_disconnected_mutual_information_witnesses": [
+      "propext"
+    ],
+    "gate0_regge_to_cut_scope_separation": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

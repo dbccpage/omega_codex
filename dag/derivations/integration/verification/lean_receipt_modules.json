@@ -6973,6 +6973,42 @@
         "WitnessedDifference.MyrheimMeyer"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ResidueRefinement",
+      "namespace": "WitnessedDifference.ResidueRefinement.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "Reasoning.ReportClosure",
+        "Reasoning.ReportDescent",
+        "Reasoning.SummarySufficiency",
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json"
+    },
+    {
+      "module": "BlackHoles.HappyThreeReadings",
+      "namespace": "BlackHoles.HappyThreeReadings.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "BlackHoles.HappyMincut",
+        "Reasoning.ReportDescent",
+        "Reasoning.ReportClosure",
+        "WitnessedDifference.LocalGlobalObstructionSchema",
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.EngineObstructionGate",
+      "namespace": "WitnessedDifference.EngineObstructionGate.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "Reasoning.ReportClosure",
+        "Reasoning.ReportDescent",
+        "WitnessedDifference.LocalGlobalObstructionSchema"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json"
     }
   ]
 }
