@@ -49,7 +49,7 @@
   {
    "unit": "L57-research-07",
    "status": "verified",
-   "map_sha256": "327d6ea8e9f7d52b3144d1d62765c16251d5789fb2f9714b2f393b8ae071b8e0",
+   "map_sha256": "8b1987bfa4ac6320b7e1dbfd2cc2f16ebecc379babb3faf6e3961bbd4397e6c6",
    "verify_sha256": "69f5dc89f5196d89b7e239a8e57904f31d855a2bf48cb57befe95a58859c1ec8"
   },
   {
@@ -85,14 +85,14 @@
   {
    "unit": "L57-research-13",
    "status": "verified",
-   "map_sha256": "b98753181431d7032adc172f5833b97393b085dfb1ae6e070b01b48484e0d7de",
+   "map_sha256": "e124292f8ff4142cec4ce192f8a789b9ea75ed33283df17990e4ae9bc8139b89",
    "verify_sha256": "9eb0143dd3631e755d6c9daf852610645d2f20af437370a86ea030653dac7f78"
   },
   {
    "unit": "L57-research-14",
    "status": "verified",
    "map_sha256": "f05271ad6682bbbbcb108d6c74d4af21f14aeae6efcfa00605b9b23db098193e",
-   "verify_sha256": "976a5b6a18a0900c1500b98a8a3ef308d2af659e2c82a6cf429960d2b318d8e8"
+   "verify_sha256": "2a90e93ac7f0c5af1460fdd8b6992434853330ed8162b2490980356b2d1d9c06"
   },
   {
    "unit": "L57-research-15",
@@ -139,7 +139,7 @@
   {
    "unit": "L57-research-22",
    "status": "verified",
-   "map_sha256": "1b7108e5702b724d349f8f1bcc1e0f9ece6b290a6034100c317e1f63e4ecce6e",
+   "map_sha256": "448948c26e11783ab83c2f87637545fdddd7f8a82d839101339647cbf48f77a0",
    "verify_sha256": "e0422894e5f7496cd6ea99c8473a514fc785bb4153de1c9af284764e15e7bb9d"
   },
   {
