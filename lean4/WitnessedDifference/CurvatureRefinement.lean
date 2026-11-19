@@ -5,7 +5,7 @@ import WitnessedDifference.CayleyMengerSchlafli
 # CurvatureRefinement: Three Distinct Refinement Readouts — Closed-Surface Gauss-Bonnet, Shape-Regular Hemisphere vs Flat-Torus Cap, and Extrinsic Schwarz Lantern (`DER-15012`)
 
 Constructive Lean 4.33.0 core module over `WitnessedDifference.FiniteHermitianization.Q`
-(zero Mathlib, zero `Classical.choice`, zero `native_decide`; kernel dependencies restricted
+(zero Mathlib, zero `Classical.choice`, zero compiler-trusted decide; kernel dependencies restricted
 to `{propext, Quot.sound}`).
 
 **Units convention (full-turn units):** All curvature deficits `delta` and interior angles in

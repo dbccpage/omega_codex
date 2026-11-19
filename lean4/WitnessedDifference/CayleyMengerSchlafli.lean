@@ -4,7 +4,7 @@ import WitnessedDifference.FiniteHermitianization
 # CayleyMengerSchlafli: Squared-Link Gram / Cayley-Menger Certificates, Partial-Inverse `QuadExt D`, Radical-Free Rational Schlafli (`d = 3, 4`), and Stellar Regge Stiffness (`DER-15010`, `DER-15011`)
 
 Constructive Lean 4.33.0 core module over `WitnessedDifference.FiniteHermitianization.Q`
-(zero Mathlib, zero `Classical.choice`, zero `native_decide`; kernel dependencies restricted
+(zero Mathlib, zero `Classical.choice`, zero compiler-trusted decide; kernel dependencies restricted
 to `{propext, Quot.sound}`).
 
 **Units convention (radian units):** All dihedral variations `dTheta`, Schlafli summands,

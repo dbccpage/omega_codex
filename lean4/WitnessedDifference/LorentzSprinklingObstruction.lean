@@ -6,7 +6,7 @@ import WitnessedDifference.MyrheimMeyer
 
 Core-only Lean 4.33.0 module importing `WitnessedDifference.CausalOrder` and
 `WitnessedDifference.MyrheimMeyer` (scalar field `WitnessedDifference.FiniteHermitianization.Q`,
-zero Mathlib, zero floats, zero `Classical.choice`, zero `sorry`, zero `native_decide`;
+zero Mathlib, zero floats, zero `Classical.choice`, zero proof placeholders, zero compiler-trusted decide;
 every exported declaration depends at most on `{propext, Quot.sound}`).
 
 ## Explicit Coordinate Convention (Carried on Every Theorem)
