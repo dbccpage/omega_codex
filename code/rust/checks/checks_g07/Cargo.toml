@@ -528,3 +528,8 @@ required-features = ["grp_c"]
 name = "test_residue_refinement"
 path = "tests/test_residue_refinement.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_engine_obstruction_gate"
+path = "tests/test_engine_obstruction_gate.rs"
+required-features = ["grp_c"]
