@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/ContextualInconsistency.lean",
-  "source_sha256": "1cddbcde4af83fc8c3b56929bd5ee6ea133759317ec128b31b53065b6c67dfd7",
+  "source_sha256": "f402cee9c0aa3aad988c9ce2feb040a7d3679401565bc94ab6249e9e36a5d918",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

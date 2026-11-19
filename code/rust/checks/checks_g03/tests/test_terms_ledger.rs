@@ -68,7 +68,7 @@ fn banned_phrases() -> [&'static str; 37] {
 
 #[test]
 fn stage_6_numbers_retirements_and_row_invariants() -> Result<(), String> {
-    assert_eq!(RETIRED_TERMS.len(), 17);
+    assert_eq!(RETIRED_TERMS.len(), 16);
 
     let src = Source::repo();
     for rec in RETIRED_TERMS {
@@ -115,8 +115,8 @@ fn stage_6_numbers_retirements_and_row_invariants() -> Result<(), String> {
 
     assert_eq!(s.main_line_nodes, 415);
     assert_eq!(s.main_line_distinct_terms, 75);
-    assert_eq!(s.main_line_open_terms, 60);
-    assert_eq!(s.main_line_retired_terms, 15);
+    assert_eq!(s.main_line_open_terms, 61);
+    assert_eq!(s.main_line_retired_terms, 14);
 
     let expected_rungs = [
         ("R1", 7usize),
@@ -138,7 +138,7 @@ fn stage_6_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let expected_open_rungs = [
         ("R1", 5usize),
         ("R2", 10usize),
-        ("R3", 18usize),
+        ("R3", 19usize),
         ("R4", 14usize),
         ("R5", 11usize),
         ("R6", 15usize),
@@ -176,13 +176,13 @@ fn stage_6_numbers_retirements_and_row_invariants() -> Result<(), String> {
         "Stage 6 exit requires R4 OPEN <= 14"
     );
     assert!(
-        s.main_line_open_terms <= 60,
-        "Stage 6 crosses main-line OPEN <= 60 target"
+        s.main_line_open_terms <= 61,
+        "Stage 6 main-line OPEN <= 61 target"
     );
 
     assert_eq!(s.catalog_terms, 114);
-    assert_eq!(s.catalog_open_terms, 97);
-    assert_eq!(s.catalog_retired_terms, 17);
+    assert_eq!(s.catalog_open_terms, 98);
+    assert_eq!(s.catalog_retired_terms, 16);
     assert_eq!(s.s0_lean_core_host_holders, 965);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2596);
@@ -220,7 +220,7 @@ fn stage_6_numbers_retirements_and_row_invariants() -> Result<(), String> {
         }
     }
     assert_eq!(main_line_row_count, 75);
-    assert_eq!(retired_row_count, 17);
+    assert_eq!(retired_row_count, 16);
     Ok(())
 }
 

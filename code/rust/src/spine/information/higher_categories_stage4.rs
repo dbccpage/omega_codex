@@ -53,6 +53,11 @@ pub enum Refused {
         left_img: usize,
         right_img: usize,
     },
+    IncompleteCongruenceSearch {
+        sample_max_len: usize,
+        derivation_max_len: usize,
+        upper_bound_classes: usize,
+    },
 }
 
 impl From<witnessed_identity_stage3::Refused> for Refused {
@@ -153,9 +158,13 @@ pub fn ck_neg_i64(a: i64, op: &'static str) -> Result<i64, Refused> {
     a.checked_neg().ok_or(Refused::Overflow { op })
 }
 
-/// Checked `u32` left shift with explicit refusal tag.
+/// Checked `u32` left shift with explicit refusal tag (rejecting both shift-width
+/// overflow and nonzero high-bit truncation).
 #[inline(always)]
 pub fn ck_shl_u32(val: u32, shift: u32, op: &'static str) -> Result<u32, Refused> {
+    if shift >= u32::BITS || (val != 0 && shift > val.leading_zeros()) {
+        return Err(Refused::Overflow { op });
+    }
     val.checked_shl(shift).ok_or(Refused::Overflow { op })
 }
 
@@ -221,14 +230,97 @@ fn set_slot<T>(xs: &mut [T], idx: usize, val: T, reason: &'static str) -> Result
 
 /// Fixed-capacity stack bijection on `0..size` (`size <= 6`) avoiding heap churn
 /// while preserving two-sided `fwd`/`bwd` witnessing and bounds-checked lookups.
+/// Fields are private so callers cannot construct non-bijective or mismatched maps.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub struct CompactBij {
-    pub size: usize,
-    pub fwd: [usize; 6],
-    pub bwd: [usize; 6],
+    size: usize,
+    fwd: [usize; 6],
+    bwd: [usize; 6],
 }
 
 impl CompactBij {
+    /// Carrier cardinality `size` (`<= 6`).
+    #[inline(always)]
+    pub fn size(&self) -> usize {
+        self.size
+    }
+
+    /// Fixed-capacity forward buffer (`0..size` active, `size..6` zero-padded).
+    #[inline(always)]
+    pub fn fwd(&self) -> &[usize; 6] {
+        &self.fwd
+    }
+
+    /// Fixed-capacity inverse buffer (`0..size` active, `size..6` zero-padded).
+    #[inline(always)]
+    pub fn bwd(&self) -> &[usize; 6] {
+        &self.bwd
+    }
+
+    /// Validate two-sided bijection laws on `0..size` and zero padding on `size..6`.
+    #[inline(always)]
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        if self.size > 6 {
+            return Err(Refused::DomainBound {
+                param: "compact_bij_size",
+                given: self.size,
+                max: 6,
+            });
+        }
+        let mut i: usize = 0;
+        while i < self.size {
+            let fi = *self.fwd.get(i).ok_or(Refused::InvalidModel {
+                reason: "CompactBij validate fwd",
+            })?;
+            let bi = *self.bwd.get(i).ok_or(Refused::InvalidModel {
+                reason: "CompactBij validate bwd",
+            })?;
+            if fi >= self.size || bi >= self.size {
+                return Err(Refused::InvalidModel {
+                    reason: "CompactBij image out of range",
+                });
+            }
+            if *self.bwd.get(fi).ok_or(Refused::InvalidModel {
+                reason: "CompactBij validate bwd[fwd[i]]",
+            })? != i
+                || *self.fwd.get(bi).ok_or(Refused::InvalidModel {
+                    reason: "CompactBij validate fwd[bwd[i]]",
+                })? != i
+            {
+                return Err(Refused::InvalidModel {
+                    reason: "CompactBij failed two-sided inverse law",
+                });
+            }
+            i = ck_add(i, 1, "CompactBij validate step")?;
+        }
+        while i < 6 {
+            if *self.fwd.get(i).ok_or(Refused::InvalidModel {
+                reason: "CompactBij pad fwd",
+            })? != 0
+                || *self.bwd.get(i).ok_or(Refused::InvalidModel {
+                    reason: "CompactBij pad bwd",
+                })? != 0
+            {
+                return Err(Refused::InvalidModel {
+                    reason: "CompactBij non-zero padding outside 0..size",
+                });
+            }
+            i = ck_add(i, 1, "CompactBij validate pad step")?;
+        }
+        Ok(())
+    }
+
+    /// Checked constructor from explicit `(size, fwd, bwd)` arrays.
+    pub fn from_parts_checked(
+        size: usize,
+        fwd: [usize; 6],
+        bwd: [usize; 6],
+    ) -> Result<CompactBij, Refused> {
+        let bij = CompactBij { size, fwd, bwd };
+        bij.validate_checked()?;
+        Ok(bij)
+    }
+
     /// Construct a verified two-sided bijection from a forward permutation slice `fwd_slice`.
     pub fn from_slice(fwd_slice: &[usize]) -> Result<CompactBij, Refused> {
         let size = fwd_slice.len();
@@ -257,7 +349,7 @@ impl CompactBij {
             set_slot(&mut fwd, i, j, "CompactBij write fwd")?;
             set_slot(&mut bwd, j, i, "CompactBij write bwd")?;
         }
-        Ok(CompactBij { size, fwd, bwd })
+        CompactBij::from_parts_checked(size, fwd, bwd)
     }
 
     /// Identity bijection on `0..size` (`size <= 6`).
@@ -275,46 +367,7 @@ impl CompactBij {
             set_slot(&mut fwd, i, i, "CompactBij refl fwd")?;
             set_slot(&mut bwd, i, i, "CompactBij refl bwd")?;
         }
-        Ok(CompactBij { size, fwd, bwd })
-    }
-
-    /// Validate that `self` is a two-sided bijection on `0..size` (`size <= 6`)
-    /// with zeroed trailing slots `size..6`.
-    #[inline(always)]
-    pub fn validate(&self) -> Result<(), Refused> {
-        if self.size > 6 {
-            return Err(Refused::DomainBound {
-                param: "compact_bij_size",
-                given: self.size,
-                max: 6,
-            });
-        }
-        for i in 0..self.size {
-            let fi = slice_copy(&self.fwd, i, "CompactBij::validate fwd[i]")?;
-            let bi = slice_copy(&self.bwd, i, "CompactBij::validate bwd[i]")?;
-            if fi >= self.size || bi >= self.size {
-                return Err(Refused::InvalidModel {
-                    reason: "CompactBij image out of range",
-                });
-            }
-            if slice_copy(&self.bwd, fi, "CompactBij::validate bwd[fwd[i]]")? != i
-                || slice_copy(&self.fwd, bi, "CompactBij::validate fwd[bwd[i]]")? != i
-            {
-                return Err(Refused::InvalidModel {
-                    reason: "CompactBij fwd and bwd are not mutual inverses",
-                });
-            }
-        }
-        for i in self.size..6 {
-            if slice_copy(&self.fwd, i, "CompactBij::validate pad fwd")? != 0
-                || slice_copy(&self.bwd, i, "CompactBij::validate pad bwd")? != 0
-            {
-                return Err(Refused::InvalidModel {
-                    reason: "CompactBij trailing padding slots must be zero",
-                });
-            }
-        }
-        Ok(())
+        CompactBij::from_parts_checked(size, fwd, bwd)
     }
 
     /// Inverse bijection `Bij.symm`.
@@ -327,12 +380,9 @@ impl CompactBij {
         }
     }
 
-    /// Composite bijection `Bij.trans` (first `self`, then `other`).
     #[inline(always)]
-    pub fn trans(&self, other: &CompactBij) -> Result<CompactBij, Refused> {
-        self.validate()?;
-        other.validate()?;
-        if self.size != other.size {
+    fn trans_validated(&self, other: &CompactBij) -> Result<CompactBij, Refused> {
+        if self.size != other.size || self.size > 6 {
             return Err(Refused::InvalidModel {
                 reason: "CompactBij::trans size mismatch",
             });
@@ -354,27 +404,79 @@ impl CompactBij {
             bwd,
         })
     }
+
+    /// Composite bijection `Bij.trans` (first `self`, then `other`).
+    #[inline(always)]
+    pub fn trans(&self, other: &CompactBij) -> Result<CompactBij, Refused> {
+        self.validate_checked()?;
+        other.validate_checked()?;
+        self.trans_validated(other)
+    }
 }
 
 /// Witnessed 1-cell between object tags `src_tag` and `tgt_tag` carrying explicit
 /// two-sided carrier (`car`) and readout (`res`) bijections.
+/// Fields are private so 1-cells cannot carry invalid bijections.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub struct CompactWPath {
-    pub src_tag: usize,
-    pub tgt_tag: usize,
-    pub car: CompactBij,
-    pub res: CompactBij,
+    src_tag: usize,
+    tgt_tag: usize,
+    car: CompactBij,
+    res: CompactBij,
 }
 
 impl CompactWPath {
+    /// Source object tag.
+    #[inline(always)]
+    pub fn src_tag(&self) -> usize {
+        self.src_tag
+    }
+
+    /// Target object tag.
+    #[inline(always)]
+    pub fn tgt_tag(&self) -> usize {
+        self.tgt_tag
+    }
+
+    /// Carrier bijection `car`.
+    #[inline(always)]
+    pub fn car(&self) -> &CompactBij {
+        &self.car
+    }
+
+    /// Readout bijection `res`.
+    #[inline(always)]
+    pub fn res(&self) -> &CompactBij {
+        &self.res
+    }
+
+    /// Validate both embedded bijections (`car` and `res`).
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        self.car.validate_checked()?;
+        self.res.validate_checked()?;
+        Ok(())
+    }
+
+    /// Checked constructor from `(src_tag, tgt_tag, car, res)`.
+    pub fn new_checked(
+        src_tag: usize,
+        tgt_tag: usize,
+        car: CompactBij,
+        res: CompactBij,
+    ) -> Result<CompactWPath, Refused> {
+        let cell = CompactWPath {
+            src_tag,
+            tgt_tag,
+            car,
+            res,
+        };
+        cell.validate_checked()?;
+        Ok(cell)
+    }
+
     /// Identity 1-cell on object `obj_tag` with carrier size `n` and readout size `m`.
     pub fn id_cell(obj_tag: usize, n: usize, m: usize) -> Result<CompactWPath, Refused> {
-        Ok(CompactWPath {
-            src_tag: obj_tag,
-            tgt_tag: obj_tag,
-            car: CompactBij::refl(n)?,
-            res: CompactBij::refl(m)?,
-        })
+        CompactWPath::new_checked(obj_tag, obj_tag, CompactBij::refl(n)?, CompactBij::refl(m)?)
     }
 
     /// Inverse 1-cell (`invPath`).
@@ -391,27 +493,104 @@ impl CompactWPath {
     /// Composite 1-cell (`compPath`: first `self`, then `other`).
     #[inline(always)]
     pub fn comp_cell(&self, other: &CompactWPath) -> Result<CompactWPath, Refused> {
+        self.validate_checked()?;
+        other.validate_checked()?;
         if self.tgt_tag != other.src_tag {
             return Err(Refused::InvalidModel {
                 reason: "CompactWPath::comp_cell endpoint mismatch",
             });
         }
-        Ok(CompactWPath {
-            src_tag: self.src_tag,
-            tgt_tag: other.tgt_tag,
-            car: self.car.trans(&other.car)?,
-            res: self.res.trans(&other.res)?,
-        })
+        CompactWPath::new_checked(
+            self.src_tag,
+            other.tgt_tag,
+            self.car.trans(&other.car)?,
+            self.res.trans(&other.res)?,
+        )
     }
 }
 
 /// Witnessed 2-cell `WPath2 K L` between parallel `CompactWPath` 1-cells.
+/// Fields are private so nonparallel or non-homotopic 2-cells cannot be forged.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct CompactWPath2 {
-    pub left: CompactWPath,
-    pub right: CompactWPath,
-    pub car_htpy: [usize; 6],
-    pub res_htpy: [usize; 6],
+    left: CompactWPath,
+    right: CompactWPath,
+    car_htpy: [usize; 6],
+    res_htpy: [usize; 6],
+}
+
+impl CompactWPath2 {
+    /// Left 1-cell endpoint `K`.
+    #[inline(always)]
+    pub fn left(&self) -> &CompactWPath {
+        &self.left
+    }
+
+    /// Right 1-cell endpoint `L`.
+    #[inline(always)]
+    pub fn right(&self) -> &CompactWPath {
+        &self.right
+    }
+
+    /// Carrier homotopy buffer `K.car.fwd == L.car.fwd`.
+    #[inline(always)]
+    pub fn car_htpy(&self) -> &[usize; 6] {
+        &self.car_htpy
+    }
+
+    /// Readout homotopy buffer `K.res.fwd == L.res.fwd`.
+    #[inline(always)]
+    pub fn res_htpy(&self) -> &[usize; 6] {
+        &self.res_htpy
+    }
+
+    /// Validate complete 2-cell invariants: valid parallel 1-cell endpoints, matching
+    /// carrier/readout sizes, two-sided bijection agreement, and homotopy consistency.
+    pub fn validate_checked(&self) -> Result<(), Refused> {
+        self.left.validate_checked()?;
+        self.right.validate_checked()?;
+        if self.left.src_tag != self.right.src_tag
+            || self.left.tgt_tag != self.right.tgt_tag
+            || self.left.car.size != self.right.car.size
+            || self.left.res.size != self.right.res.size
+        {
+            return Err(Refused::InvalidModel {
+                reason: "CompactWPath2 requires parallel 1-cells",
+            });
+        }
+        if self.left.car.fwd != self.right.car.fwd
+            || self.left.res.fwd != self.right.res.fwd
+            || self.left.car.bwd != self.right.car.bwd
+            || self.left.res.bwd != self.right.res.bwd
+        {
+            return Err(Refused::InvalidModel {
+                reason: "CompactWPath2 endpoints are not homotopic",
+            });
+        }
+        if self.car_htpy != self.left.car.fwd || self.res_htpy != self.left.res.fwd {
+            return Err(Refused::InvalidModel {
+                reason: "CompactWPath2 homotopy values do not match endpoints",
+            });
+        }
+        Ok(())
+    }
+
+    /// Checked constructor from explicit `(left, right, car_htpy, res_htpy)`.
+    pub fn from_parts_checked(
+        left: CompactWPath,
+        right: CompactWPath,
+        car_htpy: [usize; 6],
+        res_htpy: [usize; 6],
+    ) -> Result<CompactWPath2, Refused> {
+        let cell = CompactWPath2 {
+            left,
+            right,
+            car_htpy,
+            res_htpy,
+        };
+        cell.validate_checked()?;
+        Ok(cell)
+    }
 }
 
 /// Unique witnessed 2-cell between parallel `CompactWPath` 1-cells (`None` when distinct).
@@ -420,10 +599,8 @@ pub fn compact_wpath2_between(
     left: &CompactWPath,
     right: &CompactWPath,
 ) -> Result<Option<CompactWPath2>, Refused> {
-    left.car.validate()?;
-    left.res.validate()?;
-    right.car.validate()?;
-    right.res.validate()?;
+    left.validate_checked()?;
+    right.validate_checked()?;
     if left.src_tag != right.src_tag
         || left.tgt_tag != right.tgt_tag
         || left.car.size != right.car.size
@@ -434,12 +611,8 @@ pub fn compact_wpath2_between(
         });
     }
     if left.car.fwd == right.car.fwd && left.res.fwd == right.res.fwd {
-        Ok(Some(CompactWPath2 {
-            left: *left,
-            right: *right,
-            car_htpy: left.car.fwd,
-            res_htpy: left.res.fwd,
-        }))
+        let cell = CompactWPath2::from_parts_checked(*left, *right, left.car.fwd, left.res.fwd)?;
+        Ok(Some(cell))
     } else {
         Ok(None)
     }
@@ -473,6 +646,8 @@ pub fn compact_trans2(
     alpha: &CompactWPath2,
     beta: &CompactWPath2,
 ) -> Result<CompactWPath2, Refused> {
+    alpha.validate_checked()?;
+    beta.validate_checked()?;
     if alpha.right != beta.left {
         return Err(Refused::InvalidModel {
             reason: "compact_trans2 middle 1-cell mismatch",
@@ -492,9 +667,30 @@ pub fn compact_hcomp2(
     alpha: &CompactWPath2,
     beta: &CompactWPath2,
 ) -> Result<CompactWPath2, Refused> {
-    let comp_left = alpha.left.comp_cell(&beta.left)?;
-    let comp_right = alpha.right.comp_cell(&beta.right)?;
-    if comp_left.car.fwd != comp_right.car.fwd || comp_left.res.fwd != comp_right.res.fwd {
+    alpha.validate_checked()?;
+    beta.validate_checked()?;
+    if alpha.left.tgt_tag != beta.left.src_tag || alpha.right.tgt_tag != beta.right.src_tag {
+        return Err(Refused::InvalidModel {
+            reason: "CompactWPath::comp_cell endpoint mismatch",
+        });
+    }
+    let comp_left = CompactWPath {
+        src_tag: alpha.left.src_tag,
+        tgt_tag: beta.left.tgt_tag,
+        car: alpha.left.car.trans_validated(&beta.left.car)?,
+        res: alpha.left.res.trans_validated(&beta.left.res)?,
+    };
+    let comp_right = CompactWPath {
+        src_tag: alpha.right.src_tag,
+        tgt_tag: beta.right.tgt_tag,
+        car: alpha.right.car.trans_validated(&beta.right.car)?,
+        res: alpha.right.res.trans_validated(&beta.right.res)?,
+    };
+    if comp_left.src_tag != comp_right.src_tag
+        || comp_left.tgt_tag != comp_right.tgt_tag
+        || comp_left.car.fwd != comp_right.car.fwd
+        || comp_left.res.fwd != comp_right.res.fwd
+    {
         return Err(Refused::InvalidModel {
             reason: "compact_hcomp2 produced non-homotopic composite",
         });
@@ -532,6 +728,9 @@ pub fn compact_assoc2(
     g: &CompactWPath,
     h: &CompactWPath,
 ) -> Result<CompactWPath2, Refused> {
+    f.validate_checked()?;
+    g.validate_checked()?;
+    h.validate_checked()?;
     let lhs = f.comp_cell(g)?.comp_cell(h)?;
     let rhs = f.comp_cell(&g.comp_cell(h)?)?;
     compact_wpath2_between(&lhs, &rhs)?.ok_or(Refused::InvalidModel {
@@ -542,6 +741,7 @@ pub fn compact_assoc2(
 /// Witnessed left unitor 2-cell `lunitor2 f : (id1 ∘ f) => f`.
 #[inline(always)]
 pub fn compact_lunitor2(f: &CompactWPath) -> Result<CompactWPath2, Refused> {
+    f.validate_checked()?;
     let id_src = CompactWPath::id_cell(f.src_tag, f.car.size, f.res.size)?;
     let lhs = id_src.comp_cell(f)?;
     compact_wpath2_between(&lhs, f)?.ok_or(Refused::InvalidModel {
@@ -552,6 +752,7 @@ pub fn compact_lunitor2(f: &CompactWPath) -> Result<CompactWPath2, Refused> {
 /// Witnessed right unitor 2-cell `runitor2 f : (f ∘ id1) => f`.
 #[inline(always)]
 pub fn compact_runitor2(f: &CompactWPath) -> Result<CompactWPath2, Refused> {
+    f.validate_checked()?;
     let id_tgt = CompactWPath::id_cell(f.tgt_tag, f.car.size, f.res.size)?;
     let lhs = f.comp_cell(&id_tgt)?;
     compact_wpath2_between(&lhs, f)?.ok_or(Refused::InvalidModel {
@@ -590,27 +791,36 @@ pub fn check_aut_group_coherence(
         });
     }
     let id_cell = CompactWPath::id_cell(0, n, m)?;
-    for (idx, f) in auts.iter().enumerate() {
-        f.car.validate()?;
-        f.res.validate()?;
+    for f in auts {
+        f.validate_checked()?;
         if f.src_tag != 0 || f.tgt_tag != 0 || f.car.size != n || f.res.size != m {
             return Err(Refused::InvalidModel {
-                reason: "check_aut_group_coherence element has mismatched object tag or dimensions",
+                reason: "Aut(P) element has wrong object tag or carrier/readout size",
             });
         }
-        if idx > 0 {
-            let prev = slice_ref(auts, ck_sub(idx, 1, "auts prev idx")?, "auts prev")?;
-            if prev >= f {
-                return Err(Refused::InvalidModel {
-                    reason: "check_aut_group_coherence requires strictly sorted Aut(P) slice",
-                });
-            }
+    }
+    for pair in auts.windows(2) {
+        let a = slice_ref(pair, 0, "Aut(P) window 0")?;
+        let b = slice_ref(pair, 1, "Aut(P) window 1")?;
+        if a >= b {
+            return Err(Refused::InvalidModel {
+                reason: "Aut(P) slice must be strictly sorted without duplicates",
+            });
         }
     }
     if auts.binary_search(&id_cell).is_err() {
         return Err(Refused::InvalidModel {
-            reason: "check_aut_group_coherence requires identity 1-cell in Aut(P)",
+            reason: "Aut(P) does not contain identity 1-path",
         });
+    }
+    for f in auts {
+        let inv = f.inv_cell();
+        inv.validate_checked()?;
+        if auts.binary_search(&inv).is_err() {
+            return Err(Refused::InvalidModel {
+                reason: "Aut(P) not closed under 1-path inverse",
+            });
+        }
     }
     let mut failures: usize = 0;
 
@@ -1306,42 +1516,51 @@ impl FiniteHFamily {
         objects: Vec<HeteroFamilyObj>,
         arrows: Vec<DeclaredFamilyArrow>,
     ) -> Result<FiniteHFamily, Refused> {
-        if objects.is_empty() || objects.len() > 8 {
+        let fam = FiniteHFamily { objects, arrows };
+        fam.validate()?;
+        Ok(fam)
+    }
+
+    /// Validate domain caps, lawful object observers, and valid arrow `FiniteWPath`
+    /// isomorphisms matching their declared source/target objects.
+    pub fn validate(&self) -> Result<(), Refused> {
+        if self.objects.is_empty() || self.objects.len() > 8 {
             return Err(Refused::DomainBound {
                 param: "hfamily_objects",
-                given: objects.len(),
+                given: self.objects.len(),
                 max: 8,
             });
         }
-        if arrows.len() > 12 {
+        if self.arrows.len() > 12 {
             return Err(Refused::DomainBound {
                 param: "hfamily_arrows",
-                given: arrows.len(),
+                given: self.arrows.len(),
                 max: 12,
             });
         }
-        for obj in &objects {
+        for obj in &self.objects {
             if !obj.obs.is_lawful()? {
                 return Err(Refused::InvalidModel {
                     reason: "FiniteHFamily object observer is not lawful",
                 });
             }
         }
-        for arr in &arrows {
-            arr.iso.validate()?;
-            let src_obj = slice_ref(&objects, arr.src, "FiniteHFamily arrow src")?;
-            let tgt_obj = slice_ref(&objects, arr.tgt, "FiniteHFamily arrow tgt")?;
-            if arr.iso.src != src_obj.obs || arr.iso.tgt != tgt_obj.obs {
+        for arr in &self.arrows {
+            arr.iso.validate_checked()?;
+            let src_obj = slice_ref(&self.objects, arr.src, "FiniteHFamily arrow src")?;
+            let tgt_obj = slice_ref(&self.objects, arr.tgt, "FiniteHFamily arrow tgt")?;
+            if *arr.iso.src() != src_obj.obs || *arr.iso.tgt() != tgt_obj.obs {
                 return Err(Refused::InvalidModel {
                     reason: "FiniteHFamily arrow iso endpoints do not match declared objects",
                 });
             }
         }
-        Ok(FiniteHFamily { objects, arrows })
+        Ok(())
     }
 
     /// All admissible pairs `NonZeroPair(obs_a)` at object `obj_idx`.
     pub fn nonzero_pairs(&self, obj_idx: usize) -> Result<Vec<(usize, usize)>, Refused> {
+        self.validate()?;
         let obj = slice_ref(&self.objects, obj_idx, "nonzero_pairs obj")?;
         let mut pairs = Vec::new();
         for t in 0..obj.obs.n {
@@ -1374,6 +1593,7 @@ pub struct FiniteWalk {
 impl FiniteWalk {
     /// Empty walk `Walk.nil a`.
     pub fn nil(family: &FiniteHFamily, obj: usize) -> Result<FiniteWalk, Refused> {
+        family.validate()?;
         let _ = slice_ref(&family.objects, obj, "FiniteWalk::nil obj")?;
         Ok(FiniteWalk {
             src: obj,
@@ -1384,6 +1604,7 @@ impl FiniteWalk {
 
     /// Single forward arrow walk `Walk.fwd h (Walk.nil tgt)`.
     pub fn one_fwd(family: &FiniteHFamily, arrow_idx: usize) -> Result<FiniteWalk, Refused> {
+        family.validate()?;
         let arr = slice_ref(&family.arrows, arrow_idx, "FiniteWalk::one_fwd arrow")?;
         Ok(FiniteWalk {
             src: arr.src,
@@ -1394,6 +1615,7 @@ impl FiniteWalk {
 
     /// Single backward arrow walk `Walk.bwd h (Walk.nil src)`.
     pub fn one_bwd(family: &FiniteHFamily, arrow_idx: usize) -> Result<FiniteWalk, Refused> {
+        family.validate()?;
         let arr = slice_ref(&family.arrows, arrow_idx, "FiniteWalk::one_bwd arrow")?;
         Ok(FiniteWalk {
             src: arr.tgt,
@@ -1444,6 +1666,7 @@ impl FiniteWalk {
 
     /// Interpret `self` as a witnessed 1-path `walkIso : Walk D a b -> WPath (obs a) (obs b)`.
     pub fn walk_iso(&self, family: &FiniteHFamily) -> Result<FiniteWPath, Refused> {
+        family.validate()?;
         let src_obj = slice_ref(&family.objects, self.src, "walk_iso src")?;
         let tgt_obj = slice_ref(&family.objects, self.tgt, "walk_iso tgt")?;
         let mut cur_obj = self.src;
@@ -1467,12 +1690,36 @@ impl FiniteWalk {
             acc = acc.comp_path(&step_iso)?;
             cur_obj = step_tgt;
         }
-        if cur_obj != self.tgt || acc.tgt != tgt_obj.obs {
+        if cur_obj != self.tgt || *acc.tgt() != tgt_obj.obs {
             return Err(Refused::InvalidModel {
                 reason: "walk_iso target object mismatch",
             });
         }
         Ok(acc)
+    }
+
+    /// Confluent free-groupoid normal form cancelling adjacent `Fwd(a);Bwd(a)` and
+    /// `Bwd(a);Fwd(a)` inverse pairs after validating walk well-typedness.
+    pub fn free_reduce(&self, family: &FiniteHFamily) -> Result<FiniteWalk, Refused> {
+        let _ = self.walk_iso(family)?;
+        let mut stack: Vec<WalkStep> = Vec::with_capacity(self.steps.len());
+        for &st in &self.steps {
+            let cancels = match (stack.last().copied(), st) {
+                (Some(WalkStep::Fwd(a)), WalkStep::Bwd(b)) => a == b,
+                (Some(WalkStep::Bwd(a)), WalkStep::Fwd(b)) => a == b,
+                _ => false,
+            };
+            if cancels {
+                let _ = stack.pop();
+            } else {
+                stack.push(st);
+            }
+        }
+        Ok(FiniteWalk {
+            src: self.src,
+            tgt: self.tgt,
+            steps: stack,
+        })
     }
 
     /// Induced `NonZeroPair` action `p -> (walkIso w).mapPair p`.
@@ -1503,6 +1750,7 @@ pub fn verify_respects_equations(
     family: &FiniteHFamily,
     equations: &[WalkEquation],
 ) -> Result<Vec<FiniteWPath2>, Refused> {
+    family.validate()?;
     let mut witnesses = Vec::with_capacity(equations.len());
     for (eq_idx, eq) in equations.iter().enumerate() {
         if eq.left.src != eq.right.src || eq.left.tgt != eq.right.tgt {
@@ -1512,9 +1760,9 @@ pub fn verify_respects_equations(
         }
         let iso_l = eq.left.walk_iso(family)?;
         let iso_r = eq.right.walk_iso(family)?;
-        for x in 0..iso_l.car.size {
-            let lx = slice_copy(&iso_l.car.fwd, x, "verify_respects_equations lx")?;
-            let rx = slice_copy(&iso_r.car.fwd, x, "verify_respects_equations rx")?;
+        for x in 0..iso_l.car().size() {
+            let lx = slice_copy(iso_l.car().fwd(), x, "verify_respects_equations lx")?;
+            let rx = slice_copy(iso_r.car().fwd(), x, "verify_respects_equations rx")?;
             if lx != rx {
                 return Err(Refused::CarrierWitnessMismatch {
                     equation_idx: eq_idx,
@@ -1524,9 +1772,9 @@ pub fn verify_respects_equations(
                 });
             }
         }
-        for r in 0..iso_l.res.size {
-            let lr = slice_copy(&iso_l.res.fwd, r, "verify_respects_equations lr")?;
-            let rr = slice_copy(&iso_r.res.fwd, r, "verify_respects_equations rr")?;
+        for r in 0..iso_l.res().size() {
+            let lr = slice_copy(iso_l.res().fwd(), r, "verify_respects_equations lr")?;
+            let rr = slice_copy(iso_r.res().fwd(), r, "verify_respects_equations rr")?;
             if lr != rr {
                 return Err(Refused::ReadoutWitnessMismatch {
                     equation_idx: eq_idx,
@@ -1549,6 +1797,7 @@ pub fn enumerate_bounded_walks(
     family: &FiniteHFamily,
     max_len: usize,
 ) -> Result<Vec<FiniteWalk>, Refused> {
+    family.validate()?;
     if max_len > 4 {
         return Err(Refused::DomainBound {
             param: "walk_max_len",
@@ -1605,6 +1854,7 @@ pub fn enumerate_bounded_walks(
 pub fn enumerate_natural_sections(
     family: &FiniteHFamily,
 ) -> Result<Vec<Vec<(usize, usize)>>, Refused> {
+    family.validate()?;
     let mut pair_choices: Vec<Vec<(usize, usize)>> = Vec::with_capacity(family.objects.len());
     for obj_idx in 0..family.objects.len() {
         pair_choices.push(family.nonzero_pairs(obj_idx)?);
@@ -1640,8 +1890,8 @@ pub fn enumerate_natural_sections(
         for arr in &family.arrows {
             let src_pair = slice_copy(&sec, arr.src, "natural_sections src_pair")?;
             let tgt_pair = slice_copy(&sec, arr.tgt, "natural_sections tgt_pair")?;
-            let mapped_x = slice_copy(&arr.iso.car.fwd, src_pair.0, "natural_sections fwd.0")?;
-            let mapped_y = slice_copy(&arr.iso.car.fwd, src_pair.1, "natural_sections fwd.1")?;
+            let mapped_x = slice_copy(arr.iso.car().fwd(), src_pair.0, "natural_sections fwd.0")?;
+            let mapped_y = slice_copy(arr.iso.car().fwd(), src_pair.1, "natural_sections fwd.1")?;
             if (mapped_x, mapped_y) != tgt_pair {
                 ok = false;
                 break;
@@ -1682,9 +1932,15 @@ fn uf_union(parent: &mut [usize], a: usize, b: usize) -> Result<bool, Refused> {
     Ok(true)
 }
 
-/// Audit receipt produced by [`related_closure_checked`] for a sound `HFamily` + `Equations`.
+/// Audit receipt produced by [`related_closure_with_bounds`] and [`related_closure_checked`]
+/// for a sound `HFamily` + `Equations` once the `RelatedWalk E` quotient on sampled walks
+/// is certified exact.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct RelatedClosureAudit {
+    pub sample_max_len: usize,
+    pub derivation_max_len: usize,
+    pub quotient_certified: bool,
+    pub sample_class_ids: Vec<usize>,
     pub bounded_walks_count: usize,
     pub congruence_classes_count: usize,
     pub equation_witnesses_count: usize,
@@ -1697,31 +1953,23 @@ pub struct RelatedClosureAudit {
     pub walk_iso_descent_failures: usize,
 }
 
-/// Verify `RespectsEquations E`, build the bounded `Congruence E` quotient `RelatedWalk E`
-/// up to `max_len`, check syntactic 2-cell whiskering/interchange and `WPath2` soundness
-/// on every congruent walk pair, and verify natural-section and closed-walk `NonZeroPair`
-/// action parity across `D`, `freeClosure D`, and `relatedClosure D E` (`OWE-31`, `OWE-32`).
-pub fn related_closure_checked(
+fn close_congruence_on_table(
     family: &FiniteHFamily,
     equations: &[WalkEquation],
-    max_len: usize,
-) -> Result<RelatedClosureAudit, Refused> {
-    let eq_witnesses = verify_respects_equations(family, equations)?;
-    let walks = enumerate_bounded_walks(family, max_len)?;
+    walks: &[FiniteWalk],
+) -> Result<Vec<usize>, Refused> {
     let n_walks = walks.len();
-
     let mut parent = Vec::with_capacity(n_walks);
     for idx in 0..n_walks {
         parent.push(idx);
     }
 
-    // Seed with supplied equations `E` and groupoid inverse/unit redexes inside `walks`.
     for eq in equations {
         if let (Ok(li), Ok(ri)) = (walks.binary_search(&eq.left), walks.binary_search(&eq.right)) {
             let _ = uf_union(&mut parent, li, ri)?;
         }
     }
-    for w in &walks {
+    for w in walks {
         let rev = w.reverse()?;
         let r_inv = w.append(&rev)?;
         let nil_src = FiniteWalk::nil(family, w.src)?;
@@ -1735,8 +1983,6 @@ pub fn related_closure_checked(
         }
     }
 
-    // Close under `Congruence.reverse` and `Congruence.append` (whiskering & horizontal composition)
-    // within the bounded walk table until fixed point.
     let mut changed = true;
     let mut rounds: usize = 0;
     while changed {
@@ -1748,22 +1994,21 @@ pub fn related_closure_checked(
             });
         }
         for i in 0..n_walks {
-            let wi = slice_ref(&walks, i, "congruence wi")?;
+            let wi = slice_ref(walks, i, "congruence wi")?;
             let ri_rev = wi.reverse()?;
             let rev_i_opt = walks.binary_search(&ri_rev).ok();
             for j in 0..n_walks {
                 if uf_find(&parent, i)? != uf_find(&parent, j)? {
                     continue;
                 }
-                let wj = slice_ref(&walks, j, "congruence wj")?;
+                let wj = slice_ref(walks, j, "congruence wj")?;
                 if let (Some(ri_idx), Ok(rj_idx)) = (rev_i_opt, walks.binary_search(&wj.reverse()?))
                 {
                     if uf_union(&mut parent, ri_idx, rj_idx)? {
                         changed = true;
                     }
                 }
-                // Right and left whiskering by every composable walk `k` inside `walks`.
-                for k_walk in &walks {
+                for k_walk in walks {
                     if wi.tgt == k_walk.src {
                         if let (Ok(ik), Ok(jk)) = (
                             walks.binary_search(&wi.append(k_walk)?),
@@ -1788,9 +2033,294 @@ pub fn related_closure_checked(
             }
         }
     }
+    Ok(parent)
+}
 
-    // Precompute `walk_iso` for every bounded walk, verify `walkIso_append2` and `walkIso_reverse2`,
-    // and check that `walk_iso` is constant (witnessed by `WPath2`) on every `Congruence E` class!
+fn certify_todd_coxeter_groupoid_action(
+    family: &FiniteHFamily,
+    equations: &[WalkEquation],
+    deriv_walks: &[FiniteWalk],
+    parent_deriv: &[usize],
+    sample_walks: &[FiniteWalk],
+    derivation_max_len: usize,
+) -> Result<bool, Refused> {
+    if derivation_max_len == 0 {
+        return Ok(false);
+    }
+    let mut root_to_cid: BTreeMap<usize, usize> = BTreeMap::new();
+    let mut class_min_walk: Vec<FiniteWalk> = Vec::new();
+    let mut walk_cid: Vec<usize> = Vec::with_capacity(deriv_walks.len());
+
+    for (idx, w) in deriv_walks.iter().enumerate() {
+        let root = uf_find(parent_deriv, idx)?;
+        let cid = match root_to_cid.get(&root).copied() {
+            Some(c) => {
+                let cur_min = slice_ref(&class_min_walk, c, "tc cur_min")?;
+                if cur_min.src != w.src || cur_min.tgt != w.tgt {
+                    return Ok(false);
+                }
+                if w.steps.len() < cur_min.steps.len() {
+                    set_slot(&mut class_min_walk, c, w.clone(), "tc update min_walk")?;
+                }
+                c
+            }
+            None => {
+                let c = class_min_walk.len();
+                root_to_cid.insert(root, c);
+                class_min_walk.push(w.clone());
+                c
+            }
+        };
+        walk_cid.push(cid);
+    }
+
+    let num_classes = class_min_walk.len();
+    for rep in &class_min_walk {
+        if rep.steps.len() >= derivation_max_len {
+            return Ok(false);
+        }
+    }
+
+    let n_arrows = family.arrows.len();
+    let mut fwd_steps = Vec::with_capacity(n_arrows);
+    let mut bwd_steps = Vec::with_capacity(n_arrows);
+    for a_idx in 0..n_arrows {
+        fwd_steps.push(FiniteWalk::one_fwd(family, a_idx)?);
+        bwd_steps.push(FiniteWalk::one_bwd(family, a_idx)?);
+    }
+
+    let mut act_fwd: Vec<Vec<Option<usize>>> = vec![vec![None; n_arrows]; num_classes];
+    let mut act_bwd: Vec<Vec<Option<usize>>> = vec![vec![None; n_arrows]; num_classes];
+
+    for (cid, rep) in class_min_walk.iter().enumerate() {
+        for a_idx in 0..n_arrows {
+            let arr = slice_ref(&family.arrows, a_idx, "tc arr")?;
+            if rep.tgt == arr.src {
+                let ext = rep.append(slice_ref(&fwd_steps, a_idx, "tc fwd_step")?)?;
+                let Ok(ext_idx) = deriv_walks.binary_search(&ext) else {
+                    return Ok(false);
+                };
+                let dst_c = slice_copy(&walk_cid, ext_idx, "tc dst fwd")?;
+                let row = act_fwd.get_mut(cid).ok_or(Refused::InvalidModel {
+                    reason: "tc act_fwd row",
+                })?;
+                set_slot(row, a_idx, Some(dst_c), "tc set act_fwd")?;
+            }
+            if rep.tgt == arr.tgt {
+                let ext = rep.append(slice_ref(&bwd_steps, a_idx, "tc bwd_step")?)?;
+                let Ok(ext_idx) = deriv_walks.binary_search(&ext) else {
+                    return Ok(false);
+                };
+                let dst_c = slice_copy(&walk_cid, ext_idx, "tc dst bwd")?;
+                let row = act_bwd.get_mut(cid).ok_or(Refused::InvalidModel {
+                    reason: "tc act_bwd row",
+                })?;
+                set_slot(row, a_idx, Some(dst_c), "tc set act_bwd")?;
+            }
+        }
+    }
+
+    // (A1) Representative independence across all walks of length < derivation_max_len.
+    for (idx, u) in deriv_walks.iter().enumerate() {
+        if u.steps.len() >= derivation_max_len {
+            continue;
+        }
+        let cu = slice_copy(&walk_cid, idx, "tc a1 cu")?;
+        for a_idx in 0..n_arrows {
+            let arr = slice_ref(&family.arrows, a_idx, "tc a1 arr")?;
+            if u.tgt == arr.src {
+                let ext = u.append(slice_ref(&fwd_steps, a_idx, "tc a1 fwd")?)?;
+                let Ok(ext_idx) = deriv_walks.binary_search(&ext) else {
+                    return Ok(false);
+                };
+                let expected = slice_copy(slice_ref(&act_fwd, cu, "tc a1 row_f")?, a_idx, "tc a1 f")?;
+                if expected != Some(slice_copy(&walk_cid, ext_idx, "tc a1 ext_f")?) {
+                    return Ok(false);
+                }
+            }
+            if u.tgt == arr.tgt {
+                let ext = u.append(slice_ref(&bwd_steps, a_idx, "tc a1 bwd")?)?;
+                let Ok(ext_idx) = deriv_walks.binary_search(&ext) else {
+                    return Ok(false);
+                };
+                let expected = slice_copy(slice_ref(&act_bwd, cu, "tc a1 row_b")?, a_idx, "tc a1 b")?;
+                if expected != Some(slice_copy(&walk_cid, ext_idx, "tc a1 ext_b")?) {
+                    return Ok(false);
+                }
+            }
+        }
+    }
+
+    // (A2) Two-sided step inverse cancellation on all classes.
+    for cid in 0..num_classes {
+        for a_idx in 0..n_arrows {
+            if let Some(d) = slice_copy(slice_ref(&act_fwd, cid, "tc a2 rf")?, a_idx, "tc a2 f")? {
+                if slice_copy(slice_ref(&act_bwd, d, "tc a2 rb")?, a_idx, "tc a2 bf")? != Some(cid)
+                {
+                    return Ok(false);
+                }
+            }
+            if let Some(d) = slice_copy(slice_ref(&act_bwd, cid, "tc a2 rb2")?, a_idx, "tc a2 b")? {
+                if slice_copy(slice_ref(&act_fwd, d, "tc a2 rf2")?, a_idx, "tc a2 fb")? != Some(cid)
+                {
+                    return Ok(false);
+                }
+            }
+        }
+    }
+
+    let eval_steps = |start_cid: usize, steps: &[WalkStep]| -> Result<Option<usize>, Refused> {
+        let mut cur = start_cid;
+        for &st in steps {
+            let next_opt = match st {
+                WalkStep::Fwd(a_idx) => {
+                    slice_copy(slice_ref(&act_fwd, cur, "tc eval rf")?, a_idx, "tc eval f")?
+                }
+                WalkStep::Bwd(a_idx) => {
+                    slice_copy(slice_ref(&act_bwd, cur, "tc eval rb")?, a_idx, "tc eval b")?
+                }
+            };
+            match next_opt {
+                Some(nx) => cur = nx,
+                None => return Ok(None),
+            }
+        }
+        Ok(Some(cur))
+    };
+
+    // (A3) Every supplied equation holds from every composable class in Q.
+    for (cid, rep) in class_min_walk.iter().enumerate() {
+        for eq in equations {
+            if rep.tgt == eq.left.src {
+                let lhs_end = eval_steps(cid, &eq.left.steps)?;
+                let rhs_end = eval_steps(cid, &eq.right.steps)?;
+                if lhs_end.is_none() || lhs_end != rhs_end {
+                    return Ok(false);
+                }
+            }
+        }
+    }
+
+    // (A4) Sample walks agree with step-action evaluation from [nil_{src}].
+    for sw in sample_walks {
+        let nil_src = FiniteWalk::nil(family, sw.src)?;
+        let Ok(nil_idx) = deriv_walks.binary_search(&nil_src) else {
+            return Ok(false);
+        };
+        let Ok(sw_idx) = deriv_walks.binary_search(sw) else {
+            return Ok(false);
+        };
+        let start_c = slice_copy(&walk_cid, nil_idx, "tc a4 start_c")?;
+        let sw_c = slice_copy(&walk_cid, sw_idx, "tc a4 sw_c")?;
+        if eval_steps(start_c, &sw.steps)? != Some(sw_c) {
+            return Ok(false);
+        }
+    }
+
+    Ok(true)
+}
+
+/// Verify `RespectsEquations E`, enumerate sampled walks up to `sample_max_len`, close
+/// `Congruence E` over intermediate walks up to `derivation_max_len`, and certify that
+/// the resulting quotient on `sample_walks` is the exact `RelatedWalk E` quotient
+/// (returning [`Refused::IncompleteCongruenceSearch`] whenever uncertified).
+pub fn related_closure_with_bounds(
+    family: &FiniteHFamily,
+    equations: &[WalkEquation],
+    sample_max_len: usize,
+    derivation_max_len: usize,
+) -> Result<RelatedClosureAudit, Refused> {
+    if sample_max_len > derivation_max_len {
+        return Err(Refused::InvalidModel {
+            reason: "derivation_max_len must be at least sample_max_len",
+        });
+    }
+    let eq_witnesses = verify_respects_equations(family, equations)?;
+    let walks = enumerate_bounded_walks(family, sample_max_len)?;
+    let deriv_walks = enumerate_bounded_walks(family, derivation_max_len)?;
+    let parent_deriv = close_congruence_on_table(family, equations, &deriv_walks)?;
+    let n_walks = walks.len();
+
+    let mut raw_root_to_sample_cid: BTreeMap<usize, usize> = BTreeMap::new();
+    let mut sample_rep_idx: Vec<usize> = Vec::new();
+    let mut sample_class_ids: Vec<usize> = Vec::with_capacity(n_walks);
+
+    for (s_idx, sw) in walks.iter().enumerate() {
+        let d_idx = deriv_walks.binary_search(sw).map_err(|_| Refused::InvalidModel {
+            reason: "sample walk missing from derivation walk table",
+        })?;
+        let d_root = uf_find(&parent_deriv, d_idx)?;
+        let scid = match raw_root_to_sample_cid.get(&d_root).copied() {
+            Some(c) => c,
+            None => {
+                let c = sample_rep_idx.len();
+                raw_root_to_sample_cid.insert(d_root, c);
+                sample_rep_idx.push(s_idx);
+                c
+            }
+        };
+        sample_class_ids.push(scid);
+    }
+    let num_sample_classes = sample_rep_idx.len();
+
+    // Certificate 1: free-groupoid normal-form confluence when all equations hold freely.
+    let mut all_eqs_free = true;
+    for eq in equations {
+        if eq.left.free_reduce(family)? != eq.right.free_reduce(family)? {
+            all_eqs_free = false;
+            break;
+        }
+    }
+    let cert1_ok = if all_eqs_free {
+        let mut reduced = Vec::with_capacity(n_walks);
+        for sw in &walks {
+            reduced.push(sw.free_reduce(family)?);
+        }
+        let mut exact_free = true;
+        for i in 0..n_walks {
+            let ci = slice_copy(&sample_class_ids, i, "cert1 ci")?;
+            let ri = slice_ref(&reduced, i, "cert1 ri")?;
+            for j in 0..n_walks {
+                let cj = slice_copy(&sample_class_ids, j, "cert1 cj")?;
+                let rj = slice_ref(&reduced, j, "cert1 rj")?;
+                if (ci == cj) != (ri == rj) {
+                    exact_free = false;
+                    break;
+                }
+            }
+            if !exact_free {
+                break;
+            }
+        }
+        exact_free
+    } else {
+        false
+    };
+
+    // Certificate 2: Todd-Coxeter finite groupoid step-action closure on deriv_walks.
+    let cert2_ok = if cert1_ok {
+        true
+    } else {
+        certify_todd_coxeter_groupoid_action(
+            family,
+            equations,
+            &deriv_walks,
+            &parent_deriv,
+            &walks,
+            derivation_max_len,
+        )?
+    };
+
+    if !cert1_ok && !cert2_ok {
+        return Err(Refused::IncompleteCongruenceSearch {
+            sample_max_len,
+            derivation_max_len,
+            upper_bound_classes: num_sample_classes,
+        });
+    }
+
+    // Precompute `walk_iso` for every sampled walk, verify `walkIso_append2` and `walkIso_reverse2`,
+    // and check that `walk_iso` is constant (witnessed by `WPath2`) on every certified `RelatedWalk` class!
     let mut walk_isos: Vec<FiniteWPath> = Vec::with_capacity(n_walks);
     for w in &walks {
         walk_isos.push(w.walk_iso(family)?);
@@ -1807,10 +2337,10 @@ pub fn related_closure_checked(
             congruence_2groupoid_failures =
                 ck_add(congruence_2groupoid_failures, 1, "walkIso_reverse2 failure")?;
         }
-        let root = uf_find(&parent, idx)?;
-        match class_iso_rep.get(&root) {
+        let scid = slice_copy(&sample_class_ids, idx, "audit scid")?;
+        match class_iso_rep.get(&scid) {
             None => {
-                class_iso_rep.insert(root, iso_w.clone());
+                class_iso_rep.insert(scid, iso_w.clone());
             }
             Some(rep_iso) => {
                 if rep_iso != iso_w || wpath2_between(rep_iso, iso_w)?.is_none() {
@@ -1821,10 +2351,11 @@ pub fn related_closure_checked(
         }
     }
 
-    // Check `walkIso_append2` and `RelatedWalk` horizontal composition on composable pairs within `max_len`.
+    // Check `walkIso_append2` and `RelatedWalk` horizontal composition on composable pairs within `sample_max_len`.
     for (i, u) in walks.iter().enumerate() {
         let iso_u = slice_ref(&walk_isos, i, "audit iso_u")?;
-        let ru = uf_find(&parent, i)?;
+        let cu = slice_copy(&sample_class_ids, i, "audit cu")?;
+        let rep_u_idx = slice_copy(&sample_rep_idx, cu, "audit rep_u_idx")?;
         for (j, v) in walks.iter().enumerate() {
             if u.tgt != v.src {
                 continue;
@@ -1838,11 +2369,13 @@ pub fn related_closure_checked(
                     ck_add(congruence_2groupoid_failures, 1, "walkIso_append2 failure")?;
             }
             if let Ok(uv_idx) = walks.binary_search(&uv) {
-                let rv = uf_find(&parent, j)?;
-                let ruv = uf_find(&parent, uv_idx)?;
-                let rep_u = slice_ref(&walk_isos, ru, "rep_u")?;
-                let rep_v = slice_ref(&walk_isos, rv, "rep_v")?;
-                let rep_uv = slice_ref(&walk_isos, ruv, "rep_uv")?;
+                let cv = slice_copy(&sample_class_ids, j, "audit cv")?;
+                let cuv = slice_copy(&sample_class_ids, uv_idx, "audit cuv")?;
+                let rep_v_idx = slice_copy(&sample_rep_idx, cv, "audit rep_v_idx")?;
+                let rep_uv_idx = slice_copy(&sample_rep_idx, cuv, "audit rep_uv_idx")?;
+                let rep_u = slice_ref(&walk_isos, rep_u_idx, "rep_u")?;
+                let rep_v = slice_ref(&walk_isos, rep_v_idx, "rep_v")?;
+                let rep_uv = slice_ref(&walk_isos, rep_uv_idx, "rep_uv")?;
                 if rep_u.comp_path(rep_v)? != *rep_uv {
                     congruence_2groupoid_failures =
                         ck_add(congruence_2groupoid_failures, 1, "RelatedWalk comp mismatch")?;
@@ -1851,7 +2384,7 @@ pub fn related_closure_checked(
         }
     }
 
-    // Build explicit `freeClosure` (on bounded walks) and `relatedClosure` (one arrow per `RelatedWalk` class)
+    // Build explicit `freeClosure` (on sampled walks) and `relatedClosure` (one arrow per certified `RelatedWalk` class)
     // and check natural-section and closed-walk `NonZeroPair` action equality across all three!
     let mut free_arrows = Vec::with_capacity(n_walks);
     for (idx, w) in walks.iter().enumerate() {
@@ -1862,9 +2395,12 @@ pub fn related_closure_checked(
             iso: iso_w.clone(),
         });
     }
-    let mut rel_arrows = Vec::with_capacity(class_iso_rep.len());
-    for (&root_idx, rep_iso) in &class_iso_rep {
-        let rep_walk = slice_ref(&walks, root_idx, "rel_arrows rep_walk")?;
+    let mut rel_arrows = Vec::with_capacity(num_sample_classes);
+    for (scid, &rep_idx) in sample_rep_idx.iter().enumerate() {
+        let rep_walk = slice_ref(&walks, rep_idx, "rel_arrows rep_walk")?;
+        let rep_iso = class_iso_rep.get(&scid).ok_or(Refused::InvalidModel {
+            reason: "missing class_iso_rep entry",
+        })?;
         rel_arrows.push(DeclaredFamilyArrow {
             src: rep_walk.src,
             tgt: rep_walk.tgt,
@@ -1874,7 +2410,6 @@ pub fn related_closure_checked(
 
     let secs_decl = enumerate_natural_sections(family)?;
 
-    // Check sections against every walk in `free_arrows` and every class in `rel_arrows`.
     let check_secs_on_arrows =
         |arrows: &[DeclaredFamilyArrow]| -> Result<Vec<Vec<(usize, usize)>>, Refused> {
             let mut pair_choices: Vec<Vec<(usize, usize)>> =
@@ -1903,8 +2438,8 @@ pub fn related_closure_checked(
                 for arr in arrows {
                     let sp = slice_copy(&sec, arr.src, "check_secs sp")?;
                     let tp = slice_copy(&sec, arr.tgt, "check_secs tp")?;
-                    let mx = slice_copy(&arr.iso.car.fwd, sp.0, "check_secs mx")?;
-                    let my = slice_copy(&arr.iso.car.fwd, sp.1, "check_secs my")?;
+                    let mx = slice_copy(arr.iso.car().fwd(), sp.0, "check_secs mx")?;
+                    let my = slice_copy(arr.iso.car().fwd(), sp.1, "check_secs my")?;
                     if (mx, my) != tp {
                         ok = false;
                         break;
@@ -1921,7 +2456,6 @@ pub fn related_closure_checked(
     let secs_rel = check_secs_on_arrows(&rel_arrows)?;
     let sections_match_across_all_three = secs_decl == secs_free && secs_free == secs_rel;
 
-    // Closed-walk `NonZeroPair` actions at each object `a`:
     let mut loop_actions_match_across_all_three = true;
     for obj_idx in 0..family.objects.len() {
         let mut walk_loop_maps: BTreeSet<Vec<((usize, usize), (usize, usize))>> = BTreeSet::new();
@@ -1943,8 +2477,12 @@ pub fn related_closure_checked(
     }
 
     Ok(RelatedClosureAudit {
+        sample_max_len,
+        derivation_max_len,
+        quotient_certified: true,
+        sample_class_ids,
         bounded_walks_count: n_walks,
-        congruence_classes_count: class_iso_rep.len(),
+        congruence_classes_count: num_sample_classes,
         equation_witnesses_count: eq_witnesses.len(),
         natural_sections_declared: secs_decl.len(),
         natural_sections_free_closure: secs_free.len(),
@@ -1954,6 +2492,17 @@ pub fn related_closure_checked(
         congruence_2groupoid_failures,
         walk_iso_descent_failures,
     })
+}
+
+/// Verify `RespectsEquations E` and build the certified `RelatedWalk E` quotient on walks
+/// up to `sample_max_len` using derivation search bound `max(sample_max_len, 4)`.
+pub fn related_closure_checked(
+    family: &FiniteHFamily,
+    equations: &[WalkEquation],
+    sample_max_len: usize,
+) -> Result<RelatedClosureAudit, Refused> {
+    let derivation_max_len = if sample_max_len > 4 { sample_max_len } else { 4 };
+    related_closure_with_bounds(family, equations, sample_max_len, derivation_max_len)
 }
 
 /// Summary of the Stage 4 `DER-14401` (`OWE-31`, `OWE-32`) heterogeneous family
@@ -2205,6 +2754,13 @@ impl BoolTable2 {
 
     /// Evaluate `b(x, y)` using checked bit-index arithmetic.
     pub fn eval(self, x: bool, y: bool) -> Result<bool, Refused> {
+        if self.mask >= 16 {
+            return Err(Refused::DomainBound {
+                param: "bool_table2_mask",
+                given: usize::from(self.mask),
+                max: 15,
+            });
+        }
         let bx = ck_mul(usize::from(x), 2, "BoolTable2 bx")?;
         let idx = ck_add(bx, usize::from(y), "BoolTable2 idx")?;
         let shift = ck_u32(idx, "BoolTable2 shift")?;
@@ -2314,13 +2870,14 @@ pub fn iso_of_bit(bit: bool) -> Result<FiniteWPath, Refused> {
 
 /// Extract the carrier-flip bit `bitOfIso K := (K.car.fwd[0] == 1)` from `K : WPath xorPres xorPres`.
 pub fn bit_of_iso(k: &FiniteWPath) -> Result<bool, Refused> {
+    k.validate_checked()?;
     let xor = stage3_xor_obs();
-    if k.src != xor || k.tgt != xor {
+    if *k.src() != xor || *k.tgt() != xor {
         return Err(Refused::InvalidModel {
             reason: "bit_of_iso requires a self-path on xor_obs",
         });
     }
-    let img0 = slice_copy(&k.car.fwd, 0, "bit_of_iso car.fwd[0]")?;
+    let img0 = slice_copy(k.car().fwd(), 0, "bit_of_iso car.fwd[0]")?;
     match img0 {
         0 => Ok(false),
         1 => Ok(true),
@@ -2731,4 +3288,97 @@ pub fn run_monoidal_associator_census() -> Result<MonoidalAssociatorCensusSummar
         strictification_flips_readout_verified,
         negative_fixtures_verified,
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn internal_defense_in_depth_rejects_invalid_compact_cells_and_2cells() {
+        // 1. Non-bijective constant map `[0; 6]` on size 2 rejected by `check_aut_group_coherence`:
+        let bad_const = CompactWPath {
+            src_tag: 0,
+            tgt_tag: 0,
+            car: CompactBij {
+                size: 2,
+                fwd: [0; 6],
+                bwd: [0; 6],
+            },
+            res: CompactBij::refl(2).expect("refl2"),
+        };
+        assert!(bad_const.validate_checked().is_err());
+        assert!(check_aut_group_coherence(&[bad_const], 2, 2).is_err());
+
+        // 2. Inconsistent `bwd` inverse rejected by `CompactBij::trans` and `check_aut_group_coherence`:
+        let bad_bwd = CompactBij {
+            size: 2,
+            fwd: [1, 0, 0, 0, 0, 0],
+            bwd: [0, 1, 0, 0, 0, 0],
+        };
+        let ok_id = CompactBij::refl(2).expect("refl2");
+        assert!(bad_bwd.trans(&ok_id).is_err());
+
+        // 3. Fabricated identity-to-swap 2-cell rejected by `compact_trans2`:
+        let id_cell = CompactWPath::id_cell(0, 2, 2).expect("id_cell");
+        let swap_cell = CompactWPath::new_checked(
+            0,
+            0,
+            CompactBij::from_slice(&[1, 0]).expect("swap"),
+            CompactBij::refl(2).expect("refl2"),
+        )
+        .expect("swap_cell");
+        assert_eq!(compact_wpath2_between(&id_cell, &swap_cell), Ok(None));
+        let forged_2cell = CompactWPath2 {
+            left: id_cell,
+            right: swap_cell,
+            car_htpy: [0, 1, 0, 0, 0, 0],
+            res_htpy: [0, 1, 0, 0, 0, 0],
+        };
+        assert!(forged_2cell.validate_checked().is_err());
+        assert!(compact_trans2(&forged_2cell, &compact_refl2(&swap_cell)).is_err());
+
+        // 4. Nonparallel object-tag endpoints rejected by `compact_hcomp2`:
+        let c01 = CompactWPath::new_checked(
+            0,
+            1,
+            CompactBij::refl(2).expect("r2"),
+            CompactBij::refl(2).expect("r2"),
+        )
+        .expect("c01");
+        let c02 = CompactWPath::new_checked(
+            0,
+            2,
+            CompactBij::refl(2).expect("r2"),
+            CompactBij::refl(2).expect("r2"),
+        )
+        .expect("c02");
+        let c13 = CompactWPath::new_checked(
+            1,
+            3,
+            CompactBij::refl(2).expect("r2"),
+            CompactBij::refl(2).expect("r2"),
+        )
+        .expect("c13");
+        let c24 = CompactWPath::new_checked(
+            2,
+            4,
+            CompactBij::refl(2).expect("r2"),
+            CompactBij::refl(2).expect("r2"),
+        )
+        .expect("c24");
+        let nonparallel_a = CompactWPath2 {
+            left: c01,
+            right: c02,
+            car_htpy: [0, 1, 0, 0, 0, 0],
+            res_htpy: [0, 1, 0, 0, 0, 0],
+        };
+        let nonparallel_b = CompactWPath2 {
+            left: c13,
+            right: c24,
+            car_htpy: [0, 1, 0, 0, 0, 0],
+            res_htpy: [0, 1, 0, 0, 0, 0],
+        };
+        assert!(compact_hcomp2(&nonparallel_a, &nonparallel_b).is_err());
+    }
 }

@@ -16,12 +16,12 @@ use omega_codex_kernels::spine::information::cohomology_stage5::{
 };
 use omega_codex_kernels::spine::information::quantum_stage6::{
     audit_candidate_readouts, audit_quadratic_path_holonomy, build_quad_diamond_graph,
-    build_quad_middle_graph, build_time_sliced_lattice_graph, checked_sym_range_i64, ck_abs_i128,
-    ck_abs_i64, ck_add, ck_add_i128, ck_add_i64, ck_div, ck_div_i128, ck_div_i64, ck_gcd_i64,
-    ck_i128_from_i64, ck_i128_from_usize, ck_i64_from_i128, ck_i64_from_usize, ck_mul,
-    ck_mul_i128, ck_mul_i64, ck_neg_i128, ck_neg_i64, ck_rem, ck_rem_euclid_i128, ck_rem_i128,
-    ck_rem_i64, ck_shl_usize, ck_shr_usize, ck_sub, ck_sub_i128, ck_sub_i64, ck_u32,
-    ck_u8_from_usize, ck_usize_from_i128, ck_usize_from_i64, ck_usize_from_u8,
+    build_quad_middle_graph, build_time_sliced_lattice_graph, check_l1_probe_indep_grid,
+    checked_sym_range_i64, ck_abs_i128, ck_abs_i64, ck_add, ck_add_i128, ck_add_i64, ck_div,
+    ck_div_i128, ck_div_i64, ck_gcd_i64, ck_i128_from_i64, ck_i128_from_usize, ck_i64_from_i128,
+    ck_i64_from_usize, ck_mul, ck_mul_i128, ck_mul_i64, ck_neg_i128, ck_neg_i64, ck_rem,
+    ck_rem_euclid_i128, ck_rem_i128, ck_rem_i64, ck_shl_usize, ck_shr_usize, ck_sub, ck_sub_i128,
+    ck_sub_i64, ck_u32, ck_u8_from_usize, ck_usize_from_i128, ck_usize_from_i64, ck_usize_from_u8,
     exhaust_classical_retraction_census, hamming_weight_bits, q_coupled_form,
     replay_l1_pair_two_moves, run_quad_form_729_census, verify_dephase_and_phase_sum_n2_n3,
     verify_observation_identity_vs_mixing, verify_q_coupled_sq_completion, z2_xor_vec,
@@ -424,6 +424,15 @@ fn stage6_checked_arithmetic_and_model_refusal_paths() {
     assert_eq!(ck_div(1, 0, "u_div"), Err(Refused::Overflow { op: "u_div" }));
     assert_eq!(ck_rem(1, 0, "u_rem"), Err(Refused::Overflow { op: "u_rem" }));
     assert_eq!(ck_shl_usize(1, 128, "u_shl"), Err(Refused::Overflow { op: "u_shl" }));
+    assert_eq!(
+        ck_shl_usize(1usize << (usize::BITS - 1), 1, "u_shl_hi"),
+        Err(Refused::Overflow { op: "u_shl_hi" })
+    );
+    assert_eq!(
+        ck_shl_usize(usize::MAX, 1, "u_shl_max"),
+        Err(Refused::Overflow { op: "u_shl_max" })
+    );
+    assert_eq!(ck_shl_usize(0, 7, "u_shl_zero"), Ok(0));
     assert_eq!(ck_shr_usize(1, 128, "u_shr"), Err(Refused::Overflow { op: "u_shr" }));
     assert_eq!(ck_u8_from_usize(256, "u8_conv"), Err(Refused::Overflow { op: "u8_conv" }));
     assert_eq!(ck_usize_from_u8(7, "u8_to_u"), Ok(7));
@@ -478,6 +487,10 @@ fn stage6_checked_arithmetic_and_model_refusal_paths() {
         replay_l1_pair_two_moves(2, 0),
         Err(Refused::InvalidModel { .. })
     ));
+    assert!(matches!(
+        check_l1_probe_indep_grid((1, 0), (0, 1), 0),
+        Err(Refused::InvalidModel { .. })
+    ));
     assert_eq!(
         GaussMat::pure_density(&[]),
         Err(Refused::DomainBound {
@@ -491,6 +504,9 @@ fn stage6_checked_arithmetic_and_model_refusal_paths() {
         Err(Refused::InvalidModel { .. })
     ));
     let m2 = GaussMat::pure_density(&[CheckedGaussInt::ONE, CheckedGaussInt::ZERO]).expect("m2");
+    assert_eq!(m2.dim(), 2);
+    assert_eq!(m2.entries().len(), 2);
+    assert_eq!(m2.validate_checked(), Ok(()));
     assert!(matches!(
         m2.quad_re(&[CheckedGaussInt::ONE]),
         Err(Refused::InvalidModel { .. })
@@ -547,6 +563,18 @@ fn stage6_checked_arithmetic_and_model_refusal_paths() {
         hamming_weight_bits(&[0, 3]),
         Err(Refused::InvalidModel { .. })
     ));
+    let cap_ctxs: Vec<Vec<usize>> = (0..MAX_EXHAUSTIVE_RETRACT_CTXS)
+        .map(|i| vec![i % 4, (i + 1) % 4])
+        .collect();
+    let cap_sys = Z2CechSystem::from_contexts_checked(4, cap_ctxs).expect("cap sys");
+    let cap_ret = ClassicalZ2Retraction::from_system_checked(&cap_sys).expect("cap ret");
+    assert_eq!(cap_ret.sys().num_ctxs, MAX_EXHAUSTIVE_RETRACT_CTXS);
+    assert_eq!(cap_ret.analysis().num_ctxs, MAX_EXHAUSTIVE_RETRACT_CTXS);
+    assert_eq!(cap_ret.validate_checked(), Ok(()));
+    let cap_cen = exhaust_classical_retraction_census("cap7", &cap_sys).expect("cap7 census");
+    assert_eq!(cap_cen.total_targets, 1usize << MAX_EXHAUSTIVE_RETRACT_CTXS);
+    assert!(cap_cen.xor_linear_on_all_pairs);
+
     let big_ctxs: Vec<Vec<usize>> = (0..=MAX_EXHAUSTIVE_RETRACT_CTXS)
         .map(|i| vec![i % 4])
         .collect();

@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/LeftTailMinimality.lean",
-  "source_sha256": "8e32d516dea98d3ec2b356bf4bb6ca95ab5b3272a246d8352de60cebe0abfa15",
+  "source_sha256": "05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e",
   "direct_imports": {
     "lean4/research/unnamed_structure/C6/OrientationPrice.lean": "51bd37ea3629b057d07eea476eb0d81de7eaf11c2a0a122d44229299095ff0e0",
     "lean4/research/unnamed_structure/C3/ApartnessFibres.lean": "cdfa6aa60e83062c7d7a08be3dc2332b8495a10e74bb9d78c0f4b0983d22b1e6",
@@ -31,7 +31,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 34,
+  "theorems_checked": 35,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -87,6 +87,7 @@
     "cand4_absorbing_not_free": [],
     "cand4_growing_no_two_cover": [],
     "cand4_full_swap_fixes_empty": [],
+    "partnerUnique_uniform_ends_implies_uniqueChoiceBool": [],
     "localBill_gives_ends": [],
     "interpretsU0_iff": [
       "propext",
