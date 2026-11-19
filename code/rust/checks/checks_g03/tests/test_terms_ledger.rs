@@ -67,7 +67,7 @@ fn banned_phrases() -> [&'static str; 37] {
 }
 
 #[test]
-fn stage_9_numbers_retirements_and_row_invariants() -> Result<(), String> {
+fn stage_10_numbers_retirements_and_row_invariants() -> Result<(), String> {
     assert_eq!(RETIRED_TERMS.len(), 26);
 
     let src = Source::repo();
@@ -113,7 +113,7 @@ fn stage_9_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 422);
+    assert_eq!(s.main_line_nodes, 424);
     assert_eq!(s.main_line_distinct_terms, 75);
     assert_eq!(s.main_line_open_terms, 54);
     assert_eq!(s.main_line_retired_terms, 21);
@@ -211,7 +211,7 @@ fn stage_9_numbers_retirements_and_row_invariants() -> Result<(), String> {
     assert_eq!(s.catalog_terms, 114);
     assert_eq!(s.catalog_open_terms, 88);
     assert_eq!(s.catalog_retired_terms, 26);
-    assert_eq!(s.s0_lean_core_host_holders, 975);
+    assert_eq!(s.s0_lean_core_host_holders, 977);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2591);
     assert_eq!(s.ready_obligations, 2235);
@@ -661,6 +661,15 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "experiments/swarm3/problems/learning_swarm_01_at_most_n_probe_count.md",
         "experiments/swarm3/problems/learning_swarm_02_rung_demand_and_class_count.md",
         "experiments/swarm3/problems/learning_swarm_03_heldout_32_manifest.md",
+        "code/rust/src/spine/own_language_stage10.rs",
+        "code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs",
+        "code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs",
+        "lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean",
+        "lean4/WitnessedDifference/ReachCheckerAsReach.lean",
+        "dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md",
+        "experiments/swarm3/families/self_improvement.md",
+        "experiments/swarm3/problems/self_improvement_01_adoption_gate_and_diagonal.md",
+        "experiments/swarm3/problems/self_improvement_02_reach_checker_as_reach.md",
     ] {
         let text = src
             .read_text(rel)?

@@ -11,7 +11,7 @@ Stage 10 registration on Rung `R7` (`DER-14900`, `DER-14901`) of [`codex_spine.m
 
 - **Rust replay module:** [`own_language_stage10.rs`](../../../code/rust/src/spine/own_language_stage10.rs) (`0` floats, 100% `checked_*` / `try_from` arithmetic with SHA-256 refusal receipts)
 - **Check suites:** [`test_self_improvement_stage10.rs`](../../../code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs) (`6` suites) and [`test_self_improvement_stage10_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs) (`12` killed statement mutations, `6` per module)
-- **External `swarm3` run (`-ExecuteCandidates` OFF):** `20261119-011239-self_improvement_02_reach_checker_as_reach-44d2e394` (`6` launches, `gpt-6.2-sol` + `gpt-6.2-astra`, `$1.504830`)
+- **External `swarm3` run (`-ExecuteCandidates` OFF):** `20261119-011239-self_improvement_02_reach_checker_as_reach-44d2e394` (`6` launches across 2 external candidates, `$1.504830`)
 
 ## 2. Held-Out-Hash-Bound Self-Update Adoption Gate & Unanchored Diagonal Obstruction (`DER-14900`, `R7`)
 
