@@ -638,6 +638,79 @@ pub static RETIRED_TERMS: &[RetirementReceipt] = &[
             rust_replay: "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
         }),
     },
+    RetirementReceipt {
+        term: "at_most_n_probe_count_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14850",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "417e28855eaa9bfd224a78b6dc44669ab785174a",
+            lean_file: "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+            lean_theorems: &[
+                "atMostNBound_eq_promisedCount",
+                "atMostClasses_iff_information_le",
+                "at_most_n_upper_bound",
+                "exactly_n_upper_bound",
+                "two_colorings_of_few_links",
+                "at_most_n_lower_bound",
+                "exactly_n_lower_bound_lt",
+                "at_most_n_cost_exact",
+                "exactly_n_cost_exact",
+                "closureEval_insufficient_at_n3_N2",
+                "capped_proto_18_cell_census",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "demand_decidability_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14851",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "417e28855eaa9bfd224a78b6dc44669ab785174a",
+            lean_file: "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+            lean_theorems: &[
+                "mem_allWfContexts_iff",
+                "separableGeneralBool_iff_separable",
+                "collapsedGeneralBool_iff_collapsed",
+                "honourGeneralBool_iff_honour",
+                "demandAtPairGeneralBool_iff_demand",
+                "hasDemandGeneralBool_iff_hasDemand",
+                "firstDemandIndexGeneralOpt_eq_some_iff_isFirstDemandIndex",
+                "binary_form_separates_general_from_unary_demand",
+                "mixed_arity_and_binary_data3_censuses",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+        }),
+    },
+    RetirementReceipt {
+        term: "class_count_representative_length_terms",
+        fate: RetiredFate::DischargedBy {
+            derivation: "DER-14851",
+        },
+        evidence: Some(RetirementEvidence {
+            commit: "417e28855eaa9bfd224a78b6dc44669ab785174a",
+            lean_file: "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+            lean_theorems: &[
+                "collapsed_equivalence",
+                "reps_iff_noDupCompleteReps",
+                "mapToRep_inj",
+                "reps_length_le",
+                "class_rep_list_length_eq",
+                "nodup_complete_reps_length_eq",
+                "reps_canonReps",
+                "reps_length_eq_classCount",
+                "classCount_iso",
+                "holdsTwo_iff_two_le_classCount",
+                "rep_list_length_invariance_fixture",
+            ],
+            host_soundness_deps: &["propext", "Quot.sound"],
+            rust_replay: "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+        }),
+    },
 ];
 
 /// Rendered fate of one catalog term row.

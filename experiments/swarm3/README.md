@@ -28,7 +28,8 @@ The runner knows no mathematics. The prompt it sends is two files joined:
 | `problems/<family>_<topic>.md` | One frozen claim. Its line `FAMILY: <name>` picks the family file. |
 
 Families now: [phase_kernels](families/phase_kernels.md) (finite cyclic sites, the
-quantum intake) and [none](families/none.md) (no background; calibration runs).
+quantum intake), [learning_swarm](families/learning_swarm.md) (Stage 9 receipt-keeping
+learning swarm, R4/R7/B-GOV), and [none](families/none.md) (no background; calibration runs).
 To add a family, write `families/<name>.md` (lower case, digits and `_` only) and
 start each of its problems with `FAMILY: <name>`. Do not touch `contract.md` or the
 runner for a new family. A problem that names no family, two families, or a missing
@@ -162,3 +163,11 @@ Output is truncated/rejected after collection; this is not a hard streaming memo
 cap. The runner supplies no filesystem, memory or network isolation. A separate
 restricted executor and a verifier-owned claim/witness adapter remain the next
 engineering steps before automatic promotion of any result.
+
+## Stage 9 frozen 32-obligation held-out binding
+
+- Canonical 32-obligation specification: [problems/learning_swarm_03_heldout_32_manifest.md](problems/learning_swarm_03_heldout_32_manifest.md)
+- `manifest_file_sha256`: `107dc2764c6c27fbb1624135c84777498c10247a6f39fdbc0657c017952ef049`
+- `adaptive_16_ids_sha256`: `d98f1e09d06e7bb8a07a183541cac53c595195cd0e1788242b504112054c29f3`
+- `heldout_16_ids_sha256`: `3c4146c3940d2b1f692543d8d721476b4820108a71dfbc82ff277da6825f28dc`
+- `manifest_32_ids_sha256`: `82ab771c77db0236b865413a591765c6e318226acb1ac59aac554711e00083a7`

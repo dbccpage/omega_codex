@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3543 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3546 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3543 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3546 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3543 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3546 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3543 | 100.0% |
-| Unconditionally Perfected Nodes | 735 | 20.7% |
+| Total Derivation DAG Nodes Audited | 3546 | 100.0% |
+| Unconditionally Perfected Nodes | 738 | 20.8% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 23 | 0.6% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2785 | 78.6% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2785 | 78.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 213 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 216 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 208 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -4997,7 +4997,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (30 Nodes)
+### Layer: 5_INTERNAL_METATHEORY (31 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -5912,6 +5912,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-14852` — LEARNING-SWARM-STAGE9-CLAIM-LEDGER-CONTRACT: Receipt-keeping swarm claim ledger contract, zero-silence abstention accounting, frozen held-out non-leakage, and Woland checker separation
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs', 'code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 0_HOST_AND_ADMISSIONS (5 Nodes)
 
 #### `OWE-01` — S0-HOST-SUBSTRATE: Constructive Type-Theoretic Host Substrate (S0)
@@ -5931,7 +5941,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 969.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 975.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -11117,8 +11127,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission at_most_n_probe_count...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-122, DER-101 ...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['at_most_n_probe_count_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission at_most_n_probe_count_terms stays a named hypothesis until the discharge condition is met.
@@ -11126,9 +11134,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: The probe count under a class-count promise is admitted as a hypothesis for n and N beyond the finite game model, with the protocol and rule supplied as external functions. Discharge: A core-only Lean theorem for every n and N equating the worst-case probe cost over actors with at most N classes to N(N-1)/2+(n-N)(N-1), or a carried countermodel at one pair (n, N).
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['at_most_n_probe_count_terms'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11213,8 +11221,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission demand_decidability_t...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-136, DER-106 ...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['demand_decidability_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission demand_decidability_terms stays a named hypothesis until the discharge condition is met.
@@ -11222,9 +11228,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: Decidability of HasDemand at a regime is admitted as an instance argument or excluded middle on HasDemand until an enumeration over well-formed contexts is carried. Discharge: A core-only Lean function demandDecide with a theorem demandDecide S r = true iff HasDemand S r for every declared Stake S and RungRegime r.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['demand_decidability_terms'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11499,8 +11505,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission class_count_represent...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-137, DER-106 ...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['class_count_representative_length_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission class_count_representative_length_terms stays a named hypothesis until the discharge condition is met.
@@ -11508,9 +11512,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: Equal length of two representative lists of one regime is used only through excluded middle on collapse over every well formed context, or a supplied decision of collapse. Discharge: A core-only Lean theorem that any two representative lists of one RungRegime have equal length, or a carried regime with two such lists of different lengths.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['class_count_representative_length_terms'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -42348,7 +42352,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (102 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (104 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -46129,6 +46133,26 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 23 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs', 'code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-14850` — LEARNING-SWARM-STAGE9-AT-MOST-N-PROBE-COUNT: Constructive at-most-N probe acquisition protocol, Chartrand-Geller lower bound, and 18-cell census discharging OWE-19 on R4
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 63 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs', 'code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-14851` — LEARNING-SWARM-STAGE9-RUNG-DEMAND-AND-CLASS-COUNT: Constructive general-arity rung demand decidability and representative-list class-count invariance discharging OWE-21 and OWE-27 on R7
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs', 'code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -62652,6 +62676,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-14800` | `REASONING-STAGE8-ENGINE-GATES-AND-ADVERSARIAL-SOUNDNESS` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 49 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14801` | `REASONING-STAGE8-TRANSCRIPT-EVALUATOR-CONVERSE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14802` | `REASONING-STAGE8-UNARY-CHECK-CONVERSE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 23 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14850` | `LEARNING-SWARM-STAGE9-AT-MOST-N-PROBE-COUNT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14851` | `LEARNING-SWARM-STAGE9-RUNG-DEMAND-AND-CLASS-COUNT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14852` | `LEARNING-SWARM-STAGE9-CLAIM-LEDGER-CONTRACT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 26 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

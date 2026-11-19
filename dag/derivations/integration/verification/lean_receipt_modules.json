@@ -6953,6 +6953,37 @@
         "WitnessedDifference.RungIso"
       ],
       "receipt": "dag/derivations/witnessed_difference/wdp_unary_check_converse_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.AtMostNProbeCount",
+      "namespace": "WitnessedDifference.AtMostNProbeCount.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.ProbeAcquisition",
+        "WitnessedDifference.TranscriptEvaluatorConverse"
+      ],
+      "receipt": "dag/derivations/witnessed_difference/wdp_at_most_n_probe_count_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.RungDemandAndClassCount",
+      "namespace": "WitnessedDifference.RungDemandAndClassCount.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "WitnessedDifference.RungIso",
+        "WitnessedDifference.UnaryCheckConverse",
+        "WitnessedDifference.TwoNessFloor"
+      ],
+      "receipt": "dag/derivations/witnessed_difference/wdp_rung_demand_and_class_count_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.SwarmClaimLedgerContract",
+      "namespace": "WitnessedDifference.SwarmClaimLedgerContract.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [
+        "Reasoning.ClaimTerms",
+        "WitnessedDifference.EngineReasoningGates"
+      ],
+      "receipt": "dag/derivations/witnessed_difference/wdp_swarm_claim_ledger_contract_verification.json"
     }
   ]
 }

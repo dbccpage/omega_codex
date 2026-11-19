@@ -1,0 +1,252 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+  "source_sha256": "b6ff5a1fc89f68311a610342cc2b7a49b15498860ce58a1f677ac944a4eeefed",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
+    "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+    "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
+    "lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean": "2fd354bdf43b6ac222de1cc733b706b63e0c8f6ad4e3fee0d60aebbac5275503"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 63,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "atMostNBound_eq_promisedCount": [],
+    "atMostClasses_iff_information_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "atMostClasses_of_exactlyClasses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findIdxNat_lt_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findIdxNat_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_bounded_coloring_of_atMostClasses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "atMostClasses_of_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getD_mem_of_lt": [
+      "propext"
+    ],
+    "getD_append_left": [
+      "propext"
+    ],
+    "getD_append_singleton_eq": [
+      "propext"
+    ],
+    "nodup_map_range": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_mul_choose2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "choose2_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "subBound_mono_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runState_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "promiseCompleteTrAux_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "promiseCompleteTrAux_fst_gen": [
+      "propext"
+    ],
+    "promiseCompleteTrAux_fst": [
+      "propext"
+    ],
+    "probePotential_le_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "validProbeRun_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "validProbeRun_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "validProbeRun_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getD_findIdxNat": [
+      "propext"
+    ],
+    "rep_inj_of_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "at_most_n_upper_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exactly_n_upper_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_add_init": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_add_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_add_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_add_lt_implies_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_add_le_of_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_add_sub_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_range_indicator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_foldr_append_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allBoundedLists_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getD_map_range": [
+      "propext"
+    ],
+    "canSeparateBool_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "consistent_runP_of_advRun": [
+      "propext"
+    ],
+    "advRun_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "surjOn_to_exactlyClasses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "missingColors_nil_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_surj_coloring": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_classMembers_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_allPairs_indicator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_linksBetween": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_range_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_pair_sizes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_of_mem_del": [
+      "propext"
+    ],
+    "ne_of_mem_del_nodup": [
+      "propext"
+    ],
+    "nodup_del_of_nodup": [
+      "propext"
+    ],
+    "numClasses_cls_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_le_dd_implies_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_colorings_of_few_links": [
+      "propext",
+      "Quot.sound"
+    ],
+    "at_most_n_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exactly_n_lower_bound_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "at_most_n_cost_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exactly_n_cost_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cls_eq_id_of_all_false": [],
+    "cls_cons_self_true": [],
+    "cls_eq_id_of_false_or_diag": [],
+    "canSeparateBool_two_three_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closureEval_insufficient_at_n3_N2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "capped_proto_18_cell_census": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

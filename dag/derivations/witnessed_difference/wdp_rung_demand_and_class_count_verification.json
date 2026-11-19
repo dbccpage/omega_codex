@@ -1,0 +1,165 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+  "source_sha256": "62648abedc26661fd7dc3a8998681d3bc15a218438867f83a70cecc640870f9e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
+    "lean4/WitnessedDifference/UnaryCheckConverse.lean": "3ea9d48d463edfa613a0192264d75b08a2c4c391da92e85be807c4a267e3a165",
+    "lean4/WitnessedDifference/TwoNessFloor.lean": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
+    "lean4/WitnessedDifference/TwoNessFloor.lean": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe",
+    "lean4/WitnessedDifference/UnaryCheckConverse.lean": "3ea9d48d463edfa613a0192264d75b08a2c4c391da92e85be807c4a267e3a165",
+    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+    "lean4/WitnessedDifference/WdpBatch11.lean": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 35,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mem_foldr_append_ctx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allSlotOptions_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allSlotLists_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allWfContexts_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bne_decide_iff_not_iff": [
+      "propext"
+    ],
+    "separableGeneralBool_iff_separable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsedGeneralBool_iff_collapsed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "honourGeneralBool_iff_honour": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demandAtPairGeneralBool_iff_demand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasDemandGeneralBool_iff_hasDemand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstDemandIndexGeneralOpt_eq_some_iff_isFirstDemandIndex": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasDemandGeneralBool_eq_orderedHasDemandBool_of_allUnary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasDemandGeneralBool_eq_hasDemandBool_of_symmetric": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed_equivalence": [
+      "propext"
+    ],
+    "pairwise_separable_iff": [
+      "propext"
+    ],
+    "reps_iff_noDupCompleteReps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mapToRep_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mapToRep_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_map_inj_on": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reps_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "class_rep_list_length_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_complete_reps_length_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasEarlierCollapsedBool_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasEarlierCollapsedBool_false_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_canonRep_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_range_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reps_canonReps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reps_length_eq_classCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "classCount_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "classCount_le_data": [
+      "propext",
+      "Quot.sound"
+    ],
+    "classCount_pos_of_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holdsTwo_iff_two_le_classCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_form_separates_general_from_unary_demand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rep_list_length_invariance_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixed_arity_and_binary_data3_censuses": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

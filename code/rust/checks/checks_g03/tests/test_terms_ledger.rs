@@ -67,8 +67,8 @@ fn banned_phrases() -> [&'static str; 37] {
 }
 
 #[test]
-fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
-    assert_eq!(RETIRED_TERMS.len(), 23);
+fn stage_9_numbers_retirements_and_row_invariants() -> Result<(), String> {
+    assert_eq!(RETIRED_TERMS.len(), 26);
 
     let src = Source::repo();
     for rec in RETIRED_TERMS {
@@ -113,10 +113,10 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 420);
+    assert_eq!(s.main_line_nodes, 423);
     assert_eq!(s.main_line_distinct_terms, 75);
-    assert_eq!(s.main_line_open_terms, 57);
-    assert_eq!(s.main_line_retired_terms, 18);
+    assert_eq!(s.main_line_open_terms, 54);
+    assert_eq!(s.main_line_retired_terms, 21);
 
     let expected_rungs = [
         ("R1", 7usize),
@@ -139,10 +139,10 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
         ("R1", 5usize),
         ("R2", 10usize),
         ("R3", 19usize),
-        ("R4", 13usize),
+        ("R4", 12usize),
         ("R5", 9usize),
         ("R6", 15usize),
-        ("R7", 19usize),
+        ("R7", 17usize),
     ];
     for (rung, expected) in expected_open_rungs {
         assert_eq!(
@@ -195,14 +195,26 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
         s.main_line_open_terms <= 57,
         "Stage 8 drops main-line OPEN to <= 57"
     );
+    assert!(
+        s.per_rung_open_terms.get("R4").copied().unwrap_or(usize::MAX) <= 12,
+        "Stage 9 exit requires R4 OPEN <= 12"
+    );
+    assert!(
+        s.per_rung_open_terms.get("R7").copied().unwrap_or(usize::MAX) <= 17,
+        "Stage 9 exit requires R7 OPEN <= 17"
+    );
+    assert!(
+        s.main_line_open_terms <= 54,
+        "Stage 9 drops main-line OPEN to <= 54"
+    );
 
     assert_eq!(s.catalog_terms, 114);
-    assert_eq!(s.catalog_open_terms, 91);
-    assert_eq!(s.catalog_retired_terms, 23);
-    assert_eq!(s.s0_lean_core_host_holders, 973);
+    assert_eq!(s.catalog_open_terms, 88);
+    assert_eq!(s.catalog_retired_terms, 26);
+    assert_eq!(s.s0_lean_core_host_holders, 976);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2594);
-    assert_eq!(s.ready_obligations, 2238);
+    assert_eq!(s.open_obligations, 2591);
+    assert_eq!(s.ready_obligations, 2235);
 
     assert_eq!(ledger.rows.len(), 114);
     let mut main_line_row_count: usize = 0;
@@ -236,7 +248,7 @@ fn stage_8_numbers_retirements_and_row_invariants() -> Result<(), String> {
         }
     }
     assert_eq!(main_line_row_count, 75);
-    assert_eq!(retired_row_count, 23);
+    assert_eq!(retired_row_count, 26);
     Ok(())
 }
 
@@ -638,6 +650,17 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "experiments/swarm3/families/reasoning_gates.md",
         "experiments/swarm3/problems/reasoning_gates_01_four_gates_and_five_adversaries.md",
         "experiments/swarm3/problems/reasoning_gates_02_evaluator_and_unary_converse_prices.md",
+        "code/rust/src/spine/information/learning_swarm_stage9.rs",
+        "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+        "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
+        "lean4/WitnessedDifference/AtMostNProbeCount.lean",
+        "lean4/WitnessedDifference/RungDemandAndClassCount.lean",
+        "lean4/WitnessedDifference/SwarmClaimLedgerContract.lean",
+        "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md",
+        "experiments/swarm3/families/learning_swarm.md",
+        "experiments/swarm3/problems/learning_swarm_01_at_most_n_probe_count.md",
+        "experiments/swarm3/problems/learning_swarm_02_rung_demand_and_class_count.md",
+        "experiments/swarm3/problems/learning_swarm_03_heldout_32_manifest.md",
     ] {
         let text = src
             .read_text(rel)?
