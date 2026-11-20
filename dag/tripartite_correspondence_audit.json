@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3667 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 769 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2875 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3670 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 769 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2878 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 769 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 427 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2559 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 769 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 429 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2550 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3667,
+    "total_nodes": 3670,
     "perfected_count": 769,
     "conditionally_perfected_count": 23,
-    "non_perfected_count": 2875,
+    "non_perfected_count": 2878,
     "bucket_counts": {
-      "DERIVED": 966,
+      "DERIVED": 969,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 916,
+      "lean_verified": 919,
       "lean_partial": 3,
       "lean_missing": 2748,
       "checks_present": 967,
-      "checks_missing": 2700,
+      "checks_missing": 2703,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 427,
-      "prose_documented": 3667,
+      "rust_mechanized": 429,
+      "prose_documented": 3670,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 952
     },
-    "lean_formalized_total_theorems": 19678,
-    "lean_formalized_total_modules": 714,
+    "lean_formalized_total_theorems": 19737,
+    "lean_formalized_total_modules": 717,
     "unique_rust_checks": 652,
     "nodes_with_rust_checks_count": 967,
     "rust_verified": true,
-    "rust_files_present": 4119,
-    "rust_mechanized_nodes_count": 427
+    "rust_files_present": 4198,
+    "rust_mechanized_nodes_count": 429
   },
   "perfected_nodes": [
     "DER-52",
@@ -3723,7 +3723,10 @@
     "DER-16117",
     "DER-16118",
     "DER-16119",
-    "DER-16120"
+    "DER-16120",
+    "DER-16039",
+    "DER-16040",
+    "DER-16041"
   ],
   "nodes": [
     {
@@ -10038,10 +10041,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md"
+            "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+            "dag/derivations/06_wdp/visible_trace_and_component_gluing.md"
           ],
           "research_map_refs": [
             "N19",
@@ -39720,7 +39724,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/src/checks/checks_g07/tests/test_lggr_collision_recovery.rs",
-              "commit": "45b1ae892e16d503bc1cc9b2845d22c191acdda7",
+              "commit": "fbf801547cf2d8e20534bf470255cd37daa5e6db",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -42185,14 +42189,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-23). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16039."
       ],
       "facets": {
         "lean_4": {
@@ -42226,9 +42228,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/06_wdp/stake_menu_and_demand.md"
           ],
           "research_map_refs": [
             "N12",
@@ -42324,14 +42327,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Label-map capability separating stake rules that read one observable (finer capability count)",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-25). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16039."
       ],
       "facets": {
         "lean_4": {
@@ -42365,9 +42366,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/06_wdp/stake_menu_and_demand.md"
           ],
           "research_map_refs": [
             "N12",
@@ -42529,14 +42531,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced)",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-28). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16040."
       ],
       "facets": {
         "lean_4": {
@@ -42570,11 +42570,12 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 4,
           "doc_files": [
             "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
             "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
-            "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+            "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
+            "dag/derivations/06_wdp/visible_trace_and_component_gluing.md"
           ],
           "research_map_refs": [
             "N11",
@@ -43293,14 +43294,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Whether two-way demand transport along every rung isomorphism forces a uniform stake",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-39). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16039."
       ],
       "facets": {
         "lean_4": {
@@ -43334,9 +43333,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+            "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+            "dag/derivations/06_wdp/stake_menu_and_demand.md"
           ],
           "research_map_refs": [
             "N12",
@@ -53000,14 +53000,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-111). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16041."
       ],
       "facets": {
         "lean_4": {
@@ -53041,9 +53039,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+            "dag/derivations/06_wdp/marked_graph_obligations.md"
           ],
           "research_map_refs": [
             "N30",
@@ -53069,14 +53068,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure better than a search of all maps",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-112). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16041."
       ],
       "facets": {
         "lean_4": {
@@ -53110,9 +53107,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+            "dag/derivations/06_wdp/marked_graph_obligations.md"
           ],
           "research_map_refs": [
             "N30",
@@ -53137,14 +53135,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-113). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16041."
       ],
       "facets": {
         "lean_4": {
@@ -53178,9 +53174,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+            "dag/derivations/06_wdp/marked_graph_obligations.md"
           ],
           "research_map_refs": [
             "N30",
@@ -53205,14 +53202,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-114). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16041."
       ],
       "facets": {
         "lean_4": {
@@ -53246,9 +53241,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+            "dag/derivations/06_wdp/marked_graph_obligations.md"
           ],
           "research_map_refs": [
             "N30",
@@ -53273,14 +53269,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-115). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16041."
       ],
       "facets": {
         "lean_4": {
@@ -53314,9 +53308,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+            "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+            "dag/derivations/06_wdp/marked_graph_obligations.md"
           ],
           "research_map_refs": [
             "N30",
@@ -56917,11 +56912,12 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 4,
           "doc_files": [
             "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
             "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
-            "agda/README.md"
+            "agda/README.md",
+            "agda/ObserverIdentity.agda"
           ],
           "research_map_refs": [
             "N11",
@@ -284813,6 +284809,281 @@
           "research_map_refs": [
             "N03",
             "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-16039",
+      "code": "STAKE-MENU-TRANSPORT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Stake readings, label-map cost and demand transport",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.StakeMenuTransport",
+          "source_file": "lean4/WitnessedDifference/StakeMenuTransport.lean",
+          "receipt_file": "dag/derivations/06_wdp/lean_receipts/stake_menu_transport_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "unique_spec",
+            "mem_profile",
+            "profile_le",
+            "profile_card_iso",
+            "observe_iso",
+            "readsLabel_agrees",
+            "reading_carried",
+            "label_maps_separate",
+            "refined_minimum",
+            "transport_increasing",
+            "uniform_not_necessary"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": "rust",
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/stake_menu_and_demand.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-16040",
+      "code": "TRACE-AND-GLUING",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Visible trace indistinguishability and the logical strength of component gluing",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TraceAndGluing",
+          "source_file": "lean4/WitnessedDifference/TraceAndGluing.lean",
+          "receipt_file": "dag/derivations/06_wdp/lean_receipts/trace_and_gluing_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "no_trace_classifier",
+            "overlapping_allocation",
+            "independent_iff_disjoint",
+            "independent_ten_slot_floor",
+            "unrestricted_gluing_of_choice",
+            "forget_transport",
+            "classFamily_local",
+            "gluing_selects_classes",
+            "unrestricted_gluing_implies_em",
+            "chain_separates_wlem_em"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/visible_trace_and_component_gluing.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18",
+            "N19",
+            "N20"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-16041",
+      "code": "MARKED-GRAPH-BOUNDS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Marked graph component extension, finite search and extremal variety",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.MarkedGraphBounds",
+          "source_file": "lean4/WitnessedDifference/MarkedGraphBounds.lean",
+          "receipt_file": "dag/derivations/06_wdp/lean_receipts/marked_graph_bounds_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 38,
+          "theorems": [
+            "mem_ball",
+            "self_within",
+            "stable",
+            "ball_growth",
+            "within_bound",
+            "isK_le_cover",
+            "isK_le_pred",
+            "assignment_complete",
+            "inverse_unique",
+            "markedDecision_correct",
+            "reach_step",
+            "reach_trans",
+            "reach_symm",
+            "side",
+            "component_patch",
+            "component_iso_extends",
+            "asymmetric_iff_told_apart",
+            "aut_count",
+            "discrete_reach_readout_implies_told_apart",
+            "isK_le_component",
+            "harm_lower",
+            "variety_envelope",
+            "two_edge_readings",
+            "path_first_variety",
+            "vectors_complete",
+            "all_graphs",
+            "best_score",
+            "maximum_of_inhabited_order",
+            "enlarge_connected",
+            "enlarge_neighbours",
+            "fixes_new",
+            "enlarge_asymmetric",
+            "count_iso",
+            "signature_iso",
+            "six_distinguished",
+            "graph_every_large_order",
+            "maximum_every_large_order",
+            "six_maximum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": "rust",
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/marked_graph_obligations.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
           ],
           "all_docs_exist": true
         }

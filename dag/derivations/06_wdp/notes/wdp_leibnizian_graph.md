@@ -3,10 +3,10 @@
 Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-332.
 Receipt: `dag/derivations/integration/lean_receipts/wdp_leibnizian_graph_verification.json` (34 theorems; 22 use no axiom, 5 use
 `propext` only, 7 use `propext` and `Quot.sound`; none uses `Classical.choice`).
-Finite check: `code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs`, label FINITE_COMPUTATION.
-Owed: OWE-111 (source text), OWE-112 (bound n − 1, faster decision), OWE-113 (graphs that
+Finite check: `code/rust/src/checks/checks_g07/src/bin/check_leibnizian_graph.rs`, label FINITE_COMPUTATION.
+Original obligations (discharged in [DER-16041](../marked_graph_obligations.md)): OWE-111 (source text), OWE-112 (bound n − 1, faster decision), OWE-113 (graphs that
 are not connected), OWE-114 (behavioural quotient), OWE-115 (large n).
-Registration: `research/leibnizian_graph/leibnizian_register.py`.
+Registration: `operations/cicd/archive/registration_history/leibnizian_graph/leibnizian_register.py`.
 
 This is the third slice of the study "Three action principles, one witness?" (2026-11-11).
 It rebuilds, from a graph given as a finite adjacency table and nothing else, the graph
@@ -17,35 +17,25 @@ to be compared afterwards.
 Nothing here is about a physical system, a continuum equation or an experiment. The module
 states no action and no variation.
 
-## Source, and what is Supplied
+## Source comparison
 
 J. Barbour and L. Smolin, "Extremal variety as the foundation of a cosmological quantum
 theory", arXiv:hep-th/9203041, version 1 (17 March 1992; the only version listed),
 Section 4, and Section 5.1 footnote 7 for the word "Leibnizian".
 
-The paper could not be downloaded by this slice. A reader that had the full text returned a
-paraphrase and three short quoted fragments. All definitions below are therefore Supplied
-and not checked against the text word for word. This is an open item of the slice.
+The original DER-332 used a paraphrase. The comparison below uses the printed pages 13–14 of §4 in Barbour and Smolin v1. Their graph is a connected simple graph. The extension to disconnected graphs is proved separately. [Primary source](https://arxiv.org/pdf/hep-th/9203041)
 
-| Symbol | Paraphrase used | Fragment returned as a quote |
+| Definition | Source text or formula | Meaning in DER-332 |
 | --- | --- | --- |
-| m-step neighbourhood of i | the vertices within m steps of i, with i marked | "the subgraph N_i^m of G that consists of only the vertices within m steps of i" |
-| marked isomorphism | one-to-one, onto, keeps lines, sends mark to mark | none |
-| K_ij, relative indifference | least m at which the m-step neighbourhoods of i and j are not isomorphic | "relative indifference of i and j" |
-| R_i, absolute indifference | largest K_ij over j other than i, defined only when every such K_ij exists | "absolute indifference, R_i, to be the maximum value of K_ij" |
-| V' (eq. 5) | sum over i of 1 / R_i | none |
+| Radius-m neighborhood | §4, “the connections between them” | Retain every edge of the graph between the vertices within m steps of the mark. |
+| Marked isomorphism | §4, “marked point to the marked point” | The adjacency-preserving bijection sends one root to the other. |
+| Relative indifference | §4, “smallest m” | First radius whose two marked graphs differ. |
+| Absolute indifference | §4, “maximum value” | For vertex i, maximize Kᵢⱼ over j distinct from i. The code requires each Kᵢⱼ to exist. |
+| Second variety | §4, equation (5), V′ = ∑ᵢ 1/Rᵢ | Add the reciprocal absolute indifferences. |
 
-Readings chosen here, each a declared assumption:
+Section 5.1, footnote 7 uses “Leibnizian configurations” in the ring example. Applying the term to graphs is the reconstruction's convention. The source leaves infinite indifference to a separate convention. DER-332 represents an undistinguished pair by absence of a finite K.
 
-1. The neighbourhood is the induced table on the vertices within m steps: every line of
-   the graph between two such vertices belongs to it. The other reading, keeping only the
-   lines that lie on a path of at most m steps from i, is not treated.
-2. "Leibnizian" is the paper's word for its ring model. Using it for graphs (every two
-   distinct vertices are told apart at some m) is this slice's extension.
-3. When no m tells i and j apart, K_ij has no value. The paper's alternative for the ring
-   model, a large constant, is not used.
-4. The other variety of the paper (eqs. 1 to 4, a sum of distances between rows of powers
-   of the adjacency table) is not treated.
+A separate finite control retains an edge only if a walk from the root can traverse it within the radius budget. In the triangle with tail 2–3–4, roots 0 and 3 distinguish at radius one under the source reading and at two under the control. Both tables were evaluated by Lean in `two_edge_readings`. The adjacency-power variety and the new graph theorems are documented in [DER-16041](../marked_graph_obligations.md).
 
 ## Statements
 
@@ -99,29 +89,29 @@ An external review of PR #61 found:
    `test_verify_genesis_record`, which needs git history and fails in a shallow clone.
    On a full clone they pass (see the PR text).
 
-The review also proposes a proof of the equivalence without connectedness (extend a
-marked isomorphism of components by the identity, or by exchanging two components). It is
-recorded in OWE-113 as a proposed proof, not a Lean result.
+The review proposed extending a marked isomorphism to an automorphism, within a component
+or by exchanging two components. OWE-113 recorded that proposal. DER-16041 proves the
+extension in Lean as `component_iso_extends`.
 
 Task, comparison class and cost measure of the one minimum (K_ij). Task: tell vertex i
 from vertex j. Comparison class: all pairs of maps that are inverse to each other on the
 two m-step neighbourhoods, send i to j and keep adjacency. Cost measure: the least m at
 which no such pair exists.
 
-## Differences from the proposal
+## What DER-332 established in the original proposal
 
-- Proposed: a marked isomorphism at n − 1 steps gives a symmetry. Stated: at any m that
-  covers the graph from both vertices, and a connected graph has such an m
-  (`connected_covers`). The bound n − 1 is not stated.
+- DER-332 obtained a symmetry at any radius covering the graph from both vertices and
+  proved that a connected graph has such a radius (`connected_covers`). DER-16041
+  supplies the bound n − 1 requested in OWE-112.
 - Proposed as an assumption: "without connectedness the equivalence is false". That
   sentence was wrong. Two copies of a graph with no symmetry can be swapped, and the
   swapped vertices are also not told apart, so both sides fail together. The finite check
   finds no disagreement on any graph with up to 6 vertices, connected or not. Statement 4
-  uses connectedness in its proof; the statement without it is owed (OWE-113).
-- Proposed: the one-way implication from a discrete behavioural quotient (DER-39) to
-  "told apart", in Lean. Not stated. DER-39 needs one next state per context and a vertex
-  has several neighbours, so a reading must be chosen first. Two readings were computed
-  instead (below). The Lean statement is owed (OWE-114).
+  used connectedness. DER-16041 extended the equivalence to all finite simple graphs.
+- DER-332 computed the two readings below for the proposed implication from a discrete
+  behavioural quotient (DER-39) to "told apart". DER-16041 proved the implication for a
+  readout that counts vertices within the current radius. The current readout and its
+  twelve-vertex converse counterexample are described in [DER-16041](../marked_graph_obligations.md).
 - Not proposed, added: `isK_unique`.
 
 ## Finite check
@@ -162,7 +152,7 @@ argument, not a Lean statement.
 
 ## Mutations
 
-`code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs`, 12 mutants, each fails to compile; 5 of them
+`code/rust/src/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs`, 12 mutants, each fails to compile; 5 of them
 are also refuted inside the mutant by a concrete counterexample (the path on 3 vertices,
 the graph with no vertices, the graph with one vertex, the list `[2, 2]`). M10 drops the
 totality clause of `IsR`, M11 drops "at least two vertices" from `leibnizian_isR`, M12

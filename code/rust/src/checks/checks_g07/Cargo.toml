@@ -103,6 +103,11 @@ name = "check_leibnizian_graph"
 path = "src/bin/check_leibnizian_graph.rs"
 required-features = ["grp_b"]
 
+[[bin]]
+name = "check_obligation_models"
+path = "src/bin/check_obligation_models.rs"
+required-features = ["grp_b"]
+
 [[test]]
 name = "test_check_leibnizian_graph"
 path = "tests/test_check_leibnizian_graph.rs"

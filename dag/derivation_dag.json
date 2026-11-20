@@ -7564,6 +7564,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.StakeMenuTransport",
+      "source": "lean4/WitnessedDifference/StakeMenuTransport.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/stake_menu_transport_verification.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TraceAndGluing",
+      "source": "lean4/WitnessedDifference/TraceAndGluing.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/trace_and_gluing_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.MarkedGraphBounds",
+      "source": "lean4/WitnessedDifference/MarkedGraphBounds.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/marked_graph_bounds_verification.json",
+      "theorems_checked": 38,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -11041,7 +11071,7 @@
         "N19",
         "N20"
       ],
-      "statement": "OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-21, DER-22, DER-25) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), period-4 two-sheet holonomy is characterized across all 16 base-intertwining lifts liftFromBits on Bool x Bool by 2-step irreflexivity fFT = !fFF and fTF = !fFF and fTT = fFF with anchor normalization fFF = false uniquely selecting step4Sheet (two_step_irreflexivity_uniquely_forces_sheet_flip, base_intertwining_lift_characterization_and_uniqueness), and n = 10 carrier size is uniquely selected at the minimal parameters (k, s, a) = (3, 3, 1) under k >= 3 pairwise-disjoint reflection-asymmetric stick probes of minimal 1-stick residual size s >= 3 plus a >= 1 anchor slot (disjoint_three_slot_probes_plus_anchor_threshold, disjoint_probe_and_anchor_uniquely_forces_ten_vs_overlapping_sub10). Conversely, all 16 base-intertwining lifts produce identical visible base projections at every horizon n (base_projection_indistinguishable_across_all_16_lifts) and dropping probe disjointness or multi-probe anchoring admits n = 3 (single probe) or n = 6 (stride-1 overlapping probes), keeping hidden-fiber 2-step irreflexivity and disjoint 3-probe allocation OWED.",
+      "statement": "Open after DER-16040. The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open.",
       "artifacts": {
         "rust_checks": [
           "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs"
@@ -11051,7 +11081,8 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+          "dag/derivations/06_wdp/visible_trace_and_component_gluing.md"
         ]
       },
       "holds_on": [
@@ -33638,10 +33669,10 @@
       "id": "OWE-23",
       "code": "STAKE-RULES-E2-E5-E6-E7-E9-READINGS-ISO-INVARIANCE",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism",
-      "statement": "OWED: For each of the five rules E2, E5, E6, E7 and E9 of the stake menu (WdpBatch9 observables: profile emptiness for E2 and E7, profile size for E5, pair-orbit membership and profile size for E6 (the only rule with two observables), class count for E9), a reading (a pair of predicates on an admitted pair, as in GenesisIsoTransport) and a theorem that it is carried under every isomorphism Iso r s at admitted data, or a carried countermodel where it is not. Each reading is to be the one the source rule defines (the rule definitions of second_engine and second_stake at the pin), so a reading chosen for convenience does not discharge the item. Carried: the readings E1, E3, E4 and E8 with e1_carried, e3_carried, e4_carried and e8_carried and the cover statement readings_cover_orbit_cells (DER-135), which records that E6 has no reading there; the Python-side rectangle replay of the other rules is outside Lean. Source: 19L57G1@217130a research/second_engine/STATUS.md (G-3). Admission: the rule-to-reading table is a chosen pairing; profile size and class count would enter as supplied Nat-valued readouts, so no invariance of these five rules may be cited as derived before the discharge. Discharge: core-only Lean definitions of the five readings and the five carried-under-Iso theorems, with a finite cardinality in core Lean for profile size, or a carried countermodel for a rule.",
+      "statement": "Discharged by DER-16039. The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair.",
       "research_map_refs": [
         "N12",
         "N30",
@@ -33660,7 +33691,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/06_wdp/stake_menu_and_demand.md"
         ]
       }
     },
@@ -33699,10 +33731,10 @@
       "id": "OWE-25",
       "code": "RULE-LABEL-MAP-CAPABILITY-FINER-COUNT",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Label-map capability separating stake rules that read one observable (finer capability count)",
-      "statement": "OWED: On the stake-menu rules of WdpBatch9 (StakeMenuRule), a capability list per rule that adds one capability for the label map (which of the two verdicts a rule attaches to its observable), so that two rules reading the same observable with opposite label maps, E3 and E4, receive different lists, while the observable-only count gives them equal lists. Already carried: GenesisIsoTransport (DER-135) states that E3 and E4 give different demand verdicts at a collapsed pair of one orbit (e3_e4_differ_on_collapsed_orbit), and e3_quiet_at_genL with e4_demands_at_genL state it at the genesis regime of two data (minima_differ_at_genL states E4 against E1); WdpBatch9 states that E2 and E7 also share one observable; WdpBatch12 (DER-74) counts observables only. Source: 19L57G1@217130a research/second_engine/STATUS.md item G-6 and Census.lean same_caps_e3_e4. Admission: a chosen declaration of the capability list per rule (a definition, not a derivation); any count or minimum over engines built from it must state its task, comparison class and cost measure. Discharge: a core-only Lean definition of the refined list whose label-map entry is computed from the rule's reading and not assigned rule by rule, with a theorem that E3 and E4 receive different lists (and E2 and E7 once readings for them exist), and a Lean statement of the least refined count over allEngines (task: declare an engine; comparison class: the 144 members; cost measure: the refined capability count).",
+      "statement": "Discharged by DER-16039. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1.",
       "research_map_refs": [
         "N12",
         "N30",
@@ -33721,7 +33753,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/06_wdp/stake_menu_and_demand.md"
         ]
       }
     },
@@ -33791,10 +33824,10 @@
       "id": "OWE-28",
       "code": "NATURAL-SECTION-HOLONOMY-WITHOUT-ROOT-CHOICE",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced)",
-      "statement": "OWED: Priced at WLEM on proposition-indexed sign families by DER-14502 (retiring holonomy_root_choice_terms as PRICED (WLEM / DER-14502)). DER-361 shows that the root condition in OWE-28 is equivalent to a loop-fixed assignment at all objects for every supplied forest, gives unique extension with explicit component data, and establishes that the unrestricted implication entails weak excluded middle. DER-14502 (WitnessedDifference.LocalGlobalObstructionSchema) establishes constructive gluing under explicit ComponentRoutes D (routed_gluing_constructive), establishes the exact biconditional unrestrictedGluing_on_signFamilies_iff_wlem between unrouted LocalLoopPairs gluing on SignPropFamily p and WLEM (forall p : Prop, ~p \\/ ~~p) while showing LoopObstruction (SignPropFamily p) is empty (signPropFamily_loopObstruction_empty), and verifies the 5-element Heyting algebra Fork5 where WLEM fails (fork5_heyting_wlem_separation). Sufficiency of WLEM on arbitrary infinite or non-Boolean HFamily and any host theorem for unrestricted gluing remain open. Source: 19L57G1 at 217130a, research/natural_sections/STATUS.md and the legacy Wave 4 ledger.",
+      "statement": "Discharged by DER-16040. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.",
       "research_map_refs": [
         "N11",
         "N17",
@@ -33815,7 +33848,8 @@
         "doc_refs": [
           "dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md",
           "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
-          "dag/derivations/08_spine/der_14500_cohomology_stage5.md"
+          "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
+          "dag/derivations/06_wdp/visible_trace_and_component_gluing.md"
         ]
       }
     },
@@ -34146,10 +34180,10 @@
       "id": "OWE-39",
       "code": "STAKE-UNIFORM-NECESSITY-FOR-TWO-WAY-DEMAND-TRANSPORT",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Whether two-way demand transport along every rung isomorphism forces a uniform stake",
-      "statement": "OWED: Decide, for stakes S : Stake, whether 'for every pair of regimes r, s of RungRegime and every Iso r s, HasDemand S r iff HasDemand S s' implies Uniform S: either a core-only theorem of that shape (Uniform is necessary for two-way demand transport), or a stake S with not Uniform S for which that transport holds, which would also state a condition strictly weaker than Uniform. Carried today in WitnessedDifference.RungIso (DER-106): hasDemand_iso_of_uniform (two-way under Uniform), uniform_preserved (LabelPreserved S sigma for every Iso under Uniform), hasDemand_fwd (forward only, under LabelPreserved S sigma, a condition that depends on the given Iso) and the fixture uniform_needed (one non-uniform stake with related regimes of differing demand); uniform_needed does not state that Uniform is necessary. Source: 19L57G1@217130a research/second_iso/lean/SecondIso/Transport.lean (question left undecided) and STATUS.md item Y-2; the RungIso docstring, section 'Left out, OPEN, OWED'. Admission: none is used by the carried results; a use of a stake condition weaker than Uniform before this is discharged would be an unpriced hypothesis on S, declared per use. Discharge: a core-only Lean theorem that the two-way transport for all regimes and Iso implies Uniform S, or a carried stake that is not uniform and has the transport.",
+      "statement": "Discharged by DER-16039. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.",
       "research_map_refs": [
         "N12",
         "N30",
@@ -34168,7 +34202,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+          "dag/derivations/06_wdp/stake_menu_and_demand.md"
         ]
       }
     },
@@ -39295,13 +39330,13 @@
       "code": "TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT",
       "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "research_map_refs": [
         "N30",
         "N31"
       ],
-      "statement": "OWED: the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
+      "statement": "Discharged by DER-16041. Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two.",
       "holds_on": [
         "marked_neighbourhood_graph_source_text"
       ],
@@ -39316,7 +39351,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+          "dag/derivations/06_wdp/marked_graph_obligations.md"
         ]
       }
     },
@@ -39325,13 +39361,13 @@
       "code": "TAW-LEIBNIZIAN-GRAPH-STEP-BOUND",
       "title": "Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure better than a search of all maps",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "research_map_refs": [
         "N30",
         "N31"
       ],
-      "statement": "OWED: DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
+      "statement": "Discharged by DER-16041. Every reachable vertex is within n\u22121 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a\u22121) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball.",
       "holds_on": [
         "marked_neighbourhood_graph_step_bound"
       ],
@@ -39345,7 +39381,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+          "dag/derivations/06_wdp/marked_graph_obligations.md"
         ]
       }
     },
@@ -39354,13 +39391,13 @@
       "code": "TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED",
       "title": "Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "research_map_refs": [
         "N30",
         "N31"
       ],
-      "statement": "OWED: DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
+      "statement": "Discharged by DER-16041. Component isomorphisms at radius n\u22121 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph.",
       "holds_on": [
         "marked_neighbourhood_graph_not_connected"
       ],
@@ -39374,7 +39411,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+          "dag/derivations/06_wdp/marked_graph_obligations.md"
         ]
       }
     },
@@ -39383,13 +39421,13 @@
       "code": "TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT",
       "title": "Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "research_map_refs": [
         "N30",
         "N31"
       ],
-      "statement": "OWED: no core Lean statement relates 'told apart by marked neighbourhoods' to a discrete behavioural quotient (DER-39). DER-39 needs one next state per context and a vertex has several neighbours, so a reading must be declared first. The finite check shows for two readings (neighbour counts, reach sizes) that a separate record for every vertex implies 'told apart' on every graph with up to 6 vertices and that the converse fails on one 12-vertex graph. Discharge: a declared reading of a graph as a DER-39 action and readout, with the implication in core Lean.",
+      "statement": "Discharged by DER-16041. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart.",
       "holds_on": [
         "marked_neighbourhood_graph_behavioural_quotient"
       ],
@@ -39403,7 +39441,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+          "dag/derivations/06_wdp/marked_graph_obligations.md"
         ]
       }
     },
@@ -39412,13 +39451,13 @@
       "code": "TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY",
       "title": "Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "research_map_refs": [
         "N30",
         "N31"
       ],
-      "statement": "OWED: DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
+      "statement": "Discharged by DER-16041. The exact reciprocal-radius score lies between n/(n\u22121) and n. A connected maximizer exists for every n\u22656 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.",
       "holds_on": [
         "marked_neighbourhood_graph_large_n_variety"
       ],
@@ -39432,7 +39471,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+          "dag/derivations/06_wdp/marked_graph_obligations.md"
         ]
       }
     },
@@ -41472,7 +41512,7 @@
         "N17",
         "N18"
       ],
-      "statement": "OWED: Priced as NEEDED by DER-14302 specifically when built-in host equality rather than witnessed paths WPath is required to carry untruncated PresIso loops on non-set presentations. Inside Lean 4.33.0 core (S0_lean_core_host), DER-14302 (WitnessedDifference.WitnessedUnivalencePrice) shows that witnessed 1-paths WPath A B := PresIso A.obs B.obs carry an explicit operation-preserving bijection Bij (WPath A B) (PresIso A.obs B.obs) at zero extra host-term cost (retaining both automorphisms on xorPres), whereas bundledOfEq : (A = B) -> WPath A B is injective and surjective onto WPath A A iff IsSetPres A holds (bundledOfEq_surjective_self_iff_isSetPres), refuting host-Eq univalence on xorPres and offImagePres and equating diagonal HostEqUnivalenceOnClass with rigidity (hostEqUnivalenceOnClass_iff_rigid_discrete), retiring univalent_identity_host_terms as NEEDED DER-14302. On the fixed-target Cubical Agda comparison (experiments/cubical_agda/README.md), agda and agda/cubical are not installed locally and nothing landed on the Agda side.",
+      "statement": "Partially discharged. DER-14302 prices the built-in Lean equality obstruction and supplies witnessed groupoid paths. In safe Cubical Agda, ObserverIdentity establishes (P \u2261 Q) \u2243 ExplicitPresIso P Q for varying set-valued carriers and readouts, with explicit inverses, all preservation fields, unit and inverse laws, associativity and distinct XOR loops. Checked with Agda 2.8.0.1-001a4ed and Cubical v0.9. Whether the R7 syntax and checker themselves yield this identification remains open.",
       "holds_on": [
         "univalent_identity_host_terms"
       ],
@@ -41488,7 +41528,12 @@
         "doc_refs": [
           "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
           "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
-          "agda/README.md"
+          "agda/README.md",
+          "agda/ObserverIdentity.agda"
+        ],
+        "agda_files": [
+          "agda/ObserverIdentity.agda",
+          "agda/XorPresentation.agda"
         ]
       }
     },
@@ -135090,6 +135135,161 @@
           "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
         ]
       }
+    },
+    {
+      "id": "DER-16039",
+      "code": "STAKE-MENU-TRANSPORT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Stake readings, label-map cost and demand transport",
+      "statement": "The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.",
+      "research_map_refs": [
+        "N12",
+        "N30",
+        "N32"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/StakeMenuTransport.lean",
+        "lean_module": "WitnessedDifference.StakeMenuTransport",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/stake_menu_transport_verification.json",
+        "lean_theorems": [
+          "unique_spec",
+          "mem_profile",
+          "profile_le",
+          "profile_card_iso",
+          "observe_iso",
+          "readsLabel_agrees",
+          "reading_carried",
+          "label_maps_separate",
+          "refined_minimum",
+          "transport_increasing",
+          "uniform_not_necessary"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/06_wdp/stake_menu_and_demand.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs"
+        ],
+        "rust_correspondence": "Finite control implementation. No execution receipt is claimed for this binary."
+      }
+    },
+    {
+      "id": "DER-16040",
+      "code": "TRACE-AND-GLUING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Visible trace indistinguishability and the logical strength of component gluing",
+      "statement": "The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18",
+        "N19",
+        "N20"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TraceAndGluing.lean",
+        "lean_module": "WitnessedDifference.TraceAndGluing",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/trace_and_gluing_verification.json",
+        "lean_theorems": [
+          "no_trace_classifier",
+          "overlapping_allocation",
+          "independent_iff_disjoint",
+          "independent_ten_slot_floor",
+          "unrestricted_gluing_of_choice",
+          "forget_transport",
+          "classFamily_local",
+          "gluing_selects_classes",
+          "unrestricted_gluing_implies_em",
+          "chain_separates_wlem_em"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/06_wdp/visible_trace_and_component_gluing.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16041",
+      "code": "MARKED-GRAPH-BOUNDS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Marked graph component extension, finite search and extremal variety",
+      "statement": "Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two. Every reachable vertex is within n\u22121 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a\u22121) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball. Component isomorphisms at radius n\u22121 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart. The exact reciprocal-radius score lies between n/(n\u22121) and n. A connected maximizer exists for every n\u22656 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/MarkedGraphBounds.lean",
+        "lean_module": "WitnessedDifference.MarkedGraphBounds",
+        "receipt_json": "dag/derivations/06_wdp/lean_receipts/marked_graph_bounds_verification.json",
+        "lean_theorems": [
+          "mem_ball",
+          "self_within",
+          "stable",
+          "ball_growth",
+          "within_bound",
+          "isK_le_cover",
+          "isK_le_pred",
+          "assignment_complete",
+          "inverse_unique",
+          "markedDecision_correct",
+          "reach_step",
+          "reach_trans",
+          "reach_symm",
+          "side",
+          "component_patch",
+          "component_iso_extends",
+          "asymmetric_iff_told_apart",
+          "aut_count",
+          "discrete_reach_readout_implies_told_apart",
+          "isK_le_component",
+          "harm_lower",
+          "variety_envelope",
+          "two_edge_readings",
+          "path_first_variety",
+          "vectors_complete",
+          "all_graphs",
+          "best_score",
+          "maximum_of_inhabited_order",
+          "enlarge_connected",
+          "enlarge_neighbours",
+          "fixes_new",
+          "enlarge_asymmetric",
+          "count_iso",
+          "signature_iso",
+          "six_distinguished",
+          "graph_every_large_order",
+          "maximum_every_large_order",
+          "six_maximum"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/06_wdp/marked_graph_obligations.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs"
+        ],
+        "rust_correspondence": "Finite control implementation. No execution receipt is claimed for this binary."
+      }
     }
   ],
   "edges": [
@@ -184994,6 +185194,138 @@
       "to": "OWE-200",
       "kind": "extends_to",
       "note": "DER-16120 records the established conclusion and its scope for OWE-200."
+    },
+    {
+      "from": "DER-16039",
+      "to": "OWE-23",
+      "kind": "extends_to",
+      "note": "The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair."
+    },
+    {
+      "from": "DER-16039",
+      "to": "OWE-25",
+      "kind": "extends_to",
+      "note": "Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1."
+    },
+    {
+      "from": "DER-16039",
+      "to": "OWE-39",
+      "kind": "extends_to",
+      "note": "A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16039",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core used in the constructive receipt."
+    },
+    {
+      "from": "DER-135",
+      "to": "DER-16039",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.GenesisIsoTransport in WitnessedDifference.StakeMenuTransport."
+    },
+    {
+      "from": "DER-14851",
+      "to": "DER-16039",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.RungDemandAndClassCount in WitnessedDifference.StakeMenuTransport."
+    },
+    {
+      "from": "DER-74",
+      "to": "DER-16039",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.WdpBatch12 in WitnessedDifference.StakeMenuTransport."
+    },
+    {
+      "from": "DER-16040",
+      "to": "OWE-28",
+      "kind": "extends_to",
+      "note": "For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16040",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core used in the constructive receipt."
+    },
+    {
+      "from": "DER-56",
+      "to": "DER-16040",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.BridgeObligationReductions in WitnessedDifference.TraceAndGluing."
+    },
+    {
+      "from": "DER-361",
+      "to": "DER-16040",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.ComponentHolonomy in WitnessedDifference.TraceAndGluing."
+    },
+    {
+      "from": "DER-14851",
+      "to": "DER-16040",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.RungDemandAndClassCount in WitnessedDifference.TraceAndGluing."
+    },
+    {
+      "from": "DER-16041",
+      "to": "OWE-111",
+      "kind": "extends_to",
+      "note": "Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two."
+    },
+    {
+      "from": "DER-16041",
+      "to": "OWE-112",
+      "kind": "extends_to",
+      "note": "Every reachable vertex is within n\u22121 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a\u22121) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball."
+    },
+    {
+      "from": "DER-16041",
+      "to": "OWE-113",
+      "kind": "extends_to",
+      "note": "Component isomorphisms at radius n\u22121 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph."
+    },
+    {
+      "from": "DER-16041",
+      "to": "OWE-114",
+      "kind": "extends_to",
+      "note": "For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart."
+    },
+    {
+      "from": "DER-16041",
+      "to": "OWE-115",
+      "kind": "extends_to",
+      "note": "The exact reciprocal-radius score lies between n/(n\u22121) and n. A connected maximizer exists for every n\u22656 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16041",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core used in the constructive receipt."
+    },
+    {
+      "from": "DER-332",
+      "to": "DER-16041",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.LeibnizianGraph in WitnessedDifference.MarkedGraphBounds."
+    },
+    {
+      "from": "DER-39",
+      "to": "DER-16041",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.BehavioralQuotient in WitnessedDifference.MarkedGraphBounds."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-16041",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.RungIso in WitnessedDifference.MarkedGraphBounds."
+    },
+    {
+      "from": "DER-16040",
+      "to": "OWE-08",
+      "kind": "motivates_bridge",
+      "note": "The trace counterexample and overlapping allocation isolate the endogenous forcing that remains to be supplied."
     }
   ],
   "terms_catalog": {
@@ -185115,7 +185447,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 966,
+      "count": 969,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -185128,9 +185460,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 966 derived results (checked by 19678 constructive Lean 4.33.0 theorems across 714 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2559 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3667-node derivation DAG is explicitly typed as DERIVED (966), OWED (2691), or IMAGINED (10), all 19678 theorems across 714 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 969 derived results (checked by 19737 constructive Lean 4.33.0 theorems across 717 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2550 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3670-node derivation DAG is explicitly typed as DERIVED (969), OWED (2691), or IMAGINED (10), all 19737 theorems across 717 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
