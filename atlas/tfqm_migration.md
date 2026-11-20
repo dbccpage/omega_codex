@@ -10,6 +10,7 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
   over the labelled-graph census and registers the small-graph proofs in
   DER-15100. The Lean port checks that TFQM and DER-332 use equivalent
   marked-neighbourhood isomorphism predicates.
+- [Stage 05 demand, tags and recovery](../dag/derivations/integration/tfqm/stage_05_demand_and_recovery.md) connects TFQ-0333 through TFQ-0335 to the existing Paper 001 proofs.
 - [Classical-action waves](../dag/derivations/integration/tfqm/classical_action_wave.md)
   brings over the exact Laurent-polynomial engine and registers its accompanying
   Lean finite branch-sum identities in DER-15101.
