@@ -174,3 +174,20 @@ pub fn pentagon_fixture() -> Vec<State> {
     }
     out
 }
+
+/// Minimum number of observed summary values if the later report may be any report
+/// jointly determining the query with the record (OWE-9010). Each mixed fibre needs
+/// its own code. Pure fibres with the same query share one code.
+pub fn least_universal_summary(xs: &[State]) -> usize {
+    use std::collections::{BTreeMap, BTreeSet};
+    let mut fibres = BTreeMap::new();
+    for state in xs {
+        let query = fibres.entry(state.record).or_insert(Some(state.query));
+        if *query != Some(state.query) {
+            *query = None;
+        }
+    }
+    let mixed = fibres.values().filter(|q| q.is_none()).count();
+    let pure_values: BTreeSet<_> = fibres.values().filter_map(|q| *q).collect();
+    mixed + pure_values.len()
+}

@@ -135,7 +135,7 @@ fn readme_conditional_list() {
     assert_eq!(stated, f.conditional);
 }
 
-/// The bridge list in the same sentence names every open-obligation provider.
+/// The bridge list names both unresolved providers and providers with checked prices.
 #[test]
 fn readme_conditional_bridges() {
     let f = load();
@@ -145,7 +145,7 @@ fn readme_conditional_bridges() {
     stated.sort();
     let open: BTreeSet<&str> = nodes(&f.dag)
         .iter()
-        .filter(|n| n["status_detail"] == "OPEN_PROOF_OBLIGATION")
+        .filter(|n| matches!(n["status_detail"].as_str(), Some("OPEN_PROOF_OBLIGATION" | "PRICED_PROOF_OBLIGATION")))
         .map(|n| n["id"].as_str().unwrap())
         .collect();
     let actual: BTreeSet<&str> = f.dag["edges"]

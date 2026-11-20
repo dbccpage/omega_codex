@@ -1,0 +1,500 @@
+{
+  "obligation": "OWE-200",
+  "base_revision": "c9665e6c62639af8194830772e49c2aa2526c7df",
+  "toolchain": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_release_asset": "lean-4.33.1-linux.tar.zst",
+  "lean_release_asset_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "source_build_order": [
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+    "lean4/WitnessedDifference/NineReadings.lean",
+    "lean4/WitnessedDifference/PointedInitiality.lean",
+    "lean4/WitnessedDifference/PointingFloor.lean",
+    "lean4/WitnessedDifference/LocatedCellPrices.lean",
+    "lean4/WitnessedDifference/PointingExtraction.lean",
+    "lean4/WitnessedDifference/Beginning.lean",
+    "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
+    "lean4/WitnessedDifference/FiniteHostPrinciples.lean",
+    "lean4/Owe200/ChoiceComparison.lean"
+  ],
+  "source_sha256": {
+    "lean4/Owe200/ChoiceComparison.lean": "e128266511cd6b42b2dd072fa02df037f8255a364656b0e3864f6db138f7874d",
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+    "lean4/WitnessedDifference/FiniteHostPrinciples.lean": "c61551b4c70742dc11cb622f13a7e5dd055776c0a76e3f5654dcd1dc54c58c9f",
+    "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+    "lean4/research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+  },
+  "historical_reference_sha256": {
+    "dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json": "e0f325b3745f411f80bc9f37d67e5694b5ca7ad2585775541852bfd7a5d76ad6",
+    "dag/derivations/06_wdp/lean_receipts/wdp_located_cell_prices_verification.json": "80496ca542e16846114fb70733eb4a96d455fb2f6aaac181f23084cf4dbcbb02",
+    "dag/derivations/06_wdp/lean_receipts/wdp_pointing_extraction_verification.json": "b5a60eec4f0fac889e6c51137737e058b4e376b950888df9b749fd9ff157795d",
+    "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json": "9d8fd333f8e78ac87e2b860a8eb47c5a04c5f3152948f9bdda38c947386d4ad2",
+    "dag/derivations/08_spine/lean_receipts/der_16120.json": "5eb3471bb1cbb28b19d774819f49f40882bf3cba6bc979c1c85368dac9e0786d",
+    "dag/derivations/01_pregenesis/owe_200/ChoiceComparison.axioms.txt": "4871dd39dcfe78720ed99fa6e98493f371b8cce8c8a47d33751237f248443809"
+  },
+  "replay_imports": [
+    "WitnessedDifference.ApartnessSchemaPrices",
+    "WitnessedDifference.LocatedCellPrices",
+    "WitnessedDifference.PointingExtraction",
+    "research.unnamed_structure.C2.UnnamedStructure",
+    "WitnessedDifference.FiniteHostPrinciples",
+    "Owe200.ChoiceComparison"
+  ],
+  "recompiled_project_modules": 10,
+  "native_replay": {
+    "command": [
+      "leanchecker",
+      "--fresh",
+      "--verbose",
+      "HostReplay"
+    ],
+    "exit_code": 0,
+    "axiom_lists_matching_historical_records": 86
+  },
+  "exporter": {
+    "upstream": "https://github.com/leanprover/lean4export",
+    "revision": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "toolchain": "v4.33.1",
+    "format": "3.1.0",
+    "command": [
+      "lean4export",
+      "HostReplay",
+      "--",
+      "<target theorem names in declaration order>"
+    ]
+  },
+  "independent_checker": {
+    "upstream": "https://github.com/leanprover/con-leche",
+    "revision": "cd2eceab2e9b10404c663b468639c8aa99d0d1f2",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "exports": {
+      "choice_free": {
+        "target_theorems": 85,
+        "sha256": "c36781ec0c02780340bc0e7b4e43c56b04cc3d45bd97566913495a92c7854999",
+        "bytes": 2396395,
+        "explicit_axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "checker_args": [
+          "--verified",
+          "--jobs=3",
+          "choice_free.ndjson"
+        ],
+        "exit_code": 0,
+        "checker_summary": "con-leche: accepted 761 declarations (--verified)"
+      },
+      "classical_control": {
+        "target_theorems": 1,
+        "sha256": "ed497911b3dc3e09f7f963591a941f022835b215b2fe35bfd6bc5adfb0f6b2d5",
+        "bytes": 41083,
+        "explicit_axioms": [
+          "Classical.choice"
+        ],
+        "checker_args": [
+          "--verified",
+          "--jobs=1",
+          "classical_control.ndjson"
+        ],
+        "exit_code": 0,
+        "checker_summary": "con-leche: accepted 20 declarations (--verified)"
+      }
+    }
+  },
+  "declarations": [
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices.cotrans_schema_iff_wlem",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices.stability_schema_iff_dne",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices.located_schema_implies_wlem",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices.located_of_decidable",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices.obsApart_cotrans_of_decidable",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices.boolObs_cotrans",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices.boolObs_located",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices.oriented_not_cotrans",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.boolComp_em",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.boolComp_uniqueChoice",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.boolComp_of_em_uniqueChoice",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.boolComp_iff",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.boolComp_of_decision",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.uniqueChoiceBool_iff_decided_readout",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.located_of_boolComp",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.lvlR_edge",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.lvlR_irrefl",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.lvlR_read",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.lvlS_read",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.lvlR_cotrans",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.encO_a",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.encO_f",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.encS_bs",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.twoR_irrefl",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.encTwo_bc",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.cell_bc_bl_em",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.char_of_located_lvlR",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.char_of_located_lvlS",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.cell_a_bl_iff",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.cell_bs_bl_iff",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.cell_bc_bl_iff",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.cell_f_bl_iff",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.open_cells_priced",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.open_cells_give_em",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.bl_iff_located_of_a",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.edge_located_iff",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.edge_located_schema_em",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.sumView_apart",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.located_schema_iff_negBoolComp",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.negBoolComp_wlem",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.negBoolComp_uniqueChoice",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.negBoolComp_of_wlem_uniqueChoice",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.negBoolComp_iff",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.located_schema_iff",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices.negBoolComp_of_boolComp",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.singleEdge_irrefl",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.singleEdge_pair_unique",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.singleEdge_edge",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.pointingExtraction_of_uniqueChoice",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.optR_singleEdge",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.getSome_spec",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.uniqueChoice_of_pointingExtraction",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.pointingExtraction_iff_uniqueChoice",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.uniqueChoice_bool",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.one_occurrence_pointing",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.one_occurrence_singleEdge_iff",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.mem_pairs",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.firstEdge_finds",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction.firstEdge_is_pointing",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "Unnamed.occurrence_forgets_labels",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Unnamed.occurrence_iff_ends",
+      "axioms": []
+    },
+    {
+      "name": "Unnamed.relation_iff_ends",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "Unnamed.unique_occurrence",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Unnamed.raw_maps_not_unique",
+      "axioms": []
+    },
+    {
+      "name": "Unnamed.unique_map_class",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Unnamed.no_invariant_selection",
+      "axioms": []
+    },
+    {
+      "name": "Unnamed.orient_initial",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Unnamed.oriented_iso_oneOcc",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Unnamed.extraction_iff_binary_selection",
+      "axioms": []
+    },
+    {
+      "name": "Unnamed.binary_selection_implies_unique_choice",
+      "axioms": []
+    },
+    {
+      "name": "Unnamed.partner_supported",
+      "axioms": []
+    },
+    {
+      "name": "Unnamed.rehouse_partner",
+      "axioms": []
+    },
+    {
+      "name": "Unnamed.iso_bool",
+      "axioms": []
+    },
+    {
+      "name": "Unnamed.selection_orients",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.finite_selection",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.finite_comprehension_iff_em",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.access_refl",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.access_trans",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.atom_monotone",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.fork_root_em_fails",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.fork_root_wlem_fails",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.fork_no_characteristic_bool",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.diagonal_untracked",
+      "axioms": []
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples.diagonal_total_unique",
+      "axioms": []
+    },
+    {
+      "name": "Owe200.binary_selection_iff_pair_sections",
+      "axioms": []
+    },
+    {
+      "name": "Owe200.unique_choice_implies_binary_selection_with_classical_choice",
+      "axioms": [
+        "Classical.choice"
+      ]
+    }
+  ]
+}

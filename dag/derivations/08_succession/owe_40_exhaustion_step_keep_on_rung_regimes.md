@@ -5,7 +5,7 @@ title: "Exhaustion and distinguishing kept by supply, requirement, form and rule
 stage: "08_succession"
 spine_rung: 3
 status: "OWED"
-status_detail: "OPEN_PROOF_OBLIGATION"
+status_detail: "DISCHARGED_PROOF_OBLIGATION"
 dag_layer: "6_OWED_BRIDGES"
 parents:
   - "DER-106"
@@ -18,6 +18,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # OWE-40: Exhaustion and distinguishing kept by supply, requirement, form and rule events on rung regimes
+
+**Checked result at DER-16106.** The permitted single events preserve exhaustion or distinguishing of the named form under their respective exclusions. Fresh forms are exhausted, the empty genesis has none, and admitting a unary form gives one. Four checked event witnesses start or end exhaustion. [Derivation report](../08_spine/ready_obligations_2026_11_20.md)
+
+The original obligation and its earlier evidence follow.
 
 ## §1. What Is Owed
 

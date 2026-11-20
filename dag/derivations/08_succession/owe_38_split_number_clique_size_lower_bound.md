@@ -5,7 +5,7 @@ title: "Clique-Size Lower Bound on the Split Number of a State of the Carrying-M
 stage: "08_succession"
 spine_rung: 3
 status: "OWED"
-status_detail: "OPEN_PROOF_OBLIGATION"
+status_detail: "DISCHARGED_PROOF_OBLIGATION"
 dag_layer: "6_OWED_BRIDGES"
 parents:
   - "DER-147"
@@ -17,6 +17,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # OWE-38: Clique-Size Lower Bound on the Split Number of a State of the Carrying-Map Change System
+
+**Checked result at DER-16103.** On the carrying-map state every list of distinct mutually joined terms needs at least its length in colours. Thus the bound holds for every least split. The pentagon has maximum clique size two and least split three. [Derivation report](../08_spine/ready_obligations_2026_11_20.md)
+
+The original obligation and its earlier evidence follow.
 
 ## §1. What Is Owed
 

@@ -26,6 +26,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 | — *DERIVED (Non-Perfected)* | {derived_without_facets} | {pct_derived_without_facets}% | Derived nodes with an incomplete facet |
 | — *OWED (Supplied Premises and Choices)* | {supplied_total} | {pct_supplied_total}% | Priced host substrate, supplied modelling premises, and unfreezing choices |
 | — *OWED (Open Bridge Obligations)* | {open_bridges_total} | {pct_open_bridges}% | Questions awaiting a checked result |
+| — *OWED (Checked Prices)* | {priced_total} | {pct_priced}% | Terms identified by receipt-backed derivations |
 | — *OWED (Discharged Historical Obligations)* | {discharged_total} | {pct_discharged_total}% | Historical records linked to checked results |
 | — *IMAGINED (Planned Stages)* | {imagined_total} | {pct_imagined}% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
@@ -127,6 +128,12 @@ The {n_non} non-perfected nodes include the following records.
 | Node ID | Code | Layer | Lean Status | Rust Checks | Primary Open Bridge Problem |
 |---|---|---|---|---|---|
 {@BLOCK8}
+
+### OWED obligations with checked prices ({priced_total} nodes)
+
+| Node ID | Derivation | Theorems in its verified receipt |
+|---|---|---|
+{@PRICED}
 
 ### Group 3.4: OWED Discharged Historical Obligations ({discharged_total} Nodes)
 

@@ -5,7 +5,7 @@ title: "Attainment of the unobstructed change-count bound for every loop-free we
 stage: "08_succession"
 spine_rung: 3
 status: "OWED"
-status_detail: "OPEN_PROOF_OBLIGATION"
+status_detail: "DISCHARGED_PROOF_OBLIGATION"
 dag_layer: "6_OWED_BRIDGES"
 parents:
   - "DER-95"
@@ -17,6 +17,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # OWE-41: Attainment of the unobstructed change-count bound for every loop-free well-formed target
+
+**Checked result at DER-16104.** For either given, every well-formed loop-free duplicate-free target with the specified names attains its cost on the exact listing if the surviving given terms and assertions are suffixes in their original order. Arbitrary new prefixes are allowed. Reversing the assertions in the second given also refutes unrestricted attainment. [Derivation report](../08_spine/ready_obligations_2026_11_20.md)
+
+The original obligation and its earlier evidence follow.
 
 ## §1. What Is Owed
 

@@ -8,43 +8,46 @@ Each row records one key of `terms_catalog`, the node that `supplies_terms` for 
 the supplier `status_detail`, how many nodes list the key in `holds_on`, which main-line
 spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement receipt fate.
 
+A supplier can have a checked price or a discharged obligation while its term still has
+an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
+
 ## Summary
 
-- Main-line `R1..R7` nodes: 426
+- Main-line `R1..R7` nodes: 447
 - Distinct terms on main line `R1..R7`: 75
 - Main-line `OPEN` terms: 54
 - Main-line retired terms: 21
-- Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 22, `R4`: 16, `R5`: 11, `R6`: 22, `R7`: 21
-- Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 19, `R4`: 12, `R5`: 9, `R6`: 15, `R7`: 17
+- Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 23, `R4`: 16, `R5`: 12, `R6`: 22, `R7`: 21
+- Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 20, `R4`: 12, `R5`: 10, `R6`: 15, `R7`: 17
 - Catalog terms: 115 (`OPEN`: 89, retired: 26)
-- `S0_lean_core_host` holders: 1075
+- `S0_lean_core_host` holders: 1096
 - `recovered_claim_intake_2026_11_16` holders: 2401
-- Open obligations (`next_owed`): 2583 open, 2225 ready
+- Open obligations (`next_owed`): 2559 open, 2201 ready
 
 ## Catalog
 
 | Term | Supplier | Status | Nodes Holding | Main-Line Rungs | Bands | Fate |
 |---|---|---|---:|---|---|---|
-| M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 39 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
-| M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 29 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
-| M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 62 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 1075 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 41 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
+| M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 31 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
+| M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 69 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 1096 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | NEEDED DER-14101 |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
 | S4_retention_state_bit | OWE-03 | SUPPLIED_HOST_TERMS | 18 | R1, R2, R3, R4, R5, R6 | B-AUDIT | OPEN |
-| S5_additive_cost_target | OWE-03 | SUPPLIED_HOST_TERMS | 81 | R2, R3, R4, R5, R6 | B-GEO, B-PHYS, B-GOV, B-AUDIT, NONE | OPEN |
+| S5_additive_cost_target | OWE-03 | SUPPLIED_HOST_TERMS | 86 | R2, R3, R4, R5, R6 | B-GEO, B-PHYS, B-GOV, B-AUDIT, NONE | OPEN |
 | U0_free_single_orbit | OWE-203 | SUPPLIED_HOST_TERMS | 12 | R1 | B-PHYS, B-BRANCH | NEEDED DER-14100 |
 | accountability_operational_binding_terms | OWE-121 | OPEN_PROOF_OBLIGATION | 1 | - | B-GOV | OPEN |
-| action_continuum_bridge_terms | OWE-120 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| action_continuum_bridge_terms | OWE-120 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | ast06_shared_probe_fixture_terms | OWE-8040 | SUPPLIED_HOST_TERMS | 2 | - | NONE | OPEN |
 | at_most_n_probe_count_terms | OWE-19 | DISCHARGED_PROOF_OBLIGATION | 1 | R4 | - | DISCHARGED_BY DER-14850 |
 | atomic_shared_unit_terms | OWE-10307 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | bath_partition_terms | IMG-09 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | box_angle_terms | OWE-10700 | OPEN_PROOF_OBLIGATION | 2 | - | B-GEO | OPEN |
 | canonical_admissibility_pricing_functional_terms | OWE-09 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
-| capacity_conservation_terms | OWE-15 | OPEN_PROOF_OBLIGATION | 2 | R4 | - | NEEDED DER-14600 |
-| carrying_criterion_sufficiency_terms | OWE-26 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| capacity_conservation_terms | OWE-15 | PRICED_PROOF_OBLIGATION | 2 | R4 | - | NEEDED DER-14600 |
+| carrying_criterion_sufficiency_terms | OWE-26 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | causal_poset_window_terms | IMG-02 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | circle_haar_integral_terms | OWE-48 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | class_count_representative_length_terms | OWE-27 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | DISCHARGED_BY DER-14851 |
@@ -53,20 +56,20 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | computable_decider_class_bridge | OWE-63 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | cook_levin_import | OWE-52 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | coprime_counting_terms | OWE-10306 | OPEN_PROOF_OBLIGATION | 2 | - | B-PHYS | NEEDED DER-14601 |
-| cost_bound_attainment_terms | OWE-41 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
-| de_bruijn_window_sequence_terms | OWE-43 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| cost_bound_attainment_terms | OWE-41 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| de_bruijn_window_sequence_terms | OWE-43 | DISCHARGED_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
 | decidable_carrier_equality_terms | OWE-45 | DISCHARGED_PROOF_OBLIGATION | 1 | R2 | - | DISCHARGED_BY DER-403 |
 | declared_regularity_constant_terms | OWE-50 | OPEN_PROOF_OBLIGATION | 1 | - | B-EXT | OPEN |
 | declared_scalar_walk_terms | OWE-10601 | OPEN_PROOF_OBLIGATION | 2 | - | B-PHYS | NEEDED DER-14702 |
 | demand_decidability_terms | OWE-21 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | DISCHARGED_BY DER-14851 |
-| discrete_fisher_form_open_items | OWE-116 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| discrete_fisher_form_open_items | OWE-116 | PRICED_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
 | discrete_variational_stationarity_terms | IMG-06 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
-| dyadic_integer_thread_selection_terms | OWE-47 | OPEN_PROOF_OBLIGATION | 2 | R5 | - | NEEDED DER-14703 |
-| eighth_seed_named_forms_terms | OWE-42 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| dyadic_integer_thread_selection_terms | OWE-47 | PRICED_PROOF_OBLIGATION | 2 | R5 | - | NEEDED DER-14703 |
+| eighth_seed_named_forms_terms | OWE-42 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | engine_simulation_morphism_terms | OWE-24 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
-| exchange_linear_forest_terms | OWE-20 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
-| exchange_observation_character_connector | OWE-110 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
-| exhaustion_step_keep_terms | OWE-40 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| exchange_linear_forest_terms | OWE-20 | DISCHARGED_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
+| exchange_observation_character_connector | OWE-110 | DISCHARGED_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
+| exhaustion_step_keep_terms | OWE-40 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | external_witness_selD | OWE-117 | OPEN_PROOF_OBLIGATION | 1 | - | B-BRANCH | OPEN |
 | f3_mean_value_witness_terms | OWE-204 | OPEN_PROOF_OBLIGATION | 1 | - | B-EXT | OPEN |
 | f4_real_gibbs_weight_terms | OWE-205 | OPEN_PROOF_OBLIGATION | 1 | - | B-EXT | OPEN |
@@ -83,10 +86,10 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | infinite_completion_terms | OWE-10 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | inner_separability_terms | OWE-10304 | OPEN_PROOF_OBLIGATION | 2 | - | B-PHYS | NEEDED DER-14600 |
 | inner_slot_independence_terms | OWE-10310 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
-| integer_thread_discrete_topology_terms | OWE-47 | OPEN_PROOF_OBLIGATION | 2 | R5 | - | NEEDED DER-14703 |
+| integer_thread_discrete_topology_terms | OWE-47 | PRICED_PROOF_OBLIGATION | 2 | R5 | - | NEEDED DER-14703 |
 | internal_syntax_encoding_terms | IMG-10 | PLANNED_STAGE | 1 | R7 | - | OPEN |
 | karp_np_completeness | OWE-53 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
-| located_relation_terms | OWE-44 | OPEN_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
+| located_relation_terms | OWE-44 | PRICED_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
 | lorentzian_interval_terms | OWE-10600 | OPEN_PROOF_OBLIGATION | 4 | - | B-PHYS | NEEDED DER-14700 |
 | marked_neighbourhood_graph_behavioural_quotient | OWE-114 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | marked_neighbourhood_graph_large_n_variety | OWE-115 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
@@ -95,16 +98,16 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | marked_neighbourhood_graph_source_text | OWE-111 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | marked_neighbourhood_graph_step_bound | OWE-112 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | mixing_weight_keeping_terms | OWE-10300 | OPEN_PROOF_OBLIGATION | 2 | - | B-PHYS | OPEN |
-| multi_round_law_and_repair_persistence_terms | OWE-13 | OPEN_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
+| multi_round_law_and_repair_persistence_terms | OWE-13 | PRICED_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
 | obstruction_witness_under_closure_terms | OWE-33 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14502 |
-| operational_witness_acquisition_invocation_terms | OWE-07 | OPEN_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
+| operational_witness_acquisition_invocation_terms | OWE-07 | PRICED_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
 | ordered_pair_edge_cochain_translation_terms | OWE-37 | DISCHARGED_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
 | p_versus_np_open_question | OWE-51 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | parseval_l2_pairing_terms | IMG-03 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | partition_preserving_recoding_terms | OWE-10302 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
-| path_amplitude_carrier | OWE-118 | SUPPLIED_HOST_TERMS | 8 | R3, R4 | B-PHYS | OPEN |
+| path_amplitude_carrier | OWE-118 | SUPPLIED_HOST_TERMS | 9 | R3, R4 | B-PHYS | OPEN |
 | pg_r_gap_diamond_to_root_terms | OWE-05 | OPEN_PROOF_OBLIGATION | 1 | R1 | - | OPEN |
-| pg_r_gap_genesis_to_window_terms | OWE-06 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| pg_r_gap_genesis_to_window_terms | OWE-06 | PRICED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | phi1_coefficient_dichotomy | OWE-58 | OPEN_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
 | physical_unit_identification_terms | OWE-10309 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | presentation_family_search_hardness_open_question | OWE-119 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
@@ -112,8 +115,8 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | primitive_dyadic_root_tower_terms | OWE-49 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | quarter_turn_invariance_terms | OWE-10301 | OPEN_PROOF_OBLIGATION | 2 | - | B-PHYS | OPEN |
 | ratio_only_observation_terms | OWE-10308 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
-| real_analysis_host_terms | OWE-46 | OPEN_PROOF_OBLIGATION | 4 | R4 | B-PHYS, B-EXT | OPEN |
-| reciprocity_terms | OWE-14 | OPEN_PROOF_OBLIGATION | 2 | R4 | - | NEEDED DER-14600 |
+| real_analysis_host_terms | OWE-46 | OPEN_PROOF_OBLIGATION | 8 | R3, R4, R5 | B-PHYS, B-EXT | OPEN |
+| reciprocity_terms | OWE-14 | PRICED_PROOF_OBLIGATION | 2 | R4 | - | NEEDED DER-14600 |
 | record_totals_map_terms | OWE-35 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | DISCHARGED_BY DER-14202 |
 | recovered_claim_intake_2026_11_16 | OWE-3000 | OPEN_PROOF_OBLIGATION | 2401 | - | B-INTAKE | OPEN |
 | rule_label_map_capability_terms | OWE-25 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
@@ -121,8 +124,8 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | short_certificate_length_for_reach | OWE-10900 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | simplicial_metric_edge_terms | IMG-08 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | snf_retirement_intake_2026_11_17 | OWE-7999 | OPEN_PROOF_OBLIGATION | 72 | - | B-INTAKE | OPEN |
-| split_colouring_domain_terms | OWE-38 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
-| sqrt2_homogeneity_terms | OWE-17 | OPEN_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
+| split_colouring_domain_terms | OWE-38 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| sqrt2_homogeneity_terms | OWE-17 | DISCHARGED_PROOF_OBLIGATION | 1 | R4 | - | OPEN |
 | sqrt2_scalar_action_terms | OWE-16 | OPEN_PROOF_OBLIGATION | 2 | R4 | - | OPEN |
 | stake_rule_readings_terms | OWE-23 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | stake_weaker_than_uniform_terms | OWE-39 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
@@ -133,10 +136,10 @@ spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement 
 | tm0_output_form_open | OWE-57 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | tm_cost_model_laws | OWE-54 | OPEN_PROOF_OBLIGATION | 4 | R7 | - | OPEN |
 | transcript_evaluator_converse_terms | OWE-18 | DISCHARGED_PROOF_OBLIGATION | 1 | R4 | - | DISCHARGED_BY DER-14801 |
-| translation_event_list_selection_terms | OWE-34 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | NEEDED DER-14202 |
+| translation_event_list_selection_terms | OWE-34 | PRICED_PROOF_OBLIGATION | 1 | R3 | - | NEEDED DER-14202 |
 | unary_check_converse_terms | OWE-22 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | DISCHARGED_BY DER-14802 |
 | unbounded_fresh_mark_supply | OWE-56 | SUPPLIED_HOST_TERMS | 1 | R7 | - | OPEN |
-| undone_excluded_middle_terms | OWE-36 | OPEN_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
+| undone_excluded_middle_terms | OWE-36 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | univalent_identity_host_terms | OWE-350 | OPEN_PROOF_OBLIGATION | 1 | R6 | - | NEEDED DER-14302 |
 | wdp_ch01_d03_full_represented_world_bridge_terms | OWE-12 | OPEN_PROOF_OBLIGATION | 2 | R6 | B-AUDIT | OPEN |
 | weight_as_probability_terms | OWE-10305 | OPEN_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |

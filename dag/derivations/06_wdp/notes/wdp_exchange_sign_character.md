@@ -92,11 +92,11 @@ adds the multiplicative form on the DER-02 group, the conditional sign and the l
 
 * A source inside the Codex for operational nontriviality, that is, a connector from an
   observation that does not already contain the character. This is the DAG node OWE-110
-  (OPEN_PROOF_OBLIGATION, edge DER-330 -> OWE-110 `motivates_bridge`): DER-330 is a
+  (edge DER-330 -> OWE-110 `motivates_bridge`): DER-330 is a
   classification over supplied characters and does not require it, and nothing that
   supplies the sign, nontriviality, faithfulness or label separation as an input
   discharges it. The source tree keeps its end-to-end connector open (its ledger entry
-  ASS-11; status BRIDGE_PRODUCERS_PROVED_END_TO_END_OPEN).
+  ASS-11; status BRIDGE_PRODUCERS_PROVED_END_TO_END_OPEN). DER-16101 subsequently discharged OWE-110 for two calibrated port counts.
 * The count, calibration and mixing statements of the same source file.
 * A nontrivial double cover. The exchange is the deck symmetry of a two-sheeted cover;
   a cover that is not a product needs a base with loops (DER-15, DER-155, OWE-20).

@@ -129,7 +129,7 @@ Supplied in the statements themselves, without a catalog key:
 
 ### 1.7 What this node does not show
 
-- **OPEN/OWED, not carried:** a source inside the Codex for operational nontriviality, that is, a connector from an observation independent of the character. ASS-11 of the source keeps the end-to-end connector open; it is recorded as the open obligation OWE-110, which this node motivates and does not require.
+- **Scope of DER-330:** a source inside the Codex for operational nontriviality, that is, a connector from an observation independent of the character. ASS-11 of the source keeps the end-to-end connector open; DER-330 motivates OWE-110. DER-16101 subsequently discharged OWE-110 for two calibrated port counts.
 - Not carried from the same source file: the occurrence count, the count calibration, the pair correspondence and the mixing readouts.
 - No statement about a double cover with loops.
 - No statement about a physical system. The value `-1` is the image of `negative` under the chosen calibration.

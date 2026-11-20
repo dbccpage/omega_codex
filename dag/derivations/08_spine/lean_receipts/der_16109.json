@@ -1,0 +1,66 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FeedbackTransport.lean",
+  "source_sha256": "d897d9261af3bc2627602f265435a08fc478568c700b9ea8260a7c0c9e6f4c9a",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FeedbackRecordCost.lean": "a99333fcf46fac78b9a984fb11d7e06a29536c35f1c7f5fa37baf60b2d97af04"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/FeedbackRecordCost.lean": "a99333fcf46fac78b9a984fb11d7e06a29536c35f1c7f5fa37baf60b2d97af04",
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+    "lean4/WitnessedDifference/TwoRelationChangeCost.lean": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588",
+    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "single": [],
+    "trans": [],
+    "ledger_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalize": [
+      "propext"
+    ],
+    "grow": [],
+    "map_after": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replace_label": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_labels": [
+      "propext",
+      "Quot.sound"
+    ],
+    "assign_labels": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "del_absent": [
+      "propext"
+    ],
+    "fit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_of_pair_capacity": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

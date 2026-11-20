@@ -9,15 +9,12 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2583. Ready now: 2225. Second wave: 77. Still blocked: 281.
+Open obligations: 2559. Ready now: 2201. Second wave: 15. Still blocked: 343.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
-| R1 | 1 | 0 |
-| R2 | 4 | 0 |
-| R3 | 12 | 0 |
-| R4 | 7 | 0 |
-| R5 | 3 | 2 |
+| R2 | 1 | 0 |
+| R5 | 2 | 0 |
 | R6 | 10 | 0 |
 | R7 | 12 | 0 |
 | B-PHYS | 15 | 2 |
@@ -27,57 +24,18 @@ Open obligations: 2583. Ready now: 2225. Second wave: 77. Still blocked: 281.
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 63 | 0 |
-| B-INTAKE | 2083 | 73 |
-
-## R1
-
-| Node | Unblocks | Inputs | Title |
-|---|---:|---:|---|
-| OWE-206 | 0 | 1 | External quantification of two-ness over user-declared inductives in an open Lean 4 environment |
+| B-INTAKE | 2083 | 13 |
 
 ## R2
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-200 | 0 | 4 | Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and uniqu… |
-| OWE-44 | 0 | 3 | The four implications into the located reading Bl of the nine readings, in core logic |
-| OWE-20 | 0 | 1 | Two-occupant exchange matrix is diagonally sign-rephasable iff every component is a path or isolated vertex |
-| OWE-110 | 0 | 1 | Operational bridge for the exchange sign: an observation that does not contain the character determines which … |
-
-## R3
-
-| Node | Unblocks | Inputs | Title |
-|---|---:|---:|---|
-| OWE-07 | 46 | 4 | Operational Internal Witness Acquisition and Endogenous Rule Invocation (N21) |
-| OWE-120 | 1 | 7 | The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary P… |
-| OWE-36 | 1 | 2 | Totality of the Three-Outcome Leftover Classification After an Identification or Removal |
-| OWE-38 | 1 | 1 | Clique-Size Lower Bound on the Split Number of a State of the Carrying-Map Change System |
-| OWE-06 | 0 | 4 | Genesis-to-Window Multiplicity and Finite Carrier Selection Bridge |
-| OWE-13 | 0 | 3 | Endogenous Non-Supplied Multi-Round Rule Acquisition and Repair Persistence (N22) |
-| OWE-26 | 0 | 3 | Sufficiency of the carrying criterion for reachability between feedback record states |
-| OWE-34 | 0 | 2 | Selection Rule or Canonicity for the Target Event Lists of a Commuting Translation Between Step Systems |
-| OWE-41 | 0 | 2 | Attainment of the unobstructed change-count bound for every loop-free well-formed target |
-| OWE-251 | 0 | 2 | Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations |
-| OWE-40 | 0 | 1 | Exhaustion and distinguishing kept by supply, requirement, form and rule events on rung regimes |
-| OWE-42 | 0 | 1 | Additivity of change cost per relation on states with two given names, and reachability by the r part |
-
-## R4
-
-| Node | Unblocks | Inputs | Title |
-|---|---:|---:|---|
-| OWE-14 | 7 | 2 | Presentation-Observation Reciprocity Admission Bridge (Move 1) |
-| OWE-59 | 6 | 4 | Shannon entropy and the coding theorems need a real-number host |
-| OWE-15 | 4 | 3 | Witness Capacity Conservation Admission Bridge (Move 2) |
-| OWE-17 | 4 | 1 | sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission |
-| OWE-43 | 2 | 1 | Matching construction one below the colour-window capacity threshold at every alphabet size and radius |
-| OWE-116 | 1 | 1 | Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form o… |
-| OWE-9010 | 0 | 1 | Retention against every later report: mixed fibres plus pure query values, and the chromatic-number statement |
+| OWE-200 | 0 | 5 | Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and uniqu… |
 
 ## R5
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-47 | 4 | 1 | Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Tw… |
 | OWE-49 | 2 | 4 | A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n |
 | OWE-10200 | 0 | 2 | Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower |
 

@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3646);
-    assert_eq!(summary["perfected_count"], 768);
+    assert_eq!(summary["total_nodes"], 3667);
+    assert_eq!(summary["perfected_count"], 769);
     assert_eq!(summary["conditionally_perfected_count"], 23);
-    assert_eq!(summary["non_perfected_count"], 2855);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 945, "OWED": 2691, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 19485);
-    assert_eq!(summary["lean_formalized_total_modules"], 693);
+    assert_eq!(summary["non_perfected_count"], 2875);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 966, "OWED": 2691, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 19678);
+    assert_eq!(summary["lean_formalized_total_modules"], 714);
     assert_eq!(summary["unique_rust_checks"], 652);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 192);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
     assert_eq!(summary["rust_verified"], true);
-    // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 1369);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 426);
+    // Source inventory at regeneration, including the imported Rust modules and standalone tests.
+    assert_eq!(summary["rust_files_present"], 4119);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 427);
 }
 
 #[test]
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 768);
+    assert_eq!(perfected.len(), 769);
     assert_eq!(cond_perfected.len(), 23);
-    assert_eq!(non_perfected.len(), 2855);
+    assert_eq!(non_perfected.len(), 2875);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -302,6 +302,26 @@ fn non_perfected_derived_baseline() {
             "DER-15102",
             "DER-10608",
             "DER-10609",
+            "DER-16100",
+            "DER-16101",
+            "DER-16102",
+            "DER-16103",
+            "DER-16104",
+            "DER-16105",
+            "DER-16106",
+            "DER-16108",
+            "DER-16109",
+            "DER-16110",
+            "DER-16111",
+            "DER-16112",
+            "DER-16113",
+            "DER-16114",
+            "DER-16115",
+            "DER-16116",
+            "DER-16117",
+            "DER-16118",
+            "DER-16119",
+            "DER-16120",
         ]
     );
 }
@@ -338,10 +358,25 @@ fn perfected_nodes_have_all_facets_and_zero_bridge_dependencies() {
         assert!(positive(&facets["prose"]["doc_files_count"]), "{id}");
         assert_eq!(facets["prose"]["all_docs_exist"], true, "{id}");
 
-        assert_eq!(node["admissions_and_bridges"]["open_bridge_dependencies"], json!([]), "{id}");
+        let bridges = &node["admissions_and_bridges"];
+        assert_eq!(bridges["open_bridge_dependencies"], json!([]), "{id}");
+        assert!(bridges.get("priced_bridge_dependencies").is_none(), "{id}");
     }
     // Every listed id was found among the nodes, so the loop was not empty.
     assert_eq!(seen, perfected.len());
+}
+
+#[test]
+fn checked_prices_still_supply_conditional_results() {
+    let audit = audit();
+    let nodes = audit["nodes"].as_array().unwrap();
+    let find = |id: &str| nodes.iter().find(|n| n["id"] == id).unwrap();
+    let price = find("OWE-47");
+    assert_eq!(price["status_detail"], "PRICED_PROOF_OBLIGATION");
+    assert_eq!(price["price_evidence"]["derivation"], "DER-14703");
+    let model = find("DER-14703");
+    assert_eq!(model["classification"], "CONDITIONALLY_PERFECTED");
+    assert_eq!(model["admissions_and_bridges"]["priced_bridge_dependencies"], json!(["OWE-47"]));
 }
 
 #[test]

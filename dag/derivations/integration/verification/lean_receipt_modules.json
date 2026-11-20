@@ -7612,6 +7612,266 @@
         "WitnessedDifference.EngineObstructionGate"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_engine_certificate_boundary_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ConstructorFibreTwoness",
+      "namespace": "WitnessedDifference.ConstructorFibreTwoness.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.TwonessSupply"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16100.json"
+    },
+    {
+      "module": "WitnessedDifference.ExchangePortObservation",
+      "namespace": "WitnessedDifference.ExchangePortObservation.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ExchangeSignCharacter"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16101.json"
+    },
+    {
+      "module": "WitnessedDifference.LeftoverTotality",
+      "namespace": "WitnessedDifference.LeftoverTotality.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.IdentificationUndo"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16102.json"
+    },
+    {
+      "module": "WitnessedDifference.CliqueSplit",
+      "namespace": "WitnessedDifference.CliqueSplit.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.CarryingMapObstruction",
+        "Computation.CircuitCounting"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16103.json"
+    },
+    {
+      "module": "WitnessedDifference.ListingAttainment",
+      "namespace": "WitnessedDifference.ListingAttainment.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ObstructionReadings"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16104.json"
+    },
+    {
+      "module": "WitnessedDifference.AbstractSuccessionRecursion",
+      "namespace": "WitnessedDifference.AbstractSuccessionRecursion.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.SuccessionNaturals"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16105.json"
+    },
+    {
+      "module": "WitnessedDifference.FormExhaustionSteps",
+      "namespace": "WitnessedDifference.FormExhaustionSteps.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.TwoNessFloor"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16106.json"
+    },
+    {
+      "module": "WitnessedDifference.UniversalRetention",
+      "namespace": "WitnessedDifference.UniversalRetention.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.SequentialRetention"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16107.json"
+    },
+    {
+      "module": "WitnessedDifference.NamedRelationProjection",
+      "namespace": "WitnessedDifference.NamedRelationProjection.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.TwoRelationChangeCost",
+        "WitnessedDifference.ObstructionReadings"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16108.json"
+    },
+    {
+      "module": "WitnessedDifference.FeedbackTransport",
+      "namespace": "WitnessedDifference.FeedbackTransport.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.FeedbackRecordCost"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16109.json"
+    },
+    {
+      "module": "WitnessedDifference.DyadicCircleCharacters",
+      "namespace": "WitnessedDifference.DyadicCircleCharacters.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.DyadicThreadTopologyPrices"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16110.json"
+    },
+    {
+      "module": "WitnessedDifference.McMillanBound",
+      "namespace": "WitnessedDifference.McMillanBound.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.SourceCoding",
+        "Computation.CircuitCounting"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16111.json"
+    },
+    {
+      "module": "WitnessedDifference.ActionPhaseRefinement",
+      "namespace": "WitnessedDifference.ActionPhaseRefinement.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.DyadicPresentation"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16112.json"
+    },
+    {
+      "module": "WitnessedDifference.CyclicFisher",
+      "namespace": "WitnessedDifference.CyclicFisher.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.DiscreteFisher"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16113.json"
+    },
+    {
+      "module": "WitnessedDifference.ExchangeLinearForest",
+      "namespace": "WitnessedDifference.ExchangeLinearForest.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Init"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16114.json"
+    },
+    {
+      "module": "WitnessedDifference.DeBruijnWindows",
+      "namespace": "WitnessedDifference.DeBruijnWindows.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "LocalStrategyCapacity",
+        "WitnessedDifference.PairExcessCost"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16115.json"
+    },
+    {
+      "module": "WitnessedDifference.OrderedPairReadout",
+      "namespace": "WitnessedDifference.OrderedPairReadout.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "OmegaCodex.Bridge",
+        "WitnessedDifference.ComponentCompletion",
+        "WitnessedDifference.DiscreteFisher"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16116.json"
+    },
+    {
+      "module": "WitnessedDifference.BinaryWindowCost",
+      "namespace": "WitnessedDifference.BinaryWindowCost.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "TorsorAndOperations",
+        "WitnessedDifference.BridgeObligationReductions"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16117.json"
+    },
+    {
+      "module": "WitnessedDifference.AnonymousWitnessStep",
+      "namespace": "WitnessedDifference.AnonymousWitnessStep.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Init"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16118.json"
+    },
+    {
+      "module": "WitnessedDifference.SymmetricRepairMemory",
+      "namespace": "WitnessedDifference.SymmetricRepairMemory.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.BinaryCoding",
+        "LocalStrategyCapacity"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16119.json"
+    },
+    {
+      "module": "WitnessedDifference.FiniteHostPrinciples",
+      "namespace": "WitnessedDifference.FiniteHostPrinciples.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.LocatedCellPrices"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/der_16120.json"
     }
   ]
 }

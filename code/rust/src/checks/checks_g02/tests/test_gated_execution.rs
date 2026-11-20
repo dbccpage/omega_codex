@@ -693,10 +693,10 @@ mod repository_audit {
     }
 
     #[test]
-    fn test_der330_operational_bridge_is_an_open_obligation() {
+    fn test_der330_bridge_is_discharged_by_the_calibrated_port_readout() {
         let dag = codex_check_common::dag().unwrap();
         let owe = codex_check_common::dag_nodes(&dag).iter().find(|n| n["id"] == json!("OWE-110")).unwrap();
-        assert_eq!((&owe["bucket"], &owe["status_detail"]), (&json!("OWED"), &json!("OPEN_PROOF_OBLIGATION")));
+        assert_eq!((&owe["bucket"], &owe["status_detail"]), (&json!("OWED"), &json!("DISCHARGED_PROOF_OBLIGATION")));
         let has_edge = |from: &str, to: &str, kind: &str| {
             dag["edges"]
                 .as_array()
@@ -705,6 +705,7 @@ mod repository_audit {
                 .any(|e| e["from"] == json!(from) && e["to"] == json!(to) && e["kind"] == json!(kind))
         };
         assert!(has_edge("DER-330", "OWE-110", "motivates_bridge"));
+        assert!(has_edge("DER-16101", "OWE-110", "extends_to"));
         // a classification over supplied characters, not conditional on the bridge
         assert!(!has_edge("OWE-110", "DER-330", "supplies_terms"));
         let audit = audit();
