@@ -42,7 +42,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-02: Mechanization Facet Inflation in WDP Layer 6 and Host Admissions
 
 - **Severity**: `HIGH`
-- **Affected Files**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs, code/rust/checks/checks_g07/src/bin/check_admission_replay.rs, dag/derivation_dag.json`
+- **Affected Files**: `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs, code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs, dag/derivation_dag.json`
 - **Description**: Exactly 26 nodes (host admission OWE-01 and 25 derived nodes in WDP Layer 6: DER-31, DER-32, DER-34 through DER-56) declare python_checks restricted to scripts/check_primitive_difference.py and scripts/check_admission_replay.py. These scripts only verify Lean toolchain compilation hashes and inspect #print axioms. There is zero executable Python code performing numerical simulation or runtime property testing for discrete Gauss-Bonnet splits (DER-53), cochain window trichotomy (DER-54), pentachoron monopoles (DER-55), rooted tree gauge normalization (DER-47), sparse chain transport norms (DER-48), or primal-dual repair quotients (DER-50, DER-51).
 - **Epistemic Impact**: 24 of the 52 nodes classified as PERFECTED in the tri-partite correspondence audit have never been executed or tested in Python; their mechanization facet is administrative meta-validation rather than behavioral execution.
 - **Remediation**: Author dedicated Python calculation modules and property-based test suites in tests/ covering each mathematical structure in WDP Layer 6.
@@ -5088,7 +5088,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 9, Outgoing edges: 12.
+- *Integration Seams*: Incoming edges: 9, Outgoing edges: 15.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Missing Unit Tests**:
@@ -6095,7 +6095,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1075.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1096.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -6193,7 +6193,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The node records a supplied admission. Executable checks apply to the results that consume it.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 96.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 101.
 - *Admission Traceability*: Declared unpriced admissions: ['S2_symmetric_closure', 'S3_endomorphism_composition', 'S4_retention_state_bit', 'S5_additive_cost_target'].
 
 **Missing Unit Tests**:
@@ -6242,7 +6242,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 93.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 101.
 - *Admission Traceability*: Declared unpriced admissions: ['M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Missing Unit Tests**:
@@ -6537,7 +6537,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 4, Outgoing edges: 5.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 6.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S2_symmetric_closure'].
 
 **Missing Unit Tests**:
@@ -10890,7 +10890,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The price is bound to individual Lean theorems in its derivation.
-- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
 - *Admission Traceability*: The supplier records the checked price and its receipt-backed theorems.
 
 **Missing Unit Tests**:
@@ -10938,7 +10938,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The price is bound to individual Lean theorems in its derivation.
-- *Integration Seams*: Incoming edges: 4, Outgoing edges: 47.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 47.
 - *Admission Traceability*: The supplier records the checked price and its receipt-backed theorems.
 
 **Missing Unit Tests**:
@@ -11180,7 +11180,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The price is bound to individual Lean theorems in its derivation.
-- *Integration Seams*: Incoming edges: 3, Outgoing edges: 1.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
 - *Admission Traceability*: The supplier records the checked price and its receipt-backed theorems.
 
 **Missing Unit Tests**:

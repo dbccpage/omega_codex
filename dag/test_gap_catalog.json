@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3667 Derivation DAG Nodes",
-  "generated_at": "2026-11-20T13:36:54.324189+00:00",
+  "generated_at": "2026-11-20T13:41:06.260630+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -39,8 +39,8 @@
       "title": "Mechanization Facet Inflation in WDP Layer 6 and Host Admissions",
       "severity": "HIGH",
       "affected_files": [
-        "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-        "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+        "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+        "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
         "dag/derivation_dag.json"
       ],
       "description": "Exactly 26 nodes (host admission OWE-01 and 25 derived nodes in WDP Layer 6: DER-31, DER-32, DER-34 through DER-56) declare python_checks restricted to scripts/check_primitive_difference.py and scripts/check_admission_replay.py. These scripts only verify Lean toolchain compilation hashes and inspect #print axioms. There is zero executable Python code performing numerical simulation or runtime property testing for discrete Gauss-Bonnet splits (DER-53), cochain window trichotomy (DER-54), pentachoron monopoles (DER-55), rooted tree gauge normalization (DER-47), sparse chain transport norms (DER-48), or primal-dual repair quotients (DER-50, DER-51).",
@@ -442,7 +442,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 9, Outgoing edges: 12.",
+        "integration_seams": "Incoming edges: 9, Outgoing edges: 15.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 1075.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 1096.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -630,7 +630,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The node records a supplied admission. Executable checks apply to the results that consume it.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 96.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 101.",
         "admission_traceability": "Declared unpriced admissions: ['S2_symmetric_closure', 'S3_endomorphism_composition', 'S4_retention_state_bit', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
@@ -694,7 +694,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 93.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 101.",
         "admission_traceability": "Declared unpriced admissions: ['M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2576,7 +2576,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 5.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 6.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S2_symmetric_closure']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4157,7 +4157,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The price is bound to individual Lean theorems in its derivation.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 0.",
         "admission_traceability": "The supplier records the checked price and its receipt-backed theorems."
       },
       "key_adversarial_vulnerabilities": [
@@ -4218,7 +4218,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The price is bound to individual Lean theorems in its derivation.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 47.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 47.",
         "admission_traceability": "The supplier records the checked price and its receipt-backed theorems."
       },
       "key_adversarial_vulnerabilities": [
@@ -4531,7 +4531,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The price is bound to individual Lean theorems in its derivation.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
         "admission_traceability": "The supplier records the checked price and its receipt-backed theorems."
       },
       "key_adversarial_vulnerabilities": [
