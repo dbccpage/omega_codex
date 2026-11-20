@@ -102,12 +102,18 @@ fn interpretation_maps_error_budget_and_consistent_relabelling() {
         let total: i64 = (0..2).map(|x| wins(&p, x, map[x], Quantum, Quantum)).sum();
         assert_eq!(total, expected);
     }
-    // Under a genuine renaming x'=1-x, decode the new label both to select
-    // the old observable and to evaluate the old mission rule.
-    let renamed: i64 = (0..2)
-        .map(|label| wins(&p, 1 - label, 1 - label, Quantum, Quantum))
-        .sum();
-    assert_eq!(renamed, 68);
+    // The renamed instrument selects its row by the transmitted label.
+    // The interlock decodes that label before applying the mission rule.
+    let renamed = [p[1], p[0]];
+    for x in 0..2 {
+        let label = 1 - x;
+        assert_eq!(renamed[label], p[x]);
+        assert_eq!(
+            wins(&renamed, 1 - label, label, Quantum, Quantum),
+            wins(&p, x, x, Quantum, Quantum)
+        );
+        assert_eq!(wins(&renamed, label, label, Quantum, Quantum), 20);
+    }
     for d in 1..=14 {
         for e0 in 0..=d {
             for e1 in 0..=d {
@@ -196,6 +202,84 @@ fn near(actual: f64, expected: f64, tolerance: f64) {
     );
 }
 
+// All times are read at Bob's station in the schedule's coordinate units.
+// A None arrival represents a record that never reaches the interlock.
+#[derive(Clone, Copy)]
+struct InterlockSchedule {
+    authenticated_x: Option<f64>,
+    recorded_y: Option<f64>,
+    cutoff: f64,
+    bob_latch: f64,
+    crew_packet: Option<f64>,
+    gate: f64,
+}
+
+impl InterlockSchedule {
+    fn curved() -> Self {
+        Self {
+            authenticated_x: Some(flight(CAMERA, BOB_RADIUS)),
+            recorded_y: Some(300.5),
+            cutoff: 300.5,
+            bob_latch: 300.51,
+            crew_packet: Some(101.0 + flight(CREW_RADIUS, BOB_RADIUS)),
+            gate: 302.0,
+        }
+    }
+
+    fn flat() -> Self {
+        let cutoff = 300.5 * lapse(BOB_RADIUS);
+        Self {
+            authenticated_x: Some(BOB_RADIUS - CAMERA),
+            recorded_y: Some(cutoff),
+            cutoff,
+            bob_latch: 300.51 * lapse(BOB_RADIUS),
+            crew_packet: Some(101.0 * lapse(CREW_RADIUS) + (BOB_RADIUS - CREW_RADIUS)),
+            gate: 302.0 * lapse(BOB_RADIUS),
+        }
+    }
+
+    // Enumerate every issued row and every possible pair of measured bits.
+    // authorize returns the actual latched commands, including refusals and overrides.
+    fn score(
+        self,
+        crew: Policy,
+        authorize: impl Fn(usize, usize) -> (Option<usize>, Option<usize>),
+    ) -> (i64, i64) {
+        assert!(self.cutoff <= self.bob_latch);
+        let by_cutoff = self.authenticated_x.is_some_and(|t| t <= self.cutoff);
+        let by_gate = |arrival: Option<f64>| arrival.is_some_and(|t| t <= self.gate);
+        let inputs_present = by_gate(self.authenticated_x) && by_gate(self.recorded_y);
+        let commands_delivered = by_gate(self.crew_packet) && self.bob_latch <= self.gate;
+        let mut won = 0;
+        let mut issued = 0;
+        for (x, rows) in born_table().iter().enumerate() {
+            for (y, outcomes) in rows.iter().enumerate() {
+                for (a, bob_outcomes) in outcomes.iter().enumerate() {
+                    for (b, &weight) in bob_outcomes.iter().enumerate() {
+                        let left = match crew {
+                            Communicate => 0,
+                            Quantum => a,
+                        };
+                        let right = if by_cutoff { x * y } else { b };
+                        let commands = authorize(left, right);
+                        issued += weight;
+                        if let (Some(left), Some(right)) = commands {
+                            if inputs_present && commands_delivered && (left ^ right) == x * y {
+                                won += weight;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        (won, issued)
+    }
+}
+
+fn commit_both(a: usize, b: usize) -> (Option<usize>, Option<usize>) {
+    (Some(a), Some(b))
+}
+
 #[test]
 fn source_creation_full_windows_flat_deadlines_and_future_gate() {
     let cl = flight(CAMERA, CREW_RADIUS);
@@ -215,21 +299,74 @@ fn source_creation_full_windows_flat_deadlines_and_future_gate() {
     let flat_cutoff = lapse(BOB_RADIUS) * 300.5;
     near((flat_cutoff - 300.0) * T0, 1241.399405, 1e-6);
     assert!(100.0 < flat_crew && 300.0 < flat_cutoff);
-    let p = born_table();
-    let protocol = |source_time: f64, flight: f64, cutoff: f64, authenticated: bool, crew| {
-        let bob = if authenticated && source_time + flight <= cutoff {
-            Communicate
-        } else {
-            Quantum
-        };
-        (0..2).map(|x| wins(&p, x, x, crew, bob)).sum::<i64>()
+    let curved = InterlockSchedule::curved();
+    let flat = InterlockSchedule::flat();
+    assert_eq!(curved.score(Quantum, commit_both), (68, 80));
+    assert_eq!(curved.score(Communicate, commit_both), (40, 80));
+    assert_eq!(flat.score(Communicate, commit_both), (80, 80));
+    let precursor = InterlockSchedule {
+        authenticated_x: Some(cr - 1.0),
+        ..curved
     };
-    assert_eq!(protocol(0.0, cr, 300.5, true, Quantum), 68);
-    assert_eq!(protocol(0.0, cr, 300.5, true, Communicate), 40);
-    assert_eq!(protocol(0.0, 300.0, flat_cutoff, true, Communicate), 80);
-    assert_eq!(protocol(0.0, 300.0, flat_cutoff, false, Communicate), 40);
-    assert_eq!(protocol(-1.0, cr, 300.5, true, Communicate), 80); // early source breaks isolation
-    assert_eq!(protocol(0.0, cr, 301.5, true, Communicate), 80); // later cutoff with later latch
+    assert_eq!(precursor.score(Communicate, commit_both), (80, 80));
+    let later_program = InterlockSchedule {
+        cutoff: 301.5,
+        recorded_y: Some(301.5),
+        bob_latch: 301.51,
+        ..curved
+    };
+    assert_eq!(later_program.score(Communicate, commit_both), (80, 80));
+}
+
+#[test]
+fn all_issued_trials_require_both_inputs_and_latched_commands() {
+    let s = InterlockSchedule::curved();
+    let before_crew_arrives = InterlockSchedule { gate: 301.5, ..s };
+    assert_eq!(before_crew_arrives.score(Quantum, commit_both), (0, 80));
+    for lost in [
+        InterlockSchedule {
+            authenticated_x: None,
+            ..s
+        },
+        InterlockSchedule {
+            authenticated_x: Some(s.gate + 0.01),
+            ..s
+        },
+        InterlockSchedule {
+            recorded_y: None,
+            ..s
+        },
+        InterlockSchedule {
+            crew_packet: None,
+            ..s
+        },
+        InterlockSchedule {
+            bob_latch: s.gate + 0.01,
+            ..s
+        },
+    ] {
+        assert_eq!(lost.score(Quantum, commit_both), (0, 80));
+    }
+    // An arrival exactly at the cutoff is usable. A later one cannot
+    // change Bob's choice, even if authenticated before his command latches.
+    for (arrival, successes) in [(s.cutoff, 80), (s.cutoff + 0.005, 40), (s.gate, 40)] {
+        let delayed = InterlockSchedule {
+            authenticated_x: Some(arrival),
+            ..s
+        };
+        assert_eq!(delayed.score(Communicate, commit_both), (successes, 80));
+    }
+    let just_arrived = InterlockSchedule {
+        crew_packet: Some(s.gate),
+        ..s
+    };
+    assert_eq!(just_arrived.score(Quantum, commit_both), (68, 80));
+    assert_eq!(
+        s.score(Quantum, |a, b| ((a == 0).then_some(a), Some(b))),
+        (34, 80)
+    );
+    assert_eq!(s.score(Quantum, |a, _| (Some(a), None)), (0, 80));
+    assert_eq!(s.score(Quantum, |a, b| (Some(1 - a), Some(b))), (12, 80));
 }
 
 #[test]

@@ -60,7 +60,7 @@ Stationarity gives the same direct delay on the reverse leg. The length scale is
 
 The crew’s proper interval is $N_L(101-d_{CL})T_0=3010.595423$ s. Bob’s is $0.01N_RT_0=99.874922$ s. These windows cover the first available input, local interpretation, deliberation, measurement and commitment. The cue arrives $8838.415668$ coordinate seconds, or $8827.360734$ Bob seconds, after his latch.
 
-**All causal paths.** Let $s(\alpha)=\alpha+\log(\alpha-1)$. The metric gives $dt/T_0\geq |d s|$ on every future causal path. Integrating over any series of relays gives a lower bound of $|s_R-s_C|$ by the triangle inequality. The direct ray attains it. In particular $d_{CL}+d_{LR}=d_{CR}$. The largest coordinate-time separation between the two **whole** input-to-latch intervals is $300.51-d_{CL}<d_{LR}$. They are mutually spacelike. C’s film is already available at C before Bob decides, yet its first frame, immediately forwarded, reaches R only at $2d_{CL}+d_{CR}=502.790211516$. An earlier source generation at $-T_0$ would break isolation. At the planned gate $302T_0$ both commands and original inputs can have arrived. An earlier gate at $301.5T_0$ can miss $a$.
+**All causal paths.** Let $s(\alpha)=\alpha+\log(\alpha-1)$. The metric gives $dt/T_0\geq |d s|$ on every future causal path. Integrating over any series of relays gives a lower bound of $|s_R-s_C|$ by the triangle inequality. The direct ray attains it. In particular $d_{CL}+d_{LR}=d_{CR}$. The largest coordinate-time separation between the two **whole** input-to-latch intervals is $300.51-d_{CL}<d_{LR}$. They are mutually spacelike. C’s film is already available at C before Bob decides, yet its first frame, immediately forwarded, reaches R only at $2d_{CL}+d_{CR}=502.790211516$. An earlier source generation at $-T_0$ would break isolation. At the planned gate $302T_0$ both commands and original inputs can have arrived. At $301.5T_0$ the sealed crew command is still in flight. Although the original cue has arrived, every issued trial fails at this earlier gate.
 
 **Bounds independent of decimal rounding.** For $0<u<v$, integration of $1/s$ gives the lower rectangle $(v-u)/v$ and, by convexity, the upper trapezoid $(v-u)(1/u+1/v)/2$. Thus
 
@@ -72,7 +72,7 @@ $$
 
 These imply reception before 101 at L, a margin of at least $321700/133$ coordinate seconds after Bob’s latch even with the loose lower bound, and arrival of $a$ before 302. Finite packet duration, cabin extent, clock error, authentication and processing must fit inside the relevant margins. A nominal timestamp alone cannot ensure that.
 
-**Flat comparison.** Place inertial stationary stations at the same numerical radii with the same initial clock readings, source event and local proper-clock programs. Their flat coordinate deadlines in units of $T_0$ become $101N_L=100.747183583$ for the crew and $300.5N_R=300.124139940,\;300.51N_R=300.134127433$ for Bob. The two source flights take 100 and 300. Squaring the positive clock labels gives $199(101)^2>200(100)^2$ and $399(300.5)^2>400(300)^2$. The authenticated cue arrives **1241.399405 s before** Bob’s cutoff. Communication succeeds on all four inputs when both parties implement it. In the curved setting A/B’s own reception clock also supplies evidence against this flat estimate. This comparison changes the physical geometry while holding fixed specified clock programs and radius labels. It makes no uniqueness claim about curvature.
+**Flat comparison.** Place inertial stationary stations at the same numerical radii with the same initial clock readings, source event and local proper-clock programs. Their flat coordinate deadlines in units of $T_0$ become $101N_L=100.747183583$ for the crew and $300.5N_R=300.124139940,\;300.51N_R=300.134127433$ for Bob. The two source flights take 100 and 300. Squaring the positive clock labels gives $199(101)^2>200(100)^2$ and $399(300.5)^2>400(300)^2$. The authenticated cue arrives **1241.399405 s before** Bob’s cutoff. The sealed crew command reaches R at $101N_L+200=300.747183583$, ahead of the interlock’s proper-clock deadline $302N_R$. Communication succeeds on all four inputs when both parties implement it and the records arrive. In the curved setting A/B’s own reception clock also supplies evidence against this flat estimate. This comparison changes the physical geometry while holding fixed specified clock programs and radius labels. It makes no uniqueness claim about curvature.
 
 ## 3. The resource and the cost of choosing the wrong branch
 
@@ -135,7 +135,13 @@ Let $h=d\circ T_g\circ e$ denote encoding, physical transport and the interpreta
 
 A known reversal can be undone. Consistently renaming the source label, measurement and scoring rule preserves every event’s score. A genuinely constant retained report loses a distinction. If the entire causal access to $x$ factors through that report, the preparation is independent of $x$, and Bob receives no other copy, the joint behavior has $P(a,b|x,y)=P(a,b|y)$. Thus $E_{00}=E_{10}$, $E_{01}=E_{11}$, $S=2E_{00}\leq2$, and $p_W\leq3/4$, **even allowing shared quantum resources**. Constant-zero actions attain the ceiling. A further calibration of the same constant word cannot recover $x$. New evidence could. On the image of a report $\pi$, a target has a decoder precisely when it is constant on each fiber. Composing a decoder with the report proves necessity. Assigning the common fiber value to each reported word proves sufficiency. [Existing report-descent theorem](../../../lean4/Reasoning/ReportDescent.lean)
 
-Let $\epsilon_0=P(u=1|x=0)$, $\epsilon_1=P(u=0|x=1)$. Given $x$, take the classical setting error to be independent of $y$, preparation and the quantum outcomes. A mistaken setting gives $1/2$ on either cue. Weighting the correct and mistaken rows gives
+Let $\epsilon_0=P(u=1|x=0)$, $\epsilon_1=P(u=0|x=1)$. Given $x$, the crew chooses $u$ by classical preprocessing independent of Bob’s input and the shared preparation. Both wings then measure at the selected settings, and every outcome pair is counted. The sampling law is
+
+$$
+P(u,a,b\mid x,y)=P(u\mid x)\,P_{\mathrm{Born}}(a,b\mid u,y).
+$$
+
+For $x=0$ and $y=0$, the Born probability of $a=b$ is $16/20$ at $u=0$ and $18/20$ at $u=1$. Averaging over the two equally likely values of $y$, a mistaken setting gives $1/2$ on either source cue. Weighting the correct and mistaken rows gives
 
 $$
 p=\tfrac12[(1-\epsilon_0)\tfrac45+\epsilon_0\tfrac12+
@@ -143,7 +149,7 @@ p=\tfrac12[(1-\epsilon_0)\tfrac45+\epsilon_0\tfrac12+
   =\frac{17-3\epsilon_0-4\epsilon_1}{20}.
 $$
 
-The advantage survives exactly when $3\epsilon_0+4\epsilon_1<2$. For symmetric errors the boundary is $2/7$, where the procedure ties the local optimum. Detector losses, missed commands and correlated setting errors require their own joint model.
+The advantage survives exactly when $3\epsilon_0+4\epsilon_1<2$. For symmetric errors the boundary is $2/7$, where the procedure ties the local optimum. Detector losses, missed commands, selection by outcome, or preprocessing correlated with Bob’s input or the preparation require their own joint model.
 
 ## 6. What C’s film measures
 
@@ -186,7 +192,9 @@ On the record side, T01 applies occurrence and sequential retention to a later r
 
 The [Lean consumer](../lean4/living_decision.lean) imports the existing T06 payoff proof and report-descent criterion. It recomputes the branch table using the two issued inputs, the actual instrument setting, and both parties’ commands. It proves the conditional choice including ties, the two-whole-policy threshold, the setting-error budget, a discarded-input bound, and the curved and flat branch results given their certified arrival bounds. The all-path metric inequality, the continuous POVM maximum and the static distance bound are proved above. The finite certificates consume these analytic inputs.
 
-The [Rust tests](../code/rust/tests/living_decision.rs) independently reconstruct the Born weights from the two projectors, enumerate the 16 deterministic local strategies, challenge the input and authentication rules, compare the threshold and setting-error formulas against direct counts, and check the optical, clock and distance values. The POVM grid checks examples of the continuous proof. The replay passed 12 new Lean declarations, 24 imported declarations and 11 Rust tests (six new and five from case M). Of the new declarations, three print empty axiom lists, one uses only `propext`, and eight use `propext` and `Quot.sound`. The [receipt](living_decision_receipt.json) lists each one and binds the source hashes to the core revision. Run the scoped gate from the repository root with PowerShell 7, the pinned Lean toolchain and Rust.
+The [Rust tests](../code/rust/tests/living_decision.rs) independently reconstruct the Born weights from the two projectors, enumerate the 16 deterministic local strategies, challenge the input and authentication rules, compare the threshold and setting-error formulas against direct counts, and check the optical, clock and distance values. The POVM grid checks examples of the continuous proof. The Rust interlock chooses Bob’s branch at his cutoff and later checks for the authenticated $x$, recorded $y$ and both latched commands. Authentication after the cutoff can still supply the original cue for scoring. Losing either original record or acting before the crew packet arrives yields 0/80. If only crew commands with $a=0$ are authorized on the curved quantum branch, the result is 34/80. A timely reversal yields 12/80.
+
+The review replay checked the names of all 36 Lean declarations (12 Living Decision and 24 imported), the two compiled T06 tables, and all 12 Rust tests (seven Living Decision and five case M). Of the new declarations, three print empty axiom lists, one uses only `propext`, and eight use `propext` and `Quot.sound`. The [receipt](living_decision_review_receipt.json) lists each one and binds the source hashes to the core revision. Run the scoped gate from the repository root with PowerShell 7, the pinned Lean toolchain and Rust.
 
 ~~~powershell
 pwsh -NoProfile -File experiments/gerunds_reunion_astra/powershell/verify_living_decision.ps1

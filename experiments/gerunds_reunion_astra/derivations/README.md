@@ -11,4 +11,4 @@ Packet outputs are available for [G01](g01_output.md), [G02](g02_output.md), [G0
 
 The [follow-up manifest](next_ten_targets_manifest.json) binds all ten request, response and output triplets stored here. The [current register](../next_ten_targets/next_ten_consolidated.md) links the results to the [case M schedule](encounter_schedule.md), [action policy](encounter_payoff.md), [independent challenge](encounter_falsification.md) and [Lean replay](encounter_lean_receipt.json).
 
-[The Living Decision](living_decision_derivation.md) develops the subsequent source-cue schedule and conditional action rule. The [source-bound receipt](living_decision_receipt.json) covers the T06 resource, new Lean consumer and both Rust test files.
+[The Living Decision](living_decision_derivation.md) develops the subsequent source-cue schedule and conditional action rule. The [current replay](living_decision_review_receipt.json) covers the compiled T06 tables, policy proofs and interlock controls. The [first replay](living_decision_receipt.json) records the original gate and test sources.

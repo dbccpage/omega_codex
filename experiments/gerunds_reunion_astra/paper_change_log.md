@@ -55,3 +55,7 @@ All preserved historical files, prompts, outputs, scripts, and JSON receipts in 
 ## The Living Decision
 
 Added the source-created cue, Bob’s conditional protocol, the curved and flat schedules, and the crew’s optimization over binary qubit measurements. The new derivation also gives the interpretation-error threshold, the ceiling after erasing the cue, and the proper-gap bound for the original forty-year recording. The first-person question now has a specific target in A’s change of understanding. [Derivation](derivations/living_decision_derivation.md) · [Scoped verification](derivations/living_decision_receipt.json)
+
+## 2026-11-20 — Living Decision review
+
+The interlock replay now retains every issued trial and checks the original records and sealed commands at Bob’s receiving gate. The verifier identifies each required declaration and Rust test, checks the two compiled T06 tables, and defaults to the same mainline core revision as case M. The setting-error derivation now samples the crew’s setting from the source cue before drawing outcomes from the corresponding Born row. The handoff asks which Bob branches the crew’s local records can distinguish. The review receipt records the new verification inputs. [Review replay](derivations/living_decision_review_receipt.json) · [Interlock controls](code/rust/tests/living_decision.rs)
