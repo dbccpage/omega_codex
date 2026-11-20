@@ -44,9 +44,9 @@ under `.lake/` before invoking the checker. See
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
 - Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
-- The main build and executable checks use Rust and Lean. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/checks/` for the repository checks). The historical scripts under `audit/` are kept as records.
+- The main build and executable checks use Rust and Lean. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/src/checks/` for the repository checks). The historical scripts under `audit/` are kept as records.
 - [Cubical Agda](agda/README.md) has a standalone checker for the XOR presentation under OWE-350, with its own pinned tool and library.
-- Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
+- Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/src/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
 - Local environment: no project dependency on PFP's environment.
 - CI: per-PR gates run through local-gate (`operations/cicd/gates.toml`); hosted Actions are not used.
 
@@ -54,7 +54,7 @@ The source-bound receipt in `dag/derivations/01_pregenesis/lean_receipts/primiti
 
 ## Local commands
 
-Per-PR gate: run `local-gate run` (see `operations/cicd/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `operations/cicd/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/autop_s2/README.md). Other deeper execution checks are opt-in.
+Per-PR gate: run `local-gate run` (see `operations/cicd/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `operations/cicd/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/src/autop/autop_s2/README.md). Other deeper execution checks are opt-in.
 
 From the repository root, with Lean/Elan available:
 

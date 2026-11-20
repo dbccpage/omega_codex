@@ -43,7 +43,7 @@ The source governance hook and score sidecars stay in TFQM.
 | --- | --- |
 | [Library](../../../../code/rust/src/ravera_dfm/lib.rs) | `8da99076ccfdb7c28498a6d51de8a06e10f9ff2a` |
 | [Executable entry point](../../../../code/rust/src/ravera_dfm/main.rs) | `412fe895c6087249731b00695208aa61eb28da7b` |
-| [Tests](../../../../code/rust/src/ravera_dfm/tests/dossier.rs) | `2023b113ff50eaf0c1ef2aa8377df6e0fa9c4d8d` |
+| [Tests](../../../../code/rust/tests/tfqm/ravera_dfm/dossier.rs) | `2023b113ff50eaf0c1ef2aa8377df6e0fa9c4d8d` |
 | [Dossier fixture](../../evidence/ravera_dfm/dossier.json) | `9fb050e493376f13db331846ac5a9d2de21d111e` |
 
 The original Rust tests replay the nine finite dossier calculations. The

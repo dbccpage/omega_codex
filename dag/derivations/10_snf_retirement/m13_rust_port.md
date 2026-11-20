@@ -1,6 +1,6 @@
 # Milestone 13: Rust port of the normal forms package
 
-This record covers DER-10051 through DER-10055. Each node is one module of the crate `code/rust/checks/normal_forms`, which ports the simplex-normal-forms Python package at source commit 17a9adf. The nodes are DERIVED with status `RUST_VERIFIED`. They have no Lean module. Each takes the Lean-core host admission `S0_lean_core_host` from OWE-01, which does not place it on rungs R1 through R7. They sit on band B-GEO next to DER-10050.
+This record covers DER-10051 through DER-10055. Each node is one module of the crate `code/rust/src/checks/normal_forms`, which ports the simplex-normal-forms Python package at source commit 17a9adf. The nodes are DERIVED with status `RUST_VERIFIED`. They have no Lean module. Each takes the Lean-core host admission `S0_lean_core_host` from OWE-01, which does not place it on rungs R1 through R7. They sit on band B-GEO next to DER-10050.
 
 ## What is checked
 

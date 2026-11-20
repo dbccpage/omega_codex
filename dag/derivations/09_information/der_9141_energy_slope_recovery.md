@@ -11,9 +11,9 @@ The experiment supplies the rational Hamiltonian `H(q,p) = p²/(2m) + kq²/2`, a
 ```powershell
 lake build +WitnessedDifference.EnergySlopeExperiment:olean
 lake env lean lean4/WitnessedDifference/EnergySlopeExperiment.lean
-cargo run --offline --locked --manifest-path code/rust/energy_slope_harness/Cargo.toml
+cargo run --offline --locked --manifest-path code/rust/src/tools/energy_slope_harness/Cargo.toml
 ```
 
 The default Rust run checks the five-state fixture and four small grids, with 14,040 exhaustive pair comparisons. It computes one product table per small grid and checks the compressed image of every state in that table. It prints a JSON report to standard output. Pass a path after `--` to save the report, or pass `-- --scaling OUTPUT` for the original scaling ladder. The scaling guards check between grid runs. Linux process measurements use `/proc`. When those readings are unavailable, the report uses JSON `null`.
 
-The finite comparison checks the supplied compression against full Moore recomputation and binds its conclusions to the tested grids and updates. [Rust harness](../../../code/rust/energy_slope_harness/src/main.rs) · [Fresh finite replay](der_9141/evidence/finite_replay.json) · [Lean receipt](lean_receipts/energy_slope_recovery_verification.json).
+The finite comparison checks the supplied compression against full Moore recomputation and binds its conclusions to the tested grids and updates. [Rust harness](../../../code/rust/src/tools/energy_slope_harness/main.rs) · [Fresh finite replay](der_9141/evidence/finite_replay.json) · [Lean receipt](lean_receipts/energy_slope_recovery_verification.json).
