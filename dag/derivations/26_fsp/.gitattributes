@@ -1,0 +1,3 @@
+# Keep the source records' original line endings and Markdown hard breaks.
+tfq_*.md -text whitespace=-blank-at-eol,cr-at-eol
+sources/*.md -text whitespace=-blank-at-eol,cr-at-eol

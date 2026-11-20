@@ -2,7 +2,7 @@
 
 Source pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 Clone (read-only): `C:\Users\a343o\AppData\Local\Temp\H3V7N5QF-e38945d`.
-Omega archive compared, not treated as the pin: `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/meta/`.
+Omega archive compared, not treated as the pin: `atlas/archive/040_genesis_ongoing/meta/`.
 No files were copied. Lake and cargo were not run. Wave reports under `dag/derivations/integration/legacy_2026-11-09/` were not used as carried homes.
 
 Fence, read once from the pin `meta/README.md`: `meta/` analyzes completed derivations and proposes seeds. Its vocabulary is not an input to any derivation, and a claim in `meta/` is not an inherited theorem. The file's own example is `Third/Cost.lean` (exact step size for its `Step2`) against `next_ten/01-remove-bare-term/` (bounded prototype only). Omega restates that fence at `education/6_genesis_foundations/genesis_ongoing.md` (fenced prototypes are not axiom-report entries). This map does not promote any next_ten statement to an inherited theorem.

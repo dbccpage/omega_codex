@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "document_kind": "consolidation_evidence_index",
-  "paths": "Relative to the experiment unless a source has an explicit repository and revision.",
+  "paths": "Paths are relative to the experiment. For a historical artifact with a revision, read that path at the specified commit. The migration addendum gives repository-relative source paths at its own revisions.",
   "active_document": {
     "path": "next_ten_targets/next_ten_consolidated.md",
-    "sha256": "b2eb90460f5ee769d4cad920b344651200404b98a2447d177ecac7cd6c741161"
+    "sha256": "15363930dd2a90404807cad76089c5941ba574c73065e29005f1e66633e1d7be"
   },
   "source_base": {
     "repository": "omega_codex",
@@ -13,21 +13,25 @@
   "adoption": {
     "supplied_document": {
       "path": "docs/supplied_next_ten_consolidated.md",
-      "sha256": "e9f6985c9d69f2359f558687e184c448cd889b5295809e2c261526037b7ca564"
+      "sha256": "e9f6985c9d69f2359f558687e184c448cd889b5295809e2c261526037b7ca564",
+      "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
     },
     "supplied_index": {
       "path": "docs/supplied_next_ten_evidence_index.json",
-      "sha256": "ef494a64e187d131e16b3334c04490af486848a4ac18a77943f9db5a0991e388"
+      "sha256": "ef494a64e187d131e16b3334c04490af486848a4ac18a77943f9db5a0991e388",
+      "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
     },
     "advertised_markdown_sha256_matches": true,
     "delivery": "Two extracted members. Original ZIP bytes unavailable.",
     "previous_inventory": {
       "path": "docs/source_inventory_pre_encounter.json",
-      "sha256": "08fdbb8dcc81a86eaf7fe84188e317fd26e3561ed8ba769100e5227b1bc4ff52"
+      "sha256": "08fdbb8dcc81a86eaf7fe84188e317fd26e3561ed8ba769100e5227b1bc4ff52",
+      "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
     },
     "current_inventory": {
       "path": "docs/source_inventory.json",
-      "sha256": "b1e3671513467bd3dd0d65a9be332d33d73ee8b649e6d150a70d8116273a49ba"
+      "sha256": "b1e3671513467bd3dd0d65a9be332d33d73ee8b649e6d150a70d8116273a49ba",
+      "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
     },
     "historical_sources_matched": 129
   },
@@ -38,19 +42,26 @@
   },
   "run_manifest": {
     "path": "derivations/next_ten_targets_manifest.json",
-    "sha256": "8bb24323e0ef343a67491d2dfbe90ebcd9b508f8b0786dd6a013db3a58bfe8fa"
+    "sha256": "8bb24323e0ef343a67491d2dfbe90ebcd9b508f8b0786dd6a013db3a58bfe8fa",
+    "revision": "c9665e6c62639af8194830772e49c2aa2526c7df",
+    "archive_member": "evidence/next_ten_targets_manifest.json"
   },
   "assessment": {
     "path": "docs/next_ten_targets_assessment.md",
-    "sha256": "1e170e418b6e6a48e7bfba981af61792520a8d62a22238d3e260ab3664e39b44"
+    "sha256": "1e170e418b6e6a48e7bfba981af61792520a8d62a22238d3e260ab3664e39b44",
+    "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
   },
   "historical_receipt": {
     "path": "derivations/t01_t03_t06_lean_gate_receipt.json",
-    "sha256": "a7a55f520187ade6bf7b0e8f7b5f15e315fe99994fbc2cdb5fe2a341fbcc3046"
+    "sha256": "a7a55f520187ade6bf7b0e8f7b5f15e315fe99994fbc2cdb5fe2a341fbcc3046",
+    "revision": "c9665e6c62639af8194830772e49c2aa2526c7df",
+    "archive_member": "evidence/t01_t03_t06_lean_gate_receipt.json"
   },
   "relocation_receipt": {
     "path": "derivations/t01_t03_t06_relocation_receipt.json",
-    "sha256": "5bb2a27d92aaf73a2d470d2c8d4066065419758726da660320fb8397665b25e8"
+    "sha256": "5bb2a27d92aaf73a2d470d2c8d4066065419758726da660320fb8397665b25e8",
+    "revision": "c9665e6c62639af8194830772e49c2aa2526c7df",
+    "archive_member": "evidence/t01_t03_t06_relocation_receipt.json"
   },
   "historical_gate_source_digests_matched": 6,
   "coverage": {
@@ -96,27 +107,31 @@
       "current_kernel_status": {
         "status": "PASS",
         "variant": {
-          "path": "lean4/t01_verified.lean",
+          "path": "lean4/T01Verified.lean",
           "sha256": "9d2a0a810454c784618241176e2135e4285c1c59ce40b3d4c8e98f048974e477"
         },
         "declaration_count": 9,
-        "receipt": "derivations/encounter_lean_receipt.json"
+        "receipt": "next_ten_targets/encounter_module_replay.json"
       },
       "public_output_exact_match": true,
       "artifacts": {
         "request": {
           "path": "derivations/t01_occurrence_substitution_request.json",
-          "sha256": "0e10a466f4f6cdc07bf19b4f7eb94446ab5219a07bcfccbcc0f6cd75084bf3c2"
+          "sha256": "0e10a466f4f6cdc07bf19b4f7eb94446ab5219a07bcfccbcc0f6cd75084bf3c2",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t01_occurrence_substitution_response.json",
-          "sha256": "c6cf5b583050cb77af60fe9562e8cb1351281538ec5dd835d7f62ca94885e472"
+          "sha256": "c6cf5b583050cb77af60fe9562e8cb1351281538ec5dd835d7f62ca94885e472",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t01_occurrence_substitution_output.md",
-          "sha256": "99017d1507f586a3d5aeae93ada3d65cee72b8e4a105d209890d6937fdc89dfd"
+          "sha256": "99017d1507f586a3d5aeae93ada3d65cee72b8e4a105d209890d6937fdc89dfd",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t01_occurrence_substitution.md"
     },
     {
       "id": "T02",
@@ -144,17 +159,21 @@
       "artifacts": {
         "request": {
           "path": "derivations/t02_continuation_preservation_request.json",
-          "sha256": "1f5a10fa609d50ec86ffa67d50bfaf43db9c99f485972b86168e024850483a2b"
+          "sha256": "1f5a10fa609d50ec86ffa67d50bfaf43db9c99f485972b86168e024850483a2b",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t02_continuation_preservation_response.json",
-          "sha256": "da0013460b220394af5a10116609e55daa19096fb5326b2459a956da36474a04"
+          "sha256": "da0013460b220394af5a10116609e55daa19096fb5326b2459a956da36474a04",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t02_continuation_preservation_output.md",
-          "sha256": "a285191935622a231acac9eecf48cd98527d2f141965fc6def48cabb9a61e753"
+          "sha256": "a285191935622a231acac9eecf48cd98527d2f141965fc6def48cabb9a61e753",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t02_continuation_preservation.md"
     },
     {
       "id": "T03",
@@ -176,27 +195,31 @@
       "current_kernel_status": {
         "status": "PASS",
         "variant": {
-          "path": "lean4/t03_verified.lean",
-          "sha256": "e4ae1986628802273cd4504e01ca050312eca183df5eb2fb111d1cedfe9ce29b"
+          "path": "lean4/T03Verified.lean",
+          "sha256": "c6af45c4540f4670e1ac51d8712322511b4313a6d74d82fba3700d1a1f35fd19"
         },
         "declaration_count": 6,
-        "receipt": "derivations/encounter_lean_receipt.json"
+        "receipt": "next_ten_targets/encounter_module_replay.json"
       },
       "public_output_exact_match": true,
       "artifacts": {
         "request": {
           "path": "derivations/t03_duration_calibration_request.json",
-          "sha256": "d1ffb83248d2b0202e6ab3d244b4537a1668b84d7b5566c975e55d15d95d6beb"
+          "sha256": "d1ffb83248d2b0202e6ab3d244b4537a1668b84d7b5566c975e55d15d95d6beb",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t03_duration_calibration_response.json",
-          "sha256": "c4a8cc1f95b9478bfe4649b5e5707a1351b4a3a4b5e1d34c9514f57a90b69cae"
+          "sha256": "c4a8cc1f95b9478bfe4649b5e5707a1351b4a3a4b5e1d34c9514f57a90b69cae",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t03_duration_calibration_output.md",
-          "sha256": "ad1ec21c33976865c5b817d7bfe066b45022eaf435fc2af9884f6e0af53f1d51"
+          "sha256": "ad1ec21c33976865c5b817d7bfe066b45022eaf435fc2af9884f6e0af53f1d51",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t03_duration_calibration.md"
     },
     {
       "id": "T04",
@@ -225,17 +248,21 @@
       "artifacts": {
         "request": {
           "path": "derivations/t04_quantum_clock_readout_request.json",
-          "sha256": "41b444485473b0631843c77916cbf495f84b8a802975ecbca1db1183ac5622a4"
+          "sha256": "41b444485473b0631843c77916cbf495f84b8a802975ecbca1db1183ac5622a4",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t04_quantum_clock_readout_response.json",
-          "sha256": "0cc0405bae0faf7970b85ec307899149a1a0c7eb856c43492c8f959c326fcad1"
+          "sha256": "0cc0405bae0faf7970b85ec307899149a1a0c7eb856c43492c8f959c326fcad1",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t04_quantum_clock_readout_output.md",
-          "sha256": "fa9618f7ccd0afb5dc5257c6e2d3c44cd24e8f7ea120dac012b04add8e733ea9"
+          "sha256": "fa9618f7ccd0afb5dc5257c6e2d3c44cd24e8f7ea120dac012b04add8e733ea9",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t04_quantum_clock_readout.md"
     },
     {
       "id": "T05",
@@ -263,17 +290,21 @@
       "artifacts": {
         "request": {
           "path": "derivations/t05_bell_scalar_extension_request.json",
-          "sha256": "937fe1a8143d21d7ae863b4cbe56017fe71aab863d94cc4cfeb65b84f5dd95f0"
+          "sha256": "937fe1a8143d21d7ae863b4cbe56017fe71aab863d94cc4cfeb65b84f5dd95f0",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t05_bell_scalar_extension_response.json",
-          "sha256": "fae196f90e65e61d344bb90000843281d3bcea74b7ea44c9f1236b78b8f83007"
+          "sha256": "fae196f90e65e61d344bb90000843281d3bcea74b7ea44c9f1236b78b8f83007",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t05_bell_scalar_extension_output.md",
-          "sha256": "d93580a5e8ae2664acb086873afee093e343e70717cf3cecabaf9fee70a4002c"
+          "sha256": "d93580a5e8ae2664acb086873afee093e343e70717cf3cecabaf9fee70a4002c",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t05_bell_scalar_extension.md"
     },
     {
       "id": "T06",
@@ -296,27 +327,31 @@
       "current_kernel_status": {
         "status": "PASS",
         "variant": {
-          "path": "lean4/t06_verified.lean",
-          "sha256": "edca3aa2e5962922fd4cf69950f765e9175b52c790ed656b1ff3681885267d64"
+          "path": "lean4/T06Verified.lean",
+          "sha256": "2c2179170841c3a59c29a1e1bc1816ebbcfa9c3e478ecf5ba3744daa5104f243"
         },
         "declaration_count": 14,
-        "receipt": "derivations/encounter_lean_receipt.json"
+        "receipt": "next_ten_targets/encounter_module_replay.json"
       },
       "public_output_exact_match": true,
       "artifacts": {
         "request": {
           "path": "derivations/t06_tsirelson_quantum_repair_costs_request.json",
-          "sha256": "0bb9d0c67113c1bf7ccad812136f727175b7e08c16637b9bda7bb0027a769053"
+          "sha256": "0bb9d0c67113c1bf7ccad812136f727175b7e08c16637b9bda7bb0027a769053",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t06_tsirelson_quantum_repair_costs_response.json",
-          "sha256": "45a9cab1f80ce67c2ec18ce75afdfc64bb6b0d84c6294285c57593b16dcc11b9"
+          "sha256": "45a9cab1f80ce67c2ec18ce75afdfc64bb6b0d84c6294285c57593b16dcc11b9",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t06_tsirelson_quantum_repair_costs_output.md",
-          "sha256": "2b1e2e9868ebba9b2efe8c159c13769a5d0f0c28a98601003fcac72cf7aebbaf"
+          "sha256": "2b1e2e9868ebba9b2efe8c159c13769a5d0f0c28a98601003fcac72cf7aebbaf",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t06_tsirelson_quantum_repair_costs.md"
     },
     {
       "id": "T07",
@@ -346,17 +381,21 @@
       "artifacts": {
         "request": {
           "path": "derivations/t07_complete_bell_coupling_fine_request.json",
-          "sha256": "f4ec1a573a6243cd85875fee145dd9ef66ba8ce8895af845c5aef631170d6f2b"
+          "sha256": "f4ec1a573a6243cd85875fee145dd9ef66ba8ce8895af845c5aef631170d6f2b",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t07_complete_bell_coupling_fine_response.json",
-          "sha256": "9d036cac75923cc3403ae6b17545703e051885a43e3cba36c3f72415b2e99a78"
+          "sha256": "9d036cac75923cc3403ae6b17545703e051885a43e3cba36c3f72415b2e99a78",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t07_complete_bell_coupling_fine_output.md",
-          "sha256": "61be4e45f1824d9a9db8e3a971ba9f8f96fab656cabecef793c83ef1e7b976ab"
+          "sha256": "61be4e45f1824d9a9db8e3a971ba9f8f96fab656cabecef793c83ef1e7b976ab",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t07_complete_bell_coupling_fine.md"
     },
     {
       "id": "T08",
@@ -384,17 +423,21 @@
       "artifacts": {
         "request": {
           "path": "derivations/t08_loss_channel_efficiency_request.json",
-          "sha256": "0ca237d186d36b189f0a7172abcf8bafb5d5c83e19e7534e3c25074e13abcb33"
+          "sha256": "0ca237d186d36b189f0a7172abcf8bafb5d5c83e19e7534e3c25074e13abcb33",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t08_loss_channel_efficiency_response.json",
-          "sha256": "5e99d7aa0848d40dc92b571b8b3603345a788c76051aea254dac9a3c6d0311a0"
+          "sha256": "5e99d7aa0848d40dc92b571b8b3603345a788c76051aea254dac9a3c6d0311a0",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t08_loss_channel_efficiency_output.md",
-          "sha256": "61b93be4a03ad064cbd601900145da6c038a2b1906082c717382af251be50dce"
+          "sha256": "61b93be4a03ad064cbd601900145da6c038a2b1906082c717382af251be50dce",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t08_loss_channel_efficiency.md"
     },
     {
       "id": "T09",
@@ -422,17 +465,21 @@
       "artifacts": {
         "request": {
           "path": "derivations/t09_curved_spacetime_causal_envelope_request.json",
-          "sha256": "fbb7d3c26973d8879692ca25160058f9ae2db72fce33278226ed3888d5756c6c"
+          "sha256": "fbb7d3c26973d8879692ca25160058f9ae2db72fce33278226ed3888d5756c6c",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t09_curved_spacetime_causal_envelope_response.json",
-          "sha256": "2c33d367b9fbce98c930cf07e47bb1ef96f4ddf31df043fb38ffc64a0a2e6a51"
+          "sha256": "2c33d367b9fbce98c930cf07e47bb1ef96f4ddf31df043fb38ffc64a0a2e6a51",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t09_curved_spacetime_causal_envelope_output.md",
-          "sha256": "3da6f69aacbe7f0eeddf8e71659d9a65f11489a05179d020b2beebb323798aec"
+          "sha256": "3da6f69aacbe7f0eeddf8e71659d9a65f11489a05179d020b2beebb323798aec",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t09_curved_spacetime_causal_envelope.md"
     },
     {
       "id": "T10",
@@ -460,48 +507,49 @@
       "artifacts": {
         "request": {
           "path": "derivations/t10_experiential_manner_bridge_request.json",
-          "sha256": "9d61e4f45ee4350859a501e0004765cac1237e48529a1e29e47c33dcf06b3722"
+          "sha256": "9d61e4f45ee4350859a501e0004765cac1237e48529a1e29e47c33dcf06b3722",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "response": {
           "path": "derivations/t10_experiential_manner_bridge_response.json",
-          "sha256": "3a9abb9a9af02c1bd5f51e9363092d9ddceb5fbbe63c09a871e6858573c85192"
+          "sha256": "3a9abb9a9af02c1bd5f51e9363092d9ddceb5fbbe63c09a871e6858573c85192",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         },
         "output": {
           "path": "derivations/t10_experiential_manner_bridge_output.md",
-          "sha256": "b76b96a7bbc09932a2f50f9bb3a7f53304e2fff9c65808beaf91d47b3820d88d"
+          "sha256": "b76b96a7bbc09932a2f50f9bb3a7f53304e2fff9c65808beaf91d47b3820d88d",
+          "revision": "c9665e6c62639af8194830772e49c2aa2526c7df"
         }
-      }
+      },
+      "run_record": "runs/t10_experiential_manner_bridge.md"
     }
   ],
   "encounter": {
     "verdict": "PASS_ON_CASE_M_TERMS",
     "source_documents": [
       {
-        "path": "derivations/encounter_schedule.md",
-        "sha256": "f7dd5d4c41fd71630ea98e48aeec21ddf2e26cd7d1509e90e2d1f38faf29c2d1"
-      },
-      {
-        "path": "derivations/encounter_payoff.md",
-        "sha256": "69e3f1f7222c55828a6c67a994a9a30e384a622caafdf1e898424a6f6fb5d371"
-      },
-      {
-        "path": "derivations/encounter_falsification.md",
-        "sha256": "034be4e97c23671d039e676bb39d1b9bfe8b752463b0b1269efb4b5a361f1ff6"
+        "path": "derivations/README.md",
+        "sha256": "2de38e141702a36b7d377a7267956732ee0e383ef82b5e67f36595d9915d45dd",
+        "sections": [
+          "case-m-schedule",
+          "case-m-payoff",
+          "independent-encounter-checks"
+        ]
       }
     ],
     "lean": {
       "receipt": {
-        "path": "derivations/encounter_lean_receipt.json",
-        "sha256": "750fd13a83d5541ce8dfd5a25e2fab3499c1365a3e028e41719a8abaeddfcf77"
+        "path": "next_ten_targets/encounter_module_replay.json",
+        "sha256": "01daf27329e692ea62eef1e1bf8a211692ec7256c291b00110771b12460a909f"
       },
       "gate": {
         "path": "powershell/run_lean_gate_t01_t03_t06.ps1",
-        "sha256": "cb95548da6679b6bcf84f31be0887c00038a0e22b69306a718164488adb2281b"
+        "sha256": "fc1c16711be60f178e896c8ee52a87bc29e43ec774ba66ca641569ec1c703e2e"
       },
       "toolchain": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
       "modules": [
         {
-          "file": "lean4/t01_verified.lean",
+          "file": "lean4/T01Verified.lean",
           "sha256": "9d2a0a810454c784618241176e2135e4285c1c59ce40b3d4c8e98f048974e477",
           "target": "T01",
           "declarations": [
@@ -557,8 +605,8 @@
           ]
         },
         {
-          "file": "lean4/t03_verified.lean",
-          "sha256": "e4ae1986628802273cd4504e01ca050312eca183df5eb2fb111d1cedfe9ce29b",
+          "file": "lean4/T03Verified.lean",
+          "sha256": "c6af45c4540f4670e1ac51d8712322511b4313a6d74d82fba3700d1a1f35fd19",
           "target": "T03",
           "declarations": [
             {
@@ -600,8 +648,8 @@
           ]
         },
         {
-          "file": "lean4/t06_verified.lean",
-          "sha256": "edca3aa2e5962922fd4cf69950f765e9175b52c790ed656b1ff3681885267d64",
+          "file": "lean4/T06Verified.lean",
+          "sha256": "2c2179170841c3a59c29a1e1bc1816ebbcfa9c3e478ecf5ba3744daa5104f243",
           "target": "T06",
           "declarations": [
             {
@@ -690,7 +738,7 @@
           ]
         },
         {
-          "file": "lean4/encounter_schedule.lean",
+          "file": "lean4/EncounterSchedule.lean",
           "sha256": "493df418aa001bcc029f24a86b71f959af861f4d03670816aefc64a819db6e1f",
           "target": "A",
           "declarations": [
@@ -717,8 +765,8 @@
           ]
         },
         {
-          "file": "lean4/encounter_payoff.lean",
-          "sha256": "32670c4e273d48cdf00fcc2f7c9bce691aa501ff79b74d94b59acc3d4bad7b48",
+          "file": "lean4/EncounterPayoff.lean",
+          "sha256": "ed1ee1c8c4fcf736c66d9baa4a8e12051507f97946e427b675e1b7c684440f8b",
           "target": "B",
           "declarations": [
             {
@@ -792,7 +840,7 @@
       "version": "rustc 1.99.0 (b940084d7 2026-09-28)",
       "source": {
         "path": "code/rust/tests/encounter_controls.rs",
-        "sha256": "4fb05e60346fcbd5e6801451472381142270d4cc4ed2d903f83d60c2d0ef0d6a"
+        "sha256": "9235bb0d7d956ce3cb9f3f33daa945c697c11021894bfdaff08572f85f1c02db"
       },
       "tests": [
         "distinguish_remote_setting_signal_from_joint_advantage",
@@ -804,7 +852,11 @@
       "passed": 5,
       "failed": 0,
       "ignored": 0,
-      "replay_instructions": "derivations/encounter_falsification.md"
+      "replay_instructions": "derivations/README.md#replay",
+      "receipt": {
+        "path": "living_decisions/lamp_module_replay.json",
+        "sha256": "a2f4641aba73bc63a58c601426536c072c103189956d1344bbbcd45e7458c76d"
+      }
     },
     "interpretation": "Finite schedule and command compatibility under the specified geometry, information access and policy. No physical trial or experiential recovery."
   },
@@ -1057,7 +1109,9 @@
         "git_bytes_sha256": "35ed0f5a1547e8a673f7968062702277fa1cef434773a035494ddbb7480429c9"
       }
     ],
-    "historical_leads_status": "Resolved at the pinned revision. Only the five encounter tests were run for this update."
+    "historical_leads_status": "Resolved at the pinned revision. Only the five encounter tests were run for this update.",
+    "omega_integration_revision": "c9665e6c62639af8194830772e49c2aa2526c7df",
+    "path_scope": "Destination and evidence paths describe the Omega checkout at omega_integration_revision. Source paths use the repository and revision on each capability."
   },
   "obligations": [
     {
@@ -1070,5 +1124,17 @@
       "status": "OPEN",
       "result": "First-person occurrence, experiencing and its reconstruction remain open."
     }
-  ]
+  ],
+  "run_collection": {
+    "path": "derivations/astra_runs.zip",
+    "sha256": "92456e82638fa68bd1028187bac50bc5aa5b38ff71d42de6b620979a8d6f37c4",
+    "guide": "derivations/README.md#astra-run-records",
+    "source_revision": "c9665e6c62639af8194830772e49c2aa2526c7df",
+    "run_count": 21,
+    "record_contents": [
+      "reviewed summary",
+      "complete submitted prompt",
+      "complete public response"
+    ]
+  }
 }

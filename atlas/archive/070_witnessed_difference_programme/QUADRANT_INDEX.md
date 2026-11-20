@@ -1,6 +1,6 @@
 # QUADRANT INDEX: Epistemic Map of the Witnessed Difference Programme
 
-**Package:** `atlas/finite_obstruction_calculus/witnessed_difference_programme`  
+**Package:** `atlas/archive/070_witnessed_difference_programme`  
 **Edition:** 2.4.5 (Restructured 2026-11-06)  
 **Author:** Worker 1 (Composition & Four-Quadrant Restructuring Specialist)  
 **Audience:** Human Mathematicians, System Architects, and Autonomous LLM Agents  
@@ -18,8 +18,8 @@ witnessed_difference_programme/
 │
 ├── QUADRANT_INDEX.md                               <-- You are here: Master Epistemic Directory Map
 ├── README.md                                       <-- High-level overview and reproduction profiles
-├── witnessed_difference_programme.md               <-- Master 278-page monograph (Dimension 1)
-├── witnessed_difference_programme.pdf              <-- Typeset PDF publication (Dimension 1)
+├── CONTENTS.md, contents.yaml                      <-- Reading order and companion material
+├── witnessed_difference_programme.md               <-- Full manuscript (Dimension 1)
 ├── witnessed_difference_programme.tex              <-- LaTeX publication source (Dimension 1)
 ├── witnessed_difference_programme_claim_ledger.md  <-- Canonical 154-claim ledger (Dimension 1)
 ├── wd2_finite_distinction_carriers_and_history_escape_claim_ledger.md <-- WD2 claim ledger (Dimension 1)
@@ -38,6 +38,7 @@ witnessed_difference_programme/
 │   ├── README.md                                   <-- Master Documentation Navigation Matrix
 │   ├── 01_substantiated/                           <-- Quadrant 1: Exists / Substantiated (Verified proofs & notes)
 │   ├── 02_requiring_derivation/                    <-- Quadrant 2: Requires Derivation (Open proofs & active targets)
+│   ├── 03_deletion_and_archive/                    <-- Quadrant 3: Earlier sources and evidence
 │   └── 04_roadmap_and_gaps/                        <-- Quadrant 4: Remains to be Derived (Bridge register & continuum)
 │
 ├── lean4/                                          <-- Formal Lean 4 Verification Spine
@@ -119,7 +120,7 @@ witnessed_difference_programme/
 
 ### 5.1 Permanently Deleted Clutter
 - Transient LaTeX build artifacts purged from root: `witnessed_difference_programme.aux` (122 KB), `.log` (101 KB), `.toc` (41 KB).
-- Omitted redundant standalone satellite release packaging: `032_...zip` (118 KB), duplicate standalone `pyproject.toml`, and duplicate standalone licenses.
+- The WD2 ZIP and the WDP and WD2 PDFs were removed after the consolidation. The [standalone WD2 archive](docs/03_deletion_and_archive/source_archive/wd2_standalone/README.md) records the files recovered from the ZIP and links to the retained sources.
 
 ### 5.2 Superseded Swarms (deleted)
 - 14 historical multi-agent swarm transcripts from earlier exploratory passes, withdrawn in `README.md`; deleted from the tree and kept in git history:

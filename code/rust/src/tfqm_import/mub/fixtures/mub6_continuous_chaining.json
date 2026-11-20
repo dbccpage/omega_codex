@@ -1,0 +1,22 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "mub6_continuous_chaining",
+  "description": "Values mub6_continuous_chaining.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "boundary_connection_is_unitary_certified": {
+      "value": true,
+      "type": "bool",
+      "kind": "fixed_verdict",
+      "reason": "KarlssonBoundaryConnection::at_boundary_depth sets is_unitary_certified without building or testing a unitary. mub_verify_all step 2.5 reads it, so it feeds steps[].passed in omega_mub_verify_all_receipt.json.",
+      "used_at": "src/native/mub6_continuous_chaining/anchor.rs"
+    },
+    "boundary_connection_preserves_curvature_wall": {
+      "value": true,
+      "type": "bool",
+      "kind": "fixed_verdict",
+      "reason": "KarlssonBoundaryConnection::at_boundary_depth sets preserves_curvature_wall without evaluating the curvature functional. mub_verify_all step 2.5 reads it, so it feeds steps[].passed in omega_mub_verify_all_receipt.json.",
+      "used_at": "src/native/mub6_continuous_chaining/anchor.rs"
+    }
+  }
+}

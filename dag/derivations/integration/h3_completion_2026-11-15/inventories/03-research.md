@@ -5,11 +5,11 @@ Clone (read-only): `C:\Users\a343o\AppData\Local\Temp\H3V7N5QF-e38945d`.
 Omega: `C:\Users\a343o\source\repos\omega_codex`.
 Neither tree was modified. No clone, download, `lake`, or `cargo`.
 
-Archive custody (56 files, directory listing): `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/research/`.
-Pin-delta custody (1 file under `research/`): `atlas/archive/020_finite_obstruction_calculus/050_genesis_ongoing_pin_e38945d/research/ninth/reading_the_seed.md`.
+Archive custody (56 files, directory listing): `atlas/archive/040_genesis_ongoing/research/`.
+Pin-delta custody (1 file under `research/`): `atlas/archive/040_genesis_ongoing/pins/e38945d/research/ninth/reading_the_seed.md`.
 That pin README states the directory is custody of the pin and is not a DAG node.
 
-`ARCH` below means `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/research/`.
+`ARCH` below means `atlas/archive/040_genesis_ongoing/research/`.
 
 ## Counts
 
@@ -53,7 +53,7 @@ DAG ids on a `reference-only` row are opened ledger entries that restate the sur
 | `research/sixth/reading_the_seed.md` | reading note | reference-only | `ARCH/sixth/reading_the_seed.md` (listed) | none | atlas | no |
 | `research/seventh/reading_the_seed.md` | reading note | reference-only | `ARCH/seventh/reading_the_seed.md` (listed) | none | atlas | no |
 | `research/eighth/reading_the_seed.md` | reading note | reference-only | `atlas/atlas_claim_ledger.md` DER-99 and OWE-42 statements | DER-99, OWE-42 | atlas | no |
-| `research/ninth/reading_the_seed.md` | reading note | partial | pin `genesis_ongoing_pin_e38945d/research/ninth/reading_the_seed.md` lines 387 and 409; archive copy lines 387 and 409; `code/rust/checks/checks_g06/src/two_relation_counts.rs` header; ledger DER-99 | DER-99 | atlas | yes. Pin line names `CLAUDE.md`; the opened archive line names `run_contract.md`. Quote: `The CLAUDE.md formula is this one; the two-term contribution at r = 4 is 20, not 19.` |
+| `research/ninth/reading_the_seed.md` | reading note | partial | pin `040_genesis_ongoing/pins/e38945d/research/ninth/reading_the_seed.md` lines 387 and 409; archive copy lines 387 and 409; `code/rust/checks/checks_g06/src/two_relation_counts.rs` header; ledger DER-99 | DER-99 | atlas | yes. Pin line names `CLAUDE.md`; the opened archive line names `run_contract.md`. Quote: `The CLAUDE.md formula is this one; the two-term contribution at r = 4 is 20, not 19.` |
 | `research/tenth/reading_the_seed.md` | reading note | reference-only | ledger DER-146; `lean4/WitnessedDifference/IdentificationUndo.lean` line 88 (`C-L2` is not stated) | DER-146 | atlas | no |
 | `research/eleventh/reading_the_seed.md` | reading note | reference-only | `ARCH/eleventh/reading_the_seed.md` (listed) | none | atlas | no |
 | `research/twelfth/reading_the_seed.md` | reading note | partial | `ARCH/twelfth/reading_the_seed.md` (listed). Ledger DER-146 cites `lean4/Twelfth/Step.lean` for the bare-term criterion. Grep of `lean4/` for `C-M2` found no match. | none | atlas | yes. Expected reading has no opened claim node. Quote: `C-M2, unchosen, kept. The record is a field of the result (`Recorded`),` |

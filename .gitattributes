@@ -466,3 +466,6 @@ dag/derivations/evidence/ravera_dfm/dossier.json -text
 # Preserve source hashes in the institutional experiment receipts.
 experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean text eol=lf
 experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md text eol=lf
+
+# Preserve the imported TFQM source bytes.
+/code/rust/src/tfqm_import/** -text

@@ -1,0 +1,17 @@
+name = "tfqm_authorization_correspondence"
+version = "0.1.0"
+defaultTargets = ["TransitionCorrespondence"]
+
+[[lean_lib]]
+name = "RecoveredAuthorization"
+srcDir = "../../../../../atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal"
+roots = ["tape_control_authorization_models", "tape_transition_invariant_models"]
+
+[[lean_lib]]
+name = "Computation"
+srcDir = "../../../../../lean4"
+roots = ["Computation.AuthorizationMachines"]
+globs = ["Computation.AuthorizationMachines"]
+
+[[lean_lib]]
+name = "TransitionCorrespondence"

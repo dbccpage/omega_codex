@@ -1,5 +1,9 @@
 # Reading and rebuilding
 
+For the archived sources and commands to run the standalone checks, use the
+[WD2 evidence edition](../03_deletion_and_archive/source_archive/wd2_standalone/README.md).
+The instructions below record the original 1.1.0 deposit workflow.
+
 Version 1.1.0 is an author-review preprint dated 2026-10-08.
 Theorem WD2-T1 is elaborated in Lean 4. Lemma WD2-L1 and records
 WD2-T2 through WD2-T6 are finite-instance checks or prose arguments.

@@ -1,0 +1,276 @@
+{
+  "schema_version": "ait.computability_carrier_candidates.v1",
+  "authority_effect": "None",
+  "admission_status": "open",
+  "required_admission_fields": [
+    "syntax_and_encoding",
+    "execution_semantics",
+    "universality",
+    "extensionality",
+    "nontriviality",
+    "effective_reduction",
+    "adequacy_and_authorization_split",
+    "replay_closure"
+  ],
+  "candidates": [
+    {
+      "id": "AIT-DTM0",
+      "title": "Direct finite-rule Turing-style operational seed",
+      "selected": false,
+      "admission_status": "partial",
+      "fields": {
+        "syntax_and_encoding": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/direct_turing_machine_models.lean",
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/direct_turing_machine_token_code_models.lean"
+          ],
+          "ceiling": "Finite structured Lean syntax plus a List Nat token-code parser round trip; no source-byte, input, or configuration encoding."
+        },
+        "execution_semantics": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/direct_turing_machine_models.lean"
+          ],
+          "ceiling": "Fuel-bounded evaluator over a mathematical total tape; no unbounded runtime evaluator."
+        },
+        "universality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/computability_lift_admission.md"
+          ],
+          "ceiling": "No universal machine, simulation theorem, or Turing-completeness proof."
+        },
+        "extensionality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/proof_program.md"
+          ],
+          "ceiling": "No semantic property or observational equivalence is selected."
+        },
+        "nontriviality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/proof_program.md"
+          ],
+          "ceiling": "No encoded positive and negative semantic witnesses exist."
+        },
+        "effective_reduction": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/global_computability_lift_models.lean"
+          ],
+          "ceiling": "Only generic reduction transport is formalized."
+        },
+        "adequacy_and_authorization_split": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/tape_transition_invariant_models.lean",
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/direct_turing_machine_models.lean"
+          ],
+          "ceiling": "Finite report adequacy and terminal-policy separation only."
+        },
+        "replay_closure": {
+          "status": "partial",
+          "evidence": [
+            "lean4/genx/lakefile.lean",
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/direct_turing_machine_models.lean"
+          ],
+          "ceiling": "Named Lean target covers the source; no source-byte packet binds this evaluator."
+        }
+      }
+    },
+    {
+      "id": "PO-022",
+      "title": "Finite presentation calculus for computation",
+      "selected": false,
+      "admission_status": "open",
+      "fields": {
+        "syntax_and_encoding": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.md"
+          ],
+          "ceiling": "Research design only; no verified byte encoding."
+        },
+        "execution_semantics": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.md"
+          ],
+          "ceiling": "Bounded simulation is proposed, not established in Lean."
+        },
+        "universality": {
+          "status": "open",
+          "evidence": [
+            "lean4/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.lean"
+          ],
+          "ceiling": "Universal-simulation declaration is a True scaffold."
+        },
+        "extensionality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.md"
+          ],
+          "ceiling": "No admitted semantic property and observational equivalence."
+        },
+        "nontriviality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.md"
+          ],
+          "ceiling": "No encoded semantic witnesses."
+        },
+        "effective_reduction": {
+          "status": "open",
+          "evidence": [
+            "lean4/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.lean"
+          ],
+          "ceiling": "Transport declaration is a True scaffold."
+        },
+        "adequacy_and_authorization_split": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.md"
+          ],
+          "ceiling": "Design distinguishes stages and policy without a theorem-level adapter."
+        },
+        "replay_closure": {
+          "status": "open",
+          "evidence": [
+            "lean4/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.lean"
+          ],
+          "ceiling": "No replay packet or non-scaffold proof binding."
+        }
+      }
+    },
+    {
+      "id": "PO-023",
+      "title": "Halting as a non-faithful quotient",
+      "selected": false,
+      "admission_status": "open",
+      "fields": {
+        "syntax_and_encoding": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.md"
+          ],
+          "ceiling": "Terminal-compression analysis is not a program encoding."
+        },
+        "execution_semantics": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.md"
+          ],
+          "ceiling": "No operational evaluator or universal simulator."
+        },
+        "universality": {
+          "status": "open",
+          "evidence": [
+            "lean4/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.lean"
+          ],
+          "ceiling": "Classical transport declaration is a True scaffold."
+        },
+        "extensionality": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.md"
+          ],
+          "ceiling": "It identifies a projection-loss target, not a full semantic property."
+        },
+        "nontriviality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.md"
+          ],
+          "ceiling": "No encoded program witnesses."
+        },
+        "effective_reduction": {
+          "status": "open",
+          "evidence": [
+            "lean4/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.lean"
+          ],
+          "ceiling": "Classical transport declaration is a True scaffold."
+        },
+        "adequacy_and_authorization_split": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.md"
+          ],
+          "ceiling": "Useful P0-shaped stop-bit countermodel only."
+        },
+        "replay_closure": {
+          "status": "open",
+          "evidence": [
+            "lean4/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.lean"
+          ],
+          "ceiling": "No replay packet or non-scaffold proof binding."
+        }
+      }
+    },
+    {
+      "id": "AIT-PACKET4",
+      "title": "Finite four-state transition replay packet",
+      "selected": false,
+      "admission_status": "open",
+      "fields": {
+        "syntax_and_encoding": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/code/replay_packet/transition_proposal.json"
+          ],
+          "ceiling": "One finite JSON proposal, not a program language."
+        },
+        "execution_semantics": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/code/replay_packet/replay_packet.psm1"
+          ],
+          "ceiling": "One finite evaluator only."
+        },
+        "universality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/code/replay_packet/README.md"
+          ],
+          "ceiling": "Finite carrier only; no universal-machine claim."
+        },
+        "extensionality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/tape_transition_invariant_models.lean"
+          ],
+          "ceiling": "Supplied finite Boolean contracts only."
+        },
+        "nontriviality": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/tape_transition_invariant_models.lean"
+          ],
+          "ceiling": "No semantic program-property witnesses."
+        },
+        "effective_reduction": {
+          "status": "open",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/global_computability_lift_models.lean"
+          ],
+          "ceiling": "Only generic transport exists."
+        },
+        "adequacy_and_authorization_split": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/formal/tape_transition_invariant_models.lean"
+          ],
+          "ceiling": "Closed for a finite marked-cell contract only."
+        },
+        "replay_closure": {
+          "status": "partial",
+          "evidence": [
+            "coda_university/coda_research/authorization_an_incompleteness_theory/code/replay_packet/packet_manifest.json"
+          ],
+          "ceiling": "Bounded packet under named hash, custody, and evaluator assumptions."
+        }
+      }
+    }
+  ]
+}

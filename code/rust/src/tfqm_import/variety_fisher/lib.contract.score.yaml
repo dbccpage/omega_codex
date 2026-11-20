@@ -1,0 +1,840 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/variety_fisher/lib.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/variety_fisher/lib.rs",
+      "sha256": "3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db"
+    },
+    "boundaries": [
+      "Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.",
+      "One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).",
+      "variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config."
+    ],
+    "contract_urn": "urn:tfqm:variety-fisher:lib",
+    "evidence": [
+      {
+        "path": "code/rust/src/variety_fisher/lib.rs",
+        "sha256": "3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/variety_fisher_engine/admissions.json",
+        "sha256": "869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+        "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt",
+        "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/variety_fisher_engine/README.md",
+        "sha256": "51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "owned_invariants": [
+      "Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.",
+      "The O(N^2) rearrangement is accepted only through tests equal to the triple sum.",
+      "No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).",
+      "States no bound, rate or convergence; AuthorityEffect is None."
+    ],
+    "purpose": "Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.",
+    "role": "Exact Rust library with in-file tests and a recorded mutation campaign",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db",
+    "subject": "code/rust/src/variety_fisher/lib.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1790,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73\"\n  },\n  \"boundaries\": [\n    \"Source read from a text extraction of arXiv:1506.02938 v1; the equations are those of smolin_2015_equations.md.\",\n    \"No convergence claim; eq. (56) exponents unresolved (admission S-EQ56).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lib\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"2c4187486ff400442e97ade84d6c8fcd6ff1ac8f46f0c10d6b92a006ba5987d7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Computes V/A exactly for rational configurations in d = 1 under named readings; refuses coincident points.\",\n    \"The O(N^2) rearrangement is accepted only through a test equal to the triple sum for every N <= 64 (N > 12: one reading and cutoff per N).\",\n    \"States no bound, rate or convergence; S-GAP is OracleNeeded(Convergence).\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Exact rational finite variety of N points on a line (Smolin 2015 eq. 9) with the open readings S-K, S-CUT as explicit choices, plus the declared families and the closed-form Fisher integral of F1.\",\n  \"role\": \"Exact Rust library with in-file tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73\",\n  \"subject\": \"code/rust/src/variety_fisher/lib.rs\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73"
+        },
+        "boundaries": [
+          "Source read from a text extraction of arXiv:1506.02938 v1; the equations are those of smolin_2015_equations.md.",
+          "No convergence claim; eq. (56) exponents unresolved (admission S-EQ56)."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "2c4187486ff400442e97ade84d6c8fcd6ff1ac8f46f0c10d6b92a006ba5987d7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Computes V/A exactly for rational configurations in d = 1 under named readings; refuses coincident points.",
+          "The O(N^2) rearrangement is accepted only through a test equal to the triple sum for every N <= 64 (N > 12: one reading and cutoff per N).",
+          "States no bound, rate or convergence; S-GAP is OracleNeeded(Convergence).",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Exact rational finite variety of N points on a line (Smolin 2015 eq. 9) with the open readings S-K, S-CUT as explicit choices, plus the declared families and the closed-form Fisher integral of F1.",
+        "role": "Exact Rust library with in-file tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73",
+        "subject": "code/rust/src/variety_fisher/lib.rs"
+      },
+      "sha256": "2fed99555795fe56cbd90e3cc47f584caaef39847a4ee1f6427ee0bcb72608e1"
+    },
+    {
+      "bytes": 2750,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v2"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82\"\n  },\n  \"boundaries\": [\n    \"Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.\",\n    \"One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).\",\n    \"variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lib\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"f7eee336d4f87d32ce6b3948c96b3455f5a709bce4e9907bef077a783772dc86\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"2d0763191ad666bec3958ccd6248a05ca3350b1e2b80146a59c90b0181e3e17a\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"372835675a9cf4cb7bc5a9f0da201ac1e3ffaec80c31f0963ec3c70d0c0a1506\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.\",\n    \"The O(N^2) rearrangement is accepted only through tests equal to the triple sum.\",\n    \"No floating point; no panic in the public API by construction (typed errors; indexing bounds argued in comments).\",\n    \"States no bound, rate or convergence; AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.\",\n  \"role\": \"Exact Rust library with in-file tests and a recorded mutation campaign\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82\",\n  \"subject\": \"code/rust/src/variety_fisher/lib.rs\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82"
+        },
+        "boundaries": [
+          "Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.",
+          "One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).",
+          "variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "f7eee336d4f87d32ce6b3948c96b3455f5a709bce4e9907bef077a783772dc86"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "2d0763191ad666bec3958ccd6248a05ca3350b1e2b80146a59c90b0181e3e17a"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "372835675a9cf4cb7bc5a9f0da201ac1e3ffaec80c31f0963ec3c70d0c0a1506"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.",
+          "The O(N^2) rearrangement is accepted only through tests equal to the triple sum.",
+          "No floating point; no panic in the public API by construction (typed errors; indexing bounds argued in comments).",
+          "States no bound, rate or convergence; AuthorityEffect is None."
+        ],
+        "purpose": "Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.",
+        "role": "Exact Rust library with in-file tests and a recorded mutation campaign",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82",
+        "subject": "code/rust/src/variety_fisher/lib.rs"
+      },
+      "sha256": "9385fbe732738c0b55665cc943a31a95cb6e7f2e4a362ae009e2afb6d0c42a73"
+    },
+    {
+      "bytes": 2918,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v3"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n  },\n  \"boundaries\": [\n    \"Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.\",\n    \"One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).\",\n    \"variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lib\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"a8c083432194e1bdbb5474d8eecc39bcc978878833f5f6443b28cb193497343a\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"1edc590723b406e317f7bd76b4ed5f02e61f13b154832f9036fa76f0cacfc556\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.\",\n    \"The O(N^2) rearrangement is accepted only through tests equal to the triple sum.\",\n    \"No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).\",\n    \"States no bound, rate or convergence; AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.\",\n  \"role\": \"Exact Rust library with in-file tests and a recorded mutation campaign\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\",\n  \"subject\": \"code/rust/src/variety_fisher/lib.rs\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+        },
+        "boundaries": [
+          "Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.",
+          "One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).",
+          "variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "a8c083432194e1bdbb5474d8eecc39bcc978878833f5f6443b28cb193497343a"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "1edc590723b406e317f7bd76b4ed5f02e61f13b154832f9036fa76f0cacfc556"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.",
+          "The O(N^2) rearrangement is accepted only through tests equal to the triple sum.",
+          "No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).",
+          "States no bound, rate or convergence; AuthorityEffect is None."
+        ],
+        "purpose": "Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.",
+        "role": "Exact Rust library with in-file tests and a recorded mutation campaign",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095",
+        "subject": "code/rust/src/variety_fisher/lib.rs"
+      },
+      "sha256": "a10465ef3a6d6ce47260da6d0fa5fc7858b1589d71eb1c2f357d83a518612c14"
+    },
+    {
+      "bytes": 2918,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v4"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n  },\n  \"boundaries\": [\n    \"Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.\",\n    \"One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).\",\n    \"variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lib\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"9cf36321e3a0a20ccb5255bb09bc14cc553e600952babdddaa024544c87cbe74\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"db864ad41013fc67047c3d2a27d96e3c405683b34c9b7e334cc4aa0f41bb6ca2\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.\",\n    \"The O(N^2) rearrangement is accepted only through tests equal to the triple sum.\",\n    \"No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).\",\n    \"States no bound, rate or convergence; AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.\",\n  \"role\": \"Exact Rust library with in-file tests and a recorded mutation campaign\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\",\n  \"subject\": \"code/rust/src/variety_fisher/lib.rs\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+        },
+        "boundaries": [
+          "Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.",
+          "One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).",
+          "variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "9cf36321e3a0a20ccb5255bb09bc14cc553e600952babdddaa024544c87cbe74"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "db864ad41013fc67047c3d2a27d96e3c405683b34c9b7e334cc4aa0f41bb6ca2"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.",
+          "The O(N^2) rearrangement is accepted only through tests equal to the triple sum.",
+          "No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).",
+          "States no bound, rate or convergence; AuthorityEffect is None."
+        ],
+        "purpose": "Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.",
+        "role": "Exact Rust library with in-file tests and a recorded mutation campaign",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095",
+        "subject": "code/rust/src/variety_fisher/lib.rs"
+      },
+      "sha256": "f06a636731f11d0a5cd357633781262061fdaeb5668bea8e709f1ecd89d151c0"
+    },
+    {
+      "bytes": 2918,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v5"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n  },\n  \"boundaries\": [\n    \"Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.\",\n    \"One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).\",\n    \"variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lib\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.\",\n    \"The O(N^2) rearrangement is accepted only through tests equal to the triple sum.\",\n    \"No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).\",\n    \"States no bound, rate or convergence; AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.\",\n  \"role\": \"Exact Rust library with in-file tests and a recorded mutation campaign\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\",\n  \"subject\": \"code/rust/src/variety_fisher/lib.rs\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+        },
+        "boundaries": [
+          "Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.",
+          "One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).",
+          "variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.",
+          "The O(N^2) rearrangement is accepted only through tests equal to the triple sum.",
+          "No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).",
+          "States no bound, rate or convergence; AuthorityEffect is None."
+        ],
+        "purpose": "Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.",
+        "role": "Exact Rust library with in-file tests and a recorded mutation campaign",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095",
+        "subject": "code/rust/src/variety_fisher/lib.rs"
+      },
+      "sha256": "10f80ce5cd495712d9b5bdd52f0221c68d1b3b12b5b560ca6c7ae689957b70ea"
+    },
+    {
+      "bytes": 2982,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v5-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db\"\n  },\n  \"boundaries\": [\n    \"Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.\",\n    \"One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).\",\n    \"variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lib\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.\",\n    \"The O(N^2) rearrangement is accepted only through tests equal to the triple sum.\",\n    \"No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).\",\n    \"States no bound, rate or convergence; AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.\",\n  \"role\": \"Exact Rust library with in-file tests and a recorded mutation campaign\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db\",\n  \"subject\": \"code/rust/src/variety_fisher/lib.rs\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db"
+        },
+        "boundaries": [
+          "Source: L. Smolin, arXiv:1506.02938v1 (9 Jun 2015), eqs. 6-12, 24-26, 30-31, section 4, read from a text extraction of the PDF and not checked against the published version.",
+          "One dimension only. No bound, rate or convergence claim: S-GAP is OracleNeeded(Convergence). Eq. (56) exponents unresolved (S-EQ56).",
+          "variety() is cubic in time and quadratic in memory in N with no resource bound beyond the 4096-point limit of Config."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Computes V/A exactly (BigRational) for distinct rational points in d = 1 under named readings K1, K2, K3, C0, C1 and R = infinity; coincident points, empty or oversized lists and non-positive cutoffs are refused at construction of Config and Cutoff.",
+          "The O(N^2) rearrangement is accepted only through tests equal to the triple sum.",
+          "No floating point; no unwrap or expect in library code; every refusal is a typed VarietyError variant with a negative test; that no public function can panic is argued in bounds comments, not proved (review found one reachable panic, N = 0 in render_table, now refused and tested).",
+          "States no bound, rate or convergence; AuthorityEffect is None."
+        ],
+        "purpose": "Exact finite variety of Smolin (arXiv:1506.02938v1) in one dimension, with every open reading of the source an explicit parameter and the finite sentences of its section 4 decided per reading.",
+        "role": "Exact Rust library with in-file tests and a recorded mutation campaign",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db",
+        "subject": "code/rust/src/variety_fisher/lib.rs"
+      },
+      "sha256": "ace1fcae1b225076d63174a523af719d79ace091abbb25c0b4877e5222c8a281"
+    }
+  ],
+  "current_contract": "ace1fcae1b225076d63174a523af719d79ace091abbb25c0b4877e5222c8a281",
+  "current_scoring": "343c7351189c842eff915d7b627f41857ed3213815514ffe857270a7a9b65b72",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1955,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lib\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"binds the source to the finite-variety admissions in admissions.json\",\n    \"G2\": \"exact rational hand values, closed forms and a 64-size equality test of the rearrangement\",\n    \"G3\": \"15 passing tests in cargo test\",\n    \"G4\": \"the table output is saved in evidence/least_action/variety_fisher_engine/table_output.txt\",\n    \"G5\": \"about 700 lines, readings named as enum variants with source doc comments.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"2c4187486ff400442e97ade84d6c8fcd6ff1ac8f46f0c10d6b92a006ba5987d7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact rational computation with hand-computed cases and exact cross-checks between independent code paths; no formal proof and no convergence bound.\",\n  \"open_higher_grade_findings\": [\n    \"No bound on the finite gap (S-GAP); eq. (56) exponents unresolved; source read from an extraction only.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lib",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "binds the source to the finite-variety admissions in admissions.json",
+          "G2": "exact rational hand values, closed forms and a 64-size equality test of the rearrangement",
+          "G3": "15 passing tests in cargo test",
+          "G4": "the table output is saved in evidence/least_action/variety_fisher_engine/table_output.txt",
+          "G5": "about 700 lines, readings named as enum variants with source doc comments."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "b1d5cfdd78f29a60e321edf8b71bf58907e521491480964d98c612b82fccdf73"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "2c4187486ff400442e97ade84d6c8fcd6ff1ac8f46f0c10d6b92a006ba5987d7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact rational computation with hand-computed cases and exact cross-checks between independent code paths; no formal proof and no convergence bound.",
+        "open_higher_grade_findings": [
+          "No bound on the finite gap (S-GAP); eq. (56) exponents unresolved; source read from an extraction only."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "2d19b40d234f946d562c8f1b5235c4728c5a687ada2cace4e707d15dde9feabd"
+    },
+    {
+      "bytes": 4161,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v2"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lib-v2\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.\",\n    \"G2\": \"Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; every public function returns a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.\",\n    \"G3\": \"Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test; no unwrap or expect outside tests. Panic-freedom is argued (bounds comments), not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.\",\n    \"G4\": \"Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.\",\n    \"G5\": \"About 1300 lines in one file (about 790 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured.\"\n  },\n  \"composite_grade\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-11T18:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"f7eee336d4f87d32ce6b3948c96b3455f5a709bce4e9907bef077a783772dc86\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"2d0763191ad666bec3958ccd6248a05ca3350b1e2b80146a59c90b0181e3e17a\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"372835675a9cf4cb7bc5a9f0da201ac1e3ffaec80c31f0963ec3c70d0c0a1506\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"B\",\n    \"G3\": \"C\",\n    \"G4\": \"B\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.\",\n  \"open_higher_grade_findings\": [\n    \"G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence).\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4C\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lib-v2",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.",
+          "G2": "Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; every public function returns a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.",
+          "G3": "Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test; no unwrap or expect outside tests. Panic-freedom is argued (bounds comments), not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.",
+          "G4": "Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.",
+          "G5": "About 1300 lines in one file (about 790 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured."
+        },
+        "composite_grade": "C",
+        "evaluation_timestamp": "2026-11-11T18:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "930d72c7ec06e1c6dce2dcaf38c603986647ebb5e1f1d9ce3b2d73957166cb82"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "f7eee336d4f87d32ce6b3948c96b3455f5a709bce4e9907bef077a783772dc86"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "2d0763191ad666bec3958ccd6248a05ca3350b1e2b80146a59c90b0181e3e17a"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "372835675a9cf4cb7bc5a9f0da201ac1e3ffaec80c31f0963ec3c70d0c0a1506"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "B",
+          "G3": "C",
+          "G4": "B",
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.",
+        "open_higher_grade_findings": [
+          "G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence)."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4C"
+      },
+      "sha256": "d5d9fe2a2745e873e643d8856a8d6205148fdb97864141af34f7a13a066d119c"
+    },
+    {
+      "bytes": 4555,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v3"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lib-v3\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.\",\n    \"G2\": \"Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; public functions return a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.\",\n    \"G3\": \"Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test, including N = 0 and N above the limit in render_table (an earlier reachable panic there was found in review and fixed); no unwrap or expect in library code; 3-point functions use array patterns, other indexing has bounds comments. Panic-freedom is argued, not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.\",\n    \"G4\": \"Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, a summary block computed from the table rows, the F0 closed form tested against the triple sum, tests for the reviewer-identified survivors (wrong counts, size limit, name strings, verdict and cross-check false branches), and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.\",\n    \"G5\": \"About 1600 lines in one file (about 960 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured.\"\n  },\n  \"composite_grade\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-11T21:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"a8c083432194e1bdbb5474d8eecc39bcc978878833f5f6443b28cb193497343a\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"1edc590723b406e317f7bd76b4ed5f02e61f13b154832f9036fa76f0cacfc556\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"B\",\n    \"G3\": \"C\",\n    \"G4\": \"B\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.\",\n  \"open_higher_grade_findings\": [\n    \"G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence).\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4C\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lib-v3",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.",
+          "G2": "Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; public functions return a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.",
+          "G3": "Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test, including N = 0 and N above the limit in render_table (an earlier reachable panic there was found in review and fixed); no unwrap or expect in library code; 3-point functions use array patterns, other indexing has bounds comments. Panic-freedom is argued, not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.",
+          "G4": "Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, a summary block computed from the table rows, the F0 closed form tested against the triple sum, tests for the reviewer-identified survivors (wrong counts, size limit, name strings, verdict and cross-check false branches), and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.",
+          "G5": "About 1600 lines in one file (about 960 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured."
+        },
+        "composite_grade": "C",
+        "evaluation_timestamp": "2026-11-11T21:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "a8c083432194e1bdbb5474d8eecc39bcc978878833f5f6443b28cb193497343a"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "1edc590723b406e317f7bd76b4ed5f02e61f13b154832f9036fa76f0cacfc556"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "B",
+          "G3": "C",
+          "G4": "B",
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.",
+        "open_higher_grade_findings": [
+          "G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence)."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4C"
+      },
+      "sha256": "62c0025ba64e510ea6124e68f8971d65b291037ec2eed6ef836d3bd7cc5fd9bb"
+    },
+    {
+      "bytes": 4555,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v4"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lib-v4\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.\",\n    \"G2\": \"Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; public functions return a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.\",\n    \"G3\": \"Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test, including N = 0 and N above the limit in render_table (an earlier reachable panic there was found in review and fixed); no unwrap or expect in library code; 3-point functions use array patterns, other indexing has bounds comments. Panic-freedom is argued, not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.\",\n    \"G4\": \"Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, a summary block computed from the table rows, the F0 closed form tested against the triple sum, tests for the reviewer-identified survivors (wrong counts, size limit, name strings, verdict and cross-check false branches), and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.\",\n    \"G5\": \"About 1600 lines in one file (about 960 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured.\"\n  },\n  \"composite_grade\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-11T23:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"9cf36321e3a0a20ccb5255bb09bc14cc553e600952babdddaa024544c87cbe74\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"db864ad41013fc67047c3d2a27d96e3c405683b34c9b7e334cc4aa0f41bb6ca2\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"B\",\n    \"G3\": \"C\",\n    \"G4\": \"B\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.\",\n  \"open_higher_grade_findings\": [\n    \"G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence).\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4C\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lib-v4",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.",
+          "G2": "Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; public functions return a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.",
+          "G3": "Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test, including N = 0 and N above the limit in render_table (an earlier reachable panic there was found in review and fixed); no unwrap or expect in library code; 3-point functions use array patterns, other indexing has bounds comments. Panic-freedom is argued, not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.",
+          "G4": "Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, a summary block computed from the table rows, the F0 closed form tested against the triple sum, tests for the reviewer-identified survivors (wrong counts, size limit, name strings, verdict and cross-check false branches), and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.",
+          "G5": "About 1600 lines in one file (about 960 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured."
+        },
+        "composite_grade": "C",
+        "evaluation_timestamp": "2026-11-11T23:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "9cf36321e3a0a20ccb5255bb09bc14cc553e600952babdddaa024544c87cbe74"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "db864ad41013fc67047c3d2a27d96e3c405683b34c9b7e334cc4aa0f41bb6ca2"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "B",
+          "G3": "C",
+          "G4": "B",
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.",
+        "open_higher_grade_findings": [
+          "G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence)."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4C"
+      },
+      "sha256": "6b0b3b9ce35160d809611cc02a859a303d0c627b28b3b01b2939185a694b01a8"
+    },
+    {
+      "bytes": 4555,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v5"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lib-v5\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.\",\n    \"G2\": \"Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; public functions return a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.\",\n    \"G3\": \"Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test, including N = 0 and N above the limit in render_table (an earlier reachable panic there was found in review and fixed); no unwrap or expect in library code; 3-point functions use array patterns, other indexing has bounds comments. Panic-freedom is argued, not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.\",\n    \"G4\": \"Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, a summary block computed from the table rows, the F0 closed form tested against the triple sum, tests for the reviewer-identified survivors (wrong counts, size limit, name strings, verdict and cross-check false branches), and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.\",\n    \"G5\": \"About 1600 lines in one file (about 960 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured.\"\n  },\n  \"composite_grade\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-11T23:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"B\",\n    \"G3\": \"C\",\n    \"G4\": \"B\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.\",\n  \"open_higher_grade_findings\": [\n    \"G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence).\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4C\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lib-v5",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.",
+          "G2": "Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; public functions return a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.",
+          "G3": "Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test, including N = 0 and N above the limit in render_table (an earlier reachable panic there was found in review and fixed); no unwrap or expect in library code; 3-point functions use array patterns, other indexing has bounds comments. Panic-freedom is argued, not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.",
+          "G4": "Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, a summary block computed from the table rows, the F0 closed form tested against the triple sum, tests for the reviewer-identified survivors (wrong counts, size limit, name strings, verdict and cross-check false branches), and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.",
+          "G5": "About 1600 lines in one file (about 960 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured."
+        },
+        "composite_grade": "C",
+        "evaluation_timestamp": "2026-11-11T23:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "B",
+          "G3": "C",
+          "G4": "B",
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.",
+        "open_higher_grade_findings": [
+          "G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence)."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4C"
+      },
+      "sha256": "25d4c2dd2319012f7cd054d5aec0fafdf2694b5294bdb8d2a4f8d81c84f9a440"
+    },
+    {
+      "bytes": 4883,
+      "original_paths": [
+        "code/rust/src/variety_fisher/lib.contract.score.yaml#variety-fisher-2026-11-11-lib-v5-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n    \"sha256\": \"3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lib-v5-path-rebind-2026-11-16b\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.\",\n    \"G2\": \"Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; public functions return a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.\",\n    \"G3\": \"Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test, including N = 0 and N above the limit in render_table (an earlier reachable panic there was found in review and fixed); no unwrap or expect in library code; 3-point functions use array patterns, other indexing has bounds comments. Panic-freedom is argued, not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.\",\n    \"G4\": \"Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, a summary block computed from the table rows, the F0 closed form tested against the triple sum, tests for the reviewer-identified survivors (wrong counts, size limit, name strings, verdict and cross-check false branches), and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.\",\n    \"G5\": \"About 1600 lines in one file (about 960 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured.\"\n  },\n  \"composite_grade\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-11T23:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/lib.rs\",\n      \"sha256\": \"3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_fisher_engine/admissions.json\",\n      \"sha256\": \"869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json\",\n      \"sha256\": \"bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt\",\n      \"sha256\": \"50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"B\",\n    \"G3\": \"C\",\n    \"G4\": \"B\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.\",\n  \"open_higher_grade_findings\": [\n    \"G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence).\"\n  ],\n  \"previous_assessment_sha256\": \"25d4c2dd2319012f7cd054d5aec0fafdf2694b5294bdb8d2a4f8d81c84f9a440\",\n  \"profile\": \"Exact\",\n  \"rebind_note\": \"Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4C\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lib-v5-path-rebind-2026-11-16b",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Source (arXiv:1506.02938v1) and admissions bound to the symbols; AuthorityEffect None; claim URN declared; each admission row names the function or test that carries it. No bidirectional symbol-to-requirement audit and no downstream-consumer audit, so B is not claimed.",
+          "G2": "Exact profile: BigRational only, no float in code; Config and Cutoff are validated types whose fields cannot be set invalid; public functions return a typed error rather than guessing. Triple sum and O(N^2) rearrangement agree exactly on every tested configuration; hand values and closed forms reproduced. Not A: no certificates, and the source's open readings are parameters, not resolved.",
+          "G3": "Typed errors for every refusal (Empty, TooMany, Coincident, EqualArguments, NonPositiveCutoff, ZeroDenominator, WrongCount), each with a negative test, including N = 0 and N above the limit in render_table (an earlier reachable panic there was found in review and fixed); no unwrap or expect in library code; 3-point functions use array patterns, other indexing has bounds comments. Panic-freedom is argued, not proved, and variety() has no resource bound below the 4096-point limit (cubic time, quadratic memory), so B is not claimed.",
+          "G4": "Hand-computed N = 2 and N = 3 cases, reading-difference tests, generator tests (seeded random rationals), exact equality of the rearrangement for N <= 24 in the default run and N <= 64 in an ignored release run, a summary block computed from the table rows, the F0 closed form tested against the triple sum, tests for the reviewer-identified survivors (wrong counts, size limit, name strings, verdict and cross-check false branches), and a recorded 14-mutant campaign (killed 14, survived 0, R = 14/14, the first failing check named for each). The campaign is small, run by the author and does not mutate the validation code; no replay under another harness. B, not A.",
+          "G5": "About 1600 lines in one file (about 960 of library code, the rest tests). No complexity tool was run, so the metric ceilings are not measured; by inspection decisions_n3 nests four loops and branches deep, which caps nesting at B or lower. Resource cost documented (cubic and quadratic, O(N^2) fast path). Graded C because unmeasured."
+        },
+        "composite_grade": "C",
+        "evaluation_timestamp": "2026-11-11T23:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/lib.rs",
+            "sha256": "3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_fisher_engine/admissions.json",
+            "sha256": "869b48eeb72c4347ca9e6534d67c19596a7cc3a575a67286d4cbc503444a7b85"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+            "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt",
+            "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "B",
+          "G3": "C",
+          "G4": "B",
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact rational computation with validated types, typed failures and a recorded mutation campaign; no formal proof and no convergence bound.",
+        "open_higher_grade_findings": [
+          "G1: no bidirectional symbol-to-requirement audit. G3: panic-freedom not proved; no resource bound on variety(). G4: larger independent mutation campaign including the validation code; replay under a second harness. G5: run a complexity tool and split decisions_n3. Source read from an extraction only; S-GAP remains OracleNeeded(Convergence)."
+        ],
+        "previous_assessment_sha256": "25d4c2dd2319012f7cd054d5aec0fafdf2694b5294bdb8d2a4f8d81c84f9a440",
+        "profile": "Exact",
+        "rebind_note": "Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4C"
+      },
+      "sha256": "343c7351189c842eff915d7b627f41857ed3213815514ffe857270a7a9b65b72"
+    }
+  ]
+}

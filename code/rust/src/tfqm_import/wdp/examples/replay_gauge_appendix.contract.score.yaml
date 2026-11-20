@@ -1,0 +1,328 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+      "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+      "Full engineering assessment remains incomplete.",
+      "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+    ],
+    "contract_id": "gauge_calibration_appendix_rust",
+    "evidence": [
+      {
+        "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+        "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json",
+        "sha256": "989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+        "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+      }
+    ],
+    "operations": {
+      "evaluate": "Evaluate supplied real formulas with existing rational interval owners.",
+      "report": "Emit rational endpoints and conditional comparison intervals.",
+      "round": "Outward dyadic widening with an exact containment assertion.",
+      "test": "Three boundary and independent-identity tests; source-to-cached-library link remains open."
+    },
+    "owned_invariants": [
+      "Scope is limited to the declarations or computations actually checked.",
+      "Measurements and physical identifications remain supplied.",
+      "No whole-manuscript or repository acceptance."
+    ],
+    "purpose": "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+    "role": "Rust numerical replay adapter",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495",
+    "subject": "code/rust/src/wdp/examples/replay_gauge_appendix.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 2084,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n    \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.\",\n    \"Full engineering assessment remains incomplete.\"\n  ],\n  \"contract_id\": \"gauge_calibration_appendix_rust\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n      \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json\",\n      \"sha256\": \"989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7\"\n    }\n  ],\n  \"operations\": {\n    \"evaluate\": \"Evaluate supplied real formulas with existing rational interval owners.\",\n    \"report\": \"Emit rational endpoints and conditional comparison intervals.\",\n    \"round\": \"Outward dyadic widening with an exact containment assertion.\",\n    \"test\": \"Three boundary and independent-identity tests; source-to-cached-library link remains open.\"\n  },\n  \"owned_invariants\": [\n    \"Scope is limited to the declarations or computations actually checked.\",\n    \"Measurements and physical identifications remain supplied.\",\n    \"No whole-manuscript or repository acceptance.\"\n  ],\n  \"purpose\": \"Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.\",\n  \"role\": \"Rust numerical replay adapter\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\",\n  \"subject\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+          "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+          "Full engineering assessment remains incomplete."
+        ],
+        "contract_id": "gauge_calibration_appendix_rust",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+            "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json",
+            "sha256": "989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7"
+          }
+        ],
+        "operations": {
+          "evaluate": "Evaluate supplied real formulas with existing rational interval owners.",
+          "report": "Emit rational endpoints and conditional comparison intervals.",
+          "round": "Outward dyadic widening with an exact containment assertion.",
+          "test": "Three boundary and independent-identity tests; source-to-cached-library link remains open."
+        },
+        "owned_invariants": [
+          "Scope is limited to the declarations or computations actually checked.",
+          "Measurements and physical identifications remain supplied.",
+          "No whole-manuscript or repository acceptance."
+        ],
+        "purpose": "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+        "role": "Rust numerical replay adapter",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495",
+        "subject": "code/rust/src/wdp/examples/replay_gauge_appendix.rs"
+      },
+      "sha256": "f38ea934996981c08e4632656b0ef4b349a150918f03f6eba12f22244a5b89a1"
+    },
+    {
+      "bytes": 2454,
+      "original_paths": [
+        "code/rust/src/wdp/examples/replay_gauge_appendix.contract.score.yaml#nielsen-checkpoint-20261114-replay_gauge_appendix"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n    \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.\",\n    \"Full engineering assessment remains incomplete.\",\n    \"Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open.\"\n  ],\n  \"contract_id\": \"gauge_calibration_appendix_rust\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n      \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json\",\n      \"sha256\": \"989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    }\n  ],\n  \"operations\": {\n    \"evaluate\": \"Evaluate supplied real formulas with existing rational interval owners.\",\n    \"report\": \"Emit rational endpoints and conditional comparison intervals.\",\n    \"round\": \"Outward dyadic widening with an exact containment assertion.\",\n    \"test\": \"Three boundary and independent-identity tests; source-to-cached-library link remains open.\"\n  },\n  \"owned_invariants\": [\n    \"Scope is limited to the declarations or computations actually checked.\",\n    \"Measurements and physical identifications remain supplied.\",\n    \"No whole-manuscript or repository acceptance.\"\n  ],\n  \"purpose\": \"Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.\",\n  \"role\": \"Rust numerical replay adapter\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\",\n  \"subject\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+          "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+          "Full engineering assessment remains incomplete.",
+          "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+        ],
+        "contract_id": "gauge_calibration_appendix_rust",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+            "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json",
+            "sha256": "989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          }
+        ],
+        "operations": {
+          "evaluate": "Evaluate supplied real formulas with existing rational interval owners.",
+          "report": "Emit rational endpoints and conditional comparison intervals.",
+          "round": "Outward dyadic widening with an exact containment assertion.",
+          "test": "Three boundary and independent-identity tests; source-to-cached-library link remains open."
+        },
+        "owned_invariants": [
+          "Scope is limited to the declarations or computations actually checked.",
+          "Measurements and physical identifications remain supplied.",
+          "No whole-manuscript or repository acceptance."
+        ],
+        "purpose": "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+        "role": "Rust numerical replay adapter",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495",
+        "subject": "code/rust/src/wdp/examples/replay_gauge_appendix.rs"
+      },
+      "sha256": "b2a1c8894abe9b3cc6857aaa3e39f149fc84324aa461a6255dc1b2e3354c9b86"
+    }
+  ],
+  "current_contract": "b2a1c8894abe9b3cc6857aaa3e39f149fc84324aa461a6255dc1b2e3354c9b86",
+  "current_scoring": "ab8be1bc2903d15305a11ca442882ff307c72452884ef7f598257805a5fb7729",
+  "history_order": "Append order; earlier records preserved.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1981,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n    \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n  },\n  \"assessment_id\": \"gauge_calibration_appendix_rust_incomplete\",\n  \"assessment_status\": \"incomplete_bounded_checks_recorded\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-13T18:59:17.733322+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n      \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json\",\n      \"sha256\": \"989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.\",\n  \"profile\": \"Exact Arithmetic\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+          "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+        },
+        "assessment_id": "gauge_calibration_appendix_rust_incomplete",
+        "assessment_status": "incomplete_bounded_checks_recorded",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-13T18:59:17.733322+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+            "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json",
+            "sha256": "989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+        "profile": "Exact Arithmetic",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "131b357573e7bf649e4ad1c58a43bc5586cb5056f2bdc94e7549ecca3f1bfcc5"
+    },
+    {
+      "bytes": 2076,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n    \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n  },\n  \"assessment_id\": \"gauge_calibration_appendix_rust_incomplete\",\n  \"assessment_status\": \"incomplete_bounded_checks_recorded\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-13T19:01:59.485203+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n      \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json\",\n      \"sha256\": \"989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance. The preliminary numeric profile label is corrected to the rubric enum Exact; all gates remain unassessed.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+          "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+        },
+        "assessment_id": "gauge_calibration_appendix_rust_incomplete",
+        "assessment_status": "incomplete_bounded_checks_recorded",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-13T19:01:59.485203+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+            "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json",
+            "sha256": "989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance. The preliminary numeric profile label is corrected to the rubric enum Exact; all gates remain unassessed.",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "abcaae64f9bcc67d20acba5d12c9d7ca0ac1fd1c67f33d9abdb9170beb49973e"
+    },
+    {
+      "bytes": 3166,
+      "original_paths": [
+        "code/rust/src/wdp/examples/replay_gauge_appendix.contract.score.yaml#nielsen-checkpoint-20261114-replay_gauge_appendix"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n    \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n  },\n  \"assessment_id\": \"nielsen-checkpoint-20261114-replay_gauge_appendix\",\n  \"basis\": {\n    \"G1\": \"Explicit research helper contract and exact-source replay receipt; graph structure is not mathematical validity, and formula evaluation is not physical derivation.\",\n    \"G2\": \"Graph counting uses checked metadata accumulation and the unchanged structural validator; numerical adapter uses exact rational interval owners with outward rounding. Original default graph limits remain unchanged.\",\n    \"G3\": \"Graph CLI uses bounded input and Result refusals. Numerical example accepts no runtime parameters and still uses assertions/expect for fixed-source invariants; it is not an arbitrary-input service.\",\n    \"G4\": \"Targeted boundary tests and actual paper replays passed; malformed graph controls reject duplicate identity, missing endpoint and cycle. Numeric tests cover rounding and selected owner identities. No exhaustive mutation, all-package or production-service qualification is claimed.\",\n    \"G5\": \"Locally bounded research code reuses existing owners; the DAG walk is iterative with ordered maps and the numeric row set is fixed. Full allocator bounds, performance benchmarks and automated cognitive-complexity measurements are absent.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-14T05:27:10.886381+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\n      \"sha256\": \"719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_rust_validation.json\",\n      \"sha256\": \"04a8f904c90e72a12698417f700d6b034bced034a4f5e2c337565a3e401591b5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance. Bounded review support, not production architecture.\",\n  \"open_higher_grade_findings\": [\n    \"Levels describe bounded utility/research scope; no L4 production qualification is asserted.\",\n    \"These are engineering assessments of helper sources, not ratings of the paper or author.\",\n    \"A completed assessment means each gate was assessed; it does not mean the scientific review is complete.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+          "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+        },
+        "assessment_id": "nielsen-checkpoint-20261114-replay_gauge_appendix",
+        "basis": {
+          "G1": "Explicit research helper contract and exact-source replay receipt; graph structure is not mathematical validity, and formula evaluation is not physical derivation.",
+          "G2": "Graph counting uses checked metadata accumulation and the unchanged structural validator; numerical adapter uses exact rational interval owners with outward rounding. Original default graph limits remain unchanged.",
+          "G3": "Graph CLI uses bounded input and Result refusals. Numerical example accepts no runtime parameters and still uses assertions/expect for fixed-source invariants; it is not an arbitrary-input service.",
+          "G4": "Targeted boundary tests and actual paper replays passed; malformed graph controls reject duplicate identity, missing endpoint and cycle. Numeric tests cover rounding and selected owner identities. No exhaustive mutation, all-package or production-service qualification is claimed.",
+          "G5": "Locally bounded research code reuses existing owners; the DAG walk is iterative with ordered maps and the numeric row set is fixed. Full allocator bounds, performance benchmarks and automated cognitive-complexity measurements are absent."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-14T05:27:10.886381+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+            "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_rust_validation.json",
+            "sha256": "04a8f904c90e72a12698417f700d6b034bced034a4f5e2c337565a3e401591b5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance. Bounded review support, not production architecture.",
+        "open_higher_grade_findings": [
+          "Levels describe bounded utility/research scope; no L4 production qualification is asserted.",
+          "These are engineering assessments of helper sources, not ratings of the paper or author.",
+          "A completed assessment means each gate was assessed; it does not mean the scientific review is complete."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ab8be1bc2903d15305a11ca442882ff307c72452884ef7f598257805a5fb7729"
+    }
+  ]
+}

@@ -21,11 +21,13 @@ The required checks are selected by the changed paths in `operations/cicd/gates.
 The S1 gate includes its Lean comparison, which builds its scoped target first.
 The S3 gate likewise builds its core before the Rust/Lean comparison, current
 theorem/axiom receipt check, and semantic definition mutations. The full Lean
-build also watches `code/rust/autop_s2/lean/**` and `code/rust/atpu_c5/lean/**`.
+build watches the relocated AutoP and ATPU modules under `lean4/**`. The focused gates
+also watch their own Lean sources and current receipts.
 S4 runs a real Lean netlist comparison and synthetic host/firmware-state tests;
 the separate firmware gate links the actual Arm binary. Neither flashes a
 device. The S4 setup installs the Arm target and fills the pinned Cargo cache
-once. S3 now verifies a separate S4 regression receipt, preserving the original.
+once. The [layout replay receipts](../receipts/rust_source_layout/) record the S3 and S4
+proof checks and firmware build on the relocated sources.
 Other execution of mutation suites, receipt replays, and Rust check suites is opt-in.
 
 ```powershell
@@ -43,7 +45,7 @@ Python entry points were replaced by the Rust binaries `ci_entry` (crate checks_
 but it has not been rebuilt since. The selector still works on its own and backs
 `suggest_checks`. The description below was written for the Python selector; the Rust port
 reads Rust module references in place of Python imports (see
-`code/rust/checks/checks_g07/src/select_checks.rs`).
+`code/rust/src/checks/checks_g07/src/select_checks.rs`).
 
 ---
 
@@ -82,7 +84,7 @@ A check is selected when its **watch set** meets the change's **reach**.
 - A check is a Lean item only if its code actually reads `OMEGA_TEST_LEAN_MUTATIONS` or
   `OMEGA_REQUIRE_LEAN_ARTIFACTS`, or launches `lake` or `lean`. A mention inside a string literal
   does not count.
-- `code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs` always runs. It takes under a second.
+- `code/rust/src/checks/checks_g03/src/bin/validate_derivation_dag.rs` always runs. It takes under a second.
 
 ## Verdicts
 

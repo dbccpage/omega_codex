@@ -1,0 +1,153 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs",
+      "sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Fixed instances only (6 modes; the 2x2 torus); no all-size claim.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-python-retirement-witness-tests-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs",
+        "sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "TFQ-1185: the hop sign on all 2^6 masks and ordered mode pairs equals the product of the two CAR parities.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "TFQ-1185: the hop sign on all 2^6 masks and ordered mode pairs equals the product of the two CAR parities.",
+    "role": "Integration tests",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af",
+    "subject": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "code/rust/src/fsp/tests/jordan_wigner_hop_sign.contract.score.yaml#python-retirement-witnesses-2026-11-13-jordan_wigner_hop_sign.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs\",\n    \"sha256\": \"47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed instances only (6 modes; the 2x2 torus); no all-size claim.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-python-retirement-witness-tests-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs\",\n      \"sha256\": \"47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"TFQ-1185: the hop sign on all 2^6 masks and ordered mode pairs equals the product of the two CAR parities.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"TFQ-1185: the hop sign on all 2^6 masks and ordered mode pairs equals the product of the two CAR parities.\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af\",\n  \"subject\": \"code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs",
+          "sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed instances only (6 modes; the 2x2 torus); no all-size claim.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-python-retirement-witness-tests-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs",
+            "sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "TFQ-1185: the hop sign on all 2^6 masks and ordered mode pairs equals the product of the two CAR parities.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "TFQ-1185: the hop sign on all 2^6 masks and ordered mode pairs equals the product of the two CAR parities.",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af",
+        "subject": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs"
+      },
+      "sha256": "5afb952cee667974ce068d202c0a272906f3208740a80fc943e31b307c536b27"
+    }
+  ],
+  "current_contract": "5afb952cee667974ce068d202c0a272906f3208740a80fc943e31b307c536b27",
+  "current_scoring": "19379b287ced983dbf03830197206f2e72ec33ad05ba724420f7cdfc1350e6ca",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1830,
+      "original_paths": [
+        "code/rust/src/fsp/tests/jordan_wigner_hop_sign.contract.score.yaml#python-retirement-witnesses-2026-11-13-jordan_wigner_hop_sign.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs\",\n    \"sha256\": \"47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af\"\n  },\n  \"assessment_id\": \"python-retirement-witnesses-2026-11-13-jordan_wigner_hop_sign.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Header names the record and the retired Python check.\",\n    \"G2\": \"Integer bit arithmetic only.\",\n    \"G3\": \"Each assertion names the mask and pair.\",\n    \"G4\": \"3 hand mutants of fock.rs (dropped creation sign, annihilation parity off by one, between-count off by one), 3 killed.\",\n    \"G5\": \"64 x 36 cases, well under a second.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T11:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs\",\n      \"sha256\": \"47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Integration test replacing a retired Python check; exhaustive over its fixed instance; sensitivity measured by hand mutants of the library code it exercises.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs",
+          "sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af"
+        },
+        "assessment_id": "python-retirement-witnesses-2026-11-13-jordan_wigner_hop_sign.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Header names the record and the retired Python check.",
+          "G2": "Integer bit arithmetic only.",
+          "G3": "Each assertion names the mask and pair.",
+          "G4": "3 hand mutants of fock.rs (dropped creation sign, annihilation parity off by one, between-count off by one), 3 killed.",
+          "G5": "64 x 36 cases, well under a second."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T11:30:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs",
+            "sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Integration test replacing a retired Python check; exhaustive over its fixed instance; sensitivity measured by hand mutants of the library code it exercises.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "19379b287ced983dbf03830197206f2e72ec33ad05ba724420f7cdfc1350e6ca"
+    }
+  ]
+}

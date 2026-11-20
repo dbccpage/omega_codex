@@ -12,18 +12,18 @@ This directory holds the LGGR sub-DAG, layer fixtures, receipts, Volume I review
 | `dag/derivation_dag.json` | [`dag/derivations/lggr/derivation_dag.json`](derivation_dag.json) (and registered as `DER-16001..16038`, `OWE-8101..8132` in [`dag/derivation_dag.json`](../../derivation_dag.json)) |
 | `dag/derivations/` | [`dag/derivations/lggr/`](.) |
 | `lean4/` | [`lean4/LGGR/`](../../../lean4/LGGR/README.md) (standalone Lake package, toolchain v4.33.0) |
-| `code/rust/` | [`code/rust/lggr/`](../../../code/rust/lggr/README.md) (crate `lggr_derivations`, its own Cargo workspace and the original `Cargo.lock`) |
+| `code/rust/` | [`code/rust/src/lggr/`](../../../code/rust/src/lggr/README.md) (crate `lggr_derivations`, a member of the shared Cargo workspace using its `Cargo.lock`) |
 | `README.md`, `LICENSE`, `MANIFEST.sha256`, `provenance.json` | `dag/derivations/lggr/LGGR_README.md`, `LICENSE`, `MANIFEST.sha256`, `provenance.json` |
 
 **Paths inside imported files are the original LGGR paths.** That covers the sub-DAG, the ledger rows, manifests and receipts, and it keeps hashed bytes intact. `lggr_derivations::repo::map` translates those paths, and the crate's tests resolve every one through it. `MANIFEST.sha256` likewise lists LGGR-relative paths.
 
-Both the Lean package and the Rust crate stand alone. Omega's root `lakefile.toml` and `code/rust/Cargo.lock` are pinned by more than 100 custody receipts, so the import leaves them unchanged. CI gates `lggr_lean` and `lggr_rust` build and test both.
+The Lean package has its own Lake target. The Rust crate participates in the shared Cargo workspace and uses its lockfile and target directory.
 
 ## Checks (2026-11-16, Lean 4.33.0)
 
 - `lake -d lean4/LGGR build`: OK, with 0 `sorry`. The axioms used are only `propext`, `Quot.sound` and `Classical.choice`.
 - `lean_census check`: 160 cited theorems, 0 errors, after the 3-theorem toolchain delta. `check-types`: 160 of 160 statements match their pins.
-- `cargo test --locked --manifest-path code/rust/lggr/Cargo.toml`: 94 passed. That is the original 93 plus the path-map test.
+- `cargo test --locked --manifest-path code/rust/Cargo.toml -p lggr_derivations`: 94 passed. That is the original 93 plus the path-map test.
 
 ## Main DAG Registration & Open Obligations
 

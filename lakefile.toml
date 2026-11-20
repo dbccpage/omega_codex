@@ -75,28 +75,28 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "AutoPHiddenChordCensus"
-srcDir = "lean4"
+srcDir = "lean4/autop"
 
 [[lean_lib]]
 name = "AutoPFiniteCore"
-srcDir = "code/rust/autop_s2/lean"
+srcDir = "lean4/autop"
 roots = ["AutoPFinite.Values", "AutoPFinite.Relations", "AutoPFinite.Core", "AutoPFinite.Boundary", "AutoPFinite.Semantics", "AutoPFiniteCore"]
 
 [[lean_lib]]
 name = "AtpuC5Circuit"
-srcDir = "code/rust/atpu_c5/lean"
+srcDir = "lean4/atpu"
 
 [[lean_exe]]
 name = "AtpuC5Census"
 root = "AtpuC5Census"
-srcDir = "code/rust/atpu_c5/lean"
+srcDir = "lean4/atpu"
 
 # Test transport uses Lean's JSON implementation; it is outside the proof library.
 # The S3 gate builds +AutoPFiniteCensus:olean and runs it with `lean --run`.
 [[lean_exe]]
 name = "AutoPFiniteCensus"
 root = "AutoPFiniteCensus"
-srcDir = "code/rust/autop_s2/lean"
+srcDir = "lean4/autop"
 
 [[lean_lib]]
 name = "MirrorNonIdentification"

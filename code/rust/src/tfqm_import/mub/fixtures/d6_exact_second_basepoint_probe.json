@@ -1,0 +1,15 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "d6_exact_second_basepoint_probe",
+  "description": "Values d6_exact_second_basepoint_probe.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "t0_pairwise_mu": {
+      "value": true,
+      "type": "bool",
+      "kind": "fixed_verdict",
+      "reason": "pairwise_mu for the T0_product basepoint, passed without a check in this campaign; the Dita seeds use dita_seed_triple_is_pairwise_mu. Feeds mub6_second_basepoint_campaign_20260725.json.",
+      "used_at": "src/native/d6_exact_second_basepoint_probe.rs"
+    }
+  }
+}

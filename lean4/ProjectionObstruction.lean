@@ -13,6 +13,7 @@ import ProjectionObstruction.HigherCell.AxiomAudit
 import ProjectionObstruction.DualWitness.DiscreteLinearSystem
 import ProjectionObstruction.DualWitness.WeakDuality
 import ProjectionObstruction.DualWitness.ZeroGap
+import ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes
 
 import ProjectionObstruction.Curvature.CurvedDerivation
 import ProjectionObstruction.Curvature.ReggeBianchi
@@ -25,7 +26,11 @@ import ProjectionObstruction.Presheaf.PrimeTriadRouter
 import ProjectionObstruction.Presheaf.SheafContextuality
 
 import ProjectionObstruction.Factorization.AuthorizationBoundary
+import ProjectionObstruction.Factorization.AuthorizationBoundary.TwoMarkReport
 import ProjectionObstruction.Factorization.ProjectionFactor
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.FiberQuotientEquivalence
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.UniqueDescendedDynamics
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.ProjectionEscapeResidual
 import ProjectionObstruction.Factorization.EvalAuthFactor
 import ProjectionObstruction.Factorization.ShortTimeJets
 

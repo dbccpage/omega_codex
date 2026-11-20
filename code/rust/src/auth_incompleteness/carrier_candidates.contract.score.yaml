@@ -1,0 +1,303 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+      "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Bounded finite replay under the recovered manifest's own trust root; not custody, collision resistance, evaluator soundness or a Lean-correspondence theorem.",
+      "Ported from PowerShell that was read, never executed; the PowerShell 7.6.3 runtime pin is not checked.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-auth-incompleteness-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+        "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb"
+      },
+      {
+        "path": "evidence/auth_incompleteness/mutation_receipt.json",
+        "sha256": "1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69"
+      },
+      {
+        "path": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/README.md",
+        "sha256": "080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
+    "role": "source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb",
+    "subject": "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 2110,
+      "original_paths": [
+        "code/rust/src/auth_incompleteness/carrier_candidates.contract.score.yaml#auth-incompleteness-2026-11-13-carrier_candidates.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n    \"sha256\": \"a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Bounded finite replay under the recovered manifest's own trust root; not custody, collision resistance, evaluator soundness or a Lean-correspondence theorem.\",\n    \"Ported from PowerShell that was read, never executed; the PowerShell 7.6.3 runtime pin is not checked.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-auth-incompleteness-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n      \"sha256\": \"a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c\"\n    },\n    {\n      \"path\": \"evidence/auth_incompleteness/mutation_receipt.json\",\n      \"sha256\": \"1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69\"\n    },\n    {\n      \"path\": \"papers/foundations/authorization_incompleteness/evidence/README.md\",\n      \"sha256\": \"080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Structural gate over the computability-carrier candidate record that refuses premature selection or admission.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Structural gate over the computability-carrier candidate record that refuses premature selection or admission.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c\",\n  \"subject\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+          "sha256": "a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Bounded finite replay under the recovered manifest's own trust root; not custody, collision resistance, evaluator soundness or a Lean-correspondence theorem.",
+          "Ported from PowerShell that was read, never executed; the PowerShell 7.6.3 runtime pin is not checked.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-auth-incompleteness-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+            "sha256": "a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c"
+          },
+          {
+            "path": "evidence/auth_incompleteness/mutation_receipt.json",
+            "sha256": "1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69"
+          },
+          {
+            "path": "papers/foundations/authorization_incompleteness/evidence/README.md",
+            "sha256": "080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c",
+        "subject": "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+      },
+      "sha256": "84a2385ffb75d6d1e80ceac91f6b22520ed89d8f999a538e4596f84cd8bd1eab"
+    },
+    {
+      "bytes": 2124,
+      "original_paths": [
+        "code/rust/src/auth_incompleteness/carrier_candidates.contract.score.yaml#auth-incompleteness-2026-11-13-carrier_candidates.rs-path-rebind-2026-11-16"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n    \"sha256\": \"c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Bounded finite replay under the recovered manifest's own trust root; not custody, collision resistance, evaluator soundness or a Lean-correspondence theorem.\",\n    \"Ported from PowerShell that was read, never executed; the PowerShell 7.6.3 runtime pin is not checked.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-auth-incompleteness-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n      \"sha256\": \"c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb\"\n    },\n    {\n      \"path\": \"evidence/auth_incompleteness/mutation_receipt.json\",\n      \"sha256\": \"1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69\"\n    },\n    {\n      \"path\": \"atlas/archive/papers/foundations/authorization_incompleteness/evidence/README.md\",\n      \"sha256\": \"080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Structural gate over the computability-carrier candidate record that refuses premature selection or admission.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Structural gate over the computability-carrier candidate record that refuses premature selection or admission.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb\",\n  \"subject\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+          "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Bounded finite replay under the recovered manifest's own trust root; not custody, collision resistance, evaluator soundness or a Lean-correspondence theorem.",
+          "Ported from PowerShell that was read, never executed; the PowerShell 7.6.3 runtime pin is not checked.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-auth-incompleteness-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+            "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb"
+          },
+          {
+            "path": "evidence/auth_incompleteness/mutation_receipt.json",
+            "sha256": "1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69"
+          },
+          {
+            "path": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/README.md",
+            "sha256": "080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Structural gate over the computability-carrier candidate record that refuses premature selection or admission.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb",
+        "subject": "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+      },
+      "sha256": "2ec6f9b8302b913ec050ac4fe64254e6d7ced1a74da99ebce4cf1dc130595e76"
+    }
+  ],
+  "current_contract": "2ec6f9b8302b913ec050ac4fe64254e6d7ced1a74da99ebce4cf1dc130595e76",
+  "current_scoring": "380ffc2aae4289962cc0cc6406c5a7e5ddcf5520bfbca9fa981f1ded00a40de8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2564,
+      "original_paths": [
+        "code/rust/src/auth_incompleteness/carrier_candidates.contract.score.yaml#auth-incompleteness-2026-11-13-carrier_candidates.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n    \"sha256\": \"a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c\"\n  },\n  \"assessment_id\": \"auth-incompleteness-2026-11-13-carrier_candidates.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module headers state the scope fence and AuthorityEffect None.\",\n    \"G2\": \"SHA-256 over exact bytes; string and JSON comparisons only; no arithmetic.\",\n    \"G3\": \"Every refusal is a Refusal or CarrierRecordError with the original message; no panics on library paths.\",\n    \"G4\": \"33 tests; 30 hand mutants, 30 killed (evidence/auth_incompleteness/mutation_receipt.json); the first campaign found one survivor (toolchain file comparison) and a test was added.\",\n    \"G5\": \"Short functions; one pass over eight artifacts.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T10:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n      \"sha256\": \"a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c\"\n    },\n    {\n      \"path\": \"evidence/auth_incompleteness/mutation_receipt.json\",\n      \"sha256\": \"1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69\"\n    },\n    {\n      \"path\": \"papers/foundations/authorization_incompleteness/evidence/README.md\",\n      \"sha256\": \"080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed refusals with the PowerShell refusal text on every path, strict JSON (UTF-8, no repeated keys), checked path resolution, a port of the 23-case packet corpus and the six-case candidate corpus plus 9 added refusal tests, and a hand mutation campaign of 30 named mutants, 30 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"The formal replay test runs only where elan is installed.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+          "sha256": "a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c"
+        },
+        "assessment_id": "auth-incompleteness-2026-11-13-carrier_candidates.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module headers state the scope fence and AuthorityEffect None.",
+          "G2": "SHA-256 over exact bytes; string and JSON comparisons only; no arithmetic.",
+          "G3": "Every refusal is a Refusal or CarrierRecordError with the original message; no panics on library paths.",
+          "G4": "33 tests; 30 hand mutants, 30 killed (evidence/auth_incompleteness/mutation_receipt.json); the first campaign found one survivor (toolchain file comparison) and a test was added.",
+          "G5": "Short functions; one pass over eight artifacts."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T10:30:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+            "sha256": "a63d12b2ae94f5cc65a4a159ddf3203a94ca3c38b294542f157c6bbcf4120b0c"
+          },
+          {
+            "path": "evidence/auth_incompleteness/mutation_receipt.json",
+            "sha256": "1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69"
+          },
+          {
+            "path": "papers/foundations/authorization_incompleteness/evidence/README.md",
+            "sha256": "080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed refusals with the PowerShell refusal text on every path, strict JSON (UTF-8, no repeated keys), checked path resolution, a port of the 23-case packet corpus and the six-case candidate corpus plus 9 added refusal tests, and a hand mutation campaign of 30 named mutants, 30 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "The formal replay test runs only where elan is installed."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "3ea1558d4f61e91eccc891db9d33d2a0e5da03aceb6976b86f0ffb79a47f1e81"
+    },
+    {
+      "bytes": 2898,
+      "original_paths": [
+        "code/rust/src/auth_incompleteness/carrier_candidates.contract.score.yaml#auth-incompleteness-2026-11-13-carrier_candidates.rs-path-rebind-2026-11-16"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n    \"sha256\": \"c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb\"\n  },\n  \"assessment_id\": \"auth-incompleteness-2026-11-13-carrier_candidates.rs-path-rebind-2026-11-16\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module headers state the scope fence and AuthorityEffect None.\",\n    \"G2\": \"SHA-256 over exact bytes; string and JSON comparisons only; no arithmetic.\",\n    \"G3\": \"Every refusal is a Refusal or CarrierRecordError with the original message; no panics on library paths.\",\n    \"G4\": \"33 tests; 30 hand mutants, 30 killed (evidence/auth_incompleteness/mutation_receipt.json); the first campaign found one survivor (toolchain file comparison) and a test was added.\",\n    \"G5\": \"Short functions; one pass over eight artifacts.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T10:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/auth_incompleteness/carrier_candidates.rs\",\n      \"sha256\": \"c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb\"\n    },\n    {\n      \"path\": \"evidence/auth_incompleteness/mutation_receipt.json\",\n      \"sha256\": \"1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69\"\n    },\n    {\n      \"path\": \"atlas/archive/papers/foundations/authorization_incompleteness/evidence/README.md\",\n      \"sha256\": \"080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed refusals with the PowerShell refusal text on every path, strict JSON (UTF-8, no repeated keys), checked path resolution, a port of the 23-case packet corpus and the six-case candidate corpus plus 9 added refusal tests, and a hand mutation campaign of 30 named mutants, 30 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"The formal replay test runs only where elan is installed.\"\n  ],\n  \"previous_assessment_sha256\": \"3ea1558d4f61e91eccc891db9d33d2a0e5da03aceb6976b86f0ffb79a47f1e81\",\n  \"profile\": \"Non-Numeric\",\n  \"rebind_note\": \"Path-only edit authorized by the maintainer on 2026-11-16: papers/ and education/ moved to atlas/archive/, cited paths repointed; logic unchanged; score carried over unchanged.\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+          "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb"
+        },
+        "assessment_id": "auth-incompleteness-2026-11-13-carrier_candidates.rs-path-rebind-2026-11-16",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module headers state the scope fence and AuthorityEffect None.",
+          "G2": "SHA-256 over exact bytes; string and JSON comparisons only; no arithmetic.",
+          "G3": "Every refusal is a Refusal or CarrierRecordError with the original message; no panics on library paths.",
+          "G4": "33 tests; 30 hand mutants, 30 killed (evidence/auth_incompleteness/mutation_receipt.json); the first campaign found one survivor (toolchain file comparison) and a test was added.",
+          "G5": "Short functions; one pass over eight artifacts."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T10:30:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/auth_incompleteness/carrier_candidates.rs",
+            "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb"
+          },
+          {
+            "path": "evidence/auth_incompleteness/mutation_receipt.json",
+            "sha256": "1926e40e221401363ca4218fb17867813f84755459c03bd10680d1e78679ed69"
+          },
+          {
+            "path": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/README.md",
+            "sha256": "080c98c75294dab0b4c723ef790f852bbd71c19b134a8bbedfa6c521e69b4072"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed refusals with the PowerShell refusal text on every path, strict JSON (UTF-8, no repeated keys), checked path resolution, a port of the 23-case packet corpus and the six-case candidate corpus plus 9 added refusal tests, and a hand mutation campaign of 30 named mutants, 30 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "The formal replay test runs only where elan is installed."
+        ],
+        "previous_assessment_sha256": "3ea1558d4f61e91eccc891db9d33d2a0e5da03aceb6976b86f0ffb79a47f1e81",
+        "profile": "Non-Numeric",
+        "rebind_note": "Path-only edit authorized by the maintainer on 2026-11-16: papers/ and education/ moved to atlas/archive/, cited paths repointed; logic unchanged; score carried over unchanged.",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "380ffc2aae4289962cc0cc6406c5a7e5ddcf5520bfbca9fa981f1ded00a40de8"
+    }
+  ]
+}

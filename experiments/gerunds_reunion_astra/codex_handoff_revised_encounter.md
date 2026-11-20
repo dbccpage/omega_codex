@@ -1,16 +1,16 @@
-# Codex handoff, revised: one lived encounter, three bounded tickets
+# Reunion handoff and archived encounter specification
 
 The [consolidated encounter](next_ten_targets/next_ten_consolidated.md) records the worked schedule, action policy, independent challenges and remaining questions. The sections below preserve the specification used for A–C. Use the [evidence index](next_ten_targets/next_ten_evidence_index.json) to locate the exact inputs and results.
 
-**Where to resume.** The stationary case M and the faithful, timely command policy passed the scoped checks. For a different itinerary, supply the new worldlines and repeat the clock and light-path calculation. For overrides or losses, specify their joint law and score every issued trial at the receiving gate. A physical trial would also need measured timing uncertainty and link performance. The wider trajectory and experiential questions remain OWE-11003 and OWE-11004. [Schedule](derivations/encounter_schedule.md) · [Policy](derivations/encounter_payoff.md) · [Independent challenge](derivations/encounter_falsification.md)
+**Where to resume.** The stationary case M and the faithful, timely command policy passed the scoped checks. For a different itinerary, supply the new worldlines and repeat the clock and light-path calculation. For overrides or losses, specify their joint law and score every issued trial at the receiving gate. A physical trial would also need measured timing uncertainty and link performance. The wider trajectory and experiential questions remain OWE-11003 and OWE-11004. [Schedule](derivations/README.md#case-m-schedule) · [Policy](derivations/README.md#case-m-payoff) · [Independent challenge](derivations/README.md#independent-encounter-checks)
 
-The subsequent [Living Decision derivation](derivations/living_decision_derivation.md) gives C the source cue and puts the interlock at Bob. It resolves the post-cue action rule for that schedule and locates the open experiential question in A’s revision of the arrival prediction. The [review replay](derivations/living_decision_review_receipt.json) records the named Lean declarations and Rust controls, including failure when either input or either command is missing at Bob’s interlock.
+The subsequent [Living Decision derivation](derivations/README.md#the-living-decision) gives C the source cue and puts the interlock at Bob. It resolves the post-cue action rule for that schedule and locates the open experiential question in A’s revision of the arrival prediction. The [review replay](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/derivations/living_decision_review_receipt.json) records the named Lean declarations and Rust controls, including failure when either input or either command is missing at Bob’s interlock.
 
-**Next question for the Living Decision.** What can A and B infer about Bob’s branch from the cue, their own clock and the calibration records they have before committing? Identify which source and arrival histories fit those local records. If histories with different Bob branches fit the same records, report that ambiguity. A numerical credence $\kappa_x$ also needs weights for the compatible histories. Compare the resulting range or credence with the post-cue thresholds. [Policy thresholds](derivations/living_decision_derivation.md#4-which-procedure-is-warranted-after-seeing-the-cue)
+**Resolved for the two declared offsets.** Before commitment, the same cue, crew clock and latch, and shared route/rate calibration fit both an early and a late arrival at Bob. One retained bit from an authenticated pretrial clock pulse distinguishes the offsets. Compatibility alone supplies no branch prior. Without that bit the post-cue guarantees are 11/16 for zero and 13/18 for one. Choosing before the uniform cue against one common unknown offset gives 23/32. Reopen the calculation when a specified calibration, intervention or information restriction changes one of those conclusions. The lived revision remains open under OWE-11004. [Local derivation](derivations/README.md#which-branch-can-the-crew-justify-locally) · [Full derivation §6.3](living_decisions/living_decision_derivation.md#63-local-warrant-and-a-guarantee-without-a-branch-prior)
 
-The plan retains Jeremy's local pair, camera observer, and distant Bob, and the original reunion question. The [historical handoff](docs/historical_codex_handoff_revised_encounter.md) records Grok's supplied source inventory and the earlier matrix calculation. The [source inventory](docs/source_inventory.json) locates those preserved files in the consolidated directory.
+The plan retains Jeremy's local pair, camera observer, and distant Bob, and the original reunion question. The [historical handoff](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/docs/historical_codex_handoff_revised_encounter.md) records Grok's supplied source inventory and the earlier matrix calculation. The [source inventory](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/docs/source_inventory.json) locates those files at the archived revision.
 
-## What changes
+## Original design choices
 
 - Retain the latest participants: nearby A and B deciding together, camera observer C, and distant Bob. A and B constitute one Bell wing; Bob constitutes the other.
 - Replace the three-label verdict about a color model with a conditional connection between an available quantum resource and a consequential distributed action.
@@ -31,7 +31,7 @@ The plan retains Jeremy's local pair, camera observer, and distant Bob, and the 
 
 **Declared benchmark terms.** Actors, physical clocks, a metric, a quantum state, and finite probability tables may be introduced as explicit test terms. They are not thereby derived from primitive difference or promoted to an unconditioned global ontology. Distinguish recovering known physics under terms from deriving those terms.
 
-**Transcript limit.** The archive's [coverage.md](docs/coverage.md) says it is not a native ChatGPT export: user messages U001–U022 and two later assistant answers A001–A002 were recoverable. Earlier assistant turns were not reconstructed as quotations. The present revision incorporates later discussion explicitly; it does not retroactively fill those gaps.
+**Transcript limit.** The archive's [coverage.md](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/docs/coverage.md) says it is not a native ChatGPT export: user messages U001–U022 and two later assistant answers A001–A002 were recoverable. Earlier assistant turns were not reconstructed as quotations. The present revision incorporates later discussion explicitly; it does not retroactively fill those gaps.
 
 ### Existing dependencies reported by Grok
 
@@ -49,7 +49,7 @@ Verify current signatures and provenance before importing. Reuse applicable resu
 | `OWE-11003` | Open | Calibration from tally to physical elapsed time; close only an explicitly established scope. |
 | `OWE-11004` | Open | Recovery of the occurrence or character of experiencing from the formal account. |
 
-The [historical gate receipt](derivations/t01_t03_t06_lean_gate_receipt.json) binds the six Lean variants to the replay at `c2459e8700cea40e0d9287dcf48fd0f267dbc50c`. The [Lean index](lean4/README.md) links the verified T01 report-substitution, T03 flat calibration, and T06 rational Bell results. It retains [t03_verbatim.lean](lean4/t03_verbatim.lean) and the recorded failure at line 59. For the scoped replay at `3133ab2abc94473f341c7bdaed04e60379fb6135`, use the [verification record](paper.md#10-verification-record-checker-defects-and-repository-pins).
+The [historical gate receipt](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/derivations/t01_t03_t06_lean_gate_receipt.json) binds the six Lean variants to the replay at `c2459e8700cea40e0d9287dcf48fd0f267dbc50c`. The [Lean index](lean4/README.md) links the verified T01 report-substitution, T03 flat calibration, and T06 rational Bell results. It retains [t03_verbatim.lean](lean4/t03_verbatim.lean) and the recorded failure at line 59. For the scoped replay at `3133ab2abc94473f341c7bdaed04e60379fb6135`, use the [verification record](paper.md#10-verification-record-checker-defects-and-repository-pins).
 
 Grok labels `T02, T04, T05, T07, T08, T09, T10` paper-only, with `kernel_build: NOT RUN`. Their existence does not create additional tickets.
 
@@ -67,11 +67,11 @@ Keep signal judgment, action commitment, report sufficiency, and model adequacy 
 
 | Work | Open first | Decision to record |
 | --- | --- | --- |
-| A. Causal and clock schedule | [G01](derivations/g01_output.md), [T09](derivations/t09_curved_spacetime_causal_envelope_output.md), [T03 Lean control](lean4/t03_verified.lean) | Choose one explicit geometry and placement of the four people. Name the clock used for each deadline. Record which propagation and lapse bounds come from the geometry. |
-| B. Coordination policy | [T06 verified table and local control](lean4/t06_verified.lean), [G09 comparison](derivations/g09_bell_marginal_integration_output.md), [Appendix A](#appendix-a--exact-candidate-resource-for-the-reported-t06-rows) | Fix the input/output convention and how the parties turn an instrument result into an action. Count late, refused, and overridden actions under a declared trial policy. |
+| A. Causal and clock schedule | [G01](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/derivations/g01_output.md), [T09](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/derivations/t09_curved_spacetime_causal_envelope_output.md), [T03 Lean control](lean4/T03Verified.lean) | Choose one explicit geometry and placement of the four people. Name the clock used for each deadline. Record which propagation and lapse bounds come from the geometry. |
+| B. Coordination policy | [T06 verified table and local control](lean4/T06Verified.lean), [G09 comparison](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/derivations/g09_bell_marginal_integration_output.md), [Appendix A](#appendix-a--exact-candidate-resource-for-the-reported-t06-rows) | Fix the input/output convention and how the parties turn an instrument result into an action. Count late, refused, and overridden actions under a declared trial policy. |
 | C. Falsification and integration | [Claim ledger](paper_claim_ledger.md), [Lean replay](powershell/README.md#lean-replay), [Rust regression](code/rust/tests/README.md) | Review both tickets against the same schedule and trial contract. Use the surviving scope to decide whether an integration patch is warranted. |
 
-The [conversation coverage](docs/coverage.md) and [clarification record](docs/jeremy_clarification_questions.md) govern attribution of the experiential hypothesis. The archive's eleven Astra packets and ten follow-up runs remain source material for these three tickets.
+The [conversation coverage](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/docs/coverage.md) and [clarification record](https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/docs/jeremy_clarification_questions.md) govern attribution of the experiential hypothesis. The archive's eleven Astra packets and ten follow-up runs remain source material for these three tickets.
 
 ## 3. The revised experiment
 
@@ -189,9 +189,9 @@ The remaining target must be stated plainly: what account has been given of the 
 
 ---
 
-## 4. Three tickets for the subsequent Codex run
+## 4. Archived A–C specification and conditions for reuse
 
-Work through the tickets in dependency order. Ticket C needs an independent comparison of the integrated claim with the actual inputs, deadline inequalities, and expected results.
+The instructions below record the completed A–C specification. A fixed the schedule, B applied the payoff bridge, and C checked the combined claim against the issued inputs and deadlines. Reuse the specifications when a new itinerary or action rule changes those terms. [Schedule](derivations/README.md#case-m-schedule) · [Payoff](derivations/README.md#case-m-payoff) · [Independent challenge](derivations/README.md#independent-encounter-checks)
 
 **Shared preflight:** inspect the actual checkout, repository instructions, toolchain, current commit, and uncommitted work. Historical pins are evidence, not instructions to reset current work. Verify imports and existing derivations before adding consumers. Record source hashes and actual commands. No new axioms, sorry, or admit; follow the repository's trust policy and disclose the complete axiom footprint. Do not silently change that policy to make a build pass.
 
@@ -343,7 +343,7 @@ fourth research ticket.
 
 ---
 
-## 5. Defer
+## 5. Scope of the archived specification
 
 Defer Hawking-powered survival, holography, extending the projection paper, a broad institutional programme, new perceptual questionnaires, general Bell completeness, and a general theory of quantum gravity. Keep the institutional and reasoning papers available as existing dependencies if a precise need arises.
 
@@ -398,7 +398,7 @@ Both local marginals are uniform. Therefore `S = 14/5` and `p_win = 17/20`.
 
 **Historical check recorded by the incoming handoff.** Independent Python Fraction arithmetic verified the density-matrix idempotence/trace, observable involutions, all sixteen joint probabilities, normalization, uniform local marginals, score, and payoff. Enumeration of all sixteen deterministic local strategies gave maximum payoff `3/4`; shared classical mixtures cannot exceed that maximum. This is an `exact_finite_check` of the proposed matrices and arithmetic, not a Lean build, a test of people, or verification of the repository's T06 implementation.
 
-Reuse `T06Review.bornCells` for the table, `T06Review.ns` for no-signalling, and `T06Review.upperL` for the matched local completion. The missing consumer applies the payoff bridge under the declared action policy.
+Reuse `T06Review.bornCells` for the table, `T06Review.ns` for no-signalling, and `T06Review.upperL` for the matched local completion. [EncounterPayoff](lean4/EncounterPayoff.lean) applies the bridge to the faithful policy, gives 17/20 against the 3/4 local maximum, and checks the reversal control. [LivingDecision](lean4/LivingDecision.lean) consumes that payoff to compare the communicating and quantum branches and the choices available after the cue. [Source-bound replay](living_decisions/lamp_module_replay.json)
 
 ## Sources
 

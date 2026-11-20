@@ -1,0 +1,159 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "AuthorityEffect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "5759edab096c0b7eb3fa2e63694b47f269d33241",
+  "result": "Narrowed finite bipartite imaginary-fugacity determinant theorems; node status unchanged.",
+  "proof_boundary": "Arbitrary finite bipartite transport blocks, unit fugacity, real mass; strict positivity needs positive mass. Center-sum periodicity is not the QCD measure theorem.",
+  "cache": {
+    "prescribed_path": "C:/lq/l4/.lake/packages",
+    "prescribed_path_present": false,
+    "actual_read_only_junction_target": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics/lean4/.lake/packages",
+    "mathlib_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "note": "Reused pinned cache in place; no cache download or source edits."
+  },
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "library": "FermionSignImaginaryMuRealDet (non-default lean_lib)",
+    "command": "cd lean4 && lake build FermionSignImaginaryMuRealDet",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "results": [
+      {
+        "module": "FermionSignImaginaryMuRealDet",
+        "dag_node": "FSP-IMAGINARY-MU-REAL-DET",
+        "source": "lean4/FermionSignImaginaryMuRealDet.lean",
+        "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c",
+        "exit_code": 0,
+        "anchors": [
+          "FermionSignImaginaryMuRealDet.parity_sq",
+          "FermionSignImaginaryMuRealDet.parity_hermitian",
+          "FermionSignImaginaryMuRealDet.inverse_eq_star",
+          "FermionSignImaginaryMuRealDet.staggered_unit",
+          "FermionSignImaginaryMuRealDet.bipartite_adjoint",
+          "FermionSignImaginaryMuRealDet.staggered_adjoint",
+          "FermionSignImaginaryMuRealDet.det_real_of_involution",
+          "FermionSignImaginaryMuRealDet.staggered_det_real",
+          "FermionSignImaginaryMuRealDet.two_flavor_nonneg",
+          "FermionSignImaginaryMuRealDet.bipartite_one_det",
+          "FermionSignImaginaryMuRealDet.bipartite_one_det_pos",
+          "FermionSignImaginaryMuRealDet.bipartite_scale",
+          "FermionSignImaginaryMuRealDet.bipartite_det_pos",
+          "FermionSignImaginaryMuRealDet.staggered_det_pos",
+          "FermionSignImaginaryMuRealDet.gamma_hermitian_negative",
+          "FermionSignImaginaryMuRealDet.centerSum_periodic"
+        ],
+        "axioms": {
+          "FermionSignImaginaryMuRealDet.parity_sq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.parity_hermitian": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.inverse_eq_star": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.staggered_unit": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.bipartite_adjoint": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.staggered_adjoint": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.det_real_of_involution": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.staggered_det_real": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.two_flavor_nonneg": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.bipartite_one_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.bipartite_one_det_pos": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.bipartite_scale": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.bipartite_det_pos": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.staggered_det_pos": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.gamma_hermitian_negative": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignImaginaryMuRealDet.centerSum_periodic": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "axiom_audit_passed": true,
+        "admission_scan_passed": true,
+        "output": "\u2139 [3145/3146] Built FermionSignImaginaryMuRealDet (42s)\ninfo: FermionSignImaginaryMuRealDet.lean:156:0: 'FermionSignImaginaryMuRealDet.parity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:157:0: 'FermionSignImaginaryMuRealDet.parity_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:158:0: 'FermionSignImaginaryMuRealDet.inverse_eq_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:159:0: 'FermionSignImaginaryMuRealDet.staggered_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:160:0: 'FermionSignImaginaryMuRealDet.bipartite_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:161:0: 'FermionSignImaginaryMuRealDet.staggered_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:162:0: 'FermionSignImaginaryMuRealDet.det_real_of_involution' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:163:0: 'FermionSignImaginaryMuRealDet.staggered_det_real' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:164:0: 'FermionSignImaginaryMuRealDet.two_flavor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:165:0: 'FermionSignImaginaryMuRealDet.bipartite_one_det' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:166:0: 'FermionSignImaginaryMuRealDet.bipartite_one_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:167:0: 'FermionSignImaginaryMuRealDet.bipartite_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:168:0: 'FermionSignImaginaryMuRealDet.bipartite_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:169:0: 'FermionSignImaginaryMuRealDet.staggered_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:170:0: 'FermionSignImaginaryMuRealDet.gamma_hermitian_negative' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignImaginaryMuRealDet.lean:171:0: 'FermionSignImaginaryMuRealDet.centerSum_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3146 jobs).\n"
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "printed_declarations": 16,
+    "allowed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected": []
+  },
+  "byte_custody": "SHA-256 of LF bytes; verified against committed Git blob after source commit.",
+  "build_history": "An initial target lookup before registration and two editing builds failed; a corrected intermediate build passed with two lint warnings. The final source above compiled without warnings. No unsuccessful source is certified.",
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
