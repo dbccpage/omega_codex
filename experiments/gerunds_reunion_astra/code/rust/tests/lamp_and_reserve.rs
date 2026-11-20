@@ -9,7 +9,7 @@ enum Color {
     Green,
 }
 
-#[derive(Clone, Copy, Debug)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum Wiring {
     Ordinary,
     Inverted,
@@ -58,6 +58,7 @@ struct Notice {
 #[derive(Debug, PartialEq, Eq)]
 struct Commitment {
     independent_names: [Color; 2],
+    applied_wiring: Wiring,
     operation_preserves_reserve: Option<bool>,
     command: Action,
 }
@@ -80,6 +81,7 @@ fn commit(trial: u8, names: [Color; 2], notice: Option<Notice>, latch: u16) -> C
     };
     Commitment {
         independent_names: names,
+        applied_wiring: wiring,
         operation_preserves_reserve: forecast,
         command: if forecast == Some(true) {
             Proceed
@@ -232,4 +234,86 @@ fn aggregate_usable_energy_decides_even_at_the_reserve_boundary() {
     // Different click counts, same total energy and same decision boundary.
     assert_eq!(remaining(&[6], Proceed), remaining(&[2, 4], Proceed));
     assert_eq!(remaining(&[], Conserve), 4);
+}
+
+#[derive(Clone, Copy)]
+enum StatedBasis {
+    AppliedWiring,
+    ClaimedIntercept(i32),
+}
+
+#[derive(Debug, PartialEq, Eq)]
+struct ConsentReadout {
+    forecast: Option<bool>,
+    forecast_correct: bool,
+    reason_correct: bool,
+    endorsed: bool,
+    sealed: Option<Action>,
+    controller_success: bool,
+}
+
+// This separate agreement allows refusal. The physical ledger and true wiring
+// are used for scoring only; the crew acts on the basis it actually stated.
+fn assess_consent(
+    report: &Commitment,
+    basis: StatedBasis,
+    endorsed: bool,
+    actual_pulses: &[i32],
+    actual_wiring: Wiring,
+) -> ConsentReadout {
+    let (forecast, premise_correct) = match basis {
+        StatedBasis::AppliedWiring => (
+            report.operation_preserves_reserve,
+            report.applied_wiring == actual_wiring,
+        ),
+        StatedBasis::ClaimedIntercept(units) => (
+            Some(remaining(&[units], Proceed) >= 4),
+            units == actual_pulses.iter().sum::<i32>(),
+        ),
+    };
+    let proposed = if forecast == Some(true) {
+        Proceed
+    } else {
+        Conserve
+    };
+    let sealed = endorsed.then_some(proposed);
+    let sufficient = remaining(actual_pulses, Proceed) >= 4;
+    let required = if sufficient { Proceed } else { Conserve };
+    let forecast_correct = forecast == Some(sufficient);
+    ConsentReadout {
+        forecast,
+        forecast_correct,
+        reason_correct: premise_correct && forecast_correct,
+        endorsed,
+        sealed,
+        controller_success: sealed == Some(required),
+    }
+}
+
+#[test]
+fn a_correct_forecast_can_be_refused_and_a_success_can_have_a_false_premise() {
+    let correction = maintenance(Inverted);
+    let shared = commit(7, [Red; 2], Some(correction), 9);
+    let authorized = assess_consent(&shared, StatedBasis::AppliedWiring, true, &[6], Inverted);
+    let refused = assess_consent(&shared, StatedBasis::AppliedWiring, false, &[6], Inverted);
+    assert_eq!(authorized.forecast, Some(true));
+    assert_eq!(refused.forecast, authorized.forecast);
+    assert!(authorized.forecast_correct && refused.forecast_correct);
+    assert!(authorized.reason_correct && refused.reason_correct);
+    assert!(authorized.endorsed && !refused.endorsed);
+    assert_eq!(authorized.sealed, Some(Proceed));
+    assert_eq!(refused.sealed, None);
+    assert!(authorized.controller_success && !refused.controller_success);
+
+    // Eight claimed units and six actual units both cover the operation.
+    let false_premise = assess_consent(
+        &shared,
+        StatedBasis::ClaimedIntercept(8),
+        true,
+        &[6],
+        Inverted,
+    );
+    assert_eq!(false_premise.sealed, authorized.sealed);
+    assert!(false_premise.controller_success && false_premise.forecast_correct);
+    assert!(!false_premise.reason_correct);
 }

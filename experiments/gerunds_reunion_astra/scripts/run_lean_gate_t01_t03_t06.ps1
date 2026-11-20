@@ -5,7 +5,7 @@ Isolated Lean 4.33.0 verification gate for priority targets T01, T03, and T06.
 .DESCRIPTION
 Exports Lean sources at the pinned commit via read-only `git archive` into a fresh temporary
 directory under $env:TEMP, builds the prerequisite core modules via `lake build`,
-executes `lake env lean` on both *_verbatim.lean and *Verified.lean files, parses
+executes `lake env lean` on both *Verbatim.lean and *Verified.lean files, parses
 `#print axioms` outputs, optionally writes a new receipt, and cleans up
 the temporary directory in a `finally` block. Leaves all tracked repo files,
 branches, worktrees, and .git/index untouched.
@@ -146,17 +146,17 @@ $prereqModules = @(
 )
 
 $targetSpecs = @(
-    [ordered]@{ target = 'T01'; kind = 'verbatim'; file = 't01_verbatim.lean'; expected_theorems = @() },
+    [ordered]@{ target = 'T01'; kind = 'verbatim'; file = 'T01Verbatim.lean'; expected_theorems = @() },
     [ordered]@{ target = 'T01'; kind = 'verified'; file = 'T01Verified.lean'; expected_theorems = @(
         'T01.up_entry','T01.old_ne_here','T01.two_readings','T01.ship_at','T01.source_reference',
         'T01.substitution','T01.card_link','T01.card_preserves','T01.card_fails'
     ) },
-    [ordered]@{ target = 'T03'; kind = 'verbatim'; file = 't03_verbatim.lean'; expected_theorems = @() },
+    [ordered]@{ target = 'T03'; kind = 'verbatim'; file = 'T03Verbatim.lean'; expected_theorems = @() },
     [ordered]@{ target = 'T03'; kind = 'verified'; file = 'T03Verified.lean'; expected_theorems = @(
         'T03.subdivide','T03.fwd_nonneg','T03.fwd_append','T03.elapsed_join',
         'T03.comparison_ticks','T03.demo_values'
     ) },
-    [ordered]@{ target = 'T06'; kind = 'verbatim'; file = 't06_verbatim.lean'; expected_theorems = @(
+    [ordered]@{ target = 'T06'; kind = 'verbatim'; file = 'T06Verbatim.lean'; expected_theorems = @(
         'T06Review.bornCells','T06Review.cells','T06Review.probFacts','T06Review.ns',
         'T06Review.operatorScore','T06Review.upperL','T06Review.upperZ','T06Review.lowerL',
         'T06Review.exclusion','T06Review.lowerZ'
@@ -333,9 +333,9 @@ foreach ($r in $runs) {
 Write-Host "temp_dir_exists_after=$tempExistsAfter"
 Write-Host "all_verbatim_passed=$allVerbatimPassed all_verified_passed=$allVerifiedPassed"
 if ($ReceiptPath) { Write-Host "Receipt -> $ReceiptPath" }
-$negativeControl = @($runs | Where-Object { $_.file -eq 't03_verbatim.lean' })
+$negativeControl = @($runs | Where-Object { $_.file -eq 'T03Verbatim.lean' })
 $expectedFailure = $negativeControl.Count -eq 1 -and $negativeControl[0].exit_code -eq 1 -and
-    ($negativeControl[0].stdout + $negativeControl[0].stderr) -match 't03_verbatim\.lean:59:6'
+    ($negativeControl[0].stdout + $negativeControl[0].stderr) -match 'T03Verbatim\.lean:59:6'
 Write-Host "t03_verbatim_expected_failure=$expectedFailure"
 if (-not $allVerifiedPassed -or -not $expectedFailure -or
     @($verbatimRuns | Where-Object { $_.target -ne 'T03' -and $_.exit_code -ne 0 }).Count -gt 0) {

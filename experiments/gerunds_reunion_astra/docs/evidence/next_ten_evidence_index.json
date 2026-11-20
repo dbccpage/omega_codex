@@ -3,8 +3,8 @@
   "document_kind": "consolidation_evidence_index",
   "paths": "Paths are relative to the experiment. For a historical artifact with a revision, read that path at the specified commit. The migration addendum gives repository-relative source paths at its own revisions.",
   "active_document": {
-    "path": "next_ten_targets/next_ten_consolidated.md",
-    "sha256": "15363930dd2a90404807cad76089c5941ba574c73065e29005f1e66633e1d7be"
+    "path": "docs/encounter_register.md",
+    "sha256": "909bb9c4a40cc4410b74e8ab55a2584906354e258ec8d0dc1e5985fe9e5a65d8"
   },
   "source_base": {
     "repository": "omega_codex",
@@ -111,7 +111,7 @@
           "sha256": "9d2a0a810454c784618241176e2135e4285c1c59ce40b3d4c8e98f048974e477"
         },
         "declaration_count": 9,
-        "receipt": "next_ten_targets/encounter_module_replay.json"
+        "receipt": "docs/evidence/encounter_module_replay.json"
       },
       "public_output_exact_match": true,
       "artifacts": {
@@ -199,7 +199,7 @@
           "sha256": "c6af45c4540f4670e1ac51d8712322511b4313a6d74d82fba3700d1a1f35fd19"
         },
         "declaration_count": 6,
-        "receipt": "next_ten_targets/encounter_module_replay.json"
+        "receipt": "docs/evidence/encounter_module_replay.json"
       },
       "public_output_exact_match": true,
       "artifacts": {
@@ -331,7 +331,7 @@
           "sha256": "2c2179170841c3a59c29a1e1bc1816ebbcfa9c3e478ecf5ba3744daa5104f243"
         },
         "declaration_count": 14,
-        "receipt": "next_ten_targets/encounter_module_replay.json"
+        "receipt": "docs/evidence/encounter_module_replay.json"
       },
       "public_output_exact_match": true,
       "artifacts": {
@@ -528,8 +528,8 @@
     "verdict": "PASS_ON_CASE_M_TERMS",
     "source_documents": [
       {
-        "path": "derivations/README.md",
-        "sha256": "2de38e141702a36b7d377a7267956732ee0e383ef82b5e67f36595d9915d45dd",
+        "path": "docs/derivations.md",
+        "sha256": "1517f594a124423bd0cfaacbc220ca609af5ef5d947eea041f1f3b56532cce82",
         "sections": [
           "case-m-schedule",
           "case-m-payoff",
@@ -539,12 +539,17 @@
     ],
     "lean": {
       "receipt": {
-        "path": "next_ten_targets/encounter_module_replay.json",
+        "path": "docs/evidence/encounter_module_replay.json",
         "sha256": "01daf27329e692ea62eef1e1bf8a211692ec7256c291b00110771b12460a909f"
       },
       "gate": {
-        "path": "powershell/run_lean_gate_t01_t03_t06.ps1",
-        "sha256": "fc1c16711be60f178e896c8ee52a87bc29e43ec774ba66ca641569ec1c703e2e"
+        "path": "scripts/run_lean_gate_t01_t03_t06.ps1",
+        "sha256": "2fdd76b9f62f5db3ba10e24581b3a5db88728fc93863fbf7dfb81d0ec5b49dad",
+        "recorded_source": {
+          "path": "powershell/run_lean_gate_t01_t03_t06.ps1",
+          "revision": "89d49482917f2dd71230c7fa04dc7e04040895ed",
+          "sha256": "fc1c16711be60f178e896c8ee52a87bc29e43ec774ba66ca641569ec1c703e2e"
+        }
       },
       "toolchain": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
       "modules": [
@@ -852,10 +857,14 @@
       "passed": 5,
       "failed": 0,
       "ignored": 0,
-      "replay_instructions": "derivations/README.md#replay",
+      "replay_instructions": "docs/derivations.md#replay",
       "receipt": {
-        "path": "living_decisions/lamp_module_replay.json",
+        "path": "docs/evidence/lamp_module_replay.json",
         "sha256": "a2f4641aba73bc63a58c601426536c072c103189956d1344bbbcd45e7458c76d"
+      },
+      "prior_lamp_receipt": {
+        "path": "docs/evidence/lamp_replay.json",
+        "sha256": "ff728b717029444e762537e83f999c03bbba16cb042cd3739eb36f4c35ff61f5"
       }
     },
     "interpretation": "Finite schedule and command compatibility under the specified geometry, information access and policy. No physical trial or experiential recovery."
@@ -1126,9 +1135,9 @@
     }
   ],
   "run_collection": {
-    "path": "derivations/astra_runs.zip",
+    "path": "docs/evidence/astra_runs.zip",
     "sha256": "92456e82638fa68bd1028187bac50bc5aa5b38ff71d42de6b620979a8d6f37c4",
-    "guide": "derivations/README.md#astra-run-records",
+    "guide": "docs/derivations.md#astra-run-records",
     "source_revision": "c9665e6c62639af8194830772e49c2aa2526c7df",
     "run_count": 21,
     "record_contents": [
@@ -1136,5 +1145,21 @@
       "complete submitted prompt",
       "complete public response"
     ]
+  },
+  "decision_review": {
+    "receipt": {
+      "path": "docs/evidence/decision_review_replay.json",
+      "sha256": "9ca2b187ad29b016d56c82575b6fccadddecc929bcde975167185803cce7ec34"
+    },
+    "combined_gate": {
+      "path": "scripts/verify_living_decision.ps1",
+      "sha256": "7a8be23038d977c1e5e0214c4f10306054c8227d244baf565b2f1beac6a54274",
+      "recorded_source": {
+        "path": "powershell/verify_living_decision.ps1",
+        "revision": "89d49482917f2dd71230c7fa04dc7e04040895ed",
+        "sha256": "cd41e873a431129bf4e99fd523e08f67282463b1d01d2d366dc0cffe0e75acac"
+      }
+    },
+    "scope": "Five Python controls and the two revised Rust suites. The earlier receipts identify the historical Lean and Rust runs."
   }
 }

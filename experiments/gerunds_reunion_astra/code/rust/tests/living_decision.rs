@@ -40,7 +40,7 @@ fn born_table_with_bob(bob_times_five: &[Mat; 2]) -> BipartiteBox {
     })
 }
 
-#[derive(Clone, Copy)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum Policy {
     Communicate,
     Quantum,
@@ -206,12 +206,25 @@ fn near(actual: f64, expected: f64, tolerance: f64) {
     );
 }
 
-// All times are read at Bob's station in the schedule's coordinate units.
-// A None arrival represents a record that never reaches the interlock.
+// All event times use the same coordinate scale. A missing Option denotes
+// an input unavailable to that reader, or a separate undelivered gate record.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum MissingLocalInput {
+    CrewCue,
+    BobSetting,
+}
+
+fn available_by(arrival: Option<f64>, deadline: f64) -> bool {
+    arrival.is_some_and(|t| t <= deadline)
+}
 #[derive(Clone, Copy)]
 struct InterlockSchedule {
-    authenticated_x: Option<f64>,
-    recorded_y: Option<f64>,
+    x_available_at_crew: Option<f64>,
+    crew_choice: f64,
+    x_available_at_bob: Option<f64>,
+    y_available_at_bob: Option<f64>,
+    x_recorded_at_gate: Option<f64>,
+    y_recorded_at_gate: Option<f64>,
     cutoff: f64,
     bob_latch: f64,
     crew_packet: Option<f64>,
@@ -221,8 +234,12 @@ struct InterlockSchedule {
 impl InterlockSchedule {
     fn curved() -> Self {
         Self {
-            authenticated_x: Some(flight(CAMERA, BOB_RADIUS)),
-            recorded_y: Some(300.5),
+            x_available_at_crew: Some(flight(CAMERA, CREW_RADIUS)),
+            crew_choice: 101.0,
+            x_available_at_bob: Some(flight(CAMERA, BOB_RADIUS)),
+            y_available_at_bob: Some(300.5),
+            x_recorded_at_gate: Some(flight(CAMERA, BOB_RADIUS)),
+            y_recorded_at_gate: Some(300.5),
             cutoff: 300.5,
             bob_latch: 300.51,
             crew_packet: Some(101.0 + flight(CREW_RADIUS, BOB_RADIUS)),
@@ -233,13 +250,33 @@ impl InterlockSchedule {
     fn flat() -> Self {
         let cutoff = 300.5 * lapse(BOB_RADIUS);
         Self {
-            authenticated_x: Some(BOB_RADIUS - CAMERA),
-            recorded_y: Some(cutoff),
+            x_available_at_crew: Some(CREW_RADIUS - CAMERA),
+            crew_choice: 101.0 * lapse(CREW_RADIUS),
+            x_available_at_bob: Some(BOB_RADIUS - CAMERA),
+            y_available_at_bob: Some(cutoff),
+            x_recorded_at_gate: Some(BOB_RADIUS - CAMERA),
+            y_recorded_at_gate: Some(cutoff),
             cutoff,
             bob_latch: 300.51 * lapse(BOB_RADIUS),
             crew_packet: Some(101.0 * lapse(CREW_RADIUS) + (BOB_RADIUS - CREW_RADIUS)),
             gate: 302.0 * lapse(BOB_RADIUS),
         }
+    }
+
+    // The measurement on the crew's qubit uses x. A previously fixed zero
+    // command can be sent without it. Both of Bob's procedures use y at cutoff.
+    fn procedure(self, crew: Policy) -> Result<Policy, MissingLocalInput> {
+        if crew == Quantum && !available_by(self.x_available_at_crew, self.crew_choice) {
+            return Err(MissingLocalInput::CrewCue);
+        }
+        if !available_by(self.y_available_at_bob, self.cutoff) {
+            return Err(MissingLocalInput::BobSetting);
+        }
+        Ok(if available_by(self.x_available_at_bob, self.cutoff) {
+            Communicate
+        } else {
+            Quantum
+        })
     }
 
     // Enumerate every issued row and every possible pair of measured bits.
@@ -250,23 +287,27 @@ impl InterlockSchedule {
         authorize: impl Fn(usize, usize) -> (Option<usize>, Option<usize>),
     ) -> (i64, i64) {
         assert!(self.cutoff <= self.bob_latch);
-        let by_cutoff = self.authenticated_x.is_some_and(|t| t <= self.cutoff);
-        let by_gate = |arrival: Option<f64>| arrival.is_some_and(|t| t <= self.gate);
-        let inputs_present = by_gate(self.authenticated_x) && by_gate(self.recorded_y);
-        let commands_delivered = by_gate(self.crew_packet) && self.bob_latch <= self.gate;
+        let branch = self.procedure(crew);
+        let inputs_present = available_by(self.x_recorded_at_gate, self.gate)
+            && available_by(self.y_recorded_at_gate, self.gate);
+        let commands_delivered = self
+            .crew_packet
+            .is_some_and(|t| self.crew_choice <= t && t <= self.gate)
+            && self.bob_latch <= self.gate;
         let mut won = 0;
         let mut issued = 0;
         for (x, rows) in born_table().iter().enumerate() {
             for (y, outcomes) in rows.iter().enumerate() {
                 for (a, bob_outcomes) in outcomes.iter().enumerate() {
                     for (b, &weight) in bob_outcomes.iter().enumerate() {
+                        issued += weight;
+                        let Ok(bob) = branch else { continue };
                         let left = match crew {
                             Communicate => 0,
                             Quantum => a,
                         };
-                        let right = if by_cutoff { x * y } else { b };
+                        let right = if bob == Communicate { x * y } else { b };
                         let commands = authorize(left, right);
-                        issued += weight;
                         if let (Some(left), Some(right)) = commands {
                             if inputs_present && commands_delivered && (left ^ right) == x * y {
                                 won += weight;
@@ -309,13 +350,15 @@ fn source_creation_full_windows_flat_deadlines_and_future_gate() {
     assert_eq!(curved.score(Communicate, commit_both), (40, 80));
     assert_eq!(flat.score(Communicate, commit_both), (80, 80));
     let precursor = InterlockSchedule {
-        authenticated_x: Some(cr - 1.0),
+        x_available_at_bob: Some(cr - 1.0),
+        x_recorded_at_gate: Some(cr - 1.0),
         ..curved
     };
     assert_eq!(precursor.score(Communicate, commit_both), (80, 80));
     let later_program = InterlockSchedule {
         cutoff: 301.5,
-        recorded_y: Some(301.5),
+        y_available_at_bob: Some(301.5),
+        y_recorded_at_gate: Some(301.5),
         bob_latch: 301.51,
         ..curved
     };
@@ -329,15 +372,15 @@ fn all_issued_trials_require_both_inputs_and_latched_commands() {
     assert_eq!(before_crew_arrives.score(Quantum, commit_both), (0, 80));
     for lost in [
         InterlockSchedule {
-            authenticated_x: None,
+            x_recorded_at_gate: None,
             ..s
         },
         InterlockSchedule {
-            authenticated_x: Some(s.gate + 0.01),
+            x_recorded_at_gate: Some(s.gate + 0.01),
             ..s
         },
         InterlockSchedule {
-            recorded_y: None,
+            y_recorded_at_gate: None,
             ..s
         },
         InterlockSchedule {
@@ -355,7 +398,8 @@ fn all_issued_trials_require_both_inputs_and_latched_commands() {
     // change Bob's choice, even if authenticated before his command latches.
     for (arrival, successes) in [(s.cutoff, 80), (s.cutoff + 0.005, 40), (s.gate, 40)] {
         let delayed = InterlockSchedule {
-            authenticated_x: Some(arrival),
+            x_available_at_bob: Some(arrival),
+            x_recorded_at_gate: Some(arrival),
             ..s
         };
         assert_eq!(delayed.score(Communicate, commit_both), (successes, 80));
@@ -371,6 +415,69 @@ fn all_issued_trials_require_both_inputs_and_latched_commands() {
     );
     assert_eq!(s.score(Quantum, |a, _| (Some(a), None)), (0, 80));
     assert_eq!(s.score(Quantum, |a, b| (Some(1 - a), Some(b))), (12, 80));
+}
+
+#[test]
+fn local_input_availability_and_gate_delivery_are_separate() {
+    let s = InterlockSchedule::curved();
+    let boundary = InterlockSchedule {
+        x_available_at_crew: Some(s.crew_choice),
+        y_available_at_bob: Some(s.cutoff),
+        x_recorded_at_gate: Some(s.gate),
+        y_recorded_at_gate: Some(s.gate),
+        ..s
+    };
+    assert_eq!(boundary.procedure(Quantum), Ok(Quantum));
+    assert_eq!(boundary.score(Quantum, commit_both), (68, 80));
+
+    for arrival in [None, Some(s.cutoff + 0.005), Some(s.bob_latch + 0.01)] {
+        let unavailable = InterlockSchedule {
+            y_available_at_bob: arrival,
+            ..boundary
+        };
+        for crew in [Quantum, Communicate] {
+            assert_eq!(
+                unavailable.procedure(crew),
+                Err(MissingLocalInput::BobSetting)
+            );
+            assert_eq!(
+                unavailable.score(crew, |_, _| panic!("unavailable y used")),
+                (0, 80)
+            );
+        }
+    }
+    let missed_crew_cue = InterlockSchedule {
+        x_available_at_crew: Some(s.crew_choice + 0.01),
+        ..boundary
+    };
+    assert_eq!(
+        missed_crew_cue.procedure(Quantum),
+        Err(MissingLocalInput::CrewCue)
+    );
+    assert_eq!(
+        missed_crew_cue.score(Quantum, |_, _| panic!("unavailable x used")),
+        (0, 80)
+    );
+    assert_eq!(missed_crew_cue.score(Communicate, commit_both), (40, 80));
+
+    let early = InterlockSchedule {
+        x_available_at_bob: Some(s.cutoff),
+        ..boundary
+    };
+    assert_eq!(early.score(Communicate, commit_both), (80, 80));
+    for missing in [
+        InterlockSchedule {
+            x_recorded_at_gate: None,
+            ..early
+        },
+        InterlockSchedule {
+            y_recorded_at_gate: Some(s.gate + 0.01),
+            ..early
+        },
+    ] {
+        assert_eq!(missing.procedure(Communicate), Ok(Communicate));
+        assert_eq!(missing.score(Communicate, commit_both), (0, 80));
+    }
 }
 
 #[test]
@@ -473,6 +580,30 @@ fn cue_conditional_minimax_and_rejection_risks() {
 
 // The eight policy bits are two crew outputs, two late Bob outputs,
 // and four early Bob outputs. A crew rule sees x on both branches.
+#[test]
+fn pre_cue_minimax_changes_with_the_branch_map() {
+    let table = born_table();
+    // A denominator of 72 represents 7/8, 3/8 and 4/9 simultaneously.
+    let total = 2 * 40 * 72;
+    for (branches, numerator, denominator) in [
+        ([Communicate, Communicate], 23, 32),
+        ([Quantum, Quantum], 23, 32),
+        ([Communicate, Quantum], 147, 160),
+        ([Quantum, Communicate], 83, 160),
+    ] {
+        let mass = |bias: [i64; 2]| -> i64 {
+            (0..2)
+                .map(|x| {
+                    bias[x] * wins(&table, x, x, Communicate, branches[x])
+                        + (72 - bias[x]) * wins(&table, x, x, Quantum, branches[x])
+                })
+                .sum()
+        };
+        assert_eq!(mass([63, 0]) * denominator, total * numerator);
+        assert_eq!(mass([27, 32]) * 288, total * 203);
+    }
+}
+
 fn best_classical_flag_mass(early: [i64; 2], den: i64) -> i64 {
     (0_u16..256)
         .map(|policy| {
