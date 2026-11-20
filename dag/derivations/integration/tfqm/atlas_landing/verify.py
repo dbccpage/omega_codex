@@ -121,9 +121,12 @@ def destination(name, original, adapted):
     return "tfqm/" + adapted
 
 
-def integrated_text(name):
+def integrated_text(name, reviewed_sha256):
     original = (ATLAS / "tfqm/original" / name).read_text(encoding="utf-8")
-    reviewed = (ATLAS / "tfqm" / name).read_text(encoding="utf-8")
+    reviewed_bytes = (ATLAS / "tfqm" / name).read_bytes()
+    require(hashlib.sha256(reviewed_bytes).hexdigest() == reviewed_sha256,
+            f"reviewed Atlas digest differs: {name}")
+    reviewed = reviewed_bytes.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n")
     require(LINK.sub("", original) == LINK.sub("", reviewed), f"reviewed prose differs: {name}")
     targets = iter(LINK.findall(reviewed))
     rendered = LINK.sub(lambda m: destination(name, m[0], next(targets)), original)
@@ -139,6 +142,8 @@ def verify_graph():
     native = json.loads((ROOT / "dag/derivation_dag.json").read_bytes())
     entry = native["source_graphs"]["tfqm"]
     require(entry["repository"] == SOURCE and entry["revision"] == PIN, "wrong source identity")
+    require(entry["source_path"] == (DAG / "derivation_dag.json").relative_to(ROOT).as_posix(),
+            "wrong canonical TFQM source path")
     require(entry["graph"] == original, "canonical TFQM graph differs from the source")
     nodes = {row["id"] for row in original["nodes"]}
     for r in original["routes"]:
@@ -155,6 +160,13 @@ def verify_graph():
 
 
 def verify_atlas():
+    source_map = json.loads((ATLAS / "tfqm/source_map.json").read_bytes())
+    require(source_map["source_repository"] == SOURCE and source_map["source_revision"] == PIN,
+            "wrong source revision in reviewed Atlas map")
+    digests = {doc["destination"]: doc["destination_sha256"] for doc in source_map["documents"]}
+    require(len(source_map["documents"]) == len(DOCS)
+            and set(digests) == {"atlas/tfqm/" + name for name in DOCS},
+            "incomplete reviewed Atlas inventory")
     counts = {}
     anchors = {}
     links = {}
@@ -162,7 +174,7 @@ def verify_atlas():
         text = (ATLAS / name).read_text(encoding="utf-8")
         require(text.count(START) == text.count(END) == 1, f"missing or duplicate edition: {name}")
         actual = text.split(START, 1)[1].split(END, 1)[0]
-        require(actual == integrated_text(name), f"line or link drift in {name}")
+        require(actual == integrated_text(name, digests["atlas/tfqm/" + name]), f"line or link drift in {name}")
         ids = ID.findall(actual)
         require(len(ids) == len(set(ids)) and "tfqm-edition" not in ids, f"duplicate TFQM anchor: {name}")
         anchors[name] = set(ids) | {"tfqm-edition"}
