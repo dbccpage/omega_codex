@@ -28,3 +28,15 @@ The transfer replay passed 12 product-table tests, seven separability tests and 
 cargo test --locked --offline -j 1 --manifest-path code/rust/tests/tfqm_tensor_entanglement/Cargo.toml -- --test-threads=1
 cargo test --locked --offline -j 1 --manifest-path code/rust/Cargo.toml -p tfqm_tensor_composition -- --test-threads=1
 ```
+
+## Full Engine build after relocation
+
+The follow-up build links the complete imported `engine_quantum_physics` library, including its certifier and contract dependencies. The contract build script now resolves its corpus from the package it is compiling. The verifier checks the historical manifest identifiers against files in that corpus. It reports the physical input paths to Cargo for rebuilds. The canonical contract directory contains 345 YAML inputs. The build verified 83 reviewed projections and checked the recorded hashes of the 262 still awaiting reconciliation. All 594 tracked files under the imported contract corpus match the earlier Omega tree. The separate advisory binding audit reported that the Anomalon workspace manifest was absent. [Contract build](../../../../code/rust/src/tfqm_import/engine/engine_contracts/build.rs) · [Projection verifier](../../../../code/rust/src/tfqm_import/engine/engine_contracts/src/registry_projections.rs)
+
+Both original Anomalon suites passed against the complete library, with 12 product-table and seven separability tests. Two additional tests exercise both layouts, check Cargo's watched files and verify refusal when an imported input changes or disappears in the presence of a valid historical copy. The 19 mathematical cases are the same cases used by the scoped package above. [Full-library test package](../../../../code/rust/tests/tfqm_engine/Cargo.toml) · [Relocation tests](../../../../code/rust/tests/tfqm_engine/projection_layout.rs)
+
+Three native contract-crate tests also passed in a temporary copy of the package at the relocated path. They exercised the math corpus scan, its authority boundary and the functional bindings against their YAML schemas. The fixture used the imported sibling test data and pointed Cargo at the existing dependency sources.
+
+```text
+cargo test --locked --offline -j 1 --manifest-path code/rust/tests/tfqm_engine/Cargo.toml -- --test-threads=1
+```
