@@ -10,6 +10,8 @@ mod finite_signature;
 mod integration;
 #[path = "po/mutation.rs"]
 mod mutation;
+#[path = "po/projection_fibers.rs"]
+mod projection_fibers;
 #[path = "po/two_mark_receipt.rs"]
 mod two_mark_receipt;
 #[path = "po/unit.rs"]

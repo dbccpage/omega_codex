@@ -4,8 +4,9 @@ Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.
 
 - [Stage 03 finite obstruction](../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)
-  carries the two-complex proof and its Rust signature. The crosswalk accounts
-  for all nine Stage 03 identifiers shared by the two graphs.
+  carries the two-complex signature, the two-mark receipt witness, and the
+  projection-fiber proofs. The crosswalk accounts for the source and destination
+  statements of all nine shared Stage 03 identifiers.
 - [Tensor composition](../dag/derivations/integration/tfqm/tensor_composition.md)
   carries the Rust witness crate and reconstructs the controlled shift on
   finite indices in Lean.
