@@ -6086,6 +6086,28 @@
       "receipt": "dag/derivations/cw_migration/synthetic_trials_verification.json"
     },
     {
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "namespace": "CognitiveWarfare.ObserverCompletion.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/observer_completion_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.BenchmarkWarrant",
+      "namespace": "CognitiveWarfare.BenchmarkWarrant.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/benchmark_warrant_verification.json"
+    },
+    {
       "module": "CognitiveWarfare.Source.AdaptiveQueries",
       "standalone": true,
       "namespace": "AdaptiveQueries.",

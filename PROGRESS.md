@@ -37,8 +37,8 @@ A milestone is done only when this file says done. The lowest milestone that is 
 - M28 report words, ranking, stopping, and latency: registered as DER-10579 (LEAN4_AND_RUST_VERIFIED)
 - M29 institution, inquiry, and perception divergence: registered as DER-10580 (LEAN4_AND_RUST_VERIFIED)
 - M30 observer-context replay fixtures: registered as DER-10581 (LEAN4_AND_RUST_VERIFIED): done
-- M31 institution replay fixtures: registered as DER-10582 (owed)
-- M32 deception-correction replay fixtures: registered as DER-10583 (owed)
-- M33 situated-practice replay fixtures: registered as DER-10584 (owed)
-- M34 finite-cover replay fixtures: registered as DER-10585 (owed)
-- M35 archive reading and owed-node census: registered as DER-10586 (owed)
+- M31 institution replay fixtures: registered as DER-10582 (LEAN4_AND_RUST_VERIFIED): done
+- M32 deception-correction replay fixtures: registered as DER-10583 (LEAN4_AND_RUST_VERIFIED): done
+- M33 situated-practice replay fixtures: registered as DER-10584 (LEAN4_AND_RUST_VERIFIED): done
+- M34 finite-cover replay fixtures: registered as DER-10585 (LEAN4_AND_RUST_VERIFIED): done
+- M35 archive reading and owed-node census: registered as DER-10586 (LEAN4_AND_RUST_VERIFIED): done

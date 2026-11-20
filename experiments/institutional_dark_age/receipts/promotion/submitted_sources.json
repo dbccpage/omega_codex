@@ -1,0 +1,20 @@
+{
+  "archive_sha256": "964239191a7d3c581b12e6ac28137812fb3fbea60077558c7dc2635c060d2a3f",
+  "files": {
+    "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean": {
+      "sha256": "e92594ab4d0c97bd7b7a00378f569a4ed8cff0966bd830349da0ae131d1ef71b",
+      "bytes": 28646
+    },
+    "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean": {
+      "sha256": "0ff53000cac5ab21d2c6410603b9f32d78254f8cd84b1a36f64ae1d323994b91",
+      "bytes": 39733
+    },
+    "experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md": {
+      "sha256": "fd19c7f24ef8d373760c076b38da0188b5ac9a41feaa5fd1e39cbdfceb12efbf",
+      "bytes": 4750
+    }
+  },
+  "consolidated_ledger_sha256": "20a0836aa73c7d291ffb1e8c5931f437c833340db12aab28bc2073a43a86c00a",
+  "intermediate_paper_sha256": "eb4b36621edd5afd325a98ae1280aa608db165e61e9a3a3a150561ed139b3b0c",
+  "intermediate_ledger_sha256": "c5618e0b65d13aa142cf5e09486516a25a0ac0a274b4b54145473e478e6eee79"
+}

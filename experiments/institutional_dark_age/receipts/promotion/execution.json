@@ -1,0 +1,801 @@
+{
+  "base_commit": "c60083738f8ac35ddf85a890563cd84e41aa1dfd",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "sources_sha256": {
+    "lean4/CognitiveWarfare/ObserverCompletion.lean": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+    "lean4/CognitiveWarfare/BenchmarkWarrant.lean": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+    "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+    "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean": "93fbd7c7847b88ff5d017a2d6a90ddad4443bdfd75b4b701d35f8c34662dfb98",
+    "dag/derivations/integration/verification/lean_receipt_modules.json": "a67967b448b3ebaeb698c3f6ca81604be39befd9367df15e374a91dfa7e621b6",
+    "dag/derivation_dag.json": "49e5aa720c87c201e883422c05652039580944a9f3f46b14768a3b330c6059bc",
+    "dag/derivations/cw_migration/lean_receipts/observer_completion_verification.json": "5c6cdd9f0244b7cc4b09d50be43e6963849459387fefa0085dd084eaf78a60e7",
+    "dag/derivations/cw_migration/lean_receipts/benchmark_warrant_verification.json": "5a92b2ba98468d940a95da61ee1def83982ac2eb4f200daf12f2d8ee5455b616"
+  },
+  "submitted_lean_and_protocol_inventory": "submitted_sources.json",
+  "submitted_rust_inventory": "rust_inputs.json",
+  "scope_notes": [
+    "The full Lake build ran in the shared checkout. The scoped Lake build, experiment compatibility gate, DAG checks, receipt replays and inventory tests ran on the integration base plus the promotion changes.",
+    "The submitted institutional machine was compiled for the second-PR queue. The experiment harness compatibility check used the older institutional module present on the PR base.",
+    "The Rust wrapper includes every canonical institutional test (19) and one wrapper smoke test (20 total). The canonical and wrapper counts overlap.",
+    "The first neighboring Rust suite run had 24/25 passing. Its legacy Paper 011 proof check passed on rerun with access to its separately installed Lean toolchain.",
+    "The DAG validator did not execute the Rust checks listed in the DAG. Test runs are recorded individually."
+  ],
+  "checks": {
+    "version": {
+      "command": [
+        "lean",
+        "--version"
+      ],
+      "started_utc": "2026-11-20T05:53:51.732Z",
+      "finished_utc": "2026-11-20T05:53:52.469Z",
+      "exit_code": 0,
+      "stdout_sha256": "b8d335ab8351a408bac4208701a6e820c84b47cae026393a5e88ffbd40c5447e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "submitted working inputs",
+      "result": [
+        "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+      ]
+    },
+    "cargoversion": {
+      "command": [
+        "cargo",
+        "--version"
+      ],
+      "started_utc": "2026-11-20T05:53:53.058Z",
+      "finished_utc": "2026-11-20T05:53:53.697Z",
+      "exit_code": 0,
+      "stdout_sha256": "1f88eaf7fe1aaec83184752cf4c944cd22f00184136ff36a3e4c318cc60ef566",
+      "stderr_sha256": "b9c230013c125d9413dedacd96fc1f93bd218c71fd3352e283ca7ef44a15617a",
+      "source": "submitted working inputs",
+      "result": [
+        "cargo 1.99.0 (5f94df478 2026-08-27)"
+      ]
+    },
+    "rustversion": {
+      "command": [
+        "rustc",
+        "--version"
+      ],
+      "started_utc": "2026-11-20T05:53:52.484Z",
+      "finished_utc": "2026-11-20T05:53:53.056Z",
+      "exit_code": 0,
+      "stdout_sha256": "8dc912acd5bfeafc70b01b1d2a2afb0844afa02f5dba2f1ae8d5c212d005afb6",
+      "stderr_sha256": "b9c230013c125d9413dedacd96fc1f93bd218c71fd3352e283ca7ef44a15617a",
+      "source": "submitted working inputs",
+      "result": [
+        "rustc 1.99.0 (b940084d7 2026-09-28)"
+      ]
+    },
+    "build": {
+      "command": [
+        "lake",
+        "build",
+        "CognitiveWarfare.ObserverCompletion",
+        "CognitiveWarfare.BenchmarkWarrant"
+      ],
+      "started_utc": "2026-11-20T05:55:44.953Z",
+      "finished_utc": "2026-11-20T05:55:49.028Z",
+      "exit_code": 0,
+      "stdout_sha256": "c97f50db81d751159971a1caf56defcbc1bcb3a753c34143addb5ba5a8773cae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "current shared checkout",
+      "result": [
+        "Build completed successfully (4 jobs)."
+      ]
+    },
+    "lakefull": {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "started_utc": "2026-11-20T06:01:09.608Z",
+      "finished_utc": "2026-11-20T06:01:48.318Z",
+      "exit_code": 0,
+      "stdout_sha256": "2e14f18bb50ed68e635196c72730451bd2f07176cb641e396d2e019af79dcc94",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "current shared checkout",
+      "result": [
+        "Build completed successfully (832 jobs)."
+      ]
+    },
+    "observer": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      ],
+      "started_utc": "2026-11-20T05:55:49.061Z",
+      "finished_utc": "2026-11-20T05:55:52.281Z",
+      "exit_code": 0,
+      "stdout_sha256": "c565fcf75afbb1b9eae0bb23b7d0b72df8abd81880419f8ce102fa988358ae61",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "submitted working inputs",
+      "result": "'_private.lean4.CognitiveWarfare.ObserverCompletion.0.CognitiveWarfare.ObserverCompletion.find_some_mem_and_true' depends on axioms: [propext]\n'_private.lean4.CognitiveWarfare.ObserverCompletion.0.CognitiveWarfare.ObserverCompletion.find_some_of_mem_true' depends on axioms: [Quot.sound]\n'_private.lean4.CognitiveWarfare.ObserverCompletion.0.CognitiveWarfare.ObserverCompletion.list_map_eq_iff' depends on axioms: [propext,\n Quot.sound]\n'_private.lean4.CognitiveWarfare.ObserverCompletion.0.CognitiveWarfare.ObserverCompletion.find_diff_in_list' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved' depends on axioms: [propext, Quot.sound]\n'CognitiveWarfare.ObserverCompletion.two_case_strict_vs_signedOff' does not depend on any axioms\n'CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two' does not depend on any axioms\n'CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_marginals' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.per_fiber_panel_strictly_beats_global' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.planUsesOnly_weaken' does not depend on any axioms\n'CognitiveWarfare.ObserverCompletion.planUsesOnly_usesProbe' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.usesProbe_sound' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_full_marginals' depends on axioms: [propext]"
+    },
+    "warrant": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "lean4/CognitiveWarfare/BenchmarkWarrant.lean"
+      ],
+      "started_utc": "2026-11-20T05:55:52.282Z",
+      "finished_utc": "2026-11-20T05:55:54.752Z",
+      "exit_code": 0,
+      "stdout_sha256": "a1ac4772749a9995bec3066a850684064b942d4051d195545a12a88103a4cc8c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "submitted working inputs",
+      "result": "'CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff' does not depend on any axioms\n'CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy' does not depend on any axioms\n'CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy' does not depend on any axioms"
+    },
+    "institutional": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean"
+      ],
+      "started_utc": "2026-11-20T05:54:01.567Z",
+      "finished_utc": "2026-11-20T05:54:25.760Z",
+      "exit_code": 0,
+      "stdout_sha256": "2960b64ad5a8fcadb66c39530219fa534393ba3bd1a0e6894a30fb868fcaff56",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "submitted institutional Lean source",
+      "result": "'Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut2_to_cut3' does not depend on any axioms\n'Experiment.InstitutionalCorrectionModel.cut1_recovers_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut3_splits_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.grant_fixed_credit_splits_capability' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.archive_three_way_separation' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery' depends on axioms: [propext,\n Quot.sound]\n'Experiment.InstitutionalCorrectionModel.blind_retry_operational_theorem' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.fabricated_carried_packet_rejected_by_root' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.blind_append_receipt_sound' depends on axioms: [propext, Quot.sound]\n'Experiment.InstitutionalCorrectionModel.longitudinal_auditor_transcript_indistinguishable' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.minted_sealed_token_verifies_and_recovers_qB' depends on axioms: [propext,\n Quot.sound]\n'Experiment.InstitutionalCorrectionModel.forged_sealed_token_rejected_by_mac_or_root' depends on axioms: [propext,\n Quot.sound]\n'Experiment.InstitutionalCorrectionModel.self_block_accepted_by_classifyLegacy_rejected_by_distinctVoice' does not depend on any axioms\n'Experiment.InstitutionalCorrectionModel.distinct_voices_preserve_suppression_classes' does not depend on any axioms\n'Experiment.InstitutionalCorrectionModel.colludingReport_invertible_yet_disagrees_literally' depends on axioms: [propext]"
+    },
+    "prlean": {
+      "command": [
+        "lake",
+        "build",
+        "CognitiveWarfare.ObserverCompletion",
+        "CognitiveWarfare.BenchmarkWarrant"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:45:50.958Z",
+      "finished_utc": "2026-11-20T06:45:51.553Z",
+      "exit_code": 0,
+      "stdout_sha256": "110fdce0b5c20015988104e45c701a9f73390159df4f706d1340fe82442c63d1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": [
+        "Build completed successfully (4 jobs)."
+      ]
+    },
+    "prexamples": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:45:51.561Z",
+      "finished_utc": "2026-11-20T06:45:57.221Z",
+      "exit_code": 0,
+      "stdout_sha256": "d54cb09adb53513bef198a906c3613d3e2d296ae1594f3931133f7944ddab4d9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": "'CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved' depends on axioms: [propext, Quot.sound]\n'CognitiveWarfare.ObserverCompletion.two_case_strict_vs_signedOff' does not depend on any axioms\n'CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two' does not depend on any axioms\n'CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_marginals' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.per_fiber_panel_strictly_beats_global' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing' depends on axioms: [propext]\n'Experiment.ObserverCompletionModel.usesProbe_mono' does not depend on any axioms\n'Experiment.ObserverCompletionModel.precommitment_blocks_cherry_picking' depends on axioms: [propext, Quot.sound]\n'Experiment.ObserverCompletionModel.precommitted_benchmark_inadequate_for_external_capability' depends on axioms: [propext]\n'Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades' depends on axioms: [propext]\n'Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update' depends on axioms: [propext]"
+    },
+    "verify0": {
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "CognitiveWarfare.ObserverCompletion",
+        "--verify-receipt"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:45:51.253Z",
+      "finished_utc": "2026-11-20T06:47:15.721Z",
+      "exit_code": 0,
+      "stdout_sha256": "5c6cdd9f0244b7cc4b09d50be43e6963849459387fefa0085dd084eaf78a60e7",
+      "stderr_sha256": "f73dd1197f7a13989e72bb5a4d9083e23720ab18bac717d81856e2bccc444dff",
+      "result": "Source-bound module receipt replayed successfully."
+    },
+    "verify1": {
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "CognitiveWarfare.BenchmarkWarrant",
+        "--verify-receipt"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:47:15.729Z",
+      "finished_utc": "2026-11-20T06:47:24.908Z",
+      "exit_code": 0,
+      "stdout_sha256": "5a92b2ba98468d940a95da61ee1def83982ac2eb4f200daf12f2d8ee5455b616",
+      "stderr_sha256": "f552b91fffbab6a2f638de08483d99621f08e673db4a60e30a686f344a347809",
+      "result": "Source-bound module receipt replayed successfully."
+    },
+    "canonical-sandbox": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/cognitive_warfare/Cargo.toml",
+        "--test",
+        "institutional_dark_age",
+        "--test",
+        "papers_009_011",
+        "--",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-20T05:53:51.732Z",
+      "finished_utc": "2026-11-20T05:54:20.221Z",
+      "exit_code": 101,
+      "stdout_sha256": "f00e81dfbab59417851d6d8f42f0bc54eafbcc3f5e0e2cf977380fad9e3a3348",
+      "stderr_sha256": "116c1182011964122c4872ad6c64c8ad318fc96245fccc3656add4596ff10f5c",
+      "source": "submitted working inputs",
+      "result": [
+        "test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.09s",
+        "test result: FAILED. 24 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.25s"
+      ]
+    },
+    "canonical": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/cognitive_warfare/Cargo.toml",
+        "--test",
+        "institutional_dark_age",
+        "--test",
+        "papers_009_011",
+        "--",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-20T06:12:44.071Z",
+      "finished_utc": "2026-11-20T06:13:32.764Z",
+      "exit_code": 0,
+      "stdout_sha256": "0b3b669c348df180e0eaee7fc640aefee2844fd9e11be8da083a1da1dcbe2b11",
+      "stderr_sha256": "550886a1169a232527f0e94f5c2f09c186ff16c7e7b9ef84d3bc39fdeb291b7c",
+      "source": "submitted working inputs",
+      "result": [
+        "test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.51s",
+        "test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.49s"
+      ]
+    },
+    "wrapper": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "experiments/institutional_dark_age/code/Cargo.toml",
+        "--target-dir",
+        "code/cognitive_warfare/target",
+        "--test",
+        "institutional_dark_age",
+        "--",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-20T05:54:20.234Z",
+      "finished_utc": "2026-11-20T05:54:23.069Z",
+      "exit_code": 0,
+      "stdout_sha256": "0a3b8907acd76750759170e6af8578580bc0b7cd0fd8d0a26bf5083cd1250ace",
+      "stderr_sha256": "b13299f940e7996feee095325cc7d14879dc89fe5353e3e50ac541687b971535",
+      "source": "submitted working inputs",
+      "result": [
+        "test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.04s"
+      ]
+    },
+    "replay_wrapper": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "experiments/institutional_dark_age/code/Cargo.toml",
+        "--test",
+        "institutional_dark_age",
+        "--",
+        "--test-threads=1"
+      ],
+      "source": "byte-verified submitted Rust overlay on the PR base",
+      "started_utc": "2026-11-20T06:18:23.856Z",
+      "finished_utc": "2026-11-20T06:19:54.567Z",
+      "exit_code": 0,
+      "stdout_sha256": "c890d796a39db6e216d70d48eba25c8435a2854edba4aaa8158e2c6a03f65d73",
+      "stderr_sha256": "adc9bb6e8611e3158e4c9e0b443c31a4f4bba8fa5ef9ec281afe19edc4fe5ad5",
+      "result": [
+        "test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s"
+      ]
+    },
+    "reasoning": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "--test",
+        "test_reasoning_m10_gates",
+        "--",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-20T05:53:58.636Z",
+      "finished_utc": "2026-11-20T05:54:00.198Z",
+      "exit_code": 0,
+      "stdout_sha256": "8d6f15ef18091d06562c748639f754fad86d00ca16a817b0ab9a7589679189c8",
+      "stderr_sha256": "058e3bd58ed695439dfea92594e90fc3a7c47c59424831fe0c0b4371a7897c41",
+      "source": "submitted working inputs",
+      "result": [
+        "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s"
+      ]
+    },
+    "prdag": {
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g03",
+        "--bin",
+        "validate_derivation_dag",
+        "--"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:50:35.284Z",
+      "finished_utc": "2026-11-20T06:50:37.533Z",
+      "exit_code": 0,
+      "stdout_sha256": "50876d4a5c909363e7f5f8d6f7f618479cceb1ea8f732b44594bb820357850f7",
+      "stderr_sha256": "0b8e29368c288c30740e403a4206b251b032287c1d0dfe0e6c283048d1308d15",
+      "result": {
+        "valid": true,
+        "schema_version": "1.0.0",
+        "total_nodes": 3645,
+        "bucket_counts": {
+          "DERIVED": 939,
+          "OWED": 2696,
+          "IMAGINED": 10
+        },
+        "total_edges": 8220,
+        "supplies_terms_edges": 3797,
+        "lean_modules_verified": 687,
+        "total_lean_theorems": 19371,
+        "rust_checks_executed": 0,
+        "rust_checks_with_skipped_tests": {},
+        "rust_checks_executed_without_skips": 0
+      }
+    },
+    "refs": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g05",
+        "--test",
+        "test_derivation_dag",
+        "--",
+        "--test-threads=1"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:50:37.537Z",
+      "finished_utc": "2026-11-20T06:51:12.664Z",
+      "exit_code": 0,
+      "stdout_sha256": "c63f88af08d80fc38b6b1aee0b3309651ee929c574e4efc21c91a685f9d130bf",
+      "stderr_sha256": "5a939d0df72108dfff4faf66dd2764444957580a4d469e5deb64e2783c5c59f9",
+      "result": [
+        "test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 27.44s"
+      ]
+    },
+    "counts": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g09",
+        "--test",
+        "test_dag_scope_counts",
+        "--",
+        "--test-threads=1"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:51:12.665Z",
+      "finished_utc": "2026-11-20T06:51:13.363Z",
+      "exit_code": 0,
+      "stdout_sha256": "00fd7f02eacad067016ccb5cbfa9e089fbdfffc1378075290b7526ec3d015af5",
+      "stderr_sha256": "f50ad3cc00158b21144dba5b5105db34154532515c9b7c5a11ad035dc090e311",
+      "result": [
+        "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.46s"
+      ]
+    },
+    "aggregate_tests": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g09",
+        "--test",
+        "test_tripartite_correspondence_audit",
+        "--",
+        "--test-threads=1"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:50:35.125Z",
+      "finished_utc": "2026-11-20T06:50:37.389Z",
+      "exit_code": 0,
+      "stdout_sha256": "584c3bb927ca1b9e22111e6814db5ff054776a7c28bf5bded8d287a436b2a71a",
+      "stderr_sha256": "290e5119ac7f25e0ad3ec65b57921c8ca011b96e3c5557f0a3ae0d3cbea5f223",
+      "result": [
+        "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.34s"
+      ]
+    },
+    "e2e": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g03",
+        "--test",
+        "test_e2e_wdp_suite",
+        "dag_and",
+        "--",
+        "--test-threads=1"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:50:37.393Z",
+      "finished_utc": "2026-11-20T06:50:45.621Z",
+      "exit_code": 0,
+      "stdout_sha256": "9d80bb3f10de7bf8d0de8fca7f7f1bef7e7b78a1c4661167e28a41484ce64709",
+      "stderr_sha256": "d0d64c2fd23f3ff8d82270322c8ed60c0aa09f095df5ce3e8f36dd147699c1d0",
+      "result": [
+        "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 125 filtered out; finished in 0.48s"
+      ]
+    },
+    "harness": {
+      "command": [
+        "pwsh",
+        "-NoLogo",
+        "-NoProfile",
+        "-File",
+        "C:\\Users\\a343o\\source\\repos\\omega_codex\\.lake\\ida-promotion-1120\\harness-check.ps1"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:45:57.223Z",
+      "finished_utc": "2026-11-20T06:46:01.764Z",
+      "exit_code": 0,
+      "stdout_sha256": "efa9c5a70bec4cc82c425c22798de1fc36dd83c90cc466fa8883dfa79b7e8138",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "institutional": {
+          "passed": true,
+          "has_error": false,
+          "reported_count": 15,
+          "expected_count": 15,
+          "missing": [],
+          "unexpected": [],
+          "duplicates": [],
+          "disallowed": [],
+          "normalized_lines": [
+            "'Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.cut1_recovers_both' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.cut3_splits_both' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.archive_three_way_separation' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation' depends on axioms: [propext]",
+            "'Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery' depends on axioms: [propext, Quot.sound]"
+          ]
+        },
+        "observer": {
+          "passed": true,
+          "has_error": false,
+          "reported_count": 15,
+          "expected_count": 15,
+          "missing": [],
+          "unexpected": [],
+          "duplicates": [],
+          "disallowed": [],
+          "normalized_lines": [
+            "'CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved' depends on axioms: [propext, Quot.sound]",
+            "'CognitiveWarfare.ObserverCompletion.two_case_strict_vs_signedOff' does not depend on any axioms",
+            "'CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned' depends on axioms: [propext]",
+            "'CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable' depends on axioms: [propext]",
+            "'CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel' depends on axioms: [propext]",
+            "'CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two' does not depend on any axioms",
+            "'CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three' depends on axioms: [propext]",
+            "'CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_marginals' depends on axioms: [propext]",
+            "'CognitiveWarfare.ObserverCompletion.per_fiber_panel_strictly_beats_global' depends on axioms: [propext]",
+            "'CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing' depends on axioms: [propext]",
+            "'Experiment.ObserverCompletionModel.usesProbe_mono' does not depend on any axioms",
+            "'Experiment.ObserverCompletionModel.precommitment_blocks_cherry_picking' depends on axioms: [propext, Quot.sound]",
+            "'Experiment.ObserverCompletionModel.precommitted_benchmark_inadequate_for_external_capability' depends on axioms: [propext]",
+            "'Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades' depends on axioms: [propext]",
+            "'Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update' depends on axioms: [propext]"
+          ]
+        },
+        "dropped_declaration_rejected": true,
+        "unexpected_axiom_rejected": true,
+        "choice_rejected": true,
+        "table": {
+          "cand01_matches": true,
+          "lean_matches": true,
+          "rust_matches": true,
+          "passed": true
+        }
+      }
+    },
+    "gap_generate": {
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g05",
+        "--bin",
+        "generate_test_gap_catalog",
+        "--"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:48:32.398Z",
+      "finished_utc": "2026-11-20T06:49:01.640Z",
+      "exit_code": 0,
+      "stdout_sha256": "d1dcdd42ac55150b7d4551f42cec95341b130cca4bee94bba471e7c83acf66a2",
+      "stderr_sha256": "9b76dd585a1135d9cdfb683408ec68cef0f1821f98b0cf0511d35635b97aa39f",
+      "result": [
+        "Synthesis complete:",
+        "  Total nodes: 3645",
+        "  Perfected: 763",
+        "  Conditionally Perfected: 23",
+        "  Non-Perfected: 2859",
+        "  Total test prescriptions: 8366"
+      ],
+      "new_nodes_review_status": "PENDING"
+    },
+    "gap_tests": {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "--test",
+        "test_test_gap_catalog",
+        "--",
+        "--test-threads=1"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:49:01.644Z",
+      "finished_utc": "2026-11-20T06:50:33.603Z",
+      "exit_code": 0,
+      "stdout_sha256": "b457b9ec85e6a50af80661e060bd727405c29bc4ac46e904b3375925a096d1ec",
+      "stderr_sha256": "ec8f562f0aecc229978168cd3d635f260a3fd08040ed7fd305a1a0bfba0870db",
+      "result": [
+        "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 79.26s"
+      ]
+    },
+    "audit": {
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g04",
+        "--bin",
+        "generate_tripartite_correspondence_audit",
+        "--"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:45:53.939Z",
+      "finished_utc": "2026-11-20T06:57:23.420Z",
+      "exit_code": 0,
+      "stdout_sha256": "1c967b7e37a9e7512dfd5fc7da2442cdbe30808642c17e4c85fbae13daf3d221",
+      "stderr_sha256": "f944c4b87f17a507ffa045e01bf3674b488cae93906765d1fa15ce7aaf8523fb",
+      "result": [
+        "Audit generation successful. All claim hygiene checks passed."
+      ],
+      "regenerated_artifacts_sha256": {
+        "dag/tripartite_correspondence_audit.json": "106994aecb1fd22fbc02b00b81bec5a735c0345da44e38b99399b70ece79d415",
+        "dag/tripartite_correspondence_audit.md": "116c8a486c1f68c72927dfaae190c4f39503739813ef7b56d513f57806c416ea"
+      },
+      "existing_node_rows_with_refreshed_evidence": []
+    }
+  },
+  "rust_replay_base_commit": "1e0b5a037f4ed38a1f7d59fb698a487315956c6f",
+  "initial_graph_replay": {
+    "base_commit": "1e0b5a037f4ed38a1f7d59fb698a487315956c6f",
+    "dag_validation": {
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g03",
+        "--bin",
+        "validate_derivation_dag",
+        "--"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:21:13.711Z",
+      "finished_utc": "2026-11-20T06:21:50.947Z",
+      "exit_code": 0,
+      "stdout_sha256": "ce2f6007e7f5a1b415979aa8ceaa2b03cde54dff5371fa1ff690934e51e049ec",
+      "stderr_sha256": "f8fc54fb9bfd3d4f9f940044f6d7f619855b9c113795a1f41d1a38cf935f716c",
+      "result": {
+        "valid": true,
+        "schema_version": "1.0.0",
+        "total_nodes": 3642,
+        "bucket_counts": {
+          "DERIVED": 928,
+          "OWED": 2704,
+          "IMAGINED": 10
+        },
+        "total_edges": 8215,
+        "supplies_terms_edges": 3794,
+        "lean_modules_verified": 676,
+        "total_lean_theorems": 19153,
+        "rust_checks_executed": 0,
+        "rust_checks_with_skipped_tests": {},
+        "rust_checks_executed_without_skips": 0
+      }
+    },
+    "tripartite_generation": {
+      "command": [
+        "cargo",
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g04",
+        "--bin",
+        "generate_tripartite_correspondence_audit",
+        "--"
+      ],
+      "source": "PR base with promotion edits",
+      "started_utc": "2026-11-20T06:26:29.339Z",
+      "finished_utc": "2026-11-20T06:39:59.374Z",
+      "exit_code": 0,
+      "stdout_sha256": "1c967b7e37a9e7512dfd5fc7da2442cdbe30808642c17e4c85fbae13daf3d221",
+      "stderr_sha256": "aa2733ed58be5d6cbbc22d9cbe7755c514f5399df9b70ca41f083fad883ef413",
+      "result": "Both audit outputs regenerated and all claim hygiene checks passed.",
+      "artifacts": {
+        "dag/tripartite_correspondence_audit.json": "eb133c6aa78ea6cfed341d83cc66427559f2c70dd215c77b7ba0456378463669",
+        "dag/tripartite_correspondence_audit.md": "a146909ab239aa08de36a7e8267c347c4f2dfa538b609c64bf6de970a178a692"
+      },
+      "existing_import_digest_refresh": [
+        {
+          "path": [
+            "DER-179",
+            "computational_execution",
+            "1",
+            "local_imports",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs"
+          ],
+          "from": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
+          "to": "0c94c56145cb9c7cf3faac79dd89504878a03297627d904326b8119ed98175c8"
+        },
+        {
+          "path": [
+            "DER-180",
+            "computational_execution",
+            "0",
+            "local_imports",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs"
+          ],
+          "from": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
+          "to": "0c94c56145cb9c7cf3faac79dd89504878a03297627d904326b8119ed98175c8"
+        },
+        {
+          "path": [
+            "DER-180",
+            "computational_execution",
+            "1",
+            "local_imports",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs"
+          ],
+          "from": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
+          "to": "0c94c56145cb9c7cf3faac79dd89504878a03297627d904326b8119ed98175c8"
+        },
+        {
+          "path": [
+            "DER-181",
+            "computational_execution",
+            "1",
+            "local_imports",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs"
+          ],
+          "from": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
+          "to": "0c94c56145cb9c7cf3faac79dd89504878a03297627d904326b8119ed98175c8"
+        }
+      ]
+    }
+  },
+  "native_outputs": {
+    "file": "native_stdout.zip",
+    "sha256": "586c2b24f1a696b19ee2f48c0195fe7e52a115c4f078010c94b7a8727c9d6c59",
+    "files": {
+      "canonical.stdout": "0b3b669c348df180e0eaee7fc640aefee2844fd9e11be8da083a1da1dcbe2b11",
+      "canonical-sandbox.stdout": "f00e81dfbab59417851d6d8f42f0bc54eafbcc3f5e0e2cf977380fad9e3a3348",
+      "wrapper.stdout": "0a3b8907acd76750759170e6af8578580bc0b7cd0fd8d0a26bf5083cd1250ace",
+      "replay_wrapper.stdout": "c890d796a39db6e216d70d48eba25c8435a2854edba4aaa8158e2c6a03f65d73",
+      "reasoning.stdout": "8d6f15ef18091d06562c748639f754fad86d00ca16a817b0ab9a7589679189c8",
+      "observer.stdout": "c565fcf75afbb1b9eae0bb23b7d0b72df8abd81880419f8ce102fa988358ae61",
+      "warrant.stdout": "a1ac4772749a9995bec3066a850684064b942d4051d195545a12a88103a4cc8c",
+      "prexamples.stdout": "d54cb09adb53513bef198a906c3613d3e2d296ae1594f3931133f7944ddab4d9",
+      "institutional.stdout": "2960b64ad5a8fcadb66c39530219fa534393ba3bd1a0e6894a30fb868fcaff56",
+      "prdag.stdout": "50876d4a5c909363e7f5f8d6f7f618479cceb1ea8f732b44594bb820357850f7",
+      "refs.stdout": "c63f88af08d80fc38b6b1aee0b3309651ee929c574e4efc21c91a685f9d130bf",
+      "counts.stdout": "00fd7f02eacad067016ccb5cbfa9e089fbdfffc1378075290b7526ec3d015af5",
+      "aggregate_tests.stdout": "584c3bb927ca1b9e22111e6814db5ff054776a7c28bf5bded8d287a436b2a71a",
+      "gap_tests.stdout": "b457b9ec85e6a50af80661e060bd727405c29bc4ac46e904b3375925a096d1ec",
+      "e2e.stdout": "9d80bb3f10de7bf8d0de8fca7f7f1bef7e7b78a1c4661167e28a41484ce64709",
+      "harness.stdout": "efa9c5a70bec4cc82c425c22798de1fc36dd83c90cc466fa8883dfa79b7e8138",
+      "verify0.stdout": "5c6cdd9f0244b7cc4b09d50be43e6963849459387fefa0085dd084eaf78a60e7",
+      "verify1.stdout": "5a92b2ba98468d940a95da61ee1def83982ac2eb4f200daf12f2d8ee5455b616",
+      "single.stdout": "17a73fa0f8a780bae09749d4763b60e3b7e0cc6a35d281239772a5663a410437",
+      "multi.stdout": "aadc3133a4e90ee8238baab356f02fe30d2e7bb6be0b56bd58b8d5ca47255c8e",
+      "protocol.stdout": "852564a369d4c1e1ec984148c9bb00c2a275ce7577a62af728671fd152a0cf9e",
+      "replay_single.stdout": "17a73fa0f8a780bae09749d4763b60e3b7e0cc6a35d281239772a5663a410437",
+      "replay_multi.stdout": "aadc3133a4e90ee8238baab356f02fe30d2e7bb6be0b56bd58b8d5ca47255c8e",
+      "replay_protocol.stdout": "852564a369d4c1e1ec984148c9bb00c2a275ce7577a62af728671fd152a0cf9e"
+    }
+  }
+}
