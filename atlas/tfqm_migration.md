@@ -12,6 +12,7 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
 - [Tensor composition](../dag/derivations/integration/tfqm/tensor_composition.md)
   carries the Rust witness crate and reconstructs the controlled shift on
   finite indices in Lean.
+- [Computation, complexity and quantum circuits](../dag/derivations/integration/tfqm/computation.md) follows the C1–C8 rewriting chain, its finite Rust census and the open complexity and circuit questions.
 - [Authorization proofs](../dag/derivations/integration/tfqm/authorization_formal.md) include the concrete computable halting obstruction and its Omega comparison on report, quotient and reduction terms.
 - [Graph variety](../dag/derivations/integration/tfqm/variety_graph.md) brings
   over the labelled-graph census and registers the small-graph proofs in
