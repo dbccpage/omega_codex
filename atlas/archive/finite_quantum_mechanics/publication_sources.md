@@ -17,3 +17,7 @@ The Rust integration test compares IDs, actions and block assignments for all 25
 ## Source availability
 
 The TFQM source tree at `be848a5c3858ec1babe9201464bfc3cb66a2413a` supplies the manuscript, ledger and 21 campaign and evidence JSON files. Omega already contains the matching source supplement. Two references that had moved or disappeared now link to their original paths in TFQM history. The publication also cites `claims/source_inventory.yaml`. That path could not be recovered from the pinned tree or its reachable TFQM history. The gap register retains the recorded source-reconciliation findings. [Pinned source directory](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/finite_quantum_mechanics) · [Gap register](claims/gap_register.yaml)
+
+### Historical Lean index
+
+Fourteen citations in the publication ledger point to `omega_engine/research/_indexes/_master_index.yaml`. That index is absent from the pinned TFQM tree and this Omega revision. The ledger retains the cited names and directs those links here. The row comparison uses the original publication text, including its historical link destinations. [Original ledger](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md)
