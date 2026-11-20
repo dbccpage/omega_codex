@@ -1,0 +1,3017 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "source_graph": "dag/derivation_dag.json",
+  "source_graph_blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+  "omega_comparison_revision": "a69ef5b335b321d9b97da6b15d4e906f7deea80a",
+  "stage": "COMPUTATION",
+  "nodes": [
+    {
+      "id": "AUTH-TC0-TAPE-CONTROL-TYPING",
+      "stage": "COMPUTATION",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-TC0 claims proved (Lean finite model, all axiom-free); audited status COMPUTATIONALLY_CHECKED",
+      "statement": "On the fixed carrier of two halting presentations that differ only in the scanned cell (blank or marked), a control-only report does not determine the supplied content contract, an unread report does not determine it either, one read token admits two supplied semantic adapters, and one halt outcome admits two supplied terminal policies.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+      ],
+      "lean": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "supplied content contract",
+        "supplied semantic adapters",
+        "supplied terminal policies"
+      ],
+      "bottleneck": "State the same four facts for a general tape alphabet and head position; the content contract is chosen to separate the two presentations, so the result exhibits a split fiber and does not derive one.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1328",
+        "AIT-TC0"
+      ],
+      "see_also": [
+        "PGW-PREGENESIS-GRAMMAR",
+        "PGW-ABSENCE-OF-RULE-NOT-IDENTIFICATION",
+        "AUTHF-TAPE-CONTROL-REPORTS"
+      ]
+    },
+    {
+      "id": "AUTH-TC2-FINITE-TRANSITION-CONTRACT",
+      "stage": "COMPUTATION",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-TC2 claims proved, rooted target (Lean finite model, axiom-free); audited status COMPUTATIONALLY_CHECKED",
+      "statement": "In a table over the four configurations running-blank, running-marked, halted-blank and halted-marked that exposes advance, stay and halt, the supplied clean-terminal contract is preserved, the supplied marked-cell contract fails from running-marked, the identity report is adequate for the marked-cell contract, and the control-only report is not.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+      ],
+      "lean": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "supplied clean-terminal contract",
+        "supplied marked-cell contract"
+      ],
+      "bottleneck": "Replace the enumerated carrier by an actual tape and head, and replace the contracts, which were written to produce the countertrace, by contracts stated independently of the table.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1329",
+        "AIT-TC2"
+      ],
+      "see_also": [
+        "PG-GEN-NO-RETURN",
+        "PG-GEN-ONGOING-OBSTRUCTION",
+        "AUTHF-TRANSITION-INVARIANTS"
+      ]
+    },
+    {
+      "id": "AUTH-DTM0-FINITE-RULE-MACHINE",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-DTM0 claims proved; partial carrier only; audited status DEFINITION",
+      "statement": "A machine is a designated halt state with an ordered finite rule list over natural-number states, the symbols blank and marked, and the moves left, right and stay; a step returns halted exactly when the state is the halt state, stuck when no rule matches, and otherwise applies the first matching rule; execute iterates at most the given fuel and returns halted, stuck or fuel exhausted with the last configuration.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md"
+      ],
+      "lean": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "tape as a function from the integers to symbols, which includes tapes of infinite support",
+        "natural-number state labels without a finiteness bound",
+        "first-match lookup as the determinism convention"
+      ],
+      "bottleneck": "Relate the model to Mathlib Turing.TM0 by restricting initial tapes to finite support, splitting write-and-move rules into two steps and merging halted with stuck, then prove step simulation; no universality, extensional property or reduction is established here.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1330",
+        "AIT-DTM0"
+      ],
+      "see_also": [
+        "PGW-NO-TRANSITION-QUIESCENCE",
+        "PGW-CONTEXTS-PLUGGING-PROFILES",
+        "AUTHF-DTM0-RULE-MACHINE",
+        "COMP-C5-TM0-STEP-SIMULATION"
+      ]
+    },
+    {
+      "id": "AUTH-FUEL-EXHAUSTION-TYPED-STOP",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AUTH-PAPER-1 claims stated in prose and by a closed fixture (no separate claim id); audited status DEFINITION",
+      "statement": "A bounded evaluator has three terminal outcomes, halted, stuck and fuel exhausted; the fuel-exhausted outcome records only that the budget ended and is never read as divergence, and a looping fixture exhausts a budget of one step without any claim about whether it halts.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+      ],
+      "lean": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Apply the same three-way typing to the declared-bound runs of the Genesis continuation: a run stopped at the guard or the bound stays unresolved, neither closed nor diverging, until a longer run or a proof decides it.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1331",
+        "AUTH-PAPER-1"
+      ],
+      "see_also": [
+        "PGW-ALPHA-LICENSE-BINDING-M1-M8",
+        "COMP-C3-VERDICT-SOUND"
+      ]
+    },
+    {
+      "id": "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-DTM1 claims proved; partial carrier only; audited status PROVED_LEAN",
+      "statement": "For every finite-rule machine, decoding the token list that encodes it (the halt-state token followed by five-token frames of state, scanned tag, next state, written tag and move tag) returns that machine, and the all-consuming decoder returns none on the empty list, a truncated frame, an invalid symbol tag and an invalid move tag in the four named fixtures.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm1_token_code_update_packet.md"
+      ],
+      "lean": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "No converse (encoding after decoding), no source-byte format, no configuration or input encoding and no agreement between parsed code and execution is established; the token alphabet is the natural numbers, so passing to the two-symbol tape alphabet needs a prefix-code argument, since free monoids on alphabets of different sizes are not isomorphic.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1332",
+        "AIT-DTM1"
+      ],
+      "see_also": [
+        "PGW-PREGENESIS-GRAMMAR",
+        "PGW-MSSN-ALPHABET-DECLARATIONS",
+        "AUTHF-DTM1-ROUNDTRIP",
+        "COMP-C8-BINARY-CODING"
+      ]
+    },
+    {
+      "id": "AUTH-DTM2-INPUT-REQUEST-PLANNED",
+      "stage": "COMPUTATION",
+      "status": "OPEN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-DTM2 claims planned in a producer-side update packet; absent from ledger, proof program, goals and Lean; audited status OPEN",
+      "statement": "The update packet plans a request code made of a fuel token, a machine-code length, one machine segment and an input word, whose code-level evaluator decodes the request and calls the bounded evaluator on the declared initial input, with seven named target theorems.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md"
+      ],
+      "lean": [
+        "lean4/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
+        "lean4/ComputabilityDtm2InputRequestPlanned.lean::zeroHeadDiffersFromHeader"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "An encoder and decoder for a request other than this closed list, the remaining named targets in the update packet, and result-level agreement with a bounded evaluator stay open. Configuration snapshots and step-by-step trace agreement stay open. No custody reading and no authorization reading are in this record.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1333",
+        "AIT-DTM2"
+      ],
+      "see_also": [
+        "AUTHF-DTM0-SIMULATION-OPEN",
+        "COMP-C5-CLOSURES-HALTING"
+      ]
+    },
+    {
+      "id": "AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5a claims proved, rooted target (axiom-free); audited status PROVED_LEAN",
+      "statement": "If a map from a source predicate into proposal validity preserves the predicate exactly, and the allowed proposal deciders are closed under precomposition with that map, then a source predicate with no allowed total decider gives a proposal predicate with no allowed total decider.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+      ],
+      "lean": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "decision classes allowedHard and allowedProposal as arbitrary predicates on Bool-valued functions"
+      ],
+      "bottleneck": "Instantiate the allowed classes with ComputablePred on a code type, take the halting problem as the source predicate and prove closure under the reduction; the declaration supplies none of the three.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1334",
+        "AIT-G5a"
+      ],
+      "see_also": [
+        "PGW-CONTEXT-DECISION-PROCEDURE",
+        "AUTHF-CLASS-RELATIVE-TRANSPORT",
+        "COMP-C7-NF-REACH-UNDECIDABLE"
+      ]
+    },
+    {
+      "id": "AUTH-G5C-TERMINALIZATION-CONSEQUENCE",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5c claims proved, rooted target; audited status PROVED_LEAN",
+      "statement": "Given an allowed class with no total decider for a validity predicate, no terminalizer whose authorized bit lies in the class is both acceptance-sound and acceptance-complete, and none is acceptance-sound, rejection-sound and never unresolved; a two-valued Boolean fixture is closed, sound and complete.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_g5c_terminalization_update_packet.md"
+      ],
+      "lean": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "NoTotalDecider premise for the declared class",
+        "class membership of the acceptance bit"
+      ],
+      "bottleneck": "The no-total-decider premise and the class membership of the acceptance bit are hypotheses that no program carrier supplies yet; the result does not say that every terminalizer must return unresolved, and it uses three terminal values where TFQ-0330 names five.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1335",
+        "AIT-G5c"
+      ],
+      "see_also": [
+        "PGW-GENESIS-THREE-AXIS-VERDICT",
+        "COMP-C3-VERDICT-SOUND",
+        "AUTHF-TERMINAL-CLOSED-TWO-SIDED"
+      ]
+    },
+    {
+      "id": "AUTH-G5B-CARRIER-ADMISSION-GATE",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5b claims defined; open; audited status DEFINITION",
+      "statement": "A program carrier is admitted for a global undecidability claim only when syntax and encodings, execution semantics, a universality witness, an extensional property, positive and negative nontriviality witnesses, an effective reduction, the split between adequacy and authorization, and replay closure are all frozen in one record.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "None of the eight fields is closed by the source: DTM0 and DTM1 are partial on syntax, execution and replay only, and the candidate inventory records admission as open.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1336",
+        "AIT-G5b"
+      ],
+      "see_also": [
+        "PGW-CONTEXT-DECISION-PROCEDURE",
+        "AUTHF-CARRIER-ADMISSION-GATE"
+      ]
+    },
+    {
+      "id": "AUTH-RICE-THEOREM-IMPORT",
+      "stage": "COMPUTATION",
+      "status": "IMPORTED_ASSUMPTION",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-5 claims cited; local formalization open; audited status IMPORTED_ASSUMPTION",
+      "statement": "No total computable procedure is sound and complete for a nontrivial extensional property of the programs of a Turing-complete language (Rice 1953); the source cites the theorem with its hypotheses and does not formalize it.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md"
+      ],
+      "lean": [
+        "lean4/ComputabilityRiceTheoremImport.lean::beh00",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh01",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh10",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh11",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh20",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh21",
+        "lean4/ComputabilityRiceTheoremImport.lean::id0",
+        "lean4/ComputabilityRiceTheoremImport.lean::id1",
+        "lean4/ComputabilityRiceTheoremImport.lean::id2",
+        "lean4/ComputabilityRiceTheoremImport.lean::z0",
+        "lean4/ComputabilityRiceTheoremImport.lean::z1",
+        "lean4/ComputabilityRiceTheoremImport.lean::z2"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "Rice theorem for the programs of a Turing-complete language",
+        "Mathlib Nat.Partrec.Code with ComputablePred.rice and rice₂"
+      ],
+      "bottleneck": "Rice's theorem for the programs of a Turing-complete language stays a citation. No declaration here states that no total computable procedure is sound and complete for a nontrivial extensional property. Mathlib ComputablePred.rice and rice₂ are not instantiated, and no semantic property of Nat.Partrec.Code is named. This three-code table does not decide an infinite language.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1337",
+        "AIT-5"
+      ],
+      "see_also": [
+        "COMP-C7-NF-REACH-UNDECIDABLE"
+      ]
+    },
+    {
+      "id": "AUTH-G5-GLOBAL-COMPUTABILITY-LIFT",
+      "stage": "COMPUTATION",
+      "status": "OPEN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5 claims open; audited status OPEN",
+      "statement": "For an admitted program carrier and a nontrivial extensional property, a total computable sound and complete authorizer would decide that property; the lift is a stated target in the source and has no local theorem.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [
+        "admitted program carrier",
+        "nontrivial extensional property"
+      ],
+      "bottleneck": "Choose the carrier, define the property by program behavior, give the satisfying and failing programs, prove the many-one reduction and the closure of the decision class, and cite rice₂ and halting_problem.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1338",
+        "AIT-G5"
+      ],
+      "see_also": [
+        "AUTHF-RICE-GODEL-OPEN",
+        "COMP-C7-NF-REACH-UNDECIDABLE"
+      ]
+    },
+    {
+      "id": "AUTH-BLIND-DERIVATION-PROTOCOL",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-TC1 claims design; audited status DEFINITION",
+      "statement": "A derivation run toward computation is a proposal source: its prompt, model, tools, repository state, available context and outputs are frozen, every notion is labeled input, definition, theorem, example or open assumption, each lift carries a positive witness and a failed-descent control, and literature comparison happens only after sealing; isolation records provenance and does not show novelty or validity.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Apply the protocol to the Genesis to computability derivation and keep recovered material out of any run meant to be blind until that run is sealed.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1339",
+        "AIT-TC1"
+      ],
+      "see_also": [
+        "PGW-GENESIS-THREE-AXIS-VERDICT",
+        "PGW-RUNG0-INHERITANCE-REPLAY"
+      ]
+    },
+    {
+      "id": "AUTHF-DTM0-RULE-MACHINE",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-1 claims PROVED_LEAN; audited status DEFINITION",
+      "statement": "A DTM0 machine is a designated halt state with a finite, left-biased list of rows (state, scanned symbol, next state, written symbol, move) over the two-symbol alphabet blank and marked; a configuration is a state, an integer head and a total tape Int to symbol; execute runs at most the stated fuel and returns halted, stuck or fuelExhausted.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+        "lean4/AuthIncompleteness/DirectTM.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "two-symbol alphabet fixed",
+        "rule-list order as the operational semantics",
+        "fuel as an externally supplied bound"
+      ],
+      "bottleneck": "The definition carries no input encoding, no unbounded-run semantics, no halting predicate and no comparison with Mathlib Turing.TM0; fuel exhaustion is a bounded-evaluator result and not non-halting.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1340",
+        "AUTHF-1"
+      ],
+      "see_also": [
+        "PG-GEN-REWRITING-COMMUTATION",
+        "AUTH-DTM0-FINITE-RULE-MACHINE",
+        "COMP-C5-TM0-STEP-SIMULATION"
+      ]
+    },
+    {
+      "id": "AUTHF-DTM0-HALT-IFF-STATE",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record step_halted_iff_declared_halt claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For every DTM0 machine and configuration, step returns halted exactly when the configuration's state equals the machine's halt state, and execute then returns halted at every fuel budget.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+        "lean4/AuthIncompleteness/DirectTM.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "This fixes what a declared halt means in DTM0; it is not a statement about halting of runs and selects no terminal policy.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1341",
+        "step_halted_iff_declared_halt"
+      ]
+    },
+    {
+      "id": "AUTHF-DTM0-FIXTURES",
+      "stage": "COMPUTATION",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-3 claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
+      "statement": "On the three named fixtures, writeAndHaltMachine writes a mark and reaches its halt state in one transition, the empty-rule machine is stuck at its first step, and the one-row self-loop machine returns fuelExhausted with the looped configuration after one unit of fuel.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+        "lean4/AuthIncompleteness/DirectTM.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "The self-loop result is exhaustion of one unit of fuel; no theorem says the loop never halts, and no fixture exceeds three rows.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1342",
+        "AUTHF-3"
+      ],
+      "see_also": [
+        "COMP-C5-SMALL-MACHINES-CHECKED"
+      ]
+    },
+    {
+      "id": "AUTHF-DTM1-TOKEN-GRAMMAR",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-4 claims PROVED_LEAN; audited status DEFINITION",
+      "statement": "A machine code is the halt-state token followed by complete five-token frames (state, scanned tag, next state, written tag, move tag) with tags 0 and 1 for symbols and 0, 1, 2 for moves; decodeMachine consumes the whole list and returns none on an empty list, a truncated frame or an invalid tag.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+        "lean4/AuthIncompleteness/TokenCode.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Tokens are natural numbers, not bytes; there is no configuration or input encoding and no parser-to-execution agreement.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1343",
+        "AUTHF-4"
+      ]
+    },
+    {
+      "id": "AUTHF-DTM1-ROUNDTRIP",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record decodeMachine_encodeMachine claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For every DTM0 machine m, decodeMachine (encodeMachine m) = some m, supported by the tag round trips decodeTapeSymbol_encodeTapeSymbol and decodeMove_encodeMove and the rule-list round trip decodeRules_encodeRules.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+        "lean4/AuthIncompleteness/TokenCode.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Only decode after encode is stated; injectivity of decode on arbitrary lists and encode after decode are not stated.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1344",
+        "decodeMachine_encodeMachine"
+      ],
+      "see_also": [
+        "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP",
+        "COMP-C8-BINARY-CODING"
+      ]
+    },
+    {
+      "id": "AUTHF-DTM1-MALFORMED-CODES",
+      "stage": "COMPUTATION",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record invalid_symbol_tag_is_rejected claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
+      "statement": "decodeMachine returns none on the four named lists [], [0,0,0,1], [0,0,2,1,0,0] and [0,0,0,1,0,3].",
+      "source": [
+        "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+        "lean4/AuthIncompleteness/TokenCode.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Four named inputs only; no theorem characterizes the full domain of decodeMachine.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1345",
+        "invalid_symbol_tag_is_rejected"
+      ]
+    },
+    {
+      "id": "AUTHF-SELF-RECEIPT-TOY",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record self_receipt_blocks_authorization claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For the one-bit Packet type with validity equal to its bit, no function from Unit to Bool satisfies authorize (receipt p) = valid p for all p, while the identity report admits such a function.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md",
+        "lean4/AuthIncompleteness/Core.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
+        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization",
+        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "A toy instance of the split-fibre obstruction; it says nothing about receipts in general.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1346",
+        "self_receipt_blocks_authorization"
+      ]
+    },
+    {
+      "id": "AUTHF-CLASS-RELATIVE-TRANSPORT",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_source_decider_blocks_total_authorizer claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "Given a map from source instances to proposals that preserves the source predicate as proposal validity, and closure of the allowed proposal deciders under precomposition with that map, a source predicate with no allowed total decider yields a proposal validity predicate with no allowed total decider.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+        "lean4/AuthIncompleteness/GlobalLift.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "The allowed classes and the source no-decider premise are supplied; no computability class, halting-style source theorem or Rice reduction is instantiated.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1347",
+        "no_source_decider_blocks_total_authorizer"
+      ],
+      "see_also": [
+        "PGW-CONTEXT-DECISION-PROCEDURE",
+        "AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
+        "COMP-C7-NF-REACH-UNDECIDABLE"
+      ]
+    },
+    {
+      "id": "AUTHF-MATHLIB-HALTING-BRIDGE",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_computable_authorizer_of_computable_reduction claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "With Computable as the allowed class on both sides, a source predicate with no computable total decider and a computable validity-preserving map give proposal validity with no computable total decider; for the source predicate that program c halts on input n this is Mathlib's ComputablePred.halting_problem.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+        "lean4/AuthIncompleteness/MathlibBridge.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/FORMAL_RECOVERY_NOTES.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
+        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
+        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
+        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Halting is the only source predicate instantiated; no Rice instance, no extensional property of encoded DTM0 programs and no computable reduction from DTM0 to Nat.Partrec.Code is given.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1348",
+        "no_computable_authorizer_of_computable_reduction"
+      ],
+      "see_also": [
+        "COMP-C7-MACHINE-HALTING-UNDECIDABLE"
+      ]
+    },
+    {
+      "id": "AUTHF-TERMINAL-ACCEPT-BIT",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record acceptance_bit_decides_of_sound_complete claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For a terminalizer into authorized, rejected, unresolved that is acceptance-sound and acceptance-complete for a validity predicate, the Boolean that is true exactly on authorized decides the predicate; if that Boolean lies in an allowed class with no total decider, the terminalizer cannot be both.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+        "lean4/AuthIncompleteness/Terminal.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "The no-total-decider premise and the membership of the acceptance bit in the allowed class are hypotheses; neither is discharged.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1349",
+        "acceptance_bit_decides_of_sound_complete"
+      ]
+    },
+    {
+      "id": "AUTHF-TERMINAL-CLOSED-TWO-SIDED",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record closed_two_sided_terminalization_is_acceptance_complete claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "If a terminalizer never rejects a valid proposal and never returns unresolved, every valid proposal is authorized; with an allowed acceptance bit and no allowed total decider, acceptance-soundness, rejection-soundness and closure cannot all hold.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+        "lean4/AuthIncompleteness/Terminal.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "The result leaves three options (an unsound acceptance, an unsound rejection, or an unresolved case) and does not say any of them must occur for a particular predicate.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1350",
+        "closed_two_sided_terminalization_is_acceptance_complete"
+      ],
+      "see_also": [
+        "COMP-C3-VERDICT-SOUND",
+        "AUTH-G5C-TERMINALIZATION-CONSEQUENCE"
+      ]
+    },
+    {
+      "id": "AUTHF-TERMINAL-BOOL-FIXTURE",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record finite_closed_terminalizer_remains_possible claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "On Bool with validity equal to the bit, the terminalizer sending true to authorized and false to rejected is acceptance-sound, acceptance-complete, rejection-sound and closed.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+        "lean4/AuthIncompleteness/Terminal.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "A decidable one-bit predicate only; it shows closed terminalization is not forbidden without a no-decider premise.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1351",
+        "finite_closed_terminalizer_remains_possible"
+      ]
+    },
+    {
+      "id": "AUTHF-TAPE-CONTROL-REPORTS",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record same_halt_control_blocks_control_only_decider claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "In the tape-control model with cells blank and marked and outcomes advance, stay, halt, no function of the control outcome and no function of the always-unread report equals contentContract on every presentation, and the read token blank is given opposite verdicts by the two supplied semantic adapters.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+        "lean4/AuthIncompleteness/TapeControl.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "The contract and adapters are supplied examples; the model is not the full Turing-machine model.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1352",
+        "same_halt_control_blocks_control_only_decider"
+      ],
+      "see_also": [
+        "AUTH-TC0-TAPE-CONTROL-TYPING"
+      ]
+    },
+    {
+      "id": "AUTHF-HALT-NOT-POLICY",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record syntactic_halt_does_not_select_terminal_policy claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "In the DTM0 model, the tape-control model and the replay model, a halted or verified outcome receives different terminal values from two supplied policies: acceptHalted versus leaveAllOpen, acceptHalt versus rejectAll, and authorizeOnVerified versus leaveVerifiedOpen.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+        "lean4/AuthIncompleteness/DirectTM.lean",
+        "lean4/AuthIncompleteness/TapeControl.lean",
+        "lean4/AuthIncompleteness/Replay.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Existence of two policies only; no policy is selected or justified.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1353",
+        "syntactic_halt_does_not_select_terminal_policy"
+      ]
+    },
+    {
+      "id": "AUTHF-TRANSITION-INVARIANTS",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record transition_preserves_clean_terminal_contract claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "The four-configuration transition table maps every configuration to one that cleanTerminalContract accepts, so it preserves that contract, and it does not preserve markedCellContract because runningMarked is accepted while its successor runningBlank is not.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+        "lean4/AuthIncompleteness/TapeTransition.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Two supplied Boolean contracts on one finite table; nothing is said about transition systems in general.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1354",
+        "transition_preserves_clean_terminal_contract"
+      ],
+      "see_also": [
+        "AUTH-TC2-FINITE-TRANSITION-CONTRACT"
+      ]
+    },
+    {
+      "id": "AUTHF-TRANSITION-ADEQUACY",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record full_configuration_report_adequate_for_marked_cell_contract claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "On the four configurations the identity report is adequate for markedCellContract, whereas the control-outcome report is not, because haltedBlank and haltedMarked both report stay and the contract separates them, so no function of the control outcome decides the contract.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+        "lean4/AuthIncompleteness/TapeTransition.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
+      ],
+      "rust": [
+        "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation"
+      ],
+      "imported_structure": [],
+      "bottleneck": "A finite adequacy example; whether any report is adequate for a semantic property of arbitrary programs is not addressed.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1355",
+        "full_configuration_report_adequate_for_marked_cell_contract"
+      ]
+    },
+    {
+      "id": "AUTHF-REPLAY-BOUND-SUBMISSION",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record replayed_status_requires_bound_submission claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "In the finite structural replay model, if replay of a receipt on an observed submission returns replayed with some outcome, then the observed submission equals the submission bound in the receipt.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+        "lean4/AuthIncompleteness/Replay.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Equality is structural equality of a finite record, not a digest; verifier soundness and custody are not modelled.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1356",
+        "replayed_status_requires_bound_submission"
+      ]
+    },
+    {
+      "id": "AUTHF-REPLAY-SUBSTITUTIONS",
+      "stage": "COMPUTATION",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record self_pass_cannot_authorize_invalid_content claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
+      "statement": "Under authorizeTrueRoot, verify returns contractRejected for the invalid submission that sets selfPass, returns bindingRejected for the checker, contract-version and schema-version substitutions, issues a receipt that replays the valid submission as verified, and rejects the invalid payload as a substitution.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+        "lean4/AuthIncompleteness/Replay.lean"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Six rfl facts on five named submissions; the model does not prove that every substitution is caught.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1357",
+        "self_pass_cannot_authorize_invalid_content"
+      ]
+    },
+    {
+      "id": "AUTHF-LOGICAL-EXTERNALITY",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record physical_separation_neither_needed_nor_sufficient_for_toy_authorization claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For the presentation with identity report and equal source and evaluator sites, a report-only authorization exists; for the presentation with a Unit report and distinct sites, none exists.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
+        "lean4/AuthIncompleteness/Externality.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
+        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Site is an unused finite label; the statement carries no custody, security or independence content.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1358",
+        "physical_separation_neither_needed_nor_sufficient_for_toy_authorization"
+      ]
+    },
+    {
+      "id": "AUTHF-PD-EXTENSION-NONUNIQUE",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record primitive_interface_has_distinct_authorization_extensions claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "Over the minimal Bool analogue of a primitive difference with two unequal marks, identityExtension and rejectingExtension give different validity and terminal values at the same carrier point.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+        "lean4/AuthIncompleteness/PDModels.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
+        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
+        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
+        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "The analogue is not the J011 interface and no naturality statement about all primitive differences follows.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1359",
+        "primitive_interface_has_distinct_authorization_extensions"
+      ]
+    },
+    {
+      "id": "AUTHF-PD-QUOTIENT-BRIDGE",
+      "stage": "COMPUTATION",
+      "status": "OPEN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record pd_quotient_split_blocks_report_only_authorization claims PROVED_LEAN; audited status OPEN",
+      "statement": "For a primitive difference P and a Bool validity that differs on some ZeroRel P class, no function on the canonical quotient report pdProj P agrees with validity everywhere; a ZeroRel-constant validity has a quotient decision.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+        "lean4/AuthIncompleteness/PDBridge.lean",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+      ],
+      "lean": [
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision",
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "J011 candidate quotient interface: PrimitiveDifference, ZeroRel, ResidualQuotient, pdSetoid, pdProj, collapsePD"
+      ],
+      "bottleneck": "Not built here: the file imports J011_minimal_publication, whose source is absent from this repository, so the recorded proof is unreplayed.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1360",
+        "pd_quotient_split_blocks_report_only_authorization"
+      ]
+    },
+    {
+      "id": "AUTHF-REPLAY-PACKET-PYTHON",
+      "stage": "COMPUTATION",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-23 claims COMPUTATIONALLY_CHECKED; audited status COMPUTATIONALLY_CHECKED",
+      "statement": "A manifest binding eight artifacts by SHA-256 together with a four-row transition proposal, a contract and a leave-open policy verifies under the Rust port; it finds the clean-terminal contract preserved, the marked-cell contract violated at runningMarked and haltedMarked, the control-outcome report inadequate (haltedBlank and haltedMarked share stay), the route open_due_to_inadequate_report and the terminal open, and refuses 21 tamper mutations.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+        "code/rust/src/auth_incompleteness/replay_packet.rs"
+      ],
+      "lean": [],
+      "rust": [
+        "code/rust/src/auth_incompleteness/replay_packet.rs::invoke_replay_packet",
+        "code/rust/src/auth_incompleteness/replay_packet.rs::check_packet",
+        "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation",
+        "code/rust/src/auth_incompleteness/tests/replay_packet.rs::case_01_good_packet_verifies"
+      ],
+      "imported_structure": [],
+      "bottleneck": "Evaluator correspondence to the Lean model, SHA-256 collision resistance, runtime integrity and custody remain assumptions; the PowerShell runtime pin is not reproduced and the formal replay uses Lean v4.35.0 instead of the recorded v4.32.2.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1361",
+        "AUTHF-23"
+      ]
+    },
+    {
+      "id": "AUTHF-CARRIER-ADMISSION-GATE",
+      "stage": "COMPUTATION",
+      "status": "OPEN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-24 claims OPEN; audited status OPEN",
+      "statement": "The recovered candidate record stays globally open: for AIT-DTM0 only syntax, execution semantics, adequacy and replay closure are partial and universality, extensionality, nontriviality and effective reduction are open, and PO-022, PO-023 and AIT-PACKET4 are open; the validator refuses any selection or admission.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json",
+        "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+      ],
+      "lean": [
+        "lean4/CarrierAdmissionGate.lean::directCeilings",
+        "lean4/CarrierAdmissionGate.lean::directNotSelected"
+      ],
+      "rust": [
+        "code/rust/src/auth_incompleteness/carrier_candidates.rs::validate_record",
+        "code/rust/src/auth_incompleteness/carrier_candidates.rs::mutation_cases",
+        "code/rust/src/auth_incompleteness/tests/carrier_candidates.rs::record_is_globally_open_and_selects_nothing"
+      ],
+      "imported_structure": [],
+      "bottleneck": "Adequacy, replay closure, extensionality, nontriviality and effective reduction stay outside this slice. The other three candidate identifiers stay outside it. A frozen carrier and a Rice-style claim stay open. The structural validator over the whole JSON record stays with the cited Rust check.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1362",
+        "AUTHF-24"
+      ],
+      "see_also": [
+        "AUTH-G5B-CARRIER-ADMISSION-GATE"
+      ]
+    },
+    {
+      "id": "AUTHF-RICE-GODEL-OPEN",
+      "stage": "COMPUTATION",
+      "status": "OPEN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-25 claims OPEN; audited status OPEN",
+      "statement": "No recovered declaration states Rice's theorem, a halting-problem reduction, Goedel's second incompleteness theorem or the LLM corollary; the only link toward them is the class-relative transport with a supplied no-decider premise, which the recovery-time MathlibBridge file instantiates for halting only.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Instantiate the transport for a nontrivial extensional property of encoded programs with Mathlib's ComputablePred.rice and a computable reduction from the DTM0 carrier before any such claim.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1363",
+        "AUTHF-25"
+      ],
+      "see_also": [
+        "TFQ-0330",
+        "AUTH-G5-GLOBAL-COMPUTABILITY-LIFT",
+        "COMP-C7-NF-REACH-UNDECIDABLE"
+      ]
+    },
+    {
+      "id": "AUTHF-DTM0-SIMULATION-OPEN",
+      "stage": "COMPUTATION",
+      "status": "OPEN",
+      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-26 claims OPEN; audited status OPEN",
+      "statement": "DTM0 has no simulation theorem, no machine that runs encoded machines, no input or configuration encoding, no parser-to-execution agreement and no equivalence with Mathlib's Turing.TM0 or with Nat.Partrec.Code; its fuel-bounded evaluator decides only bounded runs.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "A faithful comparison needs a finite-support tape restriction, the stay move split into Mathlib's move-or-write statements, and a halting predicate such as exists fuel with execute returning halted.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1364",
+        "AUTHF-26"
+      ],
+      "see_also": [
+        "COMP-C5-CLOSURES-HALTING",
+        "AUTH-DTM2-INPUT-REQUEST-PLANNED"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-TC0-TAPE-CONTROL-TYPING"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:31",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:401-447",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:124-147",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:178-205"
+      ],
+      "id": "TFQ-1328",
+      "lean4": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy"
+      ],
+      "local_id": "AUTH-TC0-TAPE-CONTROL-TYPING",
+      "name": "Read token, halt outcome and terminal policy are separate carriers in a two-presentation tape-control model",
+      "obligation": "State the same four facts for a general tape alphabet and head position; the content contract is chosen to separate the two presentations, so the result exhibits a split fiber and does not derive one.",
+      "parent_id": "TFQ-0433",
+      "python": [],
+      "record_status": "COMPUTATIONAL_CONTROL",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "On the fixed carrier of two halting presentations that differ only in the scanned cell (blank or marked), a control-only report does not determine the supplied content contract, an unread report does not determine it either, one read token admits two supplied semantic adapters, and one halt outcome admits two supplied terminal policies.",
+      "uuid": "ef745c54-d1c7-5790-88a4-911d984857bb"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-TC2-FINITE-TRANSITION-CONTRACT"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:33",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:448-457",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:148-187",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:225-251"
+      ],
+      "id": "TFQ-1329",
+      "lean4": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract"
+      ],
+      "local_id": "AUTH-TC2-FINITE-TRANSITION-CONTRACT",
+      "name": "Four-configuration transition table: one supplied contract preserved, one fails on a countertrace",
+      "obligation": "Replace the enumerated carrier by an actual tape and head, and replace the contracts, which were written to produce the countertrace, by contracts stated independently of the table.",
+      "parent_id": "TFQ-1328",
+      "python": [],
+      "record_status": "COMPUTATIONAL_CONTROL",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "In a table over the four configurations running-blank, running-marked, halted-blank and halted-marked that exposes advance, stay and halt, the supplied clean-terminal contract is preserved, the supplied marked-cell contract fails from running-marked, the identity report is adequate for the marked-cell contract, and the control-only report is not.",
+      "uuid": "bfd6e5b9-8d16-519c-8683-963ca70dc20c"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-DTM0-FINITE-RULE-MACHINE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:34",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:459-468",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:189-208",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:396-421",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md:34-99"
+      ],
+      "id": "TFQ-1330",
+      "lean4": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt"
+      ],
+      "local_id": "AUTH-DTM0-FINITE-RULE-MACHINE",
+      "name": "Direct finite-rule machine with total tape, first-match lookup and fuel-bounded evaluation",
+      "obligation": "Relate the model to Mathlib Turing.TM0 by restricting initial tapes to finite support, splitting write-and-move rules into two steps and merging halted with stuck, then prove step simulation; no universality, extensional property or reduction is established here.",
+      "parent_id": "TFQ-1329",
+      "python": [],
+      "record_status": "DEFINITION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "A machine is a designated halt state with an ordered finite rule list over natural-number states, the symbols blank and marked, and the moves left, right and stay; a step returns halted exactly when the state is the halt state, stuck when no rule matches, and otherwise applies the first matching rule; execute iterates at most the given fuel and returns halted, stuck or fuel exhausted with the last configuration.",
+      "uuid": "6d41ceba-c25e-5c42-823a-199c0cdfe435"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-FUEL-EXHAUSTION-TYPED-STOP"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:459-468",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md:47-58",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:396-421"
+      ],
+      "id": "TFQ-1331",
+      "lean4": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck"
+      ],
+      "local_id": "AUTH-FUEL-EXHAUSTION-TYPED-STOP",
+      "name": "Fuel exhaustion is a typed bounded-run outcome and is not a non-halting verdict",
+      "obligation": "Apply the same three-way typing to the declared-bound runs of the Genesis continuation: a run stopped at the guard or the bound stays unresolved, neither closed nor diverging, until a longer run or a proof decides it.",
+      "parent_id": "TFQ-0501",
+      "python": [],
+      "record_status": "DEFINITION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "A bounded evaluator has three terminal outcomes, halted, stuck and fuel exhausted; the fuel-exhausted outcome records only that the budget ended and is never read as divergence, and a looping fixture exhausts a budget of one step without any claim about whether it halts.",
+      "uuid": "7a39ede7-185f-5ae7-a03a-dcb3085c38f3"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:35",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:470-479",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:210-237",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm1_token_code_update_packet.md:26-53"
+      ],
+      "id": "TFQ-1332",
+      "lean4": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+      ],
+      "local_id": "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP",
+      "name": "Finite natural-number token code for finite-rule machines with a decoder-after-encoder round trip",
+      "obligation": "No converse (encoding after decoding), no source-byte format, no configuration or input encoding and no agreement between parsed code and execution is established; the token alphabet is the natural numbers, so passing to the two-symbol tape alphabet needs a prefix-code argument, since free monoids on alphabets of different sizes are not isomorphic.",
+      "parent_id": "TFQ-1330",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For every finite-rule machine, decoding the token list that encodes it (the halt-state token followed by five-token frames of state, scanned tag, next state, written tag and move tag) returns that machine, and the all-consuming decoder returns none on the empty list, a truncated frame, an invalid symbol tag and an invalid move tag in the four named fixtures.",
+      "uuid": "c33078f8-b30a-5caf-af59-4f66b7f36ec3"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-DTM2-INPUT-REQUEST-PLANNED"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md:26-72",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md:122-144"
+      ],
+      "id": "TFQ-1333",
+      "lean4": [
+        "lean4/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
+        "lean4/ComputabilityDtm2InputRequestPlanned.lean::zeroHeadDiffersFromHeader"
+      ],
+      "local_id": "AUTH-DTM2-INPUT-REQUEST-PLANNED",
+      "name": "One closed length-delimited request and one missing header",
+      "obligation": "An encoder and decoder for a request other than this closed list, the remaining named targets in the update packet, and result-level agreement with a bounded evaluator stay open. Configuration snapshots and step-by-step trace agreement stay open. No custody reading and no authorization reading are in this record.",
+      "parent_id": "TFQ-1332",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "The update packet plans a request code made of a fuel token, a machine-code length, one machine segment and an input word, whose code-level evaluator decodes the request and calls the bounded evaluator on the declared initial input, with seven named target theorems.",
+      "uuid": "367fdae7-b18d-593b-97cc-750904c97fc1"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-G5A-CLASS-RELATIVE-TRANSPORT"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:39",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:317-327",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:335-361"
+      ],
+      "id": "TFQ-1334",
+      "lean4": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider"
+      ],
+      "local_id": "AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
+      "name": "A no-decider boundary transports through a validity-preserving reduction and a closed decision class",
+      "obligation": "Instantiate the allowed classes with ComputablePred on a code type, take the halting problem as the source predicate and prove closure under the reduction; the declaration supplies none of the three.",
+      "parent_id": "TFQ-0330",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "If a map from a source predicate into proposal validity preserves the predicate exactly, and the allowed proposal deciders are closed under precomposition with that map, then a source predicate with no allowed total decider gives a proposal predicate with no allowed total decider.",
+      "uuid": "64e18301-c58c-5d49-9e17-245d2cdfc08a"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-G5C-TERMINALIZATION-CONSEQUENCE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:40",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:329-347",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:363-395",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_g5c_terminalization_update_packet.md:26-41"
+      ],
+      "id": "TFQ-1335",
+      "lean4": [
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible"
+      ],
+      "local_id": "AUTH-G5C-TERMINALIZATION-CONSEQUENCE",
+      "name": "Under a no-total-decider premise no terminalizer is closed, two-sided sound and in the allowed class",
+      "obligation": "The no-total-decider premise and the class membership of the acceptance bit are hypotheses that no program carrier supplies yet; the result does not say that every terminalizer must return unresolved, and it uses three terminal values where TFQ-0330 names five.",
+      "parent_id": "TFQ-0330",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "Given an allowed class with no total decider for a validity predicate, no terminalizer whose authorized bit lies in the class is both acceptance-sound and acceptance-complete, and none is acceptance-sound, rejection-sound and never unresolved; a two-valued Boolean fixture is closed, sound and complete.",
+      "uuid": "1c1bd583-8d70-5b2d-9720-5aaae4964e8b"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-G5B-CARRIER-ADMISSION-GATE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:41",
+        "atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md:52-93",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:449-473",
+        "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml:228-247"
+      ],
+      "id": "TFQ-1336",
+      "lean4": [],
+      "local_id": "AUTH-G5B-CARRIER-ADMISSION-GATE",
+      "name": "A program carrier is admitted for an undecidability claim only with eight frozen fields",
+      "obligation": "None of the eight fields is closed by the source: DTM0 and DTM1 are partial on syntax, execution and replay only, and the candidate inventory records admission as open.",
+      "parent_id": "TFQ-1332",
+      "python": [],
+      "record_status": "DEFINITION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "A program carrier is admitted for a global undecidability claim only when syntax and encodings, execution semantics, a universality witness, an extensional property, positive and negative nontriviality witnesses, an effective reduction, the split between adequacy and authorization, and replay closure are all frozen in one record.",
+      "uuid": "ae809104-8484-577d-8e27-5d9380d2bf59"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-RICE-THEOREM-IMPORT"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:44",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:305-315",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:331-344"
+      ],
+      "id": "TFQ-1337",
+      "lean4": [
+        "lean4/ComputabilityRiceTheoremImport.lean::beh00",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh01",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh10",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh11",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh20",
+        "lean4/ComputabilityRiceTheoremImport.lean::beh21",
+        "lean4/ComputabilityRiceTheoremImport.lean::id0",
+        "lean4/ComputabilityRiceTheoremImport.lean::id1",
+        "lean4/ComputabilityRiceTheoremImport.lean::id2",
+        "lean4/ComputabilityRiceTheoremImport.lean::z0",
+        "lean4/ComputabilityRiceTheoremImport.lean::z1",
+        "lean4/ComputabilityRiceTheoremImport.lean::z2"
+      ],
+      "local_id": "AUTH-RICE-THEOREM-IMPORT",
+      "name": "Rice theorem imported for the programs of a Turing-complete language",
+      "obligation": "Rice's theorem for the programs of a Turing-complete language stays a citation. No declaration here states that no total computable procedure is sound and complete for a nontrivial extensional property. Mathlib ComputablePred.rice and rice₂ are not instantiated, and no semantic property of Nat.Partrec.Code is named. This three-code table does not decide an infinite language.",
+      "parent_id": "TFQ-1336",
+      "python": [
+        "dag/derivations/29_computation/checks/auth-rice-theorem-import.py::check"
+      ],
+      "record_status": "IMPORTED_ASSUMPTION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "No total computable procedure is sound and complete for a nontrivial extensional property of the programs of a Turing-complete language (Rice 1953); the source cites the theorem with its hypotheses and does not formalize it.",
+      "uuid": "f1973d5e-4392-5e98-b961-8dc120fb9f02"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-G5-GLOBAL-COMPUTABILITY-LIFT"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:44",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:475-502",
+        "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml:248-260"
+      ],
+      "id": "TFQ-1338",
+      "lean4": [],
+      "local_id": "AUTH-G5-GLOBAL-COMPUTABILITY-LIFT",
+      "name": "Global computability lift for an admitted carrier and a nontrivial extensional property",
+      "obligation": "Choose the carrier, define the property by program behavior, give the satisfying and failing programs, prove the many-one reduction and the closure of the decision class, and cite rice₂ and halting_problem.",
+      "parent_id": "TFQ-1337",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For an admitted program carrier and a nontrivial extensional property, a total computable sound and complete authorizer would decide that property; the lift is a stated target in the source and has no local theorem.",
+      "uuid": "4501578a-7ef4-5ebd-a612-135e406c057e"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTH-BLIND-DERIVATION-PROTOCOL"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:32",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:52-69",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:375-411",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:207-223"
+      ],
+      "id": "TFQ-1339",
+      "lean4": [],
+      "local_id": "AUTH-BLIND-DERIVATION-PROTOCOL",
+      "name": "Frozen blind-derivation protocol for a run from Primitive Difference toward computation",
+      "obligation": "Apply the protocol to the Genesis to computability derivation and keep recovered material out of any run meant to be blind until that run is sealed.",
+      "parent_id": "TFQ-0486",
+      "python": [],
+      "record_status": "DEFINITION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "A derivation run toward computation is a proposal source: its prompt, model, tools, repository state, available context and outputs are frozen, every notion is labeled input, definition, theorem, example or open assumption, each lift carries a positive witness and a failed-descent control, and literature comparison happens only after sealing; isolation records provenance and does not show novelty or validity.",
+      "uuid": "88dd2bc7-f46c-5fed-a0d7-d144af5c375c"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-DTM0-RULE-MACHINE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+        "lean4/AuthIncompleteness/DirectTM.lean:44-50",
+        "lean4/AuthIncompleteness/DirectTM.lean:57-60",
+        "lean4/AuthIncompleteness/DirectTM.lean:64-66",
+        "lean4/AuthIncompleteness/DirectTM.lean:70-74",
+        "lean4/AuthIncompleteness/DirectTM.lean:91-92",
+        "lean4/AuthIncompleteness/DirectTM.lean:120-126",
+        "lean4/AuthIncompleteness/DirectTM.lean:130-140",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:84-84"
+      ],
+      "id": "TFQ-1340",
+      "lean4": [
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Rule",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Configuration",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.StepResult",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.lookup",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.isDeclaredHalt"
+      ],
+      "local_id": "AUTHF-DTM0-RULE-MACHINE",
+      "name": "DTM0 finite-rule machine with total integer tape and fuel-bounded evaluator",
+      "obligation": "The definition carries no input encoding, no unbounded-run semantics, no halting predicate and no comparison with Mathlib Turing.TM0; fuel exhaustion is a bounded-evaluator result and not non-halting.",
+      "parent_id": "TFQ-0390",
+      "python": [],
+      "record_status": "DEFINITION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "A DTM0 machine is a designated halt state with a finite, left-biased list of rows (state, scanned symbol, next state, written symbol, move) over the two-symbol alphabet blank and marked; a configuration is a state, an integer head and a total tape Int to symbol; execute runs at most the stated fuel and returns halted, stuck or fuelExhausted.",
+      "uuid": "6663ba06-58d1-5366-9770-a1e86c8d3f36"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-DTM0-HALT-IFF-STATE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+        "lean4/AuthIncompleteness/DirectTM.lean:206-214",
+        "lean4/AuthIncompleteness/DirectTM.lean:218-227"
+      ],
+      "id": "TFQ-1341",
+      "lean4": [
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt"
+      ],
+      "local_id": "AUTHF-DTM0-HALT-IFF-STATE",
+      "name": "DTM0 step reports halted exactly in the designated halt state",
+      "obligation": "This fixes what a declared halt means in DTM0; it is not a statement about halting of runs and selects no terminal policy.",
+      "parent_id": "TFQ-1340",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For every DTM0 machine and configuration, step returns halted exactly when the configuration's state equals the machine's halt state, and execute then returns halted at every fuel budget.",
+      "uuid": "c79dfaa4-8bc9-5de9-89b2-b8be73b7d2ef"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-DTM0-FIXTURES"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+        "lean4/AuthIncompleteness/DirectTM.lean:230-233",
+        "lean4/AuthIncompleteness/DirectTM.lean:236-239",
+        "lean4/AuthIncompleteness/DirectTM.lean:256-258",
+        "lean4/AuthIncompleteness/DirectTM.lean:243-245",
+        "lean4/AuthIncompleteness/DirectTM.lean:249-252"
+      ],
+      "id": "TFQ-1342",
+      "lean4": [
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel"
+      ],
+      "local_id": "AUTHF-DTM0-FIXTURES",
+      "name": "DTM0 write-and-halt, stuck and self-loop fixtures",
+      "obligation": "The self-loop result is exhaustion of one unit of fuel; no theorem says the loop never halts, and no fixture exceeds three rows.",
+      "parent_id": "TFQ-1340",
+      "python": [],
+      "record_status": "COMPUTATIONAL_CONTROL",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "On the three named fixtures, writeAndHaltMachine writes a mark and reaches its halt state in one transition, the empty-rule machine is stuck at its first step, and the one-row self-loop machine returns fuelExhausted with the looped configuration after one unit of fuel.",
+      "uuid": "dda06413-ec14-5597-a82c-00e5566d2ef5"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-DTM1-TOKEN-GRAMMAR"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+        "lean4/AuthIncompleteness/TokenCode.lean:65-67",
+        "lean4/AuthIncompleteness/TokenCode.lean:70-72",
+        "lean4/AuthIncompleteness/TokenCode.lean:76-92",
+        "lean4/AuthIncompleteness/TokenCode.lean:96-97",
+        "lean4/AuthIncompleteness/TokenCode.lean:100-105"
+      ],
+      "id": "TFQ-1343",
+      "lean4": [
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRule"
+      ],
+      "local_id": "AUTHF-DTM1-TOKEN-GRAMMAR",
+      "name": "DTM1 List Nat token grammar for DTM0 machines",
+      "obligation": "Tokens are natural numbers, not bytes; there is no configuration or input encoding and no parser-to-execution agreement.",
+      "parent_id": "TFQ-1340",
+      "python": [],
+      "record_status": "DEFINITION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "A machine code is the halt-state token followed by complete five-token frames (state, scanned tag, next state, written tag, move tag) with tags 0 and 1 for symbols and 0, 1, 2 for moves; decodeMachine consumes the whole list and returns none on an empty list, a truncated frame or an invalid tag.",
+      "uuid": "63a32569-6c1a-578d-85c6-67dcab82e2e9"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-DTM1-ROUNDTRIP"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+        "lean4/AuthIncompleteness/TokenCode.lean:108-110",
+        "lean4/AuthIncompleteness/TokenCode.lean:113-115",
+        "lean4/AuthIncompleteness/TokenCode.lean:118-127",
+        "lean4/AuthIncompleteness/TokenCode.lean:131-135"
+      ],
+      "id": "TFQ-1344",
+      "lean4": [
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove"
+      ],
+      "local_id": "AUTHF-DTM1-ROUNDTRIP",
+      "name": "DTM1 decode after encode recovers every DTM0 machine",
+      "obligation": "Only decode after encode is stated; injectivity of decode on arbitrary lists and encode after decode are not stated.",
+      "parent_id": "TFQ-1343",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For every DTM0 machine m, decodeMachine (encodeMachine m) = some m, supported by the tag round trips decodeTapeSymbol_encodeTapeSymbol and decodeMove_encodeMove and the rule-list round trip decodeRules_encodeRules.",
+      "uuid": "4f103df4-f582-5ae1-8f3b-b65f09b5face"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-DTM1-MALFORMED-CODES"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+        "lean4/AuthIncompleteness/TokenCode.lean:138-140",
+        "lean4/AuthIncompleteness/TokenCode.lean:143-145",
+        "lean4/AuthIncompleteness/TokenCode.lean:148-150",
+        "lean4/AuthIncompleteness/TokenCode.lean:153-155"
+      ],
+      "id": "TFQ-1345",
+      "lean4": [
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "lean4/AuthIncompleteness/TokenCode.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+      ],
+      "local_id": "AUTHF-DTM1-MALFORMED-CODES",
+      "name": "DTM1 rejects empty, truncated and invalid-tag codes",
+      "obligation": "Four named inputs only; no theorem characterizes the full domain of decodeMachine.",
+      "parent_id": "TFQ-1343",
+      "python": [],
+      "record_status": "COMPUTATIONAL_CONTROL",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "decodeMachine returns none on the four named lists [], [0,0,0,1], [0,0,2,1,0,0] and [0,0,0,1,0,3].",
+      "uuid": "9aca2c0f-5175-56af-a9a2-d72215733b8d"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-SELF-RECEIPT-TOY"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md",
+        "lean4/AuthIncompleteness/Core.lean:78-82",
+        "lean4/AuthIncompleteness/Core.lean:86-90",
+        "lean4/AuthIncompleteness/Core.lean:97-100",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:78-78"
+      ],
+      "id": "TFQ-1346",
+      "lean4": [
+        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
+        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_blocks_authorization",
+        "lean4/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.complete_receipt_decides_toy_contract"
+      ],
+      "local_id": "AUTHF-SELF-RECEIPT-TOY",
+      "name": "A constant receipt cannot decide a one-bit packet contract",
+      "obligation": "A toy instance of the split-fibre obstruction; it says nothing about receipts in general.",
+      "parent_id": "TFQ-0556",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For the one-bit Packet type with validity equal to its bit, no function from Unit to Bool satisfies authorize (receipt p) = valid p for all p, while the identity report admits such a function.",
+      "uuid": "7229d671-9721-595f-bc54-40d1ad3867c2"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-CLASS-RELATIVE-TRANSPORT"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+        "lean4/AuthIncompleteness/GlobalLift.lean:35-37",
+        "lean4/AuthIncompleteness/GlobalLift.lean:41-43",
+        "lean4/AuthIncompleteness/GlobalLift.lean:47-50",
+        "lean4/AuthIncompleteness/GlobalLift.lean:54-60",
+        "lean4/AuthIncompleteness/GlobalLift.lean:64-81",
+        "lean4/AuthIncompleteness/GlobalLift.lean:86-97"
+      ],
+      "id": "TFQ-1347",
+      "lean4": [
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.Decides",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
+        "lean4/AuthIncompleteness/GlobalLift.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer"
+      ],
+      "local_id": "AUTHF-CLASS-RELATIVE-TRANSPORT",
+      "name": "Class-relative transport of a no-total-decider premise through a reduction",
+      "obligation": "The allowed classes and the source no-decider premise are supplied; no computability class, halting-style source theorem or Rice reduction is instantiated.",
+      "parent_id": "TFQ-0497",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "Given a map from source instances to proposals that preserves the source predicate as proposal validity, and closure of the allowed proposal deciders under precomposition with that map, a source predicate with no allowed total decider yields a proposal validity predicate with no allowed total decider.",
+      "uuid": "801567b7-ae86-5f89-9514-bc5eccae3bbb"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-MATHLIB-HALTING-BRIDGE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+        "lean4/AuthIncompleteness/MathlibBridge.lean:32-39",
+        "lean4/AuthIncompleteness/MathlibBridge.lean:42-47",
+        "lean4/AuthIncompleteness/MathlibBridge.lean:51-57",
+        "lean4/AuthIncompleteness/MathlibBridge.lean:66-69",
+        "atlas/archive/papers/foundations/authorization_incompleteness/FORMAL_RECOVERY_NOTES.md:85-91"
+      ],
+      "id": "TFQ-1348",
+      "lean4": [
+        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
+        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
+        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
+        "lean4/AuthIncompleteness/MathlibBridge.lean::AuthorizationIncompleteness.MathlibBridge.halting_transport_instance"
+      ],
+      "local_id": "AUTHF-MATHLIB-HALTING-BRIDGE",
+      "name": "Class-relative transport instantiated with Mathlib computability for halting",
+      "obligation": "Halting is the only source predicate instantiated; no Rice instance, no extensional property of encoded DTM0 programs and no computable reduction from DTM0 to Nat.Partrec.Code is given.",
+      "parent_id": "TFQ-1347",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "With Computable as the allowed class on both sides, a source predicate with no computable total decider and a computable validity-preserving map give proposal validity with no computable total decider; for the source predicate that program c halts on input n this is Mathlib's ComputablePred.halting_problem.",
+      "uuid": "7d002ddd-7a8f-5eaa-bc76-f0054d49bcea"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-TERMINAL-ACCEPT-BIT"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+        "lean4/AuthIncompleteness/Terminal.lean:80-84",
+        "lean4/AuthIncompleteness/Terminal.lean:88-101",
+        "lean4/AuthIncompleteness/Terminal.lean:106-116"
+      ],
+      "id": "TFQ-1349",
+      "lean4": [
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization"
+      ],
+      "local_id": "AUTHF-TERMINAL-ACCEPT-BIT",
+      "name": "An acceptance-sound and acceptance-complete terminalizer yields a total decider",
+      "obligation": "The no-total-decider premise and the membership of the acceptance bit in the allowed class are hypotheses; neither is discharged.",
+      "parent_id": "TFQ-1347",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For a terminalizer into authorized, rejected, unresolved that is acceptance-sound and acceptance-complete for a validity predicate, the Boolean that is true exactly on authorized decides the predicate; if that Boolean lies in an allowed class with no total decider, the terminalizer cannot be both.",
+      "uuid": "a9a3cae0-2761-5df2-9d13-3dfa45dc3cf7"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-TERMINAL-CLOSED-TWO-SIDED"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+        "lean4/AuthIncompleteness/Terminal.lean:120-132",
+        "lean4/AuthIncompleteness/Terminal.lean:139-151"
+      ],
+      "id": "TFQ-1350",
+      "lean4": [
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization"
+      ],
+      "local_id": "AUTHF-TERMINAL-CLOSED-TWO-SIDED",
+      "name": "A rejection-sound terminalizer with no unresolved case is acceptance-complete",
+      "obligation": "The result leaves three options (an unsound acceptance, an unsound rejection, or an unresolved case) and does not say any of them must occur for a particular predicate.",
+      "parent_id": "TFQ-1349",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "If a terminalizer never rejects a valid proposal and never returns unresolved, every valid proposal is authorized; with an allowed acceptance bit and no allowed total decider, acceptance-soundness, rejection-soundness and closure cannot all hold.",
+      "uuid": "3be2a22c-07d4-51a9-8292-5ac9b3b2c709"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-TERMINAL-BOOL-FIXTURE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+        "lean4/AuthIncompleteness/Terminal.lean:155-155",
+        "lean4/AuthIncompleteness/Terminal.lean:160-162",
+        "lean4/AuthIncompleteness/Terminal.lean:187-195"
+      ],
+      "id": "TFQ-1351",
+      "lean4": [
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+        "lean4/AuthIncompleteness/Terminal.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity"
+      ],
+      "local_id": "AUTHF-TERMINAL-BOOL-FIXTURE",
+      "name": "A closed two-sided sound terminalizer exists for the Bool predicate",
+      "obligation": "A decidable one-bit predicate only; it shows closed terminalization is not forbidden without a no-decider premise.",
+      "parent_id": "TFQ-1350",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "On Bool with validity equal to the bit, the terminalizer sending true to authorized and false to rejected is acceptance-sound, acceptance-complete, rejection-sound and closed.",
+      "uuid": "2e242839-3a6f-5554-8cf0-eae2b8d94e62"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-TAPE-CONTROL-REPORTS"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+        "lean4/AuthIncompleteness/TapeControl.lean:154-157",
+        "lean4/AuthIncompleteness/TapeControl.lean:149-152",
+        "lean4/AuthIncompleteness/TapeControl.lean:166-178",
+        "lean4/AuthIncompleteness/TapeControl.lean:182-194",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:82-82"
+      ],
+      "id": "TFQ-1352",
+      "lean4": [
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract"
+      ],
+      "local_id": "AUTHF-TAPE-CONTROL-REPORTS",
+      "name": "Control-only and unread reports cannot decide the tape-control content contract",
+      "obligation": "The contract and adapters are supplied examples; the model is not the full Turing-machine model.",
+      "parent_id": "TFQ-1340",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "In the tape-control model with cells blank and marked and outcomes advance, stay, halt, no function of the control outcome and no function of the always-unread report equals contentContract on every presentation, and the read token blank is given opposite verdicts by the two supplied semantic adapters.",
+      "uuid": "9d83948d-8004-5438-8f6a-5baad159af00"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-HALT-NOT-POLICY"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+        "lean4/AuthIncompleteness/DirectTM.lean:261-264",
+        "lean4/AuthIncompleteness/TapeControl.lean:159-162",
+        "lean4/AuthIncompleteness/Replay.lean:281-284"
+      ],
+      "id": "TFQ-1353",
+      "lean4": [
+        "lean4/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
+        "lean4/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification"
+      ],
+      "local_id": "AUTHF-HALT-NOT-POLICY",
+      "name": "A syntactic halt or verified outcome does not select a terminal policy",
+      "obligation": "Existence of two policies only; no policy is selected or justified.",
+      "parent_id": "TFQ-1340",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "In the DTM0 model, the tape-control model and the replay model, a halted or verified outcome receives different terminal values from two supplied policies: acceptHalted versus leaveAllOpen, acceptHalt versus rejectAll, and authorizeOnVerified versus leaveVerifiedOpen.",
+      "uuid": "0beeec00-18e6-5f31-92b2-e08a24f0660a"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-TRANSITION-INVARIANTS"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+        "lean4/AuthIncompleteness/TapeTransition.lean:119-125",
+        "lean4/AuthIncompleteness/TapeTransition.lean:129-132",
+        "lean4/AuthIncompleteness/TapeTransition.lean:136-139",
+        "lean4/AuthIncompleteness/TapeTransition.lean:142-147",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:83-83"
+      ],
+      "id": "TFQ-1354",
+      "lean4": [
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract"
+      ],
+      "local_id": "AUTHF-TRANSITION-INVARIANTS",
+      "name": "Four-configuration table: one preserved contract and one violated contract",
+      "obligation": "Two supplied Boolean contracts on one finite table; nothing is said about transition systems in general.",
+      "parent_id": "TFQ-1340",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "The four-configuration transition table maps every configuration to one that cleanTerminalContract accepts, so it preserves that contract, and it does not preserve markedCellContract because runningMarked is accepted while its successor runningBlank is not.",
+      "uuid": "3d0738ce-b5bc-51fe-b0d9-9a4faa735722"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-TRANSITION-ADEQUACY"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+        "lean4/AuthIncompleteness/TapeTransition.lean:159-171",
+        "lean4/AuthIncompleteness/TapeTransition.lean:175-180",
+        "lean4/AuthIncompleteness/TapeTransition.lean:185-189",
+        "lean4/AuthIncompleteness/TapeTransition.lean:194-202"
+      ],
+      "id": "TFQ-1355",
+      "lean4": [
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
+        "lean4/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
+      ],
+      "local_id": "AUTHF-TRANSITION-ADEQUACY",
+      "name": "Full-configuration report is adequate for the marked-cell contract; the control report is not",
+      "obligation": "A finite adequacy example; whether any report is adequate for a semantic property of arbitrary programs is not addressed.",
+      "parent_id": "TFQ-1354",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "On the four configurations the identity report is adequate for markedCellContract, whereas the control-outcome report is not, because haltedBlank and haltedMarked both report stay and the contract separates them, so no function of the control outcome decides the contract.",
+      "uuid": "9d58dcdb-813e-5476-b95f-a2ce51b17755"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-REPLAY-BOUND-SUBMISSION"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+        "lean4/AuthIncompleteness/Replay.lean:148-151",
+        "lean4/AuthIncompleteness/Replay.lean:162-169",
+        "lean4/AuthIncompleteness/Replay.lean:270-279",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:86-86"
+      ],
+      "id": "TFQ-1356",
+      "lean4": [
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt"
+      ],
+      "local_id": "AUTHF-REPLAY-BOUND-SUBMISSION",
+      "name": "Replay succeeds only on the submission bound in the receipt",
+      "obligation": "Equality is structural equality of a finite record, not a digest; verifier soundness and custody are not modelled.",
+      "parent_id": "TFQ-0486",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "In the finite structural replay model, if replay of a receipt on an observed submission returns replayed with some outcome, then the observed submission equals the submission bound in the receipt.",
+      "uuid": "df1f8f67-1185-5d7d-821a-47adbc763683"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-REPLAY-SUBSTITUTIONS"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+        "lean4/AuthIncompleteness/Replay.lean:244-246",
+        "lean4/AuthIncompleteness/Replay.lean:248-250",
+        "lean4/AuthIncompleteness/Replay.lean:252-254",
+        "lean4/AuthIncompleteness/Replay.lean:256-258",
+        "lean4/AuthIncompleteness/Replay.lean:260-263",
+        "lean4/AuthIncompleteness/Replay.lean:265-268"
+      ],
+      "id": "TFQ-1357",
+      "lean4": [
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
+        "lean4/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution"
+      ],
+      "local_id": "AUTHF-REPLAY-SUBSTITUTIONS",
+      "name": "Finite replay model rejects self-pass and substituted checker, contract and schema",
+      "obligation": "Six rfl facts on five named submissions; the model does not prove that every substitution is caught.",
+      "parent_id": "TFQ-1356",
+      "python": [],
+      "record_status": "COMPUTATIONAL_CONTROL",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "Under authorizeTrueRoot, verify returns contractRejected for the invalid submission that sets selfPass, returns bindingRejected for the checker, contract-version and schema-version substitutions, issues a receipt that replays the valid submission as verified, and rejects the invalid payload as a substitution.",
+      "uuid": "067a3297-adf1-5a74-a0b4-2ec6be834fee"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-LOGICAL-EXTERNALITY"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
+        "lean4/AuthIncompleteness/Externality.lean:67-71",
+        "lean4/AuthIncompleteness/Externality.lean:92-95",
+        "lean4/AuthIncompleteness/Externality.lean:99-105",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:81-81"
+      ],
+      "id": "TFQ-1358",
+      "lean4": [
+        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
+        "lean4/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize"
+      ],
+      "local_id": "AUTHF-LOGICAL-EXTERNALITY",
+      "name": "Site labels: co-location is enough and separation is not",
+      "obligation": "Site is an unused finite label; the statement carries no custody, security or independence content.",
+      "parent_id": "TFQ-0556",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For the presentation with identity report and equal source and evaluator sites, a report-only authorization exists; for the presentation with a Unit report and distinct sites, none exists.",
+      "uuid": "b53e60b9-c729-5795-afd9-28ccba9f389f"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-PD-EXTENSION-NONUNIQUE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+        "lean4/AuthIncompleteness/PDModels.lean:36-42",
+        "lean4/AuthIncompleteness/PDModels.lean:60-62",
+        "lean4/AuthIncompleteness/PDModels.lean:66-68",
+        "lean4/AuthIncompleteness/PDModels.lean:84-95",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:79-79"
+      ],
+      "id": "TFQ-1359",
+      "lean4": [
+        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
+        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
+        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
+        "lean4/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive"
+      ],
+      "local_id": "AUTHF-PD-EXTENSION-NONUNIQUE",
+      "name": "Two authorization extensions over one Bool primitive-difference analogue",
+      "obligation": "The analogue is not the J011 interface and no naturality statement about all primitive differences follows.",
+      "parent_id": "TFQ-0332",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "Over the minimal Bool analogue of a primitive difference with two unequal marks, identityExtension and rejectingExtension give different validity and terminal values at the same carrier point.",
+      "uuid": "909c7083-1b4e-5309-b0df-6a0ba9b77575"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-PD-QUOTIENT-BRIDGE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+        "lean4/AuthIncompleteness/PDBridge.lean:56-67",
+        "lean4/AuthIncompleteness/PDBridge.lean:71-81",
+        "lean4/AuthIncompleteness/PDBridge.lean:86-93",
+        "lean4/AuthIncompleteness/PDBridge.lean:95-101",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:80-80"
+      ],
+      "id": "TFQ-1360",
+      "lean4": [
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision",
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
+        "lean4/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization"
+      ],
+      "local_id": "AUTHF-PD-QUOTIENT-BRIDGE",
+      "name": "Primitive-difference quotient report cannot decide a ZeroRel-splitting validity",
+      "obligation": "Not built here: the file imports J011_minimal_publication, whose source is absent from this repository, so the recorded proof is unreplayed.",
+      "parent_id": "TFQ-0332",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For a primitive difference P and a Bool validity that differs on some ZeroRel P class, no function on the canonical quotient report pdProj P agrees with validity everywhere; a ZeroRel-constant validity has a quotient decision.",
+      "uuid": "42b2dc43-37fa-5eec-8590-d4b1ea0b36af"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-REPLAY-PACKET-PYTHON"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+        "code/rust/src/auth_incompleteness/replay_packet.rs"
+      ],
+      "id": "TFQ-1361",
+      "lean4": [],
+      "local_id": "AUTHF-REPLAY-PACKET-PYTHON",
+      "name": "SHA-256 replay packet for the four-configuration table (Rust port)",
+      "obligation": "Evaluator correspondence to the Lean model, SHA-256 collision resistance, runtime integrity and custody remain assumptions; the PowerShell runtime pin is not reproduced and the formal replay uses Lean v4.35.0 instead of the recorded v4.32.2.",
+      "parent_id": "TFQ-1355",
+      "python": [],
+      "record_status": "COMPUTATIONAL_CONTROL",
+      "rust": [
+        "code/rust/src/auth_incompleteness/replay_packet.rs::invoke_replay_packet",
+        "code/rust/src/auth_incompleteness/replay_packet.rs::check_packet",
+        "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation",
+        "code/rust/src/auth_incompleteness/tests/replay_packet.rs::case_01_good_packet_verifies"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "A manifest binding eight artifacts by SHA-256 together with a four-row transition proposal, a contract and a leave-open policy verifies under the Rust port; it finds the clean-terminal contract preserved, the marked-cell contract violated at runningMarked and haltedMarked, the control-outcome report inadequate (haltedBlank and haltedMarked share stay), the route open_due_to_inadequate_report and the terminal open, and refuses 21 tamper mutations.",
+      "uuid": "342b1197-b3a2-5b7c-b855-235132954028"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-CARRIER-ADMISSION-GATE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json:1-30",
+        "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+      ],
+      "id": "TFQ-1362",
+      "lean4": [
+        "lean4/CarrierAdmissionGate.lean::directCeilings",
+        "lean4/CarrierAdmissionGate.lean::directNotSelected"
+      ],
+      "local_id": "AUTHF-CARRIER-ADMISSION-GATE",
+      "name": "Direct candidate ceilings and a false selected flag",
+      "obligation": "Adequacy, replay closure, extensionality, nontriviality and effective reduction stay outside this slice. The other three candidate identifiers stay outside it. A frozen carrier and a Rice-style claim stay open. The structural validator over the whole JSON record stays with the cited Rust check.",
+      "parent_id": "TFQ-0486",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [
+        "code/rust/src/auth_incompleteness/carrier_candidates.rs::validate_record",
+        "code/rust/src/auth_incompleteness/carrier_candidates.rs::mutation_cases",
+        "code/rust/src/auth_incompleteness/tests/carrier_candidates.rs::record_is_globally_open_and_selects_nothing"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "The recovered candidate record stays globally open: for AIT-DTM0 only syntax, execution semantics, adequacy and replay closure are partial and universality, extensionality, nontriviality and effective reduction are open, and PO-022, PO-023 and AIT-PACKET4 are open; the validator refuses any selection or admission.",
+      "uuid": "24f48fe9-e871-5568-b571-e078d12b748a"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-RICE-GODEL-OPEN"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:1-12",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md:1-40"
+      ],
+      "id": "TFQ-1363",
+      "lean4": [],
+      "local_id": "AUTHF-RICE-GODEL-OPEN",
+      "name": "Rice, Goedel and the LLM corollary are not formalized in the recovered files",
+      "obligation": "Instantiate the transport for a nontrivial extensional property of encoded programs with Mathlib's ComputablePred.rice and a computable reduction from the DTM0 carrier before any such claim.",
+      "parent_id": "TFQ-0497",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "No recovered declaration states Rice's theorem, a halting-problem reduction, Goedel's second incompleteness theorem or the LLM corollary; the only link toward them is the class-relative transport with a supplied no-decider premise, which the recovery-time MathlibBridge file instantiates for halting only.",
+      "uuid": "e3af7dfa-24fa-5036-865a-ad2b442a5a37"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "AUTHF-DTM0-SIMULATION-OPEN"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json:1-30"
+      ],
+      "id": "TFQ-1364",
+      "lean4": [],
+      "local_id": "AUTHF-DTM0-SIMULATION-OPEN",
+      "name": "DTM0 is not shown Turing-complete and has no universality theorem",
+      "obligation": "A faithful comparison needs a finite-support tape restriction, the stay move split into Mathlib's move-or-write statements, and a halting predicate such as exists fuel with execute returning halted.",
+      "parent_id": "TFQ-1340",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "DTM0 has no simulation theorem, no machine that runs encoded machines, no input or configuration encoding, no parser-to-execution agreement and no equivalence with Mathlib's Turing.TM0 or with Nat.Partrec.Code; its fuel-bounded evaluator decides only bounded runs.",
+      "uuid": "dad66551-3fd8-5dab-b1f1-e99c025e2304"
+    }
+  ],
+  "routes": [
+    {
+      "id": "APP-R-AUTH-TC0-TAPE-CONTROL-TYPING",
+      "inputs": [
+        "PGW-CONTEXTS-PLUGGING-PROFILES",
+        "PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT",
+        "PG-HISTORY-REPORT-CRITERION"
+      ],
+      "output": "AUTH-TC0-TAPE-CONTROL-TYPING",
+      "status": "COMPUTED",
+      "mechanism": "State the same four facts for a general tape alphabet and head position; the content contract is chosen to separate the two presentations, so the result exhibits a split fiber and does not derive one.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-TC2-FINITE-TRANSITION-CONTRACT",
+      "inputs": [
+        "AUTH-TC0-TAPE-CONTROL-TYPING"
+      ],
+      "output": "AUTH-TC2-FINITE-TRANSITION-CONTRACT",
+      "status": "COMPUTED",
+      "mechanism": "Replace the enumerated carrier by an actual tape and head, and replace the contracts, which were written to produce the countertrace, by contracts stated independently of the table.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-DTM0-FINITE-RULE-MACHINE",
+      "inputs": [
+        "AUTH-TC2-FINITE-TRANSITION-CONTRACT",
+        "PG-GEN-REWRITING-COMMUTATION"
+      ],
+      "output": "AUTH-DTM0-FINITE-RULE-MACHINE",
+      "status": "DERIVED_PROSE",
+      "mechanism": "Relate the model to Mathlib Turing.TM0 by restricting initial tapes to finite support, splitting write-and-move rules into two steps and merging halted with stuck, then prove step simulation; no universality, extensional property or reduction is established here.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-FUEL-EXHAUSTION-TYPED-STOP",
+      "inputs": [
+        "PGW-RUNS-PAST-DECLARED-BOUNDS",
+        "AUTH-DTM0-FINITE-RULE-MACHINE"
+      ],
+      "output": "AUTH-FUEL-EXHAUSTION-TYPED-STOP",
+      "status": "DERIVED_PROSE",
+      "mechanism": "Apply the same three-way typing to the declared-bound runs of the Genesis continuation: a run stopped at the guard or the bound stays unresolved, neither closed nor diverging, until a longer run or a proof decides it.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-DTM1-TOKEN-CODE-ROUNDTRIP",
+      "inputs": [
+        "AUTH-DTM0-FINITE-RULE-MACHINE",
+        "PG-FREE-MONOID-NONISO"
+      ],
+      "output": "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP",
+      "status": "DERIVED_LEAN",
+      "mechanism": "No converse (encoding after decoding), no source-byte format, no configuration or input encoding and no agreement between parsed code and execution is established; the token alphabet is the natural numbers, so passing to the two-symbol tape alphabet needs a prefix-code argument, since free monoids on alphabets of different sizes are not isomorphic.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-DTM2-INPUT-REQUEST-PLANNED",
+      "inputs": [
+        "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP"
+      ],
+      "output": "AUTH-DTM2-INPUT-REQUEST-PLANNED",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "An encoder and decoder for a request other than this closed list, the remaining named targets in the update packet, and result-level agreement with a bounded evaluator stay open. Configuration snapshots and step-by-step trace agreement stay open. No custody reading and no authorization reading are in this record.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
+      "inputs": [
+        "TFQ-0330"
+      ],
+      "output": "AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Instantiate the allowed classes with ComputablePred on a code type, take the halting problem as the source predicate and prove closure under the reduction; the declaration supplies none of the three.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-G5C-TERMINALIZATION-CONSEQUENCE",
+      "inputs": [
+        "TFQ-0330",
+        "AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
+        "PGW-GENESIS-FREEZE-ENDPOINT-LEDGER"
+      ],
+      "output": "AUTH-G5C-TERMINALIZATION-CONSEQUENCE",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The no-total-decider premise and the class membership of the acceptance bit are hypotheses that no program carrier supplies yet; the result does not say that every terminalizer must return unresolved, and it uses three terminal values where TFQ-0330 names five.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-G5B-CARRIER-ADMISSION-GATE",
+      "inputs": [
+        "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP",
+        "AUTH-G5A-CLASS-RELATIVE-TRANSPORT"
+      ],
+      "output": "AUTH-G5B-CARRIER-ADMISSION-GATE",
+      "status": "DERIVED_PROSE",
+      "mechanism": "None of the eight fields is closed by the source: DTM0 and DTM1 are partial on syntax, execution and replay only, and the candidate inventory records admission as open.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-RICE-THEOREM-IMPORT",
+      "inputs": [
+        "AUTH-G5B-CARRIER-ADMISSION-GATE"
+      ],
+      "output": "AUTH-RICE-THEOREM-IMPORT",
+      "status": "CONDITIONAL_ON_IMPORT",
+      "mechanism": "Rice's theorem for the programs of a Turing-complete language stays a citation. No declaration here states that no total computable procedure is sound and complete for a nontrivial extensional property. Mathlib ComputablePred.rice and rice₂ are not instantiated, and no semantic property of Nat.Partrec.Code is named. This three-code table does not decide an infinite language.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-G5-GLOBAL-COMPUTABILITY-LIFT",
+      "inputs": [
+        "AUTH-RICE-THEOREM-IMPORT",
+        "AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
+        "AUTH-G5B-CARRIER-ADMISSION-GATE"
+      ],
+      "output": "AUTH-G5-GLOBAL-COMPUTABILITY-LIFT",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "Choose the carrier, define the property by program behavior, give the satisfying and failing programs, prove the many-one reduction and the closure of the decision class, and cite rice₂ and halting_problem.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTH-BLIND-DERIVATION-PROTOCOL",
+      "inputs": [
+        "PGW-GENESIS-FREEZE-ENDPOINT-LEDGER"
+      ],
+      "output": "AUTH-BLIND-DERIVATION-PROTOCOL",
+      "status": "DERIVED_PROSE",
+      "mechanism": "Apply the protocol to the Genesis to computability derivation and keep recovered material out of any run meant to be blind until that run is sealed.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-DTM0-RULE-MACHINE",
+      "inputs": [
+        "PG-GEN-REWRITING-COMMUTATION",
+        "PGW-CONTEXTS-PLUGGING-PROFILES"
+      ],
+      "output": "AUTHF-DTM0-RULE-MACHINE",
+      "status": "DERIVED_PROSE",
+      "mechanism": "The definition carries no input encoding, no unbounded-run semantics, no halting predicate and no comparison with Mathlib Turing.TM0; fuel exhaustion is a bounded-evaluator result and not non-halting.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+        "lean4/AuthIncompleteness/DirectTM.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-DTM0-HALT-IFF-STATE",
+      "inputs": [
+        "AUTHF-DTM0-RULE-MACHINE"
+      ],
+      "output": "AUTHF-DTM0-HALT-IFF-STATE",
+      "status": "DERIVED_LEAN",
+      "mechanism": "This fixes what a declared halt means in DTM0; it is not a statement about halting of runs and selects no terminal policy.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+        "lean4/AuthIncompleteness/DirectTM.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-DTM0-FIXTURES",
+      "inputs": [
+        "AUTHF-DTM0-RULE-MACHINE",
+        "PGW-RUNS-PAST-DECLARED-BOUNDS"
+      ],
+      "output": "AUTHF-DTM0-FIXTURES",
+      "status": "COMPUTED",
+      "mechanism": "The self-loop result is exhaustion of one unit of fuel; no theorem says the loop never halts, and no fixture exceeds three rows.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+        "lean4/AuthIncompleteness/DirectTM.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-DTM1-TOKEN-GRAMMAR",
+      "inputs": [
+        "AUTHF-DTM0-RULE-MACHINE",
+        "PGW-CONTEXTS-PLUGGING-PROFILES"
+      ],
+      "output": "AUTHF-DTM1-TOKEN-GRAMMAR",
+      "status": "DERIVED_PROSE",
+      "mechanism": "Tokens are natural numbers, not bytes; there is no configuration or input encoding and no parser-to-execution agreement.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+        "lean4/AuthIncompleteness/TokenCode.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-DTM1-ROUNDTRIP",
+      "inputs": [
+        "AUTHF-DTM1-TOKEN-GRAMMAR"
+      ],
+      "output": "AUTHF-DTM1-ROUNDTRIP",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Only decode after encode is stated; injectivity of decode on arbitrary lists and encode after decode are not stated.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+        "lean4/AuthIncompleteness/TokenCode.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-DTM1-MALFORMED-CODES",
+      "inputs": [
+        "AUTHF-DTM1-TOKEN-GRAMMAR"
+      ],
+      "output": "AUTHF-DTM1-MALFORMED-CODES",
+      "status": "COMPUTED",
+      "mechanism": "Four named inputs only; no theorem characterizes the full domain of decodeMachine.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+        "lean4/AuthIncompleteness/TokenCode.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-SELF-RECEIPT-TOY",
+      "inputs": [
+        "PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER"
+      ],
+      "output": "AUTHF-SELF-RECEIPT-TOY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "A toy instance of the split-fibre obstruction; it says nothing about receipts in general.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md",
+        "lean4/AuthIncompleteness/Core.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-CLASS-RELATIVE-TRANSPORT",
+      "inputs": [
+        "PGW-CONTEXT-DECISION-PROCEDURE"
+      ],
+      "output": "AUTHF-CLASS-RELATIVE-TRANSPORT",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The allowed classes and the source no-decider premise are supplied; no computability class, halting-style source theorem or Rice reduction is instantiated.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+        "lean4/AuthIncompleteness/GlobalLift.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-MATHLIB-HALTING-BRIDGE",
+      "inputs": [
+        "AUTHF-CLASS-RELATIVE-TRANSPORT"
+      ],
+      "output": "AUTHF-MATHLIB-HALTING-BRIDGE",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Halting is the only source predicate instantiated; no Rice instance, no extensional property of encoded DTM0 programs and no computable reduction from DTM0 to Nat.Partrec.Code is given.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+        "lean4/AuthIncompleteness/MathlibBridge.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-TERMINAL-ACCEPT-BIT",
+      "inputs": [
+        "AUTHF-CLASS-RELATIVE-TRANSPORT",
+        "TFQ-0330"
+      ],
+      "output": "AUTHF-TERMINAL-ACCEPT-BIT",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The no-total-decider premise and the membership of the acceptance bit in the allowed class are hypotheses; neither is discharged.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+        "lean4/AuthIncompleteness/Terminal.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-TERMINAL-CLOSED-TWO-SIDED",
+      "inputs": [
+        "AUTHF-TERMINAL-ACCEPT-BIT"
+      ],
+      "output": "AUTHF-TERMINAL-CLOSED-TWO-SIDED",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The result leaves three options (an unsound acceptance, an unsound rejection, or an unresolved case) and does not say any of them must occur for a particular predicate.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+        "lean4/AuthIncompleteness/Terminal.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-TERMINAL-BOOL-FIXTURE",
+      "inputs": [
+        "AUTHF-TERMINAL-CLOSED-TWO-SIDED"
+      ],
+      "output": "AUTHF-TERMINAL-BOOL-FIXTURE",
+      "status": "DERIVED_LEAN",
+      "mechanism": "A decidable one-bit predicate only; it shows closed terminalization is not forbidden without a no-decider premise.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+        "lean4/AuthIncompleteness/Terminal.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-TAPE-CONTROL-REPORTS",
+      "inputs": [
+        "AUTHF-DTM0-RULE-MACHINE"
+      ],
+      "output": "AUTHF-TAPE-CONTROL-REPORTS",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The contract and adapters are supplied examples; the model is not the full Turing-machine model.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+        "lean4/AuthIncompleteness/TapeControl.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-HALT-NOT-POLICY",
+      "inputs": [
+        "AUTHF-DTM0-RULE-MACHINE"
+      ],
+      "output": "AUTHF-HALT-NOT-POLICY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Existence of two policies only; no policy is selected or justified.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+        "lean4/AuthIncompleteness/DirectTM.lean",
+        "lean4/AuthIncompleteness/TapeControl.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-TRANSITION-INVARIANTS",
+      "inputs": [
+        "AUTHF-DTM0-RULE-MACHINE"
+      ],
+      "output": "AUTHF-TRANSITION-INVARIANTS",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Two supplied Boolean contracts on one finite table; nothing is said about transition systems in general.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+        "lean4/AuthIncompleteness/TapeTransition.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-TRANSITION-ADEQUACY",
+      "inputs": [
+        "AUTHF-TRANSITION-INVARIANTS"
+      ],
+      "output": "AUTHF-TRANSITION-ADEQUACY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "A finite adequacy example; whether any report is adequate for a semantic property of arbitrary programs is not addressed.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+        "lean4/AuthIncompleteness/TapeTransition.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-REPLAY-BOUND-SUBMISSION",
+      "inputs": [
+        "PGW-GENESIS-FREEZE-ENDPOINT-LEDGER"
+      ],
+      "output": "AUTHF-REPLAY-BOUND-SUBMISSION",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Equality is structural equality of a finite record, not a digest; verifier soundness and custody are not modelled.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+        "lean4/AuthIncompleteness/Replay.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-REPLAY-SUBSTITUTIONS",
+      "inputs": [
+        "AUTHF-REPLAY-BOUND-SUBMISSION"
+      ],
+      "output": "AUTHF-REPLAY-SUBSTITUTIONS",
+      "status": "COMPUTED",
+      "mechanism": "Six rfl facts on five named submissions; the model does not prove that every substitution is caught.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+        "lean4/AuthIncompleteness/Replay.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-LOGICAL-EXTERNALITY",
+      "inputs": [
+        "PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER"
+      ],
+      "output": "AUTHF-LOGICAL-EXTERNALITY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Site is an unused finite label; the statement carries no custody, security or independence content.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
+        "lean4/AuthIncompleteness/Externality.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-PD-EXTENSION-NONUNIQUE",
+      "inputs": [
+        "TFQ-0332"
+      ],
+      "output": "AUTHF-PD-EXTENSION-NONUNIQUE",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The analogue is not the J011 interface and no naturality statement about all primitive differences follows.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+        "lean4/AuthIncompleteness/PDModels.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-PD-QUOTIENT-BRIDGE",
+      "inputs": [
+        "TFQ-0332"
+      ],
+      "output": "AUTHF-PD-QUOTIENT-BRIDGE",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "Not built here: the file imports J011_minimal_publication, whose source is absent from this repository, so the recorded proof is unreplayed.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+        "lean4/AuthIncompleteness/PDBridge.lean"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-REPLAY-PACKET-PYTHON",
+      "inputs": [
+        "AUTHF-TRANSITION-ADEQUACY",
+        "TFQ-0331"
+      ],
+      "output": "AUTHF-REPLAY-PACKET-PYTHON",
+      "status": "COMPUTED",
+      "mechanism": "Evaluator correspondence to the Lean model, SHA-256 collision resistance, runtime integrity and custody remain assumptions; the PowerShell runtime pin is not reproduced and the formal replay uses Lean v4.35.0 instead of the recorded v4.32.2.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+        "code/rust/src/auth_incompleteness/replay_packet.rs"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-CARRIER-ADMISSION-GATE",
+      "inputs": [
+        "PGW-GENESIS-FREEZE-ENDPOINT-LEDGER"
+      ],
+      "output": "AUTHF-CARRIER-ADMISSION-GATE",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "Adequacy, replay closure, extensionality, nontriviality and effective reduction stay outside this slice. The other three candidate identifiers stay outside it. A frozen carrier and a Rice-style claim stay open. The structural validator over the whole JSON record stays with the cited Rust check.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json",
+        "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-RICE-GODEL-OPEN",
+      "inputs": [
+        "PGW-CONTEXT-DECISION-PROCEDURE",
+        "AUTHF-CLASS-RELATIVE-TRANSPORT"
+      ],
+      "output": "AUTHF-RICE-GODEL-OPEN",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "Instantiate the transport for a nontrivial extensional property of encoded programs with Mathlib's ComputablePred.rice and a computable reduction from the DTM0 carrier before any such claim.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md"
+      ]
+    },
+    {
+      "id": "APP-R-AUTHF-DTM0-SIMULATION-OPEN",
+      "inputs": [
+        "AUTHF-DTM0-RULE-MACHINE",
+        "PGW-RUNS-PAST-DECLARED-BOUNDS"
+      ],
+      "output": "AUTHF-DTM0-SIMULATION-OPEN",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "A faithful comparison needs a finite-support tape restriction, the stay move split into Mathlib's move-or-write statements, and a halting predicate such as exists fuel with execute returning halted.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json"
+      ]
+    }
+  ],
+  "external_route_nodes": [
+    "PG-FREE-MONOID-NONISO",
+    "PG-GEN-REWRITING-COMMUTATION",
+    "PG-HISTORY-REPORT-CRITERION",
+    "PGW-CONTEXT-DECISION-PROCEDURE",
+    "PGW-CONTEXTS-PLUGGING-PROFILES",
+    "PGW-GENESIS-FREEZE-ENDPOINT-LEDGER",
+    "PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT",
+    "PGW-RUNS-PAST-DECLARED-BOUNDS",
+    "PGW-WDP-BRIDGE-REPORT-FIBER-OBSERVER",
+    "TFQ-0330",
+    "TFQ-0331",
+    "TFQ-0332"
+  ],
+  "edge_semantics": [
+    "A route requires all of its inputs and yields its output.",
+    "Routes with the same output are alternatives.",
+    "GAP_NO_DERIVATION marks a join that the sources assert but do not derive; it carries no source.",
+    "CONDITIONAL_ON_IMPORT marks a join that holds once the named imported structure is supplied.",
+    "see_also on a node lists nodes from other segments that cover the same question under a different source.",
+    "RECORD_PARENT marks the TFQ tree link from a record to its parent record; it asserts reading order, not a derivation."
+  ],
+  "status_legend": {
+    "ADMITTED_PRIMITIVE": "posited as an input of the programme, not derived",
+    "DEFINITION": "a definition in the cited source",
+    "PROVED_PROSE": "a prose proof in the cited source; no Lean artifact",
+    "PROVED_LEAN": "a named Lean declaration exists in the checkout and the source cites it; elaboration was not re-run here",
+    "COMPUTATIONALLY_CHECKED": "an exact finite computation or Rust/Python control; not a proof for the general statement",
+    "CONDITIONAL": "holds under a stated hypothesis that the source does not discharge",
+    "IMPORTED_ASSUMPTION": "structure supplied from outside the derivation and named as such",
+    "OPEN": "unproved, unwritten, or a proposal whose pull request is not merged",
+    "REFUTED": "refuted in the cited source",
+    "SOURCE_RECORD": "a step the cited source records, or a fence label from a TFQ source slice; the DAG assigns it no derivation status"
+  },
+  "source_blobs": {
+    "atlas/archive/papers/foundations/authorization_incompleteness/FORMAL_RECOVERY_NOTES.md": "979b2701a50da561cc279be910cd0636675df163",
+    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm1_token_code_update_packet.md": "44f619858350bfec3d3081123b32995f7e96a676",
+    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md": "9588153fcb972d1e6afcaffc675f868de605fe15",
+    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md": "53d248307e8fb5554f359b35079f554121178ca1",
+    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_g5c_terminalization_update_packet.md": "e280da59c380b0757e200fd89205152a7650f313",
+    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md": "7bdb5240545c17573b2bd461d264437410cdf6fd",
+    "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md": "6531bddbd456528d58921e7b278a0a68e092abae",
+    "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md": "05dc8a152dd816fe44addf93e8976596d6feceee",
+    "atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md": "910e9e4d1c9d99abbb0c7504b33b33258260f7e6",
+    "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md": "3c86fd13c00e18cfff57000d6495ea0e2f475e1c",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/axiom_reports/originals_axioms_v4.35.0.txt": "98a5dfc334a53557fbe903712ee7c295fc81e5c3",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json": "345d771a97da2d56a88a712a58ab65ada5c2c454",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md": "b25889b0d9754fdf4d0ccd80b7d3d50aa0a10e6b",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean": "e48cb533e6d042d13783df24840757f9ea5cdc1d",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean": "43ed83ccf35e8ad38d9d82e74400a6ef775f18f8",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean": "10b4c9df8a5a2c3b136a826e254c8fbe71248051",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean": "32be863212f2db50bfeaecbd99a2794b97fa9d82",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean": "29050b83d0124bc927f0c3dbb9572039cea1833e",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean": "9ad79e480b315972c6ad53ea02e30b5a1f304ce2",
+    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md": "1c52bff849347598b97cb29a565f120312d719c3",
+    "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml": "fadfd4274427afd621d4eaa75055933d4e77ad57",
+    "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md": "7505b46e3a9752d70bc774ca01a87ea74986e686",
+    "code/rust/src/auth_incompleteness/carrier_candidates.rs": "e8449f4455856c5636b0c5ea2fbd73d29d9168fe",
+    "code/rust/src/auth_incompleteness/replay_packet.rs": "3da322b116cc483359963b044335b519f5a4ab56",
+    "code/rust/src/auth_incompleteness/tests/carrier_candidates.rs": "729a9f1abdae0c7f45355f8930df1ded97c2174a",
+    "code/rust/src/auth_incompleteness/tests/replay_packet.rs": "680a32ad6a1454fcb7df1da2ef46eb6b97ab8b69",
+    "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md": "63de4736bcd18528a1ccd2e9a8cc6e8c493b6dd2",
+    "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md": "20901402c47541bf4146c7378e7fb17b14a90f40",
+    "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md": "40b7f3bfa05bbb9f500aeb6ca512a8bee44da44d",
+    "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md": "52125e164ed5e941f6012ceb9bb1349a4bda8e1f",
+    "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md": "99d40a39be20ccae7107bde89c787bb4a6a8c87d",
+    "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md": "bc13b740bfb865e1222c6bcf336b9afd3dc4d63c",
+    "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md": "972517a59398f27a68d08da88bfe5cb1f80f3a76",
+    "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md": "91b2c05faf571cd097bfb44b6dc781a72c3b5a69",
+    "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md": "2c6333f540859d8065e70a0c735ae4dece5d0adc",
+    "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md": "4b03046529722edba2aaa184256c7ad8486d8d3a",
+    "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md": "2c16ab9b9aa5d53a875e462196e869ba918d8fc1",
+    "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md": "f7945a30f44f358c9344f041894d5d9702c78ca2",
+    "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md": "0aa874097fc9b79a661fcf505315962e54bdba69",
+    "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md": "c3c8a98735cf79a94a34fba09511614939152ac5",
+    "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md": "367cd6673e2c8ccc20baa749cf259316813af723",
+    "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md": "7c53bc477b722bcc8bfb0b5620a8f9f702892187",
+    "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md": "b715dba52633a8a8bba3efaba1fa5011b8f94a71",
+    "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md": "4ed735ac6983d5af899bf643f0d522fca2b831d9",
+    "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md": "1a54eb2083e762c9081edd3cdaf9a0b51ca3297d",
+    "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md": "350d646deacf12dfaa7eccae54deaca01c4205e5",
+    "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md": "b900a44e9ee608aa4dae45c0567acaba59dd6781",
+    "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md": "c6431a4a4f2dd501722572be69d919c9898a424d",
+    "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md": "a902a0c00b751124a963b6e26cbe70f2e81e60c1",
+    "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md": "875821e629c3d616dbcc776ca256f6882f4ae6ec",
+    "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md": "b65968e881d84a4c2af21ea02181adf7378bc7b3",
+    "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md": "4283e25096a34962b3f9d37fca7b3c823a5de13a",
+    "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md": "baf1fe771a3445be7ac6aff90647d8285352faeb",
+    "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md": "85a3a7fadef88e853ec862645af81a0f49625204",
+    "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md": "c75183b2581091d3909542a61813c1fcb5e4f8c4",
+    "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md": "9e0e3833de26e2356beb1294662e459632ab524f",
+    "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md": "ae6f92ed01f2e5b5db0e180b325f6258816005d4",
+    "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md": "bd3efdfc4db51f2044048a71b3c893e99abd32f4",
+    "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md": "fde4ae7323c5a3be8f3719248ad1d09af1755c9c",
+    "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md": "4696a94910be0cc23c82b12adf0ccaed23dfebb1",
+    "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md": "455ee7d1206a5f24e0936e94e44392a95b5f1a05",
+    "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md": "e40b03268cb1fb62a919fb3e0d181bc868fc57cd",
+    "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md": "15a49aefa2f1091037dde8cd101f05b2e62d917e",
+    "dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json": "3397a254d738d69c5e2d437110c96bd06d246eeb",
+    "dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json": "d836f38dca437f84511df26c3755d819369f97a8",
+    "dag/derivations/evidence/lean_receipts/campaign_authf-carrier-admission-gate_lean_replay.json": "e7d173771fdedabc6d54fd2975145ac9ac7f300a",
+    "lean4/AuthIncompleteness/Core.lean": "40c615bf138f614228c137a86c9dcaea8185b5f5",
+    "lean4/AuthIncompleteness/DirectTM.lean": "d4c5362a7ca74fa0b4ed8a89067a88e911efd3b2",
+    "lean4/AuthIncompleteness/Externality.lean": "ce3496b011e05da8c717b61de15499150805e7c2",
+    "lean4/AuthIncompleteness/GlobalLift.lean": "834b55d8eff0a71271cc2c15f2277a27572fd995",
+    "lean4/AuthIncompleteness/MathlibBridge.lean": "dbc6f56219a1915e9a662c41c7cbbc162c8a1500",
+    "lean4/AuthIncompleteness/PDBridge.lean": "83a80b621f9648a0f1ed3f3f07320effff384c6b",
+    "lean4/AuthIncompleteness/PDModels.lean": "cadffb3d91b26264bc24729c07aa78b9db04c676",
+    "lean4/AuthIncompleteness/Replay.lean": "c0cf0dce419af9e9110d48f3f0953bad120c3eec",
+    "lean4/AuthIncompleteness/TapeControl.lean": "7542c675e5c3de6ed3f5a0b41f06fe9108990182",
+    "lean4/AuthIncompleteness/TapeTransition.lean": "9d5cc252dd4fa696ab0f7c38659c00c018e07807",
+    "lean4/AuthIncompleteness/Terminal.lean": "800a6c5a4ab508d2f8f39a63331ec182ba0a9e7a",
+    "lean4/AuthIncompleteness/TokenCode.lean": "92f4e255e85dd500c267da5d6ddf9e7234ca3099",
+    "lean4/CarrierAdmissionGate.contract.score.yaml": "0520489ab5c38d5241120790e59525d364b4a395",
+    "lean4/CarrierAdmissionGate.lean": "6c405467f428e5f0210479dd4ff3de24b3020d13",
+    "lean4/ComputabilityDtm2InputRequestPlanned.contract.score.yaml": "cd1880d3ad3ff2851a17364262ba1f331a891a47",
+    "lean4/ComputabilityDtm2InputRequestPlanned.lean": "f2c3edcf28339463e964766ba162775a230755ee",
+    "lean4/ComputabilityRiceTheoremImport.contract.score.yaml": "8cf6c097b83fc4596597982b8e0834edcf4ab3e3",
+    "lean4/ComputabilityRiceTheoremImport.lean": "089ece39cd5dd5197cf6925a26a4269f31087945"
+  },
+  "record_header_differences": [],
+  "adapted_link_counts": {},
+  "historical_lean_receipts": [
+    {
+      "file": "dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json",
+      "source": "lean4/ComputabilityDtm2InputRequestPlanned.lean",
+      "contract": "lean4/ComputabilityDtm2InputRequestPlanned.contract.score.yaml",
+      "sha256": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651",
+      "axioms": {
+        "ComputabilityDtm2InputRequestPlanned.oneRequestEncoding": [],
+        "ComputabilityDtm2InputRequestPlanned.zeroHeadDiffersFromHeader": []
+      }
+    },
+    {
+      "file": "dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json",
+      "source": "lean4/ComputabilityRiceTheoremImport.lean",
+      "contract": "lean4/ComputabilityRiceTheoremImport.contract.score.yaml",
+      "sha256": "1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117",
+      "axioms": {
+        "ComputabilityRiceTheoremImport.beh00": [
+          "propext"
+        ],
+        "ComputabilityRiceTheoremImport.beh01": [
+          "propext"
+        ],
+        "ComputabilityRiceTheoremImport.beh10": [
+          "propext"
+        ],
+        "ComputabilityRiceTheoremImport.beh11": [
+          "propext"
+        ],
+        "ComputabilityRiceTheoremImport.beh20": [
+          "propext"
+        ],
+        "ComputabilityRiceTheoremImport.beh21": [
+          "propext"
+        ],
+        "ComputabilityRiceTheoremImport.id0": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ComputabilityRiceTheoremImport.id1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ComputabilityRiceTheoremImport.id2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ComputabilityRiceTheoremImport.z0": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ComputabilityRiceTheoremImport.z1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ComputabilityRiceTheoremImport.z2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "file": "dag/derivations/evidence/lean_receipts/campaign_authf-carrier-admission-gate_lean_replay.json",
+      "source": "lean4/CarrierAdmissionGate.lean",
+      "contract": "lean4/CarrierAdmissionGate.contract.score.yaml",
+      "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be",
+      "axioms": {
+        "CarrierAdmissionGate.directCeilings": [],
+        "CarrierAdmissionGate.directNotSelected": []
+      }
+    }
+  ]
+}
