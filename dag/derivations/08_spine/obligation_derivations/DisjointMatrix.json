@@ -1,0 +1,63 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DisjointMatrix.lean",
+  "source_sha256": "2e2cea5fe95f2f53af559fc08e32bd58e4014882b751f9758c61bfc8ed593dce",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "singleton": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "preserves_iff_sparse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_zero": [
+      "propext"
+    ],
+    "lossless_iff_columns": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_sum": [
+      "propext"
+    ],
+    "swap_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abs_row": [
+      "propext",
+      "Quot.sound"
+    ],
+    "calibrated_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_fixed_point_obstruction": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

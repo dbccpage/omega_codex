@@ -84,6 +84,8 @@ pub mod peel_one_form;
 pub mod sequential_retention;
 pub mod harmonic_residual_l1;
 pub mod repair_pieces;
+pub mod forest_repair;
+pub mod rational_circuit;
 pub mod disjoint_additive_gauge;
 pub mod diagonal_retraction;
 pub mod observation_identity;

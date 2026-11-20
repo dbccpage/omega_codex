@@ -28,6 +28,7 @@ pub mod root_order_forced;
 pub mod hbar_turn_quantum;
 
 pub mod place_cost_p5;
+pub mod place_orbits;
 
 pub mod site_cost;
 

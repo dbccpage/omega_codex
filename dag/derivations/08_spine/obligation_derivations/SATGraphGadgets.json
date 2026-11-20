@@ -1,0 +1,87 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/SATGraphGadgets.lean",
+  "source_sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+  "direct_imports": {
+    "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec"
+  },
+  "import_closure": {
+    "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "or_gate": [],
+    "propagate_bit": [],
+    "cnf_to_nae": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_size": [
+      "propext"
+    ],
+    "clause_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "six_bits": [],
+    "block_cut": [],
+    "score_append": [
+      "propext"
+    ],
+    "cut_upper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cut_top": [
+      "propext",
+      "Quot.sound"
+    ],
+    "agrees": [
+      "propext"
+    ],
+    "nae_to_cut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decode_pair": [
+      "propext"
+    ],
+    "decode_nae": [
+      "propext"
+    ],
+    "filler_valid": [
+      "propext"
+    ],
+    "nae_to_colour": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sat_to_three_colour": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sat_to_maxcut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "output_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tableau_sat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "machine_to_graphs": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

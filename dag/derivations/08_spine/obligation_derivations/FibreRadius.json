@@ -1,0 +1,70 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FibreRadius.lean",
+  "source_sha256": "a098231993536e0385562a878e154fe57ddada4587fdf50403e1747861d48c1e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/F2/DyadicSchedules.lean": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388",
+    "lean4/Computation/PhiOneDichotomyFixtures.lean": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa"
+  },
+  "import_closure": {
+    "lean4/Computation/PeelOneForm.lean": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5",
+    "lean4/Computation/PhiOneDichotomyFixtures.lean": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
+    "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+    "lean4/WitnessedDifference/F2/DyadicSchedules.lean": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388",
+    "lean4/WitnessedDifference/F2/FundamentalCalculus.lean": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb",
+    "lean4/WitnessedDifference/F2/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocalCalculus.lean": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "positive_obstructs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lower_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_higher": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extremes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "centre_fits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "radius_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "largest_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_largest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_fibre_minimax": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
