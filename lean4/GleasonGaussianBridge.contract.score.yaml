@@ -1,0 +1,856 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/GleasonGaussianBridge.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/GleasonGaussianBridge.lean",
+      "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+    },
+    "boundaries": [
+      "The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.",
+      "FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered."
+    ],
+    "claim": "Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), every signed frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.",
+    "contract_urn": "urn:tfqm:fq-gleason-qi3:gleasongaussianbridge",
+    "evidence": [
+      {
+        "path": "dag/research/campaign_fq-born-qi3-continuum-completion_lean_replay.json",
+        "sha256": "d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660"
+      },
+      {
+        "path": "dag/research/gleason_lean_audit.json",
+        "sha256": "e4d40511530afe7735d1fa2a73fca294366d08de1634f7cb5e4dab41c2ded7ab"
+      },
+      {
+        "path": "lean4/GleasonGaussianBridge.lean",
+        "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+      }
+    ],
+    "owned_invariants": [
+      "Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), every signed frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.",
+      "AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS stays REFUTED, FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM stays OPEN and FQ-GAP-BORN-UNIQUENESS-GLEASON stays CONDITIONAL."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BornFinite.GleasonBridge.toC",
+      "BornFinite.GleasonBridge.toC_re",
+      "BornFinite.GleasonBridge.toC_im",
+      "BornFinite.GleasonBridge.toC_add",
+      "BornFinite.GleasonBridge.toC_sub",
+      "BornFinite.GleasonBridge.toC_neg",
+      "BornFinite.GleasonBridge.toC_mul",
+      "BornFinite.GleasonBridge.toC_star",
+      "BornFinite.GleasonBridge.toC_zero",
+      "BornFinite.GleasonBridge.toC_one",
+      "BornFinite.GleasonBridge.toC_ratCast",
+      "BornFinite.GleasonBridge.toC_natCast",
+      "BornFinite.GleasonBridge.toC_injective",
+      "BornFinite.GleasonBridge.toC_eq_zero_iff",
+      "BornFinite.GleasonBridge.normSq_toC",
+      "BornFinite.GleasonBridge.ι",
+      "BornFinite.GleasonBridge.ι_apply_zero",
+      "BornFinite.GleasonBridge.ι_apply_one",
+      "BornFinite.GleasonBridge.ι_apply_two",
+      "BornFinite.GleasonBridge.ι_injective",
+      "BornFinite.GleasonBridge.ι_ne_zero",
+      "BornFinite.GleasonBridge.nonZero_of_ι_ne_zero",
+      "BornFinite.GleasonBridge.dotC_ι",
+      "BornFinite.GleasonBridge.nsq_ι",
+      "BornFinite.GleasonBridge.ι_smul",
+      "BornFinite.GleasonBridge.ι_add",
+      "BornFinite.GleasonBridge.ι_sub",
+      "BornFinite.GleasonBridge.cross",
+      "BornFinite.GleasonBridge.ι_cross",
+      "BornFinite.GleasonBridge.inner_cross_left",
+      "BornFinite.GleasonBridge.inner_cross_right",
+      "BornFinite.GleasonBridge.normSqVec_cross",
+      "BornFinite.GleasonBridge.raySinSq",
+      "BornFinite.GleasonBridge.IsUniformlyRayContinuous",
+      "BornFinite.GleasonBridge.raySinSq_cast",
+      "BornFinite.GleasonBridge.ccross_self",
+      "BornFinite.GleasonBridge.ccross_sub_right",
+      "BornFinite.GleasonBridge.raySinSq_le_nsq_sub",
+      "BornFinite.GleasonBridge.nsq_sub_le_dist",
+      "BornFinite.GleasonBridge.exists_toC_near",
+      "BornFinite.GleasonBridge.exists_ι_near",
+      "BornFinite.GleasonBridge.S",
+      "BornFinite.GleasonBridge.S_ne_zero",
+      "BornFinite.GleasonBridge.smul_mem_S",
+      "BornFinite.GleasonBridge.D",
+      "BornFinite.GleasonBridge.isOpen_gt_one",
+      "BornFinite.GleasonBridge.dense_D",
+      "BornFinite.GleasonBridge.f₀",
+      "BornFinite.GleasonBridge.f₀_eq",
+      "BornFinite.GleasonBridge.uniformContinuous_f₀",
+      "BornFinite.GleasonBridge.h_e",
+      "BornFinite.GleasonBridge.h_dense",
+      "BornFinite.GleasonBridge.ext",
+      "BornFinite.GleasonBridge.uniformContinuous_ext",
+      "BornFinite.GleasonBridge.continuous_ext",
+      "BornFinite.GleasonBridge.ext_eq_of_eq_ι",
+      "BornFinite.GleasonBridge.C₁",
+      "BornFinite.GleasonBridge.R₁",
+      "BornFinite.GleasonBridge.dense_R₁",
+      "BornFinite.GleasonBridge.ext_smul_rat",
+      "BornFinite.GleasonBridge.ext_smul",
+      "BornFinite.GleasonBridge.normalize",
+      "BornFinite.GleasonBridge.nsq_normalize",
+      "BornFinite.GleasonBridge.normalize_mem_S",
+      "BornFinite.GleasonBridge.sqrt_smul_normalize",
+      "BornFinite.GleasonBridge.F",
+      "BornFinite.GleasonBridge.F_eq",
+      "BornFinite.GleasonBridge.F_eq_ext",
+      "BornFinite.GleasonBridge.F_ι",
+      "BornFinite.GleasonBridge.F_smul",
+      "BornFinite.GleasonBridge.continuous_normalize_restrict",
+      "BornFinite.GleasonBridge.continuousOn_F",
+      "BornFinite.GleasonBridge.ccross_smul_right",
+      "BornFinite.GleasonBridge.ccross_smul_left",
+      "BornFinite.GleasonBridge.ccross_zero_right",
+      "BornFinite.GleasonBridge.continuous_ccross_pair",
+      "BornFinite.GleasonBridge.continuous_dotC_pair",
+      "BornFinite.GleasonBridge.proj",
+      "BornFinite.GleasonBridge.dotC_proj",
+      "BornFinite.GleasonBridge.ccross_proj",
+      "BornFinite.GleasonBridge.proj_of_dotC_zero",
+      "BornFinite.GleasonBridge.continuous_proj_pair",
+      "BornFinite.GleasonBridge.T",
+      "BornFinite.GleasonBridge.isOpen_T",
+      "BornFinite.GleasonBridge.RT",
+      "BornFinite.GleasonBridge.dense_RT",
+      "BornFinite.GleasonBridge.inner_smul_right",
+      "BornFinite.GleasonBridge.inner_sub_right",
+      "BornFinite.GleasonBridge.F_frame_proj",
+      "BornFinite.GleasonBridge.F_frame_cross",
+      "BornFinite.GleasonBridge.eq_smul_ccross",
+      "BornFinite.GleasonBridge.isFrameFunctionC_F",
+      "BornFinite.GleasonBridge.hermNum",
+      "BornFinite.GleasonBridge.hermNum_parallelogram",
+      "BornFinite.GleasonBridge.exists_hermitian",
+      "BornFinite.GleasonBridge.quadNum_add_sub",
+      "BornFinite.GleasonBridge.normSqVec_add_of_inner_zero",
+      "BornFinite.GleasonBridge.normSqVec_sub_of_inner_zero",
+      "BornFinite.GleasonBridge.eq_zero_of_not_nonZero",
+      "BornFinite.GleasonBridge.add_zero'",
+      "BornFinite.GleasonBridge.sub_zero'",
+      "BornFinite.GleasonBridge.zero_add'",
+      "BornFinite.GleasonBridge.zero_sub'",
+      "BornFinite.GleasonBridge.residual_neg",
+      "BornFinite.GleasonBridge.residual_orthoParallelogram",
+      "BornFinite.GleasonBridge.born_of_uniformlyRayContinuous"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 4465,
+      "original_paths": [
+        "lean4/GleasonGaussianBridge.contract.score.yaml#fq-gleason-qi3-analytic-bridge-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonGaussianBridge.lean\",\n    \"sha256\": \"951b86317ed9402866b881855b66b0633c6596c096647257102258799d1ff79f\"\n  },\n  \"boundaries\": [\n    \"The result is conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays). Whether pointwise Archimedean continuity on rays already implies it is a separate, open sub-question.\",\n    \"DAG node statuses are unchanged by this module: FQ-GAP-BORN-UNIQUENESS-GLEASON and FQ-GLEASON-QI3-FRAME-FUNCTIONS remain OPEN until the maintainer decides how the declared input is recorded.\"\n  ],\n  \"claim\": \"Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant ray metric raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>)), every frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.\",\n  \"contract_urn\": \"urn:tfqm:fq-gleason-qi3:gleasongaussianbridge\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json\",\n      \"sha256\": \"de1fe83df155e3de37e68d6f2ea57ec580a0f44350188acdf36e13d8e8f822d4\"\n    },\n    {\n      \"path\": \"lean4/GleasonGaussianBridge.lean\",\n      \"sha256\": \"951b86317ed9402866b881855b66b0633c6596c096647257102258799d1ff79f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant ray metric raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>)), every frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.\",\n    \"AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS and FQ-GAP-BORN-UNIQUENESS-GLEASON retain OPEN status.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"toC\",\n    \"toC_add\",\n    \"toC_sub\",\n    \"toC_neg\",\n    \"toC_mul\",\n    \"toC_star\",\n    \"toC_ratCast\",\n    \"toC_natCast\",\n    \"toC_injective\",\n    \"toC_eq_zero_iff\",\n    \"normSq_toC\",\n    \"nonZero_of_\",\n    \"dotC_\",\n    \"nsq_\",\n    \"cross\",\n    \"inner_cross_left\",\n    \"inner_cross_right\",\n    \"normSqVec_cross\",\n    \"raySinSq\",\n    \"IsUniformlyRayContinuous\",\n    \"raySinSq_cast\",\n    \"ccross_self\",\n    \"ccross_sub_right\",\n    \"raySinSq_le_nsq_sub\",\n    \"nsq_sub_le_dist\",\n    \"exists_toC_near\",\n    \"exists_\",\n    \"S\",\n    \"S_ne_zero\",\n    \"smul_mem_S\",\n    \"D\",\n    \"isOpen_gt_one\",\n    \"dense_D\",\n    \"f\",\n    \"f\",\n    \"uniformContinuous_f\",\n    \"h_e\",\n    \"h_dense\",\n    \"ext\",\n    \"uniformContinuous_ext\",\n    \"continuous_ext\",\n    \"ext_eq_of_eq_\",\n    \"C\",\n    \"R\",\n    \"dense_R\",\n    \"ext_smul_rat\",\n    \"ext_smul\",\n    \"normalize\",\n    \"nsq_normalize\",\n    \"normalize_mem_S\",\n    \"sqrt_smul_normalize\",\n    \"F\",\n    \"F_eq\",\n    \"F_eq_ext\",\n    \"F_\",\n    \"F_smul\",\n    \"continuous_normalize_restrict\",\n    \"continuousOn_F\",\n    \"ccross_smul_right\",\n    \"ccross_smul_left\",\n    \"ccross_zero_right\",\n    \"continuous_ccross_pair\",\n    \"continuous_dotC_pair\",\n    \"proj\",\n    \"dotC_proj\",\n    \"ccross_proj\",\n    \"proj_of_dotC_zero\",\n    \"continuous_proj_pair\",\n    \"T\",\n    \"isOpen_T\",\n    \"RT\",\n    \"dense_RT\",\n    \"inner_smul_right\",\n    \"inner_sub_right\",\n    \"F_frame_proj\",\n    \"F_frame_cross\",\n    \"eq_smul_ccross\",\n    \"isFrameFunctionC_F\",\n    \"hermNum\",\n    \"hermNum_parallelogram\",\n    \"exists_hermitian\",\n    \"quadNum_add_sub\",\n    \"normSqVec_add_of_inner_zero\",\n    \"normSqVec_sub_of_inner_zero\",\n    \"eq_zero_of_not_nonZero\",\n    \"add_zero'\",\n    \"sub_zero'\",\n    \"zero_add'\",\n    \"zero_sub'\",\n    \"residual_neg\",\n    \"residual_orthoParallelogram\",\n    \"born_of_uniformlyRayContinuous\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonGaussianBridge.lean",
+          "sha256": "951b86317ed9402866b881855b66b0633c6596c096647257102258799d1ff79f"
+        },
+        "boundaries": [
+          "The result is conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays). Whether pointwise Archimedean continuity on rays already implies it is a separate, open sub-question.",
+          "DAG node statuses are unchanged by this module: FQ-GAP-BORN-UNIQUENESS-GLEASON and FQ-GLEASON-QI3-FRAME-FUNCTIONS remain OPEN until the maintainer decides how the declared input is recorded."
+        ],
+        "claim": "Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant ray metric raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>)), every frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.",
+        "contract_urn": "urn:tfqm:fq-gleason-qi3:gleasongaussianbridge",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json",
+            "sha256": "de1fe83df155e3de37e68d6f2ea57ec580a0f44350188acdf36e13d8e8f822d4"
+          },
+          {
+            "path": "lean4/GleasonGaussianBridge.lean",
+            "sha256": "951b86317ed9402866b881855b66b0633c6596c096647257102258799d1ff79f"
+          }
+        ],
+        "owned_invariants": [
+          "Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant ray metric raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>)), every frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.",
+          "AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS and FQ-GAP-BORN-UNIQUENESS-GLEASON retain OPEN status."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "toC",
+          "toC_add",
+          "toC_sub",
+          "toC_neg",
+          "toC_mul",
+          "toC_star",
+          "toC_ratCast",
+          "toC_natCast",
+          "toC_injective",
+          "toC_eq_zero_iff",
+          "normSq_toC",
+          "nonZero_of_",
+          "dotC_",
+          "nsq_",
+          "cross",
+          "inner_cross_left",
+          "inner_cross_right",
+          "normSqVec_cross",
+          "raySinSq",
+          "IsUniformlyRayContinuous",
+          "raySinSq_cast",
+          "ccross_self",
+          "ccross_sub_right",
+          "raySinSq_le_nsq_sub",
+          "nsq_sub_le_dist",
+          "exists_toC_near",
+          "exists_",
+          "S",
+          "S_ne_zero",
+          "smul_mem_S",
+          "D",
+          "isOpen_gt_one",
+          "dense_D",
+          "f",
+          "f",
+          "uniformContinuous_f",
+          "h_e",
+          "h_dense",
+          "ext",
+          "uniformContinuous_ext",
+          "continuous_ext",
+          "ext_eq_of_eq_",
+          "C",
+          "R",
+          "dense_R",
+          "ext_smul_rat",
+          "ext_smul",
+          "normalize",
+          "nsq_normalize",
+          "normalize_mem_S",
+          "sqrt_smul_normalize",
+          "F",
+          "F_eq",
+          "F_eq_ext",
+          "F_",
+          "F_smul",
+          "continuous_normalize_restrict",
+          "continuousOn_F",
+          "ccross_smul_right",
+          "ccross_smul_left",
+          "ccross_zero_right",
+          "continuous_ccross_pair",
+          "continuous_dotC_pair",
+          "proj",
+          "dotC_proj",
+          "ccross_proj",
+          "proj_of_dotC_zero",
+          "continuous_proj_pair",
+          "T",
+          "isOpen_T",
+          "RT",
+          "dense_RT",
+          "inner_smul_right",
+          "inner_sub_right",
+          "F_frame_proj",
+          "F_frame_cross",
+          "eq_smul_ccross",
+          "isFrameFunctionC_F",
+          "hermNum",
+          "hermNum_parallelogram",
+          "exists_hermitian",
+          "quadNum_add_sub",
+          "normSqVec_add_of_inner_zero",
+          "normSqVec_sub_of_inner_zero",
+          "eq_zero_of_not_nonZero",
+          "add_zero'",
+          "sub_zero'",
+          "zero_add'",
+          "zero_sub'",
+          "residual_neg",
+          "residual_orthoParallelogram",
+          "born_of_uniformlyRayContinuous"
+        ]
+      },
+      "sha256": "020f598a7af120ace6117580e1fb1541fe94aef50df50eaff49730192585cfd4"
+    },
+    {
+      "bytes": 4971,
+      "original_paths": [
+        "lean4/GleasonGaussianBridge.contract.score.yaml#fq-gleason-qi3-analytic-bridge-reviewed-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonGaussianBridge.lean\",\n    \"sha256\": \"14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f\"\n  },\n  \"boundaries\": [\n    \"The result is conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq), a mathematical input that requires justification and is not derived here; recorded as DAG node FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is the named open sub-question FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN); signed and nonnegative versions are distinguished there.\",\n    \"The pointwise-continuity targets of FQ-GLEASON-QI3-FRAME-FUNCTIONS (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statements and statuses; neither the conditional theorem nor the unsuccessful attempts settle them. No Lean declaration instantiates IsUniformlyRayContinuous (non-vacuity is argued on paper only in dag/research/pointwise_vs_uniform_note.md).\"\n  ],\n  \"claim\": \"Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant ray metric raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>)), every frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.\",\n  \"contract_urn\": \"urn:tfqm:fq-gleason-qi3:gleasongaussianbridge\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json\",\n      \"sha256\": \"d9c75240cb29d1d523acdaf6f0876935dc36014c2967f73994b68c89470cd78c\"\n    },\n    {\n      \"path\": \"lean4/GleasonGaussianBridge.lean\",\n      \"sha256\": \"14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant ray metric raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>)), every frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.\",\n    \"AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS stays OPEN and FQ-GAP-BORN-UNIQUENESS-GLEASON stays CONDITIONAL.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"toC\",\n    \"toC_add\",\n    \"toC_sub\",\n    \"toC_neg\",\n    \"toC_mul\",\n    \"toC_star\",\n    \"toC_ratCast\",\n    \"toC_natCast\",\n    \"toC_injective\",\n    \"toC_eq_zero_iff\",\n    \"normSq_toC\",\n    \"nonZero_of_\",\n    \"dotC_\",\n    \"nsq_\",\n    \"cross\",\n    \"inner_cross_left\",\n    \"inner_cross_right\",\n    \"normSqVec_cross\",\n    \"raySinSq\",\n    \"IsUniformlyRayContinuous\",\n    \"raySinSq_cast\",\n    \"ccross_self\",\n    \"ccross_sub_right\",\n    \"raySinSq_le_nsq_sub\",\n    \"nsq_sub_le_dist\",\n    \"exists_toC_near\",\n    \"exists_\",\n    \"S\",\n    \"S_ne_zero\",\n    \"smul_mem_S\",\n    \"D\",\n    \"isOpen_gt_one\",\n    \"dense_D\",\n    \"f\",\n    \"f\",\n    \"uniformContinuous_f\",\n    \"h_e\",\n    \"h_dense\",\n    \"ext\",\n    \"uniformContinuous_ext\",\n    \"continuous_ext\",\n    \"ext_eq_of_eq_\",\n    \"C\",\n    \"R\",\n    \"dense_R\",\n    \"ext_smul_rat\",\n    \"ext_smul\",\n    \"normalize\",\n    \"nsq_normalize\",\n    \"normalize_mem_S\",\n    \"sqrt_smul_normalize\",\n    \"F\",\n    \"F_eq\",\n    \"F_eq_ext\",\n    \"F_\",\n    \"F_smul\",\n    \"continuous_normalize_restrict\",\n    \"continuousOn_F\",\n    \"ccross_smul_right\",\n    \"ccross_smul_left\",\n    \"ccross_zero_right\",\n    \"continuous_ccross_pair\",\n    \"continuous_dotC_pair\",\n    \"proj\",\n    \"dotC_proj\",\n    \"ccross_proj\",\n    \"proj_of_dotC_zero\",\n    \"continuous_proj_pair\",\n    \"T\",\n    \"isOpen_T\",\n    \"RT\",\n    \"dense_RT\",\n    \"inner_smul_right\",\n    \"inner_sub_right\",\n    \"F_frame_proj\",\n    \"F_frame_cross\",\n    \"eq_smul_ccross\",\n    \"isFrameFunctionC_F\",\n    \"hermNum\",\n    \"hermNum_parallelogram\",\n    \"exists_hermitian\",\n    \"quadNum_add_sub\",\n    \"normSqVec_add_of_inner_zero\",\n    \"normSqVec_sub_of_inner_zero\",\n    \"eq_zero_of_not_nonZero\",\n    \"add_zero'\",\n    \"sub_zero'\",\n    \"zero_add'\",\n    \"zero_sub'\",\n    \"residual_neg\",\n    \"residual_orthoParallelogram\",\n    \"born_of_uniformlyRayContinuous\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonGaussianBridge.lean",
+          "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+        },
+        "boundaries": [
+          "The result is conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq), a mathematical input that requires justification and is not derived here; recorded as DAG node FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is the named open sub-question FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN); signed and nonnegative versions are distinguished there.",
+          "The pointwise-continuity targets of FQ-GLEASON-QI3-FRAME-FUNCTIONS (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statements and statuses; neither the conditional theorem nor the unsuccessful attempts settle them. No Lean declaration instantiates IsUniformlyRayContinuous (non-vacuity is argued on paper only in dag/research/pointwise_vs_uniform_note.md)."
+        ],
+        "claim": "Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant ray metric raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>)), every frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.",
+        "contract_urn": "urn:tfqm:fq-gleason-qi3:gleasongaussianbridge",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json",
+            "sha256": "d9c75240cb29d1d523acdaf6f0876935dc36014c2967f73994b68c89470cd78c"
+          },
+          {
+            "path": "lean4/GleasonGaussianBridge.lean",
+            "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+          }
+        ],
+        "owned_invariants": [
+          "Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant ray metric raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>)), every frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.",
+          "AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS stays OPEN and FQ-GAP-BORN-UNIQUENESS-GLEASON stays CONDITIONAL."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "toC",
+          "toC_add",
+          "toC_sub",
+          "toC_neg",
+          "toC_mul",
+          "toC_star",
+          "toC_ratCast",
+          "toC_natCast",
+          "toC_injective",
+          "toC_eq_zero_iff",
+          "normSq_toC",
+          "nonZero_of_",
+          "dotC_",
+          "nsq_",
+          "cross",
+          "inner_cross_left",
+          "inner_cross_right",
+          "normSqVec_cross",
+          "raySinSq",
+          "IsUniformlyRayContinuous",
+          "raySinSq_cast",
+          "ccross_self",
+          "ccross_sub_right",
+          "raySinSq_le_nsq_sub",
+          "nsq_sub_le_dist",
+          "exists_toC_near",
+          "exists_",
+          "S",
+          "S_ne_zero",
+          "smul_mem_S",
+          "D",
+          "isOpen_gt_one",
+          "dense_D",
+          "f",
+          "f",
+          "uniformContinuous_f",
+          "h_e",
+          "h_dense",
+          "ext",
+          "uniformContinuous_ext",
+          "continuous_ext",
+          "ext_eq_of_eq_",
+          "C",
+          "R",
+          "dense_R",
+          "ext_smul_rat",
+          "ext_smul",
+          "normalize",
+          "nsq_normalize",
+          "normalize_mem_S",
+          "sqrt_smul_normalize",
+          "F",
+          "F_eq",
+          "F_eq_ext",
+          "F_",
+          "F_smul",
+          "continuous_normalize_restrict",
+          "continuousOn_F",
+          "ccross_smul_right",
+          "ccross_smul_left",
+          "ccross_zero_right",
+          "continuous_ccross_pair",
+          "continuous_dotC_pair",
+          "proj",
+          "dotC_proj",
+          "ccross_proj",
+          "proj_of_dotC_zero",
+          "continuous_proj_pair",
+          "T",
+          "isOpen_T",
+          "RT",
+          "dense_RT",
+          "inner_smul_right",
+          "inner_sub_right",
+          "F_frame_proj",
+          "F_frame_cross",
+          "eq_smul_ccross",
+          "isFrameFunctionC_F",
+          "hermNum",
+          "hermNum_parallelogram",
+          "exists_hermitian",
+          "quadNum_add_sub",
+          "normSqVec_add_of_inner_zero",
+          "normSqVec_sub_of_inner_zero",
+          "eq_zero_of_not_nonZero",
+          "add_zero'",
+          "sub_zero'",
+          "zero_add'",
+          "zero_sub'",
+          "residual_neg",
+          "residual_orthoParallelogram",
+          "born_of_uniformlyRayContinuous"
+        ]
+      },
+      "sha256": "5007f29bdf72fadc3060d59766108d2d2584debc92097d38585377e2090101d5"
+    },
+    {
+      "bytes": 8599,
+      "original_paths": [
+        "lean4/GleasonGaussianBridge.contract.score.yaml#fq-born-qi3-continuum-completion-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonGaussianBridge.lean\",\n    \"sha256\": \"14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f\"\n  },\n  \"boundaries\": [\n    \"The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.\",\n    \"FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered.\"\n  ],\n  \"claim\": \"Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), every signed frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.\",\n  \"contract_urn\": \"urn:tfqm:fq-gleason-qi3:gleasongaussianbridge\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_fq-born-qi3-continuum-completion_lean_replay.json\",\n      \"sha256\": \"d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660\"\n    },\n    {\n      \"path\": \"dag/research/gleason_lean_audit.json\",\n      \"sha256\": \"e4d40511530afe7735d1fa2a73fca294366d08de1634f7cb5e4dab41c2ded7ab\"\n    },\n    {\n      \"path\": \"lean4/GleasonGaussianBridge.lean\",\n      \"sha256\": \"14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), every signed frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.\",\n    \"AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS stays REFUTED, FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM stays OPEN and FQ-GAP-BORN-UNIQUENESS-GLEASON stays CONDITIONAL.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BornFinite.GleasonBridge.toC\",\n    \"BornFinite.GleasonBridge.toC_re\",\n    \"BornFinite.GleasonBridge.toC_im\",\n    \"BornFinite.GleasonBridge.toC_add\",\n    \"BornFinite.GleasonBridge.toC_sub\",\n    \"BornFinite.GleasonBridge.toC_neg\",\n    \"BornFinite.GleasonBridge.toC_mul\",\n    \"BornFinite.GleasonBridge.toC_star\",\n    \"BornFinite.GleasonBridge.toC_zero\",\n    \"BornFinite.GleasonBridge.toC_one\",\n    \"BornFinite.GleasonBridge.toC_ratCast\",\n    \"BornFinite.GleasonBridge.toC_natCast\",\n    \"BornFinite.GleasonBridge.toC_injective\",\n    \"BornFinite.GleasonBridge.toC_eq_zero_iff\",\n    \"BornFinite.GleasonBridge.normSq_toC\",\n    \"BornFinite.GleasonBridge.ι\",\n    \"BornFinite.GleasonBridge.ι_apply_zero\",\n    \"BornFinite.GleasonBridge.ι_apply_one\",\n    \"BornFinite.GleasonBridge.ι_apply_two\",\n    \"BornFinite.GleasonBridge.ι_injective\",\n    \"BornFinite.GleasonBridge.ι_ne_zero\",\n    \"BornFinite.GleasonBridge.nonZero_of_ι_ne_zero\",\n    \"BornFinite.GleasonBridge.dotC_ι\",\n    \"BornFinite.GleasonBridge.nsq_ι\",\n    \"BornFinite.GleasonBridge.ι_smul\",\n    \"BornFinite.GleasonBridge.ι_add\",\n    \"BornFinite.GleasonBridge.ι_sub\",\n    \"BornFinite.GleasonBridge.cross\",\n    \"BornFinite.GleasonBridge.ι_cross\",\n    \"BornFinite.GleasonBridge.inner_cross_left\",\n    \"BornFinite.GleasonBridge.inner_cross_right\",\n    \"BornFinite.GleasonBridge.normSqVec_cross\",\n    \"BornFinite.GleasonBridge.raySinSq\",\n    \"BornFinite.GleasonBridge.IsUniformlyRayContinuous\",\n    \"BornFinite.GleasonBridge.raySinSq_cast\",\n    \"BornFinite.GleasonBridge.ccross_self\",\n    \"BornFinite.GleasonBridge.ccross_sub_right\",\n    \"BornFinite.GleasonBridge.raySinSq_le_nsq_sub\",\n    \"BornFinite.GleasonBridge.nsq_sub_le_dist\",\n    \"BornFinite.GleasonBridge.exists_toC_near\",\n    \"BornFinite.GleasonBridge.exists_ι_near\",\n    \"BornFinite.GleasonBridge.S\",\n    \"BornFinite.GleasonBridge.S_ne_zero\",\n    \"BornFinite.GleasonBridge.smul_mem_S\",\n    \"BornFinite.GleasonBridge.D\",\n    \"BornFinite.GleasonBridge.isOpen_gt_one\",\n    \"BornFinite.GleasonBridge.dense_D\",\n    \"BornFinite.GleasonBridge.f₀\",\n    \"BornFinite.GleasonBridge.f₀_eq\",\n    \"BornFinite.GleasonBridge.uniformContinuous_f₀\",\n    \"BornFinite.GleasonBridge.h_e\",\n    \"BornFinite.GleasonBridge.h_dense\",\n    \"BornFinite.GleasonBridge.ext\",\n    \"BornFinite.GleasonBridge.uniformContinuous_ext\",\n    \"BornFinite.GleasonBridge.continuous_ext\",\n    \"BornFinite.GleasonBridge.ext_eq_of_eq_ι\",\n    \"BornFinite.GleasonBridge.C₁\",\n    \"BornFinite.GleasonBridge.R₁\",\n    \"BornFinite.GleasonBridge.dense_R₁\",\n    \"BornFinite.GleasonBridge.ext_smul_rat\",\n    \"BornFinite.GleasonBridge.ext_smul\",\n    \"BornFinite.GleasonBridge.normalize\",\n    \"BornFinite.GleasonBridge.nsq_normalize\",\n    \"BornFinite.GleasonBridge.normalize_mem_S\",\n    \"BornFinite.GleasonBridge.sqrt_smul_normalize\",\n    \"BornFinite.GleasonBridge.F\",\n    \"BornFinite.GleasonBridge.F_eq\",\n    \"BornFinite.GleasonBridge.F_eq_ext\",\n    \"BornFinite.GleasonBridge.F_ι\",\n    \"BornFinite.GleasonBridge.F_smul\",\n    \"BornFinite.GleasonBridge.continuous_normalize_restrict\",\n    \"BornFinite.GleasonBridge.continuousOn_F\",\n    \"BornFinite.GleasonBridge.ccross_smul_right\",\n    \"BornFinite.GleasonBridge.ccross_smul_left\",\n    \"BornFinite.GleasonBridge.ccross_zero_right\",\n    \"BornFinite.GleasonBridge.continuous_ccross_pair\",\n    \"BornFinite.GleasonBridge.continuous_dotC_pair\",\n    \"BornFinite.GleasonBridge.proj\",\n    \"BornFinite.GleasonBridge.dotC_proj\",\n    \"BornFinite.GleasonBridge.ccross_proj\",\n    \"BornFinite.GleasonBridge.proj_of_dotC_zero\",\n    \"BornFinite.GleasonBridge.continuous_proj_pair\",\n    \"BornFinite.GleasonBridge.T\",\n    \"BornFinite.GleasonBridge.isOpen_T\",\n    \"BornFinite.GleasonBridge.RT\",\n    \"BornFinite.GleasonBridge.dense_RT\",\n    \"BornFinite.GleasonBridge.inner_smul_right\",\n    \"BornFinite.GleasonBridge.inner_sub_right\",\n    \"BornFinite.GleasonBridge.F_frame_proj\",\n    \"BornFinite.GleasonBridge.F_frame_cross\",\n    \"BornFinite.GleasonBridge.eq_smul_ccross\",\n    \"BornFinite.GleasonBridge.isFrameFunctionC_F\",\n    \"BornFinite.GleasonBridge.hermNum\",\n    \"BornFinite.GleasonBridge.hermNum_parallelogram\",\n    \"BornFinite.GleasonBridge.exists_hermitian\",\n    \"BornFinite.GleasonBridge.quadNum_add_sub\",\n    \"BornFinite.GleasonBridge.normSqVec_add_of_inner_zero\",\n    \"BornFinite.GleasonBridge.normSqVec_sub_of_inner_zero\",\n    \"BornFinite.GleasonBridge.eq_zero_of_not_nonZero\",\n    \"BornFinite.GleasonBridge.add_zero'\",\n    \"BornFinite.GleasonBridge.sub_zero'\",\n    \"BornFinite.GleasonBridge.zero_add'\",\n    \"BornFinite.GleasonBridge.zero_sub'\",\n    \"BornFinite.GleasonBridge.residual_neg\",\n    \"BornFinite.GleasonBridge.residual_orthoParallelogram\",\n    \"BornFinite.GleasonBridge.born_of_uniformlyRayContinuous\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonGaussianBridge.lean",
+          "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+        },
+        "boundaries": [
+          "The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.",
+          "FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered."
+        ],
+        "claim": "Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), every signed frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.",
+        "contract_urn": "urn:tfqm:fq-gleason-qi3:gleasongaussianbridge",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_fq-born-qi3-continuum-completion_lean_replay.json",
+            "sha256": "d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660"
+          },
+          {
+            "path": "dag/research/gleason_lean_audit.json",
+            "sha256": "e4d40511530afe7735d1fa2a73fca294366d08de1634f7cb5e4dab41c2ded7ab"
+          },
+          {
+            "path": "lean4/GleasonGaussianBridge.lean",
+            "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+          }
+        ],
+        "owned_invariants": [
+          "Under the declared input IsUniformlyRayContinuous f (rational epsilon-delta uniform continuity in the phase-invariant squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), every signed frame function f on Q(i)^3 equals quadRay (tomographyForm f) on all nonzero vectors (born_of_uniformlyRayContinuous). Method: push f along iota : Q(i)^3 -> C^3, extend by uniform continuity to a frame function F on C^3 continuous away from 0 (density of rational points in {|v|^2 >= 1}, scale invariance by density of Q(i) scalars, frame property by density of rational pairs), apply gleason_complex, and read off the orthogonal parallelogram law of the residual for BornGaussianParallelogramRigidity.",
+          "AuthorityEffect is None; FQ-GLEASON-QI3-FRAME-FUNCTIONS stays REFUTED, FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM stays OPEN and FQ-GAP-BORN-UNIQUENESS-GLEASON stays CONDITIONAL."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BornFinite.GleasonBridge.toC",
+          "BornFinite.GleasonBridge.toC_re",
+          "BornFinite.GleasonBridge.toC_im",
+          "BornFinite.GleasonBridge.toC_add",
+          "BornFinite.GleasonBridge.toC_sub",
+          "BornFinite.GleasonBridge.toC_neg",
+          "BornFinite.GleasonBridge.toC_mul",
+          "BornFinite.GleasonBridge.toC_star",
+          "BornFinite.GleasonBridge.toC_zero",
+          "BornFinite.GleasonBridge.toC_one",
+          "BornFinite.GleasonBridge.toC_ratCast",
+          "BornFinite.GleasonBridge.toC_natCast",
+          "BornFinite.GleasonBridge.toC_injective",
+          "BornFinite.GleasonBridge.toC_eq_zero_iff",
+          "BornFinite.GleasonBridge.normSq_toC",
+          "BornFinite.GleasonBridge.ι",
+          "BornFinite.GleasonBridge.ι_apply_zero",
+          "BornFinite.GleasonBridge.ι_apply_one",
+          "BornFinite.GleasonBridge.ι_apply_two",
+          "BornFinite.GleasonBridge.ι_injective",
+          "BornFinite.GleasonBridge.ι_ne_zero",
+          "BornFinite.GleasonBridge.nonZero_of_ι_ne_zero",
+          "BornFinite.GleasonBridge.dotC_ι",
+          "BornFinite.GleasonBridge.nsq_ι",
+          "BornFinite.GleasonBridge.ι_smul",
+          "BornFinite.GleasonBridge.ι_add",
+          "BornFinite.GleasonBridge.ι_sub",
+          "BornFinite.GleasonBridge.cross",
+          "BornFinite.GleasonBridge.ι_cross",
+          "BornFinite.GleasonBridge.inner_cross_left",
+          "BornFinite.GleasonBridge.inner_cross_right",
+          "BornFinite.GleasonBridge.normSqVec_cross",
+          "BornFinite.GleasonBridge.raySinSq",
+          "BornFinite.GleasonBridge.IsUniformlyRayContinuous",
+          "BornFinite.GleasonBridge.raySinSq_cast",
+          "BornFinite.GleasonBridge.ccross_self",
+          "BornFinite.GleasonBridge.ccross_sub_right",
+          "BornFinite.GleasonBridge.raySinSq_le_nsq_sub",
+          "BornFinite.GleasonBridge.nsq_sub_le_dist",
+          "BornFinite.GleasonBridge.exists_toC_near",
+          "BornFinite.GleasonBridge.exists_ι_near",
+          "BornFinite.GleasonBridge.S",
+          "BornFinite.GleasonBridge.S_ne_zero",
+          "BornFinite.GleasonBridge.smul_mem_S",
+          "BornFinite.GleasonBridge.D",
+          "BornFinite.GleasonBridge.isOpen_gt_one",
+          "BornFinite.GleasonBridge.dense_D",
+          "BornFinite.GleasonBridge.f₀",
+          "BornFinite.GleasonBridge.f₀_eq",
+          "BornFinite.GleasonBridge.uniformContinuous_f₀",
+          "BornFinite.GleasonBridge.h_e",
+          "BornFinite.GleasonBridge.h_dense",
+          "BornFinite.GleasonBridge.ext",
+          "BornFinite.GleasonBridge.uniformContinuous_ext",
+          "BornFinite.GleasonBridge.continuous_ext",
+          "BornFinite.GleasonBridge.ext_eq_of_eq_ι",
+          "BornFinite.GleasonBridge.C₁",
+          "BornFinite.GleasonBridge.R₁",
+          "BornFinite.GleasonBridge.dense_R₁",
+          "BornFinite.GleasonBridge.ext_smul_rat",
+          "BornFinite.GleasonBridge.ext_smul",
+          "BornFinite.GleasonBridge.normalize",
+          "BornFinite.GleasonBridge.nsq_normalize",
+          "BornFinite.GleasonBridge.normalize_mem_S",
+          "BornFinite.GleasonBridge.sqrt_smul_normalize",
+          "BornFinite.GleasonBridge.F",
+          "BornFinite.GleasonBridge.F_eq",
+          "BornFinite.GleasonBridge.F_eq_ext",
+          "BornFinite.GleasonBridge.F_ι",
+          "BornFinite.GleasonBridge.F_smul",
+          "BornFinite.GleasonBridge.continuous_normalize_restrict",
+          "BornFinite.GleasonBridge.continuousOn_F",
+          "BornFinite.GleasonBridge.ccross_smul_right",
+          "BornFinite.GleasonBridge.ccross_smul_left",
+          "BornFinite.GleasonBridge.ccross_zero_right",
+          "BornFinite.GleasonBridge.continuous_ccross_pair",
+          "BornFinite.GleasonBridge.continuous_dotC_pair",
+          "BornFinite.GleasonBridge.proj",
+          "BornFinite.GleasonBridge.dotC_proj",
+          "BornFinite.GleasonBridge.ccross_proj",
+          "BornFinite.GleasonBridge.proj_of_dotC_zero",
+          "BornFinite.GleasonBridge.continuous_proj_pair",
+          "BornFinite.GleasonBridge.T",
+          "BornFinite.GleasonBridge.isOpen_T",
+          "BornFinite.GleasonBridge.RT",
+          "BornFinite.GleasonBridge.dense_RT",
+          "BornFinite.GleasonBridge.inner_smul_right",
+          "BornFinite.GleasonBridge.inner_sub_right",
+          "BornFinite.GleasonBridge.F_frame_proj",
+          "BornFinite.GleasonBridge.F_frame_cross",
+          "BornFinite.GleasonBridge.eq_smul_ccross",
+          "BornFinite.GleasonBridge.isFrameFunctionC_F",
+          "BornFinite.GleasonBridge.hermNum",
+          "BornFinite.GleasonBridge.hermNum_parallelogram",
+          "BornFinite.GleasonBridge.exists_hermitian",
+          "BornFinite.GleasonBridge.quadNum_add_sub",
+          "BornFinite.GleasonBridge.normSqVec_add_of_inner_zero",
+          "BornFinite.GleasonBridge.normSqVec_sub_of_inner_zero",
+          "BornFinite.GleasonBridge.eq_zero_of_not_nonZero",
+          "BornFinite.GleasonBridge.add_zero'",
+          "BornFinite.GleasonBridge.sub_zero'",
+          "BornFinite.GleasonBridge.zero_add'",
+          "BornFinite.GleasonBridge.zero_sub'",
+          "BornFinite.GleasonBridge.residual_neg",
+          "BornFinite.GleasonBridge.residual_orthoParallelogram",
+          "BornFinite.GleasonBridge.born_of_uniformlyRayContinuous"
+        ]
+      },
+      "sha256": "3757e6f41f75cb669272d54b42621576a3fb459c222b074382e520449dd294e9"
+    }
+  ],
+  "current_contract": "3757e6f41f75cb669272d54b42621576a3fb459c222b074382e520449dd294e9",
+  "current_scoring": "60c125de91e2c4080c3e5ca84dc41ccc0f13f76a8d3b15a43fd59fb27dbe221c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2251,
+      "original_paths": [
+        "lean4/GleasonGaussianBridge.contract.score.yaml#fq-gleason-qi3-analytic-bridge-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonGaussianBridge.lean\",\n    \"sha256\": \"951b86317ed9402866b881855b66b0633c6596c096647257102258799d1ff79f\"\n  },\n  \"assessment_id\": \"fq-gleason-qi3-analytic-bridge-2026-11-03\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and named symbols are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-FRAME-FUNCTIONS / FQ-GAP-BORN-UNIQUENESS-GLEASON with AuthorityEffect None; both nodes stay OPEN.\",\n    \"G2\": \"Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.\",\n    \"G3\": \"Lean 4.35 kernel build and axiom audit use only propext, Classical.choice and Quot.sound; 0 sorry.\",\n    \"G4\": \"Kernel-checked by lake build with #print axioms audit recorded in the replay receipt; the main theorems are listed there by name.\",\n    \"G5\": \"Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-03T01:38:11+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json\",\n      \"sha256\": \"de1fe83df155e3de37e68d6f2ea57ec580a0f44350188acdf36e13d8e8f822d4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and the axiom audit.\",\n  \"limitations\": [\n    \"The result is conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays). Whether pointwise Archimedean continuity on rays already implies it is a separate, open sub-question.\",\n    \"DAG node statuses are unchanged by this module: FQ-GAP-BORN-UNIQUENESS-GLEASON and FQ-GLEASON-QI3-FRAME-FUNCTIONS remain OPEN until the maintainer decides how the declared input is recorded.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonGaussianBridge.lean",
+          "sha256": "951b86317ed9402866b881855b66b0633c6596c096647257102258799d1ff79f"
+        },
+        "assessment_id": "fq-gleason-qi3-analytic-bridge-2026-11-03",
+        "basis": {
+          "G1": "Exact source identity and named symbols are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-FRAME-FUNCTIONS / FQ-GAP-BORN-UNIQUENESS-GLEASON with AuthorityEffect None; both nodes stay OPEN.",
+          "G2": "Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.",
+          "G3": "Lean 4.35 kernel build and axiom audit use only propext, Classical.choice and Quot.sound; 0 sorry.",
+          "G4": "Kernel-checked by lake build with #print axioms audit recorded in the replay receipt; the main theorems are listed there by name.",
+          "G5": "Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-03T01:38:11+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json",
+            "sha256": "de1fe83df155e3de37e68d6f2ea57ec580a0f44350188acdf36e13d8e8f822d4"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and the axiom audit.",
+        "limitations": [
+          "The result is conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays). Whether pointwise Archimedean continuity on rays already implies it is a separate, open sub-question.",
+          "DAG node statuses are unchanged by this module: FQ-GAP-BORN-UNIQUENESS-GLEASON and FQ-GLEASON-QI3-FRAME-FUNCTIONS remain OPEN until the maintainer decides how the declared input is recorded."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "54d9c69e0c05d354077f30571c4bcf7b0cd6d85c7c75d7ec28347f492f11a4c2"
+    },
+    {
+      "bytes": 2808,
+      "original_paths": [
+        "lean4/GleasonGaussianBridge.contract.score.yaml#fq-gleason-qi3-analytic-bridge-reviewed-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonGaussianBridge.lean\",\n    \"sha256\": \"14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f\"\n  },\n  \"assessment_id\": \"fq-gleason-qi3-analytic-bridge-reviewed-2026-11-03\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and named symbols are bound to the stated claim and to DAG node FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS and FQ-GAP-BORN-UNIQUENESS-GLEASON keep their statuses.\",\n    \"G2\": \"Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.\",\n    \"G3\": \"Lean 4.35 kernel build and axiom audit use only propext, Classical.choice and Quot.sound; 0 sorry.\",\n    \"G4\": \"Kernel-checked by lake build with #print axioms audit recorded in the replay receipt; the main theorems are listed there by name.\",\n    \"G5\": \"Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-03T02:31:16+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json\",\n      \"sha256\": \"d9c75240cb29d1d523acdaf6f0876935dc36014c2967f73994b68c89470cd78c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and the axiom audit.\",\n  \"limitations\": [\n    \"The result is conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq), a mathematical input that requires justification and is not derived here; recorded as DAG node FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is the named open sub-question FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN); signed and nonnegative versions are distinguished there.\",\n    \"The pointwise-continuity targets of FQ-GLEASON-QI3-FRAME-FUNCTIONS (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statements and statuses; neither the conditional theorem nor the unsuccessful attempts settle them. No Lean declaration instantiates IsUniformlyRayContinuous (non-vacuity is argued on paper only in dag/research/pointwise_vs_uniform_note.md).\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonGaussianBridge.lean",
+          "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+        },
+        "assessment_id": "fq-gleason-qi3-analytic-bridge-reviewed-2026-11-03",
+        "basis": {
+          "G1": "Exact source identity and named symbols are bound to the stated claim and to DAG node FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS and FQ-GAP-BORN-UNIQUENESS-GLEASON keep their statuses.",
+          "G2": "Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.",
+          "G3": "Lean 4.35 kernel build and axiom audit use only propext, Classical.choice and Quot.sound; 0 sorry.",
+          "G4": "Kernel-checked by lake build with #print axioms audit recorded in the replay receipt; the main theorems are listed there by name.",
+          "G5": "Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-03T02:31:16+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json",
+            "sha256": "d9c75240cb29d1d523acdaf6f0876935dc36014c2967f73994b68c89470cd78c"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and the axiom audit.",
+        "limitations": [
+          "The result is conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq), a mathematical input that requires justification and is not derived here; recorded as DAG node FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is the named open sub-question FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN); signed and nonnegative versions are distinguished there.",
+          "The pointwise-continuity targets of FQ-GLEASON-QI3-FRAME-FUNCTIONS (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statements and statuses; neither the conditional theorem nor the unsuccessful attempts settle them. No Lean declaration instantiates IsUniformlyRayContinuous (non-vacuity is argued on paper only in dag/research/pointwise_vs_uniform_note.md)."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "6c2acc6141ad2292c20b94c8eba9c038b81314c483b7a67bf8cab1ff5e869c60"
+    },
+    {
+      "bytes": 3705,
+      "original_paths": [
+        "lean4/GleasonGaussianBridge.contract.score.yaml#fq-born-qi3-continuum-completion-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonGaussianBridge.lean\",\n    \"sha256\": \"14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f\"\n  },\n  \"assessment_id\": \"fq-born-qi3-continuum-completion-2026-11-03\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and the complete Lean identifiers of every named declaration are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY and FQ-BORN-QI3-CONTINUUM-COMPLETION (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS (REFUTED), FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statuses.\",\n    \"G2\": \"Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.\",\n    \"G3\": \"Lean 4.35 kernel build and per-declaration axiom audit (dag/research/gleason_lean_audit.json) use only propext, Classical.choice and Quot.sound; 0 sorry.\",\n    \"G4\": \"Kernel-checked by lake build; every named declaration has a #print axioms report verified by scripts/gleason_lean_audit.py against the pinned expectation; the main theorems are listed by name in the replay receipt.\",\n    \"G5\": \"Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target and under the lean-gleason hosted workflow.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-03T04:08:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_fq-born-qi3-continuum-completion_lean_replay.json\",\n      \"sha256\": \"d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660\"\n    },\n    {\n      \"path\": \"dag/research/gleason_lean_audit.json\",\n      \"sha256\": \"e4d40511530afe7735d1fa2a73fca294366d08de1634f7cb5e4dab41c2ded7ab\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and a fail-closed per-declaration axiom audit.\",\n  \"limitations\": [\n    \"The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.\",\n    \"FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonGaussianBridge.lean",
+          "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+        },
+        "assessment_id": "fq-born-qi3-continuum-completion-2026-11-03",
+        "basis": {
+          "G1": "Exact source identity and the complete Lean identifiers of every named declaration are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY and FQ-BORN-QI3-CONTINUUM-COMPLETION (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS (REFUTED), FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statuses.",
+          "G2": "Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.",
+          "G3": "Lean 4.35 kernel build and per-declaration axiom audit (dag/research/gleason_lean_audit.json) use only propext, Classical.choice and Quot.sound; 0 sorry.",
+          "G4": "Kernel-checked by lake build; every named declaration has a #print axioms report verified by scripts/gleason_lean_audit.py against the pinned expectation; the main theorems are listed by name in the replay receipt.",
+          "G5": "Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target and under the lean-gleason hosted workflow."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-03T04:08:37+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_fq-born-qi3-continuum-completion_lean_replay.json",
+            "sha256": "d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660"
+          },
+          {
+            "path": "dag/research/gleason_lean_audit.json",
+            "sha256": "e4d40511530afe7735d1fa2a73fca294366d08de1634f7cb5e4dab41c2ded7ab"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and a fail-closed per-declaration axiom audit.",
+        "limitations": [
+          "The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.",
+          "FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "8aefa58caabae58f7373af35cd24b32edf0a62835084712db52728a70329f773"
+    },
+    {
+      "bytes": 4208,
+      "original_paths": [
+        "lean4/GleasonGaussianBridge.contract.score.yaml#fq-born-qi3-continuum-completion-2026-11-03-rust-audit-2026-11-17"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonGaussianBridge.lean\",\n    \"sha256\": \"14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f\"\n  },\n  \"assessment_id\": \"fq-born-qi3-continuum-completion-2026-11-03-rust-audit-2026-11-17\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and the complete Lean identifiers of every named declaration are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY and FQ-BORN-QI3-CONTINUUM-COMPLETION (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS (REFUTED), FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statuses.\",\n    \"G2\": \"Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.\",\n    \"G3\": \"Lean 4.35 kernel build and per-declaration axiom audit (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json) use only propext, Classical.choice and Quot.sound; 0 sorry.\",\n    \"G4\": \"Kernel-checked by lake build; every named declaration has a #print axioms report, verified by `gleason-checks lean-audit verify` (code/rust/src/gleason_checks/src/lean_audit.rs) against the pinned expectation on real Lean output (dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json); the main theorems are listed by name in the replay receipt.\",\n    \"G5\": \"Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target. The lean-gleason workflow is manual only (workflow_dispatch) and was not run for this record.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-17T21:20:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/campaign_fq-born-qi3-continuum-completion_lean_replay.json\",\n      \"sha256\": \"d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"e5e26e5ba392b5099d1eb7ff9350470c85e188fea26863d39f6c742a206fde79\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json\",\n      \"sha256\": \"cc905b283acf12d6ec8327a77758c05665f1abf8dbcb204fe847ee320bd53d0f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and a fail-closed per-declaration axiom audit.\",\n  \"limitations\": [\n    \"The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.\",\n    \"FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonGaussianBridge.lean",
+          "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+        },
+        "assessment_id": "fq-born-qi3-continuum-completion-2026-11-03-rust-audit-2026-11-17",
+        "basis": {
+          "G1": "Exact source identity and the complete Lean identifiers of every named declaration are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY and FQ-BORN-QI3-CONTINUUM-COMPLETION (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS (REFUTED), FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statuses.",
+          "G2": "Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.",
+          "G3": "Lean 4.35 kernel build and per-declaration axiom audit (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json) use only propext, Classical.choice and Quot.sound; 0 sorry.",
+          "G4": "Kernel-checked by lake build; every named declaration has a #print axioms report, verified by `gleason-checks lean-audit verify` (code/rust/src/gleason_checks/src/lean_audit.rs) against the pinned expectation on real Lean output (dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json); the main theorems are listed by name in the replay receipt.",
+          "G5": "Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target. The lean-gleason workflow is manual only (workflow_dispatch) and was not run for this record."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-17T21:20:00+00:00",
+        "evidence": [
+          {
+            "path": "dag/derivations/evidence/lean_receipts/campaign_fq-born-qi3-continuum-completion_lean_replay.json",
+            "sha256": "d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "e5e26e5ba392b5099d1eb7ff9350470c85e188fea26863d39f6c742a206fde79"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json",
+            "sha256": "cc905b283acf12d6ec8327a77758c05665f1abf8dbcb204fe847ee320bd53d0f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and a fail-closed per-declaration axiom audit.",
+        "limitations": [
+          "The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.",
+          "FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "e636c18a2e5d74c2fcb7d687f36c94d6a307c2ca7439296cedc1e36ae193a931"
+    },
+    {
+      "bytes": 4531,
+      "original_paths": [
+        "lean4/GleasonGaussianBridge.contract.score.yaml#fq-born-qi3-continuum-completion-2026-11-03-rust-audit-2026-11-17-lakefile-repin-2026-11-18"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonGaussianBridge.lean\",\n    \"sha256\": \"14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f\"\n  },\n  \"assessment_id\": \"fq-born-qi3-continuum-completion-2026-11-03-rust-audit-2026-11-17-lakefile-repin-2026-11-18\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and the complete Lean identifiers of every named declaration are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY and FQ-BORN-QI3-CONTINUUM-COMPLETION (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS (REFUTED), FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statuses.\",\n    \"G2\": \"Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.\",\n    \"G3\": \"Lean 4.35 kernel build and per-declaration axiom audit (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json) use only propext, Classical.choice and Quot.sound; 0 sorry.\",\n    \"G4\": \"Kernel-checked by lake build; every named declaration has a #print axioms report, verified by `gleason-checks lean-audit verify` (code/rust/src/gleason_checks/src/lean_audit.rs) against the pinned expectation on real Lean output (dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json); the main theorems are listed by name in the replay receipt. The expectation was re-pinned on 2026-11-18 for lean4/lakefile.lean only (lean_lib GleasonBoundaryWitnesses added; pins of every audited module, declarations and toolchain unchanged), and `gleason-checks lean-audit verify` on the same 2026-11-17 Lean output passes against it (1078 declarations).\",\n    \"G5\": \"Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target. The lean-gleason workflow is manual only (workflow_dispatch) and was not run for this record.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-18T01:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/campaign_fq-born-qi3-continuum-completion_lean_replay.json\",\n      \"sha256\": \"d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit.json\",\n      \"sha256\": \"00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json\",\n      \"sha256\": \"cc905b283acf12d6ec8327a77758c05665f1abf8dbcb204fe847ee320bd53d0f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and a fail-closed per-declaration axiom audit.\",\n  \"limitations\": [\n    \"The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.\",\n    \"FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonGaussianBridge.lean",
+          "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f"
+        },
+        "assessment_id": "fq-born-qi3-continuum-completion-2026-11-03-rust-audit-2026-11-17-lakefile-repin-2026-11-18",
+        "basis": {
+          "G1": "Exact source identity and the complete Lean identifiers of every named declaration are bound to the stated claim and to DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY and FQ-BORN-QI3-CONTINUUM-COMPLETION (CONDITIONAL) with AuthorityEffect None; FQ-GLEASON-QI3-FRAME-FUNCTIONS (REFUTED), FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN) and FQ-GAP-BORN-UNIQUENESS-GLEASON (CONDITIONAL) keep their statuses.",
+          "G2": "Exact rational and Gaussian-rational arithmetic, and exact real and complex analysis in Mathlib; no floating-point approximation occurs.",
+          "G3": "Lean 4.35 kernel build and per-declaration axiom audit (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json) use only propext, Classical.choice and Quot.sound; 0 sorry.",
+          "G4": "Kernel-checked by lake build; every named declaration has a #print axioms report, verified by `gleason-checks lean-audit verify` (code/rust/src/gleason_checks/src/lean_audit.rs) against the pinned expectation on real Lean output (dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json); the main theorems are listed by name in the replay receipt. The expectation was re-pinned on 2026-11-18 for lean4/lakefile.lean only (lean_lib GleasonBoundaryWitnesses added; pins of every audited module, declarations and toolchain unchanged), and `gleason-checks lean-audit verify` on the same 2026-11-17 Lean output passes against it (1078 declarations).",
+          "G5": "Declarative Lean development with zero custom axioms; builds as a registered non-default Lake target. The lean-gleason workflow is manual only (workflow_dispatch) and was not run for this record."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-18T01:30:00+00:00",
+        "evidence": [
+          {
+            "path": "dag/derivations/evidence/lean_receipts/campaign_fq-born-qi3-continuum-completion_lean_replay.json",
+            "sha256": "d0019f55515b978b94d127467e5ece00baa85dc968bbc50f60b11422529c5660"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+            "sha256": "00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5"
+          },
+          {
+            "path": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json",
+            "sha256": "cc905b283acf12d6ec8327a77758c05665f1abf8dbcb204fe847ee320bd53d0f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes and a fail-closed per-declaration axiom audit.",
+        "limitations": [
+          "The results are conditional on the declared input IsUniformlyRayContinuous f (uniform continuity on rays in the squared ray distance raySinSq u v = 1 - |<u,v>|^2/(<u,u><v,v>), whose square root is the ray metric), a mathematical input that requires justification and is not derived here; recorded as DAG nodes FQ-GLEASON-QI3-UNIFORM-RAY-CONTINUITY (TFQ-1056, CONDITIONAL) and FQ-BORN-QI3-CONTINUUM-COMPLETION (TFQ-1060, CONDITIONAL). Whether pointwise Archimedean continuity at every nonzero vector implies it for frame functions is FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (TFQ-1057, OPEN); signed and nonnegative versions are distinguished there.",
+          "FQ-GLEASON-QI3-FRAME-FUNCTIONS (TFQ-1055) asks about unrestricted frame functions and its unrestricted rigidity assertion is REFUTED by the exotic Q(i)^3 frame function; nothing here changes that. FQ-GAP-BORN-UNIQUENESS-GLEASON (TFQ-0307) stays CONDITIONAL. The hypothesis class is not empty: isUniformlyRayContinuous_quadRay shows that the Rayleigh quotient of every rational Hermitian form is uniformly continuous on rays, with an existential modulus from compactness of the unit sphere of C^3 (no quantitative delta is computed). Rational-valued data determine Gaussian-rational coefficients only; arbitrary complex density matrices are not covered."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "60c125de91e2c4080c3e5ca84dc41ccc0f13f76a8d3b15a43fd59fb27dbe221c"
+    }
+  ]
+}
