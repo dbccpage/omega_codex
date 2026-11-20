@@ -1,0 +1,6 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "tfqm_authorization_correspondence",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

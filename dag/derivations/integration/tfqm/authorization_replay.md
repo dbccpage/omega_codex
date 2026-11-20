@@ -23,7 +23,10 @@ $env:TFQM_GOVERNANCE = 'enforce'
 cargo test --offline --locked --manifest-path code/rust/src/auth_incompleteness/Cargo.toml -p governance -p tfqm_auth_incompleteness
 cargo run --offline --locked --manifest-path code/rust/src/auth_incompleteness/Cargo.toml -p tfqm_auth_incompleteness --bin auth_incompleteness_replay -- --root . --formal-replay leanprover/lean4:v4.33.0
 lake build +Computation.AuthorizationMachines
+lake -d dag/derivations/integration/tfqm/authorization build
 ```
+
+The second Lake build imports the two manifest-bound files and the Omega module into the same environment. The configuration maps are inverse in both directions. On every source configuration they preserve the successor, control outcome, clean-terminal verdict and marked-cell verdict. Lean 4.33 reports no axioms for these four correspondence theorems. Changing the control map to send `stay` to `halt` caused the transition proof to fail. Restoring the map restored the successful build. [Correspondence proofs](authorization/TransitionCorrespondence.lean)
 
 In `OmegaCodex.Computation.AuthorizationMachines`, Lean reports no axiom dependencies for the following statements. [Omega proof module](../../../../lean4/Computation/AuthorizationMachines.lean)
 

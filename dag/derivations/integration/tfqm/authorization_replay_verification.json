@@ -126,5 +126,25 @@
       "terminal": "open",
       "verification_status": "verified"
     }
+  },
+  "lean_model_correspondence": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "target": "TransitionCorrespondence",
+    "omega_input": {
+      "path": "lean4/Computation/AuthorizationMachines.lean",
+      "blob": "373bbfade56354169fdc7ef86bbf1f71608adb58"
+    },
+    "namespace": "OmegaCodex.TFQM.AuthorizationCorrespondence",
+    "theorems_with_no_axioms": [
+      "source_round_trip",
+      "omega_round_trip",
+      "transitions_agree",
+      "contracts_agree"
+    ],
+    "negative_control": {
+      "substitution": "toOmegaControl maps stay to halt",
+      "result": "transition proof failed",
+      "restored_build": "pass"
+    }
   }
 }
