@@ -7,3 +7,5 @@
 | T06 | [t06_verbatim.lean](t06_verbatim.lean) | [t06_verified.lean](t06_verified.lean) | Rational Born cells, no-signalling, local exclusion, and repair floors. |
 
 The [historical gate receipt](../derivations/t01_t03_t06_lean_gate_receipt.json) and the [relocation replay receipt](../derivations/t01_t03_t06_relocation_receipt.json) list the source hashes and each printed axiom dependency. Use the [PowerShell gate](../powershell/README.md#lean-replay) to replay these inputs against a pinned revision.
+
+The [case M schedule](encounter_schedule.lean) checks the finite timing comparisons. The [payoff consumer](encounter_payoff.lean) imports the verified T06 module. Use the encounter option of the [Lean replay](../powershell/README.md#lean-replay) to build both.

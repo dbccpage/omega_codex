@@ -1,6 +1,8 @@
 # Codex handoff, revised: one lived encounter, three bounded tickets
 
-This plan is ready for Jeremy's review. Tickets A–C remain proposed. The next research pass starts with one worked episode and one causal schedule. The [paper](paper.md) and [claim ledger](paper_claim_ledger.md) state which results can be used now.
+The [consolidated encounter](next_ten_targets/next_ten_consolidated.md) records the worked schedule, action policy, independent challenges and remaining questions. The sections below preserve the specification used for A–C. Use the [evidence index](next_ten_targets/next_ten_evidence_index.json) to locate the exact inputs and results.
+
+**Where to resume.** The stationary case M and the faithful, timely command policy passed the scoped checks. For a different itinerary, supply the new worldlines and repeat the clock and light-path calculation. For overrides or losses, specify their joint law and score every issued trial at the receiving gate. A physical trial would also need measured timing uncertainty and link performance. The wider trajectory and experiential questions remain OWE-11003 and OWE-11004. [Schedule](derivations/encounter_schedule.md) · [Policy](derivations/encounter_payoff.md) · [Independent challenge](derivations/encounter_falsification.md)
 
 The plan retains Jeremy's local pair, camera observer, and distant Bob, and the original reunion question. The [historical handoff](docs/historical_codex_handoff_revised_encounter.md) records Grok's supplied source inventory and the earlier matrix calculation. The [source inventory](docs/source_inventory.json) locates those preserved files in the consolidated directory.
 
@@ -61,11 +63,11 @@ Keep signal judgment, action commitment, report sufficiency, and model adequacy 
 
 | Work | Open first | Decision to record |
 | --- | --- | --- |
-| A. Causal and clock schedule | [G01](derivations/g01_output.md), [T09](next_ten_targets/t09_curved_spacetime_causal_envelope_output.md), [T03 Lean control](lean4/t03_verified.lean) | Choose one explicit geometry and placement of the four people. Name the clock used for each deadline. Record which propagation and lapse bounds come from the geometry. |
+| A. Causal and clock schedule | [G01](derivations/g01_output.md), [T09](derivations/t09_curved_spacetime_causal_envelope_output.md), [T03 Lean control](lean4/t03_verified.lean) | Choose one explicit geometry and placement of the four people. Name the clock used for each deadline. Record which propagation and lapse bounds come from the geometry. |
 | B. Coordination policy | [T06 verified table and local control](lean4/t06_verified.lean), [G09 comparison](derivations/g09_bell_marginal_integration_output.md), [Appendix A](#appendix-a--exact-candidate-resource-for-the-reported-t06-rows) | Fix the input/output convention and how the parties turn an instrument result into an action. Count late, refused, and overridden actions under a declared trial policy. |
 | C. Falsification and integration | [Claim ledger](paper_claim_ledger.md), [Lean replay](powershell/README.md#lean-replay), [Rust regression](code/rust/tests/README.md) | Review both tickets against the same schedule and trial contract. Use the surviving scope to decide whether an integration patch is warranted. |
 
-The [conversation coverage](docs/coverage.md) and [clarification record](next_ten_targets/jeremy_clarification_questions.md) govern attribution of the experiential hypothesis. The archive's eleven Astra packets and ten follow-up runs remain source material for these three tickets.
+The [conversation coverage](docs/coverage.md) and [clarification record](docs/jeremy_clarification_questions.md) govern attribution of the experiential hypothesis. The archive's eleven Astra packets and ten follow-up runs remain source material for these three tickets.
 
 ## 3. The revised experiment
 
