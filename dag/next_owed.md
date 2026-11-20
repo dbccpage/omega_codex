@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
+Open obligations: 2588. Ready now: 2230. Second wave: 77. Still blocked: 281.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -26,7 +26,7 @@ Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 73 | 0 |
+| NONE | 68 | 0 |
 | B-INTAKE | 2083 | 73 |
 
 ## R1
@@ -200,14 +200,8 @@ Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
 | OWE-5007 | 0 | 2 | Unrestated helpers of the eighth seed |
 | OWE-5019 | 0 | 2 | Unrestated helpers of the twentysecond seed |
 | OWE-5020 | 0 | 2 | Unrestated helpers of the twentythird seed |
-| DER-10568 | 0 | 1 | Derivation-unit catalogue copied, no check binds it yet |
-| DER-10569 | 0 | 1 | Observer editions, Bell replay, and obligation fixtures copied |
-| DER-10570 | 0 | 1 | Report memory, admission, and comparison-horizon notes copied |
-| DER-10571 | 0 | 1 | Query and intervention planning notes copied |
-| DER-10572 | 0 | 1 | Deficiency and recovery certificate notes copied |
-| DER-10573 | 0 | 1 | Gluing, cycle, and cochain repair notes copied |
-| DER-10574 | 0 | 1 | Programme claim ledger and experiment protocols copied, no check binds them yet |
-| DER-10581 | 0 | 1 | Observer-context replay fixtures copied, no check binds them yet |
+| OWE-8109 | 0 | 2 | LGGR General weak duality and multi-point minimax in Lean |
+| OWE-8111 | 0 | 2 | LGGR LP certificates for CF and N_min in Rust |
 | DER-10582 | 0 | 1 | Institution replay fixtures copied, no check binds them yet |
 | DER-10583 | 0 | 1 | Deception-correction replay fixtures copied, no check binds them yet |
 | DER-10584 | 0 | 1 | Situated-practice replay fixtures copied, no check binds them yet |
@@ -217,8 +211,14 @@ Open obligations: 2591. Ready now: 2235. Second wave: 77. Still blocked: 279.
 | OWE-8001 | 0 | 1 | Live-memory trials and native logs are host observations |
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
 | OWE-8003 | 0 | 1 | Real Lipschitz envelopes and real simplex certificates stay unreconstructed |
+| OWE-8004 | 0 | 1 | Paper 001 host trial logs are observations |
+| OWE-8005 | 0 | 1 | Statistical readings of the fibre and query files stay owed |
+| OWE-8006 | 0 | 1 | Variance and institutional hypotheses stay unformalized |
+| OWE-8007 | 0 | 1 | Paper 002 host logs are observations |
+| OWE-8008 | 0 | 1 | The choice-bearing image decoder stays unported |
+| OWE-8009 | 0 | 1 | Operator bounds and continuum shadows stay unformalized |
 
-33 more ready in NONE.
+28 more ready in NONE.
 
 ## B-INTAKE
 

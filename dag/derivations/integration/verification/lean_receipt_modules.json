@@ -6157,6 +6157,17 @@
       "receipt": "dag/derivations/cw_migration/lean_receipts/context_graph_boundary_verification.json"
     },
     {
+      "module": "CognitiveWarfare.Source.DeficiencyRecoveryNotes",
+      "standalone": true,
+      "namespace": "DeficiencyRecoveryNotes.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json"
+    },
+    {
       "module": "CognitiveWarfare.Source.Divergence",
       "standalone": true,
       "namespace": "Divergence.",
@@ -6201,6 +6212,17 @@
         "Init.Data.List.Count"
       ],
       "receipt": "dag/derivations/cw_migration/lean_receipts/finite_support_gluing_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.GluingCycleRepairNotes",
+      "standalone": true,
+      "namespace": "GluingCycleRepairNotes.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json"
     },
     {
       "module": "CognitiveWarfare.Source.InquiryBoundary",
@@ -6276,6 +6298,17 @@
       "receipt": "dag/derivations/cw_migration/lean_receipts/minimum_rsi_verification.json"
     },
     {
+      "module": "CognitiveWarfare.Source.ObserverEditionFixtures",
+      "standalone": true,
+      "namespace": "ObserverEditionFixtures.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/observer_edition_fixtures_verification.json"
+    },
+    {
       "module": "CognitiveWarfare.Source.PairwiseGlobalObstruction",
       "standalone": true,
       "namespace": "PairwiseGlobalObstruction.",
@@ -6285,6 +6318,17 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/lean_receipts/pairwise_global_obstruction_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ProgrammeProtocols",
+      "standalone": true,
+      "namespace": "ProgrammeProtocols.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/programme_protocols_verification.json"
     },
     {
       "module": "CognitiveWarfare.Source.ProofKnowledgeObligations",
@@ -6307,6 +6351,28 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.QueryInterventionNotes",
+      "standalone": true,
+      "namespace": "QueryInterventionNotes.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplayObserverContext",
+      "standalone": true,
+      "namespace": "ReplayObserverContext.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json"
     },
     {
       "module": "CognitiveWarfare.Source.ReportFibers",
@@ -6334,6 +6400,17 @@
       "receipt": "dag/derivations/cw_migration/lean_receipts/report_grounded_ranking_verification.json"
     },
     {
+      "module": "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
+      "standalone": true,
+      "namespace": "ReportMemoryHorizonNotes.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/report_memory_horizon_notes_verification.json"
+    },
+    {
       "module": "CognitiveWarfare.Source.SharedReportRanking",
       "standalone": true,
       "namespace": "SharedReportRanking.",
@@ -6345,6 +6422,17 @@
         "Init.Data.List.Perm"
       ],
       "receipt": "dag/derivations/cw_migration/lean_receipts/shared_report_ranking_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.UnitCatalogue",
+      "standalone": true,
+      "namespace": "UnitCatalogue.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/unit_catalogue_verification.json"
     },
     {
       "module": "CognitiveWarfare.Source.WholeFiberAcceptance",
