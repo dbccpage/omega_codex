@@ -20,7 +20,7 @@ pub const INTAKE_HUB: &str = "OWE-7999";
 /// Git pathspec that leaves `atlas/archive/` out of the "no Python file was added" checks.
 /// The archive is where this repository keeps legacy Python as cited records that are not
 /// run (about 2,700 `.py` files there on main, among them the cognitive-warfare build copies
-/// and `atlas/archive/110_simplex_normal_forms_python/`, the source package the normal_forms
+/// and `atlas/archive/080_simplex_normal_forms_source/code/python/`, the source package the normal_forms
 /// crate ports). A Python file added anywhere else still fails those checks, and an
 /// untracked Python file still fails anywhere.
 pub const OUTSIDE_ARCHIVE: &str = ":(exclude)atlas/archive/";
