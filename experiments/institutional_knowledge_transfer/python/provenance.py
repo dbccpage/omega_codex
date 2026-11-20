@@ -5,18 +5,18 @@ import re
 from pathlib import Path
 
 from corpus import ROOT, OUT, digest, write
-from editions import BASE, NAMED, INPUTS, git
+from editions import edition_path, BASE, NAMED, INPUTS, git
 
 def rel(p):return p.relative_to(ROOT).as_posix()
 def load(p):return json.loads(p.read_text("utf-8-sig"))
 def source_read(path):
     # Paths in the investigation are repository relative. External deposit members are inventoried in their source receipt.
-    p=ROOT/path
+    p=ROOT/edition_path(path)
     if not p.is_file():raise FileNotFoundError(path)
     return p.read_text("utf-8-sig").splitlines()
 
 def declaration(d):
-    p=ROOT/d["path"];lines=source_read(d["path"]);name=d["name"];suffix=name.split(".")[-1]
+    p=ROOT/edition_path(d["path"]);lines=source_read(d["path"]);name=d["name"];suffix=name.split(".")[-1]
     pattern=r"^\s*(?:(?:private|protected|noncomputable|unsafe|partial)\s+)*(?:theorem|lemma|def|abbrev|structure|class|inductive|axiom|example)\s+(?:[\w'.]+\.)?"+re.escape(suffix)+r"(?=[\s:{(\[]|$)"
     hits=[i for i,s in enumerate(lines,1) if re.search(pattern,s)]
     if not hits:raise ValueError(("declaration absent",d))
@@ -29,7 +29,7 @@ def declaration(d):
     fragment="\n".join(lines[i-1:j]).rstrip()
     lexical=re.sub(r"--[^\n]*|/\-.*?\-/","",fragment,flags=re.S)
     namespaces=[s.split()[1] for s in lines[:i] if s.startswith("namespace ") and len(s.split())>1]
-    row=dict(name=name,path=rel(p),line=i,last_line=j,source_sha256=digest(p),
+    row=dict(name=name,path=d["path"],line=i,last_line=j,source_sha256=digest(p),
         declaration_sha256_lf=hashlib.sha256(fragment.encode()).hexdigest(),
         imports=[l.lstrip()[7:].split("--")[0].strip() for l in lines if l.lstrip().startswith("import ")],
         direct_placeholders=re.findall(r"\b(?:sorry|admit|sorryAx)\b",lexical),
@@ -68,7 +68,7 @@ def make(g):
     for p in (OUT/"receipts").glob("formal*.json"):paths.add(rel(p))
     for x in g["nodes"]:
         if x.get("source",{}).get("path"):paths.add(x["source"]["path"])
-    hashes=[dict(path=k,sha256=digest(ROOT/k),bytes=(ROOT/k).stat().st_size) for k in sorted(paths)]
+    hashes=[dict(path=k,sha256=digest(ROOT/edition_path(k)),bytes=(ROOT/edition_path(k)).stat().st_size) for k in sorted(paths)]
     return dict(working_revision=BASE,named_source_revision=NAMED,initial_worktree=load(OUT/"receipts/editions.json")["state_before_work"],
                 task_documents=INPUTS,working_toolchain=(ROOT/"lean-toolchain").read_text().strip(),dag_format="JSON schema_version 1.0.0, nodes, edges (from,to,kind), terms_catalog and buckets",
                 corpus_directories=dirs,cognitive_warfare_companions=apps,lggr_edition_index="audit/lggr/sources.json",lggr_ledger_index="audit/lggr/source_rows.json",

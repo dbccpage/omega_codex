@@ -251,7 +251,13 @@ footer{justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:25
     const p=String(loc.path).replace(/\\/g,"/");
     let href;
     if (/^https?:\/\//i.test(p)) href=p;
-    else href="../../../"+p.split("/").map(encodeURIComponent).join("/");
+    else {
+      const archived = "atlas/archive/100_cognitive_warfare/";
+      const relative = p.startsWith(archived) ? p.slice(archived.length) : null;
+      const location = relative === null ? p :
+        (relative.startsWith("lean4_owed_OWE-8032/") ? "dag/derivations/cw_migration/source/" : "atlas/sources/cognitive_warfare/") + relative;
+      href="../../../"+location.split("/").map(encodeURIComponent).join("/");
+    }
     if (loc.line) href+="#L"+Number(loc.line);
     return '<a href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(label||p)+(loc.line?' · line '+Number(loc.line):'')+'</a>';
   }

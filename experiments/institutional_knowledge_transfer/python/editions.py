@@ -2,7 +2,7 @@
 import hashlib
 import json
 import subprocess
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 OUT = Path(__file__).resolve().parents[1]
 ROOT = OUT.parents[1]
@@ -12,6 +12,21 @@ INPUTS = [
     {"input":"Original task with Markdown", "filename":"pasted-text-1.txt", "sha256":"59ded1bfa48d93ae579f2c7d7aca8c746d11cfda7144404f391c036da76e858e"},
     {"input":"Key document with export header", "filename":"Pasted text.txt", "sha256":"e01afd2d6ac81293091708b90b885a38ffdd6b68528354e2743786ce03c698da"}
 ]
+
+OLD_EDITION = PurePosixPath("atlas/archive/100_cognitive_warfare")
+NEW_EDITION = PurePosixPath("atlas/sources/cognitive_warfare")
+OWED_SOURCES = PurePosixPath("dag/derivations/cw_migration/source")
+
+
+def edition_path(name):
+    path = PurePosixPath(name)
+    if not path.is_relative_to(OLD_EDITION):
+        return path
+    relative = path.relative_to(OLD_EDITION)
+    if relative.parts[:1] == ("lean4_owed_OWE-8032",):
+        return OWED_SOURCES / relative
+    return NEW_EDITION / relative
+
 
 def git(*args):
     return subprocess.check_output(["git",*args],cwd=ROOT)

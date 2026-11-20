@@ -18,7 +18,7 @@ Checked on scope is 0 as a strongest status. Each of the 13 proved statements wa
 
 ## Cognitive warfare reading editions
 
-The [reading guide](100_cognitive_warfare/reading_guide.md) links Papers 009 and 010, their verification receipts, and the companion papers, teaching materials and source records that support their use.
+The [paper library](100_cognitive_warfare/README.md) collects research on actors, institutional correction and knowledge transfer. The [source editions](../sources/cognitive_warfare/reading_guide.md) retain their historical fixtures and verification receipts.
 
 ## Not inspected
 

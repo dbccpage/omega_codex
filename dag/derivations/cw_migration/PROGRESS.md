@@ -2,6 +2,10 @@
 
 M01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported to 4.33 and made choice-free). They are registered as DER-10563 through DER-10602 and OWE-8031 through OWE-8034; see der_10568_bulk_registration.md. Milestones with no Lean receipt and no admitted Rust check are owed nodes. See the bulk move section below.
 
+## Paper source locations
+
+The [paper collection](../../../atlas/archive/100_cognitive_warfare/README.md) now separates manuscripts from [source editions](../../../atlas/sources/cognitive_warfare/reading_guide.md). Earlier receipt paths under the old numbered paper directories identify the same files within those source editions. The five [OWE-8032 Lean references](source/lean4_owed_OWE-8032) are stored here with the migration evidence. Their port remains owed.
+
 ## Rust workspace relocation
 
 The [inquiry-boundary package](../../../code/rust/src/cognitive_warfare/Cargo.toml) moved from the standalone Omega package at Git tree `c04693201e00e33168b78e1cf6edbdbc33a180be`. Cargo lists the same 76 target names, kinds and package-relative source paths. The [workspace lockfile](../../../code/rust/Cargo.lock) now controls builds. The [standalone lockfile](standalone.Cargo.lock) preserves the previous resolution. The workspace uses its existing versions of itoa (1.0.18), quote (1.0.40), and syn (3.0.9) in place of 1.0.19, 1.0.47, and 3.0.10 respectively.

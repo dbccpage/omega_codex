@@ -8,7 +8,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from corpus import ROOT, OUT, digest, write
-from editions import BASE, NAMED, git, git_file, INPUTS
+from editions import edition_path, BASE, NAMED, git, git_file, INPUTS
 
 AREAS = ("protocol/claims", "protocol/theses", "applications/claims", "formal/claims", "lggr/claims", "encounters/claims")
 DERIVATION = {"uses-definition","assumes","proved-from","specializes"}
@@ -238,7 +238,7 @@ def make():
     for (path,name),owner in declaration_nodes.items():
         if not path.startswith('lean4/') or name not in canonical_receipt:continue
         record=canonical_receipt[name]; owner['axioms']=record['axioms'];owner['direct_body_constants']=record['direct_body_constants'];owner['direct_type_constants']=record['direct_type_constants']
-        lines=(ROOT/path).read_text('utf-8-sig').splitlines();ns=name.rsplit('.',1)[0]
+        lines=(ROOT/edition_path(path)).read_text('utf-8-sig').splitlines();ns=name.rsplit('.',1)[0]
         for used in sorted(set(record['direct_body_constants'] + record['direct_type_constants'])):
             if used==name:continue
             earlier=declaration_nodes.get((path,used))

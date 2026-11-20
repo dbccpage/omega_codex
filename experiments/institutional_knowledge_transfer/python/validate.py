@@ -18,6 +18,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 import zlib
 from collections import Counter, defaultdict
+from editions import edition_path
 from functools import cache
 from html.parser import HTMLParser
 from pathlib import Path, PurePosixPath
@@ -81,7 +82,7 @@ def source(rel):
     require(parts.as_posix() == rel and not parts.is_absolute() and
             not ({"..", "."} & set(parts.parts)) and not re.search(r"[\\:]", rel), f"invalid source path {rel}")
     path = ROOT
-    for part in parts.parts:
+    for part in edition_path(parts).parts:
         require(part in names(path), f"missing or wrongly capitalized source {rel}")
         path /= part
     require(path.resolve().is_relative_to(ROOT) and path.is_file(), f"unavailable source {rel}")
