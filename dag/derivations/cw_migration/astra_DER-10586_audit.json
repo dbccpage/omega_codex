@@ -1,0 +1,1579 @@
+{
+  "created_at": "2026-11-20T05:44:05.434569+00:00",
+  "response_id": "resp_042b01a446bddfd0006affdc5cfee487d2a61e7260262ab0f1",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "max_output_tokens": 64000,
+  "usage": {
+    "input_tokens": 74879,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 10730,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 10730
+      }
+    },
+    "output_tokens": 27525,
+    "output_tokens_details": {
+      "reasoning_tokens": 22428
+    },
+    "total_tokens": 102404
+  },
+  "store_ids": [
+    "vs_6afe8c5b70008191b26eb42c46186f49",
+    "vs_6aff20e304608191aae6483eab1d590b"
+  ],
+  "corpus": "all",
+  "section": null,
+  "balanced": true,
+  "filters": null,
+  "pre_retrieval": {
+    "query": "Complete DER-10586 CW-M35-ARCHIVE archive reading and owed-node census verification Lean 4.33.0 core module, zero-float Rust test, derivation Markdown, and DAG statement.",
+    "literature_hits": [
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-V8Z8MGXirVLTxqZ1oRXKxA",
+        "filename": "LIB-015141_freekv_boosting_kv_cache.md",
+        "score": 0.7715560759836815,
+        "attributes": {
+          "sha256": "895909d88b9bade9035d6278b5356bcb63205dbc3253e64353fb901e785a5d90",
+          "source_name": "LIB-015141_freekv_boosting_kv_cache.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-FmLVM4M3byefKHxva1FUNA",
+        "filename": "LIB-016575_choiceless_poly_time_does_not_capture_p.md",
+        "score": 0.7532221090291006,
+        "attributes": {
+          "source_name": "markdown/LIB-016575_choiceless_poly_time_does_not_capture_p.md",
+          "sha256": "0901e9c2b9bb976a4c48654addd430938f1589a970ddcc9948eecf0b9320221f",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-SLto5CjDt3AKpDwgKRHrsQ",
+        "filename": "LIB-001136_2111________________.md",
+        "score": 0.7468757481298312,
+        "attributes": {
+          "sha256": "5eb9a0c96558cbd774a845be50b3a85e9267b1995fe169ae6345258bd2ba2fbf",
+          "source_name": "LIB-001136_2111________________.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-19hCQmg7DokPfbyKAjjZM2",
+        "filename": "LIB-012600_general_theory_of_la.md",
+        "score": 0.7213804014507628,
+        "attributes": {
+          "sha256": "ca358deea4661f5d539694caa0856ebaddae20d0834d16382d7487d8920de995",
+          "source_name": "LIB-012600_general_theory_of_la.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-UewVKvUBf9opdmhZ414HSH",
+        "filename": "LIB-015011_understanding_gnns_and_ho.md",
+        "score": 0.7181868545736472,
+        "attributes": {
+          "sha256": "342291a402a4342b2414aac19f6a8d76edb2b9ccb46177af98187acb7bfb2cc8",
+          "source_name": "LIB-015011_understanding_gnns_and_ho.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-4cscZXLJSp1mxuFyQMNYtY",
+        "filename": "LIB-020798_proof_carrying_certificat.md",
+        "score": 0.7174534502982772,
+        "attributes": {}
+      }
+    ],
+    "repo_hits": [
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+        "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+        "score": 0.8296356759201218,
+        "attributes": {
+          "orig_ext": ".md",
+          "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+          "section": "atlas",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "atlas/atlas_claim_ledger.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+        "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+        "score": 0.8142585596301642,
+        "attributes": {
+          "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+        "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+        "score": 0.8055338348878841,
+        "attributes": {
+          "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+        }
+      },
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+        "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+        "score": 0.8027912010884745,
+        "attributes": {
+          "orig_ext": ".md",
+          "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+          "section": "atlas",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "atlas/atlas_claim_ledger.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-LojQF6BnyY9m9WQJdKpQDX",
+        "filename": "omega_codex__dag__derivations__architecture_review__reviews__2026-11-14_open_pr_review.md",
+        "score": 0.7910545839111321,
+        "attributes": {
+          "sha256": "fce73ed5add40656829502477240296dc7a1f23e7f998cf96248cf6c6632ed01",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/architecture_review/reviews/2026-11-14_open_pr_review.md"
+        }
+      },
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-LfkX8BHNYnQWZJH1HJdw3h",
+        "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__ntiated__protected_subgroup_verification_b3a5400e37.md",
+        "score": 0.7865954959177501,
+        "attributes": {
+          "sha256": "2ee7b6c772dd20d1dd4000cbd1957b98fd517cb452de34e7511df71e7b6cb7b8",
+          "orig_ext": ".md",
+          "section": "atlas_archive",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/protected_subgroup_verification.md"
+        }
+      }
+    ]
+  },
+  "file_search_calls": [
+    {
+      "call_index": 0,
+      "output_index": 1,
+      "id": "fs_042b01a446bddfd0006affdc60ee1487d2a6a6eaf2d5b65da2",
+      "status": "completed",
+      "queries": [
+        "What evidence and checks support the DER-10586 (CW-M35-ARCHIVE) archive owed census, coverage_ledger and open_obligations, distinct from DER-10531?",
+        "\"DER-10531\" archive index numerals CognitiveWarfare archive index counts DER-10531 definition",
+        "\"coverage_ledger\" \"open_obligations\" observer_context_2026-11-15 member sha256 summary.json by_status Rust",
+        "\"CW-M35-ARCHIVE\" \"DER-10586\" bulk registration M35 Lean Rust count status archive reading",
+        "omega_codex strict claim hygiene forbidden words terms phrasing derivation markdown node title statement terms Lean Rust migration tests #print axioms"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+          "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+          "store_id": null,
+          "score": 0.3239,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-7iwGpz2eUiZwEWEij6vLpx",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10553_cochain_boundary.md",
+          "store_id": null,
+          "score": 0.3086,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "1ee838346e347878468f10892a49383adc72fed8f818fe1e6bc23502f68cab7f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10553_cochain_boundary.md` | **SHA-256:** `1ee838346e347878468f10892a49383adc72fed8f818fe1e6bc23502f68cab7f`\n\n# Cochain and context boundaries\n\nSide branch for coboundary cancellation, binary boundary residuals, and support-overlap counts. The checked statements live in `Cogni"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-PpFL7gFpTcAmVjTYaBJWBc",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c___substantiated__complex_tensor_balancing_e433eaedc3.md",
+          "store_id": null,
+          "score": 0.3021,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/complex_tensor_balancing.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "9a158b9d0ff649003d49451c72430178a3dad4bef457930e25e18113c2b2b0d9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "## Proof and production owners\n\n[ComplexTensorBalancing.lean](../lean4/WitnessedDifference/ComplexTensorBalancing.lean)\nproves fourteen selected integer coefficient laws: the double section,\nprojector numerator, exact relation kernel, both J intertwiners, local\nscalar actions and the eight-coefficient associativity equation. Its\n[source-bound receipt](../lean4/complex_tensor_balancing_axioms.txt) "
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2724,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at atlas/archive/100_cognitive_warfare/170_documents/cognition_evidence_curriculum/Textbook-05-Cognitive-Optimization-Attention-and-Flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2711,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M32) |\n| runs/observer_context_2026-11-15/attempts/replay/U-DEC-07/attempt.py | 7ecdbf2a13b475cbbf9ae3ba7b7e99589c3e9279100cbac04aba239c6d5c8214 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Python def check(f):. | none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-DEC-07/manuscript.md | 9b93c"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2709,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M33) |\n| runs/observer_context_2026-11-15/attempts/replay/N-SIT-09/attempt.py | 443ebd3958082b14163feb01110cd9c98c04748453643a4edae2c468d8f18324 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Python def led():. | none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/N-SIT-09/manuscript.md | d6dbcf3b"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.27,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M32) |\n| runs/observer_context_2026-11-15/attempts/replay/U-DEC-12/attempt.py | a64802471b0dcb8c3b930cb7877e9cfee39e2cace9a2a59fad3bc50e08be5366 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Python def check(f):. | none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-DEC-12/manuscript.md | 6a8ee"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-Cj4uJzue5PokMqHWMWXNYf",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md",
+          "store_id": null,
+          "score": 0.269,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "95ebd9d481a75b7aae48654fe57babd838398cadda31cf62ff6e1db22bdc8509",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Source.AdaptiveQueries`, 16 theorems; 2 crate test files |\n| DER-10576 | M25 | DERIVED | LEAN4_AND_RUST_VERIFIED | `CognitiveWarfare.Source.BoundedLoss`, 135 theorems; 10 crate test files |\n| DER-10577 | M26 | DERIVED | LEAN4_AND_RUST_VERIFIED | `CognitiveWarfare.Source.PairwiseGlobalObstruction`, 3 theorems; 1 crate test file |\n| DER-10578 | M27 | DERIVED | LEAN4_AND_RUST_VERIFIED | `CognitiveWar"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.269,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md | ace1e7836b0f5d4b90a52dc78604a81ef3dde9ea9d8c01ef2b5aa0a51cd683ed | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Papers 013\u2013014 and the 0.2 editions | index numerals carried by DER-10534; gates stay at DER-10529 and DER-10530; library copy at atlas/archive/100_cognitive_warfare/papers_013_014.md |\n| atlas/archive/proposal_sources.md | a19c666fce58f182d4e701268de23ea773d4d223333de1ab"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-H1MmsTsXXae2yMPCDLoj9o",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0601_po001_covering_edge_descent_to_functorial_presheaves.md",
+          "store_id": null,
+          "score": 0.2653,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0601_po001_covering_edge_descent_to_functorial_presheaves.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "68d614ff1eb38174d68f5315bee5e7827a9e65a374b68dd12237741d876cc18a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/tfq_0601_po001_covering_edge_descent_to_functorial_presheaves.md` | **SHA-256:** `68d614ff1eb38174d68f5315bee5e7827a9e65a374b68dd12237741d876cc18a`\n\n---\nid: \"TFQ-0601\"\ncode: \"PGW-PO-001-COVERING-EDGE\"\ntitle: \"po001-covering-edge-descent-to-functorial-presheaves\"\nstage: \"0"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-99n6ksBWSgZJPpY8FRPJSC",
+          "filename": "omega_codex__atlas__archive__060_projection_obstruction__010_projection_obstruction__docs__residual_error_budget__claim.md",
+          "store_id": null,
+          "score": 0.2645,
+          "attributes": {
+            "repo_path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/residual_error_budget/claim.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "6e8d38581ea1ebc96b2d81123ae9f357082b1ba1cb171958d5ffbf579d7c7db6",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/residual_error_budget/claim.md` | **SHA-256:** `6e8d38581ea1ebc96b2d81123ae9f357082b1ba1cb171958d5ffbf579d7c7db6`\n\n# Residual uncertainty and correction budgets\n\nThe manuscript derives conditional analytic consequences of supplied physic"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2637,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/outside_sources/abramsky_brandenburger_1102.0264.json | 8f42d546ee7ef8d2e9aaa86725c557372e66dd23720253bfbc54ce337431d8ff | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | id: arxiv:1102.0264v7 | none: generation transcript, ranker output, or run-control artifact; not a"
+        }
+      ]
+    },
+    {
+      "call_index": 1,
+      "output_index": 3,
+      "id": "fs_042b01a446bddfd0006affdc67d67c87d29efaf38f729de675",
+      "status": "completed",
+      "queries": [
+        "\"DER-10531\" \"research\" archive index numerals file counts years papers dossiers curriculum bare numerals archive index DER-10531 cw migration",
+        "\"coverage_ledger.jsonl\" \"inventory/gaps.json\" \"open_obligations.jsonl\" M35 source_receipts.md c1ad2190daeaf923836d44724228300adb59d933",
+        "\"unique_digests\" \"duplicate_groups\" coverage_ledger.jsonl observer_context_2026-11-15 999 zip_member_count",
+        "\"Strict\" \"forbidden\" \"terms\" claim hygiene omega_codex forbidden words claim writing"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-RE7kgUtxnPvX2x8MGpvRwf",
+          "filename": "omega_codex__atlas__lggr__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.2954,
+          "attributes": {
+            "repo_path": "atlas/lggr/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "f74e9f969952ff96be183af2d808e0f2697710f132d0ddb0d7f1f32132fe76ce",
+            "orig_ext": ".md"
+          },
+          "text_preview": "** If the quotient-residual comparison<br>in Section 3 holds, then for each observer and each of its observed coordinates,<br><br>$$<br>w_{o,k}\\|r_o(\\omega')_k\\|<br>\\le\\Phi_o(\\omega')\\le\\Phi_o(\\omega)+\\epsilon_o.<br>$$ | `ARCHIVED_UNREPLAYED` | [source M-PROPOSITION-4-1](https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/019_o"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-26SDtfE7Z47jMJn4r3TEKg",
+          "filename": "omega_codex__dag__derivations__integration__rust_source_review_2026-11-12__slice_12_functional_gr_lggr_majorana.md",
+          "store_id": null,
+          "score": 0.2933,
+          "attributes": {
+            "repo_path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "54f1f8b869c423b3113f8d3e4f5bfc4e07dd1ed50b942889c99bafc2b3129802",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Identical apart from the missing boundary block; same two tests. |\n| omega_general_relativity/src/regge_4d.rs | 4D triangulation with edge lengths: 4-volumes, triangle areas, dihedral angles at each triangle, deficits, action = sum area x deficit - lambda x volume; barycentric dual volumes for DEC; a finite-difference Schlafli sum | Float (f64) | none. Nearest is IMG-08 (planned) | SUSPECT | (1) L"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-BaWKQgqj66FuoAWCGDVsaJ",
+          "filename": "omega_codex__atlas__archive__040_lggr__papers__050_lggr_v_local_green_global_red__lggr_v_local_green_global_red.md",
+          "store_id": null,
+          "score": 0.2906,
+          "attributes": {
+            "repo_path": "atlas/archive/040_lggr/papers/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "61662ba05369ffbe35bf17fd2bc017800a9cb6a65aa2e4c22c25e3f8aaf18772",
+            "orig_ext": ".md"
+          },
+          "text_preview": "So \"all evaluators green\" does not, without further assumptions, imply no defect; it means \"no defect *outside the blind spots*\". Whether that is reassuring depends entirely on the blind spots, which brings us to:\n\n**Theorem 3 (false green with full coverage, at any severity).** There is an explicit system \u2014 three component sites $u_0, u_1, u_2$ and three overlap sites $x_{01}, x_{12}, x_{20}$ (si"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-TYYgDAVaxYn8SxZd9cWFdd",
+          "filename": "omega_codex__dag__derivations__06_wdp__tfq_0537_wdp_pointed_apartness.md",
+          "store_id": null,
+          "score": 0.2824,
+          "attributes": {
+            "repo_path": "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "0d0cf56d2b8a583619c54d9655368f6074270104868c08a8b196f480403f4687",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md` | **SHA-256:** `0d0cf56d2b8a583619c54d9655368f6074270104868c08a8b196f480403f4687`\n\n---\nid: \"TFQ-0537\"\ncode: \"PGW-WDP-POINTED-APARTNESS\"\ntitle: \"wdp-pointed-apartness\"\nstage: \"06_wdp\"\nstatus: \"SOURCE_RECORD\"\nuuid: \"2048523c-d29b-5a9b-bf70-5fb66f0dcbaa\"\n"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+          "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+          "store_id": null,
+          "score": 0.2822,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-TveyzJYbRNGmioYY2Nu5L7",
+          "filename": "omega_codex__dag__derivations__integration__recovered_sources__2026-11-06-tower-zeta__mssn_infinity_and_riemann_shadow.md",
+          "store_id": null,
+          "score": 0.2744,
+          "attributes": {
+            "repo_path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "010d34f07ec7eccaf4dd7df114a747a2f2854080abd1ab425e29492bf14cdccd",
+            "orig_ext": ".md"
+          },
+          "text_preview": "### 7.6 Higher-Polarity Boundedness Trilemma\n\nAssume a repair calculus admits primitive witnesses with $\\Delta(w) \\ge 3$. Then one of the following must occur:\n\n1. **Invariant-enriched regime:**\n   the calculus introduces additional higher-arity invariants, such as triality, associator data, $\\Phi_2^{(k)}$, or explicit coherence fillers.\n\n2. **Width-accumulating regime:**\n   unresolved higher-arit"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-7h2fKbUXcWNzYnZcb4mmtv",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__MUTUALLY_UNBIASED_BASES.md",
+          "store_id": null,
+          "score": 0.2712,
+          "attributes": {
+            "repo_path": "dag/derivations/implementation/evidence/pages/stages/MUTUALLY_UNBIASED_BASES.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "709c371f2b11427e3c0683ea344ee48dc9148215ead5325478271947dff3d6f3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md](../../../../../../atlas/archive/papers/core/mub6/mub6.md)<br>[mub6_claim_ledger.md](../../../../../../atlas/archive/papers/core/mub6/mub6_claim_ledger.md)<br>[theory_of_finite_mub6.jsonl](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.jsonl)<br>[theory_of_finite_mub6.md](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.md) | - |\n| [MUB6-RESIDUAL-FE"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2712,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md | ace1e7836b0f5d4b90a52dc78604a81ef3dde9ea9d8c01ef2b5aa0a51cd683ed | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Papers 013\u2013014 and the 0.2 editions | index numerals carried by DER-10534; gates stay at DER-10529 and DER-10530; library copy at atlas/archive/100_cognitive_warfare/papers_013_014.md |\n| atlas/archive/proposal_sources.md | a19c666fce58f182d4e701268de23ea773d4d223333de1ab"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-7h2fKbUXcWNzYnZcb4mmtv",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__MUTUALLY_UNBIASED_BASES.md",
+          "store_id": null,
+          "score": 0.2698,
+          "attributes": {
+            "repo_path": "dag/derivations/implementation/evidence/pages/stages/MUTUALLY_UNBIASED_BASES.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "709c371f2b11427e3c0683ea344ee48dc9148215ead5325478271947dff3d6f3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "`polynomialIdeal_le_eval_kernel_iff` +1<br>[mub6.md](../../../../../../atlas/archive/papers/core/mub6/mub6.md)<br>[mub6_claim_ledger.md](../../../../../../atlas/archive/papers/core/mub6/mub6_claim_ledger.md)<br>[theory_of_finite_mub6.jsonl](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.jsonl)<br>+1 more file(s) | - |\n| [MUB6-180-RESIDUAL-COUNT](../nodes/MUB6-180-RESIDUAL-C"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-7h2fKbUXcWNzYnZcb4mmtv",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__MUTUALLY_UNBIASED_BASES.md",
+          "store_id": null,
+          "score": 0.2677,
+          "attributes": {
+            "repo_path": "dag/derivations/implementation/evidence/pages/stages/MUTUALLY_UNBIASED_BASES.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "709c371f2b11427e3c0683ea344ee48dc9148215ead5325478271947dff3d6f3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md)<br>[theory_of_finite_mub6.jsonl](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.jsonl)<br>+1 more file(s) | - |\n| [MUB6-FIVE-BRANCH-ROUTING-CLAIM](../nodes/MUB6-FIVE-BRANCH-ROUTING-CLAIM.md) | `OPEN` | E1 | Claim: every CHM(6) lies in one of five branches (Fourier, Haagerup, Szollosi, Karlsson, Tao), each certified free of quartet extensions. | [mub6.md](../../../../../"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-UUmEFfT7eCsjZ1uTw79AoP",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__archived_born_support__README.md",
+          "store_id": null,
+          "score": 0.2666,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/archived_born_support/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3cf1c3afadd43340cc61710790bfdac68a1b70ccb3823233aa40ac7584819900",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/archived_born_support/README.md` | **SHA-256:** `3cf1c3afadd43340cc61710790bfdac68a1b70ccb3823233aa40ac7584819900`\n\n# State-dependent Born support on the archived 18-ray table\n\nThe archived arguments correctly require one click per basis. Full support is a separate hypothes"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2634,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at atlas/archive/100_cognitive_warfare/170_documents/cognition_evidence_curriculum/Textbook-05-Cognitive-Optimization-Attention-and-Flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
+        }
+      ]
+    },
+    {
+      "call_index": 2,
+      "output_index": 4,
+      "id": "fs_042b01a446bddfd0006affdc6da01487d29877764935df6630",
+      "status": "completed",
+      "queries": [
+        "DER-10531 CognitiveWarfare.Research archive index numerals dossiers archive file counts DER-10531 \u00b7",
+        "\"der-10586\" \"archive index numerals\" atlas_claim_ledger.md archive reading owed-node census copied DER-10586",
+        "runs/observer_context_2026-11-15/inventory/coverage_ledger.jsonl 3d4a00e2356d50c5a9811bdc7f44043940edbc7272563b7ee5802ddcecf95dea",
+        "\"2f238b8baacc3b0cc4e3a6b0d943b85ebd0bfb071456b6bdaecb5223467cd1e7\" open_obligations.jsonl"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-PDo9LKYcURBRiHPULUeMPp",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10509_paper001_contextual.md",
+          "store_id": null,
+          "score": 0.3083,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10509_paper001_contextual.md` | **SHA-256:** `ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb`\n\n# Paper 001 contextual prediction and self-certification\n\nSide branch for the contextual-prediction archive, anchored to existing nodes. The checked statements live"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-Gyy326PDPDaUMgQ8U2pnVq",
+          "filename": "omega_codex__atlas__archive__060_projection_obstruction__010_projection_obstruction__projection_obstruction_change_log.md",
+          "store_id": null,
+          "score": 0.3024,
+          "attributes": {
+            "repo_path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction_change_log.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "7e37a8187cc96911c8229cfd294ba92ec498be9638cbb93a7a3932d03407ca2a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "### Final release review, Omega Codex consolidation, and repairs (2026-11-15)\n\n- Reconstruct canonical `omega_codex/atlas/archive/projection_obstruction/projection_obstruction_paper` from `TFQM/main@8a8c0e14e` (`v6.9.26` repaired release) plus the `projection_obstruction_taylor_review` two-qubit QPU hardware protocol (`docs/republication_evidence/qpu_protocol.md`, `qpu_plan.json`, `code/republicat"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3001,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md | b72dc822f18d29112306e487c720522e09e8ba4c205782818a562e5ff1db98f5 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | Prompt \u2014 Round 2: CPTP Purity Monotonicity, Lift Budget Exhaustion & Baker Transcendence | round notes owed at OWE-8020; coboundary stays at DER-52; library copy at atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/round_2_purity_"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-NmuPE1sfHKtCUkuobP2HjT",
+          "filename": "omega_codex__atlas__lggr__atlas_change_log.md",
+          "store_id": null,
+          "score": 0.2907,
+          "attributes": {
+            "repo_path": "atlas/lggr/atlas_change_log.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "c5cab5789420ccb778f3260ee0edfe0120fe27d7eff413c122c26c2416867b76",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Preserved original text,\n  evidence columns, line references and hashes. These include overlapping and compound records,\n  not 490 independent theorems or a certificate of semantic exhaustiveness.\n- Added `ARCHIVED_UNREPLAYED`; retained all 171 existing nodes and their proof/test statuses.\n  Omega candidates and local related claims are comparison links, not new proof dependency edges.\n- Added `at"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2877,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 2df810dd36b5c43b31340f52c4fae03fa6fef95328f12a90398b1f2897d22c00 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | \"lean4/Bridge.lean\": { | host log owed at OWE-8019; contextual checks stay at DER-10509; library copy at atlas/archive/100_cognitive_warfare/180_research/2026_10_23_contextual_review/verification_logs/unchanged_proofs.json |\n| atlas/archive/research/2026_10_23_contextua"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2816,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-04/negative.json | 71664840e416fc4fff43cce6fe181a7e079a5cbcf4399b1d2d529576c68af638 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-04/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempt"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2736,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md | ace1e7836b0f5d4b90a52dc78604a81ef3dde9ea9d8c01ef2b5aa0a51cd683ed | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Papers 013\u2013014 and the 0.2 editions | index numerals carried by DER-10534; gates stay at DER-10529 and DER-10530; library copy at atlas/archive/100_cognitive_warfare/papers_013_014.md |\n| atlas/archive/proposal_sources.md | a19c666fce58f182d4e701268de23ea773d4d223333de1ab"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2695,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/inventory/coverage_ledger.jsonl | fec5c9c8f28ed16609e235b5b230dd71ac54783174d201db72211edc55a6f017 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Source object coverage_ledger.jsonl; no one-line claim on the first page. | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/invent"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-7h2fKbUXcWNzYnZcb4mmtv",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__MUTUALLY_UNBIASED_BASES.md",
+          "store_id": null,
+          "score": 0.2655,
+          "attributes": {
+            "repo_path": "dag/derivations/implementation/evidence/pages/stages/MUTUALLY_UNBIASED_BASES.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "709c371f2b11427e3c0683ea344ee48dc9148215ead5325478271947dff3d6f3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md](../../../../../../atlas/archive/papers/core/mub6/mub6.md)<br>[mub6_claim_ledger.md](../../../../../../atlas/archive/papers/core/mub6/mub6_claim_ledger.md)<br>[theory_of_finite_mub6.jsonl](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.jsonl)<br>[theory_of_finite_mub6.md](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.md) | - |\n| [MUB6-RESIDUAL-FE"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-7h2fKbUXcWNzYnZcb4mmtv",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__MUTUALLY_UNBIASED_BASES.md",
+          "store_id": null,
+          "score": 0.2653,
+          "attributes": {
+            "repo_path": "dag/derivations/implementation/evidence/pages/stages/MUTUALLY_UNBIASED_BASES.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "709c371f2b11427e3c0683ea344ee48dc9148215ead5325478271947dff3d6f3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md)<br>[theory_of_finite_mub6.jsonl](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.jsonl)<br>+1 more file(s) | - |\n| [MUB6-FIVE-BRANCH-ROUTING-CLAIM](../nodes/MUB6-FIVE-BRANCH-ROUTING-CLAIM.md) | `OPEN` | E1 | Claim: every CHM(6) lies in one of five branches (Fourier, Haagerup, Szollosi, Karlsson, Tao), each certified free of quartet extensions. | [mub6.md](../../../../../"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+          "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+          "store_id": null,
+          "score": 0.2649,
+          "attributes": {
+            "repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+            "orig_ext": ".md"
+          },
+          "text_preview": "|\n| `MUB6-DERIV-028` | `atlas/archive/papers/core/mub6/theory_of_finite_mub6.jsonl` | `DS-QM030-PROJECTION-POSTULATE-AND-BORN-PAIRING-IMPORT` | Trunk imports projection and spectral structure; the source states the finite spectral theorem as derived. |\n| `MUB6-DERIV-029` | `atlas/archive/papers/core/mub6/theory_of_finite_mub6.jsonl` | `TENSOR-FINITE-POVM-AVAILABILITY` | POVMs as positive families "
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-RE7kgUtxnPvX2x8MGpvRwf",
+          "filename": "omega_codex__atlas__lggr__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.2615,
+          "attributes": {
+            "repo_path": "atlas/lggr/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "f74e9f969952ff96be183af2d808e0f2697710f132d0ddb0d7f1f32132fe76ce",
+            "orig_ext": ".md"
+          },
+          "text_preview": "### 2026-11-14 \u2014 F2 original scalar helper verified on remote PR\n\nOmega [PR #172](https://github.com/dbccpage/omega_codex/pull/172), head fd1c8a16e25f5642789ad7ce98c1a61c59585964, ports the original activation_density_foc fixture, default tolerance and strict binary64 comparison. Five helper tests pass, including 729 actual Lean software-model/Rust decisions, 15 rejected corrupted tables and eight"
+        }
+      ]
+    },
+    {
+      "call_index": 3,
+      "output_index": 6,
+      "id": "fs_042b01a446bddfd0006affdc74a73487d2879078305d557072",
+      "status": "completed",
+      "queries": [
+        "\"DER-10531\" \"DER-10532\" \"DER-10533\" cw_migration research dossiers archive numeral ResearchCurriculum indexes inventory Lean"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+          "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+          "store_id": null,
+          "score": 0.3036,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-MxFVcKQHbzUAjtkQym1p3x",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10531_research_dossiers.md",
+          "store_id": null,
+          "score": 0.2828,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10531_research_dossiers.md` | **SHA-256:** `fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258`\n\n# Research dossiers, curriculum, and archive indexes\n\nSide branch for the curriculum, the archive indexes, and the research dossiers. The checked statements live in `"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2815,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at atlas/archive/100_cognitive_warfare/170_documents/cognition_evidence_curriculum/Textbook-05-Cognitive-Optimization-Attention-and-Flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2687,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "narrative owed at OWE-8020; library copy at atlas/archive/100_cognitive_warfare/180_research/2026_11_12_container_review/receipts/papers007_008.json |\n| atlas/archive/research/2026_11_12_container_review/receipts/repository.json | 51c5f9812e1532c068edac35a44cfefef3b50545d06eeb078d592c200c895610 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | \"command\": [ | host receipt owed at OWE-8019; "
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2674,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md |\n| atlas/archive/documents/cognition_evidence_curriculum/Textbook-03-Case-Studies-and-Scam-Architectures.md | 0b48ab92e9923ec0af286f62c2f61f250994c7b73d880c9f2f5f3d6d71561a5b | b572a21acc9503204cb6e981793e5c0f58885d03 | 2026-11-16 | Chapter 03: Synthetic cases and source attribution | reserve board carried by DER-10531; case narratives owed at OWE-8018; library copy at atlas/archive/100_cognit"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-BtYDqDGjXbkMNryxkk6NuC",
+          "filename": "omega_codex__atlas__atlas_change_log.md",
+          "store_id": null,
+          "score": 0.2626,
+          "attributes": {
+            "repo_path": "atlas/atlas_change_log.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "7bdb59731d0409b3c27e2ac7c597f69143cf5de53972c7bdf41e372fbebdc7fc",
+            "orig_ext": ".md"
+          },
+          "text_preview": "[Derivation](../dag/derivations/cw_migration/der_10549_probabilistic_gluing.md).\r\n\r\nAdded the triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table. Pivot limits, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose stay owed. The three-window obstruction remains at DER-52.\r\n\r\n## Deficiency LP and bounded loss\r\n\r"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2614,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| host receipt owed at OWE-8019; narrative owed at OWE-8020; library copy at atlas/archive/100_cognitive_warfare/180_research/2026_11_12_container_review/sources/remote_snapshot.json |\n| atlas/archive/research/2026_11_12_container_review/sources/source_manifest.json | 0e49f891bc85c132b6d4d0f2650db967e52920ed38eb2c3c5e8579caa94d6329 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | \"reviewe"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-7h2fKbUXcWNzYnZcb4mmtv",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__MUTUALLY_UNBIASED_BASES.md",
+          "store_id": null,
+          "score": 0.2609,
+          "attributes": {
+            "repo_path": "dag/derivations/implementation/evidence/pages/stages/MUTUALLY_UNBIASED_BASES.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "709c371f2b11427e3c0683ea344ee48dc9148215ead5325478271947dff3d6f3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md](../../../../../../atlas/archive/papers/core/mub6/mub6.md)<br>[mub6_claim_ledger.md](../../../../../../atlas/archive/papers/core/mub6/mub6_claim_ledger.md)<br>[theory_of_finite_mub6.jsonl](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.jsonl)<br>[theory_of_finite_mub6.md](../../../../../../atlas/archive/papers/core/mub6/theory_of_finite_mub6.md) | - |\n| [MUB6-RESIDUAL-FE"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2521,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "library copy at atlas/archive/100_cognitive_warfare/170_documents/cognition_evidence_curriculum/Textbook-00-Index-and-Curriculum.md |\n| atlas/archive/documents/cognition_evidence_curriculum/Textbook-01-Foundations-of-4E-and-5E-Cognition.md | 7205a007e63c36358dbd53ea53183f6593aedb2865526570b9795fb9bb7cd3b5 | b572a21acc9503204cb6e981793e5c0f58885d03 | 2026-11-16 | Chapter 01: Cognition and explicit "
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.251,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "-/ | carried by DER-158; copy at dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/lean/ObserverBridge.lean (needed by code/cognitive_warfare); library copy at atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/lean/ObserverBridge.lean |\n| atlas/archive/007_mathematics_without_a_human_container/README.md | 513bcf08891c0db7ce24eba"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2498,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "txt |\n| atlas/archive/research/2026_10_23_rsi_review/verification_logs/update_documents.py | 7f28214d5ea439f12f0658bf5ebf0902a33d91f499a38e1c5db8b33d6e28e375 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | root=Path(r'C:\\Users\\a343o\\source\\repos\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\F004_papers\\012_rsi\\000_relational_reasoning_and_rsi_impossibility') | host log owed at OWE-8019; "
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-8kVRWk9sRV9mdXTjTp5MkM",
+          "filename": "omega_codex__atlas__atlas.md",
+          "store_id": null,
+          "score": 0.2485,
+          "attributes": {
+            "repo_path": "atlas/atlas.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "531ed08b066af577956d3e03adb89bed4cf782f1f632c53c09e7c432b49a2e14",
+            "orig_ext": ".md"
+          },
+          "text_preview": "### No return\n\nThe central forced fact of the rung is short. Let a regime have items, forms and instances, and let\n\n$$\\mu(R) = |\\mathrm{items}| + |\\mathrm{forms}| + |\\mathrm{insts}|.$$\n\nAny append-only transition that strictly increases $\\mu$ is irreflexive and asymmetric, and along a non-empty chain of such steps no prior state is ever reached again (`strict_measure_no_return`) [DER-18]. This is "
+        }
+      ]
+    },
+    {
+      "call_index": 4,
+      "output_index": 8,
+      "id": "fs_042b01a446bddfd0006affdc7daae887d286513b206ffb53e9",
+      "status": "completed",
+      "queries": [
+        "\"1,622\" \"999\" \"298\" \"1,175\" \"447\" observer archive reading coverage ledger zip member digests inventory",
+        "\"runs/observer_context_2026-11-15/obligations/open_obligations.jsonl\" \"(M35)\" summary.json source_receipts",
+        "\"Archive reading and owed-node census copied, no check binds it yet\" \"DER-10586\" \"DER-10587\"",
+        "omega_codex AGENTS.md editorial writing rules terms instead of \"presupposition\" \"admission\" forbidden words claim hygiene"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-PKYj7AoX4AUC33z45Gg7To",
+          "filename": "tfqm__atlas__archive__papers__core__mub6__mub6_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3382,
+          "attributes": {
+            "repo_path": "atlas/archive/papers/core/mub6/mub6_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "b4860d325cad8aba746008e05faad7679f560d99e9967da0503ce80d2af36807",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- 2026-10-21 ERRATUM (MUB6-DERIV-075, TFQ-1252): The register summary states Conjecture 2 as: no 6x6 complex Hadamard matrix has all 20 balanced 3x3 submatrices with determinant zero, and that it implies no fourth basis unbiased to F_6. Neither is the conjecture. Matolcsi, Matszangosz, Varga and Weiner (arXiv:2503.14752) conjecture Laurent (character) vanishing g_H(pi a) = 0 for every coordinate p"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-PgPV8pEKSzRPGzEwMtptjU",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__oadmap_and_gaps__genesis_bridge_register_9ccc5cc1a1.md",
+          "store_id": null,
+          "score": 0.3297,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e411f9eace9de18c2583922d16d85be03fcbe4c35976ca3d7a33a0c3cfdea143",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The [raising-result supplement](gauge_result_refinement.md) advances\nO02/O03 for the actual source-23 result relation. It retains loops, normalizes\nafter each renaming and preserves original raw states through alignment.\nThe universal gradient/obstruction proof, written finite-orbit and raw\ncorrespondence proofs, and finite original/native oracle have distinct\nscopes. Pullback normalization cohere"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-PABaejYzgziJW8D1tBti9E",
+          "filename": "tfqm__dag__derivations__25_mub__tfq_1252_mub6_conjecture2_premise.md",
+          "store_id": null,
+          "score": 0.311,
+          "attributes": {
+            "repo_path": "dag/derivations/25_mub/tfq_1252_mub6_conjecture2_premise.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "b67dd9ed64887d197135e4e11ff2ef8b580d497562e5e8dad3bad4b9f4833801",
+            "orig_ext": ".md"
+          },
+          "text_preview": "### Governing Obligation\nLocally only the count of 20 balanced sign masks among 64 and a declared row-count table are checked; AnalyticCubeSliceCertificate takes its row bound and table compatibility as fields. External: the alpha-vanishing part of Conjecture 2 for every order-6 complex Hadamard matrix not equivalent to the Tao matrix is a theorem of the OpenAI companion paper (Lean: OAI.MUB6.four"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-BLzPfKsTvGFzYoRx6Qx6Fn",
+          "filename": "omega_codex__dag_derivations__dag__derivations__03_finite_obstruction___ini_alpha_2026_11_16__sol-chunk-4.prompt_58c2aeed15.md",
+          "store_id": null,
+          "score": 0.3023,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/sol-chunk-4.prompt.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "9cad4c91a971a1eeb71b3322c363920f8a043d80c1e717528c4907ac494b61ed",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/sol-chunk-4.prompt.md` | **SHA-256:** `9cad4c91a971a1eeb71b3322c363920f8a043d80c1e717528c4907ac494b61ed`\n\nYou are the first-stage Sol 6.1 mathematical and evidence reviewer for Omega Codex. The user asks which cl"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2825,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M35) |\n| runs/observer_context_2026-11-15/obligations/open_obligations.jsonl | 2a3e9c95694a836ed4df0912aa54114f361d0664f5ba0356d6cd5e4f6d81ce08 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | id: SRC-68137f2da46a4d98 | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/obligations/open_obligations.jsonl (M35) |\n| runs/observer_context_2026-11-15/obligati"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-Y6ZgXoySaoUt3uFvr5GGhV",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__and_baker_transcendence_claude-fable-5-1_51839757b9.md",
+          "store_id": null,
+          "score": 0.2814,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004159_round_2_round_2_purity_dissipation_and_baker_transcendence_claude-fable-5-1.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a9a8a4ed1675bd002b096c32b3563930e5cef14a8899379a90adddcd8677f2ec",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004159_round_2_round_2_purity_dissipation_and_baker_transcendence_claude-fable-5-1.md` | **SHA-256:** `a9a8a4ed1675bd002b096c32b3563930e5cef14a8899379a90adddcd8677f2ec`\n\n# Output: round_2_purity_dissip"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2782,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: generation transcript, ranker output, or run-control artifact; not a checked theorem |\n| runs/observer_context_2026-11-15/reading/read-0.jsonl | 3f113d7bae0f82365357757ee8d8269edce9372a3c6d2dc755d1910f9ed19aab | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Source object read-0.jsonl; no one-line claim on the first page. | none: generation transcript, ranker output, or run-contro"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-39A9KPJ8sjskPNneNUSUA6",
+          "filename": "omega_codex__dag__derivations__08_succession__der_147_carrying_map_obstruction_split_mono.md",
+          "store_id": null,
+          "score": 0.2764,
+          "attributes": {
+            "repo_path": "dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3c722b47b6d50200a516d1306038b68d7f3870d3557034f7870404616d07bc8c",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md` | **SHA-256:** `3c722b47b6d50200a516d1306038b68d7f3870d3557034f7870404616d07bc8c`\n\n---\nid: \"DER-147\"\ncode: \"H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO\"\ntitle: \"Carrying Maps Along Changes Without Removal, Persisting Obstructions, and t"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-XRt5KfHdMf4NUqAUGPUYfd",
+          "filename": "omega_codex__dag__derivations__09_information__der_151_observer_coverage_bound_blind_mode_countermodels.md",
+          "store_id": null,
+          "score": 0.2762,
+          "attributes": {
+            "repo_path": "dag/derivations/09_information/der_151_observer_coverage_bound_blind_mode_countermodels.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "50cd737355ed6e1fe5ffbc236fd46756113b51377da4474f9fa88002ad25cf52",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/09_information/der_151_observer_coverage_bound_blind_mode_countermodels.md` | **SHA-256:** `50cd737355ed6e1fe5ffbc236fd46756113b51377da4474f9fa88002ad25cf52`\n\n---\nid: \"DER-151\"\ncode: \"LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS\"\ntitle: \"Observer-Bundle Coverage Bound, Blind-Mode Coun"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2744,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M33) |\n| runs/observer_context_2026-11-15/attempts/replay/N-SIT-11/attempt.py | cb28d8f343c74c0be8adcb16a83b3c1b6ccb79a67170b06b1dd4575b975c04cc | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Python def led():. | none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/N-SIT-11/manuscript.md | 50dc3811"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+          "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+          "store_id": null,
+          "score": 0.2699,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2682,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/inventory/coverage_ledger.jsonl | fec5c9c8f28ed16609e235b5b230dd71ac54783174d201db72211edc55a6f017 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Source object coverage_ledger.jsonl; no one-line claim on the first page. | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/invent"
+        }
+      ]
+    },
+    {
+      "call_index": 5,
+      "output_index": 14,
+      "id": "fs_042b01a446bddfd0006affdcad7b5087d2a8e4bd2d955f5f0d",
+      "status": "completed",
+      "queries": [
+        "\"independent re-verification replaces vendor lock-in\" proof-carrying certificates localized diagnostic failures LIB-020798",
+        "\"Archive reading and owed-node census copied, no check binds it yet\""
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.199,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))\n\n<a id=\"der-10584\"></a>\n\n## DER-10584 \u00b7 Situated-practice replay fixtures copied, no check binds them yet\n\n**OWED** \u00b7 `OPEN_PROOF_OBLIGATION`\n\nThe situated-practice replay attempts N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_con"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.1691,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))\n\n<a id=\"der-10586\"></a>\n\n## DER-10586 \u00b7 Archive reading and owed-node census copied, no check binds it yet\n\n**OWED** \u00b7 `OPEN_PROOF_OBLIGATION`\n\nThe inventory coverage ledger, gaps, and summary, and the open-obligation list and summary of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_conte"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+          "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+          "store_id": null,
+          "score": 0.2648,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-6tqqbVunrZneKEQLZrGYKM",
+          "filename": "omega_codex__atlas__archive__100_cognitive_warfare__020_contextual_prediction_and_self_certification__docs__descriptions.md",
+          "store_id": null,
+          "score": 0.2635,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/descriptions.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "74a72edecb22cb8c1d0a6658e64e14c6e97595bc48ae795d899dd70f6f470988",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/descriptions.md` | **SHA-256:** `74a72edecb22cb8c1d0a6658e64e14c6e97595bc48ae795d899dd70f6f470988`\n\n# Contextual Prediction and Self-Certification\n\nVersion 1.8.3, 2026-10-23.\n\nFinite contextuality duality and exact-ratio"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-CnmNKEjvWiZoBtXnZC9Ztg",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__vation_controls__prod_kernel__derivation_26a0f736d9.md",
+          "store_id": null,
+          "score": 0.263,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/prod_kernel/derivation.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "42b95cc0ed968415cdbf173e61e21ebfd3b4e6933ecacb7cea19f1738991dee6",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/prod_kernel/derivation.md` | **SHA-256:** `42b95cc0ed968415cdbf173e61e21ebfd3b4e6933ecacb7cea19f1738991dee6`\n\n# PROD-KERNEL\n\n## Target\nImplement the canonical **Proof-Carrying Reasoning Kernel** (`PROD-KE"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-2WzQJ8ztfpWYbp2RGji7bR",
+          "filename": "tfqm__atlas__archive__papers__core__majorana__the_majorana_problem.md",
+          "store_id": null,
+          "score": 0.2491,
+          "attributes": {
+            "repo_path": "atlas/archive/papers/core/majorana/the_majorana_problem.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "2f55c0f24f87388cfa9d7a4a7d832f34c0fa30b857d344811f4336f634c1684b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "|\n| **Witnesses** | Gray-code coset search certificates, exact rational LP dual bounds, Lean 4 kernel proofs. |\n| **Observers / Profiles** | Operational verification profile with declared error model and measurement projection map $M$. |\n| **Anomalons** | Nontrivial homology classes $[\\omega] \\in H^1$; non-zero face syndromes $s \\in C^2$. |\n| **CompletionLaw** | Stepwise $\\mathbb{F}_2$ row reducti"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-Wj7NS5HPipiN6FoLEPDpm7",
+          "filename": "omega_codex__dag__derivations__08_succession__der_168_orbit_periodicity_census.md",
+          "store_id": null,
+          "score": 0.2456,
+          "attributes": {
+            "repo_path": "dag/derivations/08_succession/der_168_orbit_periodicity_census.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "371bbb66aced143e4a227c8bb708172270d88ef6f9d01003075fb01ce1e3e22d",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/08_succession/der_168_orbit_periodicity_census.md` | **SHA-256:** `371bbb66aced143e4a227c8bb708172270d88ef6f9d01003075fb01ce1e3e22d`\n\n---\nid: \"DER-168\"\ncode: \"FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS\"\ntitle: \"Bounded census: orbit preperiod and period on a 3-datum setting (192 runs) and all"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-2WzQJ8ztfpWYbp2RGji7bR",
+          "filename": "tfqm__atlas__archive__papers__core__majorana__the_majorana_problem.md",
+          "store_id": null,
+          "score": 0.2442,
+          "attributes": {
+            "repo_path": "atlas/archive/papers/core/majorana/the_majorana_problem.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "2f55c0f24f87388cfa9d7a4a7d832f34c0fa30b857d344811f4336f634c1684b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "|\n| **Carriers / Structure** | Finite 2-complexes $C^0 \\xrightarrow{d_0} C^1 \\xrightarrow{d_1} C^2$ over $\\mathbb{F}_2$; cyclotomic field $\\mathbb{Q}(\\zeta_{16})$ for specialized Ising matrices. |\n| **Cochain Complex** | $C^0 \\xrightarrow{d_0} C^1 \\xrightarrow{d_1} C^2$ satisfying exact boundary nilpotency $d_1 \\circ d_0 = 0 \\pmod 2$. |\n| **Coboundary Maps** | $d_0: C^0 \\to C^1$ (vertex-to-edge co"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-SXKsKypCZBfFGXtKwcbTUb",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__0__tification__docs__numerical_verification_943dc80134.md",
+          "store_id": null,
+          "score": 0.2352,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/numerical_verification.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "b4c11c42658de15fbc0aad9454d229a603deba0a459be58b2bff322712cce832",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/numerical_verification.md` | **SHA-256:** `b4c11c42658de15fbc0aad9454d229a603deba0a459be58b2bff322712cce832`\n\n# Numerical repair and completed Rust verification\n\nThe repaired quantum library passes all 712 tests in relea"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-YPfUjdHHy43MPsSXn77Qkd",
+          "filename": "omega_codex__lean4__WitnessedDifference__ContextualFractionCertificates.lean.md",
+          "store_id": null,
+          "score": 0.233,
+          "attributes": {
+            "repo_path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "/-- Triangle incidence: three binary variables (bits of `g`), contexts `{0,1}`, `{0,2}`,\n`{1,2}`, cell `4 * context + 2 a + b`. -/\ndef triInc (i g : Nat) : Int :=\n  if g / 2 ^ (2 - (if i / 4 = 2 then 1 else 0)) % 2 = i / 2 % 2 \u2227\n     g / 2 ^ (2 - (if i / 4 = 0 then 1 else 2)) % 2 = i % 2 then 1 else 0\n\ndef classicalE : List Int := [1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1]\ndef classicalP : L"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-Cj4uJzue5PokMqHWMWXNYf",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md",
+          "store_id": null,
+          "score": 0.2328,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "95ebd9d481a75b7aae48654fe57babd838398cadda31cf62ff6e1db22bdc8509",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10568_bulk_registration.md` | **SHA-256:** `95ebd9d481a75b7aae48654fe57babd838398cadda31cf62ff6e1db22bdc8509`\n\n# Cognitive warfare M17 to M35 registration\n\nSide branch for the milestones M17 to M35 of the cognitive warfare migration, bulk-copied on 2026-11-17. One node per mil"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-764ZVkLwL9MDHTKUA3EyFi",
+          "filename": "omega_codex__atlas_archive__atlas__archive__070_pea__090_finite_auth__y_and_non_terminal_computation_monograph_937e618845.md",
+          "store_id": null,
+          "score": 0.2287,
+          "attributes": {
+            "repo_path": "atlas/archive/070_pea/090_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation_monograph.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a7af57ec39e56b87c1a9c4a8b4a44d52219931055bb0874c67947e92d6c9bd2b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "1. Claim Discipline\n\nThis paper is an authority theory for proposal systems. It is not a theory of consciousness, not a proof of general intelligence, not a refutation of Turing computation, and not a claim that all truth is finite.\n\nIts claims are narrow:\n\n1. A generated trace is a proposal.\n2. A proposal does not become authority unless it descends through a declared finite packet.\n3. No proposa"
+        }
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+      "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+      "store_id": null
+    }
+  ],
+  "turn_file_markers": [
+    {
+      "token": "turn2file7",
+      "turn_index": 2,
+      "file_index": 7,
+      "resolved_via_call_index": {
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn4file4",
+      "turn_index": 4,
+      "file_index": 4,
+      "resolved_via_call_index": {
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "store_id": null
+      }
+    },
+    {
+      "token": "turn5file1",
+      "turn_index": 5,
+      "file_index": 1,
+      "resolved_via_call_index": {
+        "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+        "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn3file1",
+      "turn_index": 3,
+      "file_index": 1,
+      "resolved_via_call_index": {
+        "file_id": "file-MxFVcKQHbzUAjtkQym1p3x",
+        "filename": "omega_codex__dag__derivations__cw_migration__der_10531_research_dossiers.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-26SDtfE7Z47jMJn4r3TEKg",
+        "filename": "omega_codex__dag__derivations__integration__rust_source_review_2026-11-12__slice_12_functional_gr_lggr_majorana.md",
+        "store_id": null
+      }
+    }
+  ],
+  "output_text": "**DER-10586 should remain `OWED` until replay.** `omega_codex__atlas__atlas_claim_ledger.md` (file_id `file-RuFRCgPM5xSJwqBmrAAsDw`) records the five copies and the `DER-10531` pointer, but no check of their counts.  The four artifacts below are proposed changes; I did not run Lean or Cargo. They separate a proof about stated numbers from a test of the bytes that report those numbers, following the independent re-verification principle in `LIB-020798_proof_carrying_certificat.md` (file_id `file-4cscZXLJSp1mxuFyQMNYtY`, supplied literature excerpt).\n\nTwo source distinctions matter for replay:\n\n- **Host hashes are not source-receipt hashes.** `omega_codex__dag__derivations__cw_migration__source_receipts.md` (file_id `file-1qakCXfcH3nFwye6uTH4vS`) lists the same inventory and obligation paths, but different digests\u2014for example, `fec5c9c8\u2026` for the coverage ledger rather than the supplied host\u2019s `3d4a00e2\u2026`. \ue200filecite\ue202turn2file7\ue202turn4file4\ue201 The Rust test uses the five **host** pins from the question, with no normalization or fallback. The passages do not establish the reason for the difference.\n- **The index is not part of this census.** The M35 ledger retains `DER-10531` as its pointer; the branch note `omega_codex__dag__derivations__cw_migration__der_10531_research_dossiers.md` (file_id `file-MxFVcKQHbzUAjtkQym1p3x`) identifies `DER-10534` within that branch as carrying the index arithmetic. \ue200filecite\ue202turn5file1\ue202turn3file1\ue201 Neither node is changed below.\n\n### 1. `lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean`\n\n```lean4\nnamespace ArchiveOwedCensus\n\nset_option maxRecDepth 8192\n\ndef inventoryNames : List String :=\n  [\"inventory/coverage_ledger.jsonl\", \"inventory/gaps.json\",\n   \"inventory/summary.json\"]\n\ndef obligationNames : List String :=\n  [\"obligations/open_obligations.jsonl\", \"obligations/summary.json\"]\n\ndef names : List String := inventoryNames ++ obligationNames\n\ntheorem five_file_partition :\n    names = [\"inventory/coverage_ledger.jsonl\", \"inventory/gaps.json\",\n             \"inventory/summary.json\", \"obligations/open_obligations.jsonl\",\n             \"obligations/summary.json\"] \u2227\n    inventoryNames.length = 3 \u2227 obligationNames.length = 2 \u2227\n    names.length = 5 \u2227 names.Nodup :=\n  \u27e8rfl, rfl, rfl, rfl, by decide\u27e9\n\nstructure Census where\n  revision : String\n  files : Nat\n  zipMembers : Nat\n  digests : Nat\n  gaps : Nat\n  matched : Nat\n  sourceDagNodes : Nat\n  papers009012InDag : Bool\n\n-- Values reported by the other host, not values read from a live DAG.\ndef recorded : Census where\n  revision := \"51ef9154c86276f4bd740e93f21fe0a6f672d5bf\"\n  files := 1175\n  zipMembers := 447\n  digests := 999\n  gaps := 0\n  matched := 2463\n  sourceDagNodes := 41002\n  papers009012InDag := false\n\ndef fileBuckets : List (String \u00d7 Nat) :=\n  [(\"paper_tree\", 841), (\"bell_research_history\", 121),\n   (\"loose\", 5), (\"research\", 208)]\n\ndef paperCounts : List (String \u00d7 Nat) :=\n  [(\"004\", 745), (\"006\", 247), (\"007\", 665), (\"008\", 806)]\n\ndef subtotal (rows : List (String \u00d7 Nat)) : Nat :=\n  rows.foldr (fun row n => row.2 + n) 0\n\ntheorem file_conservation : subtotal fileBuckets = recorded.files :=\n  calc\n    subtotal fileBuckets = 841 + 121 + 5 + 208 := rfl\n    _ = 1175 := rfl\n    _ = recorded.files := rfl\n\ntheorem coverage_rows : recorded.files + recorded.zipMembers = 1622 := rfl\n\n-- Count a digest at its last occurrence in the input list.\ndef distinctCount : List String \u2192 Nat\n  | [] => 0\n  | d :: ds =>\n    if d \u2208 ds then distinctCount ds else (distinctCount ds).succ\n\ntheorem distinct_le_input (ds : List String) : distinctCount ds \u2264 ds.length := by\n  induction ds with\n  | nil => exact Nat.le_refl 0\n  | cons d ds ih =>\n    change (if d \u2208 ds then distinctCount ds else (distinctCount ds).succ)\n      \u2264 ds.length.succ\n    exact\n      if h : d \u2208 ds then by\n        rw [if_pos h]\n        exact Nat.le_trans ih (Nat.le_succ _)\n      else by\n        rw [if_neg h]\n        exact Nat.succ_le_succ ih\n\n-- The stronger comparison to files alone is numerical, specific to this run.\ntheorem digest_bound_at_pin : recorded.digests \u2264 recorded.files := by\n  change 999 \u2264 1175\n  decide\n\ndef gapEntries : List String := []\n\ntheorem gaps_conservation :\n    gapEntries = [] \u2227 gapEntries.length = recorded.gaps \u2227 recorded.gaps = 0 :=\n  \u27e8rfl, rfl, rfl\u27e9\n\ntheorem paper_conservation : subtotal paperCounts = recorded.matched :=\n  calc\n    subtotal paperCounts = 745 + 247 + 665 + 806 := rfl\n    _ = 2463 := rfl\n    _ = recorded.matched := rfl\n\ntheorem historical_dag_fields :\n    recorded.sourceDagNodes = 41002 \u2227 recorded.papers009012InDag = false \u2227\n    recorded.matched \u2264 recorded.sourceDagNodes := by decide\n\ndef copyDir : String :=\n  \"dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/\"\n\ndef readPaths : List String := names.map (fun p => copyDir ++ p)\n\n-- A model of recording the test result. The live pair is (node count, paper flag).\nstructure Registers where\n  m35Passed : Bool\n  liveDag : Nat \u00d7 Bool\n  der10531Numerals : List Nat\n\ndef recordCheck {\u03b1 : Type} (fetch : String \u2192 \u03b1) (check : List \u03b1 \u2192 Bool)\n    (r : Registers) : Registers :=\n  { r with m35Passed := check (readPaths.map fetch) }\n\ntheorem snapshot_scope {\u03b1 : Type} (fetch : String \u2192 \u03b1) (check : List \u03b1 \u2192 Bool)\n    (r : Registers) :\n    \"dag/derivation_dag.json\" \u2209 readPaths \u2227\n    (recordCheck fetch check r).m35Passed = check (readPaths.map fetch) \u2227\n    (recordCheck fetch check r).liveDag = r.liveDag \u2227\n    (recordCheck fetch check r).der10531Numerals = r.der10531Numerals :=\n  \u27e8by decide, rfl, rfl, rfl\u27e9\n\n#print axioms five_file_partition\n#print axioms file_conservation\n#print axioms coverage_rows\n#print axioms distinct_le_input\n#print axioms digest_bound_at_pin\n#print axioms gaps_conservation\n#print axioms paper_conservation\n#print axioms historical_dag_fields\n#print axioms snapshot_scope\n\nend ArchiveOwedCensus\n```\n\n### 2. `code/cognitive_warfare/tests/m35_archive_owed_census.rs`\n\n```rust\n#![forbid(unsafe_code)]\n\nuse serde_json::{json, Value};\nuse sha2::{Digest, Sha256};\nuse std::{collections::BTreeMap, fmt::Debug, fs, path::Path, str};\n\ntype Pin = (&'static str, usize, &'static str);\ntype Hist = BTreeMap<String, usize>;\ntype Check = Result<(), String>;\n\nconst RUN: &str =\n    \"../../dag/derivations/cw_migration/source/runs/observer_context_2026-11-15\";\nconst REV: &str = \"51ef9154c86276f4bd740e93f21fe0a6f672d5bf\";\n\nconst PINS: [Pin; 5] = [\n    (\n        \"inventory/coverage_ledger.jsonl\", 605199,\n        \"3d4a00e2356d50c5a9811bdc7f44043940edbc7272563b7ee5802ddcecf95dea\",\n    ),\n    (\n        \"inventory/gaps.json\", 3,\n        \"37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570\",\n    ),\n    (\n        \"inventory/summary.json\", 1318,\n        \"f6583a1bbbee1055cd0c0cd79845c95abd9836355b9ea9742c8c8f716fcf904a\",\n    ),\n    (\n        \"obligations/open_obligations.jsonl\", 818571,\n        \"1f71b05eb14bc7a8d09d463abfe43b84b1ecb822d491321d430835bfbd3b74ba\",\n    ),\n    (\n        \"obligations/summary.json\", 1302,\n        \"2f238b8baacc3b0cc4e3a6b0d943b85ebd0bfb071456b6bdaecb5223467cd1e7\",\n    ),\n];\n\nfn equal<T: PartialEq + Debug>(what: &str, got: T, expected: T) -> Check {\n    if got == expected {\n        Ok(())\n    } else {\n        Err(format!(\"{what}: got {got:?}, expected {expected:?}\"))\n    }\n}\n\nfn check_pin((name, size, hash): Pin, bytes: &[u8]) -> Check {\n    equal(&format!(\"{name} byte length\"), bytes.len(), size)?;\n    let got = format!(\"{:x}\", Sha256::digest(bytes));\n    equal(&format!(\"{name} SHA-256\"), got.as_str(), hash)\n}\n\nfn load(pin: Pin) -> Vec<u8> {\n    let path = Path::new(env!(\"CARGO_MANIFEST_DIR\")).join(RUN).join(pin.0);\n    let bytes = fs::read(&path).unwrap_or_else(|e| panic!(\"{}: {e}\", path.display()));\n    check_pin(pin, &bytes).unwrap_or_else(|e| panic!(\"{e}\"));\n    bytes // Decode the same buffer that was hashed.\n}\n\nfn document(name: &str, bytes: &[u8]) -> Value {\n    serde_json::from_slice(bytes).unwrap_or_else(|e| panic!(\"{name}: {e}\"))\n}\n\nfn field(obj: &Value, key: &str, expected: Value) -> Check {\n    let got = obj.get(key).ok_or_else(|| format!(\"{key}: missing\"))?;\n    equal(key, got, &expected)\n}\n\nfn text<'a>(obj: &'a Value, key: &str) -> Result<&'a str, String> {\n    obj.get(key)\n        .and_then(Value::as_str)\n        .ok_or_else(|| format!(\"{key}: expected a string\"))\n}\n\nfn bump(hist: &mut Hist, key: &str) {\n    *hist.entry(key.to_owned()).or_default() += 1;\n}\n\nfn scan(\n    name: &str,\n    bytes: &[u8],\n    mut visit: impl FnMut(&Value) -> Check,\n) -> Result<usize, String> {\n    let input = str::from_utf8(bytes).map_err(|e| format!(\"{name}: {e}\"))?;\n    let mut n = 0;\n    for line in input.lines() {\n        n += 1;\n        // A final line terminator is allowed; a blank record is not skipped.\n        let row: Value =\n            serde_json::from_str(line).map_err(|e| format!(\"{name}:{n}: {e}\"))?;\n        if !row.is_object() {\n            return Err(format!(\"{name}:{n}: expected a JSON object\"));\n        }\n        visit(&row).map_err(|e| format!(\"{name}:{n}: {e}\"))?;\n    }\n    Ok(n)\n}\n\nfn inventory(ledger: &[u8], gaps: &Value, summary: &Value) -> Check {\n    let mut buckets = Hist::new();\n    let mut digests = Hist::new();\n    let mut members = 0usize;\n\n    let rows = scan(PINS[0].0, ledger, |row| {\n        let d = text(row, \"sha256\")?;\n        if d.len() != 64\n            || !d.bytes().all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b))\n        {\n            return Err(\"sha256: expected 64 lowercase hex digits\".into());\n        }\n        bump(&mut digests, d); // Both file and member rows contribute digests.\n        match row.get(\"member\") {\n            Some(Value::Null) => bump(&mut buckets, text(row, \"bucket\")?),\n            Some(Value::String(_)) => members += 1,\n            _ => return Err(\"member: expected explicit null or a member name\".into()),\n        }\n        Ok(())\n    })?;\n\n    let files = buckets.values().copied().sum::<usize>();\n    let repeated = digests.values().filter(|&&n| n > 1).count();\n    equal(\"file plus member rows\", files + members, rows)?;\n    equal(\n        \"coverage (rows, files, members, distinct digests)\",\n        (rows, files, members, digests.len()),\n        (1622, 1175, 447, 999),\n    )?;\n\n    field(summary, \"file_count\", json!(files))?;\n    field(summary, \"zip_member_count\", json!(members))?;\n    field(summary, \"unique_digests\", json!(digests.len()))?;\n    field(summary, \"duplicate_groups\", json!(repeated))?;\n    field(summary, \"buckets\", json!(buckets))?;\n    field(summary, \"buckets\", json!({\n        \"paper_tree\": 841, \"bell_research_history\": 121, \"loose\": 5, \"research\": 208\n    }))?;\n    field(summary, \"archive\", json!(\"atlas/archive\"))?;\n    field(summary, \"pinned_revision\", json!(REV))?;\n\n    let entries = gaps.as_array().ok_or(\"inventory/gaps.json: expected an array\")?;\n    equal(\"inventory/gaps.json entry count\", entries.len(), 0)?;\n    field(summary, \"gaps\", json!(entries.len()))\n}\n\nfn obligations(ledger: &[u8], summary: &Value) -> Check {\n    let mut papers = Hist::new();\n    let mut statuses = Hist::new();\n    let rows = scan(PINS[3].0, ledger, |row| {\n        bump(&mut papers, text(row, \"paper\")?); // Keep the leading zero.\n        bump(&mut statuses, text(row, \"status\")?);\n        Ok(())\n    })?;\n\n    equal(\"matched rows\", rows, 2463)?;\n    equal(\"paper subtotal\", papers.values().copied().sum::<usize>(), rows)?;\n    field(summary, \"matched\", json!(rows))?;\n    field(summary, \"by_paper\", json!(papers))?;\n    field(summary, \"by_paper\", json!({\"004\": 745, \"006\": 247, \"007\": 665, \"008\": 806}))?;\n    field(summary, \"by_status\", json!(statuses))?;\n\n    // These two fields are reported metadata, not a recount of the source DAG.\n    field(summary, \"dag_nodes\", json!(41002))?;\n    field(summary, \"papers_009_012_in_dag\", json!(false))\n}\n\n#[test]\nfn five_pinned_copies_reconcile() {\n    let [cov, gaps, inv, open, owed] = PINS.map(load);\n    inventory(&cov, &document(PINS[1].0, &gaps), &document(PINS[2].0, &inv)).unwrap();\n    obligations(&open, &document(PINS[4].0, &owed)).unwrap();\n}\n\n#[test]\nfn byte_pin_rejects_same_size_edit_and_truncation() {\n    let pin = PINS[1];\n    let original = load(pin);\n    let mut edited = original.clone();\n    edited[0] ^= 1;\n    let err = check_pin(pin, &edited).unwrap_err();\n    assert!(err.contains(\"SHA-256\"), \"{err}\");\n\n    let err = check_pin(pin, &original[..original.len() - 1]).unwrap_err();\n    assert!(err.contains(\"byte length\"), \"{err}\");\n}\n\nfn move_first_row(bytes: &[u8], key: &str, to: &str) -> Vec<u8> {\n    let (line, rest) = str::from_utf8(bytes).unwrap().split_once('\\n').unwrap();\n    let mut row: Value = serde_json::from_str(line).unwrap();\n    assert_ne!(text(&row, key).unwrap(), to);\n    row[key] = json!(to);\n    format!(\"{row}\\n{rest}\").into_bytes()\n}\n\n#[test]\nfn recount_rejects_changed_subtotals_with_unchanged_row_counts() {\n    let [cov, gaps, inv, open, owed] = PINS.map(load);\n    let gaps = document(PINS[1].0, &gaps);\n    let inv = document(PINS[2].0, &inv);\n    let owed = document(PINS[4].0, &owed);\n    inventory(&cov, &gaps, &inv).unwrap();\n    obligations(&open, &owed).unwrap();\n\n    // Test the recount itself: do not let a hash failure mask a counting error.\n    let changed = move_first_row(&cov, \"bucket\", \"loose\");\n    let err = inventory(&changed, &gaps, &inv).unwrap_err();\n    assert!(err.starts_with(\"buckets:\"), \"{err}\");\n\n    let changed = move_first_row(&open, \"paper\", \"006\");\n    let err = obligations(&changed, &owed).unwrap_err();\n    assert!(err.starts_with(\"by_paper:\"), \"{err}\");\n}\n```\n\n### 3. `dag/derivations/cw_migration/der_10586_archive_owed_census.md`\n\n```markdown\n# DER-10586 \u00b7 Five-file census of the 2026-11-15 archive reading\n\n`CW-M35-ARCHIVE` \u00b7 map: `N15` \u00b7 terms: `S0_lean_core_host`\n\n## What is counted\n\nThe inputs are five copies under\n`dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/`.\nThey report a reading made on another machine. The archive revision named in\nthe inventory is `51ef9154c86276f4bd740e93f21fe0a6f672d5bf`.\n\n| Copy | Use |\n|---|---|\n| `inventory/coverage_ledger.jsonl` | Count file rows, named ZIP members, and distinct recorded digests. |\n| `inventory/gaps.json` | Count entries in the gap list. |\n| `inventory/summary.json` | Compare inventory totals and file buckets. |\n| `obligations/open_obligations.jsonl` | Count matched rows by paper and status. |\n| `obligations/summary.json` | Compare those counts and read the historical DAG fields. |\n\nA null `member` marks a file row. The four file buckets give\n`841 + 121 + 5 + 208 = 1175`. The 447 member rows bring the ledger to 1622\nrows; they do not enter the file buckets. The 999 distinct digest strings\nare counted across both kinds of row. `999 \u2264 1175` holds for this snapshot;\nthe general bound for deduplication is the number of input rows. The gap\nlist is `[]`, matching the summary's zero. This says what the report lists,\nnot that nothing was missed on the other machine.\n\nPapers `004`, `006`, `007`, and `008` contribute `745`, `247`, `665`, and\n`806` rows: `745 + 247 + 665 + 806 = 2463`. Counting a row does not settle\nthe obligation it names. The summary reports `dag_nodes = 41002` and\n`papers_009_012_in_dag = false` at the source pin, before later Codex DAG\nadditions. Neither field is inferred from the 2463 rows.\n\n## Scope and replay\n\n`ArchiveOwedCensus` gives the five-name partition and the arithmetic on the\nreported values. Its scope theorem leaves an arbitrary live DAG reading and\nthe `DER-10531` index numerals unchanged. The Rust test hashes the raw bytes\nof each copy before decoding that same buffer. It does not open paths named\ninside the records, repeat the original archive reading, or count nodes in\nthe live `dag/derivation_dag.json`. The archive index numerals stay at\n`DER-10531`.\n\n1. From `lean4/` with Lean 4.33.0, run\n   `lake env lean CognitiveWarfare/Source/ArchiveOwedCensus.lean`.\n   Retain the dependency output for each theorem; the allowed set is\n   `propext` and `Quot.sound`, including any subset.\n2. From the repository root, run\n   `cargo test --manifest-path code/cognitive_warfare/Cargo.toml --test m35_archive_owed_census`.\n   The test needs `sha2` and `serde_json` as crate or test dependencies.\n   Its controls change bytes, truncate a copy, and move rows between groups\n   without changing the total number of rows.\n\nStatus remains `OWED` pending replay and registration of the results.\n```\n\n### 4. `dag/derivation_dag.json` \u2014 title and statement for the existing node\n\n```json\n{\n  \"id\": \"DER-10586\",\n  \"title\": \"Five-file census of the 2026-11-15 archive reading and open obligations\",\n  \"statement\": \"The M35 check targets three inventory files and two obligation files copied from the observer-context run on another machine on 2026-11-15. A passing replay requires the five host byte lengths and SHA-256 digests to match. The 1622 coverage rows split into 1175 files (841 + 121 + 5 + 208) and 447 ZIP members, with 999 distinct recorded digests across both kinds of row. The empty gap list matches the reported zero. Papers 004, 006, 007, and 008 contribute 745 + 247 + 665 + 806 = 2463 matched obligation rows. The 41002 nodes and papers_009_012_in_dag = false are fields of the historical source summary, not findings about the live dag/derivation_dag.json. The archive index numerals stay at DER-10531.\"\n}\n```"
+}

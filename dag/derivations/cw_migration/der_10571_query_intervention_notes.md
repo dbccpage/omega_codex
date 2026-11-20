@@ -81,8 +81,7 @@ Directory base: `dag/derivations/cw_migration/source/`. Append `/README.md` to e
 ## Replay from the repository root
 
 ```powershell
-$env:OMEGA_CODEX_ROOT = "c:\Users\a343o\source\repos\omega_codex"
-.\code\rust\target\debug\check_primitive_difference.exe --module CognitiveWarfare.Source.QueryInterventionNotes --receipt dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.QueryInterventionNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m20_query_intervention_notes
 ```

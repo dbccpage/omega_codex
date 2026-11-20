@@ -343,6 +343,46 @@ fn u01_fixed_evidence_vs_addition() {
     let b1 = evidence_set(slot(&m, b, true, ev));
     assert!(subset(&b0, &b1), "Case B lost old evidence");
     assert!(b1.iter().any(|x| !b0.contains(x)), "Case B added no evidence");
+
+    // Evaluate supported world cells for `actual` from worlds, report, evidence_rule, and observations.
+    let worlds: Vec<&str> = u["worlds"].as_array().unwrap()
+        .iter().map(|w| w.as_str().unwrap()).collect();
+    let actual = u["actual"].as_str().unwrap();
+    let reports = u["report"].as_object().unwrap();
+    let rule: BTreeSet<&str> = u["evidence_rule"].as_array().unwrap()
+        .iter().map(|r| r.as_str().unwrap()).collect();
+    let observations = u["observations"].as_object().unwrap();
+
+    let cell = |admitted: &[Value]| -> BTreeSet<String> {
+        let mut names = Vec::new();
+        for item in admitted {
+            let id = item.as_str().expect("U-01 observation id");
+            let obs = observations.get(id).expect("U-01 observation definition");
+            let kind = obs["kind"].as_str().expect("U-01 observation kind");
+            assert!(rule.contains(kind), "disallowed observation kind in evidence: {id} ({kind})");
+            names.push(id);
+        }
+        worlds.iter().filter(|&&w| {
+            reports[w] == reports[actual]
+                && names.iter().all(|id| observations[*id]["values"][w] == observations[*id]["values"][actual])
+        }).map(|w| (*w).to_string()).collect()
+    };
+
+    let cell_a0 = cell(&a0);
+    let cell_a1 = cell(&a1);
+    assert_eq!(cell_a0, cell_a1);
+    assert_eq!(cell_a0, BTreeSet::from(["w3".to_string(), "w4".to_string()]));
+
+    let cell_b0 = cell(&b0);
+    let cell_b1 = cell(&b1);
+    assert_eq!(cell_b0, BTreeSet::from(["w3".to_string(), "w4".to_string()]));
+    assert!(cell_b1.is_subset(&cell_b0) && cell_b1.len() < cell_b0.len());
+    assert_eq!(cell_b1, BTreeSet::from(["w3".to_string()]));
+
+    // Disallowed felt_significance observation (`s1`) neither passes `evidence_rule` nor splits `w3` from `w4`.
+    let s1 = &observations["s1"];
+    assert!(!rule.contains(s1["kind"].as_str().unwrap()));
+    assert_eq!(s1["values"]["w3"], s1["values"]["w4"]);
 }
 
 #[test]

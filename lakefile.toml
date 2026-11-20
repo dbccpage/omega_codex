@@ -905,6 +905,7 @@ name = "CognitiveWarfareSource"
 srcDir = "lean4"
 roots = [
   "CognitiveWarfare.Source.AdaptiveQueries",
+  "CognitiveWarfare.Source.ArchiveOwedCensus",
   "CognitiveWarfare.Source.BoundedLoss",
   "CognitiveWarfare.Source.CapBoundedElimination",
   "CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner",
@@ -928,7 +929,11 @@ roots = [
   "CognitiveWarfare.Source.ProgrammeProtocols",
   "CognitiveWarfare.Source.ProofKnowledgeObligations",
   "CognitiveWarfare.Source.QueryInterventionNotes",
+  "CognitiveWarfare.Source.ReplayDeceptionCorrection",
+  "CognitiveWarfare.Source.ReplayFiniteCover",
+  "CognitiveWarfare.Source.ReplayInstitution",
   "CognitiveWarfare.Source.ReplayObserverContext",
+  "CognitiveWarfare.Source.ReplaySituatedPractice",
   "CognitiveWarfare.Source.ReportFibers",
   "CognitiveWarfare.Source.ReportGroundedRanking",
   "CognitiveWarfare.Source.ReportMemoryHorizonNotes",

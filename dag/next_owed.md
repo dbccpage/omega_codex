@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2588. Ready now: 2230. Second wave: 77. Still blocked: 281.
+Open obligations: 2583. Ready now: 2225. Second wave: 77. Still blocked: 281.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -26,7 +26,7 @@ Open obligations: 2588. Ready now: 2230. Second wave: 77. Still blocked: 281.
 | B-AUDIT | 1 | 0 |
 | B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 68 | 0 |
+| NONE | 63 | 0 |
 | B-INTAKE | 2083 | 73 |
 
 ## R1
@@ -202,11 +202,6 @@ Open obligations: 2588. Ready now: 2230. Second wave: 77. Still blocked: 281.
 | OWE-5020 | 0 | 2 | Unrestated helpers of the twentythird seed |
 | OWE-8109 | 0 | 2 | LGGR General weak duality and multi-point minimax in Lean |
 | OWE-8111 | 0 | 2 | LGGR LP certificates for CF and N_min in Rust |
-| DER-10582 | 0 | 1 | Institution replay fixtures copied, no check binds them yet |
-| DER-10583 | 0 | 1 | Deception-correction replay fixtures copied, no check binds them yet |
-| DER-10584 | 0 | 1 | Situated-practice replay fixtures copied, no check binds them yet |
-| DER-10585 | 0 | 1 | Finite-cover replay fixtures copied, no check binds them yet |
-| DER-10586 | 0 | 1 | Archive reading and owed-node census copied, no check binds it yet |
 | OWE-8000 | 0 | 1 | Contextual fraction against half an L1 distance stays unreconstructed |
 | OWE-8001 | 0 | 1 | Live-memory trials and native logs are host observations |
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
@@ -217,8 +212,13 @@ Open obligations: 2588. Ready now: 2230. Second wave: 77. Still blocked: 281.
 | OWE-8007 | 0 | 1 | Paper 002 host logs are observations |
 | OWE-8008 | 0 | 1 | The choice-bearing image decoder stays unported |
 | OWE-8009 | 0 | 1 | Operator bounds and continuum shadows stay unformalized |
+| OWE-8010 | 0 | 1 | Paper 003 host logs are observations |
+| OWE-8011 | 0 | 1 | Choice-bearing source proofs stay unported |
+| OWE-8012 | 0 | 1 | Campaign, dating, and institutional prose stay unformalized |
+| OWE-8013 | 0 | 1 | Host logs and the remaining search tables stay observations |
+| OWE-8014 | 0 | 1 | The choice-bearing transport direction stays unported |
 
-28 more ready in NONE.
+23 more ready in NONE.
 
 ## B-INTAKE
 

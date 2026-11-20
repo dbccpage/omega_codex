@@ -462,3 +462,4 @@ dag/derivations/evidence/ravera_dfm/dossier.json -text
 
 # Preserve the original bytes of the Mark I and Mark II evidence package.
 /dag/derivations/integration/mark_i_mark_ii_witness/** -text -whitespace
+/dag/derivations/cw_migration/source/** -text

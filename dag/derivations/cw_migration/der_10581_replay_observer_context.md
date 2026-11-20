@@ -97,8 +97,7 @@ I/O. The papers 009–014 warrant numerals stay at `DER-10525`.
 ## Replay from the repository root
 
 ```powershell
-$env:OMEGA_CODEX_ROOT = "c:\Users\a343o\source\repos\omega_codex"
-.\code\rust\target\debug\check_primitive_difference.exe --module CognitiveWarfare.Source.ReplayObserverContext --receipt dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplayObserverContext --verify-receipt dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m30_replay_observer_context
 ```
@@ -107,9 +106,13 @@ cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m3
 
 1. **What it supports.** A verified run binds the 90 named byte strings,
    the record roles and the manuscript fields. The semantic Rust tests
-   compare the two N-OBS-01 report maps and the U-OBS-01 positive record's
-   before/after evidence collections. Lean supplies conditional statements
-   about the separation model, with receipt saved in
+   compare the two N-OBS-01 report maps, check the U-OBS-01 positive record's
+   before/after evidence collections and salience weights, and evaluate the
+   supported world cell of `actual` (`"w3"`) over `worlds`, `report`,
+   `evidence_rule`, and `observations` (confirming invariance on Case A and
+   strict shrinkage `{"w3", "w4"} -> {"w3"}` under external observation `"o1"`
+   while rejecting `"s1"`). Lean supplies conditional statements about the
+   separation model, with receipt saved in
    `dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json`.
 2. **What it does not support.** A digest match does not establish the
    narrative in a manuscript. The suite does not replay 30 host scripts,

@@ -6097,6 +6097,17 @@
       "receipt": "dag/derivations/cw_migration/lean_receipts/adaptive_queries_verification.json"
     },
     {
+      "module": "CognitiveWarfare.Source.ArchiveOwedCensus",
+      "standalone": true,
+      "namespace": "ArchiveOwedCensus.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/archive_owed_census_verification.json"
+    },
+    {
       "module": "CognitiveWarfare.Source.BoundedLoss",
       "standalone": true,
       "namespace": "BoundedLoss.",
@@ -6364,6 +6375,39 @@
       "receipt": "dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json"
     },
     {
+      "module": "CognitiveWarfare.Source.ReplayDeceptionCorrection",
+      "standalone": true,
+      "namespace": "ReplayDeceptionCorrection.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_deception_correction_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplayFiniteCover",
+      "standalone": true,
+      "namespace": "ReplayFiniteCover.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_finite_cover_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplayInstitution",
+      "standalone": true,
+      "namespace": "ReplayInstitution.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_institution_verification.json"
+    },
+    {
       "module": "CognitiveWarfare.Source.ReplayObserverContext",
       "standalone": true,
       "namespace": "ReplayObserverContext.",
@@ -6373,6 +6417,17 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplaySituatedPractice",
+      "standalone": true,
+      "namespace": "ReplaySituatedPractice.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_situated_practice_verification.json"
     },
     {
       "module": "CognitiveWarfare.Source.ReportFibers",
@@ -6458,113 +6513,167 @@
     {
       "module": "WitnessedDifference.HarmonicResidualL1",
       "namespace": "WitnessedDifference.HarmonicResidualL1.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_harmonic_residual_l1_verification.json"
     },
     {
       "module": "WitnessedDifference.ObserverCensus",
       "namespace": "WitnessedDifference.ObserverCensus.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_observer_census_verification.json"
     },
     {
       "module": "WitnessedDifference.RepairPieces",
       "namespace": "WitnessedDifference.RepairPieces.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json"
     },
     {
       "module": "WitnessedDifference.DisjointAdditiveGauge",
       "namespace": "WitnessedDifference.DisjointAdditiveGauge.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json"
     },
     {
       "module": "Reasoning.ClaimTerms",
       "namespace": "OmegaCodex.Reasoning.ClaimTerms.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_claim_terms_verification.json"
     },
     {
       "module": "Reasoning.ObservationIdentity",
       "namespace": "OmegaCodex.Reasoning.ObservationIdentity.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_observation_identity_verification.json"
     },
     {
       "module": "Reasoning.ReportDescent",
       "namespace": "OmegaCodex.Reasoning.ReportDescent.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_descent_verification.json"
     },
     {
       "module": "Reasoning.WalkHolonomy",
       "namespace": "OmegaCodex.Reasoning.WalkHolonomy.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_walk_holonomy_verification.json"
     },
     {
       "module": "Reasoning.ReportClosure",
       "namespace": "OmegaCodex.Reasoning.ReportClosure.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["Reasoning.WalkHolonomy"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Reasoning.WalkHolonomy"
+      ],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_closure_verification.json"
     },
     {
       "module": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations",
       "standalone": true,
       "namespace": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/test_civ/lean_receipts/identity_across_presentations_verification.json"
     },
     {
       "module": "OmegaCodex.ReadoutDescent",
       "namespace": "OmegaCodex.ReadoutDescent.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["OmegaCodex.Presentation"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "OmegaCodex.Presentation"
+      ],
       "receipt": "dag/derivations/06_wdp_presentation/maps_test/lean.json"
     },
     {
       "module": "OmegaCodex.HistogramDescent",
       "namespace": "OmegaCodex.HistogramDescent.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/06_wdp_presentation/maps_test/histogram_lean.json"
     },
     {
       "module": "BlackHoles.ReportFibre",
       "namespace": "BlackHoles.ReportFibre.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_black_holes/lean_receipts/report_fibre_verification.json"
     },
     {
       "module": "BlackHoles.HappyMincut",
       "namespace": "BlackHoles.HappyMincut.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_black_holes/lean_receipts/happy_mincut_verification.json"
     },
     {
       "module": "BornObserver.DiagonalRetraction",
       "namespace": "BornObserver.DiagonalRetraction.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.ShadowPhaseBlindDescent"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ShadowPhaseBlindDescent"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/born_observer/lean.json"
     },
     {
       "module": "WitnessedDifference.PowerChartSelector",
       "namespace": "WitnessedDifference.PowerChartSelector.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.TwoMoves"
       ],
@@ -6573,21 +6682,30 @@
     {
       "module": "WitnessedDifference.MixingClassification",
       "namespace": "WitnessedDifference.MixingClassification.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_mixing_classification_verification.json"
     },
     {
       "module": "WitnessedDifference.WeightKeepingNotForced",
       "namespace": "WitnessedDifference.WeightKeepingNotForced.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_l1_to_l2/lean_receipts/wdp_weight_keeping_not_forced_verification.json"
     },
     {
       "module": "WitnessedDifference.SignMatrixMixing",
       "namespace": "WitnessedDifference.SignMatrixMixing.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.MixingClassification"
       ],
@@ -6596,7 +6714,10 @@
     {
       "module": "WitnessedDifference.InnerSeparability",
       "namespace": "WitnessedDifference.InnerSeparability.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.MixingClassification"
       ],
@@ -6605,7 +6726,10 @@
     {
       "module": "WitnessedDifference.UnitCalibration",
       "namespace": "WitnessedDifference.UnitCalibration.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.InnerSeparability"
       ],
@@ -6614,7 +6738,10 @@
     {
       "module": "WitnessedDifference.GaussianReadout",
       "namespace": "WitnessedDifference.GaussianReadout.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.ConstructiveRationalHost"
       ],
@@ -6623,7 +6750,10 @@
     {
       "module": "WitnessedDifference.InnerBookkeeping",
       "namespace": "WitnessedDifference.InnerBookkeeping.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.GaussianReadout",
         "WitnessedDifference.GaussianIntQuantumReadout"
@@ -6633,7 +6763,10 @@
     {
       "module": "WitnessedDifference.OperationalInnerSplitting",
       "namespace": "WitnessedDifference.OperationalInnerSplitting.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.InnerBookkeeping"
       ],
@@ -6642,133 +6775,223 @@
     {
       "module": "WitnessedDifference.FloorDependencyLedger",
       "namespace": "WitnessedDifference.FloorDependencyLedger.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.TwonessSupply", "WitnessedDifference.FirstThings"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.TwonessSupply",
+        "WitnessedDifference.FirstThings"
+      ],
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_floor_dependency_ledger_verification.json"
     },
     {
       "module": "WitnessedDifference.GaussianQuadraticSelector",
       "namespace": "WitnessedDifference.GaussianQuadraticSelector.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_gaussian_quadratic_selector_verification.json"
     },
     {
       "module": "WitnessedDifference.BornPresentationBridge",
       "namespace": "WitnessedDifference.BornPresentationBridge.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_born_presentation_bridge_verification.json"
     },
     {
       "module": "WitnessedDifference.TallyLadderFourRun",
       "namespace": "WitnessedDifference.TallyLadderFourRun.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.TallyLadder"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.TallyLadder"
+      ],
       "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/four_run_lean.json"
     },
     {
       "module": "WitnessedDifference.CausalOrder",
       "namespace": "WitnessedDifference.CausalOrder.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.RationalBoostGroup"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.RationalBoostGroup"
+      ],
       "receipt": "dag/derivations/09_information/causal_order/lean.json"
     },
     {
       "module": "WitnessedDifference.NoSignallingCore",
       "namespace": "WitnessedDifference.NoSignallingCore.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/09_information/no_signalling_core/lean.json"
     },
     {
       "module": "WitnessedDifference.MyrheimMeyer",
       "namespace": "WitnessedDifference.MyrheimMeyer.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
       "receipt": "dag/derivations/09_information/myrheim_meyer/lean.json"
     },
     {
       "module": "WitnessedDifference.FiniteGravityObstructions",
       "namespace": "WitnessedDifference.FiniteGravityObstructions.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.BoxReggeAction", "WitnessedDifference.RulerTransport"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.BoxReggeAction",
+        "WitnessedDifference.RulerTransport"
+      ],
       "receipt": "dag/derivations/03_finite_obstruction/gravity/finite_gravity_obstructions_lean.json"
     },
     {
       "module": "PhaseKernels.RootOrderAllModuli",
       "namespace": "PhaseKernels.RootOrderAllModuli.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["PhaseKernels.QuadraticMassKeeping"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.QuadraticMassKeeping"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/phase_kernels/root_order_all_moduli/lean.json"
     },
     {
       "module": "PhaseKernels.PlaceQuadraticCalculus",
       "namespace": "PhaseKernels.PlaceQuadraticCalculus.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["PhaseKernels.SiteCost"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.SiteCost"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/phase_kernels/place_quadratic_calculus/lean.json"
     },
     {
       "module": "PhaseKernels.DestinationCost",
       "namespace": "MassKeeping.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["PhaseKernels.SiteCost"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.SiteCost"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/phase_kernels/destination_cost/lean.json"
     },
     {
       "module": "PhaseKernels.QiMatrixCayley",
       "namespace": "PhaseKernels.QiMatrixCayley.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization", "PhaseKernels.CayleyStep"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "PhaseKernels.CayleyStep"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/phase_kernels/qi_matrix_cayley/lean.json"
     },
     {
       "module": "PhaseKernels.ClassicalBranchResidual",
       "namespace": "PhaseKernels.ClassicalBranchResidual.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
       "receipt": "dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json"
     },
     {
       "module": "BlackHoles.FibreSizeInvariance",
       "namespace": "BlackHoles.FibreSizeInvariance.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["BlackHoles.ReportFibre"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "BlackHoles.ReportFibre"
+      ],
       "receipt": "dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json"
     },
     {
       "module": "Computation.PhiOneDichotomyFixtures",
       "namespace": "OmegaCodex.Computation.PhiOneDichotomyFixtures.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization", "Computation.PeelOneForm"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "Computation.PeelOneForm"
+      ],
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json"
     },
     {
       "module": "Reasoning.SummarySufficiency",
       "namespace": "OmegaCodex.Reasoning.SummarySufficiency.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json"
     },
     {
       "module": "Reasoning.ContextualInconsistency",
       "namespace": "OmegaCodex.Reasoning.ContextualInconsistency.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json"
     },
     {
       "module": "Reasoning.JointErrorLineage",
       "namespace": "OmegaCodex.Reasoning.JointErrorLineage.",
-      "allowed_axioms": ["propext", "Quot.sound"],
-      "imports": ["WitnessedDifference.FiniteHermitianization", "Reasoning.ObservationIdentity"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "Reasoning.ObservationIdentity"
+      ],
       "receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json"
     },
     {
       "module": "WitnessedDifference.LeftTailMinimality",
       "namespace": "WitnessedDifference.LeftTailMinimality.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "research.unnamed_structure.C6.OrientationPrice",
         "research.unnamed_structure.C3.ApartnessFibres",
@@ -6779,7 +7002,10 @@
     {
       "module": "WitnessedDifference.FormerTwonessBoundary",
       "namespace": "WitnessedDifference.FormerTwonessBoundary.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.FormerClosure",
         "research.unnamed_structure.C2.UnnamedStructure"
@@ -6789,7 +7015,10 @@
     {
       "module": "WitnessedDifference.ChoicePrinciplePrices",
       "namespace": "WitnessedDifference.ChoicePrinciplePrices.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "research.unnamed_structure.C6.OrientationPrice"
       ],
@@ -6798,7 +7027,10 @@
     {
       "module": "WitnessedDifference.CodeUniverse",
       "namespace": "WitnessedDifference.CodeUniverse.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.FormerTwonessBoundary"
       ],
@@ -6807,7 +7039,10 @@
     {
       "module": "WitnessedDifference.WCodeSuccession",
       "namespace": "WitnessedDifference.WCodeSuccession.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.CodeUniverse",
         "WitnessedDifference.SuccessionNaturals"
@@ -6817,7 +7052,10 @@
     {
       "module": "WitnessedDifference.SuccessionTranslationTotals",
       "namespace": "WitnessedDifference.SuccessionTranslationTotals.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.SimulationCycleCollapse",
         "WitnessedDifference.FeedbackRecordCost",
@@ -6828,7 +7066,10 @@
     {
       "module": "WitnessedDifference.WitnessedIdentityGroupoid",
       "namespace": "WitnessedDifference.WitnessedIdentityGroupoid.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.PresentationIdentity"
       ],
@@ -6837,7 +7078,10 @@
     {
       "module": "WitnessedDifference.ReadoutPathDescent",
       "namespace": "WitnessedDifference.ReadoutPathDescent.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.WitnessedIdentityGroupoid",
         "Reasoning.ReportDescent"
@@ -6847,7 +7091,10 @@
     {
       "module": "WitnessedDifference.WitnessedUnivalencePrice",
       "namespace": "WitnessedDifference.WitnessedUnivalencePrice.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.WitnessedIdentityGroupoid"
       ],
@@ -6856,7 +7103,10 @@
     {
       "module": "WitnessedDifference.CoherentPresentation2Groupoid",
       "namespace": "WitnessedDifference.CoherentPresentation2Groupoid.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.WitnessedIdentityGroupoid"
       ],
@@ -6865,7 +7115,10 @@
     {
       "module": "WitnessedDifference.RelatedFamily2Groupoid",
       "namespace": "WitnessedDifference.RelatedFamily2Groupoid.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.FamilyRelations",
         "WitnessedDifference.WitnessedIdentityGroupoid",
@@ -6876,7 +7129,10 @@
     {
       "module": "WitnessedDifference.MonoidalAssociatorObstruction",
       "namespace": "WitnessedDifference.MonoidalAssociatorObstruction.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.Z2Associator",
         "WitnessedDifference.WitnessedIdentityGroupoid"
@@ -6886,7 +7142,10 @@
     {
       "module": "WitnessedDifference.GraphTallyCohomology",
       "namespace": "WitnessedDifference.GraphTallyCohomology.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "Reasoning.WalkHolonomy",
         "WitnessedDifference.FamilyClosureNaturality"
@@ -6896,7 +7155,10 @@
     {
       "module": "WitnessedDifference.CechContextCohomology",
       "namespace": "WitnessedDifference.CechContextCohomology.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.ContextParityCertificates",
         "WitnessedDifference.LocalCompatibility"
@@ -6906,7 +7168,10 @@
     {
       "module": "WitnessedDifference.LocalGlobalObstructionSchema",
       "namespace": "WitnessedDifference.LocalGlobalObstructionSchema.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "Reasoning.ReportClosure",
         "WitnessedDifference.CechContextCohomology",
@@ -6918,7 +7183,10 @@
     {
       "module": "WitnessedDifference.SimplicialCochainComplexSlice",
       "namespace": "WitnessedDifference.SimplicialCochainComplexSlice.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.GraphTallyCohomology",
         "WitnessedDifference.CechContextCohomology",
@@ -6930,7 +7198,10 @@
     {
       "module": "WitnessedDifference.InnerSeparabilityCountermodel",
       "namespace": "WitnessedDifference.InnerSeparabilityCountermodel.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.UnitCalibration",
         "WitnessedDifference.TwoMoves",
@@ -6941,7 +7212,10 @@
     {
       "module": "WitnessedDifference.BornReadoutCharacterization",
       "namespace": "WitnessedDifference.BornReadoutCharacterization.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "BornObserver.DiagonalRetraction",
         "WitnessedDifference.InnerSeparability",
@@ -6954,7 +7228,10 @@
     {
       "module": "WitnessedDifference.QuadraticPathHolonomy",
       "namespace": "WitnessedDifference.QuadraticPathHolonomy.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.QuadraticPathSum",
         "WitnessedDifference.GraphTallyCohomology"
@@ -6964,7 +7241,10 @@
     {
       "module": "WitnessedDifference.ClassicalZeroClassRetract",
       "namespace": "WitnessedDifference.ClassicalZeroClassRetract.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.CechContextCohomology",
         "WitnessedDifference.LocalGlobalObstructionSchema"
@@ -6974,7 +7254,10 @@
     {
       "module": "WitnessedDifference.ConeIntervalCalibration",
       "namespace": "WitnessedDifference.ConeIntervalCalibration.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.ConeDilation"
       ],
@@ -6983,7 +7266,10 @@
     {
       "module": "WitnessedDifference.NonabelianCurvatureShadow",
       "namespace": "WitnessedDifference.NonabelianCurvatureShadow.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.RulerTransport",
         "WitnessedDifference.FiniteGravityObstructions",
@@ -6994,7 +7280,10 @@
     {
       "module": "WitnessedDifference.ScalarWalkStepCohomology",
       "namespace": "WitnessedDifference.ScalarWalkStepCohomology.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.ScalarWalkNoMixing",
         "WitnessedDifference.GraphTallyCohomology"
@@ -7004,7 +7293,10 @@
     {
       "module": "WitnessedDifference.DyadicThreadTopologyPrices",
       "namespace": "WitnessedDifference.DyadicThreadTopologyPrices.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "FiniteToContinuum.DyadicDualThreads"
       ],
@@ -7013,7 +7305,10 @@
     {
       "module": "WitnessedDifference.FiniteCorrespondenceGate",
       "namespace": "WitnessedDifference.FiniteCorrespondenceGate.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "Reasoning.ReportDescent",
         "WitnessedDifference.LocalGlobalObstructionSchema",
@@ -7026,7 +7321,10 @@
     {
       "module": "WitnessedDifference.DiscreteSchrodingerRefinement",
       "namespace": "WitnessedDifference.DiscreteSchrodingerRefinement.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.ConstructiveRationalHost",
         "WitnessedDifference.ConstructiveOrderedField"
@@ -7036,7 +7334,10 @@
     {
       "module": "WitnessedDifference.CayleyMengerSchlafli",
       "namespace": "WitnessedDifference.CayleyMengerSchlafli.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.FiniteHermitianization"
       ],
@@ -7045,7 +7346,10 @@
     {
       "module": "WitnessedDifference.CurvatureRefinement",
       "namespace": "WitnessedDifference.CurvatureRefinement.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.FiniteHermitianization",
         "WitnessedDifference.CayleyMengerSchlafli"
@@ -7055,7 +7359,10 @@
     {
       "module": "WitnessedDifference.LorentzSprinklingObstruction",
       "namespace": "WitnessedDifference.LorentzSprinklingObstruction.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.CausalOrder",
         "WitnessedDifference.MyrheimMeyer"
@@ -7065,7 +7372,10 @@
     {
       "module": "WitnessedDifference.EngineReasoningGates",
       "namespace": "WitnessedDifference.EngineReasoningGates.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "Reasoning.ClaimTerms",
         "Reasoning.ObservationIdentity",
@@ -7079,7 +7389,10 @@
     {
       "module": "WitnessedDifference.TranscriptEvaluatorConverse",
       "namespace": "WitnessedDifference.TranscriptEvaluatorConverse.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.ProbeAcquisition"
       ],
@@ -7088,7 +7401,10 @@
     {
       "module": "WitnessedDifference.UnaryCheckConverse",
       "namespace": "WitnessedDifference.UnaryCheckConverse.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.RungIso"
       ],
@@ -7097,7 +7413,10 @@
     {
       "module": "WitnessedDifference.AtMostNProbeCount",
       "namespace": "WitnessedDifference.AtMostNProbeCount.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.ProbeAcquisition",
         "WitnessedDifference.TranscriptEvaluatorConverse"
@@ -7107,7 +7426,10 @@
     {
       "module": "WitnessedDifference.RungDemandAndClassCount",
       "namespace": "WitnessedDifference.RungDemandAndClassCount.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "WitnessedDifference.RungIso",
         "WitnessedDifference.UnaryCheckConverse",
@@ -7118,7 +7440,10 @@
     {
       "module": "WitnessedDifference.SwarmClaimLedgerContract",
       "namespace": "WitnessedDifference.SwarmClaimLedgerContract.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "Reasoning.ClaimTerms",
         "WitnessedDifference.EngineReasoningGates"
@@ -7128,7 +7453,10 @@
     {
       "module": "WitnessedDifference.SelfUpdateAdoptionGate",
       "namespace": "WitnessedDifference.SelfUpdateAdoptionGate.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "InternalMetatheory",
         "Reasoning.ClaimTerms",
@@ -7139,7 +7467,10 @@
     {
       "module": "WitnessedDifference.ReachCheckerAsReach",
       "namespace": "WitnessedDifference.ReachCheckerAsReach.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "Computation.Rewriting",
         "Computation.ReachCertificate"
@@ -7149,7 +7480,10 @@
     {
       "module": "WitnessedDifference.ResidueRefinement",
       "namespace": "WitnessedDifference.ResidueRefinement.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "Reasoning.ReportClosure",
         "Reasoning.ReportDescent",
@@ -7161,7 +7495,10 @@
     {
       "module": "BlackHoles.HappyThreeReadings",
       "namespace": "BlackHoles.HappyThreeReadings.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "BlackHoles.HappyMincut",
         "Reasoning.ReportDescent",
@@ -7174,7 +7511,10 @@
     {
       "module": "WitnessedDifference.EngineObstructionGate",
       "namespace": "WitnessedDifference.EngineObstructionGate.",
-      "allowed_axioms": ["propext", "Quot.sound"],
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
       "imports": [
         "Reasoning.ReportClosure",
         "Reasoning.ReportDescent",
