@@ -18,13 +18,13 @@ $repo = (Resolve-Path (Join-Path $experiment '../..')).Path
 $relative = 'experiments/gerunds_reunion_astra'
 $box = 'code/rust/src/spine/information/no_signalling_core.rs'
 $modules = [ordered]@{
-    t06_verified = @('bornCells','cells','probFacts','ns','tabScore','operatorScore','upperL',
+    T06Verified = @('bornCells','cells','probFacts','ns','tabScore','operatorScore','upperL',
         'upperZ','scaledAbs','lowerL','exclusion','lowerZ','cross_lowerL','cross_exclusion') |
         ForEach-Object { "T06Review.$_" }
-    encounter_payoff = @('win_count_identity','uniform_payoff','local_payoff_bound','resource_payoff',
+    EncounterPayoff = @('win_count_identity','uniform_payoff','local_payoff_bound','resource_payoff',
         'realized_resource','control_payoff','matched_marginals','no_signalling','uniform_control',
         'reversed_crew_payoff') | ForEach-Object { "EncounterPayoff.$_" }
-    living_decision = @('branch_table','interpretation_maps','after_cue','ties','before_cue',
+    LivingDecision = @('branch_table','interpretation_maps','after_cue','ties','before_cue',
         'measurement_bound','error_budget','discarded_input_bound','constant_report_loses_cue',
         'schedule_certificates','curved_encounter','flat_encounter') | ForEach-Object { "LivingDecision.$_" }
 }
@@ -82,9 +82,19 @@ function Assert-CheckNames([string]$suite, [string[]]$required, [string[]]$actua
 }
 
 $base = Invoke-Checked 'git' @('-C',$repo,'rev-parse','--verify','--end-of-options',"$PinnedCommit^{commit}")
+$gatePath = [IO.Path]::GetRelativePath($repo, $PSCommandPath).Replace('\', '/')
+$invocation = @('pwsh','-NoProfile','-File',$gatePath,'-PinnedCommit',$base)
+if ($ReceiptPath) {
+    $invocation += @('-ReceiptPath', [IO.Path]::GetRelativePath($repo, $ReceiptPath).Replace('\', '/'))
+}
 $receipt = [ordered]@{
     scope = 'Existing Lean declarations, all-issued-trial controls, audit arithmetic, numerical spacetime checks and finite lamp and reserve controls'
     core_revision = $base
+    gate_path = $gatePath
+    invocation_from_repo_root = $invocation
+    powershell_version = $PSVersionTable.PSVersion.ToString()
+    core_box_path = $box
+    inputs_relative_to = $relative
     gate_sha256 = Get-Digest $PSCommandPath
     inputs = [ordered]@{}
     lean = [ordered]@{}
@@ -104,6 +114,7 @@ try {
         Copy-Item -LiteralPath (Join-Path $experiment $inputPath) -Destination $dest
         $receipt.inputs[$inputPath] = Get-Digest $dest
     }
+    $receipt.lake_version = (Invoke-Checked 'lake' @('--version')) -join "`n"
     $receipt.lean_version = (Invoke-Checked 'lake' @('env','lean','--version')) -join "`n"
     $prereqs = @('+WitnessedDifference.TsirelsonOperatorSOS','+WitnessedDifference.ChshRepairFloor',
         '+WitnessedDifference.SignedBellReconstruction','+WitnessedDifference.NoSignallingCore',
@@ -138,7 +149,7 @@ try {
     }
     # Bind the two displays read by the historical Rust control to the compiled Lean terms.
     $tableCheck = @'
-import t06_verified
+import T06Verified
 open WitnessedDifference.ChshRepairFloor
 example : (List.range 16).map T06Review.p =
     [8,2,2,8, 8,2,2,8, 9,1,1,9, 1,9,9,1] := T06Review.cells
