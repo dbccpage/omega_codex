@@ -125,8 +125,8 @@ const floorSections = [
    ['Compare across sites','Supply the sites and incidence links. Locally distinct completion then requires that transport never collapses local poles.']]]
  ]},
  {name:'The root bridge',steps:[
-  ['DER-14100','Compare fourteen bills','Among 14 stated candidates that interpret U0, the least cost is (1, 0).','bars',[
-   ['Specify the yardstick','The task is constructive interpretation of U0 in C_left_tail. Compare (twonessRank, extraPrice) lexicographically. The two floor presentations attain (1,0).'],
+  ['DER-14100','Compare fourteen bills','Seven of the 14 candidates constructively interpret U0. Two attain the least cost, (1, 0).','bars',[
+   ['Specify the yardstick','The task is constructive interpretation of U0 in C_left_tail. Compare (twonessRank, extraPrice) lexicographically. Only u0Floor and u0FieldEliminated attain (1, 0) among the seven constructive candidates.'],
    ['Read the obstruction','No rank-zero candidate in that comparison interprets U0. A one-mark carrier or the tested unary rewrites cannot pay for two ends. DER-804 leaves a common cross-signature grammar open.']]],
   ['OWE-05','License the occurrence','Open. What licenses a two-ended occurrence for this received mark on the participating terms?','gap',[
    ['Recognize the literal','Receipt checks a supplied frame. It establishes that the mark was received.'],
@@ -350,8 +350,16 @@ function floorNavigation() {
  const current=floorSectionOf(active);
  bar.innerHTML='<label for="floor-section">R1 · Floor</label><select id="floor-section">'+floorSections.map((s,i)=>'<option value="'+i+'">'+esc(s.name)+' ('+s.steps.length+')</option>').join('')+'</select><button id="floor-gap">What is missing at OWE-05?</button>';
  $('floor-section').value=floorSections.indexOf(current);
- $('floor-section').onchange=e=>go(floorSections[Number(e.target.value)].steps[0][0],{mode:'route'});
- $('floor-gap').onclick=()=>go('OWE-05',{mode:'route'});
+ $('floor-section').onchange=e=>{
+  go(floorSections[Number(e.target.value)].steps[0][0],{mode:'route'});
+  $('floor-section').focus({preventScroll:true});
+ };
+ $('floor-gap').onclick=()=>{
+  go('OWE-05',{mode:'route'});
+  const heading=$('bridge-heading');
+  heading.focus({preventScroll:true});
+  heading.scrollIntoView({block:'start'});
+ };
 }
 function breakdown(id){
  const parts=features[id]?.[4];
@@ -366,7 +374,7 @@ function bridgeReport(){
   return '<div class="record">'+eid(n.id)+' '+tag(relname(e.kind))+'<p>'+esc(bridgeEvidence[n.id]||e.note)+'</p><span class="tiny">Claims </span>'+[...list(r.primary),...list(r.claim_specific)].map(cid).join(' ')+
    det('Terms listed for the full record',terms(n))+'</div>'
  }).join('');
- return '<section class="bridge-note"><h3>What is still missing at OWE-05?</h3><p>'+esc(bridgeQuestion)+'</p><p>'+esc(bridgeBoundary)+'</p><p>A discharge would need a rule justified on the starting terms that supplies the two-point interpretation for this receipt. If the cover or trusted report is introduced as a new term, the result holds conditionally on that supply.</p>'+
+ return '<section class="bridge-note" aria-labelledby="bridge-heading"><h3 id="bridge-heading" tabindex="-1">What is still missing at OWE-05?</h3><p>'+esc(bridgeQuestion)+'</p><p>'+esc(bridgeBoundary)+'</p><p>A discharge would need a rule justified on the starting terms that supplies the two-point interpretation for this receipt. If the cover or trusted report is introduced as a new term, the result holds conditionally on that supply.</p>'+
  det('What each incoming record establishes · '+(edgesIn['OWE-05']||[]).length,costRows,true)+
  repoLink('dag/derivations/01_pregenesis/owe_05/review.md','First things review')+'</section>';
 }
@@ -617,7 +625,7 @@ async function init(){
  const pictured=new Set(floorSteps.map(step=>step[0]));
  if(pictured.size!==floorSteps.length||assigned.length!==pictured.size||assigned.some(id=>!pictured.has(id)))throw Error('R1 coverage differs from the spine. Update the pictured floor steps.');
  const incoming=edgesIn['OWE-05']||[];
- if(incoming.length!==Object.keys(bridgeEvidence).length||incoming.some(e=>e.kind!=='motivates_bridge'||!has(bridgeEvidence,e.from)))throw Error('OWE-05 evidence changed. Review the bridge account.');
+ if(incoming.length!==Object.keys(bridgeEvidence).length||new Set(incoming.map(e=>e.from)).size!==incoming.length||incoming.some(e=>e.kind!=='motivates_bridge'||!has(bridgeEvidence,e.from)))throw Error('OWE-05 evidence changed. Review the bridge account.');
  for(const n of Object.values(D.nodes))searchRows.push({id:n.id,title:n.title,kind:'node',search:[n.id,n.code,n.title,n.statement,...n.holds_on].join(' ').toLowerCase()});
  for(const c of Object.values(D.claims))searchRows.push({id:c.claim_id,title:c.claim_name||c.claim_text,kind:'claim',search:[c.claim_id,c.claim_name,c.claim_text].join(' ').toLowerCase()});
  $('metric').innerHTML='<b>'+Object.keys(D.nodes).length.toLocaleString()+'</b> DAG nodes<br><b>'+Object.keys(D.claims).length.toLocaleString()+'</b> ledger claims';
