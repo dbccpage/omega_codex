@@ -49,15 +49,15 @@ pub fn validate_rational(value: &Q) -> Result<(), RationalConstructionError> {
 /// Immutable Q(i); constructors and decoding admit both canonical components.
 /// No larger scalar extension or bounded integer rational is admitted.
 /// ```compile_fail
-/// use theory_of_finite_qm::linear_algebra::scalars::{q, GaussianRational};
+/// use tfqm_linear_algebra::linear_algebra::scalars::{q, GaussianRational};
 /// let _ = GaussianRational { real: q(0), imag: q(0) };
 /// ```
 /// ```
-/// use theory_of_finite_qm::linear_algebra::scalars::{q, Field, GaussianRational};
+/// use tfqm_linear_algebra::linear_algebra::scalars::{q, Field, GaussianRational};
 /// let value = GaussianRational::new(q(1), q(1))?;
 /// assert!(value.try_inv().is_ok());
 /// assert_eq!(value.real(), &q(1));
-/// # Ok::<(), theory_of_finite_qm::linear_algebra::scalars::RationalConstructionError>(())
+/// # Ok::<(), tfqm_linear_algebra::linear_algebra::scalars::RationalConstructionError>(())
 /// ```
 #[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize)]
 pub struct GaussianRational {
@@ -172,7 +172,7 @@ pub trait Ring: Semiring {
 /// Field-model representations may refuse unrepresentable results. Integer
 /// primitives are excluded: no truncating integer division is a field operation.
 /// ```compile_fail
-/// use theory_of_finite_qm::linear_algebra::scalars::Field;
+/// use tfqm_linear_algebra::linear_algebra::scalars::Field;
 /// let _ = Field::try_inv(&1i64);
 /// ```
 pub trait Field: Ring {
@@ -183,7 +183,7 @@ pub trait Field: Ring {
     }
 }
 /// ```compile_fail
-/// use theory_of_finite_qm::linear_algebra::scalars::Semiring;
+/// use tfqm_linear_algebra::linear_algebra::scalars::Semiring;
 /// let _ = Semiring::try_add(&0.5f64, &0.5f64);
 /// ```
 pub trait ExactRing: Ring {}

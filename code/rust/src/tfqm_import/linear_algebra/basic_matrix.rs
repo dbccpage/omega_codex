@@ -15,17 +15,17 @@ pub const DEFAULT_LIMITS: OperationLimits = OperationLimits {
 
 /// Shape-checked transport. No Deref or public provider escape is exposed.
 /// ```compile_fail
-/// use theory_of_finite_qm::linear_algebra::basic_matrix::BasicMatrix;
+/// use tfqm_linear_algebra::linear_algebra::basic_matrix::BasicMatrix;
 /// let matrix = BasicMatrix::from_row_major(1,1,vec![1i64]).unwrap();
 /// let raw = &matrix.0;
 /// ```
 /// ```compile_fail
-/// use theory_of_finite_qm::linear_algebra::basic_matrix::BasicMatrix;
+/// use tfqm_linear_algebra::linear_algebra::basic_matrix::BasicMatrix;
 /// let matrix = BasicMatrix::from_row_major(1,1,vec![1i64]).unwrap();
 /// let _ = matrix.into_provider();
 /// ```
 /// ```compile_fail
-/// use theory_of_finite_qm::linear_algebra::basic_matrix::BasicMatrix;
+/// use tfqm_linear_algebra::linear_algebra::basic_matrix::BasicMatrix;
 /// let matrix = BasicMatrix::from_row_major(1,1,vec![0.5f64]).unwrap();
 /// let _ = matrix.mul(&matrix);
 /// ```

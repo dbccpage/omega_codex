@@ -660,7 +660,7 @@
     "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md": {
       "blob": "35df44d740c86e3499384ba97672afdc23dc51b4",
       "destination": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
-      "destination_blob": "658ee07068cfcf5b395ebd60df93a5c65346b30b"
+      "destination_blob": "aeb510ca4e54d0c8919c9919ff7e71a7d4bdaee7"
     },
     "dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md": {
       "blob": "6286be252661d8adf87ae45acd6c6013f5e2b2d7",
@@ -902,7 +902,7 @@
     {
       "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
       "from": "../../../../omega_engine/crates_rs/omega_finite_probability/src/joint_table.rs",
-      "to": "../../../../code/rust/src/engine_finite_probability/src/joint_table.rs"
+      "to": "../../../../code/rust/src/finite_probability_foundations/src/joint_table.rs"
     },
     {
       "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
@@ -912,7 +912,7 @@
     {
       "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
       "from": "../../../../omega_engine/crates_rs/omega_finite_probability/src/joint_table.rs",
-      "to": "../../../../code/rust/src/engine_finite_probability/src/joint_table.rs"
+      "to": "../../../../code/rust/src/finite_probability_foundations/src/joint_table.rs"
     },
     {
       "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
@@ -927,7 +927,7 @@
     {
       "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
       "from": "../../../../omega_engine/crates_rs/omega_quantum_physics/src/bipartite_operator.rs",
-      "to": "../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/bipartite_operator.rs"
+      "to": "../../../../code/rust/src/quantum_physics/src/bipartite_operator.rs"
     },
     {
       "file": "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md",
@@ -1732,7 +1732,7 @@
       {
         "source": "omega_engine/crates_rs/omega_finite_probability/src/joint_table.rs",
         "anomalon_blob": "f41e7c207c97509e235382c39df7ebe25333233a",
-        "destination": "code/rust/src/engine_finite_probability/src/joint_table.rs",
+        "destination": "code/rust/src/finite_probability_foundations/src/joint_table.rs",
         "omega_blob": "7935d85a420be34542923ac1f345d4456aed74e7"
       },
       {
@@ -1744,7 +1744,7 @@
       {
         "source": "omega_engine/crates_rs/omega_quantum_physics/src/bipartite_operator.rs",
         "anomalon_blob": "3b6cae42ad4729fb130daf482c409e30d444e6bd",
-        "destination": "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/bipartite_operator.rs",
+        "destination": "code/rust/src/quantum_physics/src/bipartite_operator.rs",
         "omega_blob": "8f426d356317d1dc91b1dda85c3bd95a9c8b7f44"
       }
     ],

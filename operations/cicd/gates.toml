@@ -10,7 +10,7 @@ disposition = "REQUIRED"
 run = ["cargo", "build", "--offline", "--manifest-path", "code/rust/Cargo.toml", "--workspace"]
 paths = ["code/rust/**"]
 timeout = 1200
-why = "The Rust kernels and every check crate (code/rust/src/checks/*) must compile. --workspace is needed: the root package is the only default member."
+why = "The Rust kernels and every check crate (code/rust/src/checks/*) must compile. --workspace includes the check crates alongside the default packages."
 
 [[gate]]
 id = "rust_fisher_check_tests_build"

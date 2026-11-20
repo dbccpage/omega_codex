@@ -118,3 +118,5 @@ The [publication relocation audit](../dag/derivations/tfqm/derivations/evidence/
 
 The publication audit matches 5,606 of the original 5,613 import records. Seven requirements/lock files already differed from those recorded import bytes on the PR base; the move preserves those files and the original manifest digests. All 5,613 manifest destinations are present.
 <!-- TFQM integrated edition ends -->
+
+The four MUB receipts referenced in the TFQM edition now live in [the Rust test directory](../code/rust/tests). The [transition record](../code/rust/tests/mub/fixture_receipt_transitions.json) gives their current paths and digests.

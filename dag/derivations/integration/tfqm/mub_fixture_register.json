@@ -56,67 +56,83 @@
     },
     "code/rust/quality/category_homology/rust_metrics/Cargo.lock": {
       "source_blob": "c4d0fc8cfbb9fc281ed1bf6ca2370117f565dc0c",
-      "destination_blob": "c4d0fc8cfbb9fc281ed1bf6ca2370117f565dc0c"
+      "destination_blob": "c4d0fc8cfbb9fc281ed1bf6ca2370117f565dc0c",
+      "destination": "code/rust/tests/rust_metrics.Cargo.lock"
     },
     "code/rust/quality/category_homology/rust_metrics/Cargo.toml": {
       "source_blob": "420095e0be04f9176c04268f357ec85f5e268a07",
-      "destination_blob": "420095e0be04f9176c04268f357ec85f5e268a07"
+      "destination_blob": "420095e0be04f9176c04268f357ec85f5e268a07",
+      "destination": "code/rust/tests/rust_metrics.Cargo.toml"
     },
     "code/rust/quality/category_homology/rust_metrics/src/main.contract.score.yaml": {
       "source_blob": "ca4f4a6d692d230ed37c40b9c9c91bbce1809e81",
-      "destination_blob": "ca4f4a6d692d230ed37c40b9c9c91bbce1809e81"
+      "destination_blob": "ca4f4a6d692d230ed37c40b9c9c91bbce1809e81",
+      "destination": "code/rust/tests/rust_metrics.contract.score.yaml"
     },
     "code/rust/quality/category_homology/rust_metrics/src/main.rs": {
       "source_blob": "a39269bf9681e1c3c2654a31565bce2c53c2e545",
-      "destination_blob": "a39269bf9681e1c3c2654a31565bce2c53c2e545"
+      "destination_blob": "a39269bf9681e1c3c2654a31565bce2c53c2e545",
+      "destination": "code/rust/tests/rust_metrics.rs"
     },
     "code/rust/quality/fixture_register/Cargo.contract.score.yaml": {
       "source_blob": "1578f2f6b44fcb587c9b79182f457b61e3975363",
-      "destination_blob": "1578f2f6b44fcb587c9b79182f457b61e3975363"
+      "destination_blob": "1578f2f6b44fcb587c9b79182f457b61e3975363",
+      "destination": "code/rust/tests/fixture_register.Cargo.contract.score.yaml"
     },
     "code/rust/quality/fixture_register/Cargo.lock": {
       "source_blob": "b4815551bbea8bdcd403717e3bae9f4884022506",
-      "destination_blob": "b4815551bbea8bdcd403717e3bae9f4884022506"
+      "destination_blob": "b4815551bbea8bdcd403717e3bae9f4884022506",
+      "destination": "code/rust/tests/fixture_register.Cargo.lock"
     },
     "code/rust/quality/fixture_register/Cargo.toml": {
       "source_blob": "714efca914840cb53329e2a400fba1df94c0ed54",
-      "destination_blob": "714efca914840cb53329e2a400fba1df94c0ed54"
+      "destination_blob": "714efca914840cb53329e2a400fba1df94c0ed54",
+      "destination": "code/rust/tests/fixture_register.Cargo.toml"
     },
     "code/rust/quality/fixture_register/history/mub_target_a10_global_cover_receipt.json": {
       "source_blob": "9e922965794bb123c93f0d79600886635095c40b",
-      "destination_blob": "9e922965794bb123c93f0d79600886635095c40b"
+      "destination_blob": "9e922965794bb123c93f0d79600886635095c40b",
+      "destination": "code/rust/tests/mub_target_a10_global_cover_receipt.json"
     },
     "code/rust/quality/fixture_register/history/mub_target_a12_smale_sentry_receipt.json": {
       "source_blob": "a05c1f466950a49bd4729c47129915bac9696735",
-      "destination_blob": "a05c1f466950a49bd4729c47129915bac9696735"
+      "destination_blob": "a05c1f466950a49bd4729c47129915bac9696735",
+      "destination": "code/rust/tests/mub_target_a12_smale_sentry_receipt.json"
     },
     "code/rust/quality/fixture_register/history/mub_target_a2_deltoid_cusp_receipt.json": {
       "source_blob": "2a41103c5d3c478ecda795b64fd50ef4cce606a8",
-      "destination_blob": "2a41103c5d3c478ecda795b64fd50ef4cce606a8"
+      "destination_blob": "2a41103c5d3c478ecda795b64fd50ef4cce606a8",
+      "destination": "code/rust/tests/mub_target_a2_deltoid_cusp_receipt.json"
     },
     "code/rust/quality/fixture_register/history/mub_target_a8_collar_boundary_receipt.json": {
       "source_blob": "b2b4d3ae3ef0e8d1b04da388f40d2991808f8f54",
-      "destination_blob": "b2b4d3ae3ef0e8d1b04da388f40d2991808f8f54"
+      "destination_blob": "b2b4d3ae3ef0e8d1b04da388f40d2991808f8f54",
+      "destination": "code/rust/tests/mub_target_a8_collar_boundary_receipt.json"
     },
     "code/rust/quality/fixture_register/src/bin/observe.contract.score.yaml": {
       "source_blob": "f3306e79befc5ec6953818d73173d07abacf15ce",
-      "destination_blob": "f3306e79befc5ec6953818d73173d07abacf15ce"
+      "destination_blob": "f3306e79befc5ec6953818d73173d07abacf15ce",
+      "destination": "code/rust/tests/observe.contract.score.yaml"
     },
     "code/rust/quality/fixture_register/src/bin/observe.rs": {
       "source_blob": "a8a7421f322314b9d08f6ab5ec3aeb0521a31ebb",
-      "destination_blob": "a8a7421f322314b9d08f6ab5ec3aeb0521a31ebb"
+      "destination_blob": "230afa1b2a43067a7232868df3d37df8c4efd593",
+      "destination": "code/rust/tests/observe.rs"
     },
     "code/rust/quality/fixture_register/src/lib.contract.score.yaml": {
       "source_blob": "1b38e672c7780160a867726b41c00c47e914089a",
-      "destination_blob": "1b38e672c7780160a867726b41c00c47e914089a"
+      "destination_blob": "1b38e672c7780160a867726b41c00c47e914089a",
+      "destination": "code/rust/tests/fixture_register.contract.score.yaml"
     },
     "code/rust/quality/fixture_register/src/lib.rs": {
       "source_blob": "4673127f169ea9256bea6031239d52427c644bac",
-      "destination_blob": "4673127f169ea9256bea6031239d52427c644bac"
+      "destination_blob": "647dcaf3ff8cada5ab5d7ba57cd73e7a228f9c9f",
+      "destination": "code/rust/tests/fixture_register.rs"
     },
     "code/rust/quality/fixture_register/src/validator_tests.rs": {
       "source_blob": "909931b9446dda907b0a34848b9747f1125e1541",
-      "destination_blob": "7efa20e49b3a1d2524e828a52ccca87d1c552945"
+      "destination_blob": "28828bd8ee2390d67523f925127770574d8e6322",
+      "destination": "code/rust/tests/validator_tests.rs"
     },
     "code/rust/tests/mub/artifacts/mub6_frontier_report.json": {
       "source_blob": "509c61056908f6e76b2af9ed3d0e7f7cacc6c591",
@@ -156,7 +172,7 @@
     },
     "code/rust/tests/mub/fixture_receipt_transitions.json": {
       "source_blob": "96210fff6c08875fad101175f224de3af35eb039",
-      "destination_blob": "96210fff6c08875fad101175f224de3af35eb039"
+      "destination_blob": "3124ba1120de2dd5033d1ae80b42c9b9534eef9d"
     },
     "code/rust/tests/mub/fixture_receipts.json": {
       "source_blob": "8c51dd89b0163acb5d1aaffe33925f4aca093bc7",
@@ -164,25 +180,25 @@
     },
     "code/rust/tests/mub/fixture_receipts.rs": {
       "source_blob": "bd5bea04708e870ecf00236119164af75e207f7a",
-      "destination_blob": "f07176d94d9d0b08dd423b19076c4d72328a7166"
+      "destination_blob": "523f08478ff798a96816246f77f2ce14743e07cd"
     }
   },
   "source_contracts": {
     "code/rust/quality/category_homology/rust_metrics/src/main.contract.score.yaml": {
       "source_blob": "ca4f4a6d692d230ed37c40b9c9c91bbce1809e81",
-      "destination": "code/rust/quality/category_homology/rust_metrics/src/main.contract.score.yaml"
+      "destination": "code/rust/tests/rust_metrics.contract.score.yaml"
     },
     "code/rust/quality/fixture_register/Cargo.contract.score.yaml": {
       "source_blob": "1578f2f6b44fcb587c9b79182f457b61e3975363",
-      "destination": "code/rust/quality/fixture_register/Cargo.contract.score.yaml"
+      "destination": "code/rust/tests/fixture_register.Cargo.contract.score.yaml"
     },
     "code/rust/quality/fixture_register/src/bin/observe.contract.score.yaml": {
       "source_blob": "f3306e79befc5ec6953818d73173d07abacf15ce",
-      "destination": "code/rust/quality/fixture_register/src/bin/observe.contract.score.yaml"
+      "destination": "code/rust/tests/observe.contract.score.yaml"
     },
     "code/rust/quality/fixture_register/src/lib.contract.score.yaml": {
       "source_blob": "1b38e672c7780160a867726b41c00c47e914089a",
-      "destination": "code/rust/quality/fixture_register/src/lib.contract.score.yaml"
+      "destination": "code/rust/tests/fixture_register.contract.score.yaml"
     },
     "code/rust/quality/fixture_register/src/validator_tests.contract.score.yaml": {
       "source_blob": "d503e38ffde8796c835f3e6111fd1dab38353a98",

@@ -6,8 +6,8 @@
   "lean_version": "4.33.0",
   "schema": "omega.autop.s3.lean.v1",
   "source_hashes_lf_sha256": {
-    "code/rust/Cargo.lock": "294c3bb99f3f9f7cb6341fb9b37fc8dc853fd2c2ab0d2ba0cacdf073532a974a",
-    "code/rust/Cargo.toml": "c4c0687f379d20659d19636761427a6f2e4756ade31814419ef30b6c5ca79df8",
+    "code/rust/Cargo.lock": "645e373f7e77637330bcf52c454982b3eef9e481af1052ac9c006be78d1cd544",
+    "code/rust/Cargo.toml": "7eba137dec28c0e06a99d6222db8bab6de0e8aa0f0eafaca885a3101dbec1b4e",
     "code/rust/src/autop/autop_s1/Cargo.toml": "795d0f61da5f92a361b6659fa80e29816ce61f261e1d7305d8d48b742b249a64",
     "code/rust/src/autop/autop_s1/contract.json": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c",
     "code/rust/src/autop/autop_s1/src/kernel.rs": "2f80fc9198cb10da52cc61f76794e4eb5162a1a02cbb5c9372a798208fdbc367",
@@ -58,7 +58,7 @@
     "lean4/autop/AutoPFinite/Values.lean": "a36d25d0161c21ef305d165533b3156c2bce586b4087c255f4ca53019047ef01",
     "lean4/autop/AutoPFiniteCensus.lean": "1d1d0106b42d6b75687d31a05eef11a155165688f47cbd3ebf17b81d5f623f86",
     "lean4/autop/AutoPFiniteCore.lean": "6d79a489f284700eb4fd72f882b449ce0cf95ea1a742325b8ebfa8157bffdad4",
-    "operations/cicd/gates.toml": "4db413c6165bb36095b7cffa62e3f4096c07108c01d1419c618aabad57cd8b00"
+    "operations/cicd/gates.toml": "edc2695c72e1108c0bc15c56fe71ba5ce5f432797e1d74acade9f014d0a94843"
   },
   "theorems": {
     "AutoPFinite.Boundary.accepted_repair_bound_and_minimum": {

@@ -432,5 +432,5 @@ fn verify_record(
 }
 
 #[cfg(test)]
-#[path = "../../quality/fixture_register/src/validator_tests.rs"]
+#[path = "../validator_tests.rs"]
 mod tests;

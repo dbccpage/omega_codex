@@ -561,7 +561,7 @@
       "sha256": "1519a534f242d755b1654be6c36c39101a589458e417e7bfe43be009e684a696",
       "reason": "Human approved these exact 33 scoped exceptions on 2026-10-26, after source-level review. Retain honest L2D; changed hashes, grade E, incomplete scores and unlisted sources remain blocked. No native, publication or physical-validation failure is waived."
     },
-    "code/rust/quality/fixture_register/src/validator_tests.rs": {
+    "code/rust/tests/validator_tests.rs": {
       "category": "reviewed_test_harness",
       "sha256": "23385e33a02206a506b4b9f71c6a8a1206b48b8caeccd15f4dbf17b172f28466",
       "reason": "Human approved these exact 33 scoped exceptions on 2026-10-26, after source-level review. Retain honest L2D; changed hashes, grade E, incomplete scores and unlisted sources remain blocked. No native, publication or physical-validation failure is waived. Path and digest rebound on 2026-10-27 after the maintainer-authorized rename of private-engine names in code; score unchanged. Rebound on 2026-11-17: the repository-root probe now looks for ops/contracts_and_scores/contract_scores.py after the maintainer-authorized ops/ move; score unchanged."

@@ -138597,7 +138597,7 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_all_m_inertia.rs"
@@ -138625,10 +138625,10 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/difference_transport_channel.rs"
+          "code/rust/src/quantum_physics/src/difference_transport_channel.rs"
         ]
       }
     },
@@ -138653,10 +138653,10 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs"
+          "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
         ]
       }
     },
@@ -138681,7 +138681,7 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
           "code/rust/src/linear_algebra/src/gauge_pair_transport.rs"
@@ -138709,7 +138709,7 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/qm/born_effect_valuation.rs"
@@ -138737,10 +138737,10 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/kochen_specker.rs"
+          "code/rust/src/quantum_physics/src/kochen_specker.rs"
         ]
       }
     },
@@ -138765,7 +138765,7 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/qm/campaigns/gleason.rs"
@@ -138793,7 +138793,7 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/qm/discrete_time_stone.rs"
@@ -138821,7 +138821,7 @@
           "dag/derivations/integration/ready_intake_50/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/wdp/po000_exact.rs"
@@ -138849,7 +138849,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs"
@@ -138877,7 +138877,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/engine/engine_majorana/src/harmonic.rs"
@@ -138905,7 +138905,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/engine/engine_majorana/src/harmonic.rs"
@@ -138933,7 +138933,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs"
@@ -138988,7 +138988,7 @@
           "atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ]
       }
     },
@@ -139013,12 +139013,12 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/engine/engine_general_relativity/src/spin_foam.rs",
-          "code/rust/src/engine_fusion_categories/src/catalog.rs",
-          "code/rust/src/engine_fusion_categories/src/fusion_category.rs"
+          "code/rust/src/fusion_categories/src/catalog.rs",
+          "code/rust/src/fusion_categories/src/fusion_category.rs"
         ]
       }
     },
@@ -139153,7 +139153,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/finite_probability/bell_separator_extension.rs"
@@ -139181,10 +139181,10 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/lp.rs"
+          "code/rust/src/sheaf_theory/src/empirical_presheaf/lp.rs"
         ]
       }
     },
@@ -139209,10 +139209,10 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+          "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
         ]
       }
     },
@@ -139237,10 +139237,10 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+          "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
         ]
       }
     },
@@ -139265,10 +139265,10 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/parity.rs"
+          "code/rust/src/sheaf_theory/src/empirical_presheaf/parity.rs"
         ]
       }
     },
@@ -139293,10 +139293,10 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+          "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
         ]
       }
     },
@@ -139384,7 +139384,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/finite_probability/cabello_certificates.rs"
@@ -139412,7 +139412,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/finite_probability/entropy_exact.rs"
@@ -139440,7 +139440,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/finite_probability/log_form.rs"
@@ -139468,7 +139468,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/finite_probability/pfp_realification_j.rs"
@@ -139496,7 +139496,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/finite_probability/signed_representation.rs"
@@ -139524,7 +139524,7 @@
           "dag/derivations/integration/ready_intake_25/verified_results.json"
         ],
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/engine/engine_measurement/src/affine_calibration.rs"

@@ -24,11 +24,11 @@ test = false
 doctest = false
 
 [dependencies]
-engine_functional = { path = "../../../engine_functional" }
+engine_functional = { path = "../../../functional" }
 constants = { path = "../constants" }
 linear_algebra = { path = "../../../linear_algebra" }
 engine_types = { path = "../engine_types", features = ["linalg"] }
-engine_homology = { path = "../../../engine_homology" }
+engine_homology = { path = "../../../homology" }
 engine_wdp = { path = "../engine_wdp" }
 engine_policy = { path = "../engine_policy" }
 sha2 = "0.10"

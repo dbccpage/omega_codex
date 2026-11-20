@@ -291273,7 +291273,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291282,7 +291282,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291346,7 +291346,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291355,12 +291355,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/difference_transport_channel.rs"
+              "code/rust/src/quantum_physics/src/difference_transport_channel.rs"
             ]
           }
         },
@@ -291419,7 +291419,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291428,12 +291428,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs"
+              "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
             ]
           }
         },
@@ -291492,7 +291492,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291501,7 +291501,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291565,7 +291565,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291574,7 +291574,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291638,7 +291638,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291647,12 +291647,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/kochen_specker.rs"
+              "code/rust/src/quantum_physics/src/kochen_specker.rs"
             ]
           }
         },
@@ -291711,7 +291711,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291720,7 +291720,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291784,7 +291784,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291793,7 +291793,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291857,7 +291857,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291866,7 +291866,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291930,7 +291930,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291939,7 +291939,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292003,7 +292003,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292012,7 +292012,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292076,7 +292076,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292085,7 +292085,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292149,7 +292149,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292158,7 +292158,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292292,7 +292292,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292301,7 +292301,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
@@ -292362,7 +292362,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292371,14 +292371,14 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/rust/src/tfqm_import/engine/engine_general_relativity/src/spin_foam.rs",
-              "code/rust/src/engine_fusion_categories/src/catalog.rs",
-              "code/rust/src/engine_fusion_categories/src/fusion_category.rs"
+              "code/rust/src/fusion_categories/src/catalog.rs",
+              "code/rust/src/fusion_categories/src/fusion_category.rs"
             ]
           }
         },
@@ -292719,7 +292719,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292728,7 +292728,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292792,7 +292792,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292801,12 +292801,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/lp.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/lp.rs"
             ]
           }
         },
@@ -292865,7 +292865,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292874,12 +292874,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
             ]
           }
         },
@@ -292938,7 +292938,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292947,12 +292947,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
             ]
           }
         },
@@ -293011,7 +293011,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293020,12 +293020,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/parity.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/parity.rs"
             ]
           }
         },
@@ -293084,7 +293084,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293093,12 +293093,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
             ]
           }
         },
@@ -293300,7 +293300,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293309,7 +293309,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293373,7 +293373,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293382,7 +293382,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293446,7 +293446,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293455,7 +293455,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293519,7 +293519,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293528,7 +293528,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293592,7 +293592,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293601,7 +293601,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293665,7 +293665,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293674,7 +293674,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {

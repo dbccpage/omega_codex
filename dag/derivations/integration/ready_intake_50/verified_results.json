@@ -855,7 +855,7 @@
       "source": "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_all_m_inertia.rs",
       "source_sha256": "5140c3b3b54c3ff0fd9402fbe61e5547dc8c10dbc4043215c87836508116f762",
       "test": "inertia::tests::four_finite_inertias_are_the_selected_observations",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16341"
       ]
@@ -867,10 +867,10 @@
       ],
       "statement": "The two-outcome measure-and-prepare construction sends a nonzero traceless Hermitian X to any traceless Hermitian Y of no larger trace norm. Absolute homogeneity and CPTP monotonicity give a scalar multiple of trace norm. The exact Rust control exercises the construction with rational sign certificates.",
       "method": "exact_rust",
-      "source": "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/difference_transport_channel.rs",
+      "source": "code/rust/src/quantum_physics/src/difference_transport_channel.rs",
       "source_sha256": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
       "test": "helstrom_transport",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16342"
       ]
@@ -882,10 +882,10 @@
       ],
       "statement": "Exhausting Pauli weight in increasing order and testing logical witnesses gives [[9,1,3]], [[4,2,2]], [[7,1,3]] and [[5,1,3]]. A distance-one code and a redundant-generator presentation also pass.",
       "method": "exact_rust",
-      "source": "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs",
+      "source": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
       "source_sha256": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
       "test": "stabilizer_distance",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16343"
       ]
@@ -900,7 +900,7 @@
       "source": "code/rust/src/linear_algebra/src/gauge_pair_transport.rs",
       "source_sha256": "dc97426a64fd18de652a9e08da27ff5b95357d94792da44df387712d87681d68",
       "test": "gradient_descent_criterion",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16344"
       ]
@@ -915,7 +915,7 @@
       "source": "code/rust/src/tfqm_import/qm/born_effect_valuation.rs",
       "source_sha256": "e6f6219dd100f45e078de5084ae3215e655ea8127c31d59270e290d985237d7d",
       "test": "rational_sphere_colouring",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16345"
       ]
@@ -927,10 +927,10 @@
       ],
       "statement": "The Peres 33 rays have 72 orthogonal pairs and 16 triads. Their joint Boolean constraint system is unsatisfiable.",
       "method": "exact_rust",
-      "source": "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/kochen_specker.rs",
+      "source": "code/rust/src/quantum_physics/src/kochen_specker.rs",
       "source_sha256": "cc0a7449605c147cff37569a3dfbe847d5b782270e07bf5c5ed4a524248dfbaf",
       "test": "peres_and_cabello",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16346"
       ]
@@ -945,7 +945,7 @@
       "source": "code/rust/src/tfqm_import/qm/campaigns/gleason.rs",
       "source_sha256": "83de9c4539f75b8769d5dc5f4c40ff7ea7f0c8c8a470544c60d3c5aa994bd779",
       "test": "peres_and_cabello",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16347"
       ]
@@ -960,7 +960,7 @@
       "source": "code/rust/src/tfqm_import/qm/discrete_time_stone.rs",
       "source_sha256": "ef82e159783288894401f0be81f20f5a5ffc7ba95c9eac538984303126e3f210",
       "test": "rotation_half_step",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16348"
       ]
@@ -975,7 +975,7 @@
       "source": "code/rust/src/tfqm_import/wdp/po000_exact.rs",
       "source_sha256": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685",
       "test": "spectrum::tests::unit_charpoly_and_roots_of_heisenberg_bond",
-      "test_file": "code/rust/tfqm/tests/ready_intake.rs",
+      "test_file": "code/rust/tests/ready_intake.rs",
       "owners": [
         "DER-16349"
       ]

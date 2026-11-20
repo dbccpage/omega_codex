@@ -13,7 +13,7 @@ default = []
 
 [dependencies]
 engine_kernel = { path = "../tfqm_import/engine/engine_kernel" }
-engine_homology = { path = "../engine_homology" }
+engine_homology = { path = "../homology" }
 linear_algebra = { path = "../linear_algebra" }
 num-rational = { version = "0.4.2", features = ["serde"] }
 num-bigint = { version = "0.4.6", features = ["serde"] }
