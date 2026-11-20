@@ -1,5 +1,7 @@
 # TFQM migration
 
+The [TFQM Atlas and claim ledger](tfqm/source_guide.md) index the original 36 stages and retain the route and claim registers at the migration revision.
+
 Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.
 
