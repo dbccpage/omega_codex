@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "45b1ae892e16d503bc1cc9b2845d22c191acdda7",
+  "commit": "fbf801547cf2d8e20534bf470255cd37daa5e6db",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.100.0",
   "platform": "linux-x86_64",
-  "recorded_at": "2026-11-20T13:32:16+00:00",
+  "recorded_at": "2026-11-20T15:40:12+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -31,7 +31,7 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/src/checks/checks_g07/tests/test_lggr_collision_recovery.rs": "edac3a3439e758c9ec57cee43dfeb7dd1f3a016e044b2d76af555ff0f2b99e6b",
+    "code/rust/src/checks/checks_g07/tests/test_lggr_collision_recovery.rs": "5696e098c2cbe348687824efd6f64e6a978a284af8a32dc6856a8c7fbf07b381",
     "dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json": "f8190697a704ac28ca575147263917812a533984ffca31714620b835614cb929",
     "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
     "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
