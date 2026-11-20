@@ -321,9 +321,8 @@ pub fn expected_command(check: &str) -> Vec<String> {
         .map(|s| s.to_string())
         .collect();
     if matches!(
-        check,
-        "code/rust/src/checks/checks_g09/tests/test_f2_interval_domain.rs"
-            | "code/rust/src/checks/checks_g09/tests/test_f2_registration.rs"
+        check.strip_prefix("code/rust/src/checks/").or_else(|| check.strip_prefix("code/rust/checks/")),
+        Some("checks_g09/tests/test_f2_interval_domain.rs" | "checks_g09/tests/test_f2_registration.rs")
     ) {
         command.push("--include-ignored".into());
     }
@@ -651,6 +650,14 @@ fn is_rustc_version(s: &str) -> bool {
     last.starts_with(|c: char| c.is_ascii_digit()) && !last.contains(char::is_whitespace)
 }
 
+/// The 2026-11 Rust layout move kept each crate, test target and relative path.
+fn relocated_rust_suite(recorded: &str, current: &str) -> bool {
+    match (recorded.strip_prefix("code/rust/checks/"), current.strip_prefix("code/rust/src/checks/")) {
+        (Some(old), Some(new)) => old == new,
+        _ => false,
+    }
+}
+
 /// Why a decoded receipt is not a complete attestation of a gated run of `check`.
 ///
 /// Shape: a JSON object with exactly the fields of [`RECEIPT_FIELDS`], each of its type.
@@ -680,7 +687,8 @@ pub fn receipt_problems(data: &Value, check: &str, owner_nodes: &[Value], root: 
     if s("schema") != RECEIPT_SCHEMA {
         problems.push("schema".into());
     }
-    if s("check") != check {
+    let recorded_check = s("check");
+    if recorded_check != check && !relocated_rust_suite(recorded_check, check) {
         problems.push("check name".into());
     }
     let nodes = data["nodes"].as_array().cloned().unwrap_or_default();
@@ -692,7 +700,7 @@ pub fn receipt_problems(data: &Value, check: &str, owner_nodes: &[Value], root: 
     if named.len() != nodes.len() || !distinct || named != owner_ids {
         problems.push("nodes do not match the nodes that list the check".into());
     }
-    if data["command"] != json!(expected_command(check)) {
+    if data["command"] != json!(expected_command(recorded_check)) {
         problems.push("command".into());
     }
     if !data["environment"].as_object().map_or(false, |m| m.values().all(Value::is_string)) {
@@ -997,15 +1005,26 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
         return done(rec, SKIPPED, None);
     }
     let expected: BTreeSet<String> = bound_files(check, owner_nodes, root).into_iter().collect();
-    let recorded = data["bound_sha256"].as_object().cloned().unwrap_or_default();
-    let Some(relocated) = current_bound_files(&recorded, &expected, None, root) else {
+    let mut current_hashes = data["bound_sha256"].as_object().cloned().unwrap_or_default();
+    let recorded_check = data["check"].as_str().unwrap_or("");
+    let suite_moved = relocated_rust_suite(recorded_check, check);
+    if suite_moved {
+        // Translate only the test target. Verify the original keys at the recorded commit below.
+        let Some(digest) = current_hashes.remove(recorded_check) else {
+            return done(rec, MALFORMED, Some(vec!["missing recorded test target digest".into()]));
+        };
+        if current_hashes.insert(check.to_string(), digest).is_some() {
+            return done(rec, MALFORMED, Some(vec!["duplicate test target digest".into()]));
+        }
+    }
+    let Some(relocated) = current_bound_files(&current_hashes, &expected, None, root) else {
         return done(rec, STALE, None);
     };
     let binding = commit_binding(&data, root);
     if binding == "MISMATCH" {
         return done(rec, MALFORMED, Some(vec!["bound bytes differ at the recorded commit".into()]));
     }
-    if relocated && binding != "MATCH" {
+    if (suite_moved || relocated) && binding != "MATCH" {
         return done(rec, STALE, Some(vec!["Original receipt paths could not be verified at the recorded commit".into()]));
     }
     for k in ["commit", "tests_run", "skipped", "failures", "errors"] {

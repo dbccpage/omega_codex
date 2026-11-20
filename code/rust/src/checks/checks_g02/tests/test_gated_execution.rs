@@ -262,6 +262,39 @@ mod gated_execution {
     }
 
     #[test]
+    fn relocated_rust_target_requires_its_original_command_commit_and_current_bytes() {
+        let mut fx = Fixture::new();
+        let old = "code/rust/checks/fake/tests/test_fake_mutations.rs";
+        let new = "code/rust/src/checks/fake/tests/test_fake_mutations.rs";
+        let root = fx.root().to_path_buf();
+        std::fs::create_dir_all(root.join(old).parent().unwrap()).unwrap();
+        std::fs::create_dir_all(root.join(new).parent().unwrap()).unwrap();
+        fx.write(old, &gated_suite());
+        fx.commit();
+        git(&root, &["add", old]);
+        git(&root, &["commit", "-qm", "original crate layout"]);
+        fx.nodes[0]["artifacts"]["rust_checks"] = json!([old]);
+        let hooks = ge::Hooks {
+            lean_version: &|| LEAN_VERSION.to_owned(),
+            rustc_version: &|| "1.90.0".to_owned(),
+            run: &|_, _, gate_vars| Suite::Clean.run(gate_vars),
+        };
+        let receipt = ge::build_receipt_with(old, &fx.nodes, &root, &hooks).unwrap();
+        std::fs::rename(root.join(old), root.join(new)).unwrap();
+        fx.nodes[0]["artifacts"]["rust_checks"] = json!([new]);
+        fx.store(&receipt.to_string());
+        let classify = || ge::classify(new, &fx.nodes, &root)["status"].clone();
+        assert_eq!(classify(), ge::VERIFIED);
+        fx.store(&with_field(&receipt, "command", json!(ge::expected_command(new))));
+        assert_eq!(classify(), ge::MALFORMED);
+        fx.store(&with_field(&receipt, "commit", json!("0".repeat(40))));
+        assert_eq!(classify(), ge::STALE);
+        fx.store(&receipt.to_string());
+        fx.write(new, &(gated_suite() + "// changed after relocation\n"));
+        assert_eq!(classify(), ge::STALE);
+    }
+
+    #[test]
     fn test_receipt_goes_stale_when_bound_bytes_change() {
         let fx = Fixture::new();
         fx.record(Suite::Clean);
@@ -501,6 +534,16 @@ mod gap_catalog_split {
         let (missing, existing) = split_existing_execution_items(&items, &[CHECK.to_string()]);
         assert_eq!(missing, strings(&items[1..]));
         assert_eq!(existing, vec![Existing { item: items[0].clone(), checks: vec![CHECK.to_string()] }]);
+    }
+
+    #[test]
+    fn historical_execution_request_keeps_the_quote_and_names_the_current_check() {
+        let check = "code/rust/src/checks/fake/tests/test_fx.rs".to_string();
+        let old = "code/rust/checks/fake/tests/test_fx.rs";
+        let items = vec![format!("Run {old}."), format!("Add a new boundary test to {old}.")];
+        let (missing, existing) = split_existing_execution_items(&items, std::slice::from_ref(&check));
+        assert_eq!(missing, items[1..]);
+        assert_eq!(existing, vec![Existing { item: items[0].clone(), checks: vec![check] }]);
     }
 
     // review of PR #59, finding 4: a mixed prescription keeps its missing-coverage part
