@@ -8024,6 +8024,15 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.QueueTerms",
+      "source": "lean4/Reasoning/QueueTerms.lean",
+      "receipt": "dag/derivations/integration/ready_intake_100/QueueTerms.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -53199,7 +53208,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53224,7 +53235,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53249,7 +53262,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53274,7 +53289,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53299,7 +53316,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53324,7 +53343,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53349,7 +53370,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53374,7 +53397,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53399,7 +53424,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53424,7 +53451,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53449,7 +53478,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53474,7 +53505,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53499,7 +53532,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53524,7 +53559,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53549,7 +53586,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53574,7 +53613,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53599,7 +53640,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53624,7 +53667,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53649,7 +53694,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53674,7 +53721,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53699,7 +53748,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53724,7 +53775,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53749,7 +53802,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53774,7 +53829,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53799,7 +53856,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53824,7 +53883,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53849,7 +53910,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53899,7 +53962,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -53974,7 +54039,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54024,7 +54091,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54049,7 +54118,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54074,7 +54145,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54099,7 +54172,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54124,7 +54199,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54149,7 +54226,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54174,7 +54253,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54199,7 +54280,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54224,7 +54307,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54249,7 +54334,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54274,7 +54361,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54299,7 +54388,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54349,7 +54440,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54374,7 +54467,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54399,7 +54494,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54424,7 +54521,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54449,7 +54548,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54474,7 +54575,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54499,7 +54602,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54524,7 +54629,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54549,7 +54656,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54574,7 +54683,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54599,7 +54710,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54624,7 +54737,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54649,7 +54764,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54674,7 +54791,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54699,7 +54818,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54724,7 +54845,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54774,7 +54897,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54799,7 +54924,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54824,7 +54951,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54849,7 +54978,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54874,7 +55005,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54899,7 +55032,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54924,7 +55059,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54949,7 +55086,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54974,7 +55113,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -54999,7 +55140,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55024,7 +55167,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55049,7 +55194,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55074,7 +55221,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55099,7 +55248,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55124,7 +55275,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55149,7 +55302,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55174,7 +55329,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55199,7 +55356,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55224,7 +55383,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55243,13 +55404,17 @@
         "recovered_claim_intake_2026_11_16"
       ],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
+        "lean_file": "lean4/Reasoning/QueueTerms.lean",
+        "lean_module": "Reasoning.QueueTerms",
+        "receipt_json": "dag/derivations/integration/ready_intake_100/QueueTerms.json",
+        "lean_theorems": [
+          "disagreement_has_admissible_model"
+        ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55257,10 +55422,10 @@
       "id": "OWE-3178",
       "code": "INTAKE-3178",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "LEVIN-002: if the true model lies in M_E, pruning action u only when no admissible <=h continuation from u \u2026",
-      "statement": "Recovered claim (medium value): LEVIN-002: if the true model lies in M_E, pruning action u only when no admissible <=h continuation from u reaches G in every m in M_E never removes the first step of a successful plan. Legacy source: LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md:4. Listed in the legacy claim map legacy_2026-11-10/CW-05.map.json as CW-05/sound-model-relative-pruning; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16376. Recovered claim (medium value): LEVIN-002: if the true model lies in M_E, pruning action u only when no admissible <=h continuation from u reaches G in every m in M_E never removes the first step of a successful plan. Legacy source: LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md:4. Listed in the legacy claim map legacy_2026-11-10/CW-05.map.json as CW-05/sound-model-relative-pruning; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -55274,7 +55439,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55299,7 +55466,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55324,7 +55493,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55349,7 +55520,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55374,7 +55547,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55399,7 +55574,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55424,7 +55601,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55449,7 +55628,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55474,7 +55655,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55499,7 +55682,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55524,7 +55709,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55549,7 +55736,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55574,7 +55763,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55599,7 +55790,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55624,7 +55817,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55649,7 +55844,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md"
+          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55657,10 +55854,10 @@
       "id": "OWE-3194",
       "code": "INTAKE-3194",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "In the R5 C7 construction, axioms d(a)=0, d(p)=1, 0!=1 are inclusion-minimal for deriving d(a)!=d(p) and \u2026",
-      "statement": "Recovered claim (medium value): In the R5 C7 construction, axioms d(a)=0, d(p)=1, 0!=1 are inclusion-minimal for deriving d(a)!=d(p) and a!=p (each deletion has a countermodel, signature and logic fixed). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md (sha256 92cd6e5cc340), Removal tests. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16377. Recovered claim (medium value): In the R5 C7 construction, axioms d(a)=0, d(p)=1, 0!=1 are inclusion-minimal for deriving d(a)!=d(p) and a!=p (each deletion has a countermodel, signature and logic fixed). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md (sha256 92cd6e5cc340), Removal tests. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -55674,7 +55871,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md"
+          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55699,7 +55898,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md"
+          "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -55724,7 +55925,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md"
+          "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56249,7 +56452,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56274,7 +56479,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56299,7 +56506,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56324,7 +56533,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56343,13 +56554,17 @@
         "recovered_claim_intake_2026_11_16"
       ],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
+        "lean_file": "lean4/Reasoning/QueueTerms.lean",
+        "lean_module": "Reasoning.QueueTerms",
+        "receipt_json": "dag/derivations/integration/ready_intake_100/QueueTerms.json",
+        "lean_theorems": [
+          "transport_link"
+        ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56357,10 +56572,10 @@
       "id": "OWE-3222",
       "code": "INTAKE-3222",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Two free swaps under one cover agree pointwise (the partner is propositionally unique).",
-      "statement": "Recovered claim (medium value): Two free swaps under one cover agree pointwise (the partner is propositionally unique). Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md (sha256 118cc478add1), Section 3 item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16378. Recovered claim (medium value): Two free swaps under one cover agree pointwise (the partner is propositionally unique). Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md (sha256 118cc478add1), Section 3 item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -56374,7 +56589,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56382,10 +56599,10 @@
       "id": "OWE-3223",
       "code": "INTAKE-3223",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Two X shows for all x y, x = y or x != y (propositional decidability) without DecidableEq.",
-      "statement": "Recovered claim (medium value): Two X shows for all x y, x = y or x != y (propositional decidability) without DecidableEq. Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md (sha256 118cc478add1), Section 3 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16379. Recovered claim (medium value): Two X shows for all x y, x = y or x != y (propositional decidability) without DecidableEq. Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md (sha256 118cc478add1), Section 3 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -56399,7 +56616,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56424,7 +56643,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/review.md"
+          "dag/derivations/01_pregenesis/owe_05/review.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56449,7 +56670,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56474,7 +56697,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56499,7 +56724,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56524,7 +56751,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56549,7 +56778,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56574,7 +56805,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56599,7 +56832,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56624,7 +56859,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56649,7 +56886,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56674,7 +56913,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56699,7 +56940,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56724,7 +56967,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -56749,7 +56994,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md",
+          "dag/derivations/integration/ready_intake_100/README.md",
+          "dag/derivations/integration/ready_intake_100/results.json"
         ]
       }
     },
@@ -139530,6 +139777,119 @@
           "code/rust/src/tfqm_import/engine/engine_measurement/src/affine_calibration.rs"
         ]
       }
+    },
+    {
+      "id": "DER-16376",
+      "code": "QUEUE-TERMS-3178",
+      "title": "Sound pruning at a fixed horizon",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Suppose a successful plan of length at most h in the true model begins with u. Its remaining path is a continuation witness for u in that compatible model. This contradicts the pruning premise that every compatible model lacks any such continuation. The quantifier order is essential: different models can have different successful plans.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/QueueTerms.lean",
+        "lean_module": "Reasoning.QueueTerms",
+        "receipt_json": "dag/derivations/integration/ready_intake_100/QueueTerms.json",
+        "lean_theorems": [
+          "successful_action_survives"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/ready_intake_100/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16377",
+      "code": "QUEUE-TERMS-3194",
+      "title": "Minimal distinct-readout terms",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Substitute d(a)=0 and d(p)=1 into 0\u22601. Congruence now rules out a=p. Dropping the first equality lets a=p have common value 1; dropping the second lets them have common value 0. Dropping distinctness admits a singleton codomain and a singleton source with both names equal. Each deletion has a model falsifying both conclusions.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/QueueTerms.lean",
+        "lean_module": "Reasoning.QueueTerms",
+        "receipt_json": "dag/derivations/integration/ready_intake_100/QueueTerms.json",
+        "lean_theorems": [
+          "distinct_readouts",
+          "readout_deletion_models"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/ready_intake_100/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16378",
+      "code": "QUEUE-TERMS-3222",
+      "title": "Unique free partner on two points",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Let a\u2260b cover X. A fixed-point-free map must take a to b, since its only alternatives are a,b, and likewise b to a. Apply the cover to any x and substitute. Thus two such swaps agree at every x without a choice of ordering on the unordered pair.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/QueueTerms.lean",
+        "lean_module": "Reasoning.QueueTerms",
+        "receipt_json": "dag/derivations/integration/ready_intake_100/QueueTerms.json",
+        "lean_theorems": [
+          "unique_partner"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/ready_intake_100/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16379",
+      "code": "QUEUE-TERMS-3223",
+      "title": "Constructive point comparison",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Given two covering points a,b and a proof a\u2260b, split the supplied alternatives x=a or x=b, then y=a or y=b. Equal cases give equality by substitution and the two mixed cases give inequality by the supplied proof or its symmetry. This constructs the proposition x=y \u2228 x\u2260y from the cover, without installing decidable equality as data.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/QueueTerms.lean",
+        "lean_module": "Reasoning.QueueTerms",
+        "receipt_json": "dag/derivations/integration/ready_intake_100/QueueTerms.json",
+        "lean_theorems": [
+          "compare_on_two"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/ready_intake_100/README.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -191216,6 +191576,54 @@
       "to": "OWE-3094",
       "kind": "extends_to",
       "note": "Rust result registered at DER-16375. Native Lean discharge remains open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16376",
+      "kind": "supplies_terms",
+      "note": "Supplies the repository verification host."
+    },
+    {
+      "from": "DER-16376",
+      "to": "OWE-3178",
+      "kind": "extends_to",
+      "note": "Discharges the target on the stated terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16377",
+      "kind": "supplies_terms",
+      "note": "Supplies the repository verification host."
+    },
+    {
+      "from": "DER-16377",
+      "to": "OWE-3194",
+      "kind": "extends_to",
+      "note": "Discharges the target on the stated terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16378",
+      "kind": "supplies_terms",
+      "note": "Supplies the repository verification host."
+    },
+    {
+      "from": "DER-16378",
+      "to": "OWE-3222",
+      "kind": "extends_to",
+      "note": "Discharges the target on the stated terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16379",
+      "kind": "supplies_terms",
+      "note": "Supplies the repository verification host."
+    },
+    {
+      "from": "DER-16379",
+      "to": "OWE-3223",
+      "kind": "extends_to",
+      "note": "Discharges the target on the stated terms."
     }
   ],
   "terms_catalog": {
@@ -191338,7 +191746,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1084,
+      "count": 1088,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -191351,9 +191759,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1084 derived results (checked by 20227 constructive Lean 4.33.0 theorems across 760 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2485 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3785-node derivation DAG is explicitly typed as DERIVED (1084), OWED (2691), or IMAGINED (10), all 20227 theorems across 760 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1088 derived results (checked by 20234 constructive Lean 4.33.0 theorems across 761 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2481 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3789-node derivation DAG is explicitly typed as DERIVED (1088), OWED (2691), or IMAGINED (10), all 20234 theorems across 761 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

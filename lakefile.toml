@@ -1068,7 +1068,8 @@ roots = [
   "Reasoning.JointErrorLineage",
   "Reasoning.ReadyIntake",
   "Reasoning.RecoveredPassages",
-  "Reasoning.ReadyFollowup"
+  "Reasoning.ReadyFollowup",
+  "Reasoning.QueueTerms"
 ]
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.

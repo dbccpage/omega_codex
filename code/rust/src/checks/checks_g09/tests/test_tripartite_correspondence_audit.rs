@@ -51,20 +51,20 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3785);
+    assert_eq!(summary["total_nodes"], 3789);
     assert_eq!(summary["perfected_count"], 772);
     assert_eq!(summary["conditionally_perfected_count"], 19);
-    assert_eq!(summary["non_perfected_count"], 2994);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1084, "OWED": 2691, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 20227);
-    assert_eq!(summary["lean_formalized_total_modules"], 760);
+    assert_eq!(summary["non_perfected_count"], 2998);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1088, "OWED": 2691, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 20234);
+    assert_eq!(summary["lean_formalized_total_modules"], 761);
     assert_eq!(summary["unique_rust_checks"], 657);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 192);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
     assert_eq!(summary["rust_verified"], true);
     // Source inventory at regeneration, including the imported Rust modules and standalone tests.
-    assert_eq!(summary["rust_files_present"], 4364);
+    assert_eq!(summary["rust_files_present"], 4366);
     assert_eq!(summary["rust_mechanized_nodes_count"], 458);
 }
 
@@ -83,7 +83,7 @@ fn node_set_parity_with_dag() {
 
     assert_eq!(perfected.len(), 772);
     assert_eq!(cond_perfected.len(), 19);
-    assert_eq!(non_perfected.len(), 2994);
+    assert_eq!(non_perfected.len(), 2998);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -441,6 +441,10 @@ fn non_perfected_derived_baseline() {
             "DER-16373",
             "DER-16374",
             "DER-16375",
+            "DER-16376",
+            "DER-16377",
+            "DER-16378",
+            "DER-16379",
         ]
     );
 }
