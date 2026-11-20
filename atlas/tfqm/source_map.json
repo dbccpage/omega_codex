@@ -21,10 +21,10 @@
       "destination": "atlas/tfqm/atlas.md",
       "source_blob": "9e877ba846acd5d271e48ce111917fa424cafc89",
       "source_sha256": "1715eb20cc3136f4e7b616e44d94a055ede7c5a8e85acba96f148bcbb335fecb",
-      "destination_sha256": "629ff71566d3686b9f72e5848af0d53c7e773dad786bcca0bdc05a026f8d8a8b",
+      "destination_sha256": "05e8fa9fcd149ef7e39511724c6a79bd689a4dd25114eb579a294ff221a15b13",
       "links": {
-        "omega": 2342,
-        "pinned_tfqm": 676,
+        "omega": 2344,
+        "pinned_tfqm": 674,
         "existing_url": 112,
         "same_document": 1028
       }
@@ -34,10 +34,10 @@
       "destination": "atlas/tfqm/atlas_claim_ledger.md",
       "source_blob": "d52b620c514a242436126be92d336bd535587ab3",
       "source_sha256": "3e4d2882f266db40f86f0a6e398e11c23f4f2b6ea5853b28cef004cb3c2c20fc",
-      "destination_sha256": "e39a2b822443ff5c5cca553ead33a296bb038958a71d2442f3733f23099d8fa0",
+      "destination_sha256": "36e1216b95d76918c529760e79ec108aeb06a45f4f90b519e83ea8e253726b0b",
       "links": {
-        "omega": 4590,
-        "pinned_tfqm": 4764,
+        "omega": 4639,
+        "pinned_tfqm": 4715,
         "existing_url": 355,
         "same_document": 9638
       }
@@ -47,10 +47,10 @@
       "destination": "atlas/tfqm/atlas_change_log.md",
       "source_blob": "f75595b96043773999e0497e66be07871504fd07",
       "source_sha256": "7f25e61cf432869023d916db1c405b8c3883440bea00dd3291a64bee89db1783",
-      "destination_sha256": "24b5cc47ad59d59d4ce62d7363f5bf7242ce7346b005016383493ed4cc7ad745",
+      "destination_sha256": "b072ab439be8f1e33130440746044e56cd58c9897098e81c280c286950281c0e",
       "links": {
-        "omega": 67,
-        "pinned_tfqm": 20,
+        "omega": 70,
+        "pinned_tfqm": 17,
         "existing_url": 0,
         "same_document": 0
       }

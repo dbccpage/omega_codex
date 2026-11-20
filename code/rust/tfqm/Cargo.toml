@@ -79,3 +79,7 @@ governance = { path = "../src/tfqm_import/governance" }
 [[test]]
 name = "mub_normalized_triples"
 path = "../tests/mub/test_target_3_normalized_triples.rs"
+
+[[test]]
+name = "c500_archive"
+path = "../tests/tfqm_fqm_archive/c500.rs"
