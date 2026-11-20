@@ -176,13 +176,32 @@ pub fn ledger_section<'a>(ledger: &'a str, id: &str) -> &'a str {
     &rest[..end]
 }
 
-/// The atlas.md passage under `### {heading}`, up to the next heading.
+/// The atlas.md passage under `### {heading}` up to the next peer or parent.
 pub fn atlas_section<'a>(atlas: &'a str, heading: &str) -> &'a str {
-    let marker = format!("\n### {heading}\n");
-    let start = atlas.find(&marker).unwrap_or_else(|| panic!("atlas has no heading {heading}"));
-    let rest = &atlas[start + marker.len()..];
-    let end = [rest.find("\n### "), rest.find("\n## ")].into_iter().flatten().min().unwrap_or(rest.len());
-    &rest[..end]
+    let marker = format!("### {heading}");
+    let mut offset = 0;
+    let mut lines = atlas.split_inclusive('\n');
+    let rest = lines
+        .by_ref()
+        .find_map(|line| {
+            offset += line.len();
+            (line.lines().next() == Some(marker.as_str())).then(|| &atlas[offset..])
+        })
+        .unwrap_or_else(|| panic!("atlas has no heading {heading}"));
+    let end: usize = lines
+        .take_while(|line| {
+            !line.starts_with("# ") && !line.starts_with("## ") && !line.starts_with("### ")
+        })
+        .map(str::len)
+        .sum();
+    if end == rest.len() {
+        return rest;
+    }
+    let section = &rest[..end];
+    section
+        .strip_suffix("\r\n")
+        .or_else(|| section.strip_suffix('\n'))
+        .unwrap_or(section)
 }
 
 /// First Claim Hygiene term, SNF banned word, or standalone uppercase ID in `text`.
@@ -336,7 +355,11 @@ pub fn check_owed_node(dag: &J, spine: &J, ledger: &str, id: &str, check: &str) 
     assert_eq!(spine.g("assignments").g(id).as_str(), Some("B-INTAKE"), "{id} band");
     let section = ledger_section(ledger, id);
     assert!(section.starts_with(title), "{id} ledger heading");
-    assert!(section.contains(statement), "{id} ledger statement");
+    let ledger_statement = statement
+        .replace('&', "&amp;")
+        .replace('<', "&lt;")
+        .replace('>', "&gt;");
+    assert!(section.contains(&ledger_statement), "{id} ledger statement");
     assert!(section.contains(&format!("`{INTAKE_ADMISSION}` (from [{INTAKE_HUB}](#owe-7999))")), "{id} ledger admission");
     assert_clean_prose(&format!("{id} ledger section"), section);
 }
@@ -410,5 +433,24 @@ mod tests {
         let ledger = "## A · one\n\nbody A\n\n<a id=\"b\"></a>\n\n## B · two\n\nbody B\n";
         assert_eq!(ledger_section(ledger, "A"), "one\n\nbody A\n");
         assert_eq!(ledger_section(ledger, "B"), "two\n\nbody B\n");
+    }
+
+    #[test]
+    fn atlas_section_accepts_lf_and_crlf_headings() {
+        let atlas = "## Chapter\n\n### Target appendix\n\nOther body\n\n### Target\n\nFirst line\nSecond line\n\n## Next chapter\n";
+        let body = "\nFirst line\nSecond line\n";
+        assert_eq!(atlas_section(atlas, "Target"), body);
+        let atlas = atlas.replace('\n', "\r\n");
+        assert_eq!(atlas_section(&atlas, "Target"), body.replace('\n', "\r\n"));
+    }
+
+    #[test]
+    fn atlas_section_stops_at_an_immediately_adjacent_heading() {
+        for ending in ["\n", "\r\n"] {
+            for next in ["### Another section", "## Another chapter", "# Another part"] {
+                let atlas = ["## Chapter", "### Empty", next, "Unrelated body"].join(ending);
+                assert_eq!(atlas_section(&atlas, "Empty"), "");
+            }
+        }
     }
 }
