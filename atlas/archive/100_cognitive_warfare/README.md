@@ -15,6 +15,16 @@ A desk can possess the correct answer, send a faithful report and still leave a 
 | [Locating a stalled correction across review rounds](locating_a_stalled_correction.md) | For seven serial desks, batching changes the exact diagnosis cost from seven to four to three. Passage receipts alone cannot reveal masked faults. |
 | [Matching warrant to mandate in an institutional audit](matching_warrant_to_mandate.md) | Separate totals bound readiness. Naming the answer cases yields an exact lookup price for learning the overlap, while execution requires its own evidence. |
 
+## Combined drafts
+
+| Manuscript | Comparison |
+|---|---|
+| [What can an institutional audit establish?](synthesis/institutional_audit.md) | One eight-case register yields three eligible corrections and two recorded writes. Docket-level grant totals halve the worst-case lookup cost. |
+| [What must survive a handoff?](synthesis/handoff.md) | With the same dictionary and two visible erasures, a receiver needs ten requests scheduled in advance or six with immediate retry. |
+| [Stopping after an uninformative or revealing failure](synthesis/stopping_with_disclosure.md) | A ski-rental reduction gives the baseline. A two-date disclosure model gives the exact additive regret as the disclosure probability varies. |
+
+The [worked-example checks](../../../code/rust/src/cognitive_warfare/tests/paper_synthesis.rs) run with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test paper_synthesis`. They also compile directly with `rustc --edition=2021 --test` and require only the standard library.
+
 ## Editions and evidence
 
 Each manuscript develops a separate comparison from the earlier editions. Memory is priced in reusable bits, process attribution in trusted inspections, pursuit in regret, a council finding in authenticated returns, interpretation in named anchors, and duplicate detection in distinguishable histories. The final four studies price message width, teaching replies, diagnostic taps and case joins. Each gives a proof and a finite check with a stated comparison class. None estimates the frequency of a mechanism in a human population.
