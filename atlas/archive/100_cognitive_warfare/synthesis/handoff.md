@@ -2,7 +2,7 @@
 
 ## Abstract
 
-Earlier handoff studies give the six-word dictionary's four reliable anchors and ten scheduled requests under two erasures, a four-versus-three affine recovery example, and a feedback theorem for pair dockets. We show that an immutable query task of positive noiseless depth D costs exactly D + f requests with f visible erasures and immediate retry. The same six-word translation thus costs ten requests fixed in advance and six with retry. A second result concerns feedback from the registrar to the file desk. Even when every docket has only two dispositions, three singleton dockets require three response functions because the registrar must select one before learning the file label. A standard erasure-distance argument connects the examples to the information a successor must retain.
+Earlier handoff studies give the six-word dictionary's four reliable anchors and ten scheduled requests under two erasures, a four-versus-three affine recovery example, and a feedback theorem for pair dockets. We show that an immutable query task of positive noiseless depth D costs exactly D + f requests with f visible erasures and immediate retry. The same six-word translation thus costs ten requests fixed in advance and six with retry. A second result concerns feedback from the registrar to the file desk. Three dockets each admit the same three file labels and ask a different yes-or-no question, one per label. They require three binary response functions because the registrar selects a function before learning the label. A standard erasure-distance argument connects the examples to the information a successor must retain.
 
 ## Four anchors, ten scheduled requests, six with retry
 

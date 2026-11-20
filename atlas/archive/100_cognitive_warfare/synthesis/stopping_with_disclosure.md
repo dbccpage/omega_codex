@@ -2,7 +2,7 @@
 
 ## Abstract
 
-A reviewer pays one unit per probe and earns V on the first success. Earlier work gives the finite-horizon minimax additive regret H(1 − 1/V)ᴴ when failures look alike, including the value 8/9 for two probes and reward three. We identify its payoff table with restricted discrete ski rental, where additive regret and the benefit of randomization already have precedents. We then solve a two-probe game for every real reward V ≥ 2. After an unsuccessful first probe, a truthful signal arrives with the same probability q in either remaining case. The exact regret reaches its floor (V − 1)/V when q reaches 1 − 1/(V − 1)². For reward three, that happens at q = 3/4. At that point uncertainty about whether to start accounts for the entire worst-case loss. Priority of the disclosure formula remains open.
+A reviewer pays one unit per probe and earns V on the first success. When failures look alike and V ≥ max(2,H), earlier work gives minimax additive regret H(1 − 1/V)ᴴ for a deadline of H probes. Two probes and reward three give 8/9. We identify its payoff table with restricted discrete ski rental, where additive regret and the benefit of randomization already have precedents. We then solve a two-probe game for every real reward V ≥ 2. After an unsuccessful first probe, a truthful signal arrives with the same probability q in either remaining case. The exact regret reaches its floor (V − 1)/V when q reaches 1 − 1/(V − 1)². For reward three, that happens at q = 3/4. At that point uncertainty about whether to start accounts for the entire worst-case loss. Priority of the disclosure formula remains open.
 
 ## The baseline and its ski-rental representation
 
