@@ -1,4 +1,5 @@
 use num_bigint::{BigInt, BigUint};
+use num_traits::Zero;
 use omega_codex_kernels::gauge_selection::gs000_coord_additivity::l1_norm;
 use omega_codex_kernels::po::core_types::{q, qv};
 use omega_codex_kernels::po::dual_certifier::{
@@ -61,6 +62,12 @@ fn tfqm_two_complexes() {
         let sig = FiniteSignature::unfilled_four_cycle(&edges.map(BigInt::from));
         let [a, b, c, d] = edges;
         check_certificate(&cycle, &[a, -d, b, c], &sig);
+        let denominator = if sig.phi1.is_zero() {
+            BigUint::from(1u32)
+        } else {
+            sig.phi1.clone()
+        };
+        assert_eq!(sig.classical_residual(), Some((0u32.into(), denominator)));
     }
     let unit = FiniteSignature::unfilled_four_cycle(&[1, 0, 0, 0].map(BigInt::from));
     assert_eq!(unit.phi1, BigUint::from(1u32));

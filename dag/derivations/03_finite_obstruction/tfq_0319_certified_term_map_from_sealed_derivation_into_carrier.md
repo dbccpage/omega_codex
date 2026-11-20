@@ -32,7 +32,7 @@ The [two-mark receipt crosswalk](../integration/tfqm/stage_03_finite_obstruction
 > **UUID**: `c34f2334-02b2-58fa-a470-5ff473e457ac`  
 > **Parent Derivation(s)**: TFQ-0003  
 > **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
-> **Python Mechanization**: `code/python/src/po/receipts.py` (`verify_lean_receipt_file`)  
+> **Rust Mechanization**: [Two-mark receipt fixture](../../../code/rust/tests/port/po/two_mark_receipt.rs)
 
 ---
 
@@ -68,22 +68,15 @@ Supply a certified term map into the carrier while isolating authorization from 
 - `ProjectionObstruction.Factorization.no_report_decision`
 - `ProjectionObstruction.Factorization.negative_fiber`
 
-### 2.3 Axiom Audit & Proof Tactics
-All declarations evaluate under standard Lean 4 foundations (`Quot.sound`, `propext`) with zero unproven placeholders (`sorry`), zero `admit`, and zero `Classical.choice`. Proofs evaluate constructively via `omega`, `decide`, or structural induction.
+### 2.3 Two-mark instantiation
+
+The [Lean adapter](../../../lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkReport.lean) proves `receipt_does_not_determine_edge` and `index_determines_edge` for the same four pairings. The adapter uses the independently supplied map index. Its readout is the edge bit, and the certified term map from the sealed derivation remains an open obligation. The [Stage 03 crosswalk](../integration/tfqm/stage_03_finite_obstruction.md#tfq-0319-and-the-sealed-receipt) records the axiom census.
 
 ---
 
-## §3. Computational Complexity / Mechanics
+## §3. Computational checks
 
-### 3.1 Implementation
-- **Module**: `code/python/src/po/receipts.py`
-- **Callable**: `verify_lean_receipt_file`
-
-### 3.2 Algorithmic Complexity
-O(1) boolean valuation per test point.
-
-### 3.3 Exact Arithmetic & Refusal Semantics
-Calculations are executed using exact rational arithmetic (`fractions.Fraction`) and integer combinatorics. Float conversion is rejected by runtime float firewalls (`require_fraction`). Refusal paths are typed using Railway-Oriented Programming (`Outcome[T]`).
+The [Rust fixture](../../../code/rust/tests/port/po/two_mark_receipt.rs) enumerates the four maps. It asserts the four conflicting unordered pairs for the receipt-only report and the absence of collisions after retaining the map index.
 
 ---
 
@@ -96,10 +89,8 @@ Constructing a factorized decider across a non-constant fiber refutes this deriv
 A two-point fiber with identical report projection but distinct authorization flags.
 
 ### 4.3 Test Suite Integration
-- **Unit Test Tier**: `code/python/tests/unit/test_po_core_unit.py`
-- **Integration Test Tier**: `code/python/tests/integration/test_po_lean_receipt_replay.py`
-- **E2E Test Tier**: `code/python/tests/e2e/test_tier1_feature_coverage.py`
-- **Mutation Test Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`
+
+Run `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_po sealed_receipt_and_two_mark_coboundaries`.
 
 ### 4.4 DAG Dependency Linkages
 - **Incoming Parent Nodes**: TFQ-0003
