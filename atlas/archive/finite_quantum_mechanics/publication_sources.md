@@ -21,3 +21,18 @@ The TFQM source tree at `be848a5c3858ec1babe9201464bfc3cb66a2413a` supplies the 
 ### Historical Lean index
 
 Fourteen citations in the publication ledger point to `omega_engine/research/_indexes/_master_index.yaml`. That index is absent from the pinned TFQM tree and this Omega revision. The ledger retains the cited names and directs those links here. The row comparison uses the original publication text, including its historical link destinations. [Original ledger](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md)
+
+## Publication proof and Rust sources
+
+This archive contains the two Lean modules and four Rust files that accompanied the paper in TFQM. Their SHA-256 digests match the six original import records and their contract companions. The same-named Lean files in Omega's active source tree are later editions. [Source import provenance](../../tfqm/PROVENANCE.json)
+
+| Publication module | Theorem and lemma declarations | Distinct declarations named by `#print axioms` | Declarations in the active Omega edition at comparison |
+| --- | ---: | ---: | ---: |
+| [FiniteQM](lean/FiniteQM.lean) | 68 | 68 | 88 |
+| [DerivationDagQMClosure](lean/DerivationDagQMClosure.lean) | 120 | 117 | 122 |
+
+For example, `p2_sq_eq_p4_add_two_p22` states that for rational coordinates the square of the sum of their squares equals the sum of the fourth powers plus twice the sum of pairwise squared products. In the closure module, `traceObligation_append` states that the obligation of concatenated event lists is the monoid sum of the obligations of the two lists. The table counts declarations and axiom-print commands in source. Axiom dependencies for these archived bytes remain unverified in this migration.
+
+The native test target compiles the four original Rust files. The conditioning adapter comes from the migrated TFQM library and uses the archived ledger type. Six tests exercise sector conditioning, seven exercise the residual-density boundary, and the original witness test runs all 31 families. A further test compares each family's node coverage, invariant values and pass status with its entry in the current Engine receipt, which has 33 families at the comparison revision. Some checks in the archived witness code use fixed graph counts. Fresh replay covers what those checks actually compute. [Original witness implementation](native/src/derivation_dag_witnesses.rs) · [Test target](../../../code/rust/tests/tfqm_fqm_archive/publication.rs)
+
+Run from the repository root with `cargo test --locked --offline --jobs 1 --manifest-path code/rust/tfqm/Cargo.toml --test finite_qm_publication`. The migration ran this target in the default contract warning mode. The aggregate TFQM package reported 373 contract failures. All 15 tests passed.
