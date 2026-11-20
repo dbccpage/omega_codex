@@ -3,6 +3,7 @@
 Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.
 
+- [Finite carriers, Born readout and dynamics](../dag/derivations/integration/tfqm/readout_and_dynamics_archive.md) collects the two papers, their 175 cited records and the exact Rust controls.
 - [The fermion sign on finite graphs](../dag/derivations/integration/tfqm/fermion_sign_archive.md) archives the seven-file TFQM paper and its 26-check Rust replay.
 
 - [Finite Hilbert records](../dag/derivations/integration/tfqm/finite_hilbert.md) preserves 15 registry records and replays the finite operator and density examples in Rust.

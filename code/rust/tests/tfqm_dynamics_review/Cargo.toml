@@ -1,0 +1,19 @@
+[package]
+name = "tfqm_dynamics_review"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[lib]
+path = "../../src/spine/information/phase_kernels/qi_matrix_cayley.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+
+[[test]]
+name = "paper_controls"
+path = "paper_controls.rs"

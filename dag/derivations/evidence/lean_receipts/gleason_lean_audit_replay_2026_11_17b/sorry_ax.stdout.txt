@@ -1,0 +1,7 @@
+{
+  "all_passed": false,
+  "declarations_checked": 1078,
+  "errors": [
+    "unexpected axioms for BornFinite.GaussianTomography.orthoParallelogramZero_add_eq_neg_sub: ['sorryAx']"
+  ]
+}

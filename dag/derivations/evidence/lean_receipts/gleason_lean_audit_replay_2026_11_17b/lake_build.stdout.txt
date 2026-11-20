@@ -1,0 +1,1496 @@
+⚠ [938/975] Replayed BornGaussRat
+warning: BornGaussRat.lean: imports `Mathlib.Algebra.Algebra.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussRat.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussRat.lean: imports `Mathlib.Algebra.CharZero.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Ring.Unbundled.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussRat.lean: imports `Mathlib.Algebra.Star.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussRat.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussRat.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: BornGaussRat.lean:313:0: 'BornFinite.GaussRat.instCommRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:314:0: 'BornFinite.GaussRat.instStarRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:315:0: 'BornFinite.GaussRat.instAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:316:0: 'BornFinite.GaussRat.instField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:317:0: 'BornFinite.GaussRat.instNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:318:0: 'BornFinite.GaussRat.instCharZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:319:0: 'BornFinite.GaussRat.re_zero' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:320:0: 'BornFinite.GaussRat.im_zero' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:321:0: 'BornFinite.GaussRat.re_one' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:322:0: 'BornFinite.GaussRat.im_one' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:323:0: 'BornFinite.GaussRat.re_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:324:0: 'BornFinite.GaussRat.im_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:325:0: 'BornFinite.GaussRat.re_neg' does not depend on any axioms
+info: BornGaussRat.lean:326:0: 'BornFinite.GaussRat.im_neg' does not depend on any axioms
+info: BornGaussRat.lean:327:0: 'BornFinite.GaussRat.re_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:328:0: 'BornFinite.GaussRat.im_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:329:0: 'BornFinite.GaussRat.re_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:330:0: 'BornFinite.GaussRat.im_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:331:0: 'BornFinite.GaussRat.re_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:332:0: 'BornFinite.GaussRat.im_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:333:0: 'BornFinite.GaussRat.re_star' does not depend on any axioms
+info: BornGaussRat.lean:334:0: 'BornFinite.GaussRat.im_star' does not depend on any axioms
+info: BornGaussRat.lean:335:0: 'BornFinite.GaussRat.re_I' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:336:0: 'BornFinite.GaussRat.im_I' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:337:0: 'BornFinite.GaussRat.re_natCast' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:338:0: 'BornFinite.GaussRat.im_natCast' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:339:0: 'BornFinite.GaussRat.re_intCast' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:340:0: 'BornFinite.GaussRat.im_intCast' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:341:0: 'BornFinite.GaussRat.re_ratCast' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:342:0: 'BornFinite.GaussRat.im_ratCast' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:343:0: 'BornFinite.GaussRat.smul_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:344:0: 'BornFinite.GaussRat.re_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:345:0: 'BornFinite.GaussRat.im_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:346:0: 'BornFinite.GaussRat.re_zsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:347:0: 'BornFinite.GaussRat.im_zsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:348:0: 'BornFinite.GaussRat.re_ofNat' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:349:0: 'BornFinite.GaussRat.im_ofNat' depends on axioms: [propext, Quot.sound]
+info: BornGaussRat.lean:350:0: 'BornFinite.GaussRat.star_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:351:0: 'BornFinite.GaussRat.re_ofRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:352:0: 'BornFinite.GaussRat.im_ofRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:353:0: 'BornFinite.GaussRat.re_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:354:0: 'BornFinite.GaussRat.im_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:355:0: 'BornFinite.GaussRat.algebraMap_eq_ratCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:356:0: 'BornFinite.GaussRat.I_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:357:0: 'BornFinite.GaussRat.mk_eq_add_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:358:0: 'BornFinite.GaussRat.normSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:359:0: 'BornFinite.GaussRat.normSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:360:0: 'BornFinite.GaussRat.normSq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:361:0: 'BornFinite.GaussRat.normSq_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:362:0: 'BornFinite.GaussRat.star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:363:0: 'BornFinite.GaussRat.re_star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:364:0: 'BornFinite.GaussRat.im_star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:365:0: 'BornFinite.GaussRat.re_star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:366:0: 'BornFinite.GaussRat.im_star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:367:0: 'BornFinite.GaussRat.re_star_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:368:0: 'BornFinite.GaussRat.im_star_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:369:0: 'BornFinite.GaussRat.re_smul_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:370:0: 'BornFinite.GaussRat.re_algebraMap_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:371:0: 'BornFinite.GaussRat.reAddMonoidHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:372:0: 'BornFinite.GaussRat.imAddMonoidHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:373:0: 'BornFinite.GaussRat.re_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:374:0: 'BornFinite.GaussRat.im_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:375:0: 'BornFinite.GaussRat.re_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:376:0: 'BornFinite.GaussRat.im_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:377:0: 'BornFinite.GaussRat.inv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussRat.lean:378:0: 'BornFinite.GaussRat.mul_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [958/975] Replayed BornGaussianRationalFrameObstruction
+warning: BornGaussianRationalFrameObstruction.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussianRationalFrameObstruction.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussianRationalFrameObstruction.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: BornGaussianRationalFrameObstruction.lean:193:0: 'BornFinite.GaussianFrames.frame_e3_110' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianRationalFrameObstruction.lean:194:0: 'BornFinite.GaussianFrames.frame_e1_011' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianRationalFrameObstruction.lean:195:0: 'BornFinite.GaussianFrames.frame_e2_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianRationalFrameObstruction.lean:196:0: 'BornFinite.GaussianFrames.frame_111_110' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianRationalFrameObstruction.lean:197:0: 'BornFinite.GaussianFrames.frame_tri_110' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianRationalFrameObstruction.lean:198:0: 'BornFinite.GaussianFrames.frame_tri_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianRationalFrameObstruction.lean:199:0: 'BornFinite.GaussianFrames.frame_tri_011' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianRationalFrameObstruction.lean:200:0: 'BornFinite.GaussianFrames.class_value' depends on axioms: [propext, Quot.sound]
+info: BornGaussianRationalFrameObstruction.lean:201:0: 'BornFinite.GaussianFrames.parity_class_function_is_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [959/975] Replayed BornGaussianFrameRays
+info: BornGaussianFrameRays.lean:96:0: 'BornFinite.GaussianFrames.inner_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFrameRays.lean:97:0: 'BornFinite.GaussianFrames.nonZero_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFrameRays.lean:98:0: 'BornFinite.GaussianFrames.exists_frame_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFrameRays.lean:99:0: 'BornFinite.GaussianFrames.frameFunction_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [972/975] Replayed BornGaussianTomographyReduction
+warning: BornGaussianTomographyReduction.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornGaussianTomographyReduction.lean:961:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BornGaussianTomographyReduction.lean:5439:20: `Nat.mul_mod` does not have the `[simp]` attribute
+warning: BornGaussianTomographyReduction.lean:6399:11: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: BornGaussianTomographyReduction.lean:8391:0: 'BornFinite.GaussianTomography.inner_applyVec_im_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8392:0: 'BornFinite.GaussianTomography.inner_applyVec_re_eq_quadNum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8393:0: 'BornFinite.GaussianTomography.quadRay_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8394:0: 'BornFinite.GaussianTomography.quadNum_orthogonal_weighted_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8395:0: 'BornFinite.GaussianTomography.quadRay_frame_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8396:0: 'BornFinite.GaussianTomography.quadRay_isFrameFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8397:0: 'BornFinite.GaussianTomography.tomography_matches_nine_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8398:0: 'BornFinite.GaussianTomography.tomography_trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8399:0: 'BornFinite.GaussianTomography.tomography_isFrameFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8400:0: 'BornFinite.GaussianTomography.tomography_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8401:0: 'BornFinite.GaussianTomography.tomographyForm_quadRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8402:0: 'BornFinite.GaussianTomography.residual_is_zero_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8403:0: 'BornFinite.GaussianTomography.residual_vanishes_on_nine_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8404:0: 'BornFinite.GaussianTomography.signed_rigidity_iff_zero_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8405:0: 'BornFinite.GaussianTomography.nonneg_frameFunction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8406:0: 'BornFinite.GaussianTomography.abs_quadRay_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8407:0: 'BornFinite.GaussianTomography.nonneg_residual_is_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8408:0: 'BornFinite.GaussianTomography.one_sided_lower_bound_implies_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8409:0: 'BornFinite.GaussianTomography.nonneg_rigidity_iff_bounded_zero_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8410:0: 'BornFinite.GaussianTomography.gaussian_norm_div_four_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8411:0: 'BornFinite.GaussianTomography.gaussian_norm_eight_primitive_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8412:0: 'BornFinite.GaussianTomography.gaussian_coord_norm_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8413:0: 'BornFinite.GaussianTomography.primitive_gaussian_norm_mod_four_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8414:0: 'BornFinite.GaussianTomography.eq_quadRay_all_of_zero_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8415:0: 'BornFinite.GaussianTomography.traceInner_self_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8416:0: 'BornFinite.GaussianTomography.traceInner_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8417:0: 'BornFinite.GaussianTomography.traceInner_rayProj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8418:0: 'BornFinite.GaussianTomography.rayProj_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8419:0: 'BornFinite.GaussianTomography.rayProj_tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8420:0: 'BornFinite.GaussianTomography.rayProj_frame_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8421:0: 'BornFinite.GaussianTomography.rayProj_nine_rays_span_hermForm3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8422:0: 'BornFinite.GaussianTomography.v3Rat_normSq_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8423:0: 'BornFinite.GaussianTomography.detGVec_normSq_of_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8424:0: 'BornFinite.GaussianTomography.frame_v3Rat_sum_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8425:0: 'BornFinite.GaussianTomography.ortho_coord_identity_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8426:0: 'BornFinite.GaussianTomography.s3_orthogonal_odd_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8427:0: 'BornFinite.GaussianTomography.s3_isZeroWeightFrameFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8428:0: 'BornFinite.GaussianTomography.s3_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8429:0: 'BornFinite.GaussianTomography.s3_isBoundedOnRays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8430:0: 'BornFinite.GaussianTomography.s3_vanishes_on_nine_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8431:0: 'BornFinite.GaussianTomography.witness_111_primitive' does not depend on any axioms
+info: BornGaussianTomographyReduction.lean:8432:0: 'BornFinite.GaussianTomography.witness_div_four_shell_primitive' does not depend on any axioms
+info: BornGaussianTomographyReduction.lean:8433:0: 'BornFinite.GaussianTomography.witness_div_eight_shell_primitive' does not depend on any axioms
+info: BornGaussianTomographyReduction.lean:8434:0: 'BornFinite.GaussianTomography.exists_nonzero_bounded_zero_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8435:0: 'BornFinite.GaussianTomography.not_signed_quadratic_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8436:0: 'BornFinite.GaussianTomography.not_nonneg_quadratic_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8437:0: 'BornFinite.GaussianTomography.exoticQi3_isNonnegFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8438:0: 'BornFinite.GaussianTomography.exoticQi3_not_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8439:0: 'BornFinite.GaussianTomography.rayProj_witness_111_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8440:0: 'BornFinite.GaussianTomography.quadRay_witness_111_kernel_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8441:0: 'BornFinite.GaussianTomography.s3_witness_111_kernel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8442:0: 'BornFinite.GaussianTomography.s3_perturbPosRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8443:0: 'BornFinite.GaussianTomography.s3_perturbNegRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8444:0: 'BornFinite.GaussianTomography.distSqVec_perturbPosRay_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8445:0: 'BornFinite.GaussianTomography.distSqVec_perturbNegRay_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8446:0: 'BornFinite.GaussianTomography.s3_oscillates_near_tomo_e1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8447:0: 'BornFinite.GaussianTomography.not_archimedeanContinuousAt_s3_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8448:0: 'BornFinite.GaussianTomography.not_archimedeanContinuousAt_exoticQi3_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8449:0: 'BornFinite.GaussianTomography.s3_coeff_zero_of_archimedeanContinuousAt_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8450:0: 'BornFinite.GaussianTomography.archimedeanContinuousAt_quadRay_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8451:0: 'BornFinite.GaussianTomography.quadRay_add_smul_s3_archimedeanContinuousAt_tomo_e1_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8452:0: 'BornFinite.GaussianTomography.no_unit_norm_smul_witness_111_in_qi3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8453:0: 'BornFinite.GaussianTomography.witness_111_unit_sqrt3_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8454:0: 'BornFinite.GaussianTomography.isFrameSqrt3_witness_111_even_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8455:0: 'BornFinite.GaussianTomography.zero_on_witness_111_of_sqrt3_even_v3_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8456:0: 'BornFinite.GaussianTomography.no_s3_even_v3_extension_to_sqrt3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8457:0: 'BornFinite.GaussianTomography.unit_norm_in_sqrtP_of_normSqVec_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8458:0: 'BornFinite.GaussianTomography.fourSquarePartner_ortho_and_normSqRatP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8459:0: 'BornFinite.GaussianTomography.isFrameSqrt7_witness_p7_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8460:0: 'BornFinite.GaussianTomography.zero_of_vanishesOnNineRays_and_factorsThroughRayProjLinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8461:0: 'BornFinite.GaussianTomography.not_factorsThroughRayProjLinear_s7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8462:0: 'BornFinite.GaussianTomography.quadratic_rigidity_iff_factorsThroughRayProjLinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8463:0: 'BornFinite.GaussianTomography.v7Rat_normSq_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8464:0: 'BornFinite.GaussianTomography.frame_v7Rat_sum_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8465:0: 'BornFinite.GaussianTomography.s7_orthogonal_odd_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8466:0: 'BornFinite.GaussianTomography.s7_isZeroWeightFrameFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8467:0: 'BornFinite.GaussianTomography.s7_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8468:0: 'BornFinite.GaussianTomography.s7_isBoundedOnRays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8469:0: 'BornFinite.GaussianTomography.s7_vanishes_on_nine_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8470:0: 'BornFinite.GaussianTomography.witness_p7_primitive' does not depend on any axioms
+info: BornGaussianTomographyReduction.lean:8471:0: 'BornFinite.GaussianTomography.s3_s7_dual_on_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8472:0: 'BornFinite.GaussianTomography.exoticQi7_isNonnegFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8473:0: 'BornFinite.GaussianTomography.exoticQi7_not_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8474:0: 'BornFinite.GaussianTomography.combResidual37_isZeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8475:0: 'BornFinite.GaussianTomography.combResidual37_vanishes_on_nine_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8476:0: 'BornFinite.GaussianTomography.combResidual37_isBoundedOnRays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8477:0: 'BornFinite.GaussianTomography.s3_s7_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8478:0: 'BornFinite.GaussianTomography.s7_perturb7PosRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8479:0: 'BornFinite.GaussianTomography.s7_perturb7NegRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8480:0: 'BornFinite.GaussianTomography.s3_perturb7PosRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8481:0: 'BornFinite.GaussianTomography.s3_perturb7NegRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8482:0: 'BornFinite.GaussianTomography.s7_perturbPosRay_seven_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8483:0: 'BornFinite.GaussianTomography.s7_perturbNegRay_seven_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8484:0: 'BornFinite.GaussianTomography.distSqVec_perturb7PosRay_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8485:0: 'BornFinite.GaussianTomography.distSqVec_perturb7NegRay_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8486:0: 'BornFinite.GaussianTomography.s3_s7_selective_oscillation_near_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8487:0: 'BornFinite.GaussianTomography.not_archimedeanContinuousAt_s7_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8488:0: 'BornFinite.GaussianTomography.not_archimedeanContinuousAt_exoticQi7_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8489:0: 'BornFinite.GaussianTomography.combResidual37_coeffs_zero_of_archimedeanContinuousAt_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8490:0: 'BornFinite.GaussianTomography.quadRay_add_combResidual37_archimedeanContinuousAt_tomo_e1_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8491:0: 'BornFinite.GaussianTomography.no_unit_norm_smul_witness_p7_in_qi3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8492:0: 'BornFinite.GaussianTomography.zero_on_witness_p7_of_sqrt7_even_v7_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8493:0: 'BornFinite.GaussianTomography.no_s7_even_v7_extension_to_sqrt7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8494:0: 'BornFinite.GaussianTomography.joint_sqrt3_sqrt7_even_valuation_eliminates_combResidual37' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8495:0: 'BornFinite.GaussianTomography.not_factorsThroughRayProjLinear_s3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8496:0: 'BornFinite.GaussianTomography.factorsThroughRayProjLinear_combResidual37_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8497:0: 'BornFinite.GaussianTomography.rayProj_witness_p7_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8498:0: 'BornFinite.GaussianTomography.quadRay_witness_p7_kernel_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8499:0: 'BornFinite.GaussianTomography.s7_witness_p7_kernel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8500:0: 'BornFinite.GaussianTomography.cross_prime_frame_partner_norm_valuations_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8501:0: 'BornFinite.GaussianTomography.exoticComb37_isNonnegFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8502:0: 'BornFinite.GaussianTomography.exoticComb37_quadratic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8503:0: 'BornFinite.GaussianTomography.exoticComb37_archimedeanContinuousAt_tomo_e1_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8504:0: 'BornFinite.GaussianTomography.sp_three_eq_s3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8505:0: 'BornFinite.GaussianTomography.sp_seven_eq_s7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8506:0: 'BornFinite.GaussianTomography.sp_isBoundedOnRays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8507:0: 'BornFinite.GaussianTomography.sp_vanishes_on_nine_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8508:0: 'BornFinite.GaussianTomography.inertPrimeSpec_eleven' depends on axioms: [propext]
+info: BornGaussianTomographyReduction.lean:8509:0: 'BornFinite.GaussianTomography.vpRat_normSq_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8510:0: 'BornFinite.GaussianTomography.frame_vpRat_sum_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8511:0: 'BornFinite.GaussianTomography.sp_orthogonal_odd_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8512:0: 'BornFinite.GaussianTomography.sp_isZeroWeightFrameFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8513:0: 'BornFinite.GaussianTomography.sp_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8514:0: 'BornFinite.GaussianTomography.sp11_isZeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8515:0: 'BornFinite.GaussianTomography.combResidual3_7_11_isZeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8516:0: 'BornFinite.GaussianTomography.witness_p11_primitive' does not depend on any axioms
+info: BornGaussianTomographyReduction.lean:8517:0: 'BornFinite.GaussianTomography.s3_s7_sp11_dual_on_three_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8518:0: 'BornFinite.GaussianTomography.s3_s7_sp11_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8519:0: 'BornFinite.GaussianTomography.factorsThroughRayProjLinear_combResidual3_7_11_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8520:0: 'BornFinite.GaussianTomography.rayProj_witness_p11_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8521:0: 'BornFinite.GaussianTomography.quadRay_witness_p11_kernel_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8522:0: 'BornFinite.GaussianTomography.sp11_witness_p11_kernel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8523:0: 'BornFinite.GaussianTomography.isFrameSqrt11_witness_p11_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8524:0: 'BornFinite.GaussianTomography.three_prime_frame_partner_norm_valuations_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8525:0: 'BornFinite.GaussianTomography.finExoticComb_isNonnegFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8526:0: 'BornFinite.GaussianTomography.inertPrimeResidualSystem_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8527:0: 'BornFinite.GaussianTomography.finExoticComb_quadratic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8528:0: 'BornFinite.GaussianTomography.finCombResidual_coeffs_zero_of_archimedeanContinuousAt_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8529:0: 'BornFinite.GaussianTomography.quadRay_add_finCombResidual_archimedeanContinuousAt_tomo_e1_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8530:0: 'BornFinite.GaussianTomography.finExoticComb_archimedeanContinuousAt_tomo_e1_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8531:0: 'BornFinite.GaussianTomography.factorsThroughRayProjLinear_finCombResidual_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8532:0: 'BornFinite.GaussianTomography.joint_field_extension_eliminates_finCombResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8533:0: 'BornFinite.GaussianTomography.finCombResidual_inertSystem37_eq_combResidual37' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8534:0: 'BornFinite.GaussianTomography.inner_rotPairU_rotPairV_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8535:0: 'BornFinite.GaussianTomography.normSqVec_add_eq_normSqVec_sub_of_ortho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8536:0: 'BornFinite.GaussianTomography.normSqVec_rotPairU' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8537:0: 'BornFinite.GaussianTomography.normSqVec_rotPairV' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8538:0: 'BornFinite.GaussianTomography.isFrame_rotPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8539:0: 'BornFinite.GaussianTomography.frameFunction_rotPair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8540:0: 'BornFinite.GaussianTomography.zeroWeight_rotPair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8541:0: 'BornFinite.GaussianTomography.rayProj_ortho_add_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8542:0: 'BornFinite.GaussianTomography.factorsThroughRayProjLinear_ortho_add_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8543:0: 'BornFinite.GaussianTomography.satisfiesOrthoParallelogramZero_of_factorsThroughRayProjLinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8544:0: 'BornFinite.GaussianTomography.sp_isCoordSignSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8545:0: 'BornFinite.GaussianTomography.sp_vanishes_on_coord_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8546:0: 'BornFinite.GaussianTomography.zero_of_coordSignSymmetric_and_orthoParallelogram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8547:0: 'BornFinite.GaussianTomography.s3_not_satisfiesOrthoParallelogramZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8548:0: 'BornFinite.GaussianTomography.s7_not_satisfiesOrthoParallelogramZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8549:0: 'BornFinite.GaussianTomography.sp11_not_satisfiesOrthoParallelogramZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8550:0: 'BornFinite.GaussianTomography.isFrame_hermCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8551:0: 'BornFinite.GaussianTomography.nonneg_eq_zero_on_perp_of_pole_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8552:0: 'BornFinite.GaussianTomography.pure_pole_e1_nonneg_eliminates_combResidual3_7_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8553:0: 'BornFinite.GaussianTomography.piron_frame_sum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8554:0: 'BornFinite.GaussianTomography.piron_descent_le_of_pole_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8555:0: 'BornFinite.GaussianTomography.meridian_complement_of_pole_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8556:0: 'BornFinite.GaussianTomography.normSqVec_pythagEqRot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8557:0: 'BornFinite.GaussianTomography.quadRay_rayProj_e1_pythagEqRot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8558:0: 'BornFinite.GaussianTomography.distSqVec_pironStep_inv_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8559:0: 'BornFinite.GaussianTomography.exists_pironStep_within_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8560:0: 'BornFinite.GaussianTomography.zero_of_nonneg_zeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8561:0: 'BornFinite.GaussianTomography.nonneg_continuous_rigidity_iff_continuous_bounded_zero_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8562:0: 'BornFinite.GaussianTomography.eqOrtho_eqOrtho_of_x_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8563:0: 'BornFinite.GaussianTomography.pythagEqRot_one_eq_eqOrtho' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8564:0: 'BornFinite.GaussianTomography.pythagEqRot_one_twice_of_x_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8565:0: 'BornFinite.GaussianTomography.pironStep_eq_add_eqTangentStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8566:0: 'BornFinite.GaussianTomography.eqTangentStep_x_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8567:0: 'BornFinite.GaussianTomography.normSqVec_eqTangentStep_of_x_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8568:0: 'BornFinite.GaussianTomography.eqTangentStep_nonZero_of_x_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8569:0: 'BornFinite.GaussianTomography.eqOrtho_eqTangentStep_of_x_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8570:0: 'BornFinite.GaussianTomography.eqTangentStep_comp_of_x_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8571:0: 'BornFinite.GaussianTomography.eqTangentStep_cancel_of_x_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8572:0: 'BornFinite.GaussianTomography.eqTangentStep_one_one_of_x_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8573:0: 'BornFinite.GaussianTomography.piron_radial_scale_le_of_pole_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8574:0: 'BornFinite.GaussianTomography.piron_two_step_eqOrtho_le_of_pole_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8575:0: 'BornFinite.GaussianTomography.frameFunction_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8576:0: 'BornFinite.GaussianTomography.kelvinEq_x_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8577:0: 'BornFinite.GaussianTomography.normSqVec_kelvinEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8578:0: 'BornFinite.GaussianTomography.kelvinEq_nonZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8579:0: 'BornFinite.GaussianTomography.smul_meridianOrtho_eq_add_kelvinEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8580:0: 'BornFinite.GaussianTomography.meridian_kelvin_complement_of_pole_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8581:0: 'BornFinite.GaussianTomography.piron_radial_inv_scale_ge_of_pole_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8582:0: 'BornFinite.GaussianTomography.pythagEqRot_eq_eqTangentStep_of_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8583:0: 'BornFinite.GaussianTomography.eqTangentStep_pythagEqRot_neg_of_x_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8584:0: 'BornFinite.GaussianTomography.pythagEqRot_sandwich_of_pole_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8585:0: 'BornFinite.GaussianTomography.distSqVec_radial_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8586:0: 'BornFinite.GaussianTomography.exists_pythagEqRot_radial_within_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8587:0: 'BornFinite.GaussianTomography.pythagEqRot_archimedean_squeeze_of_pole_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8588:0: 'BornFinite.GaussianTomography.sp_e1_add_eq_of_normSqVec_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8589:0: 'BornFinite.GaussianTomography.sp_e1_add_pythagEqRot_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8590:0: 'BornFinite.GaussianTomography.s3_pythagEqRot_invariant_tomo_e23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8591:0: 'BornFinite.GaussianTomography.s7_pythagEqRot_invariant_v7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianTomographyReduction.lean:8592:0: 'BornFinite.GaussianTomography.sp11_pythagEqRot_invariant_v11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8593:0: 'BornFinite.GaussianTomography.orthoParallelogram_at_e1_iff_zero_of_pythagEqRot_one_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianTomographyReduction.lean:8594:0: 'BornFinite.GaussianTomography.nonneg_pole_perturbation_vanishes_on_equator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [973/975] Replayed BornGaussianParallelogramRigidity
+info: BornGaussianParallelogramRigidity.lean:436:0: 'BornFinite.GaussianTomography.orthoParallelogramZero_add_eq_neg_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianParallelogramRigidity.lean:437:0: 'BornFinite.GaussianTomography.zero_on_plane_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianParallelogramRigidity.lean:438:0: 'BornFinite.GaussianTomography.plane_x_zero_of_orthoParallelogram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianParallelogramRigidity.lean:439:0: 'BornFinite.GaussianTomography.zeroWeight_comp_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianParallelogramRigidity.lean:440:0: 'BornFinite.GaussianTomography.orthoParallelogramZero_comp_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianParallelogramRigidity.lean:441:0: 'BornFinite.GaussianTomography.plane_y_zero_of_orthoParallelogram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianParallelogramRigidity.lean:442:0: 'BornFinite.GaussianTomography.plane_z_zero_of_orthoParallelogram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianParallelogramRigidity.lean:443:0: 'BornFinite.GaussianTomography.zero_of_orthoParallelogramZero_and_vanishesOnNineRays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianParallelogramRigidity.lean:444:0: 'BornFinite.GaussianTomography.signed_rigidity_of_orthoParallelogramZero_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2445/2463] Replayed GleasonRealSphere
+warning: GleasonRealSphere.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GleasonRealSphere.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Arg` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GleasonRealSphere.lean: imports `Mathlib.Topology.MetricSpace.Bounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GleasonRealSphere.lean: imports `Mathlib.Topology.Order.Compact` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GleasonRealSphere.lean: imports `Mathlib.Topology.Order.DenselyOrdered` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GleasonRealSphere.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2449/2463] Replayed GleasonGaussianBridge
+warning: GleasonGaussianBridge.lean:449:55: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GleasonGaussianBridge.lean:833:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GleasonGaussianBridge.lean:833:48: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GleasonGaussianBridge.lean:833:48: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+info: GleasonGaussianBridge.lean:844:0: 'BornFinite.GleasonBridge.isFrameFunctionC_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonGaussianBridge.lean:845:0: 'BornFinite.GleasonBridge.residual_orthoParallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonGaussianBridge.lean:846:0: 'BornFinite.GleasonBridge.born_of_uniformlyRayContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2556/2572] Replayed GleasonBornCompletion
+warning: GleasonBornCompletion.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GleasonBornCompletion.lean: imports `Mathlib.Topology.Instances.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: GleasonBornCompletion.lean:375:0: 'BornFinite.BornCompletion.born_density_matrix_of_uniformlyRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GleasonBornCompletion.lean:376:0: 'BornFinite.BornCompletion.eq_of_re_dotC_mulVec_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonBornCompletion.lean:377:0: 'BornFinite.BornCompletion.isUniformlyRayContinuous_quadRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonBornCompletion.lean:378:0: 'BornFinite.BornCompletion.uniformlyRayContinuous_frameFunction_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2558/2572] Replayed BornGaussianRationalNoColouring
+warning: BornGaussianRationalNoColouring.lean:25:39: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BornGaussianRationalNoColouring.lean:25:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: BornGaussianRationalNoColouring.lean:553:0: 'BornFinite.GaussianFrames.NoColouring.no_zero_one_frame_function' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2559/2572] Replayed BornEffectValuation
+warning: BornEffectValuation.lean: imports `Mathlib.Algebra.Module.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornEffectValuation.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: BornEffectValuation.lean:277:0: 'BornFinite.OrderedQUnit.le_iff_sub_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:278:0: 'BornFinite.OrderedQUnit.add_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:279:0: 'BornFinite.OrderedQUnit.smul_le_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:280:0: 'BornFinite.OrderedQUnit.neg_le_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:281:0: 'BornFinite.val_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:282:0: 'BornFinite.effect_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:283:0: 'BornFinite.val_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:284:0: 'BornFinite.val_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:285:0: 'BornFinite.effect_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:286:0: 'BornFinite.val_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:287:0: 'BornFinite.val_rat_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:288:0: 'BornFinite.val_sub_le_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornEffectValuation.lean:289:0: 'BornFinite.val_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2561/2572] Replayed BornLinearExtension
+warning: BornLinearExtension.lean: imports `Mathlib.Algebra.Module.LinearMap.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornLinearExtension.lean: imports `Mathlib.Tactic.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: BornLinearExtension.lean:311:0: 'BornFinite.OrderedQUnit.bounded_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:312:0: 'BornFinite.OrderedQUnit.bounded_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:313:0: 'BornFinite.OrderedQUnit.bounded_of_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:314:0: 'BornFinite.OrderedQUnit.midpoint_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:315:0: 'BornFinite.OrderedQUnit.extAt_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:316:0: 'BornFinite.OrderedQUnit.extAt_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:317:0: 'BornFinite.OrderedQUnit.extAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:318:0: 'BornFinite.OrderedQUnit.bound_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:319:0: 'BornFinite.OrderedQUnit.bounded_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:320:0: 'BornFinite.OrderedQUnit.extend_eq_extAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:321:0: 'BornFinite.OrderedQUnit.extend_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:322:0: 'BornFinite.OrderedQUnit.extend_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:323:0: 'BornFinite.OrderedQUnit.extend_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:324:0: 'BornFinite.OrderedQUnit.extend_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:325:0: 'BornFinite.OrderedQUnit.extendₗ_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:326:0: 'BornFinite.OrderedQUnit.extendₗ_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:327:0: 'BornFinite.OrderedQUnit.extendₗ_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:328:0: 'BornFinite.OrderedQUnit.extendₗ_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:329:0: 'BornFinite.OrderedQUnit.extend_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornLinearExtension.lean:330:0: 'BornFinite.OrderedQUnit.linear_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2562/2572] Replayed BornHermitianCarrier
+warning: BornHermitianCarrier.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Data.Matrix.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.LinearAlgebra.Matrix.ConjTranspose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Algebra.Star.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Algebra.Order.Ring.Unbundled.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Data.Rat.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: BornHermitianCarrier.lean:461:0: 'BornFinite.HermitianCarrier.vnorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:462:0: 'BornFinite.HermitianCarrier.vnorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:463:0: 'BornFinite.HermitianCarrier.vnorm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:464:0: 'BornFinite.HermitianCarrier.vnorm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:465:0: 'BornFinite.HermitianCarrier.vnorm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:466:0: 'BornFinite.HermitianCarrier.normSq_le_vnorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:467:0: 'BornFinite.HermitianCarrier.hf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:468:0: 'BornFinite.HermitianCarrier.hf_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:469:0: 'BornFinite.HermitianCarrier.hf_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:470:0: 'BornFinite.HermitianCarrier.hf_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:471:0: 'BornFinite.HermitianCarrier.hf_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:472:0: 'BornFinite.HermitianCarrier.hf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:473:0: 'BornFinite.HermitianCarrier.hf_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:474:0: 'BornFinite.HermitianCarrier.hf_eq_sum_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:475:0: 'BornFinite.HermitianCarrier.PsdH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:476:0: 'BornFinite.HermitianCarrier.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:477:0: 'BornFinite.HermitianCarrier.space_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:478:0: 'BornFinite.HermitianCarrier.space_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:479:0: 'BornFinite.HermitianCarrier.effect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:480:0: 'BornFinite.HermitianCarrier.effect_iff'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:481:0: 'BornFinite.HermitianCarrier.re_star_mul_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:482:0: 'BornFinite.HermitianCarrier.abs_hf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:483:0: 'BornFinite.HermitianCarrier.order_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:484:0: 'BornFinite.HermitianCarrier.star_dot_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:485:0: 'BornFinite.HermitianCarrier.dot_vecMulVec_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:486:0: 'BornFinite.HermitianCarrier.hf_vecMulVec_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:487:0: 'BornFinite.HermitianCarrier.normSq_dot_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:488:0: 'BornFinite.HermitianCarrier.P' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:489:0: 'BornFinite.HermitianCarrier.hf_rankOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:490:0: 'BornFinite.HermitianCarrier.rankOne_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:491:0: 'BornFinite.HermitianCarrier.repMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:492:0: 'BornFinite.HermitianCarrier.repMatrix_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:493:0: 'BornFinite.HermitianCarrier.repMatrix_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:494:0: 'BornFinite.HermitianCarrier.repMatrix_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:495:0: 'BornFinite.HermitianCarrier.trace_mul_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:496:0: 'BornFinite.HermitianCarrier.re_trace_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:497:0: 'BornFinite.HermitianCarrier.single_eq_smul_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:498:0: 'BornFinite.HermitianCarrier.trace_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:499:0: 'BornFinite.HermitianCarrier.re_trace_mul_single_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:500:0: 'BornFinite.HermitianCarrier.re_trace_mul_single_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:501:0: 'BornFinite.HermitianCarrier.rep_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:502:0: 'BornFinite.HermitianCarrier.dot_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:503:0: 'BornFinite.HermitianCarrier.hf_eq_re_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:504:0: 'BornFinite.HermitianCarrier.star_dot_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:505:0: 'BornFinite.HermitianCarrier.hf_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:506:0: 'BornFinite.HermitianCarrier.re_trace_mul_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:507:0: 'BornFinite.HermitianCarrier.hf_eq_zero_of_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianCarrier.lean:508:0: 'BornFinite.HermitianCarrier.skew_le_zero_and_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2563/2572] Replayed BornHermitianPsdDecomposition
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Algebra.Star.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.LinearAlgebra.Matrix.ConjTranspose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: BornHermitianPsdDecomposition.lean:280:0: 'BornFinite.HermitianPsd.HasGramH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:281:0: 'BornFinite.HermitianPsd.normSq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:282:0: 'BornFinite.HermitianPsd.re_mul_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:283:0: 'BornFinite.HermitianPsd.mulVec_apply_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:284:0: 'BornFinite.HermitianPsd.mulVec_single'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:285:0: 'BornFinite.HermitianPsd.hf_add_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:286:0: 'BornFinite.HermitianPsd.hf_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:287:0: 'BornFinite.HermitianPsd.hf_add_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:288:0: 'BornFinite.HermitianPsd.hermitian_apply' depends on axioms: [Quot.sound]
+info: BornHermitianPsdDecomposition.lean:289:0: 'BornFinite.HermitianPsd.transpose_row_of_hermitian' depends on axioms: [Quot.sound]
+info: BornHermitianPsdDecomposition.lean:290:0: 'BornFinite.HermitianPsd.star_transpose_row_of_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:291:0: 'BornFinite.HermitianPsd.diag_real_of_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:292:0: 'BornFinite.HermitianPsd.hf_add_single_of_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:293:0: 'BornFinite.HermitianPsd.psd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:294:0: 'BornFinite.HermitianPsd.psd_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:295:0: 'BornFinite.HermitianPsd.psd_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:296:0: 'BornFinite.HermitianPsd.psd_vecMulVec_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:297:0: 'BornFinite.HermitianPsd.psd_of_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:298:0: 'BornFinite.HermitianPsd.diag_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:299:0: 'BornFinite.HermitianPsd.trace_mul_nonneg_of_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:300:0: 'BornFinite.HermitianPsd.hasGram_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:301:0: 'BornFinite.HermitianPsd.hasGram_add_smul_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:302:0: 'BornFinite.HermitianPsd.row_eq_zero_of_diag_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:303:0: 'BornFinite.HermitianPsd.hasGram_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:304:0: 'BornFinite.HermitianPsd.gram_of_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:305:0: 'BornFinite.HermitianPsd.psd_iff_hasGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianPsdDecomposition.lean:306:0: 'BornFinite.HermitianPsd.trace_mul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2564/2572] Replayed BornHermitianTraceRepresentation
+info: BornHermitianTraceRepresentation.lean:285:0: 'BornFinite.HermitianCarrier.space_isOrderUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:286:0: 'BornFinite.HermitianCarrier.ext_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:287:0: 'BornFinite.HermitianCarrier.ext_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:288:0: 'BornFinite.HermitianCarrier.ext_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:289:0: 'BornFinite.HermitianCarrier.ext_eq_re_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:290:0: 'BornFinite.HermitianCarrier.density_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:291:0: 'BornFinite.HermitianCarrier.density_re_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:292:0: 'BornFinite.HermitianCarrier.density_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:293:0: 'BornFinite.HermitianCarrier.ext_skew_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:294:0: 'BornFinite.HermitianCarrier.single_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:295:0: 'BornFinite.HermitianCarrier.single_neg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:296:0: 'BornFinite.HermitianCarrier.skew_single_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:297:0: 'BornFinite.HermitianCarrier.skew_single_I_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:298:0: 'BornFinite.HermitianCarrier.density_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:299:0: 'BornFinite.HermitianCarrier.density_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:300:0: 'BornFinite.HermitianCarrier.traceWith_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:301:0: 'BornFinite.HermitianCarrier.density_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:302:0: 'BornFinite.HermitianCarrier.born_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:303:0: 'BornFinite.HermitianCarrier.density_is_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:304:0: 'BornFinite.HermitianCarrier.born_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:305:0: 'BornFinite.HermitianCarrier.ofState_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:306:0: 'BornFinite.HermitianCarrier.re_trace_mul_nonneg_of_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:307:0: 'BornFinite.HermitianCarrier.bornValuation_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:308:0: 'BornFinite.HermitianCarrier.bornValuation_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:309:0: 'BornFinite.HermitianCarrier.state_valuation_correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:310:0: 'BornFinite.HermitianCarrier.density_hasGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:311:0: 'BornFinite.HermitianCarrier.re_trace_single_zero_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:312:0: 'BornFinite.HermitianCarrier.re_apply_zero_zero_eq_hf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:313:0: 'BornFinite.HermitianCarrier.pureZero_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornHermitianTraceRepresentation.lean:314:0: 'BornFinite.HermitianCarrier.pureZero_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2565/2572] Replayed BornGaussianFiniteModel
+info: BornGaussianFiniteModel.lean:7413:0: 'BornFinite.GaussianFiniteModel.global_frameFunction_restricts_to_scenario' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7414:0: 'BornFinite.GaussianFiniteModel.global_nonneg_frameFunction_restricts_to_scenario' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7415:0: 'BornFinite.GaussianFiniteModel.nineAnchorSingleFrameScenario_admits_zero_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7416:0: 'BornFinite.GaussianFiniteModel.finite_scenario_vs_global_frame_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7417:0: 'BornFinite.GaussianFiniteModel.frameFamily_isFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7418:0: 'BornFinite.GaussianFiniteModel.rayFamily_raySinSq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7419:0: 'BornFinite.GaussianFiniteModel.vanishes_on_six_bisector_partners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7420:0: 'BornFinite.GaussianFiniteModel.normalizeAtZero_isFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7421:0: 'BornFinite.GaussianFiniteModel.normalizeAtZero_isZeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7422:0: 'BornFinite.GaussianFiniteModel.abs_residual_le_one_add_coeffNorm_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7423:0: 'BornFinite.GaussianFiniteModel.abs_residual_le_one_of_nonneg_and_quadRay_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7424:0: 'BornFinite.GaussianFiniteModel.hf_eq_quadNum_hermForm3OfGaussMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7425:0: 'BornFinite.GaussianFiniteModel.hermForm3OfDensity_tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7426:0: 'BornFinite.GaussianFiniteModel.effectValuation_rankOne_eq_quadRay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7427:0: 'BornFinite.GaussianFiniteModel.rayValuationOfEffect_isFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7428:0: 'BornFinite.GaussianFiniteModel.rayValuationOfEffect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7429:0: 'BornFinite.GaussianFiniteModel.rayValuationOfEffect_factorsThroughRayProjLinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7430:0: 'BornFinite.GaussianFiniteModel.rayValuationOfEffect_residual_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7431:0: 'BornFinite.GaussianFiniteModel.no_effectValuation_induces_exoticQi3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7432:0: 'BornFinite.GaussianFiniteModel.no_effectValuation_induces_sp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7433:0: 'BornFinite.GaussianFiniteModel.raySinSq_le_distSqVec_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7434:0: 'BornFinite.GaussianFiniteModel.distSqVec_projScalar_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7435:0: 'BornFinite.GaussianFiniteModel.isPointwiseRayContinuousAt_iff_isArchimedeanContinuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7436:0: 'BornFinite.GaussianFiniteModel.isPointwiseRayContinuous_iff_isArchimedeanContinuousEverywhere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7437:0: 'BornFinite.GaussianFiniteModel.isPointwiseRayContinuous_of_isUniformlyRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7438:0: 'BornFinite.GaussianFiniteModel.not_isPointwiseRayContinuousAt_s3_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7439:0: 'BornFinite.GaussianFiniteModel.not_isPointwiseRayContinuousAt_s7_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7440:0: 'BornFinite.GaussianFiniteModel.not_isPointwiseRayContinuousAt_exoticQi3_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7441:0: 'BornFinite.GaussianFiniteModel.fixedAnchor_sufficiency_of_pointwiseRayContinuous_at_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7442:0: 'BornFinite.GaussianFiniteModel.residual_witness111_add_neg211_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7443:0: 'BornFinite.GaussianFiniteModel.meridian_pair_sum_eq_approaching_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7444:0: 'BornFinite.GaussianFiniteModel.fixedAnchor_prime_valuation_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7445:0: 'BornFinite.GaussianFiniteModel.fixedAnchor_remainder_ge_one_of_even_vpRat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7446:0: 'BornFinite.GaussianFiniteModel.s3_leadX_isZeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7447:0: 'BornFinite.GaussianFiniteModel.s3_leadAll_isZeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7448:0: 'BornFinite.GaussianFiniteModel.s3_leadAll_vanishes_on_nine_rays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7449:0: 'BornFinite.GaussianFiniteModel.s3_leadAll_isBoundedOnRays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7450:0: 'BornFinite.GaussianFiniteModel.s3_leadAll_eq_zero_of_coord_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7451:0: 'BornFinite.GaussianFiniteModel.fixedAnchor_obstruction_of_not_isLead3All' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7452:0: 'BornFinite.GaussianFiniteModel.crtApproachE1_s3_leadAll_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7453:0: 'BornFinite.GaussianFiniteModel.crtApproachE1_raySinSq_tomo_e1_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7454:0: 'BornFinite.GaussianFiniteModel.three_mul_sq_ne_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7455:0: 'BornFinite.GaussianFiniteModel.moving_rational_near_maximizer_no_rational_maximizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7456:0: 'BornFinite.GaussianFiniteModel.chain_step_error_accumulates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7457:0: 'BornFinite.GaussianFiniteModel.linearDriftChain_attains_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7458:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_isScaleInvariantOnRays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7459:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_gap_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7460:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_jump_on_pell_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7461:0: 'BornFinite.GaussianFiniteModel.rational_piron_subadditivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7462:0: 'BornFinite.GaussianFiniteModel.nonneg_frameFunction_ortho_le_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7463:0: 'BornFinite.GaussianFiniteModel.isFrame_tomo_e1_eqOrtho' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7464:0: 'BornFinite.GaussianFiniteModel.equatorial_pair_sum_eq_one_sub_pole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7465:0: 'BornFinite.GaussianFiniteModel.meridian_kelvin_universal_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7466:0: 'BornFinite.GaussianFiniteModel.meridian_kelvin_zeroWeight_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7467:0: 'BornFinite.GaussianFiniteModel.meridianOrtho_raySinSq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7468:0: 'BornFinite.GaussianFiniteModel.meridian_uniform_equatorial_continuity_of_pole_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7469:0: 'BornFinite.GaussianFiniteModel.piron_zero_slack_step_partner_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7470:0: 'BornFinite.GaussianFiniteModel.piron_symmetric_step_partner_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7471:0: 'BornFinite.GaussianFiniteModel.pironStep_pironPartner_raySinSq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7472:0: 'BornFinite.GaussianFiniteModel.piron_step_continuous_of_eqOrtho_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7473:0: 'BornFinite.GaussianFiniteModel.piron_three_step_zero_slack_chain_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7474:0: 'BornFinite.GaussianFiniteModel.piron_general_one_step_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7475:0: 'BornFinite.GaussianFiniteModel.piron_general_two_step_radial_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7476:0: 'BornFinite.GaussianFiniteModel.piron_general_three_step_chain_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7477:0: 'BornFinite.GaussianFiniteModel.pythagEqRot_general_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7478:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_eq_zero_of_raySinSq_tomo_e1_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7479:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_isPointwiseRayContinuousAt_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7480:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_eq_one_of_raySinSq_tomo_e2_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7481:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_isPointwiseRayContinuousAt_tomo_e2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7482:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_not_isFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7483:0: 'BornFinite.GaussianFiniteModel.yLatitudeFunction_std_and_bisector_constraints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7484:0: 'BornFinite.GaussianFiniteModel.no_zero_one_latitude_frameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7485:0: 'BornFinite.GaussianFiniteModel.isFrame_gaussianHalving_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7486:0: 'BornFinite.GaussianFiniteModel.isFrame_gaussianHalving_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7487:0: 'BornFinite.GaussianFiniteModel.coordSignSymmetric_gaussian_halving_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7488:0: 'BornFinite.GaussianFiniteModel.zeroWeight_coordSignSymmetric_gaussian_halving_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7489:0: 'BornFinite.GaussianFiniteModel.gaussianHalvingPos_exits_irrational_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7490:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_gaussianHalvingPos_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7491:0: 'BornFinite.GaussianFiniteModel.zero_on_xy_plane_of_subcone_zero_and_coordSignSymmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7492:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_eq_of_normSq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7493:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_isCoordSignSymmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7494:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_fails_gaussian_halving_at_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7495:0: 'BornFinite.GaussianFiniteModel.abs_normSq_sub_le_of_normSq_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7496:0: 'BornFinite.GaussianFiniteModel.abs_normSqVec_and_y_sub_le_of_distSqVec_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7497:0: 'BornFinite.GaussianFiniteModel.abs_sq_sub_sq_le_of_abs_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7498:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_eventually_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7499:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_isArchimedeanContinuousEverywhere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7500:0: 'BornFinite.GaussianFiniteModel.dedekindRayCut_isPointwiseRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7501:0: 'BornFinite.GaussianFiniteModel.quadRay_rayProj_eq_one_sub_raySinSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7502:0: 'BornFinite.GaussianFiniteModel.quadRay_rayProj_isNonnegFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7503:0: 'BornFinite.GaussianFiniteModel.ortho_raySinSq_add_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7504:0: 'BornFinite.GaussianFiniteModel.not_both_raySinSq_lt_half_of_ortho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7505:0: 'BornFinite.GaussianFiniteModel.zero_of_zeroWeight_supported_in_polar_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7506:0: 'BornFinite.GaussianFiniteModel.quadRay_rayProj_tomo_e1_eq_one_sub_raySinSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7507:0: 'BornFinite.GaussianFiniteModel.ortho_raySinSq_tomo_e1_add_ge_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7508:0: 'BornFinite.GaussianFiniteModel.not_both_raySinSq_tomo_e1_lt_half_of_ortho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7509:0: 'BornFinite.GaussianFiniteModel.inner_anchorMeridianStep_anchorMeridianOrtho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7510:0: 'BornFinite.GaussianFiniteModel.addVec_a_y_ne_zero_of_ortho' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7511:0: 'BornFinite.GaussianFiniteModel.anchorMeridianOrtho_ne_zero_of_ortho' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7512:0: 'BornFinite.GaussianFiniteModel.isFrame_anchor_meridian_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7513:0: 'BornFinite.GaussianFiniteModel.isFrame_anchor_meridian_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7514:0: 'BornFinite.GaussianFiniteModel.anchor_meridian_kelvin_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7515:0: 'BornFinite.GaussianFiniteModel.anchor_meridian_zeroWeight_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7516:0: 'BornFinite.GaussianFiniteModel.anchorMeridianOrtho_raySinSq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7517:0: 'BornFinite.GaussianFiniteModel.anchor_uniform_equatorial_continuity_of_anchor_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7518:0: 'BornFinite.GaussianFiniteModel.finite_anchors_pointwiseRayContinuous_common_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7519:0: 'BornFinite.GaussianFiniteModel.finite_anchors_uniform_equatorial_continuity_of_anchors_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7520:0: 'BornFinite.GaussianFiniteModel.multi_axis_uniform_equatorial_continuity_of_axes_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7521:0: 'BornFinite.GaussianFiniteModel.nine_anchor_uniform_equatorial_continuity_of_anchors_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7522:0: 'BornFinite.GaussianFiniteModel.raySinSq_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7523:0: 'BornFinite.GaussianFiniteModel.raySinSq_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7524:0: 'BornFinite.GaussianFiniteModel.raySinSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7525:0: 'BornFinite.GaussianFiniteModel.frame_raySinSq_sum_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7526:0: 'BornFinite.GaussianFiniteModel.anchor_frame_raySinSq_sum_eq_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7527:0: 'BornFinite.GaussianFiniteModel.frame_third_raySinSq_le_add_of_ortho_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7528:0: 'BornFinite.GaussianFiniteModel.fixed_anchor_frame_isolation_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7529:0: 'BornFinite.GaussianFiniteModel.witness111_raySinSq_nineAnchors_le_two_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7530:0: 'BornFinite.GaussianFiniteModel.ortho_witness111_raySinSq_nineAnchors_ge_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7531:0: 'BornFinite.GaussianFiniteModel.frame_witness111_partners_isolated_from_nineAnchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7532:0: 'BornFinite.GaussianFiniteModel.probe_120_nonZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7533:0: 'BornFinite.GaussianFiniteModel.probe_2m15_nonZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7534:0: 'BornFinite.GaussianFiniteModel.isFrame_witness_neg211_probe120_probe2m15' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7535:0: 'BornFinite.GaussianFiniteModel.residual_witness111_eq_sum_in_fifth_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7536:0: 'BornFinite.GaussianFiniteModel.residual_witness111_abs_le_two_eps_of_fifth_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7537:0: 'BornFinite.GaussianFiniteModel.residual_witness111_eq_zero_of_fifth_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7538:0: 'BornFinite.GaussianFiniteModel.isFrame_tomo_e12_e3_bisector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7539:0: 'BornFinite.GaussianFiniteModel.witness_neg211_raySinSq_bisector_12_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7540:0: 'BornFinite.GaussianFiniteModel.witness_neg211_isolation_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7541:0: 'BornFinite.GaussianFiniteModel.raySinSq_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7542:0: 'BornFinite.GaussianFiniteModel.isFrame_witness111_bisector_neg211' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7543:0: 'BornFinite.GaussianFiniteModel.isFrame_neg211_bisector_witness111' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7544:0: 'BornFinite.GaussianFiniteModel.perturbed_witness111_neg211_bounce_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7545:0: 'BornFinite.GaussianFiniteModel.witness_123_nonZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7546:0: 'BornFinite.GaussianFiniteModel.sixBisectorPartnersList_nonZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7547:0: 'BornFinite.GaussianFiniteModel.witness123_raySinSq_nineAnchors_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7548:0: 'BornFinite.GaussianFiniteModel.witness123_raySinSq_sixBisectors_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7549:0: 'BornFinite.GaussianFiniteModel.ortho_witness123_raySinSq_nine_and_six_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7550:0: 'BornFinite.GaussianFiniteModel.frame_witness123_partners_isolated_from_nine_and_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7551:0: 'BornFinite.GaussianFiniteModel.eq_of_distSqVec_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7552:0: 'BornFinite.GaussianFiniteModel.eq_of_raySinSq_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7553:0: 'BornFinite.GaussianFiniteModel.distSqVec_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7554:0: 'BornFinite.GaussianFiniteModel.addVec_sub_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7555:0: 'BornFinite.GaussianFiniteModel.inner_projScalar_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7556:0: 'BornFinite.GaussianFiniteModel.inner_projScalar_smul_sub_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7557:0: 'BornFinite.GaussianFiniteModel.hasUniformMeridianStepModulus_of_isUniformlyRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7558:0: 'BornFinite.GaussianFiniteModel.isUniformlyRayContinuous_of_hasUniformMeridianStepModulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7559:0: 'BornFinite.GaussianFiniteModel.isUniformlyRayContinuous_iff_hasUniformMeridianStepModulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7560:0: 'BornFinite.GaussianFiniteModel.hasUniformMeridianStepModulus_iff_equatorial_kelvin_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7561:0: 'BornFinite.GaussianFiniteModel.exists_anchor_neighborhood_bound_of_pointwiseRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7562:0: 'BornFinite.GaussianFiniteModel.zero_of_pointwise_and_bounded_anchor_amplification_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7563:0: 'BornFinite.GaussianFiniteModel.zero_of_pointwise_and_bounded_anchor_amplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7564:0: 'BornFinite.GaussianFiniteModel.isPointwiseRayContinuousAt_quadRay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7565:0: 'BornFinite.GaussianFiniteModel.isPointwiseRayContinuousAt_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7566:0: 'BornFinite.GaussianFiniteModel.isPointwiseRayContinuousAt_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7567:0: 'BornFinite.GaussianFiniteModel.isPointwiseRayContinuous_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7568:0: 'BornFinite.GaussianFiniteModel.born_from_pointwise_and_bounded_anchor_amplification_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7569:0: 'BornFinite.GaussianFiniteModel.born_from_pointwise_and_bounded_anchor_amplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7570:0: 'BornFinite.GaussianFiniteModel.born_density_matrix_of_pointwise_and_bounded_anchor_amplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7571:0: 'BornFinite.GaussianFiniteModel.born_from_pointwise_and_dense_uniform_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7572:0: 'BornFinite.GaussianFiniteModel.hasBoundedAnchorAmplificationOn_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7573:0: 'BornFinite.GaussianFiniteModel.hasBoundedAnchorAmplificationOn_residual_of_uniformlyRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7574:0: 'BornFinite.GaussianFiniteModel.uniformlyRayContinuous_iff_pointwise_and_bounded_anchor_amplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7575:0: 'BornFinite.GaussianFiniteModel.hasDenseUniformModulusFromPointwise_quadRay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7576:0: 'BornFinite.GaussianFiniteModel.uniformlyRayContinuous_iff_pointwise_and_dense_uniform_modulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7577:0: 'BornFinite.GaussianFiniteModel.fifteenAnchorBisectorList_nonZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7578:0: 'BornFinite.GaussianFiniteModel.fifteenAnchorBisectorScenario_admits_zero_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7579:0: 'BornFinite.GaussianFiniteModel.mem_frameRays_of_mem' depends on axioms: [propext]
+info: BornGaussianFiniteModel.lean:7580:0: 'BornFinite.GaussianFiniteModel.frameRays_nonZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7581:0: 'BornFinite.GaussianFiniteModel.ksBoxRaysList_nonZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7582:0: 'BornFinite.GaussianFiniteModel.ksFramesList_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7583:0: 'BornFinite.GaussianFiniteModel.ksRaysList_nonZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7584:0: 'BornFinite.GaussianFiniteModel.ksFramesList_in_rays' depends on axioms: [propext, Quot.sound]
+info: BornGaussianFiniteModel.lean:7585:0: 'BornFinite.GaussianFiniteModel.no_zero_one_scenarioValuation_ksFiniteScenario' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7586:0: 'BornFinite.GaussianFiniteModel.ksFiniteScenario_admits_exoticQi3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7587:0: 'BornFinite.GaussianFiniteModel.ksFiniteScenario_admits_effectValuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7588:0: 'BornFinite.GaussianFiniteModel.tomography_vs_ks_scenario_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7589:0: 'BornFinite.GaussianFiniteModel.tfq0307_operational_noncontextuality_four_tier_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7590:0: 'BornFinite.GaussianFiniteModel.hasBoundedAnchorAmplificationOn_iff_zero_of_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7591:0: 'BornFinite.GaussianFiniteModel.hasBoundedAnchorAmplificationOn_of_bounded_and_discontinuous_at_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7592:0: 'BornFinite.GaussianFiniteModel.crtApproachE1_discontinuity_gap_at_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7593:0: 'BornFinite.GaussianFiniteModel.not_isPointwiseRayContinuousAt_s3_leadAll_tomo_e1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7594:0: 'BornFinite.GaussianFiniteModel.s3_leadAll_hasBoundedAnchorAmplificationOn_nineAnchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7595:0: 'BornFinite.GaussianFiniteModel.s3_leadAll_hasBoundedAnchorAmplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7596:0: 'BornFinite.GaussianFiniteModel.fifteenAnchorBisector_zero_of_zeroWeight_and_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7597:0: 'BornFinite.GaussianFiniteModel.fifteen_plane_ortho_antisymmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7598:0: 'BornFinite.GaussianFiniteModel.one_step_collar_confinement_of_anchor_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7599:0: 'BornFinite.GaussianFiniteModel.raySinSq_nonneg_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7600:0: 'BornFinite.GaussianFiniteModel.minPosRaySinSqRay_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7601:0: 'BornFinite.GaussianFiniteModel.minPosRaySinSqRay_le_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7602:0: 'BornFinite.GaussianFiniteModel.minPosRaySinSqList_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7603:0: 'BornFinite.GaussianFiniteModel.minPosRaySinSqList_le_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7604:0: 'BornFinite.GaussianFiniteModel.finite_ray_list_collar_blindness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7605:0: 'BornFinite.GaussianFiniteModel.raySinSq_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7606:0: 'BornFinite.GaussianFiniteModel.raySinSq_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7607:0: 'BornFinite.GaussianFiniteModel.normSqVec_smul_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7608:0: 'BornFinite.GaussianFiniteModel.anchor_meridian_radial_scale_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7609:0: 'BornFinite.GaussianFiniteModel.radialScaleFactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7610:0: 'BornFinite.GaussianFiniteModel.radialScale_meridian_step_raySinSq_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7611:0: 'BornFinite.GaussianFiniteModel.meridian_chain_linear_amplification_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7612:0: 'BornFinite.GaussianFiniteModel.anchorMeridianStep_sub_raySinSq_eq_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7613:0: 'BornFinite.GaussianFiniteModel.anchorMeridianOrtho_raySinSq_le_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7614:0: 'BornFinite.GaussianFiniteModel.anchorMeridianOrtho_raySinSq_lt_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7615:0: 'BornFinite.GaussianFiniteModel.radialScale_meridianOrtho_raySinSq_lt_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7616:0: 'BornFinite.GaussianFiniteModel.two_mul_distSqVec_add_sub_distSqVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7617:0: 'BornFinite.GaussianFiniteModel.distSqVec_le_two_mul_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7618:0: 'BornFinite.GaussianFiniteModel.normSqVec_projScalar_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7619:0: 'BornFinite.GaussianFiniteModel.normSqVec_projScalar_smul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7620:0: 'BornFinite.GaussianFiniteModel.raySinSq_le_two_mul_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7621:0: 'BornFinite.GaussianFiniteModel.raySinSq_eq_of_raySinSq_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7622:0: 'BornFinite.GaussianFiniteModel.chainAngularStepBounded_getLastD_nonZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7623:0: 'BornFinite.GaussianFiniteModel.chain_raySinSq_endpoint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7624:0: 'BornFinite.GaussianFiniteModel.no_uniform_step_bound_for_delta_collar_meridian_chains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7625:0: 'BornFinite.GaussianFiniteModel.witness111_raySinSq_nineAnchors_ge_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7626:0: 'BornFinite.GaussianFiniteModel.witness111_raySinSq_fifteenAnchorBisector_ge_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7627:0: 'BornFinite.GaussianFiniteModel.witness123_raySinSq_fifteenAnchorBisector_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7628:0: 'BornFinite.GaussianFiniteModel.witness111_no_uniform_step_meridian_chain_from_nineAnchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7629:0: 'BornFinite.GaussianFiniteModel.witness123_no_uniform_step_meridian_chain_from_fifteenAnchorBisector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7630:0: 'BornFinite.GaussianFiniteModel.zero_of_hasSublinearChainDriftFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7631:0: 'BornFinite.GaussianFiniteModel.zero_of_hasSublinearChainDriftFromAnchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7632:0: 'BornFinite.GaussianFiniteModel.linearDriftChain_constant_gap_of_inv_k_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7633:0: 'BornFinite.GaussianFiniteModel.sublinear_vs_inv_k_chain_drift_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7634:0: 'BornFinite.GaussianFiniteModel.zero_of_nonneg_zeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7635:0: 'BornFinite.GaussianFiniteModel.zero_of_nonpos_zeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7636:0: 'BornFinite.GaussianFiniteModel.hasSublinearChainDriftFrom_of_zero_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7637:0: 'BornFinite.GaussianFiniteModel.hasSublinearChainDriftFrom_of_nonneg_zeroWeightFrameFunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7638:0: 'BornFinite.GaussianFiniteModel.quadRay_eq_of_one_sided_residual_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7639:0: 'BornFinite.GaussianFiniteModel.zero_on_fifteen_plane_of_nonneg_on_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7640:0: 'BornFinite.GaussianFiniteModel.two_step_planar_canceled_meridian_drift_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7641:0: 'BornFinite.GaussianFiniteModel.three_step_frame_canceled_meridian_drift_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7642:0: 'BornFinite.GaussianFiniteModel.zero_and_hasSublinearChainDriftFrom_of_boundedUncanceledChainDrift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7643:0: 'BornFinite.GaussianFiniteModel.collar_probes_not_ortho_of_raySinSq_anchors_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7644:0: 'BornFinite.GaussianFiniteModel.witness123_raySinSq_fifteen_equators_ge_one_twentyeighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7645:0: 'BornFinite.GaussianFiniteModel.no_fixed_anchor_meridian_step_reaches_witness123' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7646:0: 'BornFinite.GaussianFiniteModel.not_hasSublinearChainDriftFrom_dedekindRayCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7647:0: 'BornFinite.GaussianFiniteModel.quarticRayProfile_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7648:0: 'BornFinite.GaussianFiniteModel.abs_quarticRayProfile_sub_le_two_mul_abs_quadRay_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7649:0: 'BornFinite.GaussianFiniteModel.quarticRayProfile_isUniformlyRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7650:0: 'BornFinite.GaussianFiniteModel.quarticRayProfile_isPointwiseRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7651:0: 'BornFinite.GaussianFiniteModel.quarticRayProfile_meridian_defect_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7652:0: 'BornFinite.GaussianFiniteModel.quarticRayProfile_not_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7653:0: 'BornFinite.GaussianFiniteModel.meridianGridRay_normSqVec_ge_half_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7654:0: 'BornFinite.GaussianFiniteModel.meridianGridRay_step_raySinSq_le_four_div_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7655:0: 'BornFinite.GaussianFiniteModel.meridianGridRay_quarticRayProfile_step_drift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7656:0: 'BornFinite.GaussianFiniteModel.tfq1057_sublinear_drift_and_counterexample_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7657:0: 'BornFinite.GaussianFiniteModel.cross_nonZero_of_raySinSq_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7658:0: 'BornFinite.GaussianFiniteModel.moving_pole_meridian_step_reaches_any_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7659:0: 'BornFinite.GaussianFiniteModel.two_pole_meridian_normal_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7660:0: 'BornFinite.GaussianFiniteModel.two_step_moving_planar_meridian_drift_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7661:0: 'BornFinite.GaussianFiniteModel.three_step_moving_frame_meridian_drift_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7662:0: 'BornFinite.GaussianFiniteModel.moving_frame_equatorial_dispersion_ge_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7663:0: 'BornFinite.GaussianFiniteModel.residual_bounded_on_every_collar_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7664:0: 'BornFinite.GaussianFiniteModel.exists_collarOscillationPiece_of_pointwiseRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7665:0: 'BornFinite.GaussianFiniteModel.meridian_step_drift_le_of_inCollarOscillationPiece' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7666:0: 'BornFinite.GaussianFiniteModel.abs_le_two_eps_of_zeroWeight_and_equatorial_band_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7667:0: 'BornFinite.GaussianFiniteModel.hasBoundedUncanceledChainDriftFrom_of_zero_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7668:0: 'BornFinite.GaussianFiniteModel.hasBoundedUncanceledChainDriftFrom_iff_zero_and_sublinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7669:0: 'BornFinite.GaussianFiniteModel.tfq1057_signed_residual_five_way_equivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7670:0: 'BornFinite.GaussianFiniteModel.not_hasBoundedUncanceledChainDriftFrom_s3_leadAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7671:0: 'BornFinite.GaussianFiniteModel.signedCubicProfile_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornGaussianFiniteModel.lean:7672:0: 'BornFinite.GaussianFiniteModel.signedCubicProfile_frame_sum_eq_zero_of_shared_tomo_e3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7673:0: 'BornFinite.GaussianFiniteModel.abs_cube_sub_cube_le_three_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7674:0: 'BornFinite.GaussianFiniteModel.abs_signedCubicProfile_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7675:0: 'BornFinite.GaussianFiniteModel.signedCubicProfile_isUniformlyRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7676:0: 'BornFinite.GaussianFiniteModel.signedCubicProfile_isPointwiseRayContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7677:0: 'BornFinite.GaussianFiniteModel.signedCubicProfile_off_axis_frame_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7678:0: 'BornFinite.GaussianFiniteModel.meridianGridRay_signedCubicProfile_step_drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: BornGaussianFiniteModel.lean:7679:0: 'BornFinite.GaussianFiniteModel.tfq1057_moving_frame_baire_and_signed_counterexample_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2569/2572] Replayed GleasonContinuumDevelopment
+info: GleasonContinuumDevelopment.lean:3205:0: 'GleasonReal.triaxial_eigenvalues_nonneg_and_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3206:0: 'GleasonReal.stdQuad_nonneg_and_le_weight_of_eigenvalues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3207:0: 'GleasonReal.nonneg_gleason_real_of_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3208:0: 'GleasonReal.nonneg_gleason_real_of_continuousOn_sphere3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3209:0: 'GleasonComplex.nonempty_image_sphereC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3210:0: 'GleasonComplex.bddAbove_image_sphereC_of_nonnegC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3211:0: 'GleasonComplex.bddBelow_image_sphereC_of_nonnegC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3212:0: 'GleasonComplex.le_sSup_sphereC_of_nonnegC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3213:0: 'GleasonComplex.sInf_sphereC_le_of_nonnegC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3214:0: 'GleasonComplex.sSup_sphereC_bounds_of_nonnegC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3215:0: 'GleasonComplex.AttainsExtremaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3216:0: 'GleasonComplex.attainsExtremaC_of_continuousOn_sphereC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3217:0: 'GleasonComplex.attainsExtremaC_of_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GleasonContinuumDevelopment.lean:3218:0: 'GleasonComplex.complex_eigenvalues_nonneg_and_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2571/2572] Replayed ContinuumDerivationSpine
+info: ContinuumDerivationSpine.lean:824:0: 'BornFinite.ContinuumDerivationSpine.iota_ne_zero_of_nonZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ContinuumDerivationSpine.lean:825:0: 'BornFinite.ContinuumDerivationSpine.isOrthoFrameC_iota_of_isFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ContinuumDerivationSpine.lean:826:0: 'BornFinite.ContinuumDerivationSpine.no_zero_one_continuum_frameFunctionC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ContinuumDerivationSpine.lean:827:0: 'BornFinite.ContinuumDerivationSpine.no_zero_one_continuum_subspace3D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ContinuumDerivationSpine.lean:828:0: 'BornFinite.ContinuumDerivationSpine.no_zero_one_continuum_frameFunctionD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ContinuumDerivationSpine.lean:829:0: 'BornFinite.ContinuumDerivationSpine.continuum_tfq0307_operational_born_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ContinuumDerivationSpine.lean:830:0: 'BornFinite.ContinuumDerivationSpine.tfq1057_collar_chain_and_drift_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ContinuumDerivationSpine.lean:831:0: 'BornFinite.ContinuumDerivationSpine.tfq1059_real_and_complex_sphere_spectral_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ContinuumDerivationSpine.lean:832:0: 'BornFinite.ContinuumDerivationSpine.five_node_gleason_and_born_spine_synthesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (2572 jobs).
