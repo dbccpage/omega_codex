@@ -7244,6 +7244,36 @@
       "allowed_axioms": [
         "propext"
       ]
+    },
+    {
+      "module": "VarietyGraph",
+      "source": "lean4/VarietyGraph.lean",
+      "receipt": "dag/derivations/integration/tfqm/variety_graph_verification.json",
+      "theorems_checked": 54,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClassicalActionWave",
+      "source": "lean4/ClassicalActionWave.lean",
+      "receipt": "dag/derivations/integration/tfqm/classical_action_wave_verification.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "RaveraDfmTree",
+      "source": "lean4/RaveraDfmTree.lean",
+      "receipt": "dag/derivations/integration/tfqm/ravera_dfm_tree_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -39508,7 +39538,8 @@
           "code/rust/checks/checks_g04/tests/test_local_tomography.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       }
     },
@@ -41070,7 +41101,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
-          "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md"
+          "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
+          "agda/README.md"
         ]
       }
     },
@@ -71827,7 +71859,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       }
     },
@@ -72452,7 +72485,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       }
     },
@@ -72477,7 +72511,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       }
     },
@@ -133442,6 +133477,164 @@
           "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
         ]
       }
+    },
+    {
+      "id": "DER-15100",
+      "code": "TFQM-VARIETY-GRAPH-SMALL-GRAPHS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Connected small graphs and marked-neighbourhood symmetry",
+      "statement": "On a symmetric, irreflexive Boolean adjacency table, TFQM and DER-332 marked-neighbourhood isomorphism are equivalent at every radius. For connected graphs, every distinct pair is separated at some radius if and only if all automorphisms are the identity. Every connected graph on 2, 3 or 4 vertices has a nonidentity automorphism. The connected six-vertex graph with edges 02, 03, 05, 12, 14 and 23 separates every distinct pair and has K_02 = 2, K_13 = 1 and R_0 = 2.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/VarietyGraph.lean",
+        "lean_module": "VarietyGraph",
+        "receipt_json": "dag/derivations/integration/tfqm/variety_graph_verification.json",
+        "lean_theorems": [
+          "within_iff_codex",
+          "indiff_iff_codex",
+          "within_zero",
+          "adj_irrefl",
+          "indiff_zero",
+          "k_ge_one",
+          "r_ge_one",
+          "isAut_symm",
+          "within_map",
+          "automorphism_indiff",
+          "within_mono",
+          "fin_sup",
+          "exists_all_within",
+          "aut_of_indiff_at_cover",
+          "aut_of_indiff_all",
+          "leibnizian_iff_trivial_automorphisms",
+          "within_one",
+          "path3_not_indiff_one",
+          "mem_allFns",
+          "mem_simpleAdjacencies",
+          "connected_cutOK",
+          "autCheck_sound",
+          "checkAll_sound",
+          "no_leibnizian_of_check",
+          "check_two",
+          "check_three",
+          "check_four",
+          "no_connected_leibnizian_2",
+          "no_connected_leibnizian_3",
+          "no_connected_leibnizian_4",
+          "within_iff",
+          "within_self",
+          "connected_of_reach",
+          "path3_connected",
+          "gk2_connected",
+          "path3_K01",
+          "mem_allFnsDep",
+          "indiffB_complete",
+          "not_indiff_of_B",
+          "gk2_indiff1_02",
+          "gk2_indiff1_45",
+          "gk2_r1",
+          "gk2_r2",
+          "gk2_not_indiff2_02",
+          "gk2_not_indiff1_13",
+          "gk2_K02",
+          "gk2_K13",
+          "gk2_leibnizian",
+          "gk2_not_vertex_transitive",
+          "kleast_exists",
+          "kleast_le",
+          "rleast_of_bound",
+          "gk2_R0",
+          "gk2_not_R0_one"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/src/variety_graph/lib.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/tfqm/variety_graph.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-15101",
+      "code": "TFQM-CLASSICAL-ACTION-WAVE-BRANCH-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Finite classical-action wave branch sums",
+      "statement": "On a supplied commutative ring with time and one spatial derivation and fixed coefficients I, h, mi and V, the doubled wave residual of a finite branch sum equals the sum of its individual residuals. The summed wave has zero residual exactly when the individual residuals sum to zero. In particular, a finite sum of zero-residual waves has zero residual.",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/ClassicalActionWave.lean",
+        "lean_module": "ClassicalActionWave",
+        "receipt_json": "dag/derivations/integration/tfqm/classical_action_wave_verification.json",
+        "lean_theorems": [
+          "residual_add",
+          "residual_sum",
+          "branch_sum_solves",
+          "branch_sum_solves_iff"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/src/classical_action_wave/lib.rs",
+          "code/rust/src/classical_action_wave/cases.rs",
+          "code/rust/src/classical_action_wave/wave.rs",
+          "code/rust/src/classical_action_wave/laurent.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/tfqm/classical_action_wave.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-15102",
+      "code": "TFQM-RAVERA-TRIANGLE-TREE-DRESSING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Rational matrix tree dressing on a rooted triangle",
+      "statement": "For rational 2-by-2 matrices on the triangle rooted at vertex 0 with tree links 01 and 12 and chord 02, fix the root gauge to the identity and supply right inverses for the two tree links and the two non-root gauge matrices. The prescribed ordered matrix dressing sends both gauged tree links to the identity and leaves the dressed chord equal to U02 * (U12_inv * U01_inv).",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/RaveraDfmTree.lean",
+        "lean_module": "RaveraDfmTree",
+        "receipt_json": "dag/derivations/integration/tfqm/ravera_dfm_tree_verification.json",
+        "lean_theorems": [
+          "mat2_mul_assoc",
+          "mat2_mul_id",
+          "spanning_tree_nonabelian_mat2_factorization"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/src/ravera_dfm/lib.rs",
+          "code/rust/src/ravera_dfm/main.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/tfqm/ravera_dfm_tree.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -182716,6 +182909,36 @@
       "to": "DER-10607",
       "kind": "extends_to",
       "note": "Adds the distinct-voice guard to the source-bound correction classifier."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15100",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core supplies S0_lean_core_host."
+    },
+    {
+      "from": "DER-332",
+      "to": "DER-15100",
+      "kind": "derives",
+      "note": "The equivalence of marked-neighbourhood predicates transfers the finite decision procedure and first-failure lemma."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15101",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core supplies S0_lean_core_host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15102",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core supplies S0_lean_core_host."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-15102",
+      "kind": "derives",
+      "note": "The constructive rational arithmetic laws give matrix associativity and the identity law."
     }
   ],
   "terms_catalog": {
@@ -182837,7 +183060,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 934,
+      "count": 937,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -182850,9 +183073,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 934 derived results (checked by 19289 constructive Lean 4.33.0 theorems across 682 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 937 derived results (checked by 19350 constructive Lean 4.33.19350 theorems across 685 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2588 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3640-node derivation DAG is explicitly typed as DERIVED (934), OWED (2696), or IMAGINED (10), all 19289 theorems across 682 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3643-node derivation DAG is explicitly typed as DERIVED (937), OWED (2696), or IMAGINED (10), all 19350 theorems across 685 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

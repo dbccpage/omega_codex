@@ -45983,3 +45983,39 @@ The Rust fixture supplies seed 20261115, the 27 submissions, trusted receipt reg
 
 - [DAG](../dag/derivation_dag.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md)
 - Terms: `ast06_shared_probe_fixture_terms` (from [OWE-8040](#owe-8040))
+
+<a id="der-15100"></a>
+
+## DER-15100 · Connected small graphs and marked-neighbourhood symmetry
+
+**DERIVED** · `LEAN4_VERIFIED` · Identity of presentations
+
+On a symmetric, irreflexive Boolean adjacency table, TFQM and DER-332 marked-neighbourhood isomorphism are equivalent at every radius. For connected graphs, every distinct pair is separated at some radius if and only if all automorphisms are the identity. Every connected graph on 2, 3 or 4 vertices has a nonidentity automorphism. The connected six-vertex graph with edges 02, 03, 05, 12, 14 and 23 separates every distinct pair and has K_02 = 2, K_13 = 1 and R_0 = 2.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/integration/tfqm/variety_graph.md) · [Lean](../lean4/VarietyGraph.lean) · [Lean receipt](../dag/derivations/integration/tfqm/variety_graph_verification.json) · [Rust module and tests](../code/rust/src/variety_graph/lib.rs)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [DER-332](#der-332)
+
+<a id="der-15101"></a>
+
+## DER-15101 · Finite classical-action wave branch sums
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+On a supplied commutative ring with time and one spatial derivation and fixed coefficients I, h, mi and V, the doubled wave residual of a finite branch sum equals the sum of its individual residuals. The summed wave has zero residual exactly when the individual residuals sum to zero. In particular, a finite sum of zero-residual waves has zero residual.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/integration/tfqm/classical_action_wave.md) · [Lean](../lean4/ClassicalActionWave.lean) · [Lean receipt](../dag/derivations/integration/tfqm/classical_action_wave_verification.json) · [Rust crate](../code/rust/src/classical_action_wave/Cargo.toml)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Overlap: [DER-11514](#der-11514)
+
+<a id="der-15102"></a>
+
+## DER-15102 · Rational matrix tree dressing on a rooted triangle
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+For rational 2-by-2 matrices on the triangle rooted at vertex 0 with tree links 01 and 12 and chord 02, fix the root gauge to the identity and supply right inverses for the two tree links and the two non-root gauge matrices. The prescribed ordered matrix dressing sends both gauged tree links to the identity and leaves the dressed chord equal to U02 * (U12_inv * U01_inv).
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/integration/tfqm/ravera_dfm_tree.md) · [Lean](../lean4/RaveraDfmTree.lean) · [Lean receipt](../dag/derivations/integration/tfqm/ravera_dfm_tree_verification.json) · [Rust dossier](../code/rust/src/ravera_dfm/Cargo.toml)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Built on: [TFQ-0617](#tfq-0617) · Overlap: [DER-64](#der-64)

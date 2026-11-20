@@ -1,0 +1,191 @@
+{
+  "verified": true,
+  "source": "lean4/VarietyGraph.lean",
+  "source_sha256": "1da0bdb05ee4944e017434cdc4045caf25d24efc4ba3c4abe6dd88af4fc70911",
+  "direct_imports": {
+    "lean4/WitnessedDifference/LeibnizianGraph.lean": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/LeibnizianGraph.lean": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 54,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "within_iff_codex": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indiff_iff_codex": [
+      "propext",
+      "Quot.sound"
+    ],
+    "within_zero": [],
+    "adj_irrefl": [],
+    "indiff_zero": [],
+    "k_ge_one": [],
+    "r_ge_one": [],
+    "isAut_symm": [],
+    "within_map": [],
+    "automorphism_indiff": [],
+    "within_mono": [],
+    "fin_sup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_all_within": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aut_of_indiff_at_cover": [],
+    "aut_of_indiff_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "leibnizian_iff_trivial_automorphisms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "within_one": [],
+    "path3_not_indiff_one": [
+      "propext"
+    ],
+    "mem_allFns": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_simpleAdjacencies": [
+      "propext",
+      "Quot.sound"
+    ],
+    "connected_cutOK": [
+      "propext",
+      "Quot.sound"
+    ],
+    "autCheck_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkAll_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_leibnizian_of_check": [
+      "propext",
+      "Quot.sound"
+    ],
+    "check_two": [
+      "propext"
+    ],
+    "check_three": [
+      "propext"
+    ],
+    "check_four": [
+      "propext"
+    ],
+    "no_connected_leibnizian_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_connected_leibnizian_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_connected_leibnizian_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "within_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "within_self": [],
+    "connected_of_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "path3_connected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_connected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "path3_K01": [
+      "propext"
+    ],
+    "mem_allFnsDep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indiffB_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_indiff_of_B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_indiff1_02": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_indiff1_45": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_r1": [
+      "propext"
+    ],
+    "gk2_r2": [
+      "propext"
+    ],
+    "gk2_not_indiff2_02": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_not_indiff1_13": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_K02": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_K13": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_leibnizian": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_not_vertex_transitive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kleast_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kleast_le": [],
+    "rleast_of_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_R0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gk2_not_R0_one": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

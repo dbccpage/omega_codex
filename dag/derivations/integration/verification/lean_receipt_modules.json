@@ -7204,6 +7204,40 @@
         "CognitiveWarfare.Papers009to014"
       ],
       "receipt": "dag/derivations/cw_migration/suppression_correction_verification.json"
+    },
+    {
+      "module": "VarietyGraph",
+      "namespace": "VarietyGraph.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LeibnizianGraph"
+      ],
+      "receipt": "dag/derivations/integration/tfqm/variety_graph_verification.json"
+    },
+    {
+      "module": "ClassicalActionWave",
+      "namespace": "ClassicalActionWave.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/tfqm/classical_action_wave_verification.json"
+    },
+    {
+      "module": "RaveraDfmTree",
+      "namespace": "RaveraDfmTree.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/integration/tfqm/ravera_dfm_tree_verification.json"
     }
   ]
 }

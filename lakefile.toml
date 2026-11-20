@@ -62,7 +62,11 @@ defaultTargets = [
   # Milestone 8 (finite black holes); core only, no Mathlib.
   "BlackHoles",
   # Milestone 4 (Born weights and the observer); core only, no Mathlib.
-  "BornObserver"
+  "BornObserver",
+  "TfqmTensorShift",
+  "VarietyGraph",
+  "ClassicalActionWave",
+  "RaveraDfmTree"
 ]
 
 [[lean_lib]]
@@ -1026,3 +1030,19 @@ roots = [
   # Diagonal retraction on Z[i] matrices (DER-12400); core only.
   "BornObserver.DiagonalRetraction"
 ]
+
+[[lean_lib]]
+name = "TfqmTensorShift"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "VarietyGraph"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "ClassicalActionWave"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "RaveraDfmTree"
+srcDir = "lean4"

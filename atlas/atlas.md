@@ -88,6 +88,28 @@ The synthetic trials are DER-10563 through DER-10567 in `CognitiveWarfare.Synthe
 
 The test civ builds the cognitive warfare actors and institutions up into a civilization of actors, institutions, claims and channels. Slice 1 is DER-10603 in `CognitiveWarfare.TestCiv.WitnessIndependence`: it counts the distinct declared observers upstream of a belief, so a thousand repeaters of one outlet that heard six sources go back to six observers. The count is provenance deduplication, not by itself signal independence; the general step budget is OWE-8035. Design note and proposed taxonomy: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
 
+## Theory of Finite Quantum Mechanics
+
+The [TFQM migration record](tfqm_migration.md) inventories the source Atlas,
+Rust workspace, Lean library, and DAG. The first slice brings over the exact
+tensor-composition witnesses and checks the controlled shift on finite indices
+in Lean. [Tensor composition crosswalk](../dag/derivations/integration/tfqm/tensor_composition.md)
+
+The graph-variety slice checks marked-neighbourhood symmetry and the connected
+cases on two, three, and four vertices [DER-15100]. Its independent Rust census
+replays the labelled cases through seven vertices.
+[Graph variety crosswalk](../dag/derivations/integration/tfqm/variety_graph.md)
+
+The classical-action wave slice checks how doubled residuals add across
+finite branch sums [DER-15101]. Its Rust package replays the retained
+Laurent-polynomial cases, including cancellation of two nonzero residuals.
+[Classical-action wave crosswalk](../dag/derivations/integration/tfqm/classical_action_wave.md)
+
+The Ravera dressing-field slice checks ordered matrix dressing on a rooted
+triangle [DER-15102]. Its separate Rust workspace replays the nine finite
+dossier examples against TFQM's pinned fixture.
+[Ravera dressing-field crosswalk](../dag/derivations/integration/tfqm/ravera_dfm_tree.md)
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b` and integrated directly into the canonical Omega Codex Atlas and derivation graph.
@@ -5739,6 +5761,9 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-10606 · Source-checking policies tie on the 27-case shared-schedule replay](atlas_claim_ledger.md#der-10606) | DERIVED | Unassigned | Yes |
 | [DER-10607 · The distinct-voice suppression classifier refuses self-blocking](atlas_claim_ledger.md#der-10607) | DERIVED | Unassigned | Yes |
 | [OWE-8040 · Supplied synthetic corpus and paired probe terms for AST-06](atlas_claim_ledger.md#owe-8040) | OWED | Unassigned | Yes |
+| [DER-15100 · Connected small graphs and marked-neighbourhood symmetry](atlas_claim_ledger.md#der-15100) | DERIVED | Identity of presentations | Yes |
+| [DER-15101 · Finite classical-action wave branch sums](atlas_claim_ledger.md#der-15101) | DERIVED | Physics and quantum comparisons | Yes |
+| [DER-15102 · Rational matrix tree dressing on a rooted triangle](atlas_claim_ledger.md#der-15102) | DERIVED | Physics and quantum comparisons | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

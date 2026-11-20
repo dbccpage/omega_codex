@@ -28,7 +28,8 @@ under `.lake/` before invoking the checker. See
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
 - Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
-- Languages: the repository is Rust and Lean only; it holds no Python. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/checks/` for the repository checks). The historical scripts under `audit/` are kept unchanged as records and are not run.
+- The main build and executable checks use Rust and Lean. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/checks/` for the repository checks). The historical scripts under `audit/` are kept as records.
+- [Cubical Agda](agda/README.md) has a standalone checker for the XOR presentation under OWE-350, with its own pinned tool and library.
 - Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
 - Local environment: no project dependency on PFP's environment.
 - CI: per-PR gates run through local-gate (`operations/cicd/gates.toml`); hosted Actions are not used.

@@ -114,3 +114,11 @@ run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/cognit
 paths = ["code/cognitive_warfare/src/identity_across_presentations.rs", "code/cognitive_warfare/tests/identity_across_presentations.rs", "code/cognitive_warfare/src/lib.rs", "code/cognitive_warfare/Cargo.toml", "code/cognitive_warfare/Cargo.lock", "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean", "dag/derivations/test_civ/**"]
 timeout = 600
 why = "DER-10604's Rust checks (test civ identity across presentations). code/cognitive_warfare is outside the code/rust workspace, so rust_build does not reach it."
+
+[[gate]]
+id = "tfqm_ravera_dfm"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/src/ravera_dfm/Cargo.toml"]
+paths = ["code/rust/src/ravera_dfm/**", "dag/derivations/evidence/ravera_dfm/dossier.json"]
+timeout = 600
+why = "Replay the imported exact dossier against its byte-pinned fixture with JSON insertion order isolated to this workspace."

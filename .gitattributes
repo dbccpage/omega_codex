@@ -454,3 +454,8 @@ dag/derivations/02_genesis/tfq_0501_runs_past_declared_bounds.md -text
 dag/derivations/02_genesis/tfq_0502_stream_at_four_items.md -text
 dag/derivations/02_genesis/tfq_0503_driver_b_seventh_event.md -text
 dag/derivations/02_genesis/tfq_0504_endogenous_demand_ob1.md -text
+
+# Keep TFQM graph-census fixtures and its historical mutation receipt byte-exact.
+dag/derivations/evidence/least_action/variety_graph_engine/** -text
+dag/derivations/evidence/least_action/classical_action_wave_engine/** -text
+dag/derivations/evidence/ravera_dfm/dossier.json -text

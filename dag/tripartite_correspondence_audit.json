@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3640 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 763 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2854 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3643 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 763 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2857 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 763 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 422 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 763 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 425 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2588 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3640,
+    "total_nodes": 3643,
     "perfected_count": 763,
     "conditionally_perfected_count": 23,
-    "non_perfected_count": 2854,
+    "non_perfected_count": 2857,
     "bucket_counts": {
-      "DERIVED": 934,
+      "DERIVED": 937,
       "OWED": 2696,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 884,
+      "lean_verified": 887,
       "lean_partial": 3,
       "lean_missing": 2753,
       "checks_present": 960,
-      "checks_missing": 2680,
+      "checks_missing": 2683,
       "gated_nodes": 330,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 422,
-      "prose_documented": 3640,
+      "rust_mechanized": 425,
+      "prose_documented": 3643,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 945
     },
-    "lean_formalized_total_theorems": 19289,
-    "lean_formalized_total_modules": 682,
+    "lean_formalized_total_theorems": 19350,
+    "lean_formalized_total_modules": 685,
     "unique_rust_checks": 646,
     "nodes_with_rust_checks_count": 960,
     "rust_verified": true,
-    "rust_files_present": 1354,
-    "rust_mechanized_nodes_count": 422
+    "rust_files_present": 1368,
+    "rust_mechanized_nodes_count": 425
   },
   "perfected_nodes": [
     "DER-52",
@@ -3696,7 +3696,10 @@
     "DER-10605",
     "DER-10606",
     "DER-10607",
-    "OWE-8040"
+    "OWE-8040",
+    "DER-15100",
+    "DER-15101",
+    "DER-15102"
   ],
   "nodes": [
     {
@@ -54026,9 +54029,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+            "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+            "dag/derivations/integration/tfqm/tensor_composition.md"
           ],
           "research_map_refs": [
             "N30",
@@ -56829,10 +56833,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
-            "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md"
+            "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
+            "agda/README.md"
           ],
           "research_map_refs": [
             "N11",
@@ -132475,9 +132480,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/tfqm/tensor_composition.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -134150,9 +134156,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/tfqm/tensor_composition.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -134217,9 +134224,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/tfqm/tensor_composition.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -282401,6 +282409,287 @@
         "defines_terms": [
           "ast06_shared_probe_fixture_terms"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15100",
+      "code": "TFQM-VARIETY-GRAPH-SMALL-GRAPHS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Connected small graphs and marked-neighbourhood symmetry",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "VarietyGraph",
+          "source_file": "lean4/VarietyGraph.lean",
+          "receipt_file": "dag/derivations/integration/tfqm/variety_graph_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 54,
+          "theorems": [
+            "within_iff_codex",
+            "indiff_iff_codex",
+            "within_zero",
+            "adj_irrefl",
+            "indiff_zero",
+            "k_ge_one",
+            "r_ge_one",
+            "isAut_symm",
+            "within_map",
+            "automorphism_indiff",
+            "within_mono",
+            "fin_sup",
+            "exists_all_within",
+            "aut_of_indiff_at_cover",
+            "aut_of_indiff_all",
+            "leibnizian_iff_trivial_automorphisms",
+            "within_one",
+            "path3_not_indiff_one",
+            "mem_allFns",
+            "mem_simpleAdjacencies",
+            "connected_cutOK",
+            "autCheck_sound",
+            "checkAll_sound",
+            "no_leibnizian_of_check",
+            "check_two",
+            "check_three",
+            "check_four",
+            "no_connected_leibnizian_2",
+            "no_connected_leibnizian_3",
+            "no_connected_leibnizian_4",
+            "within_iff",
+            "within_self",
+            "connected_of_reach",
+            "path3_connected",
+            "gk2_connected",
+            "path3_K01",
+            "mem_allFnsDep",
+            "indiffB_complete",
+            "not_indiff_of_B",
+            "gk2_indiff1_02",
+            "gk2_indiff1_45",
+            "gk2_r1",
+            "gk2_r2",
+            "gk2_not_indiff2_02",
+            "gk2_not_indiff1_13",
+            "gk2_K02",
+            "gk2_K13",
+            "gk2_leibnizian",
+            "gk2_not_vertex_transitive",
+            "kleast_exists",
+            "kleast_le",
+            "rleast_of_bound",
+            "gk2_R0",
+            "gk2_not_R0_one"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": "rust",
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/variety_graph/lib.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/tfqm/variety_graph.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15101",
+      "code": "TFQM-CLASSICAL-ACTION-WAVE-BRANCH-SUM",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Finite classical-action wave branch sums",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "ClassicalActionWave",
+          "source_file": "lean4/ClassicalActionWave.lean",
+          "receipt_file": "dag/derivations/integration/tfqm/classical_action_wave_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "residual_add",
+            "residual_sum",
+            "branch_sum_solves",
+            "branch_sum_solves_iff"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": "rust",
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/classical_action_wave/lib.rs",
+              "code/rust/src/classical_action_wave/cases.rs",
+              "code/rust/src/classical_action_wave/wave.rs",
+              "code/rust/src/classical_action_wave/laurent.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/tfqm/classical_action_wave.md"
+          ],
+          "research_map_refs": [
+            "N20",
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15102",
+      "code": "TFQM-RAVERA-TRIANGLE-TREE-DRESSING",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Rational matrix tree dressing on a rooted triangle",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "RaveraDfmTree",
+          "source_file": "lean4/RaveraDfmTree.lean",
+          "receipt_file": "dag/derivations/integration/tfqm/ravera_dfm_tree_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "mat2_mul_assoc",
+            "mat2_mul_id",
+            "spanning_tree_nonabelian_mat2_factorization"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": "rust",
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/ravera_dfm/lib.rs",
+              "code/rust/src/ravera_dfm/main.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/tfqm/ravera_dfm_tree.md"
+          ],
+          "research_map_refs": [
+            "N20",
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
         "open_bridge_dependencies": []
       }
     }
