@@ -67,7 +67,7 @@
         "InstantonDyonGas",
         "FoliatedFracton2Gauge"
       ],
-      "transfer": "pinned source"
+      "transfer": "source and historical package"
     },
     {
       "path": "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean",
@@ -111,17 +111,20 @@
         {
           "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
           "symbol": "unequal_three_term_cancellation",
-          "audited_name_in_matched_receipts": "MeronCharacter.unequal_three_term_cancellation"
+          "audited_name_in_matched_receipts": "MeronCharacter.unequal_three_term_cancellation",
+          "historical_package_axiom_list": []
         },
         {
           "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
           "symbol": "observable_doublet_counterexample",
-          "audited_name_in_matched_receipts": "MeronCharacter.observable_doublet_counterexample"
+          "audited_name_in_matched_receipts": "MeronCharacter.observable_doublet_counterexample",
+          "historical_package_axiom_list": []
         },
         {
           "id": "FSP-MASTER-DICHOTOMY-REFUTED",
           "symbol": "unequal_three_term_cancellation",
-          "audited_name_in_matched_receipts": "MeronCharacter.unequal_three_term_cancellation"
+          "audited_name_in_matched_receipts": "MeronCharacter.unequal_three_term_cancellation",
+          "historical_package_axiom_list": []
         }
       ],
       "receipts": [
@@ -168,17 +171,28 @@
         {
           "id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
           "symbol": "integral_sound",
-          "audited_name_in_matched_receipts": null
+          "audited_name_in_matched_receipts": null,
+          "historical_package_axiom_list": [
+            "propext",
+            "Quot.sound"
+          ]
         },
         {
           "id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
           "symbol": "integral_idempotent",
-          "audited_name_in_matched_receipts": null
+          "audited_name_in_matched_receipts": null,
+          "historical_package_axiom_list": [
+            "propext"
+          ]
         },
         {
           "id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
           "symbol": "integral_complete",
-          "audited_name_in_matched_receipts": null
+          "audited_name_in_matched_receipts": null,
+          "historical_package_axiom_list": [
+            "propext",
+            "Quot.sound"
+          ]
         }
       ],
       "receipts": [],
@@ -187,7 +201,7 @@
       "imports": [
         "Std"
       ],
-      "transfer": "source only"
+      "transfer": "source and historical package"
     },
     {
       "path": "lean4/BfCocycleObstruction.lean",
@@ -1672,5 +1686,230 @@
     }
   ],
   "citation_occurrences": 213,
-  "citation_occurrences_with_axiom_list": 197
+  "citation_occurrences_with_axiom_list": 197,
+  "citation_occurrences_with_either_named_audit": 200,
+  "historical_package": {
+    "source_revision": "93f5cd91c97a6b7b6b5602b0cf135bd47bd0f2a6",
+    "source_directory": "papers/core/fsp/lean4/",
+    "destination_directory": "atlas/archive/papers/core/fsp/lean4/",
+    "root": "FermionSignAll",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "distinct_archived_and_top_level_candidates": [
+      "FermionGinCore",
+      "MeronClusterInvolution",
+      "MeronCharacter",
+      "NormalFormLaws",
+      "FrustratedSpectrumObstruction"
+    ],
+    "additional_imports_in_top_level_aggregate_at_tfqm_pin": [
+      "ChiralSuperconductorCore",
+      "KitaevHoneycombCore",
+      "MajoranaGinCore",
+      "regge_wdw_core"
+    ],
+    "members": [
+      {
+        "package_file": "FermionSignAll.lean",
+        "git_blob": "fc23cb4b05a56a9bcb2a021915333a70dc3e0130",
+        "sha256": "d86d833204ee0cefd0486bd5cf9622844712608771854534daa4991d62706866",
+        "also_present_at_tfqm_pin": true,
+        "imports": [
+          "FermionSignCore",
+          "GenesisFspBridge",
+          "FermionGinCore",
+          "HaltingQuotient",
+          "MeronClusterInvolution",
+          "MeronCharacter",
+          "NormalFormLaws",
+          "BqnfSignPacket",
+          "FrustratedSpectrumObstruction",
+          "NonAbelianGaugeSigns",
+          "ReggePachnerWdw",
+          "ChiralAnomalyInflow",
+          "FqhLaughlinBraiding",
+          "FibonacciAnyonBraiding",
+          "IsingMajoranaBraiding",
+          "BfLinkedFluxBraiding",
+          "NonAbelianBfBraiding",
+          "Higher2GroupBraiding",
+          "Cobordism5dAnomaly",
+          "InstantonDyonGas",
+          "FoliatedFracton2Gauge"
+        ]
+      },
+      {
+        "package_file": "FermionSignCore.lean",
+        "git_blob": "229f50a1730c6d984e72804c92777fb6ba091c1d",
+        "sha256": "376f7797a73c61828d0ff606490ee59dcbd3aa92303acf357bbe14d4dab93ebc",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "GenesisFspBridge.lean",
+        "git_blob": "e7ccfc95bd004213c9ee721c48643202b317b065",
+        "sha256": "bd109329882ee65e8dcd97f392ba6cec72467bcb620bf2b440721c81405d8ffa",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "FermionGinCore.lean",
+        "git_blob": "94ba76dd4134c42fe3f35bd3815020983993b8e8",
+        "sha256": "256bae210455bd503809c9ef8a10e44b6692daa633ac8e13e253dcf78995d0b8",
+        "also_present_at_tfqm_pin": true,
+        "imports": []
+      },
+      {
+        "package_file": "HaltingQuotient.lean",
+        "git_blob": "edd79f2717a87c34526c521d8461e1eb700c71fb",
+        "sha256": "6aa75a1b86f92f17296c446878d4c19aee05c0ac72c2ed6b860bf7075e19a3cb",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "MeronClusterInvolution.lean",
+        "git_blob": "410c5df5803275136f81a3d9eafc54ab7e90f611",
+        "sha256": "82aec60d21a474e25be9f3c7f1165b201bb6b6e2a972f047b6ae88758ba4044f",
+        "also_present_at_tfqm_pin": true,
+        "imports": []
+      },
+      {
+        "package_file": "MeronCharacter.lean",
+        "git_blob": "66a5867a977ff3a4953646edad91e632bbe07fe0",
+        "sha256": "0252c6f943a0bdf6a9975a60cbc041c932c58fe9cf335fa3381f1c987b9e1870",
+        "also_present_at_tfqm_pin": true,
+        "imports": []
+      },
+      {
+        "package_file": "NormalFormLaws.lean",
+        "git_blob": "24f9536488eada035d1d51e12283532881f96476",
+        "sha256": "dc82b0698c3db4b4e7d61b75c69f150910e89a71cbfe6a14dcfec046b8e76021",
+        "also_present_at_tfqm_pin": true,
+        "imports": [
+          "Std"
+        ]
+      },
+      {
+        "package_file": "BqnfSignPacket.lean",
+        "git_blob": "6d471d2c610a65480a440d097d220ae24ad73368",
+        "sha256": "7e51effc229962d4962a07f2c9c35c92faa16fff98230fc3af36d32cf91abf82",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "FrustratedSpectrumObstruction.lean",
+        "git_blob": "64c3e588ca57c03de9977107f9a5b590575f8734",
+        "sha256": "85c88263bbce28035a35b9282b747a7e97959c514a66c3c49fa770d5db49f6cd",
+        "also_present_at_tfqm_pin": true,
+        "imports": []
+      },
+      {
+        "package_file": "NonAbelianGaugeSigns.lean",
+        "git_blob": "aeedfd3e03d23692a8bb61b049fa382a40d245f1",
+        "sha256": "0b55498377028aff4ea5d29781b11c32766a87fe4143e8c40c85f2be2299f71d",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "ReggePachnerWdw.lean",
+        "git_blob": "4199bf36ef016e71bb396a42805de1debf4aabd1",
+        "sha256": "c94837ecc7a6d6cd27f722a9a09b6c1bae8b903259dd0fd9e937f847a6be6ce7",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "ChiralAnomalyInflow.lean",
+        "git_blob": "b93b66f0b93ae8f171c2df3ed5e6bce71423bfb0",
+        "sha256": "bb832416f1b7ce56f8803d324ae354e65a11fa5967303a019db0de07ee1e4dd9",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "FqhLaughlinBraiding.lean",
+        "git_blob": "4ec030a66f180ef54b0d49da33e296a4d25b581d",
+        "sha256": "430e3a06e878fdcf1c658b6dd72b7a0ed77eed0e5a7d534a0d20d6f6a3995003",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "FibonacciAnyonBraiding.lean",
+        "git_blob": "8e052aa7d968d05887f746cb561ed1bd23a56667",
+        "sha256": "3dfacffd17b6e2118b69fe531470ad01457ce76de8fa094f0b53b5aff4eddbf7",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "IsingMajoranaBraiding.lean",
+        "git_blob": "a5c6424639a8b9c0d108fc92713e154876a1c4d7",
+        "sha256": "956504492be198acc3ea1f16513b18cfa8f0ecd125df87f040cdbc8b8a267b06",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "BfLinkedFluxBraiding.lean",
+        "git_blob": "e34ba37e043040df3e3506ed459d6a30f823d754",
+        "sha256": "d5e7f0c7a41706348a68332ce8d2c0eada473a61fa76ab5120443e2529e7a97f",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "NonAbelianBfBraiding.lean",
+        "git_blob": "4cba6e1a7954248ac9437b31154b5e8eed5968fe",
+        "sha256": "b1417d7eea1d52200abb4d1fd7e9d265f78250d290adce48560677475d8b2ee5",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "Higher2GroupBraiding.lean",
+        "git_blob": "7c7068fa87f6ac7bfcbf12d71f07d5bca02c8231",
+        "sha256": "c2afe2980d17b24592401664e58ac043486104db4712c9dce4c2aadcfdbfd654",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "Cobordism5dAnomaly.lean",
+        "git_blob": "114190b7e9102dd7c6b97933b0fb706e789ebcb8",
+        "sha256": "41f34ac718aa668edcdb3fd44d371f995548fec1e027c546bd2a35297899af92",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "InstantonDyonGas.lean",
+        "git_blob": "d93a0be9459cf5f81463019a7849ea20299578ef",
+        "sha256": "a601ed158ced42e487c35027b79cf0af5bfc5b5bd406e565c685e6aa1f1c6d0d",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "FoliatedFracton2Gauge.lean",
+        "git_blob": "ef2393f9a6767ea6560c881ed74e90b1c58085b9",
+        "sha256": "f01a14d4812e883b86dab07643720686856340423b4e26291cfad1323aa4e6c0",
+        "also_present_at_tfqm_pin": false,
+        "imports": []
+      },
+      {
+        "package_file": "lakefile.lean",
+        "git_blob": "2f0af517f70b48f00c30f0624f42c8935ec768cb",
+        "sha256": "1b9395afc62f6d967f5f62baf2acd13708d8c184ede9709c479816c87aff203a",
+        "also_present_at_tfqm_pin": false
+      },
+      {
+        "package_file": "lake-manifest.json",
+        "git_blob": "961b7f27bc6aadcee607a8fbb5108f0a7fdd5265",
+        "sha256": "1915c5fc39b6b81b4dd5b73123d1358e54da8043a5a0ee05f7ab085950cadece",
+        "also_present_at_tfqm_pin": false
+      },
+      {
+        "package_file": "lean-toolchain",
+        "git_blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
+        "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+        "also_present_at_tfqm_pin": false
+      },
+      {
+        "package_file": "axiom_report.txt",
+        "git_blob": "a685262d6af1d10e062f49a51f63e1ca6b45d1a8",
+        "sha256": "3d2e0af273b52d5827288e476d1d50916cc8555b9adb6d944f46fab802834604",
+        "also_present_at_tfqm_pin": false
+      }
+    ]
+  }
 }
