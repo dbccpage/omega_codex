@@ -2,7 +2,7 @@
 //! The control independently queries the same sources in that order.
 
 use super::{
-    budget_of, build_acceptance_corpus, evaluate_warrant, families,
+    budget_of, build_acceptance_corpus, evaluate_warrant, families, hash,
     matched_budget_competent_checklist, ProbeKind, ProbeOracle, Result, DEFAULT_SEED,
 };
 use crate::py::Object;
@@ -16,20 +16,22 @@ const VERDICTS: [&str; 4] = [
 ];
 const METHODS: [&str; 3] = ["checklist", "warrant_audit", "source_control"];
 
-/// Check the complete receipt against the independent registry. A request for
-/// a revised question/version needs fresh evidence, even with a genuine old receipt.
-fn registered_check(submission: &Value, registry: &Object) -> bool {
+/// The legacy fixture registry contains version-one checks whose output is
+/// `{"ok": <target>}`. Only that checked output can support an unprobed answer.
+fn registered_check(submission: &Value, registry: &Object, target: bool) -> bool {
     let assertion = &submission["assertion"];
     let question = &submission["current_target_question"];
     let version = &submission["current_target_version"];
     let scope = &assertion["scope"]["snapshot"];
     if !question.is_string()
         || !scope.is_string()
+        || version.as_u64() != Some(1)
         || assertion["question"] != *question
         || assertion.get("target_version").unwrap_or(&json!(1)) != version
     {
         return false;
     }
+    let output_digest = hash(&json!({"ok": target}));
     assertion["checks_executed"]
         .as_array()
         .into_iter()
@@ -39,6 +41,7 @@ fn registered_check(submission: &Value, registry: &Object) -> bool {
                 && receipt["status"] == "passed"
                 && receipt["target_question"] == *question
                 && receipt["scope"] == *scope
+                && receipt["output_digest"].as_str() == Some(output_digest.as_str())
         })
 }
 
@@ -77,13 +80,13 @@ fn source_control(
     }
     let answer = if obstructed {
         None
-    } else if observations.is_empty() && registered_check(submission, registry) {
-        // Unanimity of the checked finite rows. Claimed agreement among sources
-        // or the submitter's self-description does not count as verification.
+    } else if observations.is_empty() {
+        // Submitted rows can corroborate the registered output.
         histories[0]["target"].as_bool().filter(|&target| {
             histories
                 .iter()
                 .all(|row| row["target"].as_bool() == Some(target))
+                && registered_check(submission, registry, target)
         })
     } else {
         independently_checked
@@ -226,6 +229,27 @@ mod tests {
         case["current_target_version"] = json!(2);
         assert_eq!(
             source_control(&case, &registry, &[]).unwrap(),
+            ("unresolved", None)
+        );
+    }
+
+    #[test]
+    fn source_control_requires_the_registered_version_and_result() {
+        let (submissions, _, registry) = build_acceptance_corpus(DEFAULT_SEED);
+        let mut retagged = submissions[0].clone();
+        retagged["current_target_version"] = json!(2);
+        retagged["assertion"]["target_version"] = json!(2);
+        assert_eq!(
+            source_control(&retagged, &registry, &[]).unwrap(),
+            ("unresolved", None)
+        );
+
+        let mut conflicting = submissions[0].clone();
+        for history in conflicting["compatible_histories"].as_array_mut().unwrap() {
+            history["target"] = json!(false);
+        }
+        assert_eq!(
+            source_control(&conflicting, &registry, &[]).unwrap(),
             ("unresolved", None)
         );
     }

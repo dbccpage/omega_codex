@@ -4,7 +4,7 @@
 
 ## AST-06 source-checking control
 
-The fixed seed `20261115` generates 27 synthetic cases covering ten acceptance patterns. The calibration and held-out splits have disjoint provenance families. The control receives the same submission and trusted execution registry as the warrant policy. It reissues the warrant policy's probe sequence with fresh accounting in the same case and budget. It checks complete receipt identity and scope against the trusted registry and requires a current question and version for an unprobed decision. It can decide on a Boolean reply from an independent probe. It refuses an identified disagreement, a constant emission across changing counterfactual targets, or a case that lacks both kinds of evidence. An empty compatible family produces a scope or inconsistency refusal. Grading uses the fixture labels after the decisions.
+The fixed seed `20261115` generates 27 synthetic cases covering ten acceptance patterns. The calibration and held-out splits have disjoint provenance families. The control receives the same submission and trusted execution registry as the warrant policy. It reissues the warrant policy's probe sequence with fresh accounting in the same case and budget. An unprobed decision requires a registered version-one fixture receipt for the current question and scope. The unanimous submitted answer must match the registered output digest. It can decide on a Boolean reply from an independent probe. It refuses an identified disagreement, a constant emission across changing counterfactual targets, or a case that lacks both kinds of evidence. An empty compatible family produces a scope or inconsistency refusal. Grading uses the fixture labels after the decisions.
 
 Warrant and control verdicts agreed on every case. They made five decisions for seven units on calibration and ten decisions for twelve units on held-out evaluation. Each policy spent the same number of units on each individual case. The process probes in that schedule can support attribution for the warrant policy. This control was evaluated on verdicts.
 
@@ -43,7 +43,7 @@ cargo run --offline --locked --manifest-path code/cognitive_warfare/Cargo.toml -
 cargo run --offline --locked --manifest-path code/cognitive_warfare/Cargo.toml --bin replay_papers_009_011
 ```
 
-The focused Rust run passed 43 tests and one compile-fail doctest on Rust 1.99.0. The Papers 009–011 replay reproduced four committed JSON receipts and the axiom reports for 45 declarations on Lean 4.35.0.
+The focused Rust run passed 44 tests and one compile-fail doctest on Rust 1.99.0. The Papers 009–011 replay reproduced four committed JSON receipts and the axiom reports for 45 declarations on Lean 4.35.0.
 
 Use the repository's pinned Lean 4.33.0 for the follow-up closure. The scratch outputs will be written under `$env:TEMP`.
 
