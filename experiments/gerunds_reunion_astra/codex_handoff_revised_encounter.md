@@ -4,6 +4,8 @@ The [consolidated encounter](next_ten_targets/next_ten_consolidated.md) records 
 
 **Where to resume.** The stationary case M and the faithful, timely command policy passed the scoped checks. For a different itinerary, supply the new worldlines and repeat the clock and light-path calculation. For overrides or losses, specify their joint law and score every issued trial at the receiving gate. A physical trial would also need measured timing uncertainty and link performance. The wider trajectory and experiential questions remain OWE-11003 and OWE-11004. [Schedule](derivations/encounter_schedule.md) · [Policy](derivations/encounter_payoff.md) · [Independent challenge](derivations/encounter_falsification.md)
 
+The subsequent [Living Decision derivation](derivations/living_decision_derivation.md) gives C the source cue and puts the interlock at Bob. It resolves the post-cue action rule for that schedule and locates the open experiential question in A’s revision of the arrival prediction. The [replay receipt](derivations/living_decision_receipt.json) records the two implementations.
+
 The plan retains Jeremy's local pair, camera observer, and distant Bob, and the original reunion question. The [historical handoff](docs/historical_codex_handoff_revised_encounter.md) records Grok's supplied source inventory and the earlier matrix calculation. The [source inventory](docs/source_inventory.json) locates those preserved files in the consolidated directory.
 
 ## What changes

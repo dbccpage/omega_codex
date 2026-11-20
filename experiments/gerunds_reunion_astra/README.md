@@ -1,6 +1,6 @@
 # Reunion after unequal durations
 
-Read the [paper](paper.md), then use the [claim ledger](paper_claim_ledger.md) to trace its results and limits. The [change log](paper_change_log.md) records the revisions. The [shared encounter](next_ten_targets/next_ten_consolidated.md) gives the current result, its terms and the remaining questions.
+Read the [paper](paper.md), then use the [claim ledger](paper_claim_ledger.md) to trace its results and limits. The [change log](paper_change_log.md) records the revisions. [The Living Decision](derivations/living_decision_derivation.md) derives how the crew’s evidence about Bob’s deadline changes its best action. The [ten-target consolidation](next_ten_targets/next_ten_consolidated.md) records the earlier case M and its evidence.
 
 | Folder | Contents |
 | --- | --- |

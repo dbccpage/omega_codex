@@ -217,6 +217,14 @@ a coordination advantage of \(1/10\) over the local classical maximum. The `T06R
 
 In case M the controller on S1 receives both sealed action packets by coordinate second 430. A and B have 92.12 local seconds to attend, disagree and decide. Bob has about 96.04. The conservative bounds on arrival after the opposing latch are 197 and 205 coordinate seconds. A deliberately early disclosure defeats isolation. C receives a 98-source-second sequence in 96 local seconds, inside the 97-second recording gate. The equal-rate comparison predicts a missed gate. The metric calculation, finite Lean inequalities, all-trial policy and independent challenges are separately auditable. [Schedule](derivations/encounter_schedule.md) · [Payoff](derivations/encounter_payoff.md) · [Independent checks](derivations/encounter_falsification.md)
 
+### The Living Decision
+
+In the second worked encounter C first creates a green/red optical cue at the inner station. A and B on S1 have 50.18 minutes of proper time to interpret it and decide. Bob has 99.87 seconds on S3. Even a direct copy reaches Bob about 2.45 hours after his commitment. In a flat comparison that preserves the radius labels and programmed proper-clock deadlines, the cue arrives 20.69 minutes before his cutoff. An interlock at Bob’s station can receive both commands and the original inputs before it acts.
+
+Bob follows a contingency agreed in advance. With the authenticated cue he computes the product of the two inputs. Without it he measures his qubit. If the crew wrongly predicts communication and sends zero, its success probability in the curved schedule is 1/2. Correcting that prediction and using T06 gives 17/20. The separate noncommunicating classical optimum is 3/4.
+
+After recognizing input zero or one, respectively, measuring is strictly preferable when the crew’s conditional credence that Bob has the cue is below 3/8 or 4/9. The derivation optimizes over every binary measurement on its one qubit for the fixed state, Bob procedure and mission objective. Fear, endorsement and what it is to apprehend the reason remain open. [Full derivation](derivations/living_decision_derivation.md) · [Lean and Rust receipt](derivations/living_decision_receipt.json)
+
 ## 10. Verification record, checker defects, and repository pins
 
 Evidence kinds follow [final_team_report.md](docs/final_team_report.md) and stay partitioned throughout:
