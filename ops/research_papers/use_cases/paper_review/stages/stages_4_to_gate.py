@@ -14,8 +14,8 @@ import sys
 import tempfile
 from typing import Any, Dict, List, Optional, Tuple
 
-import omega_engine_research_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
-from omega_engine_research_papers.domain.rules.pandoc_build_rules import (
+import ops.research_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
+from ops.research_papers.domain.rules.pandoc_build_rules import (
     describe_missing_glyphs,
     parse_missing_glyphs,
 )
@@ -43,7 +43,7 @@ def run_stage_4(paper_dir: pathlib.Path, dev_only: bool = False) -> StageResult:
         res.status = "FAIL"
         res.errors.append(f"Notebook replay dependencies unavailable: {exc}")
         return res
-    kernel_python = pathlib.Path(os.environ.get("OMEGA_REVIEW_KERNEL_PYTHON", sys.executable)).resolve()
+    kernel_python = pathlib.Path(os.environ.get("OMEGA_REVIEW_KERNEL_PYTHON", sys.executable)).absolute()
     if not kernel_python.is_file():
         res.status = "FAIL"
         res.errors.append(f"Configured notebook kernel interpreter does not exist: {kernel_python}")

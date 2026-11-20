@@ -18,7 +18,7 @@ import yaml
 
 CATALOG_VERSION = "omega.paper-republication-checklist.v1"
 CATALOG_ORIGIN = "canonical A-I obligations from omega-paper-review-swarm"
-DEFAULT_SOURCE = "omega_engine_research_papers/domain/models/republication_checklist.yaml"
+DEFAULT_SOURCE = "ops/research_papers/domain/models/republication_checklist.yaml"
 
 
 class CheckMethod(str, Enum):
@@ -229,10 +229,10 @@ class RepublicationChecklistCatalog:
 
         # Search candidates
         this_dir = Path(__file__).resolve().parent
-        repo_root = this_dir.parents[2]
+        package_root = this_dir.parents[1]
         candidates = [
             this_dir / "republication_checklist.yaml",
-            repo_root / "omega_engine_research_papers" / "use_cases" / "paper_review" / "republication_checklist.yaml",
+            package_root / "use_cases" / "paper_review" / "republication_checklist.yaml",
         ]
         for candidate in candidates:
             if candidate.is_file():

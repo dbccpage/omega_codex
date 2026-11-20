@@ -1,172 +1,129 @@
-#!/usr/bin/env python3
-"""Unified CLI for governance-research-paper-edit-publish.
-
-Commands:
-  scaffold           Create a new canonical paper package from template
-  align              Align an existing paper package with canonical tools
-  rebuild            Harmonize derived artifacts (figures, census, manifests, zip)
-  verify             Run full omega-paper-review-swarm review
-  republication-gate Run Stage Ω 52-point republication gate
-  publish            Harmonize and verify gate readiness for Zenodo deposit
-
-AuthorityEffect: None.
-"""
+"""Edition lifecycle using the imported Anomalon rebuild and review stages."""
 
 from __future__ import annotations
 
 import argparse
 import json
+import subprocess
 import sys
+from dataclasses import asdict
 from pathlib import Path
+from typing import Any
 
+from ...domain.rules.ports import PaperRulesUnavailableError
+from ...domain.swarms.deliberation import ConsensusStatus
 from .rebuild import rebuild_package
-from .scaffold import align_paper_package, scaffold_paper_package
 
 
-def _configure_console_utf8() -> None:
-    for stream in (sys.stdout, sys.stderr):
-        reconfigure = getattr(stream, "reconfigure", None)
-        if reconfigure is not None:
-            try:
-                reconfigure(encoding="utf-8")
-            except (OSError, ValueError):
-                pass
+def _write_receipt(receipt: dict[str, Any], output: Path | None) -> None:
+    rendered = json.dumps(receipt, indent=2)
+    if output is not None:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with output.open("x", encoding="utf-8", newline="\n") as stream:
+            stream.write(rendered + "\n")
+    print(rendered)
 
 
-def main() -> int:
-    _configure_console_utf8()
-    parser = argparse.ArgumentParser(
-        description="Unified CLI for Paper Edition, Harmonization, and Republication"
-    )
-    subparsers = parser.add_subparsers(dest="subcommand", required=True)
+def _run_woland(args: argparse.Namespace, monograph: Path, output: Path | None) -> int:
+    root = args.runtime_root.resolve(strict=True)
+    python = args.runtime_python.absolute()
+    if not python.is_file():
+        raise FileNotFoundError(f"Woland Python interpreter not found: {python}")
+    if not (root / "omega_engine_research_papers/__main__.py").is_file():
+        raise ValueError("The Woland runtime root must contain the Anomalon paper package.")
+    if output is not None and output.is_relative_to(root):
+        raise ValueError("Write the swarm review receipt outside the runtime checkout.")
+    command = [
+        str(python), "-E", "-B", "-m", "omega_engine_research_papers", "run-swarm",
+        "--paper-path", str(monograph), "--id", args.id, "--json",
+    ]
+    if args.ledger is not None:
+        command.extend(["--ledger", str(args.ledger.resolve(strict=True))])
+    try:
+        process = subprocess.run(command, cwd=root, stdout=subprocess.PIPE, timeout=900)
+    except subprocess.TimeoutExpired as error:
+        raise ValueError("Woland review timed out.") from error
+    if process.returncode != 0:
+        raise ValueError(f"Woland review exited with status {process.returncode}.")
+    receipt = json.loads(process.stdout.decode("utf-8"))
+    if not isinstance(receipt, dict) or receipt.get("status") not in tuple(ConsensusStatus):
+        raise ValueError("Woland returned an invalid review receipt.")
+    if receipt["status"] == ConsensusStatus.CONSENSUS_REACHED and (
+        not receipt.get("woland_receipt_id") or receipt.get("routing_terminal") != "CheckPassed"
+    ):
+        raise ValueError("The Woland consensus receipt lacks an accepted terminal result.")
+    _write_receipt(receipt, output)
+    return 0 if receipt["status"] == ConsensusStatus.CONSENSUS_REACHED else 1
 
-    # scaffold
-    scaffold_p = subparsers.add_parser("scaffold", help="Scaffold a new paper package from template")
-    scaffold_p.add_argument("--dest", required=True, help="Destination directory path")
-    scaffold_p.add_argument("--slug", required=True, help="Paper slug (lowercase, e.g. coda_gtla)")
-    scaffold_p.add_argument("--title", required=True, help="Full monograph title")
-    scaffold_p.add_argument("--layer", default="FOC", help="CODA operational layer (default: FOC)")
-    scaffold_p.add_argument("--subtitle", help="Descriptive subtitle")
-    scaffold_p.add_argument("--date", help="Publication date YYYY-MM-DD")
 
-    # align
-    align_p = subparsers.add_parser("align", help="Align existing paper package with canonical tools")
-    align_p.add_argument("--paper-path", required=True, help="Paper package directory")
-
-    # rebuild
-    rebuild_p = subparsers.add_parser("rebuild", help="Harmonize derived artifacts (figures, census, manifests, zip)")
-    rebuild_p.add_argument("--paper-path", required=True, help="Paper package directory")
-    rebuild_p.add_argument("--verbose", action="store_true", help="Print verbose execution log")
-
-    # verify
-    verify_p = subparsers.add_parser("verify", help="Run omega-paper-review-swarm review")
-    verify_p.add_argument("--paper-path", required=True, help="Paper package directory")
-    verify_p.add_argument("--output", help="Output path for review receipt JSON")
-
-    # republication-gate
-    gate_p = subparsers.add_parser("republication-gate", help="Run Stage Ω 52-point republication gate")
-    gate_p.add_argument("--paper-path", required=True, help="Paper package directory")
-    gate_p.add_argument("--output", help="Output path for gate receipt JSON")
-
-    # publish
-    publish_p = subparsers.add_parser("publish", help="Harmonize and verify readiness for deposit")
-    publish_p.add_argument("--paper-path", required=True, help="Paper package directory")
-    publish_p.add_argument("--output", help="Output path for publication envelope receipt JSON")
-
-    args = parser.parse_args()
-
-    if args.subcommand == "scaffold":
-        dest = Path(args.dest)
-        created = scaffold_paper_package(
-            dest_dir=dest,
-            slug=args.slug,
-            title=args.title,
-            layer=args.layer,
-            subtitle=args.subtitle,
-            publication_date=args.date,
-        )
-        print(f"OK: Scaffolded paper package '{args.slug}' at {dest} ({len(created)} files)")
-        return 0
-
-    elif args.subcommand == "align":
-        paper_dir = Path(args.paper_path)
-        synced = align_paper_package(paper_dir)
-        print(f"OK: Aligned {paper_dir.name} ({len(synced)} actions)")
-        for s in synced:
-            print(f"  - {s}")
-        return 0
-
-    elif args.subcommand == "rebuild":
-        paper_dir = Path(args.paper_path)
-        res = rebuild_package(paper_dir, verbose=args.verbose)
+def run_lifecycle(args: argparse.Namespace) -> int:
+    if args.edition == "rebuild":
+        result = rebuild_package(args.paper_path, verbose=args.verbose)
         if not args.verbose:
-            print(json.dumps(res, indent=2))
-        return 0 if res["success"] else 1
+            _write_receipt(result, None)
+        return 0 if result["success"] else 1
 
-    elif args.subcommand == "verify":
-        # Import paper_review cli run_all
-        from omega_engine_research_papers.use_cases.paper_review.cli import run_all
-        receipt = run_all(
-            paper_path_input=args.paper_path,
-            output_path=args.output,
-            verbose=True,
-        )
-        return 0 if receipt.overall_status == "PASS" else 1
+    from ..paper_review.stages.common import resolve_paper_paths
 
-    elif args.subcommand == "republication-gate":
-        from omega_engine_research_papers.use_cases.paper_review.cli import (
-            resolve_paper_paths,
-            run_republication_gate,
-        )
-        paper_dir, monograph = resolve_paper_paths(args.paper_path)
-        gate = run_republication_gate(paper_dir, monograph)
-        print(json.dumps(gate.details, indent=2))
-        return 0 if gate.status == "PASS" else 1
+    paper_dir, monograph = resolve_paper_paths(str(args.paper_path.resolve()))
+    output = args.output.resolve() if args.output is not None else None
+    if output is not None:
+        if output.is_relative_to(paper_dir):
+            raise ValueError("Write the receipt outside the paper package.")
+        if output.exists():
+            raise FileExistsError(f"Choose a new receipt path: {output}")
 
-    elif args.subcommand == "publish":
-        paper_dir = Path(args.paper_path)
-        print(f"Step 1: Harmonizing derived release artifacts for {paper_dir.name}...")
-        rebuild_res = rebuild_package(paper_dir, verbose=True)
-        if not rebuild_res["success"]:
-            print("FAIL: Rebuild and harmonization failed prior to gate.")
+    if args.edition == "swarm-review":
+        return _run_woland(args, monograph, output)
+
+    try:
+        if args.edition == "verify":
+            from ..paper_review.stages.orchestrator import run_all
+
+            review = run_all(str(monograph), auto_rebuild=False, digest=False)
+            _write_receipt(asdict(review), output)
+            return 0 if review.overall_status == "PASS" else 1
+
+        from ..paper_review.stages.stages_4_to_gate import run_republication_gate
+
+    except ModuleNotFoundError as error:
+        if error.name != "yaml":
+            raise
+        raise ValueError("Paper review requires PyYAML. Install ops/research_papers/requirements.txt.") from error
+    except PaperRulesUnavailableError as error:
+        _write_receipt({"status": "BLOCKED", "errors": [str(error)], "authority_effect": "None"}, output)
+        return 1
+
+    if args.edition == "publish":
+        rebuilt = rebuild_package(paper_dir)
+        if not rebuilt["success"]:
+            _write_receipt({"status": "BLOCKED", "authority_effect": "None", "rebuild": rebuilt}, output)
             return 1
 
-        print("Step 2: Executing Stage Ω Severe Zenodo Republication Referee Gate...")
-        from omega_engine_research_papers.use_cases.paper_review.cli import (
-            resolve_paper_paths,
-            run_republication_gate,
-        )
-        p_dir, monograph = resolve_paper_paths(str(paper_dir))
-        gate = run_republication_gate(p_dir, monograph)
-
-        if gate.status != "PASS":
-            print(f"FAIL: Republication gate rejected package: {gate.status}")
-            for err in gate.errors:
-                print(f"  - {err}")
-            return 1
-
-        print("Step 3: Emitting Zenodo publication envelope receipt...")
-        receipt_data = {
+    try:
+        gate = run_republication_gate(paper_dir, monograph, args.evidence)
+    except PaperRulesUnavailableError as error:
+        _write_receipt({"status": "BLOCKED", "errors": [str(error)], "authority_effect": "None"}, output)
+        return 1
+    if args.edition == "publish" and gate.status == "PASS":
+        _write_receipt({
             "receipt_schema": "omega.paper_publication_envelope.v1",
-            "paper_dir": str(p_dir),
+            "paper_dir": str(paper_dir),
             "monograph": str(monograph),
             "gate_status": gate.status,
             "promotion_firewall": "READY_FOR_AUTHOR_SIGN_OFF",
             "authority_effect": "None",
-        }
-        if args.output:
-            out_p = Path(args.output).resolve()
-            out_p.parent.mkdir(parents=True, exist_ok=True)
-            out_p.write_text(json.dumps(receipt_data, indent=2), encoding="utf-8")
-            print(f"OK: Publication envelope receipt written to {out_p}")
-        else:
-            print(json.dumps(receipt_data, indent=2))
+        }, output)
+    else:
+        _write_receipt(asdict(gate), output)
+    return 0 if gate.status == "PASS" else 1
 
-        print("HALTED at human-promotion-firewall: Deposit ready for human author review and Zenodo upload.")
-        return 0
 
-    return 0
+def main() -> int:
+    from ...controllers.codex_cli import main as codex_main
+
+    return codex_main(["edition", *sys.argv[1:]])
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

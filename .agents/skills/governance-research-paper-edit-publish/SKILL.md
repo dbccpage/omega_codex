@@ -1,6 +1,6 @@
 ---
 name: governance-research-paper-edit-publish
-description: "Scaffold or align a research paper package in Omega Codex and run local deposit preflight."
+description: "Create, rebuild, verify, or prepare a research paper for author sign-off in Omega Codex."
 status: canonical
 operad_source_colours: ["Paper"]
 operad_target_colour: "Receipt"
@@ -21,4 +21,4 @@ py -3.12 -m ops.research_papers preflight --paper-path "paper directory"
 
 The recovered template is in [paper_template](../../../ops/research_papers/kits/paper_template/README.md). Use [the layout reference](references/paper_template_layout.md) to review generated files. Align adds missing assets and preserves authored files.
 
-Read the preflight receipt before proceeding. Full rebuild, swarm review, republication, and upload require their original Anomalon workflows. The references in this skill capture the upstream procedures for those workflows.
+After editing the manuscript, follow the [rebuild and review procedure](../../../ops/research_papers/README.md#rebuild-and-review). Use the `edition rebuild`, `edition verify`, and `edition republication-gate` commands for local checks. Use `edition publish` to prepare a local author-signoff receipt. The [Woland command](../../../ops/research_papers/README.md#woland-paper-review) uses a configured Anomalon runtime.

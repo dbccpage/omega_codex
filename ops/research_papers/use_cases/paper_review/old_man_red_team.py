@@ -73,12 +73,13 @@ class OldManRedTeam:
     def __init__(self, repo_root: Optional[pathlib.Path] = None, output_dir: Optional[pathlib.Path] = None):
         self.repo_root = repo_root or _find_repo_root()
         self.output_dir = output_dir or (self.repo_root / "_ic/nga/omc_dags")
-        self.output_dir.mkdir(parents=True, exist_ok=True)
 
     def audit_paper(
         self,
         paper_dir: pathlib.Path,
         monograph_path: Optional[pathlib.Path] = None,
+        *,
+        write_report: bool = True,
     ) -> OldManAuditResult:
         paper_dir = paper_dir.resolve()
         if not paper_dir.is_dir():
@@ -339,7 +340,9 @@ class OldManRedTeam:
         }
 
         # Write single JSON line
-        jsonl_path.write_text(json.dumps(audit_record) + "\n", encoding="utf-8")
+        if write_report:
+            self.output_dir.mkdir(parents=True, exist_ok=True)
+            jsonl_path.write_text(json.dumps(audit_record) + "\n", encoding="utf-8")
 
         return OldManAuditResult(
             timestamp_utc=now_utc,
@@ -358,7 +361,7 @@ class OldManRedTeam:
             authority_effect="None",
             charitable_steelman=charitable_steelman,
             gate_details=gate_details,
-            jsonl_path=str(jsonl_path),
+            jsonl_path=str(jsonl_path) if write_report else "",
             markdown_path="",
         )
 

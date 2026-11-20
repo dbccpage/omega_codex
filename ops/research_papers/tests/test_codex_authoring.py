@@ -42,7 +42,10 @@ class PaperAuthoringTests(unittest.TestCase):
             "--title", title, "--date", "2026-11-20",
         )
         self.assertEqual(status, 0, output)
-        self.assertIn(title, (destination / "paper_one_monograph.md").read_text(encoding="utf-8"))
+        manuscript = (destination / "paper_one_monograph.md").read_text(encoding="utf-8")
+        self.assertIn(title, manuscript)
+        self.assertNotIn(r"\\[", manuscript.splitlines())
+        self.assertNotIn(r"\\]", manuscript.splitlines())
         metadata = json.loads((destination / "zenodo_metadata.json").read_text(encoding="utf-8"))
         self.assertEqual(metadata["title"], title)
         tomllib.loads((destination / "pyproject.toml").read_text(encoding="utf-8"))

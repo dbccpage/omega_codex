@@ -8,6 +8,7 @@ from __future__ import annotations
 import os
 import pathlib
 import re
+from dataclasses import asdict
 from typing import Any, Dict, List, Optional, Tuple
 
 from ..checklist import CACHES, audit
@@ -17,12 +18,6 @@ from .models import StageResult
 
 def run_stage_0(paper_dir: pathlib.Path, monograph: pathlib.Path) -> StageResult:
     res = StageResult(0, "preflight_and_envelope_purity", "PASS")
-    repo_root = paper_dir
-    while repo_root.parent != repo_root:
-        if (repo_root / ".git").exists():
-            break
-        repo_root = repo_root.parent
-
     # 1. Path length check (Win32 <= 250 chars)
     deep_paths: List[str] = []
     skipped = set(CACHES) | {"_recovered"}
@@ -44,32 +39,21 @@ def run_stage_0(paper_dir: pathlib.Path, monograph: pathlib.Path) -> StageResult
             res.errors.append(f"Deposit impurity: forbidden directory '{d}' present in paper root.")
             res.status = "BLOCKED"
 
-    # 3. Run paper_preflight.py if monograph exists
-    if monograph.exists():
-        preflight_script = repo_root / "omega_engine_research_papers" / "use_cases" / "paper_iteration" / "paper_preflight.py"
-        if not preflight_script.exists():
-            preflight_script = repo_root / "omega_engine_operations" / "use_cases" / "paper_iteration" / "paper_preflight.py"
-        if preflight_script.exists():
-            code, stdout, stderr = _run_cmd(
-                [sys.executable, str(preflight_script), "--json", str(monograph)],
-                cwd=repo_root,
-            )
-            try:
-                pf_data = json.loads(stdout)
-                for finding in pf_data.get("findings", []):
-                    msg = f"[{finding.get('gate', 'unknown')}] {finding.get('message', '')} (line {finding.get('line', '?')})"
-                    if finding.get("severity") == "BLOCK":
-                        res.errors.append(msg)
-                        res.status = "BLOCKED"
-                    else:
-                        res.warnings.append(msg)
-                res.details["preflight_verdict"] = pf_data.get("verdict", "UNKNOWN")
-            except Exception as e:
-                if code != 0:
-                    res.errors.append(f"paper_preflight failed (exit {code}): {stderr or stdout or e}")
-                    res.status = "BLOCKED"
-        else:
-            res.warnings.append(f"Preflight script not found at {preflight_script}")
+    # 3. Manuscript checks
+    if monograph.is_file():
+        from ...paper_iteration.paper_preflight import BLOCK, run_gates
+
+        findings = run_gates(monograph)
+        for finding in findings:
+            message = f"[{finding.gate}] {finding.message} (line {finding.line})"
+            if finding.severity == BLOCK:
+                res.errors.append(message)
+                res.status = "BLOCKED"
+            else:
+                res.warnings.append(message)
+        res.details["preflight_verdict"] = (
+            "BLOCKED" if any(finding.severity == BLOCK for finding in findings) else "PASSED"
+        )
     else:
         res.errors.append(f"Monograph markdown not found at {monograph}")
         res.status = "BLOCKED"
@@ -94,7 +78,7 @@ def run_stage_0(paper_dir: pathlib.Path, monograph: pathlib.Path) -> StageResult
 
     # 5. Deterministic Typed Gate Engine (26 fully-typed domain rules)
     try:
-        from ..paper_gate_engine import PaperGateEngine
+        from ...paper_gate_engine import PaperGateEngine
         gate_engine = PaperGateEngine()
         gate_receipt = gate_engine.evaluate_directory(paper_dir)
         res.details["typed_gate_rules"] = {
@@ -104,6 +88,8 @@ def run_stage_0(paper_dir: pathlib.Path, monograph: pathlib.Path) -> StageResult
             "failed": gate_receipt.failed_rules_count,
             "blockers": gate_receipt.blocker_count,
         }
+        if gate_receipt.overall_status != "PASS":
+            res.status = "BLOCKED"
         for r in gate_receipt.rule_results:
             for f in r.findings:
                 msg = f"[{r.rule_id}] {f.message}"
@@ -156,13 +142,14 @@ def run_stage_1(paper_dir: pathlib.Path, monograph: pathlib.Path) -> StageResult
 
     # Swarm Member: Old Man ChatGPT Red Team (Seven Natural Science Adversarial Gates)
     try:
-        from .old_man_red_team import OldManRedTeam
+        from ..old_man_red_team import OldManRedTeam
         elder = OldManRedTeam()
-        omc_res = elder.audit_paper(paper_dir, monograph)
+        omc_res = elder.audit_paper(paper_dir, monograph, write_report=False)
         res.details["old_man_verdict"] = omc_res.verdict
         res.details["old_man_dual_witness"] = omc_res.dual_witness_status
-        res.details["old_man_report_md"] = omc_res.markdown_path
-        res.details["old_man_report_jsonl"] = omc_res.jsonl_path
+        report = asdict(omc_res)
+        del report["markdown_path"], report["jsonl_path"]
+        res.details["old_man_report"] = report
         res.details["old_man_survived"] = omc_res.what_survived
 
         if omc_res.verdict == "NO_GO":
@@ -194,23 +181,6 @@ def run_stage_2(paper_dir: pathlib.Path) -> StageResult:
     # If lakefile exists, run lake build
     code, stdout, stderr = _run_cmd(["lake", "build"], cwd=lean_dir, timeout=300)
     if code != 0:
-        # On Windows, Git for Windows fails with "$GIT_DIR too big" on paths > 200 chars.
-        # Check if an explicit short-path build mirror is configured via OMEGA_LEAN_MIRROR_DIR.
-        mirror_env = os.environ.get("OMEGA_LEAN_MIRROR_DIR")
-        if mirror_env and sys.platform == "win32":
-            short_mirror = pathlib.Path(mirror_env)
-            if short_mirror.is_dir() and (short_mirror / "lakefile.lean").is_file():
-                for lean_file in lean_dir.glob("*.lean"):
-                    (short_mirror / lean_file.name).write_bytes(lean_file.read_bytes())
-                code_m, stdout_m, stderr_m = _run_cmd(["lake", "build"], cwd=short_mirror, timeout=300)
-                if code_m == 0:
-                    res.details["lake_build"] = f"PASS (short-path mirror {short_mirror})"
-                    lake_temp = lean_dir / ".lake"
-                    if lake_temp.exists():
-                        import shutil
-                        shutil.rmtree(lake_temp, ignore_errors=True)
-                    return res
-
         res.errors.append(f"lake build failed (exit {code}); historical axiom reports cannot replace a current build: {(stdout + chr(10) + stderr)[-4000:]}")
         res.status = "FAIL"
     else:

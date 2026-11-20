@@ -37,6 +37,12 @@ def _render_template(source: Path, replacements: dict[str, str]) -> bytes:
     except UnicodeDecodeError:
         return raw
 
+    if source.name == "_template_monograph.md":
+        # The recovered template uses doubled backslashes on display-math fences.
+        # Pandoc's spine reader expects recognized math nodes in generated papers.
+        for fence in (r"\\[", r"\\]"):
+            content = re.sub(r"(?m)^" + re.escape(fence) + r"(?=\r?$)", "$$", content)
+
     def substitute(match: re.Match[str]) -> str:
         placeholder = match.group()
         if placeholder not in replacements:

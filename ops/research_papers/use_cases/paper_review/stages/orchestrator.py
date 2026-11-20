@@ -65,7 +65,7 @@ def run_all(
         st6 = cli_mod.run_stage_6(paper_dir, [st0, st1, st2, st3, st4, st5], verbose=verbose)
 
         receipt.stages = [st0, st1, st2, st3, st4, st5, st6]
-        blocked_count = sum(1 for s in receipt.stages if s.status in ("BLOCKED", "FAIL"))
+        blocked_count = sum(1 for s in receipt.stages if s.status not in ("PASS", "NOT_APPLICABLE"))
 
         if blocked_count == 0:
             if verbose:
@@ -76,7 +76,7 @@ def run_all(
             if verbose:
                 print(f"[omega-paper-review-swarm] Round {round_index} encountered {blocked_count} blocked/failed stage(s). Initiating harmonization pass...")
             try:
-                from omega_engine_research_papers.use_cases.paper_edition.rebuild import (
+                from ops.research_papers.use_cases.paper_edition.rebuild import (
                     rebuild_package,
                 )
                 rebuild_res = rebuild_package(paper_dir, verbose=verbose)
@@ -93,7 +93,7 @@ def run_all(
 
     total_errors = sum(len(s.errors) for s in receipt.stages)
     total_warnings = sum(len(s.warnings) for s in receipt.stages)
-    blocked_count = sum(1 for s in receipt.stages if s.status in ("BLOCKED", "FAIL"))
+    blocked_count = sum(1 for s in receipt.stages if s.status not in ("PASS", "NOT_APPLICABLE"))
 
     if blocked_count > 0:
         receipt.overall_status = "NEEDS_REVISION"
@@ -105,10 +105,10 @@ def run_all(
             "total_errors": total_errors,
             "total_warnings": total_warnings,
             "rounds_executed": round_index,
-            "remediation_route": f"python -m omega_engine_research_papers.use_cases.paper_edition.cli rebuild --paper-path {paper_dir}",
+            "remediation_route": f"python -m ops.research_papers edition rebuild --paper-path {paper_dir}",
             "obstruction_report": {
                 "status": "TERMINAL_OBSTRUCTION",
-                "blocked_stages": [f"Stage {s.stage_index} ({s.stage_name})" for s in receipt.stages if s.status in ("BLOCKED", "FAIL")],
+                "blocked_stages": [f"Stage {s.stage_index} ({s.stage_name})" for s in receipt.stages if s.status not in ("PASS", "NOT_APPLICABLE")],
                 "unresolved_errors": [err for s in receipt.stages for err in s.errors],
                 "required_work": (
                     "Automated review and harmonization exhausted fuel without resolving all gates. "
@@ -127,7 +127,7 @@ def run_all(
             "total_errors": 0,
             "total_warnings": total_warnings,
             "rounds_executed": round_index,
-            "remediation_route": f"python -m omega_engine_research_papers.use_cases.paper_edition.cli rebuild --paper-path {paper_dir}",
+            "remediation_route": f"python -m ops.research_papers edition rebuild --paper-path {paper_dir}",
         }
 
     if output_path:

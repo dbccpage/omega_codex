@@ -21,18 +21,18 @@ from pathlib import Path, PurePosixPath
 
 import yaml
 
-from omega_engine_research_papers.domain.rules.pandoc_build_rules import (
+from ops.research_papers.domain.rules.pandoc_build_rules import (
     describe_missing_glyphs,
     find_asterisk_list_items,
     find_md004_suppressions,
     parse_missing_glyphs,
 )
-import omega_engine_research_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
-from omega_engine_research_papers.use_cases.paper_iteration.paper_preflight import (
+import ops.research_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
+from ops.research_papers.use_cases.paper_iteration.paper_preflight import (
     gate_mechanism_inventory,
 )
 
-from omega_engine_research_papers.domain.models.republication_checklist import (
+from ops.research_papers.domain.models.republication_checklist import (
     get_checklist_catalog,
 )
 

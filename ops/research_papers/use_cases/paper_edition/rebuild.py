@@ -9,7 +9,6 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import hashlib
-import os
 import re
 import shutil
 import subprocess
@@ -21,8 +20,8 @@ from enum import Enum
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
-import omega_engine_research_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
-from omega_engine_research_papers.domain.rules.pandoc_build_rules import (
+import ops.research_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
+from ops.research_papers.domain.rules.pandoc_build_rules import (
     describe_missing_glyphs,
     parse_missing_glyphs,
 )
@@ -338,19 +337,6 @@ def _execute_lean_step(paper_dir: Path, py_runner: List[str], res: RebuildPackag
     # Execute lake build
     cmd = list(ExecutionConstants.LAKE_BUILD_CMD)
     code, stdout, stderr = _run(cmd, cwd=lean_dir, timeout=ExecutionConstants.LEAN_BUILD_TIMEOUT_SEC)
-
-    # If build failed on Windows, check for an explicitly configured short-path mirror
-    if code != 0 and sys.platform == "win32":
-        mirror_env = os.environ.get("OMEGA_LEAN_MIRROR_DIR")
-        if mirror_env:
-            short_mirror = Path(mirror_env)
-            if short_mirror.is_dir() and (short_mirror / PaperPackagePaths.LAKEFILE_LEAN).is_file():
-                for lean_file in lean_dir.glob(f"*{ManuscriptPatterns.EXT_LEAN}"):
-                    (short_mirror / lean_file.name).write_bytes(lean_file.read_bytes())
-                code, stdout, stderr = _run(cmd, cwd=short_mirror, timeout=ExecutionConstants.LEAN_BUILD_TIMEOUT_SEC)
-                lake_temp = lean_dir / ".lake"
-                if lake_temp.exists():
-                    shutil.rmtree(lake_temp, ignore_errors=True)
 
     if code != 0:
         err_snippet = (stdout + "\n" + stderr)[-ExecutionConstants.MAX_ERROR_CHARS_LEAN:]
