@@ -15,6 +15,16 @@ A desk can possess the correct answer, send a faithful report and still leave a 
 | [Locating a stalled correction across review rounds](locating_a_stalled_correction.md) | For seven serial desks, batching changes the exact diagnosis cost from seven to four to three. Passage receipts alone cannot reveal masked faults. |
 | [Matching warrant to mandate in an institutional audit](matching_warrant_to_mandate.md) | Separate totals bound readiness. Naming the answer cases yields an exact lookup price for learning the overlap, while execution requires its own evidence. |
 
+## Combined drafts
+
+| Manuscript | Reading copy | Inherited result | Contribution of the combined draft |
+|---|---|---|---|
+| [What can an institutional audit establish?](synthesis/institutional_audit.md) | [PDF](synthesis/institutional_audit.pdf) | Margin bounds, grant lookups, ordered search, parity and vertex covers. | One eight-case register prices counts and identities under different starting records. A rectangle criterion distinguishes two equal-marginal custody layouts. |
+| [What must survive a handoff?](synthesis/handoff.md) | [PDF](synthesis/handoff.pdf) | Four reliable anchors and ten fixed requests for the six-word dictionary, affine recovery and pair-docket feedback. | Immediate retry costs D + f, giving six requests for that dictionary. Three dockets asking whether a file has a particular label require three binary response functions. |
+| [Stopping after an uninformative or revealing failure](synthesis/stopping_with_disclosure.md) | [PDF](synthesis/stopping_with_disclosure.pdf) | The finite-horizon baseline, its certificates and the 8/9 example. | A payoff correspondence with ski rental and the exact two-probe disclosure curve for every reward V ≥ 2. Priority remains open. |
+
+The [worked-example checks](../../../code/rust/src/cognitive_warfare/tests/paper_synthesis.rs) and [adaptive audit checks](../../../code/rust/src/cognitive_warfare/tests/institutional_interfaces.rs) run with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test paper_synthesis --test institutional_interfaces`. Each also compiles directly with `rustc --edition=2021 --test` and requires only the standard library.
+
 ## Editions and evidence
 
 Each manuscript develops a separate comparison from the earlier editions. Memory is priced in reusable bits, process attribution in trusted inspections, pursuit in regret, a council finding in authenticated returns, interpretation in named anchors, and duplicate detection in distinguishable histories. The final four studies price message width, teaching replies, diagnostic taps and case joins. Each gives a proof and a finite check with a stated comparison class. None estimates the frequency of a mechanism in a human population.
