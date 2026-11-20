@@ -44,7 +44,7 @@ pyo3 = { version = "0.29", optional = true }
 
 [[test]]
 name = "mub_normalized_triples"
-path = "../../tests/mub/test_target_3_normalized_triples.rs"
+path = "../../../tests/mub/test_target_3_normalized_triples.rs"
 
 [dev-dependencies]
 syn = { version = "2", features = ["full", "visit"] }

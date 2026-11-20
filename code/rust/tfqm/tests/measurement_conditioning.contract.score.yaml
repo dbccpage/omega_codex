@@ -1,0 +1,274 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/tests/measurement_conditioning.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/tests/measurement_conditioning.rs",
+      "sha256": "6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Integration and boundary refusal tests for ResidualLedger, sector_probability, condition, and diagonal Luders update agreement.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-measurement-conditioning-tests-v1",
+    "evidence": [
+      {
+        "path": "code/rust/tests/measurement_conditioning.rs",
+        "sha256": "6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959"
+      },
+      {
+        "path": "code/rust/src/qm/campaigns/sector_conditioning.rs",
+        "sha256": "4ab8d3130ea73c0e355562cc40e3a39a4b852fc7941ca20a620982454e31a7e0"
+      },
+      {
+        "path": "code/rust/src/qm/campaigns/residual_density.rs",
+        "sha256": "e85b4b0bd63874a501004189a5a2087051a36c29a5e2f2da081f00eae548f639"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Checks exact sector_probability (including P(empty)=0 and P(full)=1), condition renormalization and idempotence, diagonal Luders update parity, and NullSector / SectorLength / invalid-ledger refusals.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Integration and negative-control test suite for sector_conditioning and residual_density.",
+    "role": "test suite",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959",
+    "subject": "code/rust/tests/measurement_conditioning.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1623,
+      "original_paths": [
+        "code/rust/tests/measurement_conditioning.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/measurement_conditioning.rs\",\n    \"sha256\": \"6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/measurement_conditioning.rs\",\n      \"sha256\": \"6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482\",\n  \"subject\": \"code/rust/tests/measurement_conditioning.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/measurement_conditioning.rs",
+          "sha256": "6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/tests/measurement_conditioning.rs",
+            "sha256": "6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482",
+        "subject": "code/rust/tests/measurement_conditioning.rs"
+      },
+      "sha256": "06c5ad3c996912df865acdc80072fe4cedb4a80d624771a050c9271fb74c3b6f"
+    },
+    {
+      "bytes": 1990,
+      "original_paths": [
+        "code/rust/tests/measurement_conditioning.contract.score.yaml#measurement-conditioning-2026-11-18-l4d"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/measurement_conditioning.rs\",\n    \"sha256\": \"6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Integration and boundary refusal tests for ResidualLedger, sector_probability, condition, and diagonal Luders update agreement.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-measurement-conditioning-tests-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/measurement_conditioning.rs\",\n      \"sha256\": \"6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/campaigns/sector_conditioning.rs\",\n      \"sha256\": \"4ab8d3130ea73c0e355562cc40e3a39a4b852fc7941ca20a620982454e31a7e0\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/campaigns/residual_density.rs\",\n      \"sha256\": \"e85b4b0bd63874a501004189a5a2087051a36c29a5e2f2da081f00eae548f639\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Checks exact sector_probability (including P(empty)=0 and P(full)=1), condition renormalization and idempotence, diagonal Luders update parity, and NullSector / SectorLength / invalid-ledger refusals.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Integration and negative-control test suite for sector_conditioning and residual_density.\",\n  \"role\": \"test suite\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959\",\n  \"subject\": \"code/rust/tests/measurement_conditioning.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/measurement_conditioning.rs",
+          "sha256": "6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Integration and boundary refusal tests for ResidualLedger, sector_probability, condition, and diagonal Luders update agreement.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-measurement-conditioning-tests-v1",
+        "evidence": [
+          {
+            "path": "code/rust/tests/measurement_conditioning.rs",
+            "sha256": "6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959"
+          },
+          {
+            "path": "code/rust/src/qm/campaigns/sector_conditioning.rs",
+            "sha256": "4ab8d3130ea73c0e355562cc40e3a39a4b852fc7941ca20a620982454e31a7e0"
+          },
+          {
+            "path": "code/rust/src/qm/campaigns/residual_density.rs",
+            "sha256": "e85b4b0bd63874a501004189a5a2087051a36c29a5e2f2da081f00eae548f639"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Checks exact sector_probability (including P(empty)=0 and P(full)=1), condition renormalization and idempotence, diagonal Luders update parity, and NullSector / SectorLength / invalid-ledger refusals.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Integration and negative-control test suite for sector_conditioning and residual_density.",
+        "role": "test suite",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959",
+        "subject": "code/rust/tests/measurement_conditioning.rs"
+      },
+      "sha256": "df99552dc7b24b1deff0648deeb1dc6c946961a2acccf8ec41598cb255196bc7"
+    }
+  ],
+  "current_contract": "df99552dc7b24b1deff0648deeb1dc6c946961a2acccf8ec41598cb255196bc7",
+  "current_scoring": "2d1166325c0af1ffff55b18d752a5ad3a801f826743d51f44d38f6fc8b2a16ba",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1598,
+      "original_paths": [
+        "code/rust/tests/measurement_conditioning.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/measurement_conditioning.rs\",\n    \"sha256\": \"6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/measurement_conditioning.rs\",\n      \"sha256\": \"6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Numerical\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/measurement_conditioning.rs",
+          "sha256": "6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/measurement_conditioning.rs",
+            "sha256": "6ea7646325d9551f872e64162e5e1057393c48a67202d6e0c0fee26e33a36482"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Numerical",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "7407b71ad40267df53d44d1415f4584c924a4d6a4eeb9e921d6f49dcb612b6b1"
+    },
+    {
+      "bytes": 2404,
+      "original_paths": [
+        "code/rust/tests/measurement_conditioning.contract.score.yaml#measurement-conditioning-2026-11-18-l4d"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/measurement_conditioning.rs\",\n    \"sha256\": \"6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959\"\n  },\n  \"assessment_id\": \"measurement-conditioning-2026-11-18-l4d\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Header and PROVENANCE declare Origin, Claim, and AuthorityEffect None.\",\n    \"G2\": \"Exact Rational and GaussianRat arithmetic only; float tokens are explicitly refused.\",\n    \"G3\": \"Typed refusals cover ConditioningError::NullSector on empty and zero-weight sectors, ConditioningError::SectorLength mismatches, invalid ResidualLedger weights, and i64 overflow.\",\n    \"G4\": \"Four executed tests (unit_certificate, integration_library, e2e_discharge, negative_refusals) plus 4 internal oracle mutation kills pass under cargo test --locked.\",\n    \"G5\": \"Short bounded functions with zero compiler warnings.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-18T20:56:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/measurement_conditioning.rs\",\n      \"sha256\": \"6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/campaigns/sector_conditioning.rs\",\n      \"sha256\": \"4ab8d3130ea73c0e355562cc40e3a39a4b852fc7941ca20a620982454e31a7e0\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/campaigns/residual_density.rs\",\n      \"sha256\": \"e85b4b0bd63874a501004189a5a2087051a36c29a5e2f2da081f00eae548f639\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Integration and refusal suite exercising sector_probability, condition, diagonal Luders parity, NullSector/SectorLength refusals, and 4 oracle mutants.\",\n  \"open_higher_grade_findings\": [\n    \"No external source-level mutation campaign was run on the test harness itself.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/measurement_conditioning.rs",
+          "sha256": "6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959"
+        },
+        "assessment_id": "measurement-conditioning-2026-11-18-l4d",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Header and PROVENANCE declare Origin, Claim, and AuthorityEffect None.",
+          "G2": "Exact Rational and GaussianRat arithmetic only; float tokens are explicitly refused.",
+          "G3": "Typed refusals cover ConditioningError::NullSector on empty and zero-weight sectors, ConditioningError::SectorLength mismatches, invalid ResidualLedger weights, and i64 overflow.",
+          "G4": "Four executed tests (unit_certificate, integration_library, e2e_discharge, negative_refusals) plus 4 internal oracle mutation kills pass under cargo test --locked.",
+          "G5": "Short bounded functions with zero compiler warnings."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-18T20:56:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/measurement_conditioning.rs",
+            "sha256": "6eb564d6fd8a6ae8a747b4216c439a09abcc38d2e749391c38f54aa46ee33959"
+          },
+          {
+            "path": "code/rust/src/qm/campaigns/sector_conditioning.rs",
+            "sha256": "4ab8d3130ea73c0e355562cc40e3a39a4b852fc7941ca20a620982454e31a7e0"
+          },
+          {
+            "path": "code/rust/src/qm/campaigns/residual_density.rs",
+            "sha256": "e85b4b0bd63874a501004189a5a2087051a36c29a5e2f2da081f00eae548f639"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Integration and refusal suite exercising sector_probability, condition, diagonal Luders parity, NullSector/SectorLength refusals, and 4 oracle mutants.",
+        "open_higher_grade_findings": [
+          "No external source-level mutation campaign was run on the test harness itself."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "2d1166325c0af1ffff55b18d752a5ad3a801f826743d51f44d38f6fc8b2a16ba"
+    }
+  ]
+}

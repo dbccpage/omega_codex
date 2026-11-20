@@ -46,7 +46,7 @@ pub fn compiled_source_sha256() -> BTreeMap<&'static str, String> {
         ),
         (
             "code/rust/Cargo.lock",
-            include_bytes!("../../../../Cargo.lock"),
+            include_bytes!("../../../../../tfqm/Cargo.lock"),
         ),
     ];
     inputs
