@@ -1,5 +1,21 @@
 # Change log for *When does classical action give an exact quantum wave?*
 
+## 20 November 2026 · Reviewed manuscript 0.3
+
+Section 1.1 identifies the position-dependent transported prefactor and the single tested ray per source as the distinguishing terms of the converse. It compares the result with Semiz–Düztaş, Makri–Miller and de Gosson–Hiley. Priority remains open. Section 5.1 now derives the distance minimized over global phase and labels the fixed-phase figure. [Manuscript](paper.md)
+
+The supplement reproduces the reviewer’s full 27-result receipt against all seven original input hashes. Its edition ZIP preserves repository paths for the paper, Rust crate and fixtures, Lean source dependencies and verification records. The archive records the exact source commit and per-file digests. The Rust snapshot supplied for review is identified separately. [Reproduction instructions](TEST_READY.md)
+
+## 20 November 2026 · Full manuscript 0.2
+
+Consolidated the TFQM Rust import in the Omega workspace crate and preserved its original Cargo manifest alongside Omega’s active manifest. The paper now includes a copy of the complete crate with its own Cargo lockfile. Both copies use the original DAG fixtures. [Paper crate](code/rust/Cargo.toml) · [Replay instructions](TEST_READY.md)
+
+The local quartic result now sits inside a classification theorem. For stationary real $C^4$ potentials on a line, regular direct branches with flat initial momentum weight are exact for every source at short times precisely for potentials of degree at most two. The second coefficient excludes a genuine cubic. The introduction positions this result against Semiz and Düztaş’s time-only prefactor theorem. [Theorem 3.1](paper.md#point-source-classification)
+
+The Gaussian preparation now has a sharp initial Hilbert-norm error rate, a full overlap formula and a two-panel figure. The box and step arguments retain their source-measure and interface terms. The appendix gives an independent endpoint-action computation of the new coefficients. [Gaussian comparison](paper.md#gaussian-error) · [Endpoint calculation](paper.md#endpoint-check)
+
+Added a reader’s guide, a machine-readable counterpart to the claim ledger and executable reproduction instructions. CAW-01 through CAW-12 keep their earlier meanings. CAW-13 through CAW-16 identify the classification, short-time coefficients, norm estimate and Gaussian benchmark. The full edition adds a 15-quantity symbolic receipt alongside the earlier 103-test Rust receipt. [Structured claims](paper_claim_ledger.yaml) · [Reproduction](TEST_READY.md)
+
 ## 20 November 2026 · First standalone Omega manuscript
 
 Jeremy H. Carroll · Working draft 0.1

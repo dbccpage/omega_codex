@@ -1,0 +1,2 @@
+# Retain the TFQM papers and their Markdown hard breaks.
+*.md -text whitespace=-blank-at-eol,cr-at-eol

@@ -1,0 +1,12 @@
+CODA-{{PAPER_SLUG}} axiom dependency report
+Verification date: {{PUBLICATION_DATE}}
+Lean toolchain: leanprover/lean4:v4.34.0-rc1
+Build result: lake build exited 0.
+Inspection result: actual #print axioms output from successful Lean invocation(s).
+Scope: Named declaration census for {{PAPER_SLUG}}.
+Declarations listed: 1
+Declarations with no axioms: 1
+Declarations with axiom dependencies: 0
+Distinct axioms: none
+
+'theorem_monotonic_descent' does not depend on any axioms

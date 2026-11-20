@@ -1,0 +1,37 @@
+{
+  "schema": "anomalon.skill_garden.content_lock.v1",
+  "authority_effect": "None",
+  "why": "Both runbooks declare chapter 13 locked in prose. Nothing parsed either file, so on 2026-08-31 the next change edited two of its rows and only a human reviewer objected. These digests make the declaration checkable. Unlocking requires UNLOCK:<lock_id> in the commit message AND a re-lock; a token alone will not pass.",
+  "locks": [
+    {
+      "lock_id": "runbook-template-s13",
+      "path": "omega_engine_product_planning_office/_project_anomalon_codename_woland/runbooks/_RUNBOOK_TEMPLATE.md",
+      "section": {
+        "kind": "heading",
+        "start": "## 13. Anomalon residual ledger -- LOCKED",
+        "end": null
+      },
+      "hash_mode": "CanonicalLF",
+      "byte_length": 1275,
+      "sha256": "22cd76ab9512a4a3cde0aceb74fc70647b1de47f400c38535120b25052651cad",
+      "locked_at": "2026-08-31",
+      "locked_by": "human",
+      "reason": "This chapter is locked for the next review."
+    },
+    {
+      "lock_id": "runbook-symbol-game-s13",
+      "path": "omega_engine_product_planning_office/_project_anomalon_codename_woland/runbooks/symbol_game/RUNBOOK.md",
+      "section": {
+        "kind": "heading",
+        "start": "## 13. Anomalon residual ledger -- LOCKED",
+        "end": null
+      },
+      "hash_mode": "CanonicalLF",
+      "byte_length": 4036,
+      "sha256": "b654675283dec4096bcd2e28efbfd21323a947524b3c8d21b6ca4bb3e875c448",
+      "locked_at": "2026-08-31",
+      "locked_by": "human",
+      "reason": "Locked for the next review."
+    }
+  ]
+}

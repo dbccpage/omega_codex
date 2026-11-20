@@ -1,0 +1,92 @@
+{
+  "scope": "Five review controls. Fresh Python and two Rust suites. Earlier Lean results belong to their recorded sources.",
+  "checked_at_utc": "2026-11-20T12:27:52.604995+00:00",
+  "baseline_receipt_sha256": "a2f4641aba73bc63a58c601426536c072c103189956d1344bbbcd45e7458c76d",
+  "core": {
+    "revision": "23a2fad6e94a3a1e8ea118c6e875c637311d118b",
+    "path": "code/rust/src/spine/information/no_signalling_core.rs",
+    "sha256": "291ac3a1632884430d634f42eb37a92acce7dccdde01b149689793848a5d68c3"
+  },
+  "source_sha256": {
+    "code/python/replay.py": "53f708d59d115b7e361b6b71c3370afad4c05556e4434f927147cbaf4bbd9723",
+    "code/python/test_replay.py": "21a36cd71c59e1311c29d8b610c55e4f095c836816979365b3bd8f38b9494727",
+    "scripts/replay_decision_review.py": "2114e21acd60e715f26d9a2d19475fdd7da641b93218f2b8e7fef83a768ceaf4",
+    "code/rust/tests/living_decision.rs": "fa3c1ff452122365922e1541a954f50bd1d9498a5b99da08089b041f5768f721",
+    "code/rust/tests/lamp_and_reserve.rs": "b84d12d85c583f66a210f74924c83af3831c3b6929d13d86e91b50743c7c28a7"
+  },
+  "python": {
+    "version": "3.12.14",
+    "args": [
+      "-B",
+      "-I",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "code/python",
+      "-p",
+      "test_replay.py",
+      "-v"
+    ],
+    "passed": 5,
+    "tests": [
+      "test_all_four_cue_to_branch_maps",
+      "test_bounded_rate_or_timestamp_preserves_ambiguity",
+      "test_instantaneous_samples_miss_a_gesture_between_openings",
+      "test_integrated_films_collide_and_half_exposure_separates",
+      "test_one_pulse_collision_and_two_pulse_affine_repair"
+    ]
+  },
+  "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "rust": {
+    "living_decision": {
+      "compile_args": [
+        "--edition=2021",
+        "--test",
+        "code/rust/tests/living_decision.rs"
+      ],
+      "run_args": [
+        "--test-threads=1"
+      ],
+      "passed": 15,
+      "tests": [
+        "all_issued_trials_require_both_inputs_and_latched_commands",
+        "binary_measurements_attain_the_support_bound_on_a_rational_grid",
+        "born_cells_branch_policies_and_optimal_local_comparison",
+        "conditional_thresholds_ties_and_choice_before_the_cue",
+        "cue_conditional_minimax_and_rejection_risks",
+        "exact_clock_offsets_calibration_and_packet_retractions",
+        "independent_arrival_visibility_grid_uses_the_same_classical_information",
+        "input_dependent_arrival_and_amended_same_basis_control",
+        "interpretation_maps_error_budget_and_consistent_relabelling",
+        "local_acceleration_margin_has_an_exact_conservative_readout_certificate",
+        "local_input_availability_and_gate_delivery_are_separate",
+        "pre_cue_minimax_changes_with_the_branch_map",
+        "source_creation_full_windows_flat_deadlines_and_future_gate",
+        "station_support_optical_codes_recording_and_extreme_case",
+        "transverse_common_boost_fits_all_directed_clock_transfers_numerically"
+      ]
+    },
+    "lamp_and_reserve": {
+      "compile_args": [
+        "--edition=2021",
+        "--test",
+        "code/rust/tests/lamp_and_reserve.rs"
+      ],
+      "run_args": [
+        "--test-threads=1"
+      ],
+      "passed": 8,
+      "tests": [
+        "a_correct_forecast_can_be_refused_and_a_success_can_have_a_false_premise",
+        "aggregate_usable_energy_decides_even_at_the_reserve_boundary",
+        "agreement_and_individual_accuracy_use_different_comparisons",
+        "disconnected_balanced_lamp_leaves_both_energy_states_at_each_color",
+        "fixed_spectrum_control_pairs_only_matched_targets_and_changed_surrounds",
+        "only_a_current_authenticated_correction_ready_by_the_latch_changes_the_action",
+        "ordinary_and_inverted_wiring_preserve_the_same_reserve_predicate",
+        "twenty_fair_independent_guesses_have_one_perfect_sequence"
+      ]
+    }
+  }
+}

@@ -148,9 +148,15 @@ impl std::fmt::Display for AuditError {
 impl std::error::Error for AuditError {}
 
 pub fn audit(repo_root: &Path) -> Result<AuditReport, AuditError> {
+    audit_with_contracts(repo_root, &repo_root.join(CONTRACTS_DIR))
+}
+
+pub(crate) fn audit_with_contracts(
+    repo_root: &Path,
+    contracts_dir: &Path,
+) -> Result<AuditReport, AuditError> {
     let crates_rs = repo_root.join(CRATES_RS_DIR);
     let engine = repo_root.join(ENGINE_DIR);
-    let contracts_dir = repo_root.join(CONTRACTS_DIR);
 
     let members = workspace_members(&crates_rs)?;
     let mut sources: BTreeMap<String, CrateSources> = BTreeMap::new();
@@ -160,7 +166,7 @@ pub fn audit(repo_root: &Path) -> Result<AuditReport, AuditError> {
     }
 
     let mut report = AuditReport::default();
-    let declared = collect_bindings(repo_root, &contracts_dir, &mut report);
+    let declared = collect_bindings(repo_root, contracts_dir, &mut report);
 
     let mut bound_files: BTreeSet<PathBuf> = BTreeSet::new();
     for binding in declared {
@@ -194,7 +200,7 @@ pub fn audit(repo_root: &Path) -> Result<AuditReport, AuditError> {
         });
     }
 
-    report.watched.push(contracts_dir);
+    report.watched.push(contracts_dir.to_path_buf());
     report.watched.push(crates_rs.join("Cargo.toml"));
     report
         .watched

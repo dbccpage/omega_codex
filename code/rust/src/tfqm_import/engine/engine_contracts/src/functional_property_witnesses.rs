@@ -202,10 +202,7 @@ mod __omega_functional_property_witnesses {
 
         let manifest_dir = std::env::var("CARGO_MANIFEST_DIR").unwrap();
         let canonical_dir = PathBuf::from(manifest_dir)
-            .ancestors()
-            .nth(5)
-            .expect("engine_contracts lives five levels below the repository root")
-            .join("code/rust/src/engine/engine_contracts/corpus/contract_canonical_definitions/math");
+            .join("corpus/contract_canonical_definitions/math");
 
         for binding in crate::contract_descriptors::FUNCTIONAL_CONTRACT_BINDINGS {
             let yaml_path = canonical_dir.join(binding.canonical_file);

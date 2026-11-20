@@ -1,0 +1,20 @@
+[package]
+name = "tfqm_classical_action_wave"
+version = "0.1.0"
+edition = "2021"
+# Keep TFQM's build hook for provenance. Omega verifies this crate in its own workspace.
+build = false
+license = "Apache-2.0"
+
+[lib]
+name = "tfqm_classical_action_wave"
+path = "lib.rs"
+
+[features]
+default = []
+
+[dependencies]
+num-rational = "0.4"
+num-bigint = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"

@@ -13,6 +13,8 @@ records seven `TENSOR-*` nodes for the stage.
 | TFQ-0413, terms and countermodels | Rust replays basis-truth-table agreement and coherent-calibration separation for twisted and dephased variants. DER-259 carries overlapping Lean witnesses. OWE-3905 records the recovered countermodel claims. |
 | TFQ-0414 through TFQ-0416, effect cone, binary interval and POVMs | The source receipt covers these separately. OWE-3906 keeps the effect and measurement conclusions open in the Codex. |
 
+The [Stage 27 transfer](tensor_stage.md) brings the seven source records, their Mathlib modules and historical proof receipts into Omega. It also connects the two entanglement test files cited by QM-071 to the imported Rust engine.
+
 ## Rust custody
 
 The TFQM package name and both implementation files are preserved.
@@ -22,8 +24,8 @@ sidecars stay with the TFQM source.
 
 | TFQM path under `code/rust/src/tensor_composition/` | Git blob | Codex path |
 | --- | --- | --- |
-| `lib.rs` | `526ab967449d7fcab6b3eaa32c995a617c072822` | [library](../../../../code/rust/tfqm_tensor_composition/lib.rs) |
-| `tests/witnesses.rs` | `21da74949582040a2209a380ab66962f50de7923` | [tests](../../../../code/rust/tfqm_tensor_composition/tests/witnesses.rs) |
+| `lib.rs` | `526ab967449d7fcab6b3eaa32c995a617c072822` | [library](../../../../code/rust/src/tfqm_tensor_composition/lib.rs) |
+| `tests/witnesses.rs` | `21da74949582040a2209a380ab66962f50de7923` | [tests](../../../../code/rust/src/tfqm_tensor_composition/tests/witnesses.rs) |
 
 The tests include two controls that accept a classical truth table while
 failing coherent calibration. The API inherits unchecked size arithmetic and

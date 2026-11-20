@@ -469,3 +469,10 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # Preserve the imported TFQM source bytes.
 /code/rust/src/tfqm_import/** -text
+
+# Preserve the imported Anomalon files and kit evidence at their recorded hashes.
+/.agents/** -text -whitespace
+/ops/research_papers/** -text -whitespace
+
+# Keep the original TFQM Stage 29 authorization record bytes.
+/dag/derivations/29_computation/tfq_*_auth*.md -text whitespace=-blank-at-eol,cr-at-eol

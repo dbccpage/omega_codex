@@ -23,18 +23,26 @@ use std::path::{Path, PathBuf};
 fn main() {
     let manifest = PathBuf::from(std::env::var("CARGO_MANIFEST_DIR").expect("checked invariant"));
     let out_dir = PathBuf::from(std::env::var("OUT_DIR").expect("checked invariant"));
-    let repo_root = manifest
+    let corpus_dir = manifest.join("corpus");
+    let locations = [
+        registry::projections::IMPORTED_CORPUS,
+        registry::projections::GOVERNANCE.trim_end_matches('/'),
+    ];
+    let (repo_root, location) = manifest
         .ancestors()
-        .nth(5)
-        .expect("workspace repository root")
-        .to_path_buf();
-    let corpus = repo_root.join("code/rust/src/engine/engine_contracts/corpus/contract_canonical_definitions");
+        .find_map(|root| {
+            locations.iter().copied()
+                .find(|location| root.join(location) == corpus_dir)
+                .map(|location| (root, location))
+        })
+        .expect("TFQM or Omega Engine package location");
+    let corpus = corpus_dir.join("contract_canonical_definitions");
 
     println!("cargo:rerun-if-changed=build.rs");
     println!("cargo:rerun-if-changed=src/audit.rs");
 
     // Run contract binding audit (warning-only)
-    let audit_report = match audit::audit(&repo_root) {
+    let audit_report = match audit::audit_with_contracts(repo_root, &corpus_dir.join("contracts_oe")) {
         Ok(report) => report,
         Err(error) => {
             println!("cargo:warning=CONTRACT_BINDING_AUDIT_NOT_RUN: {error}");
@@ -60,8 +68,7 @@ fn main() {
 
     // The reviewed projection registry is authoritative. Every other local YAML
     // input is explicitly accounted for as unreconciled, not silently licensed.
-    let repository = &repo_root;
-    let projections = registry::projections::verify_projected_corpus(repository)
+    let projections = registry::projections::verify_corpus_at(repo_root, location)
         .unwrap_or_else(|error| panic!("governance projection refused: {error}"));
     for path in &projections.watched_paths {
         println!("cargo:rerun-if-changed={}", path.display());
