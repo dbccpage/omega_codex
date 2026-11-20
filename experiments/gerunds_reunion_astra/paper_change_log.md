@@ -39,3 +39,8 @@ All preserved historical files, prompts, outputs, scripts, and JSON receipts in 
 - Updated the [next steps plan](codex_handoff_revised_encounter.md) with the event table and bilateral causal margins required by Ticket A, the T06 `upperL` comparison required by Ticket B, and the independent checks for Ticket C. Tickets A–C remain proposed. The experiential and physical calibration obligations remain open.
 - Matched 21 response texts and all recorded packet digests. The historical conversation manifest and Lean receipt matched eight and six files, respectively. Ran the three PowerShell checkers in scratch and passed all four scoped Rust report-closure tests.
 - Replayed the relocated Lean gate at `3133ab2abc94473f341c7bdaed04e60379fb6135` under Lean `4.33.0`. The verified variants passed, with 29 theorem dependency prints limited to `propext` and `Quot.sound`. The verbatim T03 failure reproduced. The [new receipt](derivations/t01_t03_t06_relocation_receipt.json) is separate from the preserved historical receipt.
+
+## PR review corrections
+
+- The Lean replay now resolves the requested revision to a commit SHA and records the toolchain version from inside the exported project. The original gate, historical receipt, and relocation receipt retain the bytes from their respective runs.
+- Stated the equal-superposition clock preparation for the T04 cosine visibility and clarified which T06 table is held fixed in the local-repair bound.

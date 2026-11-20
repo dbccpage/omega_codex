@@ -8,7 +8,7 @@ From the repository root, with PowerShell 7 and the pinned Lean toolchain instal
 pwsh -NoProfile -File experiments/gerunds_reunion_astra/powershell/run_lean_gate_t01_t03_t06.ps1
 ```
 
-The gate defaults to commit `3133ab2abc94473f341c7bdaed04e60379fb6135`. It checks the variants in [lean4](../lean4/README.md) against that commit's exported Lean sources. Use `-PinnedCommit` to replay another revision and `-ReceiptPath` with a new filename to save a receipt. The verbatim T03 failure at line 59 is an expected control.
+The gate defaults to commit `3133ab2abc94473f341c7bdaed04e60379fb6135`. It checks the variants in [lean4](../lean4/README.md) against that commit's exported Lean sources. Use `-PinnedCommit` to replay another revision and `-ReceiptPath` with a new filename to save a receipt. The receipt records the resolved commit and the toolchain used in the export. The verbatim T03 failure at line 59 is an expected control.
 
 ## Standalone finite checks
 

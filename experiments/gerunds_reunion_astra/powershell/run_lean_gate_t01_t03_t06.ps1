@@ -124,14 +124,13 @@ function Scan-ForbiddenTokens {
     return $found
 }
 
-# Verify git pinned commit and toolchain
-$resolvedShaRes = Invoke-NativeCapture -FileName 'git' -Arguments @('rev-parse', '--verify', "$PinnedCommit^{commit}") -WorkingDirectory $RepoRoot
+# Resolve the requested revision once. The archive and receipt use the same SHA.
+$resolvedShaRes = Invoke-NativeCapture -FileName 'git' -Arguments @('rev-parse', '--verify', '--end-of-options', "$PinnedCommit^{commit}") -WorkingDirectory $RepoRoot
 if ($resolvedShaRes.exit_code -ne 0) {
     throw "Failed to resolve pinned commit $PinnedCommit : $($resolvedShaRes.stderr)"
 }
+$resolvedCommit = $resolvedShaRes.stdout.Trim()
 $originMainRes = Invoke-NativeCapture -FileName 'git' -Arguments @('rev-parse', '--verify', 'origin/main') -WorkingDirectory $RepoRoot
-$lakeVerRes = Invoke-NativeCapture -FileName 'lake' -Arguments @('--version') -WorkingDirectory $RepoRoot
-$leanVerRes = Invoke-NativeCapture -FileName 'lean' -Arguments @('--version') -WorkingDirectory $RepoRoot
 
 $TempGateDir = Join-Path ([System.IO.Path]::GetTempPath()) ("omega_lean_gate_" + [Guid]::NewGuid().ToString('N'))
 $TarPath = Join-Path $TempGateDir 'export.tar'
@@ -177,7 +176,7 @@ $runs = New-Object System.Collections.Generic.List[object]
 try {
     New-Item -ItemType Directory -Force -Path $TempGateDir | Out-Null
 
-    $archiveRes = Invoke-NativeCapture -FileName 'git' -Arguments @('archive', '--format=tar', "--output=$TarPath", $PinnedCommit, '--', 'lean4', 'lean-toolchain', 'lakefile.toml', 'lake-manifest.json') -WorkingDirectory $RepoRoot
+    $archiveRes = Invoke-NativeCapture -FileName 'git' -Arguments @('archive', '--format=tar', "--output=$TarPath", $resolvedCommit, '--', 'lean4', 'lean-toolchain', 'lakefile.toml', 'lake-manifest.json') -WorkingDirectory $RepoRoot
     if ($archiveRes.exit_code -ne 0) {
         throw "git archive failed: $($archiveRes.stderr)"
     }
@@ -187,6 +186,12 @@ try {
         throw "tar extract failed: $($tarRes.stderr)"
     }
     Remove-Item -LiteralPath $TarPath -Force
+
+    $lakeVerRes = Invoke-NativeCapture -FileName 'lake' -Arguments @('--version') -WorkingDirectory $TempGateDir
+    $leanVerRes = Invoke-NativeCapture -FileName 'lake' -Arguments @('env', 'lean', '--version') -WorkingDirectory $TempGateDir
+    if ($lakeVerRes.exit_code -ne 0 -or $leanVerRes.exit_code -ne 0) {
+        throw "Could not identify the exported project's toolchain: $($lakeVerRes.stderr) $($leanVerRes.stderr)"
+    }
 
     $lakeArgs = @('build') + $prereqModules
     $lakeBuildRes = Invoke-NativeCapture -FileName 'lake' -Arguments $lakeArgs -WorkingDirectory $TempGateDir
@@ -257,7 +262,7 @@ $allVerbatimPassed = (
 $receipt = [ordered]@{
     generated_at_utc            = [DateTime]::UtcNow.ToString('o')
     repo_root                   = $RepoRoot
-    pinned_commit               = $PinnedCommit
+    pinned_commit               = $resolvedCommit
     origin_main_at_run          = $originMainRes.stdout.Trim()
     toolchain_lake              = $lakeVerRes.stdout.Trim()
     toolchain_lean              = $leanVerRes.stdout.Trim()
