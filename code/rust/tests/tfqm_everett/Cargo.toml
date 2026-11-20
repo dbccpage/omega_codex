@@ -8,7 +8,7 @@ publish = false
 
 [dev-dependencies]
 num-rational = "0.4"
-tfqm_chsh_norm_admission = { path = "../../src/tfqm_import/chsh_norm_admission" }
+tfqm_chsh_norm_admission = { path = "../../src/chsh_norm_admission" }
 
 [[test]]
 name = "measurement"

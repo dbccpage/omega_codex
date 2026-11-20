@@ -3926,7 +3926,7 @@
     {
       "source": "code/rust/src/engine/engine_fusion_categories/src/catalog.rs",
       "source_blob": "b75747e510082be29e1c1cf0f57549cc2270dbea",
-      "omega_byte_match": "code/rust/src/tfqm_import/engine/engine_fusion_categories/src/catalog.rs"
+      "omega_byte_match": "code/rust/src/engine_fusion_categories/src/catalog.rs"
     },
     {
       "source": "code/rust/src/engine/engine_majorana/src/braid_action.rs",

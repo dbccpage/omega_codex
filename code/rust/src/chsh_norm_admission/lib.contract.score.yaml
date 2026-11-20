@@ -1,0 +1,429 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/chsh_norm_admission/lib.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/chsh_norm_admission/lib.rs",
+      "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Fixed finite norm/dual witnesses and exact controls only; the general bounds are Lean theorems in lean4/CHSHNormAdmission.lean.",
+      "No selection of norm, carrier or probability rule from primitives.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-chsh-norm-admission-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/chsh_norm_admission/lib.rs",
+        "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+      },
+      {
+        "path": "dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json",
+        "sha256": "210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325"
+      },
+      {
+        "path": "dag/derivations/evidence/chsh_norm_admission/verification.json",
+        "sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84"
+      },
+      {
+        "path": "governance/tfqm/SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+    "role": "library",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337",
+    "subject": "code/rust/src/chsh_norm_admission/lib.rs",
+    "rebind_note": "Relocated package. Existing evidence and assessment retained."
+  },
+  "contract_history": [
+    {
+      "bytes": 2176,
+      "original_paths": [
+        "code/rust/src/chsh_norm_admission/lib.contract.score.yaml#chsh-norm-admission-2026-11-13-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n    \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed finite norm/dual witnesses and exact controls only; the general bounds are Lean theorems in lean4/CHSHNormAdmission.lean.\",\n    \"No selection of norm, carrier or probability rule from primitives.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-chsh-norm-admission-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n      \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n    },\n    {\n      \"path\": \"evidence/chsh_norm_admission_rust/mutation_receipt.json\",\n      \"sha256\": \"210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325\"\n    },\n    {\n      \"path\": \"evidence/chsh_norm_admission/verification.json\",\n      \"sha256\": \"9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.\",\n  \"role\": \"library\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\",\n  \"subject\": \"code/rust/src/chsh_norm_admission/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/chsh_norm_admission/lib.rs",
+          "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed finite norm/dual witnesses and exact controls only; the general bounds are Lean theorems in lean4/CHSHNormAdmission.lean.",
+          "No selection of norm, carrier or probability rule from primitives.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-chsh-norm-admission-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/chsh_norm_admission/lib.rs",
+            "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+          },
+          {
+            "path": "evidence/chsh_norm_admission_rust/mutation_receipt.json",
+            "sha256": "210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325"
+          },
+          {
+            "path": "evidence/chsh_norm_admission/verification.json",
+            "sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+        "role": "library",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337",
+        "subject": "code/rust/src/chsh_norm_admission/lib.rs"
+      },
+      "sha256": "6d6b3de2bacd24dda96dce3a9509d6a260417bfbc4f06890fe20f8f008a94528"
+    },
+    {
+      "bytes": 2389,
+      "original_paths": [
+        "code/rust/src/tfqm_import/chsh_norm_admission/lib.contract.score.yaml#omega-path-rebind"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/tfqm_import/chsh_norm_admission/lib.rs\",\n    \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed finite norm/dual witnesses and exact controls only; the general bounds are Lean theorems in lean4/CHSHNormAdmission.lean.\",\n    \"No selection of norm, carrier or probability rule from primitives.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-chsh-norm-admission-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/tfqm_import/chsh_norm_admission/lib.rs\",\n      \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json\",\n      \"sha256\": \"210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/chsh_norm_admission/verification.json\",\n      \"sha256\": \"9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.\",\n  \"role\": \"library\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\",\n  \"subject\": \"code/rust/src/tfqm_import/chsh_norm_admission/lib.rs\",\n  \"rebind_note\": \"Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained.\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/tfqm_import/chsh_norm_admission/lib.rs",
+          "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed finite norm/dual witnesses and exact controls only; the general bounds are Lean theorems in lean4/CHSHNormAdmission.lean.",
+          "No selection of norm, carrier or probability rule from primitives.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-chsh-norm-admission-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/tfqm_import/chsh_norm_admission/lib.rs",
+            "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+          },
+          {
+            "path": "dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json",
+            "sha256": "210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325"
+          },
+          {
+            "path": "dag/derivations/evidence/chsh_norm_admission/verification.json",
+            "sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+        "role": "library",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337",
+        "subject": "code/rust/src/tfqm_import/chsh_norm_admission/lib.rs",
+        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained."
+      },
+      "sha256": "eb86f0e426e1b3f648404adba3eac3597ef5b3872f786b77a394dfb9b8e3e1e1"
+    },
+    {
+      "bytes": 2306,
+      "original_paths": [
+        "code/rust/src/chsh_norm_admission/lib.contract.score.yaml#omega-math-relocation"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n    \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed finite norm/dual witnesses and exact controls only; the general bounds are Lean theorems in lean4/CHSHNormAdmission.lean.\",\n    \"No selection of norm, carrier or probability rule from primitives.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-chsh-norm-admission-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n      \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json\",\n      \"sha256\": \"210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/chsh_norm_admission/verification.json\",\n      \"sha256\": \"9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.\",\n  \"role\": \"library\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\",\n  \"subject\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n  \"rebind_note\": \"Relocated package. Existing evidence and assessment retained.\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/chsh_norm_admission/lib.rs",
+          "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed finite norm/dual witnesses and exact controls only; the general bounds are Lean theorems in lean4/CHSHNormAdmission.lean.",
+          "No selection of norm, carrier or probability rule from primitives.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-chsh-norm-admission-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/chsh_norm_admission/lib.rs",
+            "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+          },
+          {
+            "path": "dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json",
+            "sha256": "210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325"
+          },
+          {
+            "path": "dag/derivations/evidence/chsh_norm_admission/verification.json",
+            "sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+        "role": "library",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337",
+        "subject": "code/rust/src/chsh_norm_admission/lib.rs",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+      },
+      "sha256": "bf37ce01c7b604cda211a2625a1c5e32c2b9c99e5a6d49897a0d08f9181eb0a3"
+    }
+  ],
+  "current_contract": "bf37ce01c7b604cda211a2625a1c5e32c2b9c99e5a6d49897a0d08f9181eb0a3",
+  "current_scoring": "b2c0856dd3f9d3129295e36465826636466cc54d6e44323d462b136e7e106265",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2324,
+      "original_paths": [
+        "code/rust/src/chsh_norm_admission/lib.contract.score.yaml#chsh-norm-admission-2026-11-13-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n    \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n  },\n  \"assessment_id\": \"chsh-norm-admission-2026-11-13-lib.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module header states the scope fence and AuthorityEffect None.\",\n    \"G2\": \"BigRational and Q(sqrt(2)) only; ordering at the positive embedding without floats.\",\n    \"G3\": \"Every refusal is an AdmissionError carrying the Python message text.\",\n    \"G4\": \"10 tests; 22 hand mutants, 22 killed; the first campaign found two survivors (redundant upper bound, ambiguous message) and the tests were sharpened.\",\n    \"G5\": \"Short functions, each under 60 lines.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T11:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n      \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n    },\n    {\n      \"path\": \"evidence/chsh_norm_admission_rust/mutation_receipt.json\",\n      \"sha256\": \"210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325\"\n    },\n    {\n      \"path\": \"evidence/chsh_norm_admission/verification.json\",\n      \"sha256\": \"9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed AdmissionError for every refusal, exact arithmetic only, a port of the Python test suite with a receipt-equality test, and a hand mutation campaign of 22 named mutants, 22 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"No property tests over random Q(sqrt(2)) values.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/chsh_norm_admission/lib.rs",
+          "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+        },
+        "assessment_id": "chsh-norm-admission-2026-11-13-lib.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module header states the scope fence and AuthorityEffect None.",
+          "G2": "BigRational and Q(sqrt(2)) only; ordering at the positive embedding without floats.",
+          "G3": "Every refusal is an AdmissionError carrying the Python message text.",
+          "G4": "10 tests; 22 hand mutants, 22 killed; the first campaign found two survivors (redundant upper bound, ambiguous message) and the tests were sharpened.",
+          "G5": "Short functions, each under 60 lines."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T11:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/chsh_norm_admission/lib.rs",
+            "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+          },
+          {
+            "path": "evidence/chsh_norm_admission_rust/mutation_receipt.json",
+            "sha256": "210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325"
+          },
+          {
+            "path": "evidence/chsh_norm_admission/verification.json",
+            "sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed AdmissionError for every refusal, exact arithmetic only, a port of the Python test suite with a receipt-equality test, and a hand mutation campaign of 22 named mutants, 22 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "No property tests over random Q(sqrt(2)) values."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "892d1e7d7f0d419fe73723561f315a5bc7c9248fd4eb0d9ed08177b5b2cd406b"
+    },
+    {
+      "bytes": 2659,
+      "original_paths": [
+        "code/rust/src/tfqm_import/chsh_norm_admission/lib.contract.score.yaml#omega-path-rebind"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/tfqm_import/chsh_norm_admission/lib.rs\",\n    \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n  },\n  \"assessment_id\": \"chsh-norm-admission-2026-11-13-lib.rs-omega-path-rebind\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module header states the scope fence and AuthorityEffect None.\",\n    \"G2\": \"BigRational and Q(sqrt(2)) only; ordering at the positive embedding without floats.\",\n    \"G3\": \"Every refusal is an AdmissionError carrying the Python message text.\",\n    \"G4\": \"10 tests; 22 hand mutants, 22 killed; the first campaign found two survivors (redundant upper bound, ambiguous message) and the tests were sharpened.\",\n    \"G5\": \"Short functions, each under 60 lines.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T11:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/tfqm_import/chsh_norm_admission/lib.rs\",\n      \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json\",\n      \"sha256\": \"210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/chsh_norm_admission/verification.json\",\n      \"sha256\": \"9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed AdmissionError for every refusal, exact arithmetic only, a port of the Python test suite with a receipt-equality test, and a hand mutation campaign of 22 named mutants, 22 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"No property tests over random Q(sqrt(2)) values.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"governance/tfqm/SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"rebind_note\": \"Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained.\",\n  \"previous_assessment_sha256\": \"892d1e7d7f0d419fe73723561f315a5bc7c9248fd4eb0d9ed08177b5b2cd406b\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/tfqm_import/chsh_norm_admission/lib.rs",
+          "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+        },
+        "assessment_id": "chsh-norm-admission-2026-11-13-lib.rs-omega-path-rebind",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module header states the scope fence and AuthorityEffect None.",
+          "G2": "BigRational and Q(sqrt(2)) only; ordering at the positive embedding without floats.",
+          "G3": "Every refusal is an AdmissionError carrying the Python message text.",
+          "G4": "10 tests; 22 hand mutants, 22 killed; the first campaign found two survivors (redundant upper bound, ambiguous message) and the tests were sharpened.",
+          "G5": "Short functions, each under 60 lines."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T11:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/tfqm_import/chsh_norm_admission/lib.rs",
+            "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+          },
+          {
+            "path": "dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json",
+            "sha256": "210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325"
+          },
+          {
+            "path": "dag/derivations/evidence/chsh_norm_admission/verification.json",
+            "sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed AdmissionError for every refusal, exact arithmetic only, a port of the Python test suite with a receipt-equality test, and a hand mutation campaign of 22 named mutants, 22 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "No property tests over random Q(sqrt(2)) values."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "governance/tfqm/SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained.",
+        "previous_assessment_sha256": "892d1e7d7f0d419fe73723561f315a5bc7c9248fd4eb0d9ed08177b5b2cd406b"
+      },
+      "sha256": "32b355699190ce2edfbf7552a7926d1058f0b9d613d4aadb146c8a61de5b2825"
+    },
+    {
+      "bytes": 2610,
+      "original_paths": [
+        "code/rust/src/chsh_norm_admission/lib.contract.score.yaml#omega-math-relocation"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n    \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n  },\n  \"assessment_id\": \"chsh-norm-admission-2026-11-13-lib.rs-omega-path-rebind-omega-math-relocation\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module header states the scope fence and AuthorityEffect None.\",\n    \"G2\": \"BigRational and Q(sqrt(2)) only; ordering at the positive embedding without floats.\",\n    \"G3\": \"Every refusal is an AdmissionError carrying the Python message text.\",\n    \"G4\": \"10 tests; 22 hand mutants, 22 killed; the first campaign found two survivors (redundant upper bound, ambiguous message) and the tests were sharpened.\",\n    \"G5\": \"Short functions, each under 60 lines.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T11:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/chsh_norm_admission/lib.rs\",\n      \"sha256\": \"3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json\",\n      \"sha256\": \"210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/chsh_norm_admission/verification.json\",\n      \"sha256\": \"9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed AdmissionError for every refusal, exact arithmetic only, a port of the Python test suite with a receipt-equality test, and a hand mutation campaign of 22 named mutants, 22 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"No property tests over random Q(sqrt(2)) values.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"governance/tfqm/SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"rebind_note\": \"Relocated package. Existing evidence and assessment retained.\",\n  \"previous_assessment_sha256\": \"32b355699190ce2edfbf7552a7926d1058f0b9d613d4aadb146c8a61de5b2825\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/chsh_norm_admission/lib.rs",
+          "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+        },
+        "assessment_id": "chsh-norm-admission-2026-11-13-lib.rs-omega-path-rebind-omega-math-relocation",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module header states the scope fence and AuthorityEffect None.",
+          "G2": "BigRational and Q(sqrt(2)) only; ordering at the positive embedding without floats.",
+          "G3": "Every refusal is an AdmissionError carrying the Python message text.",
+          "G4": "10 tests; 22 hand mutants, 22 killed; the first campaign found two survivors (redundant upper bound, ambiguous message) and the tests were sharpened.",
+          "G5": "Short functions, each under 60 lines."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T11:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/chsh_norm_admission/lib.rs",
+            "sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337"
+          },
+          {
+            "path": "dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json",
+            "sha256": "210789c7d2efa636614344091a579fa84758b4810dfc454f1f4826c87c065325"
+          },
+          {
+            "path": "dag/derivations/evidence/chsh_norm_admission/verification.json",
+            "sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed AdmissionError for every refusal, exact arithmetic only, a port of the Python test suite with a receipt-equality test, and a hand mutation campaign of 22 named mutants, 22 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "No property tests over random Q(sqrt(2)) values."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "governance/tfqm/SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
+        "previous_assessment_sha256": "32b355699190ce2edfbf7552a7926d1058f0b9d613d4aadb146c8a61de5b2825"
+      },
+      "sha256": "b2c0856dd3f9d3129295e36465826636466cc54d6e44323d462b136e7e106265"
+    }
+  ]
+}

@@ -16,7 +16,7 @@ The standalone test package uses Omega's byte-identical copy of TFQM's Rust impl
 cargo test --locked --offline -j 1 --manifest-path code/rust/tests/tfqm_genesis_tm/Cargo.toml -- --test-threads=1
 ```
 
-All 18 unit tests passed. The additional census passed for all 6,561 two-state, two-symbol transition tables. It compares machine execution and word rewriting from a blank tape with a bound of 20 steps. A table still running at the bound has no eventual halting verdict from this check. [Rust implementation](../../../../code/rust/src/tfqm_import/wdp/genesis_tm.rs) · [Census](../../../../code/rust/tests/tfqm_genesis_tm/census.rs)
+All 18 unit tests passed. The additional census passed for all 6,561 two-state, two-symbol transition tables. It compares machine execution and word rewriting from a blank tape with a bound of 20 steps. A table still running at the bound has no eventual halting verdict from this check. [Rust implementation](../../../../code/rust/src/genesis_tm/genesis_tm.rs) · [Census](../../../../code/rust/tests/tfqm_genesis_tm/census.rs)
 
 ## Source and verification
 

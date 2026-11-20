@@ -11,12 +11,12 @@ test = false
 doctest = false
 
 [dependencies]
-engine_finite_probability = { path = "../../../src/tfqm_import/engine/engine_finite_probability" }
-engine_functional = { path = "../../../src/tfqm_import/engine/engine_functional" }
+engine_finite_probability = { path = "../../../src/engine_finite_probability" }
+engine_functional = { path = "../../../src/engine_functional" }
 engine_kernel = { path = "../../../src/tfqm_import/engine/engine_kernel" }
-engine_lie_theory = { path = "../../../src/tfqm_import/engine/engine_lie_theory" }
-engine_number_theory = { path = "../../../src/tfqm_import/engine/engine_number_theory" }
-linear_algebra = { path = "../../../src/tfqm_import/engine/linear_algebra" }
+engine_lie_theory = { path = "../../../src/engine_lie_theory" }
+engine_number_theory = { path = "../../../src/engine_number_theory" }
+linear_algebra = { path = "../../../src/linear_algebra" }
 num-bigint = "0.4"
 num-complex = { version = "0.4", features = ["serde"] }
 num-rational = "0.4"

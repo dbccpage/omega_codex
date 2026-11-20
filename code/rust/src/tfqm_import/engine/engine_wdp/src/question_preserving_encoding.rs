@@ -38,11 +38,11 @@ pub fn compiled_source_sha256() -> BTreeMap<&'static str, String> {
         ),
         (
             "code/rust/src/engine/engine_category_theory/src/finite_report_query.rs",
-            include_bytes!("../../engine_category_theory/src/finite_report_query.rs"),
+            include_bytes!("../../../../engine_category_theory/src/finite_report_query.rs"),
         ),
         (
             "code/rust/src/engine/engine_functional/src/gamma2.rs",
-            include_bytes!("../../engine_functional/src/gamma2.rs"),
+            include_bytes!("../../../../engine_functional/src/gamma2.rs"),
         ),
         (
             "code/rust/Cargo.lock",

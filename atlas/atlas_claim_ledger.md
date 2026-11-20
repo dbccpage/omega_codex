@@ -6,6 +6,8 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 ## Coverage
 
+For imported TFQM records, the [TFQM claim ledger](tfqm/atlas_claim_ledger.md) links each available Rust binding to its implementation.
+
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
 | DERIVED | 926 | 876 | 871 | 923 |

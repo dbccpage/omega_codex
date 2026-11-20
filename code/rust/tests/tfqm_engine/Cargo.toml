@@ -10,10 +10,10 @@ autotests = false
 
 [dev-dependencies]
 engine_contracts = { path = "../../src/tfqm_import/engine/engine_contracts" }
-linear_algebra = { path = "../../src/tfqm_import/engine/linear_algebra" }
+linear_algebra = { path = "../../src/linear_algebra" }
 num-traits = "0.2"
-omega_finite_probability = { package = "engine_finite_probability", path = "../../src/tfqm_import/engine/engine_finite_probability" }
-omega_number_theory = { package = "engine_number_theory", path = "../../src/tfqm_import/engine/engine_number_theory" }
+omega_finite_probability = { package = "engine_finite_probability", path = "../../src/engine_finite_probability" }
+omega_number_theory = { package = "engine_number_theory", path = "../../src/engine_number_theory" }
 omega_quantum_physics = { package = "engine_quantum_physics", path = "../../src/tfqm_import/engine/engine_quantum_physics" }
 omega_solvers = { package = "engine_solvers", path = "../../src/tfqm_import/engine/engine_solvers" }
 serde_json = "1"

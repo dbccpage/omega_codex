@@ -1,0 +1,16 @@
+[package]
+name = "tfqm_genesis_tm"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Exact semi-Thue engine, bounded reachability decider and TM0 rewriting encoding for the Genesis computation chain"
+
+[lib]
+name = "tfqm_genesis_tm"
+path = "genesis_tm.rs"
+
+[dependencies]
+
+# Contract governance hook (build.rs); see governance/README.md.
+[build-dependencies]
+governance = { path = "../tfqm_import/governance" }

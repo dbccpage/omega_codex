@@ -10,18 +10,18 @@ license = "PolyForm-Noncommercial-1.0.0"
 authors = ["Engine contributors"]
 
 [dependencies]
-linear_algebra = { path = "../linear_algebra" }
-engine_number_theory = { path = "../engine_number_theory" }
-engine_lie_theory = { path = "../engine_lie_theory" }
-engine_functional = { path = "../engine_functional" }
+linear_algebra = { path = "../../../linear_algebra" }
+engine_number_theory = { path = "../../../engine_number_theory" }
+engine_lie_theory = { path = "../../../engine_lie_theory" }
+engine_functional = { path = "../../../engine_functional" }
 num-traits = "0.2"
 thiserror = "2"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 
 [dev-dependencies]
-engine_fusion_categories = { path = "../engine_fusion_categories" }
-engine_homology = { path = "../engine_homology" }
+engine_fusion_categories = { path = "../../../engine_fusion_categories" }
+engine_homology = { path = "../../../engine_homology" }
 
 [lib]
 test = false

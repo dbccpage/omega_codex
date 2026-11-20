@@ -6,6 +6,8 @@ This book follows the seven rungs of the [Codex spine](../dag/derivations/08_spi
 
 The [TFQM Pregenesis and Genesis inventory](../dag/derivations/integration/tfqm_genesis_migration/README.md) links the source revisions and archived derivations.
 
+The TFQM Rust guide lists the [23 relocated math packages](../dag/derivations/integration/tfqm/rust_entrypoints.md#pure-math-crates-in-the-omega-workspace) and explains [what remains in the import](../dag/derivations/integration/tfqm/rust_entrypoints.md#what-remains-in-the-import).
+
 ## Reading the Atlas
 
 Bracketed IDs refer to nodes in the [derivation DAG](../dag/derivation_dag.json). The [claim ledger](atlas_claim_ledger.md) gives the recorded statement, status, evidence, and admissions for each node. The chapter prose includes known differences between DAG descriptions and their evidence. The [change log](atlas_change_log.md) records this consolidation and the repository revision it uses.

@@ -42,7 +42,7 @@
     },
     "atlas/archive/finite_dynamics_and_action/references.md": {
       "source_blob": "9df5d009e4ebf00b250e2360dd9caa3d3c723a4b",
-      "destination_blob": "b39e181705ff3c55335a2dffc6288c383f219551"
+      "destination_blob": "c439d73ca70b384813475e26a74b382adf3f04dd"
     }
   },
   "proof_sources": {
@@ -3535,7 +3535,7 @@
     {
       "from": "atlas/archive/finite_dynamics_and_action/references.md",
       "target": "../../../code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
-      "destination": "../../../code/rust/src/tfqm_import/variety_fisher/tests/fisher_q_identities.rs"
+      "destination": "../../../code/rust/src/variety_fisher/tests/fisher_q_identities.rs"
     },
     {
       "from": "atlas/archive/finite_dynamics_and_action/references.md",
@@ -3570,7 +3570,7 @@
     {
       "from": "atlas/archive/finite_dynamics_and_action/references.md",
       "target": "../../../code/rust/src/variety_fisher/lib.rs",
-      "destination": "../../../code/rust/src/tfqm_import/variety_fisher/lib.rs"
+      "destination": "../../../code/rust/src/variety_fisher/lib.rs"
     },
     {
       "from": "atlas/archive/finite_dynamics_and_action/references.md",

@@ -25,32 +25,32 @@ thiserror = "2"
 blake3 = "1.5"
 hex = "0.4"
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
-linear_algebra = { path = "../src/tfqm_import/engine/linear_algebra" }
-engine_homology = { path = "../src/tfqm_import/engine/engine_homology" }
+linear_algebra = { path = "../src/linear_algebra" }
+engine_homology = { path = "../src/engine_homology" }
 engine_policy = { path = "../src/tfqm_import/engine/engine_policy" }
-engine_functional = { path = "../src/tfqm_import/engine/engine_functional" }
+engine_functional = { path = "../src/engine_functional" }
 engine_solvers = { path = "../src/tfqm_import/engine/engine_solvers" }
 engine_kernel = { path = "../src/tfqm_import/engine/engine_kernel" }
-engine_combinatorics = { path = "../src/tfqm_import/engine/engine_combinatorics" }
-engine_lie_theory = { path = "../src/tfqm_import/engine/engine_lie_theory" }
+engine_combinatorics = { path = "../src/engine_combinatorics" }
+engine_lie_theory = { path = "../src/engine_lie_theory" }
 engine_general_relativity = { path = "../src/tfqm_import/engine/engine_general_relativity" }
 engine_runtime = { path = "../src/tfqm_import/engine/engine_runtime", features = ["strict_invariants"] }
 engine_quantum_physics = { path = "../src/tfqm_import/engine/engine_quantum_physics" }
-engine_number_theory = { path = "../src/tfqm_import/engine/engine_number_theory" }
-engine_holonomy = { path = "../src/tfqm_import/engine/engine_holonomy" }
+engine_number_theory = { path = "../src/engine_number_theory" }
+engine_holonomy = { path = "../src/engine_holonomy" }
 engine_types = { path = "../src/tfqm_import/engine/engine_types" }
-engine_category_theory = { path = "../src/tfqm_import/engine/engine_category_theory" }
-tfqm_finite_probability = { path = "../src/tfqm_import/finite_probability" }
+engine_category_theory = { path = "../src/engine_category_theory" }
+tfqm_finite_probability = { path = "../src/finite_probability" }
 tfqm_fsp = { path = "../src/tfqm_import/fsp" }
-engine_fusion_categories = { path = "../src/tfqm_import/engine/engine_fusion_categories" }
-engine_higher_category_theory = { path = "../src/tfqm_import/engine/engine_higher_category_theory" }
-tfqm_holonomy = { path = "../src/tfqm_import/holonomy" }
-engine_homotopy_type_theory = { path = "../src/tfqm_import/engine/engine_homotopy_type_theory" }
-tfqm_local_green_global_red_lggr = { path = "../src/tfqm_import/local_green_global_red_lggr" }
+engine_fusion_categories = { path = "../src/engine_fusion_categories" }
+engine_higher_category_theory = { path = "../src/engine_higher_category_theory" }
+tfqm_holonomy = { path = "../src/holonomy" }
+engine_homotopy_type_theory = { path = "../src/engine_homotopy_type_theory" }
+tfqm_local_green_global_red_lggr = { path = "../src/local_green_global_red_lggr" }
 engine_majorana = { path = "../src/tfqm_import/engine/engine_majorana" }
 tfqm_mub = { path = "../src/tfqm_import/mub" }
-engine_operad_theory = { path = "../src/tfqm_import/engine/engine_operad_theory" }
-engine_sheaf_theory = { path = "../src/tfqm_import/engine/engine_sheaf_theory" }
+engine_operad_theory = { path = "../src/engine_operad_theory" }
+engine_sheaf_theory = { path = "../src/engine_sheaf_theory" }
 tfqm_wdp = { path = "../src/tfqm_import/wdp" }
 
 [[bin]]

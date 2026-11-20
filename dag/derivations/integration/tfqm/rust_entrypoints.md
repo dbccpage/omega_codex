@@ -2,6 +2,94 @@
 
 The [Cargo manifest](../../../../code/rust/tfqm/Cargo.toml) builds the public `theory_of_finite_qm` library, `finite_cli` and `entropy_cli`. The library restores the five TFQM root modules, the package re-exports for the imported math and physics crates, and the root inventory check. The aggregate package has its own one-member Cargo workspace. Its 43 local packages, including the root, resolve through paths in Omega. All 144 registry packages in its lockfile retain the versions and checksums from the [pinned TFQM lockfile](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/code/rust/Cargo.lock).
 
+## Finding your way around the Rust import
+
+Start with the [aggregate Cargo manifest](../../../../code/rust/tfqm/Cargo.toml) for consumers of `theory_of_finite_qm`. Its [library entry point](../../../../code/rust/src/tfqm_import/lib.rs) declares five modules directly (`linear_algebra`, `homology`, `qm`, `dag_witnesses`, and `fqcd`) and re-exports other crates. The two command-line programs live in [bin](../../../../code/rust/src/tfqm_import/bin). The [Omega workspace manifest](../../../../code/rust/Cargo.toml) separately selects the packages built from `code/rust`.
+
+At Omega revision `18104e53a`, [tfqm_import](../../../../code/rust/src/tfqm_import) contains 52 package manifests. Of those, 35 live under [engine](../../../../code/rust/src/tfqm_import/engine) and 17 sit beside the root modules. Six package names also occur elsewhere under `code/rust`. The table compares tracked files by relative path and Git blob within each pair of package directories. Tests and fixtures stored outside those directories require a separate check.
+
+| Imported directory | Other directory under `code/rust/src` | Identical files | Changed files at shared paths | Import only | Other only |
+| --- | --- | ---: | ---: | ---: | ---: |
+| `governance` | `governance` | 21 | 0 | 0 | 0 |
+| `auth_incompleteness` | `auth_incompleteness` | 15 | 1 | 0 | 1 |
+| `fsp` | `fsp` | 22 | 1 | 1 | 2 |
+| `ravera_dfm` | `ravera_dfm` | 2 | 1 | 5 | 1 |
+| `tensor_composition` | `tfqm_tensor_composition` | 2 | 1 | 3 | 0 |
+| `variety_graph` | `variety_graph` | 1 | 1 | 2 | 0 |
+
+For five of the six pairs, the changed file at the shared path is `Cargo.toml`. Compare their declared targets, build hooks, and fixture paths before consolidating them.
+
+## Pure math crates in the Omega workspace
+
+| Package | Implementation | Consumers |
+| --- | --- | --- |
+| `engine_combinatorics` | [Finite enumeration, partitions and finite geometry](../../../../code/rust/src/engine_combinatorics/src/lib.rs) | Linear algebra, number theory, finite probability, and other TFQM packages |
+| `engine_category_theory` | [Finite categories, functors and adjunctions](../../../../code/rust/src/engine_category_theory/src/lib.rs) | Linear algebra, higher category theory, sheaf theory, and other TFQM packages |
+| `linear_algebra` | [Exact scalar traits, matrices and linear solves](../../../../code/rust/src/linear_algebra/src/lib.rs) | Number theory, finite probability, fusion categories, and other Engine packages |
+| `engine_number_theory` | [Finite fields, cyclotomic arithmetic and character sums](../../../../code/rust/src/engine_number_theory/src/lib.rs) | Probability, Lie theory, and the [QM question atlas](../../qm_problem_and_proof_atlas.md) |
+| `engine_finite_probability` | [Finite distributions, stochastic maps and joint tables](../../../../code/rust/src/engine_finite_probability/src/lib.rs) | Quantum physics and the [tensor-composition derivation](../../27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md) |
+| `engine_fusion_categories` | [Fusion rings, braiding and modular data](../../../../code/rust/src/engine_fusion_categories/src/lib.rs) | Majorana and quantum physics |
+| `engine_homotopy_type_theory` | [Homotopy type theory](../../../../code/rust/src/engine_homotopy_type_theory/src/lib.rs) | Homology, solvers, and WDP |
+| `engine_functional` | [Finite functional evaluations](../../../../code/rust/src/engine_functional/src/lib.rs) | Solvers, policy, and the [QM question atlas](../../qm_problem_and_proof_atlas.md) |
+| `engine_lie_theory` | [Finite groups and Lie algebras](../../../../code/rust/src/engine_lie_theory/src/lib.rs) | Quantum physics, Majorana, and [17 native integration suites](engine_lie_theory.md) |
+| `engine_higher_category_theory` | [Strict 2-categories, bicategories, and coherence checks](../../../../code/rust/src/engine_higher_category_theory/src/lib.rs) | TFQM aggregate |
+| `engine_operad_theory` | [Coloured operads and tree composition](../../../../code/rust/src/engine_operad_theory/src/lib.rs) | TFQM aggregate and the symbol host runtime |
+| `engine_homology` | [Simplicial complexes, boundary maps and homology](../../../../code/rust/src/engine_homology/src/lib.rs) | Sheaf theory, holonomy, and finite Regge calculus |
+| `engine_holonomy` | [Path transport, curvature and connection Laplacians](../../../../code/rust/src/engine_holonomy/src/lib.rs) | Finite Regge calculus and Engine solvers |
+| `engine_sheaf_theory` | [Čech cochains on finite covers](../../../../code/rust/src/engine_sheaf_theory/src/cech.rs) | TFQM aggregate |
+| `tfqm_finite_probability` | [TFQM probability models and operational examples](../../../../code/rust/src/finite_probability/lib.rs) | TFQM aggregate and native replay examples |
+| `tfqm_holonomy` | [TFQM discrete connections and cycle pairings](../../../../code/rust/src/holonomy/lib.rs) | TFQM aggregate |
+| `tfqm_variety_fisher` | [Exact one-dimensional variety and Fisher identities](../../../../code/rust/src/variety_fisher/lib.rs) | [Finite dynamics and action](../../../../atlas/archive/finite_dynamics_and_action/references.md) |
+| `tfqm_tensor_composition` | [Tensor products and controlled shifts](../../../../code/rust/src/tfqm_tensor_composition/lib.rs) | [Tensor calibration tests](../../../../code/rust/src/tfqm_tensor_composition/tests/witnesses.rs) |
+| `tfqm_variety_graph` | [Exact finite graph variety](../../../../code/rust/src/variety_graph/lib.rs) | Graph variety calculations and native tests |
+| `tfqm_genesis_tm` | [Semi-Thue rewriting and bounded machine simulation](../../../../code/rust/src/genesis_tm/genesis_tm.rs) | The WDP public module and [two-state machine census](../../../../code/rust/tests/tfqm_genesis_tm/census.rs) |
+| `tfqm_chsh_norm_admission` | [Exact finite CHSH witnesses](../../../../code/rust/src/chsh_norm_admission/lib.rs) | [CHSH comparison of three norm geometries](chsh_norm_geometry.md) |
+| `tfqm_local_green_global_red_lggr` | [Finite path-kernel composition and diagnostics](../../../../code/rust/src/local_green_global_red_lggr/lib.rs) | TFQM aggregate |
+| `tfqm_gleason_checks` | [Exact rational Gleason checks and source audit](../../../../code/rust/src/gleason_checks/src/lib.rs) | [Finite model](../../evidence/lean_receipts/gleason_finite_model_receipt.json), [continuum shadow](../../evidence/lean_receipts/gleason_continuum_shadow_receipt.json), [continuum development](../../evidence/lean_receipts/gleason_continuum_development_receipt.json), and [continuum spine](../../evidence/lean_receipts/continuum_derivation_spine_receipt.json) receipts |
+
+These packages are direct members of the [Omega Rust workspace](../../../../code/rust/Cargo.toml). The aggregate retains its [TFQM-specific linear algebra module](../../../../code/rust/src/tfqm_import/linear_algebra/mod.rs). Run a package’s native unit tests with `cargo test --offline --locked --jobs 1 --manifest-path code/rust/Cargo.toml -p PACKAGE`, substituting a name from the table. The [TFQM claim ledger](../../../../atlas/tfqm/atlas_claim_ledger.md) keeps the paths recorded in the source material as link labels and resolves those links to the current implementations.
+
+The first relocation carried 182 tracked files. The two manifests enable their native test targets. The only implementation change was in the [MUB bundle constructor](../../../../code/rust/src/engine_combinatorics/src/mub_configurations.rs). A qubit bundle has just one phase point, so pairwise commutativity alone accepts an out-of-range singleton. The constructor now checks each coordinate against the dimension. It also checks the supported dimension before computing the bundle bound. Both regression cases failed against the imported implementation. After the repair, all 16 combinatorics tests and 626 category-theory tests passed.
+
+The next five moves carried 174 tracked files. Every file except the five Cargo manifests retained its Git blob. Their native unit tests passed on Windows with one offline Cargo job: 627 in linear algebra, 266 in number theory, 140 in finite probability, 54 in fusion categories, and 70 in homotopy type theory. Finite probability and number theory still depend on the imported `engine_kernel` for interval arithmetic. Cargo also lists that local dependency as a workspace member.
+
+Functional analysis carries the original three JSON test vectors in its [fixture directory](../../../../code/rust/src/engine_functional/tests/fixtures). All 247 unit tests passed. Lie theory passed 39 unit tests and 180 integration cases across its 17 suites. Higher category theory passed 20 unit tests and operad theory passed 77 with default features. All 65 entries in the [question registry](../../../../code/rust/src/tfqm_import/qm/textbook_problems.rs) resolve to files containing the named Rust and Lean symbols.
+
+The [sheaf crate](../../../../code/rust/src/engine_sheaf_theory/src/cech.rs) computes a basis for scalar Čech degree-zero cohomology on the nerve of a finite cover. Each basis cochain is the indicator of one connected component of the overlap graph. On an overlap the coboundary is the difference of the two assigned values, so a closed assignment is constant throughout each component. The separate `compute_cech_h0` API constructs a single constant assignment. The degree-two test uses a nonempty triple intersection and checks both cancellation and the residual from changing one edge.
+
+The probability tests read the pinned TFQM candidates for [tomography](../../evidence/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T174216Z_operational_tomography/p1/candidate.json), [filters](../../evidence/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T185210Z_filter_family/candidate.json), and [operational independence](../../evidence/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/candidate.json). The variety tests compare their results with the [recorded table](../../evidence/least_action/variety_fisher_engine/table_output.txt) and [mutation receipt](../../evidence/least_action/variety_fisher_engine/mutation_receipt.json). All five files retain the Git blobs at TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`.
+
+Across these six packages the native Rust suites passed 1,114 tests. The default variety suite skipped its two explicitly ignored long-running checks. All 46 finite-probability example targets passed `cargo check --examples`. During the homology build the Engine contracts dependency reported 262 unreconciled projections and skipped its binding audit because the upstream Engine workspace manifest was absent.
+
+Tensor composition and variety graph now use the original Omega workspace package directories. Both implementations and the tensor witness tests matched byte-for-byte. Their build hooks and source companions were carried over from the import. The tensor contract cites the [historical mutation receipt](../../evidence/tensor_composition/mutation_receipt.json) from TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`.
+
+Together with finite rewriting, CHSH, and the TFQM path-kernel package, these five packages passed 138 native tests. One variety-graph test is marked ignored. The separate census passed for all 6,561 two-state, two-symbol transition tables. The rewriting source has five unassessed review gates in its existing score record.
+
+The Gleason checker reads 19 Lean sources from the checkout. Its three [archived build inputs](gleason_build_inputs/) identify the TFQM project that produced the recorded expectation. Together the 22 file hashes match the [audit inventory](../../evidence/lean_receipts/gleason_lean_audit.json). With contract checks enforced, all 88 Rust tests passed, including the normally ignored byte comparison of that inventory. The CLI matched each of the four recorded receipts with `cargo run --offline --locked --jobs 1 --manifest-path code/rust/Cargo.toml -p tfqm_gleason_checks --bin gleason-checks -- all --check`. This replay uses exact arithmetic and reads source text. The compiler evidence remains the archived Lean run.
+
+### What remains in the import
+
+Of the 52 original Cargo packages, 23 now live directly under `code/rust/src`. All 1,104 tracked files from those 23 package directories have counterparts visible to Git at their new paths. Compared with the original Omega import at `18104e53a`, 1,065 are byte-identical. The changes are in 23 Cargo manifests, ten Rust sources and six contract score records. External tests and receipts are listed above.
+
+The other 29 packages are grouped below by the work their public entry points perform. Names in the table are directory names relative to [the import](../../../../code/rust/src/tfqm_import) or its [engine directory](../../../../code/rust/src/tfqm_import/engine).
+
+| Packages still in the import | Reason to keep them together |
+| --- | --- |
+| `mub` | The [library](../../../../code/rust/src/tfqm_import/mub/lib.rs) exposes exact basis calculations alongside a [campaign runner](../../../../code/rust/src/tfqm_import/mub/deep_run/mod.rs) and a [runtime adapter](../../../../code/rust/src/tfqm_import/mub/runtime_adapter.rs) that binds evidence to Engine policy and state. Extracting the exact basis calculations separately would preserve the aggregate API and the existing [fixture replay](mub_fixture_register.md). |
+| `engine_kernel`, `engine_solvers`, `engine_local_green_global_red_lggr`, `engine_wdp`, `wdp` | These mix reusable mathematics with observer identity and resource limits, solver and certificate routing, the Engine path-kernel host overlay, or WDP instrument and evidence adapters. The standalone [TFQM path-kernel package](../../../../code/rust/src/local_green_global_red_lggr/lib.rs) already has its own home. |
+| `engine_general_relativity`, `engine_majorana`, `engine_quantum_physics`, `engine_measurement`, `fsp`, `ravera_dfm` | Their public models concern spacetime, parity schedules, quantum dynamics and instruments, calibration, the fermion sign problem, or the dressing-field dossier. |
+| `constants`, `engine_lifts`, `engine_types`, `engine_wire_primitives` | These supply numerical tolerances, lift licenses, shared packet types, and the Engine's operational primitives. |
+| `engine_contracts`, `engine_certifiers`, `engine_policy`, `engine_pipelines`, `engine_state`, `engine_replay`, `engine_runtime`, `engine_symbol_host_runtime`, `engine_prompt_evolution` | These implement contracts, certification, policy, state transitions, execution, replay, or prompt processing. |
+| `auth_incompleteness`, `governance`, `least_action_replay`, `three_role_gate` | These check authorization records, enforce source contracts, replay a research programme, or check participant roles. |
+
+The locked Omega and TFQM manifests both resolve offline. All 171 destination blobs in the [question atlas source map](question_atlas_sources.json) match, as do the four document digests in the [TFQM Atlas source map](../../../../atlas/tfqm/source_map.json). The [derivation DAG](../../../derivation_dag.json) contains no paths into the 23 former package directories.
+
+### Next moves
+
+For a future MUB split, start with [`transition_scaling_holds`](../../../../code/rust/src/tfqm_import/mub/native/mub6_normalized_triples.rs). It checks that both six-column matrices are orthonormal and that every squared overlap equals (1/6) in the 24th cyclotomic field. Its [existing tests](../../../../code/rust/tests/mub/test_target_3_normalized_triples.rs) include the standard and Fourier bases, a basis paired with itself, and a rotation that preserves only some of the required overlaps. Those inputs give a way to check an extraction while retaining the current public function.
+
+After the pure math moves, relocate [`inquiry-boundary`](../../../../code/cognitive_warfare/Cargo.toml) as a package under `code/rust/src/cognitive_warfare`. First capture the existing Cargo target list and locked dependency versions. Move the tracked source, fixtures, and tests together, reconcile the two lockfiles, and register the package in the workspace. Update the [CI commands and path filters](../../../../operations/cicd/gates.toml) and the [CW derivation records](../../cw_migration/). Compare the target lists and run the existing Rust gates from their new paths before revising the mathematics or tests.
+
 ## Reproduce
 
 From the Omega repository root, run the full root suite and the two programs.
