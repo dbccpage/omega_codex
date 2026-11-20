@@ -1,0 +1,361 @@
+{
+  "schema": "omega_codex.hypothesis_h_campaign_review/1",
+  "source_sha256": "5df868442a37241f2e14f383b5a2a89e7d244c297ed417def70c6a0db693724b",
+  "review_base": "b381b3499cc818bb23add4ed9c2cee9e34e3a144",
+  "wave_1_merge": "51e0727aa6ba2f567b86759cb1257d520ba26cb8",
+  "wave_2_merge": "3133ab2abc94473f341c7bdaed04e60379fb6135",
+  "scope": "Original campaign path coverage plus the DER-15051 certificate-boundary repair; not independent foreign runtime execution.",
+  "original_nodes": [
+    {
+      "id": "DER-15009",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.FiniteCorrespondenceGate",
+      "lean_file": "lean4/WitnessedDifference/FiniteCorrespondenceGate.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/finite_correspondence_gate.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_finite_correspondence_gate.rs",
+        "code/rust/checks/checks_g09/tests/test_finite_correspondence_gate_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15009_finite_correspondence_gate.md"
+      ]
+    },
+    {
+      "id": "DER-15000",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
+      "lean_file": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
+        "code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15000_cayley_refinement.md"
+      ]
+    },
+    {
+      "id": "DER-15001",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
+      "lean_file": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
+        "code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15001_dense_action_scaling.md"
+      ]
+    },
+    {
+      "id": "DER-15002",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
+      "lean_file": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
+        "code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15002_cancellation_gap.md"
+      ]
+    },
+    {
+      "id": "DER-15010",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.CayleyMengerSchlafli",
+      "lean_file": "lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/cayley_menger_schlafli.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
+        "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15010_quadext_cayley_menger.md"
+      ]
+    },
+    {
+      "id": "DER-15011",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.CayleyMengerSchlafli",
+      "lean_file": "lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/cayley_menger_schlafli.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
+        "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15011_rational_schlafli_stiffness.md"
+      ]
+    },
+    {
+      "id": "DER-15012",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.CurvatureRefinement",
+      "lean_file": "lean4/WitnessedDifference/CurvatureRefinement.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/cayley_menger_schlafli.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
+        "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15012_curvature_refinement_lantern.md"
+      ]
+    },
+    {
+      "id": "DER-15030",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
+      "lean_file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+        "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15030_finite_boost_nogo.md"
+      ]
+    },
+    {
+      "id": "DER-15031",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
+      "lean_file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+        "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15031_boost_escape_lattice.md"
+      ]
+    },
+    {
+      "id": "DER-15032",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
+      "lean_file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+        "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15032_uniform_grid_sprinkling.md"
+      ]
+    },
+    {
+      "id": "DER-15033",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
+      "lean_file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+        "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15033_random_2d_order.md"
+      ]
+    },
+    {
+      "id": "DER-15020",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.ResidueRefinement",
+      "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/residue_refinement.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+        "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15020_residue_refinement.md"
+      ]
+    },
+    {
+      "id": "DER-15021",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.ResidueRefinement",
+      "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/residue_refinement.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+        "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15021_sample_vs_drift.md"
+      ]
+    },
+    {
+      "id": "DER-15022",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.ResidueRefinement",
+      "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/residue_refinement.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+        "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15022_continuation_recovery.md"
+      ]
+    },
+    {
+      "id": "DER-15040",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "BlackHoles.HappyThreeReadings",
+      "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+      "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/happy_three_readings.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+        "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15040_happy_signed_reference.md"
+      ]
+    },
+    {
+      "id": "DER-15041",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "BlackHoles.HappyThreeReadings",
+      "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+      "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/happy_three_readings.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+        "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15041_happy_joint_audit.md"
+      ]
+    },
+    {
+      "id": "DER-15042",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "BlackHoles.HappyThreeReadings",
+      "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+      "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/happy_three_readings.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+        "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md"
+      ]
+    },
+    {
+      "id": "DER-15050",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lean_module": "WitnessedDifference.EngineObstructionGate",
+      "lean_file": "lean4/WitnessedDifference/EngineObstructionGate.lean",
+      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json",
+      "rust_modules": [
+        "code/rust/src/spine/information/engine_obstruction_gate.rs"
+      ],
+      "rust_checks": [
+        "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+        "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs"
+      ],
+      "doc_refs": [
+        "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md",
+        "dag/derivations/08_spine/hypothesis_h_review/README.md"
+      ]
+    }
+  ],
+  "repair_node": "DER-15051",
+  "open_obligations": [
+    "OWE-120",
+    "OWE-10701",
+    "OWE-11000",
+    "OWE-11004"
+  ],
+  "authority_effect": "None"
+}

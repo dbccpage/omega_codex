@@ -1,0 +1,280 @@
+{
+  "schema": "omega_codex.lggr_e9_source_custody/1",
+  "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "bytes": 3314
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+      "bytes": 24781
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
+      "bytes": 3951
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
+      "bytes": 5729
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
+      "bytes": 1872
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
+      "bytes": 2746
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
+      "bytes": 2488
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
+      "bytes": 3891
+    }
+  ],
+  "earlier_omega_root": {
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt",
+    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "unchanged": true
+  },
+  "reused_source_blocks": [
+    {
+      "id": "complete_source_leaf_definitions_and_five_proofs",
+      "source_destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "text_lf": "def rateMatchedCleanSamples : List EvalTriple :=\n  [{ e1 := true, e2 := true, eg := true },\n    { e1 := false, e2 := false, eg := false }]\n\ndef rateMatchedCancellingSamples : List EvalTriple :=\n  [{ e1 := true, e2 := true, eg := false },\n    { e1 := false, e2 := false, eg := true }]\n\ntheorem rate_matched_clean_sample_counts :\n    rateMatchedCleanSamples.length = 2 ∧\n      localPassCount rateMatchedCleanSamples = 1 ∧\n      globalPassCount rateMatchedCleanSamples = 1 ∧\n      deltaSum rateMatchedCleanSamples = 0 ∧\n      egdCount rateMatchedCleanSamples = 0 ∧\n      classCount isNGDTriple rateMatchedCleanSamples = 0 ∧\n      classCount isPGDTriple rateMatchedCleanSamples = 0 ∧\n      classCount isZDRTriple rateMatchedCleanSamples = 2 := by\n  decide\n\ntheorem rate_matched_cancelling_sample_counts :\n    rateMatchedCancellingSamples.length = 2 ∧\n      localPassCount rateMatchedCancellingSamples = 1 ∧\n      globalPassCount rateMatchedCancellingSamples = 1 ∧\n      deltaSum rateMatchedCancellingSamples = 0 ∧\n      egdCount rateMatchedCancellingSamples = 2 ∧\n      classCount isNGDTriple rateMatchedCancellingSamples = 1 ∧\n      classCount isPGDTriple rateMatchedCancellingSamples = 1 ∧\n      classCount isZDRTriple rateMatchedCancellingSamples = 0 := by\n  decide\n\ntheorem same_lpr_gpr_and_delta_sum_different_egd :\n    rateMatchedCleanSamples.length = rateMatchedCancellingSamples.length ∧\n      localPassCount rateMatchedCleanSamples =\n        localPassCount rateMatchedCancellingSamples ∧\n      globalPassCount rateMatchedCleanSamples =\n        globalPassCount rateMatchedCancellingSamples ∧\n      deltaSum rateMatchedCleanSamples = deltaSum rateMatchedCancellingSamples ∧\n      egdCount rateMatchedCleanSamples ≠\n        egdCount rateMatchedCancellingSamples ∧\n      classCount isNGDTriple rateMatchedCleanSamples ≠\n        classCount isNGDTriple rateMatchedCancellingSamples ∧\n      classCount isPGDTriple rateMatchedCleanSamples ≠\n        classCount isPGDTriple rateMatchedCancellingSamples ∧\n      classCount isZDRTriple rateMatchedCleanSamples ≠\n        classCount isZDRTriple rateMatchedCancellingSamples := by\n  decide\n\ntheorem pass_rates_do_not_determine_egd :\n    ∃ clean cancelling : List EvalTriple,\n      clean.length = cancelling.length ∧\n        localPassCount clean = localPassCount cancelling ∧\n        globalPassCount clean = globalPassCount cancelling ∧\n        deltaSum clean = deltaSum cancelling ∧\n        egdCount clean ≠ egdCount cancelling := by\n  exact ⟨rateMatchedCleanSamples, rateMatchedCancellingSamples, by decide⟩\n\ntheorem pass_rates_do_not_determine_defect_partition :\n    ∃ clean cancelling : List EvalTriple,\n      clean.length = cancelling.length ∧\n        localPassCount clean = localPassCount cancelling ∧\n        globalPassCount clean = globalPassCount cancelling ∧\n        deltaSum clean = deltaSum cancelling ∧\n        classCount isNGDTriple clean ≠ classCount isNGDTriple cancelling ∧\n        classCount isPGDTriple clean ≠ classCount isPGDTriple cancelling ∧\n        classCount isZDRTriple clean ≠ classCount isZDRTriple cancelling := by\n  exact ⟨rateMatchedCleanSamples, rateMatchedCancellingSamples, by decide⟩",
+      "sha256_lf": "70dd7fb21051a4054b06e177cf5df0f74e81e190e7d35002c9ea1aad1ee828b3"
+    },
+    {
+      "id": "complete_source_e9_root",
+      "source_destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "text_lf": "theorem E9_pass_rates_do_not_determine_egd :\n    rateMatchedCleanSamples.length = rateMatchedCancellingSamples.length ∧\n    localPassCount rateMatchedCleanSamples = localPassCount rateMatchedCancellingSamples ∧\n    globalPassCount rateMatchedCleanSamples = globalPassCount rateMatchedCancellingSamples ∧\n    deltaSum rateMatchedCleanSamples = deltaSum rateMatchedCancellingSamples ∧\n    egdCount rateMatchedCleanSamples ≠ egdCount rateMatchedCancellingSamples ∧\n    classCount isNGDTriple rateMatchedCleanSamples ≠ classCount isNGDTriple rateMatchedCancellingSamples ∧\n    classCount isPGDTriple rateMatchedCleanSamples ≠ classCount isPGDTriple rateMatchedCancellingSamples ∧\n    classCount isZDRTriple rateMatchedCleanSamples ≠ classCount isZDRTriple rateMatchedCancellingSamples :=\n  same_lpr_gpr_and_delta_sum_different_egd",
+      "sha256_lf": "f7b5b896e5b6fadd0fa10c53050cee2c2c186f03a77fa22854fbcd205dcd3137"
+    }
+  ],
+  "omega_proof_reuse": [
+    "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel",
+    "WitnessedDifference.LggrICountGap.source_local_count",
+    "WitnessedDifference.LggrICountGap.source_global_count",
+    "WitnessedDifference.LggrICountGap.source_delta_sum",
+    "WitnessedDifference.LggrIZeroGate.source_egd_count",
+    "WitnessedDifference.LggrIMetricDefinitions.source_class_count"
+  ],
+  "remote_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256_lf": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+    }
+  ],
+  "bridge_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "sha256_lf": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+      "sha256_lf": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "sha256_lf": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIZeroGate.lean",
+      "sha256_lf": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "sha256_lf": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "sha256_lf": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrISignedBalance.lean",
+      "sha256_lf": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+      "sha256_lf": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
+      "remote_commit": "6974cc5bd894cb365505d22b7101ad5906928902",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/146"
+    }
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrITwoRateDashboard.lean",
+      "sha256_lf": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_two_rate_dashboard.rs",
+      "sha256_lf": "087d8600422da6a95e3ed5b8298702a0badcae296e679d45f478255d68a3aa1c"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
+      "sha256_lf": "349a602664ec04233ff6eabacbc1ab8c6a51706cda222a2c401b9c5b656b4c68"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9113/evidence/E9Oracle.lean",
+      "sha256_lf": "c46fe36d07a6505a07c9817fee6c096c299536b9d963d35389803d0a4f65ba11"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9113/evidence/theorem_types.txt",
+      "sha256_lf": "3eb27a6fadcad17b9a95780e26e6eb7fb7130a444e6a8b1efe0aa4da7cde0651"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9113/evidence/fixture.tsv",
+      "sha256_lf": "8a163735774380a4fd13cc3a3c0b8fc8e930d8bb66c836489cb5a478cfdbb236"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9113/evidence/comparison.tsv",
+      "sha256_lf": "774488c74dca2e385680c6caba4ff4d33543b283dba7c8630c3f1efb3cf19375"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "scope": "Complete E9 two-rate witness: exact ordered clean/cancelling lists and all eight published conclusions. All five source leaf proofs and complete root delegation are reused unchanged after LF normalization; the entire source leaf is already axiom-free. Exact maps identify the same Omega sampleD/sampleC in reversed witness order, and a second derivation proves the common length directly and transports the other seven conjuncts of the current Omega theorem through E1/E2/E6 adapters. Nine active declarations are axiom-free. Rust independently combines Boolean class counts and signed occurrence counts, checking all eight actual profile values before all eight pair conclusions on 73 lists of lengths zero through two and their 5329 ordered pairs. The bounded census is separate from the published existential witness. Equal normalized rates are asserted only for the common positive length-two published fixture; empty-list checks concern counts only. No empirical evaluator adequacy, minimality or complete publication-migration claim.",
+  "exact_fixture": {
+    "path": "dag/derivations/09_information/der_9113/evidence/fixture.tsv",
+    "format": "name followed by ordered three-bit local-left/local-right/global verdicts",
+    "clean": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "cancelling": [
+      [
+        true,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "source_clean_maps_to": "EvaluatorGluingDefect.sampleD",
+    "source_cancelling_maps_to": "EvaluatorGluingDefect.sampleC",
+    "omega_witness_orientation": "C then D; the adapter proves common length by reflexivity and reverses the other seven equality/inequality conclusions.",
+    "profile_fields": [
+      "length",
+      "local",
+      "global",
+      "signed",
+      "egd",
+      "ngd",
+      "pgd",
+      "zdr"
+    ],
+    "clean_profile": [
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "cancelling_profile": [
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      0
+    ]
+  },
+  "current_source_review": {
+    "integration_base": "176ac73aaa1d14a0c18083ca6b1b29a96efa88a1",
+    "previous_manifest": "dag/derivations/09_information/der_9113/evidence/source_custody.json",
+    "previous_manifest_sha256": "5cebe71991f8d99415c9b9abcf13676fae1839c15be37c4ca955ef697aee909a",
+    "changes": [
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
+        "previous_sha256_lf": "ee89acbff61ce24abac06c9a8a00e6ff3c127264cdd03096ef9a3137453d237e",
+        "current_sha256_lf": "349a602664ec04233ff6eabacbc1ab8c6a51706cda222a2c401b9c5b656b4c68"
+      }
+    ],
+    "preserved_sources": [
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt",
+        "source_commit": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+        "bytes": 24769
+      }
+    ],
+    "scope": "Current input bindings after archive relocation. Original manifests, source statements, theorem receipts, completion flags and earlier execution fields remain historical. Current checks retain exact source/certificate/fixture comparisons. No foreign runtime is executed by creating this record."
+  }
+}

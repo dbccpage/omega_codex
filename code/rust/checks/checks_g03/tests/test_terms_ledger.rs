@@ -113,7 +113,7 @@ fn stage_10_numbers_retirements_and_row_invariants() -> Result<(), String> {
     let ledger = build_ledger(&dag, &spine).map_err(|e| e.to_string())?;
     let s = &ledger.summary;
 
-    assert_eq!(s.main_line_nodes, 425);
+    assert_eq!(s.main_line_nodes, 426);
     assert_eq!(s.main_line_distinct_terms, 75);
     assert_eq!(s.main_line_open_terms, 54);
     assert_eq!(s.main_line_retired_terms, 21);
@@ -208,15 +208,15 @@ fn stage_10_numbers_retirements_and_row_invariants() -> Result<(), String> {
         "Stage 9 drops main-line OPEN to <= 54"
     );
 
-    assert_eq!(s.catalog_terms, 114);
-    assert_eq!(s.catalog_open_terms, 88);
+    assert_eq!(s.catalog_terms, 115);
+    assert_eq!(s.catalog_open_terms, 89);
     assert_eq!(s.catalog_retired_terms, 26);
-    assert_eq!(s.s0_lean_core_host_holders, 996);
+    assert_eq!(s.s0_lean_core_host_holders, 1075);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
-    assert_eq!(s.open_obligations, 2591);
-    assert_eq!(s.ready_obligations, 2235);
+    assert_eq!(s.open_obligations, 2583);
+    assert_eq!(s.ready_obligations, 2225);
 
-    assert_eq!(ledger.rows.len(), 114);
+    assert_eq!(ledger.rows.len(), 115);
     let mut main_line_row_count: usize = 0;
     let mut retired_row_count: usize = 0;
     let mut prev_term: Option<&str> = None;
@@ -277,7 +277,7 @@ fn rendered_output_matches_disk_and_cli_check_passes() -> Result<(), String> {
                 .map_err(|e| e.to_string())?;
         }
     }
-    assert_eq!(table_data_rows, 114);
+    assert_eq!(table_data_rows, 115);
 
     let bin = env!("CARGO_BIN_EXE_terms_ledger");
     let check_out = Command::new(bin)
@@ -718,6 +718,11 @@ fn zero_banned_words_in_ledger_and_stage_0_sources() -> Result<(), String> {
         "lean4/WitnessedDifference/EngineObstructionGate.lean",
         "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md",
     ] {
+        // Local experiment notes are optional in a clean checkout; scan them
+        // when present while keeping every repository source mandatory.
+        if rel.starts_with("experiments/") && !src.is_file(rel) {
+            continue;
+        }
         let text = src
             .read_text(rel)?
             .replace("primitive_dyadic_root_tower_terms", "allowed_catalog_key")

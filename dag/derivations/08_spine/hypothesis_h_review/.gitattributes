@@ -1,0 +1,3 @@
+# Preserve the supplied inventory's original bytes and line endings.
+gemini_inventory_original.md -text -whitespace
+*.json -text

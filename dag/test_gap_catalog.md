@@ -1,19 +1,19 @@
-# Two-Person Adversarial Test Gap Catalog across 3645 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3646 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3645 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3646 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3645 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3646 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3645 | 100.0% |
+| Total Derivation DAG Nodes Audited | 3646 | 100.0% |
 | Unconditionally Perfected Nodes | 768 | 21.1% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 23 | 0.6% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2854 | 78.3% |
@@ -19544,7 +19544,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-3485` — INTAKE-3485: Complete MUB set in d=9: 10 bases with 450 orthonormality checks and 3645 cross checks pass exactly; d=8 …
+#### `OWE-3485` — INTAKE-3485: Complete MUB set in d=9: 10 bases with 450 orthonormality checks and 3646 cross checks pass exactly; d=8 …
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -21330,7 +21330,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-3645` — INTAKE-3645: Some optimal residual is supported on at most |E|-rank B edges (basic feasible solution); other optima may …
+#### `OWE-3646` — INTAKE-3646: Some optimal residual is supported on at most |E|-rank B edges (basic feasible solution); other optima may …
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -61478,7 +61478,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-3642` | `INTAKE-3642` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3643` | `INTAKE-3643` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3644` | `INTAKE-3644` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-3645` | `INTAKE-3645` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-3646` | `INTAKE-3646` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3646` | `INTAKE-3646` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3647` | `INTAKE-3647` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3648` | `INTAKE-3648` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -63817,3 +63817,8 @@ To systematically address the test gap without premature test suites during Mile
 4. **Phase 4: Admission Closure and Graph Re-wiring**
    - Explicitly wire open bridges `OWE-05`, `OWE-06`, and `OWE-10` to downstream consumers.
    - Propagate conditional bridge debt `OWE-08` from `DER-22` into `DER-49`.
+
+
+## H integration supplement
+
+DER-15051: bounded independent certificate checks; clean H replay retained. DER-9127: corrected historical lookup; older execution receipt stale. Lean execution is deferred. Current counts and complete node rows are in test_gap_catalog.json.

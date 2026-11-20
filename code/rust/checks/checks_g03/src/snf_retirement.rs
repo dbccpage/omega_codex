@@ -416,6 +416,18 @@ mod tests {
     use super::*;
 
     #[test]
+    fn atlas_section_accepts_both_line_endings_and_stops_at_the_next_heading() {
+        for eol in ["\n", "\r\n"] {
+            for next in ["## Next", "### Next"] {
+                let atlas = ["# Atlas", "### Target extra", "decoy", "### Target", "kept", next, "excluded"].join(eol);
+                assert_eq!(atlas_section(&atlas, "Target").trim(), "kept");
+            }
+        }
+    }
+
+
+
+    #[test]
     fn banned_words_match_whole_words_only() {
         assert_eq!(snf_banned_word("an oriented edge"), Some("edge".into()));
         assert_eq!(snf_banned_word("Primitive cells"), Some("Primitive".into()));

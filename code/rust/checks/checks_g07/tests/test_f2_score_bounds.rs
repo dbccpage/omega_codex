@@ -1,5 +1,5 @@
 //! Quantitative LinearControl closure, F2 score bounds, Horner controls, and Lean oracle checks.
-use checks_g09::lean_mutation::{Compiled, Harness, Mutation, TempDir, gate_on, run_captured};
+use checks_g09::lean_mutation::{gate_on, run_captured, Compiled, Harness, Mutation, TempDir};
 use codex_check_common::{repo_root, sha256_hex};
 use omega_codex_kernels::spine::information::f2_score_bounds::{
     balanced_cap_poly, balanced_def_poly, certified_dyadic_lip_error_bound, cubic_cap_poly,
@@ -177,7 +177,14 @@ fn source_custody_and_anchors() {
     if std::env::var("OMEGA_F2_SCORE_RECORD").as_deref() == Ok("1") {
         return;
     }
-    let m: serde_json::Value = serde_json::from_str(&read("sources_u0_relocation.json")).unwrap();
+    let m: serde_json::Value = serde_json::from_str(
+        &std::fs::read_to_string(
+            repo_root()
+                .join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_score_bounds_sources.json"),
+        )
+        .unwrap(),
+    )
+    .unwrap();
     assert_eq!(
         m["lggr_i_source_revision"],
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"

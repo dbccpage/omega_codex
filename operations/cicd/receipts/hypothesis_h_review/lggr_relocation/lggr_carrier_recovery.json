@@ -1,0 +1,393 @@
+{
+  "schema": "omega.lggr_carrier_recovery/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base_commit": "a9de2f454a691e732b8ec0d4d5dc609fd56de8e4",
+  "new_derivation_nodes": 0,
+  "claims": [
+    {
+      "id": "LGGR-PI-I1",
+      "statement": "A target verdict that varies within a \\(\\pi\\)-fiber cannot factor through \\(\\pi\\).",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "I1",
+        "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 111,
+        "end_line": 111,
+        "sha256": "cfc3417883bfa1b1181011c24dcd1bd0cce5acf60caecc654a356857524aa227",
+        "text": "| I1 | Conditional finite theorem | A target verdict that varies within a \\(\\pi\\)-fiber cannot factor through \\(\\pi\\). | Lean I1_verdict_ceiling. Python `verdict_ceiling_witness` on the collapsing carrier. |",
+        "fields": {
+          "ID": "I1",
+          "Status": "Conditional finite theorem",
+          "Statement": "A target verdict that varies within a \\(\\pi\\)-fiber cannot factor through \\(\\pi\\).",
+          "Evidence and conditions": "Lean I1_verdict_ceiling. Python `verdict_ceiling_witness` on the collapsing carrier."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L111-L111"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling",
+          "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling : ∀ {Ω P : Type} (π : Ω → P)\n  (e : P → Bool) (T : Ω → Bool) {γ γ' : Ω}, π γ = π γ' → T γ ≠ T γ' → ∃ ω, PaperAE004.inducedEvaluator π e ω ≠ T ω",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "canonical_nodes": [
+        "DER-153"
+      ],
+      "recovery": "LggrCarrierRecovery.recover_I1",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "prior_mapping_candidates": [
+        "DER-153"
+      ],
+      "core_primitive": null
+    },
+    {
+      "id": "LGGR-PI-I2",
+      "statement": "Two realized traces in the same carrier fiber are indistinguishable to every carrier-bounded evaluator.",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "I2",
+        "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 112,
+        "end_line": 112,
+        "sha256": "b6880112af7b97e2d903959d3ea2fb535740db892ef833b9507cce3beea22274",
+        "text": "| I2 | Conditional finite theorem | Two realized traces in the same carrier fiber are indistinguishable to every carrier-bounded evaluator. | carrier_kernel_quotient.lean, witness_fabrication_indistinguishable. Python `carrier_verdicts_agree`. The names “witness” and “fabrication” denote supplied predicates, not an automatic semantic classifier. |",
+        "fields": {
+          "ID": "I2",
+          "Status": "Conditional finite theorem",
+          "Statement": "Two realized traces in the same carrier fiber are indistinguishable to every carrier-bounded evaluator.",
+          "Evidence and conditions": "carrier_kernel_quotient.lean, witness_fabrication_indistinguishable. Python `carrier_verdicts_agree`. The names “witness” and “fabrication” denote supplied predicates, not an automatic semantic classifier."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L112-L112"
+      },
+      "source_declarations": [
+        {
+          "name": "PaperAE004.witness_fabrication_indistinguishable",
+          "type": "@PaperAE004.witness_fabrication_indistinguishable : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (e : P → Bool)\n  {γw γf : Ω}, π γw = π γf → PaperAE004.inducedEvaluator π e γw = PaperAE004.inducedEvaluator π e γf",
+          "axioms": []
+        }
+      ],
+      "canonical_nodes": [],
+      "recovery": "LggrCarrierRecovery.recover_I2",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "prior_mapping_candidates": [],
+      "core_primitive": "congrArg (S0_lean_core_host)"
+    },
+    {
+      "id": "LGGR-PI-I3",
+      "statement": "The local product is invariant on joint-carrier fibers.",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "I3",
+        "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 113,
+        "end_line": 113,
+        "sha256": "bf2255edcc79dcab23603c5a9d7cf531b7b1f390c8ba945028522ac4abb60fd6",
+        "text": "| I3 | Finite theorem | The local product is invariant on joint-carrier fibers. | Lean I3_local_product_invariant. Python `composed_local_product` on the demo pair. |",
+        "fields": {
+          "ID": "I3",
+          "Status": "Finite theorem",
+          "Statement": "The local product is invariant on joint-carrier fibers.",
+          "Evidence and conditions": "Lean I3_local_product_invariant. Python `composed_local_product` on the demo pair."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L113-L113"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant",
+          "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant : ∀ {Ω₁ Ω₂ P₁ P₂ : Type}\n  (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool),\n  (PaperAE004.jointCarrierPD π₁ π₂).InvariantCongruent (PaperAE004.localProductComposed π₁ π₂ e₁ e₂)",
+          "axioms": []
+        }
+      ],
+      "canonical_nodes": [],
+      "recovery": "LggrCarrierRecovery.recover_I3",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "prior_mapping_candidates": [
+        "DER-162"
+      ],
+      "core_primitive": "congrArg (S0_lean_core_host)"
+    },
+    {
+      "id": "LGGR-PI-I4",
+      "statement": "A locally green fiber with mixed global verdicts contains an NGD trace.",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "I4",
+        "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 114,
+        "end_line": 114,
+        "sha256": "b2592a1334360e3603b15814197cec828331e3174d2fb588d4ce63ff942bc513",
+        "text": "| I4 | Conditional finite theorem | A locally green fiber with mixed global verdicts contains an NGD trace. | Lean I4_green_mixed_forces_negative_defect. Python `negative_defect_trace`. |",
+        "fields": {
+          "ID": "I4",
+          "Status": "Conditional finite theorem",
+          "Statement": "A locally green fiber with mixed global verdicts contains an NGD trace.",
+          "Evidence and conditions": "Lean I4_green_mixed_forces_negative_defect. Python `negative_defect_trace`."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L114-L114"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect",
+          "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect : ∀\n  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool) {c c' : PaperAE004.Composed Ω₁ Ω₂},\n  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →\n    PaperAE004.LocallyGreen π₁ π₂ e₁ e₂ c →\n      Eg c ≠ Eg c' →\n        ∃ d,\n          (d = c ∨ d = c') ∧\n            PaperAE004.jointCarrier π₁ π₂ d = PaperAE004.jointCarrier π₁ π₂ c ∧\n              PaperAE004.deltaComposed π₁ π₂ e₁ e₂ Eg d = -1",
+          "axioms": []
+        }
+      ],
+      "canonical_nodes": [
+        "DER-162"
+      ],
+      "recovery": "LggrCarrierRecovery.recover_I4",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "prior_mapping_candidates": [
+        "DER-162"
+      ],
+      "core_primitive": null
+    },
+    {
+      "id": "LGGR-PI-I5",
+      "statement": "For a locally green mixed pair, global-pass count is strictly below local-pass count.",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "I5",
+        "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 115,
+        "end_line": 115,
+        "sha256": "6d91bc276a4ff4afa35f08437c4adb7cc41f3aa78e133fc852647e60ae7e3d7d",
+        "text": "| I5 | Conditional finite theorem | For a locally green mixed pair, global-pass count is strictly below local-pass count. | Lean I5_green_mixed_strict_pass_gap. Python `strict_pass_gap`. |",
+        "fields": {
+          "ID": "I5",
+          "Status": "Conditional finite theorem",
+          "Statement": "For a locally green mixed pair, global-pass count is strictly below local-pass count.",
+          "Evidence and conditions": "Lean I5_green_mixed_strict_pass_gap. Python `strict_pass_gap`."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L115-L115"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap",
+          "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap : ∀\n  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool) {c c' : PaperAE004.Composed Ω₁ Ω₂},\n  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →\n    PaperAE004.LocallyGreen π₁ π₂ e₁ e₂ c →\n      Eg c ≠ Eg c' →\n        PaperAE004.b2i (Eg c) + PaperAE004.b2i (Eg c') <\n          PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c + PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c'",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "canonical_nodes": [
+        "DER-162"
+      ],
+      "recovery": "LggrCarrierRecovery.recover_I5",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "prior_mapping_candidates": [
+        "DER-162"
+      ],
+      "core_primitive": null
+    },
+    {
+      "id": "LGGR-PI-I6",
+      "statement": "Post-composition cannot separate two already collided carrier records.",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "I6",
+        "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 116,
+        "end_line": 116,
+        "sha256": "8605c54dc97fe7e7266745200b555768299f5af2ae46d3cfb48fca30c25793a0",
+        "text": "| I6 | Finite theorem | Post-composition cannot separate two already collided carrier records. | Lean I6_no_downstream_refinement. Python `downstream_verdicts_agree`. |",
+        "fields": {
+          "ID": "I6",
+          "Status": "Finite theorem",
+          "Statement": "Post-composition cannot separate two already collided carrier records.",
+          "Evidence and conditions": "Lean I6_no_downstream_refinement. Python `downstream_verdicts_agree`."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L116-L116"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement",
+          "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement : ∀ {Ω P R : Type}\n  (π : Ω → P) (chain : P → R) {γ γ' : Ω}, π γ = π γ' → chain (π γ) = chain (π γ')",
+          "axioms": []
+        }
+      ],
+      "canonical_nodes": [],
+      "recovery": "LggrCarrierRecovery.recover_I6",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "prior_mapping_candidates": [],
+      "core_primitive": "congrArg (S0_lean_core_host)"
+    },
+    {
+      "id": "LGGR-PI-I7a",
+      "statement": "If \\(E_g\\) is fiber-invariant, the diagnostic pair \\((L,E_g)\\) descends to the packet quotient.",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "I7a",
+        "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 117,
+        "end_line": 117,
+        "sha256": "6551469522004d76083ac0d4659c5a8555f957d59979dd861a891f418c38d0e6",
+        "text": "| I7a | Conditional finite theorem | If \\(E_g\\) is fiber-invariant, the diagnostic pair \\((L,E_g)\\) descends to the packet quotient. | Lean I7a_diagnostic_pair_factors_when_Eg_invariant. Python `class_factor` on a constant global verdict. |",
+        "fields": {
+          "ID": "I7a",
+          "Status": "Conditional finite theorem",
+          "Statement": "If \\(E_g\\) is fiber-invariant, the diagnostic pair \\((L,E_g)\\) descends to the packet quotient.",
+          "Evidence and conditions": "Lean I7a_diagnostic_pair_factors_when_Eg_invariant. Python `class_factor` on a constant global verdict."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L117-L117"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant",
+          "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant : ∀\n  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool),\n  (PaperAE004.jointCarrierPD π₁ π₂).InvariantCongruent Eg →\n    ∃ F,\n      ∀ (c : PaperAE004.Composed Ω₁ Ω₂),\n        F ((PaperAE004.jointCarrierPD π₁ π₂).classOf c) = (PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c, Eg c)",
+          "axioms": [
+            "Quot.sound"
+          ]
+        }
+      ],
+      "canonical_nodes": [
+        "DER-05"
+      ],
+      "recovery": "LggrCarrierRecovery.recover_I7a",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "prior_mapping_candidates": [
+        "DER-05"
+      ],
+      "core_primitive": null
+    },
+    {
+      "id": "LGGR-PI-I7b",
+      "statement": "If \\(E_g\\) differs on two members of one packet fiber, \\(E_g\\) itself cannot factor through the packet quotient.",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "I7b",
+        "path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 118,
+        "end_line": 118,
+        "sha256": "169348a9704051ea712b32bf9413c5d6a8b6107a291672548f0a6b52608be59e",
+        "text": "| I7b | Conditional finite theorem | If \\(E_g\\) differs on two members of one packet fiber, \\(E_g\\) itself cannot factor through the packet quotient. | Lean I7b_Eg_no_factor_through_packet_quotient_of_mixed. Python `class_factor` on the mixed demo. This row does not assert non-factorization of every diagnostic component. |",
+        "fields": {
+          "ID": "I7b",
+          "Status": "Conditional finite theorem",
+          "Statement": "If \\(E_g\\) differs on two members of one packet fiber, \\(E_g\\) itself cannot factor through the packet quotient.",
+          "Evidence and conditions": "Lean I7b_Eg_no_factor_through_packet_quotient_of_mixed. Python `class_factor` on the mixed demo. This row does not assert non-factorization of every diagnostic component."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L118-L118"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed",
+          "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed : ∀\n  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool)\n  {c c' : PaperAE004.Composed Ω₁ Ω₂},\n  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →\n    Eg c ≠ Eg c' → ¬∃ F, ∀ (x : PaperAE004.Composed Ω₁ Ω₂), F ((PaperAE004.jointCarrierPD π₁ π₂).classOf x) = Eg x",
+          "axioms": [
+            "Quot.sound"
+          ]
+        }
+      ],
+      "canonical_nodes": [
+        "DER-05"
+      ],
+      "recovery": "LggrCarrierRecovery.recover_I7b",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "prior_mapping_candidates": [
+        "DER-05"
+      ],
+      "core_primitive": null
+    }
+  ],
+  "published_sources": [
+    {
+      "lggr_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "byte_identical": true
+    },
+    {
+      "lggr_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
+      "byte_identical": true
+    },
+    {
+      "lggr_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "sha256": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e",
+      "byte_identical": true
+    }
+  ],
+  "inputs_sha256_lf": {
+    "dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
+    "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean": "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604",
+    "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs": "bb9203f8628a78ad7b222740a58fe6c70de5f69a2ae27a18015a9628f44e36c6",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+    "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+  },
+  "lggr_retirement_eligible": false,
+  "stack_parent_commit": "f5de94290f70cdb6339d3a6b88188ef91f5f8ace",
+  "checks": {
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_carrier_recovery -- --nocapture",
+    "result": "PASS",
+    "actual_lean": true,
+    "declarations": 13,
+    "axiom_free": 12,
+    "quot_sound_only": 1,
+    "rows": 82176,
+    "row_sha256": "bdcaf7a0331cdad20e768ff4039d1b27b3ac8abe5404c7b43985a155ef3eaaaf",
+    "active_mixed_green_pairs": 2560,
+    "countermodels_without_same_carrier": 960,
+    "countermodels_without_green": 7680,
+    "countermodels_without_mixing": 3328,
+    "rejected_controls": 9,
+    "execution": "dag/derivations/09_information/lggr_carrier_recovery/execution/recovery.txt",
+    "execution_sha256": "adf21e4a07988b9e6519f8aa89c753f704f441e5192b23e422cfc71ec32e049f",
+    "prior_result": "Original detailed output preserved at execution/recovery.txt; final pinned-input replay recorded in the standard receipt.",
+    "standard_receipt": "docs/gated_execution_receipts/test_lggr_carrier_recovery.json",
+    "standard_receipt_sha256": "ace851fbb3ab90570806d0e6cd4530c35a615cf09906ab14c6572a7c4344e16f",
+    "pinned_execution": "dag/derivations/09_information/lggr_carrier_recovery/execution/gated-pinned.txt",
+    "pinned_execution_sha256": "9b2ddf70c4bd441c39ba688e5eb75dd6ed5fc70d1dec41d7cd7c723ce6036cc8",
+    "tested_commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+    "proof_output": {
+      "path": "dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-proof.txt",
+      "sha256": "2a9c66f2a063d7c4ff1446a2068571dca5b2ff8e8a6ff624c20e4bb9efe11efe"
+    },
+    "control_outputs": {
+      "path": "dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-controls.json",
+      "sha256": "5980b4bb7006de18fc5da4514bb71a1b3df630ed1a8ae64f22e32d1654d3c524"
+    }
+  },
+  "prior_success": {
+    "manifest": "dag/derivations/09_information/lggr_carrier_recovery/execution/first-success-manifest.json",
+    "omega_source_commit": "5dbce83a22c39dfca7051aff120fee796dd00950"
+  },
+  "failed_receipt": "dag/derivations/09_information/lggr_carrier_recovery/execution/gated-first-failure.json",
+  "standard_receipt_before_pins": {
+    "path": "dag/derivations/09_information/lggr_carrier_recovery/execution/gated-before-input-pins.json",
+    "result": "PASS",
+    "commit": "d9850cb4604acf0a4c32a2a765c3553844d30757"
+  },
+  "receipt_binding": "The test contains literal hashes of the recovery proof, oracle, canonical inputs, toolchain and three raw published sources; the standard execution receipt binds that test file.",
+  "current_source_review": {
+    "integration_base": "176ac73aaa1d14a0c18083ca6b1b29a96efa88a1",
+    "previous_manifest": "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
+    "previous_manifest_sha256": "6e4e080ebbaa26a5db178dcf41683c1e4bee8b423929dc9c7941fa5479819695",
+    "changes": [
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+        "previous_sha256_lf": "0bf930ddbfc40f2f797185dad1f4946c98c5149c0c89d717995cc3d1d4da98ec",
+        "current_sha256_lf": "bb9203f8628a78ad7b222740a58fe6c70de5f69a2ae27a18015a9628f44e36c6"
+      }
+    ],
+    "preserved_sources": [
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt",
+        "source_commit": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+        "bytes": 24769
+      }
+    ],
+    "scope": "Current input bindings after archive relocation. Original manifests, source statements, theorem receipts, completion flags and earlier execution fields remain historical. Current checks retain exact source/certificate/fixture comparisons. No foreign runtime is executed by creating this record."
+  }
+}

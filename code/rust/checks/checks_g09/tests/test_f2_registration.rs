@@ -42,10 +42,19 @@ fn registration_custody_and_graph_binding() {
         assert_eq!(m[flag], false, "{flag}");
     }
     assert_eq!(m["default_lake_root"], true);
-    assert_eq!(
-        hash(m["historical_manifest"].as_str().unwrap()),
-        m["historical_manifest_sha256"]
+    // Relocation rewrote paths in the current manifest. The registered digest
+    // still identifies its pre-relocation bytes; do not re-pin it from today.
+    let historical_blob = format!(
+        "daa9cec2eb58801d859bf38ee8b737960dd1c066:{}",
+        m["historical_manifest"].as_str().unwrap()
     );
+    let historical = std::process::Command::new("git")
+        .args(["cat-file", "blob", &historical_blob])
+        .current_dir(repo_root())
+        .output()
+        .unwrap();
+    assert!(historical.status.success(), "historical manifest blob must be available");
+    assert_eq!(sha256_hex(&historical.stdout), m["historical_manifest_sha256"]);
     assert_eq!(hash(&format!("{DIR}/lean.json")), m["receipt_sha256"]);
     assert_eq!(
         hash(&format!("{DIR}/theorem_types.txt")),

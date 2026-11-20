@@ -7600,6 +7600,18 @@
         "WitnessedDifference.FiniteHermitianization"
       ],
       "receipt": "dag/derivations/integration/tfqm/ravera_dfm_tree_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.EngineCertificateBoundary",
+      "namespace": "WitnessedDifference.EngineCertificateBoundary.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.EngineObstructionGate"
+      ],
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_engine_certificate_boundary_verification.json"
     }
   ]
 }

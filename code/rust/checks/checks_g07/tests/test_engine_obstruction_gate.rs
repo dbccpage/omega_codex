@@ -46,6 +46,67 @@ fn sha256_hex(bytes: &[u8]) -> String {
 }
 
 #[test]
+fn independent_verifiers_refuse_oversized_tables_and_certificates() {
+    use omega_codex_kernels::spine::information::engine_obstruction_gate::{
+        FactorWitness, MinResidueWitness,
+    };
+
+    let reports = vec![0u8; MAX_RECORDS + 1];
+    let mut readouts = vec![0u8; MAX_RECORDS + 1];
+    let factor = FactorWitness {
+        inventory_len: reports.len(),
+        rows: vec![(0u8, 0u8)],
+        authority_effect: AuthorityEffect::None,
+    };
+    assert!(matches!(
+        verify_factor_witness(&reports, &readouts, &factor),
+        Err(Refused::DomainBound { param: "n", .. })
+    ));
+    readouts[1] = 1;
+    let residue = MinResidueWitness {
+        i: 0,
+        j: 1,
+        report: 0u8,
+        readout_i: 0u8,
+        readout_j: 1u8,
+        authority_effect: AuthorityEffect::None,
+    };
+    assert!(matches!(
+        verify_min_residue_witness(&reports, &readouts, &residue),
+        Err(Refused::DomainBound { param: "n", .. })
+    ));
+    let forged = FactorWitness {
+        inventory_len: 1,
+        rows: vec![(0u8, 0u8); MAX_RECORDS + 1],
+        authority_effect: AuthorityEffect::None,
+    };
+    assert!(matches!(
+        verify_factor_witness(&[0u8], &[0u8], &forged),
+        Err(Refused::DomainBound { param: "factor_rows", .. })
+    ));
+    // Each raw slice is bounded even when its length disagrees with the other.
+    assert!(matches!(
+        verify_factor_witness(&[0u8], &readouts, &forged),
+        Err(Refused::DomainBound { param: "n", .. })
+    ));
+    assert!(matches!(
+        verify_min_residue_witness(&[0u8], &readouts, &residue),
+        Err(Refused::DomainBound { param: "n", .. })
+    ));
+    // The inclusive boundary still accepts valid positive and negative witnesses.
+    let q = vec![0u8; MAX_RECORDS];
+    let mut a = vec![0u8; MAX_RECORDS];
+    let at_cap = FactorWitness {
+        inventory_len: MAX_RECORDS,
+        rows: vec![(0u8, 0u8)],
+        authority_effect: AuthorityEffect::None,
+    };
+    assert_eq!(verify_factor_witness(&q, &a, &at_cap), Ok(true));
+    a[1] = 1;
+    assert_eq!(verify_min_residue_witness(&q, &a, &residue), Ok(true));
+}
+
+#[test]
 fn der15050_decide_table_empty_unseen_lex_min_and_r12_adapter() {
     // n = 0 empty table -> Factor with rows = [] and None on every lookup.
     let empty_q: Vec<u8> = Vec::new();

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 3645 Derivation DAG Nodes",
+  "title": "Two-Person Adversarial Test Gap Catalog across 3646 Derivation DAG Nodes",
   "generated_at": "2026-11-20T08:04:50.599596+00:00",
   "auditors": [
     {
@@ -133,10 +133,10 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 3645,
+    "total_nodes_audited": 3646,
     "perfected_nodes": 768,
     "conditionally_perfected_nodes": 23,
-    "non_perfected_nodes": 2854,
+    "non_perfected_nodes": 2855,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -145,7 +145,7 @@
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
     "existing_tests_with_sufficient_execution_evidence": 232,
-    "existing_tests_with_insufficient_execution_evidence": 212
+    "existing_tests_with_insufficient_execution_evidence": 213
   },
   "nodes": {
     "DER-52": {
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 1074
+        "outgoing_edge_count": 1075
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -37492,7 +37492,7 @@
       "code": "LGGR-F2-INTERVAL-DOMAIN",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "PERFECTED",
+      "tripartite_status": "NON_PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: interval curves and extension-independent interior derivatives",
       "current_coverage": {
@@ -37549,8 +37549,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_f2_registration.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "MUTATION_EXECUTION_VERIFIED",
-          "sufficient": true
+          "execution_status": "GATED_RECEIPT_STALE",
+          "sufficient": false
         }
       ]
     },
@@ -155291,7 +155291,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -155302,7 +155302,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -158435,6 +158435,54 @@
       "missing_end_to_end_tests": [],
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-15051": {
+      "id": "DER-15051",
+      "code": "HYPOTHESIS-H-CERTIFICATE-BOUNDARY",
+      "layer": "5_INTERNAL_METATHEORY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+          "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
       "adversarial_review": "PENDING"
     }
   }

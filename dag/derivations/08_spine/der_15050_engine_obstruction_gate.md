@@ -24,6 +24,17 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-15050: Engine Obstruction Gate Lean Adapter and Cross-Repository Link (`H_transfer`, `OWE-11000`)
 
+Review addendum (2026-11-19): [the Hypothesis H review](hypothesis_h_review/README.md)
+distinguishes pinned foreign test reports from independently performed replay.
+The local provenance comparator checks recorded metadata, and the local
+Stage A adapter receives a supplied refusal option. Neither verifies the
+foreign runtime's disk checks or activation policy. [DER-15051](der_15051_engine_certificate_boundary.md)
+repairs capacity enforcement in the independent Rust certificate verifiers
+without changing this module's Lean source or historical receipts. OWE-11000
+remains open; merge alone is not evidence of deployment or fulfilment of every
+operational obligation. The earlier pinned execution claims below retain their
+source attribution and were not re-executed in Anomalon by this review.
+
 Wave 2 Test 4 (`H_transfer`) adapter and provenance link on pinned post-#337 base `17dab78b`,
 connecting the live Woland + Hella obstruction gate implemented in `anomalon` PR
 `https://github.com/dbccpage/anomalon/pull/1715` (`bf2add110785df7065f454e35776774e0c5346c9`)
@@ -88,7 +99,7 @@ Let `n : Nat` and let `Q, A : Type` carry `[DecidableEq Q]` and `[DecidableEq A]
 
 Module: `WitnessedDifference.EngineObstructionGate`
 (`lean4/WitnessedDifference/EngineObstructionGate.lean`).
-Dependencies verified via `#print axioms` on all 25 exported theorems: strictly within
+Dependencies verified via `#print axioms` on all 35 exported theorems: strictly within
 `{propext, Quot.sound}` (zero Mathlib, zero `Classical.choice`, zero `sorry`, zero `admit`,
 zero `native_decide`).
 

@@ -1,0 +1,3 @@
+# Retain the original bytes and formatting of the five historical variants.
+preserved_notebooks/** -text -whitespace
+preserved_sources/** -text -whitespace

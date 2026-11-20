@@ -79,6 +79,17 @@ pub fn ck_get_mut<'a, T>(
     slice.get_mut(idx).ok_or(Refused::InvalidModel { reason })
 }
 
+fn validate_record_count(n: usize) -> Result<(), Refused> {
+    if n > MAX_RECORDS {
+        return Err(Refused::DomainBound {
+            param: "n",
+            given: n,
+            max: MAX_RECORDS,
+        });
+    }
+    Ok(())
+}
+
 // ============================================================================
 // 1. Stage A / Stage B Report-Descent Mirror (`Factor` vs `MinResidue`)
 // ============================================================================
@@ -160,13 +171,7 @@ pub fn decide_table<Q: Clone + Eq, A: Clone + Eq>(
         });
     }
     let n = reports.len();
-    if n > MAX_RECORDS {
-        return Err(Refused::DomainBound {
-            param: "n",
-            given: n,
-            max: MAX_RECORDS,
-        });
-    }
+    validate_record_count(n)?;
     for i in 0..n {
         let qi = ck_get(reports, i, "dec_qi")?;
         let ai = ck_get(readouts, i, "dec_ai")?;
@@ -222,6 +227,15 @@ pub fn verify_factor_witness<Q: Eq, A: Eq>(
     readouts: &[A],
     witness: &FactorWitness<Q, A>,
 ) -> Result<bool, Refused> {
+    validate_record_count(reports.len())?;
+    validate_record_count(readouts.len())?;
+    if witness.rows.len() > MAX_RECORDS {
+        return Err(Refused::DomainBound {
+            param: "factor_rows",
+            given: witness.rows.len(),
+            max: MAX_RECORDS,
+        });
+    }
     if reports.len() != readouts.len() || witness.inventory_len != reports.len() {
         return Ok(false);
     }
@@ -262,6 +276,8 @@ pub fn verify_min_residue_witness<Q: Eq, A: Eq>(
     readouts: &[A],
     witness: &MinResidueWitness<Q, A>,
 ) -> Result<bool, Refused> {
+    validate_record_count(reports.len())?;
+    validate_record_count(readouts.len())?;
     if reports.len() != readouts.len() {
         return Ok(false);
     }
@@ -654,10 +670,13 @@ pub fn validate_provenance_metadata(p: &CrossRepoTest4Provenance) -> Result<(), 
     Ok(())
 }
 
-/// Strict pinned receipt verification: enforces [`validate_provenance_metadata`] AND exact
+/// Pinned metadata comparison: enforces [`validate_provenance_metadata`] AND exact
 /// agreement with the pinned `anomalon#1715` PR URL, commit SHA, pinned DAG/manifest digests,
 /// exact `60 / 21 / 39 / 0 / 0` held-out confusion matrix, pinned Rust/Python test floors,
-/// and non-draft PR status.
+/// and the recorded non-draft PR flag. This does not read artifacts, execute the
+/// foreign tests, authenticate the supplied counts, or query current PR status.
+/// In particular, `verify_provenance_receipt(&pinned_test4_provenance())` checks
+/// agreement between local constants; it is not independent runtime evidence.
 pub fn verify_provenance_receipt(p: &CrossRepoTest4Provenance) -> Result<(), Refused> {
     validate_provenance_metadata(p)?;
     if p.anomalon_pr_url != ANOMALON_DRAFT_PR_URL {

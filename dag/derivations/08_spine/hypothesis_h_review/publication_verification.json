@@ -1,0 +1,1348 @@
+{
+  "schema": "omega_codex.hypothesis_h_publication_verification/1",
+  "recorded_at": "2026-11-20T08:34:14.639Z",
+  "authority_effect": "None",
+  "evidence_class": "SELF_REPORTED_WORKTREE_EXECUTION_RECORD",
+  "integration_base": "176ac73aaa1d14a0c18083ca6b1b29a96efa88a1",
+  "source_state": "The final source bytes are bound below. Current Rust-only coverage is recorded separately from the interrupted full workspace command and prior Lean execution. Publication metadata and the living index are finalized afterward.",
+  "prior_checked_checkpoint": {
+    "local_branch": "codex/hypothesis-h-checked-before-lggr-relocation",
+    "commit": "06fafae40781078d4a1f8ac02dbd928444c5a47f",
+    "record": "dag/derivations/08_spine/hypothesis_h_review/workspace_completion.json",
+    "sha256": "52dfb82c07bb0afa18e8ec30c1df5f2e086ae0cb0f5d6b3485919a8530d178f6"
+  },
+  "full_workspace": {
+    "command": "cargo test --offline --locked --workspace --no-fail-fast --manifest-path code/rust/Cargo.toml -j 1 -- --test-threads=4",
+    "exit_code": null,
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_workspace_final.log.gz",
+    "sha256": "5f4dbb168c6d83851b4ea3e13221cdfff290e47f6a4d0463c3c4b56a3f833ef1",
+    "gzip_sha256": "df1cf18bdb11cd347351df0f2ef7ed4d8f94b7ffe7270c6b6f691ba4485cf6a0",
+    "passed": 1399,
+    "failed": 0,
+    "ignored": 4,
+    "test_result_summaries": 200,
+    "status": "INTERRUPTED_AT_USER_REQUEST",
+    "qualification": "The user stopped Lean execution and deferred Lean checks for upcoming refactoring. This interrupted command is not a passing full workspace result."
+  },
+  "lean_build": {
+    "command": "lake build",
+    "exit_code": 0,
+    "jobs": 762,
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_lean.log.gz",
+    "sha256": "b79cdd656397b6162ac909b78bd5a0263e759e5ed845c3f06efd79661c3f3ccc",
+    "gzip_sha256": "ef722b7ded4ef9f494833347f491d387c662e2bea4fbd90c02d9d40d04d6007d",
+    "passed": 0,
+    "failed": 0,
+    "ignored": 0,
+    "test_result_summaries": 0,
+    "scope": "Completed before the user requested Lean deferral; no further Lean build was run afterward."
+  },
+  "clean_h_correspondence": {
+    "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_engine_certificate_boundary.json",
+    "sha256": "6a1570b8727e2e848931895fcd9ca6d713add9807584f595c3df2bb4d57ca905",
+    "commit": "479fea01b95e5edde722f5d11f9255056ebd9a01",
+    "tests": 3,
+    "skipped": 0,
+    "failures": 0,
+    "source_snapshot_git": "MATCH",
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_h_receipt.log.gz",
+    "gzip_sha256": "8ccb5edd74310ecdfeddd8045464eeeeee47a5f38f2a794391b12e072189a4d3",
+    "passed": 0,
+    "failed": 0,
+    "ignored": 0,
+    "test_result_summaries": 0,
+    "scope": "Completed before the user requested Lean deferral; its bound files remain unchanged."
+  },
+  "current_custody": {
+    "f2": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_f2.log.gz",
+      "sha256": "9d57545d88c50859167fa9acf4b33d945afbbf38ac5a32cd93938fd86f81a445",
+      "gzip_sha256": "50823402338787460ead90cc5d9576252024182628cb1f265c4fc47fa7f4f0eb",
+      "passed": 5,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 1
+    },
+    "epk_proposal_figures": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_custody.log.gz",
+      "sha256": "fd83efefa19809550242b60b51493ef8a038b810ba73f19d5280163ecb9cf819",
+      "gzip_sha256": "7ad69de1f4b1ec63acd7b33afca1f400dee102473c1ca0b8518d911d4e79467b",
+      "passed": 21,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 3
+    },
+    "initial_driver_audit": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_custody_driver_audit.log.gz",
+      "sha256": "5bbd3694145088e16d1981081820c76a547ce479bca83d8d57bcc263ddf2cbaa",
+      "gzip_sha256": "b6ecf8a5aaa0d4725f8f142c98608439360815ab934f0a52dd798b5afd6772a2",
+      "passed": 16,
+      "failed": 1,
+      "ignored": 0,
+      "test_result_summaries": 2
+    },
+    "initial_notebook_audit": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_custody_notebook_audit.log.gz",
+      "sha256": "4a5202e88a56c68b0046a2f757f24e12a6ada43b650a9fe99ae31da647f1602d",
+      "gzip_sha256": "849ade6f22ec461e2ebdc46bf7b7f9fec02b2a27c6e9b81c5aa5cec3b4ee1a7e",
+      "passed": 20,
+      "failed": 1,
+      "ignored": 0,
+      "test_result_summaries": 3
+    }
+  },
+  "predecessor_required_product_gates": {
+    "record": "dag/derivations/08_spine/hypothesis_h_review/workspace_completion.json",
+    "all_passed": true,
+    "input_closure_unchanged": true,
+    "gate_commands_unchanged": true,
+    "scope": "The Git-tracked product source directories, selected Lean source closure, global manifests, fixtures, and each required gate block are unchanged from the checked pre-relocation snapshot. Current Rust workspace tests and required build commands are rerun independently."
+  },
+  "derived_audit": {
+    "summary": {
+      "total_nodes": 3637,
+      "perfected_count": 755,
+      "conditionally_perfected_count": 23,
+      "non_perfected_count": 2859,
+      "bucket_counts": {
+        "DERIVED": 924,
+        "OWED": 2703,
+        "IMAGINED": 10
+      },
+      "facet_counts": {
+        "lean_verified": 875,
+        "lean_partial": 3,
+        "lean_missing": 2759,
+        "checks_present": 952,
+        "checks_missing": 2685,
+        "gated_nodes": 331,
+        "gated_execution_verified": 192,
+        "gated_recorded_under_python": 98,
+        "rust_mechanized": 421,
+        "prose_documented": 3637,
+        "prose_missing": 0,
+        "nodes_with_ungated_checks": 937
+      },
+      "lean_formalized_total_theorems": 19127,
+      "lean_formalized_total_modules": 673,
+      "unique_rust_checks": 638,
+      "nodes_with_rust_checks_count": 952,
+      "rust_verified": true,
+      "rust_files_present": 1355,
+      "rust_mechanized_nodes_count": 421
+    },
+    "h_node": {
+      "id": "DER-15051",
+      "code": "HYPOTHESIS-H-CERTIFICATE-BOUNDARY",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.EngineCertificateBoundary",
+          "source_file": "lean4/WitnessedDifference/EngineCertificateBoundary.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_engine_certificate_boundary_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "rowsValid_to_factor",
+            "factor_to_rowsValid",
+            "checkFactorRows_iff",
+            "checkFactorRows_over_capacity",
+            "checkFactorRows_certificate_over_capacity",
+            "checkMinResidue_sound",
+            "checkMinResidue_complete",
+            "checkMinResidue_over_capacity",
+            "accepted_certificates_exclusive"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+            "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
+              "commit": "479fea01b95e5edde722f5d11f9255056ebd9a01",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_engine_certificate_boundary.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/engine_obstruction_gate.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15051_engine_certificate_boundary.md",
+            "dag/derivations/08_spine/hypothesis_h_review/README.md"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    }
+  },
+  "preservation": {
+    "tracked_files_deleted_relative_to_integration_base": 0,
+    "preexisting_historical_receipts_or_evidence_modified": 0,
+    "terms_catalog_unchanged": true,
+    "all_owe_records_unchanged": true,
+    "original_h_module_and_receipt_sha256": {
+      "lean4/WitnessedDifference/FiniteCorrespondenceGate.lean": "44c5f1002333dbb269c3a08e7f944f4455a9438258727ef3588ce7c54d1c6ad7",
+      "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json": "cfbd0f6cd092349bd507c7c43f0ae66254d4202fff8d9c205cf3a51c86a09311",
+      "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
+      "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json": "79b9072cbac78cc8ee06c3fc644342afc7a6c7c0098297f51d02d35419e5173f",
+      "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+      "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json": "bbe4265895be5e39c983b66c20701420cf5dabc32d41c434f6814ab4b41e7891",
+      "lean4/WitnessedDifference/CurvatureRefinement.lean": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
+      "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json": "840bd9584731f144a324c9466c0fdac7dfba03a552e9c2d5ad1566610cc2b896",
+      "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
+      "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json": "8957286fb53233a7c06254d39c5158f68b3fdfd62e1b1576ef9109dd69476283",
+      "lean4/WitnessedDifference/ResidueRefinement.lean": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
+      "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json": "9b54a30f68dedc40deb1f27d08ddc12151f64709112973da02405ca389ebf8e2",
+      "lean4/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
+      "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json": "9e9c50b8d196af3e039a82f6b897f599902ac6d052e8e295b6e3f85882805a6c",
+      "lean4/WitnessedDifference/EngineObstructionGate.lean": "7ba6d32ea1f77bf257a32f17a892f692f446e40e9367f335795f5437e635df6d",
+      "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json": "dd94a1bc74751f01f914a7312f7dc7a2eabde0e654e5bb9b6fe2c525283aa5f4"
+    },
+    "five_notebook_variants_preserved": [
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/01_the_five_trace_phone_test.ipynb.txt",
+        "snapshot": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "bytes": 19922,
+        "sha256": "c2339432c14d82cea49ad161325143c6917319a8df6246fa6eb0f64ad87ff78f",
+        "role": "Byte-exact historical notebook source, retained as text; not executed"
+      },
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/02_the_evaluator_defect_trichotomy.ipynb.txt",
+        "snapshot": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "bytes": 19461,
+        "sha256": "f0c00888b6c4ba841bcc08b001b33363a1e379e287d605345ae10322eca7333f",
+        "role": "Byte-exact historical notebook source, retained as text; not executed"
+      },
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/03_boundary_slices_and_composition.ipynb.txt",
+        "snapshot": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "bytes": 21078,
+        "sha256": "8abbca22c45159c213d0554cbe5885a1e0e6e019c27f808a294aee6fd8fdabd3",
+        "role": "Byte-exact historical notebook source, retained as text; not executed"
+      },
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/04_why_green_evaluators_can_lie.ipynb.txt",
+        "snapshot": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "bytes": 20212,
+        "sha256": "456495a7b97f491646767a65c814a79c909a982e50125ccf2840906a93119023",
+        "role": "Byte-exact historical notebook source, retained as text; not executed"
+      },
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/05_cancellation_and_poe_vs_moe.ipynb.txt",
+        "snapshot": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "bytes": 18785,
+        "sha256": "5c778627850c29fce7e7052c19b59eb696c85d45d7f887088829ac38d476a3ed",
+        "role": "Byte-exact historical notebook source, retained as text; not executed"
+      }
+    ]
+  },
+  "cleanup": {
+    "earlier": {
+      "kind": "Ignored disposable PDB debug outputs and older compiled executable/library cache",
+      "initial_review_worktree": {
+        "files": 1040,
+        "bytes": 3173827580
+      },
+      "additional_verified_targets": [
+        {
+          "path": "code/rust/target",
+          "files": 117,
+          "bytes": 235737088
+        },
+        {
+          "path": ".agents/worktrees/stage-10-self-improvement/code/rust/target",
+          "files": 238,
+          "bytes": 498483200
+        },
+        {
+          "path": ".agents/worktrees/stage-8-verifier/code/rust/target",
+          "files": 236,
+          "bytes": 485179392
+        },
+        {
+          "path": ".agents/worktrees/stage-9-learning-swarm/code/rust/target",
+          "files": 236,
+          "bytes": 485842944
+        },
+        {
+          "path": ".agents/worktrees/w1-gate0/code/rust/target",
+          "files": 344,
+          "bytes": 1069850624
+        },
+        {
+          "path": ".agents/worktrees/w1-t1a-qm/code/rust/target",
+          "files": 67,
+          "bytes": 140038144
+        },
+        {
+          "path": ".agents/worktrees/w1-t1b-gravity/code/rust/target",
+          "files": 66,
+          "bytes": 131162112
+        },
+        {
+          "path": ".agents/worktrees/w1-t2-lorentz/code/rust/target",
+          "files": 982,
+          "bytes": 3025125376
+        },
+        {
+          "path": ".agents/worktrees/w2-t3-happy/code/rust/target",
+          "files": 104,
+          "bytes": 278437888
+        }
+      ],
+      "executable_cache": {
+        "path": ".agents/worktrees/w1-t2-lorentz/code/rust/target",
+        "files": 981,
+        "bytes": 963621376,
+        "running_executables": 0
+      },
+      "library_cache": {
+        "path": ".agents/worktrees/w1-t2-lorentz/code/rust/target",
+        "files": 134,
+        "bytes": 690478629,
+        "cargo_lock_available": true
+      },
+      "total_files": 4938,
+      "total_bytes": 11954708930,
+      "checks": "Resolved targets remain under omega_codex and end in code/rust/target; no tracked files, ignored by Git, no reparse points; recent/busy outputs retained. Executable/library cleanup additionally checks for running binaries in that target; the library cache Cargo lock was available.",
+      "byte_measure": "Sum of deleted file lengths, not a measurement of net disk-space change during concurrent builds.",
+      "inactive_peer_caches": [
+        {
+          "Path": ".agents/worktrees/w1-t1a-qm/code/rust/target",
+          "Kind": "Older ignored executable/library/debug cache",
+          "Files": 119,
+          "Bytes": 244030640,
+          "RunningExecutables": 0,
+          "CargoLockAvailable": true
+        },
+        {
+          "Path": ".agents/worktrees/w1-t1b-gravity/code/rust/target",
+          "Kind": "Older ignored executable/library/debug cache",
+          "Files": 118,
+          "Bytes": 236756078,
+          "RunningExecutables": 0,
+          "CargoLockAvailable": true
+        },
+        {
+          "Path": ".agents/worktrees/w2-t3-happy/code/rust/target",
+          "Kind": "Older ignored executable/library/debug cache",
+          "Files": 156,
+          "Bytes": 296137859,
+          "RunningExecutables": 0,
+          "CargoLockAvailable": true
+        }
+      ]
+    },
+    "additional_inactive_stage_caches": [
+      {
+        "Path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\.agents\\worktrees\\stage-8-verifier\\code\\rust\\target",
+        "Files": 384,
+        "Bytes": 1139874666,
+        "RunningExecutables": 0,
+        "CargoLockAvailable": true
+      },
+      {
+        "Path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\.agents\\worktrees\\stage-9-learning-swarm\\code\\rust\\target",
+        "Files": 386,
+        "Bytes": 1152640310,
+        "RunningExecutables": 0,
+        "CargoLockAvailable": true
+      },
+      {
+        "Path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\.agents\\worktrees\\stage-10-self-improvement\\code\\rust\\target",
+        "Files": 393,
+        "Bytes": 1173676865,
+        "RunningExecutables": 0,
+        "CargoLockAvailable": true
+      }
+    ],
+    "total_files": 6101,
+    "total_bytes": 15420900771,
+    "byte_measure": "Sum of deleted file lengths; net free-space change is affected by concurrent builds."
+  },
+  "tested_source_sha256": {
+    "code/rust/Cargo.lock": "1c1b7cb6ff5565dbfacb6877ff21004308bc75311b0d9eb4b173ca07569ed47d",
+    "code/rust/atpu_c5/tests/firmware_bundle.rs": "4cbe86c50b73c5da0d2e0802d71f54596b6b2092a23c22c0ae69344d97455d75",
+    "code/rust/atpu_c5/tests/lean.rs": "915e463a95cb97304cba61d23b878c1320d70fbbf489742c414e03d70a22d645",
+    "code/rust/autop_s2/tests/s3_support/mod.rs": "edf0640109f859b039ed8fbcb748cd72921a565726bc81074152e4956afef29f",
+    "code/rust/checks/checks_g03/src/snf_retirement.rs": "4742b59118a7aee2786db861969cb136ec207d3b327964f9689944e475d8434d",
+    "code/rust/checks/checks_g03/tests/common/mod.rs": "2138e864ffdbf6a141c0482f6c15491202ba856987d60f132b2ddb76cefcec57",
+    "code/rust/checks/checks_g03/tests/test_dag_mutations.rs": "a2beb2291b7931f3e2d3833dfa95f0246921c4abda5d3e21275cab6b372804b8",
+    "code/rust/checks/checks_g03/tests/test_e2e_wdp_suite.rs": "47b67fc7eda6e7f66407234aa828be2d0a614c5f37fe56921a2a5b6ec95aa0ed",
+    "code/rust/checks/checks_g03/tests/test_snf_retirement_m12.rs": "4a2598c9cc1a5c7cf5bb85a9cac6677e3aaacb1c82f76af4e483b41646a8279b",
+    "code/rust/checks/checks_g03/tests/test_terms_ledger.rs": "d6a28d11dee8867352a791d825e2b107699bdb9c6faee13635fb1b361a975bdc",
+    "code/rust/checks/checks_g05/tests/test_derivation_dag.rs": "ec5db7946903b289d596592f6ca7d93bdad5b927bb3572968eec0a2833419506",
+    "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs": "3d65b9f3e3002ed4e036114d9fa635b543f439b325fceccab3dc659d11bbd2eb",
+    "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs": "16294d7e57bca3ce530c05a7727428edc37906c54dc1253aa2d3465235cb1450",
+    "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs": "b384656b73b544c4b8ab7da120443f3daaf7d9dd548309fbba0b92172653df36",
+    "code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs": "f04c46d5ac8272ad8c89f43ac120613c03956663631b7252a99c9a7727dac98a",
+    "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs": "f4c866d1657efe5e1ab0b36bc9733e8e363679dce3aa7ff28c4a76b3da31e51e",
+    "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs": "48978f97c4def8bfb447c1a3650957fe91904a7200d35a0e641515305440917b",
+    "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs": "e2fd60455686e173e4de93ca65a19cd3d5580324dd6342f931ef29cf9ab9db72",
+    "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs": "3e86f723ce7dba6600d4be0ff89212c7a1e6205c8a3193afb813f9f9c544178d",
+    "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs": "b3afb9c33629c4677d861a8d91192e9792f51a7a92a8e29f473120aef633882f",
+    "code/rust/checks/checks_g09/Cargo.toml": "af1c2331df54b01e29b8bb9d0218b68cc33c7d348c6581bb8032308e3ba47fe1",
+    "code/rust/checks/checks_g09/tests/test_activation_foc.rs": "dc24fa85c770f1e1956df3c5ad642c6fd1ff80d45e878ada25288a280df7a3e5",
+    "code/rust/checks/checks_g09/tests/test_dag_scope_counts.rs": "eab02d63f7fe828d94ea9cf8e5aeb3c902b5206b02f579f9824d4f67777df978",
+    "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs": "be18d1a644c8521d287f540bc3e61e32a500992389d9994c5d81b653bf6da6ff",
+    "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs": "7aef2a291da95d6ee2f817bab1fd8ba2b7c88bbbb119f6c2e2bac67614bb4aaa",
+    "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs": "500eb4790b6deff492971931ed2a22cf63d4ef2ef95f7a533eb4d2037e9f99e9",
+    "code/rust/checks/checks_g09/tests/test_f2_registration.rs": "8af7c8cdf9994b7c37ae13a809a6f5e4033074d18fcb579961fcdb15c8a14488",
+    "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs": "9627a39eb369155af71d3844a3e0d81beb1aa6f66796193b3561b22e6653d162",
+    "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs": "d8f583b0be71dbc6e3ec11ac02253f70612c0f85d732df126d7e1d7930831f17",
+    "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs": "8a6c9717fae3e25550d7b0fb7e7983a2de93da64238cac30229f2b34290912a5",
+    "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs": "bb9203f8628a78ad7b222740a58fe6c70de5f69a2ae27a18015a9628f44e36c6",
+    "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs": "f0ae225225fed7fd8815edbae9b6ef0ffe6267277c7f7087d012c6c3817dec60",
+    "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs": "dfa0d6ac2e6c2e579f5411b491e2fd8c5194c92cbf7ca284a0e84a9bf40df779",
+    "code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs": "2e491cf3fd0e61add4dd232fb723ee9739ba5e6b03b7c599853fd3e949857deb",
+    "code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs": "ad8516403e0cd42716e45b8b7b720ac9ffb0f4fbba424da3239096ad45219627",
+    "code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs": "19e1b8e84a2029dda1e2228e800c2259406f6d5e342ac3b6774f0f186b4de965",
+    "code/rust/checks/checks_g09/tests/test_lggr_epk.rs": "7fdc6f86b6d9250ead7bd6780ec1fc31cbda82a17caeaac0f67f49abdd52d7da",
+    "code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs": "3d92be19944094473079c743dda9394e991ef49913180b89ced428bc928b07d4",
+    "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs": "d9ebf7f14fe061d680722e4f7deaea851c3361557b4519d7de602c8f5fcbf73b",
+    "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs": "7349be90a7b475beef13f073cb0ba05a7590f4096ddd9c1523624c91b79eb980",
+    "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs": "3aa7f0578e63403d902f312814f6a04b415d7fc945e5895248ab766450946839",
+    "code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs": "62ff95788f79551530145f8b1ed56fc55140aefaf94e1725f2b737f553886e93",
+    "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs": "97e96816adc408273d6f562a5bfe6421f671246ee5d18889464e80dc23b2c2a4",
+    "code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs": "416e9bc0cfb29ec8cd21dd6730c5061b0a21d5d65613c32350d8505494c28a66",
+    "code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs": "f733d05c316fd461c51074205e9dde2c783979403506726905ae820f29f06b1a",
+    "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs": "3db605f460eabf4774dc4d3826c9dd9a52dd9a30e1a6968a3abde63b40fd7dec",
+    "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs": "45e0253f68f9ae258ace68724489f84c4cb37e3db6386a3c5e225f72b5fd95cf",
+    "code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs": "1a8c1953c9cf671c6c6574b42d359d2bd25859411c3b3a61ca03cdb9bad3a5ed",
+    "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs": "349a602664ec04233ff6eabacbc1ab8c6a51706cda222a2c401b9c5b656b4c68",
+    "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs": "97f718dc0660e6a18bc354b7061eb35f3c374084bc333a2142e67b32f908a7d0",
+    "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs": "45634a70f7330440abc10ba33bb42703f328ca83b7d68d936e8fbe942e52b972",
+    "code/rust/checks/normal_forms/tests/cochain_fixtures.rs": "60cea81d7dbf2b70186ba8e3682d6889ded70030f3db1e7874cca08c1108b86f",
+    "code/rust/checks/normal_forms/tests/domain_contracts.rs": "9e4170ec1f67d8811b158ea4ce5bb8ef9269f59ffa5a835c6fd389eeb9e47cfd",
+    "code/rust/src/spine/information/engine_obstruction_gate.rs": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
+    "code/rust/tests/m1_starting_point_audit.rs": "142ad25ab1762ee6764f087ec941a054175b91c47bc7a2a0fc74fa16fc5a2cd8",
+    "lakefile.toml": "843949152f8fbd50794d0703a1d1fa14d1e7f8e12d77cb0ffc3154279a757e85",
+    "lean4/WitnessedDifference/EngineCertificateBoundary.lean": "aa39c6b5a6741e19e21ecc016a3d528d23e5d0e693e164101528309e1ead2f05"
+  },
+  "current_artifact_sha256": {
+    "dag/derivation_dag.json": "2af0d22c62d39fe4a4e10d3fb16f2f04d64279cea7b3852c327e5466541d5b8d",
+    "dag/derivations/integration/verification/gated_execution_receipts/current/test_engine_certificate_boundary.json": "b45c6a6384aa4b266f3e53c4f1183ff871f079947d7dbf0095accbf3e7106ae8",
+    "dag/terms_ledger.md": "408e4ffed85bc3242ce18c2eb52cf03b51ae9a5006b0f67c4ef7a26cf2deb05f",
+    "dag/test_gap_catalog.json": "62945b046475f1b04ef1dfb585b2d27a9259de2191fc6d646b21c64921dd6e5f",
+    "dag/test_gap_catalog.md": "043a11eb11ce31cdf55670ccf2a9a22dcce050edcfaa82ee28437210f7c76db4",
+    "dag/tripartite_correspondence_audit.json": "7eff082979d5765048a88b740722912cfb9348d85b744a6f17eddc7ba50e207c",
+    "dag/tripartite_correspondence_audit.md": "e4962408244719ffd802e7bbcd76eeb149a0cd3632afa5b4c5db7c3afce3d37f",
+    "operations/cicd/receipts/hypothesis_h_review/.gitattributes": "befc8aaea3a0ab96bb9e950ecc6f632f3b64d7d39c62e5c9eecb9408b2bcf321",
+    "operations/cicd/receipts/hypothesis_h_review/README.md": "678d070f32c07d8b6b884ce082b111d04b683d2d1650fb035d58628a945d62ba",
+    "operations/cicd/receipts/hypothesis_h_review/activation_foc_source_custody.json": "b42eeb72b7d016c444c2e59fc7713c32eeee9f33396543f6e1f072344390be0e",
+    "operations/cicd/receipts/hypothesis_h_review/circuit_lean_receipt.json": "53dcbcf920d4e9b1ea458837c9853374bc517a9b1fe1752966e0321899cecde5",
+    "operations/cicd/receipts/hypothesis_h_review/f2_score_bounds_sources.json": "038b86d1379e317bd5c68afd7c219202bf174f5b39fbb40cc7fe69c61e6a6603",
+    "operations/cicd/receipts/hypothesis_h_review/firmware/atpu-c5.elf": "6f2e03758841c43b12e081a69cc801597bf8f06d6740eeb996be94983ac94f79",
+    "operations/cicd/receipts/hypothesis_h_review/firmware/atpu-c5.uf2": "6db2a6dc8c56a4e47fab6c6a3d6e877df09fc3e37a69ddfc33e82488fdfd9b47",
+    "operations/cicd/receipts/hypothesis_h_review/firmware/firmware-identity.json": "72e5eece7d2ce84334c9885bfdfef9bb96be596ad9737f6a44d9811c0179f1ce",
+    "operations/cicd/receipts/hypothesis_h_review/firmware/manifest.json": "4910edee52fa900aa169bbe063c532e5bd6a8371cbd7f21bc84822f7a512272b",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_cochain_recovery_inputs.json": "2079d7b9568dd72fc3ac4ad2e7d6431a331519b43aea20821cc6a409294a138b",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_epk_source_custody.json": "806157b95c81088051532df871c9275493681343cf364cb0c9961ed1a82cbd14",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_history_recovery_inputs.json": "f874d1f6de0ff78de0a3c1346d66ffaeb7cb88f2b19afd1d868210e584485772",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_minimax_recovery_inputs.json": "8c97c4315270b574d46ace676c2c4c465230ac35dce66fb5940e23b641eee6d2",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_rational_duality_inputs.json": "8f11dfb96d56d5a961073396b36860609cfacbb4b505a1ed41ba3ba872e18e35",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/.gitattributes": "dc23d663b09b291382ac995d0fdba9c2bf099ce1678b4edb20d3c5ce06892a69",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/README.md": "2719150f00422c0408bf16fe5a1d8f6990785711cfa9c0762188cd8bc589d783",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/activation_foc_source_custody.json": "9347630019e5e8a4aafb82ef718c56426c2ea41845484afb0a1e564efd08100f",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/audit_before_custody_repair/manifest.json": "4f8c2144aa263898b8a1635ae22028eca0c14e549844e8dd7978144a4a5f2c60",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/audit_before_custody_repair/test_gap_catalog.json.gz": "9b12d0190db32585d987c2fcf94a79ee649c0d4c18b238426d3bf7c68308ffcc",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/audit_before_custody_repair/test_gap_catalog.md.gz": "701754cbb40555be3e5561348e9fb550deca1c0de2c87d8289afbfe51623f0c8",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/audit_before_custody_repair/tripartite_correspondence_audit.json.gz": "0803446ef921ddb7bcd69b4fb44439d3798019637da1c0006c541b1106fb9f00",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/audit_before_custody_repair/tripartite_correspondence_audit.md.gz": "a537e9d36046523b0360376b340345795fa915b4820421614bf54688b00cdc62",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/cargo_test_artifacts.jsonl.gz": "0a489f3044713e9d7d3670b882b51799df5576b8d1b52b396cb843f763906e87",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_dyadic_schedules_sources.json": "fdad1b3fd64ec3841dcf0cab3f7453d6560d33a2af67c152a5fb814b9239a349",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_fundamental_calculus_sources.json": "7df191f39e3daa1b6bdf31f6eaeb856547fca4f65d3591e16bb274eacdd837d3",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_score_bounds_sources.json": "b18adc3abbdfa4399fb7b724551c9855769291bf69a09aa2068c41feee75a497",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/h_certificate_boundary_initial_failed_receipt.json": "309a17d7684c005dc0dac87689bca041fc037987eca05678a1806ce8e0d4bfb7",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/initial_integrated_workspace_source.json": "785389ebd4398c3b9abac02905f6ca326b78cacc420a97bb7b82a6c244c3c8c8",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_bool_key_source_custody.json": "b8460b95ecf0d51f2fe058fcda2de43ddf920109f6df564e171d6fd7f6938c04",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_cancellation_source_custody.json": "12922afe24a74c15c9bcf26115cf182178db95b4a2219e8d46432022cd8c32a9",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_kernel_source_custody.json": "010017dd45ac73d10e9eeb7a4c8c61e0a3ccda2527c04b772c49b17a58f7b0e1",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_recovery.json": "8402bdf9cb8c1db902bfbba11a40e36d6027e664840b7d5acc3bffda04fd1a86",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_count_gap_source_custody.json": "8a9d6af3e491a0f70506c8880ba43b378b47c75f27ff45a5e0da6cd6f07b9631",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_decomposition_source_custody.json": "4cafd87e2c6bede107afe33a384d562977b31e33a615df586b3bd0308b966001",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_defect_kind_source_custody.json": "79237162562d9ab7639d07ea1b505e255ef3f825f0027570eb881ac4fd5079a3",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_defect_moments_source_custody.json": "fb56ac6dfd00cc9aa8608ed3b6dc401a219c34e2c52c48dc9bac44fc9b0165bb",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_diagnostic_quotient_source_custody.json": "bc1021f81d3be77cabe80b61c9c2d46121f711eeaed619bac00e7a6586da9f3d",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_epk_source_custody.json": "1634755c9d0523df5559c849a2c6361c4b3eaac2e68522b4e2dceb650c1e3efd",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_global_failure_source_custody.json": "4cd274d14da34509fa7dee8be09b7a9c5fe5d4f659d499945353cd7a62588ae1",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_local_dashboard_source_custody.json": "d9f2143b5b9f8d2688bc7410dde06608c2d1ac3bf97cea4de59070f94c00f45e",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_local_quotient_source_custody.json": "691ba552e0d264361f39762b60f53a409a9703aae0d31a709d5330691d54d6eb",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_metric_definitions_source_custody.json": "53b0750c0419d7ddaeb56e4c1bbdea49c8dcf190de0d6cef6341c574beed7d37",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_ngd_exposure_source_custody.json": "87a57cf9e64a04d19007db69af88b2c32e8a46019900e0cb8cbce4cbe084e298",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_normal_forms_source_custody.json": "ad3049d654de4168623ffc717337728d5bc5ed1dda1505d179e02af3c4fddf3f",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_one_bit_reconstruction_source_custody.json": "24eadebdc6ee6763f0bd3d4b4e6bb7551623798b94c48f42595eb8e077758562",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_packet_insufficiency_source_custody.json": "6d03a0ad43c9ef41bfd2173d7b435f51f494ae3ac5b7db7b9e9a5f56dc76dfbc",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_signed_balance_source_custody.json": "0444b6a56f28d1fbee2f46fc8912b80c42cb64379570412fe8f20e75cd8ddeb3",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_two_rate_dashboard_source_custody.json": "78ae8dd4c4f283e14753cf90c5e733f02a8ef08f656db790a873ef2524685ef9",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_zero_gate_source_custody.json": "f431717e6bc13263e2e1a274a26578444cdd6a548884b0d8bfc3b319a04f1fee",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/01_the_five_trace_phone_test.ipynb.txt": "c2339432c14d82cea49ad161325143c6917319a8df6246fa6eb0f64ad87ff78f",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/02_the_evaluator_defect_trichotomy.ipynb.txt": "f0c00888b6c4ba841bcc08b001b33363a1e379e287d605345ae10322eca7333f",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/03_boundary_slices_and_composition.ipynb.txt": "8abbca22c45159c213d0554cbe5885a1e0e6e019c27f808a294aee6fd8fdabd3",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/04_why_green_evaluators_can_lie.ipynb.txt": "456495a7b97f491646767a65c814a79c909a982e50125ccf2840906a93119023",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_notebooks/05_cancellation_and_poe_vs_moe.ipynb.txt": "5c778627850c29fce7e7052c19b59eb696c85d45d7f887088829ac38d476a3ed",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/publication_plan_before_full_check.json": "0d9e3a3a3117c30ff1a15ea87a126c13daca3aff738cea364757bf09525acabf",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/remaining_bindings_review.json": "ffba8cc183579382adebdc255cd99c9c4322b48678cdefab2c9940cbc5ff4c6a",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/rust_only_completion.json": "607504af0157b0adcdfdbf5469eacd4c22722b2a6f0f92e31727deb894038c5f",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/rust_only_resumption.json.gz": "47cdaba0f03e5cae1c91b5f277aef7d4675bfca0ed2b7f8feed758657bf655ce",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/data.json": "c723f76e5aefa238a6b07f05bda950fc5e65480bca93c68405b6053143bbfd35",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/index.html": "818a5ba6cae678582e6db35aafc398281f1522afbe259ff0a5bf1613b518959c",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/notebook_00.svg": "5329f68acd0e02bbaa3879ae6debbcb7e1c382acf5c5d48d5fcae98442e95043",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/notebook_01.svg": "09f1504d76393792a07df594392f9408f814611e231366ce7e8a44984656d133",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/notebook_02.svg": "9ab6a9e0561290f07a4f9f2f39db175a287c563f2bd3d2d84f5f3e8caae1495e",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/notebook_03.svg": "c79f8a6b072dc27074714f6858618d533ae6c46b89b98aa3713ee8508a301540",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/notebook_04.svg": "2b1398061f5589e15b959ea86cf96d36b239fedf1cba7c0e023c428206323626",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/notebook_05.svg": "cdbe1e872bd4839053b512ff3a979a2ff50400619d5e1135dcb1a982d31643b2",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/notebook_06.svg": "7e4ee57381c3d6df80c9908be03e6385fa32fe2ab74bf843cc24e15b80517b27",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/notebook_07.svg": "22259f379793ad1b9432977b8fd15990339a7f6ed6e51922c535fbfb881e3fe2",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/publication.svg": "f58b97b64977c5d2aa62390c9443ede0ac6ccd21189817b380ee43f29da24134",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures/receipt.json": "8f103456db68a965a266a485089627c908938c2fd50dc6688af4b556c2ff14b1",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_source_custody.json": "49f1c589be3e73b5cd0fd3da0adec4aacaada91c680b37d3c990a643fb20fc12",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_transport_recovery_inputs.json": "8bf3cef0590809b6e47fcf36faab94880e769529190c3d6ea08fc94ab5027eed",
+    "operations/cicd/receipts/hypothesis_h_review/s3_regression_lean_receipt.json": "40a6b9cbc4e180ca63df1b483a74c25aa5546ed159456498827593779039831d",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/data.json": "c723f76e5aefa238a6b07f05bda950fc5e65480bca93c68405b6053143bbfd35",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/index.html": "818a5ba6cae678582e6db35aafc398281f1522afbe259ff0a5bf1613b518959c",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_00.svg": "5329f68acd0e02bbaa3879ae6debbcb7e1c382acf5c5d48d5fcae98442e95043",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_01.svg": "09f1504d76393792a07df594392f9408f814611e231366ce7e8a44984656d133",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_02.svg": "9ab6a9e0561290f07a4f9f2f39db175a287c563f2bd3d2d84f5f3e8caae1495e",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_03.svg": "c79f8a6b072dc27074714f6858618d533ae6c46b89b98aa3713ee8508a301540",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_04.svg": "2b1398061f5589e15b959ea86cf96d36b239fedf1cba7c0e023c428206323626",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_05.svg": "cdbe1e872bd4839053b512ff3a979a2ff50400619d5e1135dcb1a982d31643b2",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_06.svg": "7e4ee57381c3d6df80c9908be03e6385fa32fe2ab74bf843cc24e15b80517b27",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_07.svg": "22259f379793ad1b9432977b8fd15990339a7f6ed6e51922c535fbfb881e3fe2",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/publication.svg": "f58b97b64977c5d2aa62390c9443ede0ac6ccd21189817b380ee43f29da24134",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/receipt.json": "8f103456db68a965a266a485089627c908938c2fd50dc6688af4b556c2ff14b1"
+  },
+  "limits": [
+    "The unrestricted current workspace command was interrupted. Current completion covers the retained and serially resumed Rust tests with listed Lean-related deferrals; it is not a new full Lean qualification.",
+    "Validation is pinned to integration_base; later concurrent main commits are outside this source snapshot.",
+    "Default workspace tests may ignore or return early from optional gates; enabled runs are listed separately.",
+    "The H receipt binds its check, Lean module/receipt and imports; the Rust kernel and broader worktree are bound separately here.",
+    "No foreign runtime replay, hardware execution, OWE closure or terms retirement.",
+    "Finite executable correspondence is not a general Rust/Lean refinement proof."
+  ],
+  "audit_generation": {
+    "command": "cargo run --offline --locked --release --manifest-path code/rust/Cargo.toml -p checks_g04 --bin generate_tripartite_correspondence_audit -j 1",
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_audit_generation.log.gz",
+    "sha256": "fb3c3afca6d0f3471d89980e66be63daf43f2f95640fb4e08bf5f0a463813164",
+    "gzip_sha256": "fd136e909af39b9880e622b19e436c7aa5ef99ea2c594bf52481388a1572a620",
+    "passed": 0,
+    "failed": 0,
+    "ignored": 0,
+    "test_result_summaries": 0
+  },
+  "gap_catalog_generation": {
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_gap_generation.log.gz",
+    "sha256": "986d198250bedbbdad10f957c38c2943995bff30ae06a25bbfee9ffcc9790a30",
+    "gzip_sha256": "586401c805951407e580882102a4cea59e715699464139caff54287ed9382723",
+    "passed": 0,
+    "failed": 0,
+    "ignored": 0,
+    "test_result_summaries": 0
+  },
+  "failed_h_registration": {
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_h_initial_failure.log.gz",
+    "sha256": "c37790a10e3ddf5fccce59cccb68a3b51562572bfb784efbf2bcccbcc9668757",
+    "gzip_sha256": "ea9d54a49f546821335664d31fa5e12a15e6beb2c0f633087f292f18ce9431cb",
+    "passed": 2,
+    "failed": 1,
+    "ignored": 0,
+    "test_result_summaries": 1
+  },
+  "metadata_checks": {
+    "g03": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_metadata_g03.log.gz",
+      "sha256": "2cbda0600e2bc373542d585ec2898a9e77cb82073f695945ecd728e897244f09",
+      "gzip_sha256": "338e4a2050eb709ef2a11b2d047a880a648934f4e16ad8331b1914373a43fae1",
+      "passed": 131,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 2
+    },
+    "g07": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_metadata_g07.log.gz",
+      "sha256": "3e4a8e850149e6b53d1e3ab14edbff9a4f2ccd342f6a73ed1bddca12e0590a6b",
+      "gzip_sha256": "744ec52bd79cfda9879e46ddb525a76782049d8ce7081065b03352b5a1578bbc",
+      "passed": 13,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 1
+    },
+    "g09": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_metadata_g09.log.gz",
+      "sha256": "6075d604422389aba9fe9c6a00d7f735c9087c4a832b17f748a3266c82204c02",
+      "gzip_sha256": "524aa6c9e784191e1607c3124860ed74dcedffbbab32956cd231a9c0370a2365",
+      "passed": 13,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 3
+    }
+  },
+  "initial_integrated_workspace_audit": {
+    "exit_code": 101,
+    "qualification": "FAILED; retained before the remaining repairs",
+    "source_record": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/initial_integrated_workspace_source.json",
+    "source_record_sha256": "785389ebd4398c3b9abac02905f6ca326b78cacc420a97bb7b82a6c244c3c8c8",
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_workspace_initial_audit.log.gz",
+    "sha256": "c7b999258c3dbffe18473d088ba5fefe03907c2a60ce38b4bd1c20b155264c44",
+    "gzip_sha256": "0937a2dff2a898c1861394a2664f6e6e3a71c964875510d426172ff96da48c11",
+    "passed": 5222,
+    "failed": 44,
+    "ignored": 67,
+    "test_result_summaries": 755
+  },
+  "remaining_repair_checks": {
+    "g03": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_remaining_g03.log.gz",
+      "sha256": "ee3f3ac3ef5d5aff29f77509246eb924a7f63c8264cebd788d2bd6cfb5604b18",
+      "gzip_sha256": "c968677c9a9a0602b5cf39c2f64fb83d6509242217bc753fd420257418e57105",
+      "passed": 75,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 8
+    },
+    "g09_initial": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_remaining_g09.log.gz",
+      "sha256": "e99cddcfccc91a0f6b18ac68d26f97bc73d59ec2c8ee29a58db8b60b496c7b8d",
+      "gzip_sha256": "18e1d55e3dafd77b7a23080a3806b866a58947707504c20b9da1823a8e275342",
+      "passed": 89,
+      "failed": 1,
+      "ignored": 4,
+      "test_result_summaries": 24
+    },
+    "prose_counts_final": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_remaining_scope_final.log.gz",
+      "sha256": "f2489f2f0f8359d301a8aea966e4073eb4db774c0cce0c1b3f3a08582436ac3e",
+      "gzip_sha256": "ee3967a6eeb7e81658ce12e557fa61b28ac4a2813e4ee37874f239cf2b46c655",
+      "passed": 5,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 1
+    }
+  },
+  "current_required_builds": {
+    "rust_workspace": {
+      "command": "cargo build --offline --locked --workspace --manifest-path code/rust/Cargo.toml -j 1",
+      "exit_code": 0,
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_rust_build.log.gz",
+      "sha256": "6f87191337ad878210ae0a44f8200efe662e3373c5a6d9a0bc9c883708997c1d",
+      "gzip_sha256": "b112d9f8d088eb2a7f3f11e2b1ffe6db9cfd8d7828366ca233c26ffe71af72ef",
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 0
+    },
+    "fisher_test_compilation": {
+      "exit_code": 0,
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_current_main_fisher_compile.log.gz",
+      "sha256": "e86d9c7aca8f1ba9fd02fea0e95ec853583ef5467e8ad8a653a1e2961a325989",
+      "gzip_sha256": "a5d1366abee71045ec922079202ebb61c48668d442f556114b0909589fb1a41f",
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 0
+    }
+  },
+  "status": "RUST_ONLY_CHECKS_COMPLETE_LEAN_DEFERRED",
+  "rust_only_completion": {
+    "record": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/rust_only_completion.json",
+    "sha256": "607504af0157b0adcdfdbf5469eacd4c22722b2a6f0f92e31727deb894038c5f",
+    "summary": {
+      "schema": "omega_codex.rust_only_workspace_completion/1",
+      "status": "RUST_ONLY_CHECKS_COMPLETE_LEAN_DEFERRED",
+      "recorded_at": "2026-11-20T08:31:54.813Z",
+      "authority_effect": "None",
+      "scope": "Current source coverage combines completed targets from the interrupted workspace run with a serial continuation of the remaining Cargo-built test executables. The listed Lean-related checks are filtered, optional proof gates remain disabled, and Lean/Elan are removed from the continuation PATH. This is not a successful unrestricted full workspace rerun.",
+      "compiled_test_executable_targets": 738,
+      "retained_completed_targets": 198,
+      "resumed_completed_targets": 540,
+      "deferred_tests": [
+        {
+          "target": "lean",
+          "test": "real_lean_circuit_census_and_source_bound_theorems"
+        },
+        {
+          "target": "s3_conformance",
+          "test": "lean_core_conformance_and_boundary_corpus"
+        },
+        {
+          "target": "s1",
+          "test": "lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices"
+        },
+        {
+          "target": "test_local_ci",
+          "test": "a_failed_lake_build_marks_later_lean_items_not_run"
+        },
+        {
+          "target": "test_local_ci",
+          "test": "lean_items_run_with_strict_artifact_env"
+        },
+        {
+          "target": "test_local_ci",
+          "test": "lean_tarball_digest_is_pinned"
+        },
+        {
+          "target": "test_gated_receipts_v1",
+          "test": "stale_lean_bytes_or_a_changed_python_suite_are_stale"
+        },
+        {
+          "target": "test_receipt_partner_incidence",
+          "test": "receipt_partners_reindex_links_without_changing_completion"
+        },
+        {
+          "target": "test_f2_score_bounds",
+          "test": "lean_oracle_replay_and_corruptions"
+        },
+        {
+          "target": "test_f2_score_bounds",
+          "test": "proof_receipt"
+        },
+        {
+          "target": "test_f2_minimum_polynomial",
+          "test": "proofs_and_ordered_rational_replay"
+        },
+        {
+          "target": "test_left_tail_stage1",
+          "test": "candidate5_lean_and_rust_bill_tables_match_row_for_row"
+        },
+        {
+          "target": "test_maps_test",
+          "test": "histogram_lean_bindings_name_declarations"
+        },
+        {
+          "target": "test_maps_test",
+          "test": "lean_bindings_name_declarations_in_the_module"
+        },
+        {
+          "target": "test_receipt_admission",
+          "test": "scoped_reports_agree_with_lean_and_fiber_counting"
+        },
+        {
+          "target": "test_site_cost",
+          "test": "lean_fixtures_and_controls"
+        },
+        {
+          "target": "test_repair_pieces",
+          "test": "lean_fixture_counts"
+        },
+        {
+          "target": "test_lggr_collision_recovery",
+          "test": "exact_lean_recovery_and_oracle"
+        },
+        {
+          "target": "test_five_input_circuit_counting",
+          "test": "circuit_counting_lean_anchors_present_and_clean"
+        },
+        {
+          "target": "test_check_search_cost",
+          "test": "lean_fixtures_exact"
+        },
+        {
+          "target": "test_check_reach_certificate",
+          "test": "lean_fixtures"
+        },
+        {
+          "target": "test_observer_readout",
+          "test": "lean_matches_rust_on_every_observer_row"
+        },
+        {
+          "target": "test_local_strategy_capacity_mutations",
+          "test": "helpers_read_lean_output"
+        },
+        {
+          "target": "test_smith_certificate_mutations",
+          "test": "helpers_read_lean_output"
+        },
+        {
+          "target": "test_tm0_cost_model",
+          "test": "tm0_cost_model_lean_anchors_present_and_clean"
+        },
+        {
+          "target": "test_editable_chord_square",
+          "test": "lean_classifier_matches_direct_baseline"
+        },
+        {
+          "target": "test_editable_chord_square",
+          "test": "lean_hidden_chord_minima_match_direct_baseline"
+        },
+        {
+          "target": "test_editable_chord_square",
+          "test": "lean_priced_hidden_chord_matches_adaptive_search"
+        },
+        {
+          "target": "test_f2_dyadic_schedules",
+          "test": "proof_receipt"
+        },
+        {
+          "target": "test_single_crossing",
+          "test": "actual_lean_comparison_and_corruptions"
+        },
+        {
+          "target": "test_single_crossing",
+          "test": "proof_statements_reject_sixteen_false_variants"
+        },
+        {
+          "target": "test_engine_certificate_boundary",
+          "test": "real_lean_capacity_mutations_and_finite_rust_comparison"
+        },
+        {
+          "target": "test_f2_fundamental_calculus",
+          "test": "proof_receipt"
+        },
+        {
+          "target": "test_lggr_semantic_recovery",
+          "test": "boolean_claims_are_recovered_by_actual_lean_and_independent_rust"
+        },
+        {
+          "target": "test_expert_aggregation",
+          "test": "exact_census_matches_actual_lean_and_rejects_corruption"
+        },
+        {
+          "target": "test_expert_aggregation",
+          "test": "false_lean_variants_rejected_after_successful_control"
+        },
+        {
+          "target": "test_f2_interval_domain",
+          "test": "proof_receipt"
+        },
+        {
+          "target": "test_activation_density",
+          "test": "lean_software_arithmetic_and_corruption_controls"
+        },
+        {
+          "target": "test_product_of_experts",
+          "test": "exact_rational_census_and_actual_lean"
+        },
+        {
+          "target": "test_product_of_experts",
+          "test": "false_lean_variants_rejected_after_successful_control"
+        },
+        {
+          "target": "test_lggr_synthetic_figures",
+          "test": "actual_lean_reuse_and_count_comparison"
+        },
+        {
+          "target": "test_woland_seat_cover_proposal",
+          "test": "proved_rows_name_lean_theorems_that_exist"
+        },
+        {
+          "target": "test_woland_seat_cover_proposal",
+          "test": "the_seat_cover_module_is_a_lean_root_and_carries_no_escape"
+        },
+        {
+          "target": "test_lggr_detector_recovery",
+          "test": "exact_detector_source_recovery"
+        },
+        {
+          "target": "test_f2_calculus",
+          "test": "compiling_originals_and_false_variants"
+        },
+        {
+          "target": "test_f2_calculus",
+          "test": "executable_lean_agreement_and_corruptions"
+        },
+        {
+          "target": "test_activation_foc",
+          "test": "actual_lean_software_model_and_table_corruptions"
+        },
+        {
+          "target": "test_lggr_epk",
+          "test": "actual_lean_proofs_and_full_ordered_count_census"
+        },
+        {
+          "target": "test_lggr_proposal_recovery",
+          "test": "exact_proposal_source_and_independent_corpus"
+        },
+        {
+          "target": "test_single_crossing_registered",
+          "test": "actual_lean_comparison_and_corruptions"
+        },
+        {
+          "target": "test_single_crossing_registered",
+          "test": "proof_statements_reject_sixteen_false_variants"
+        },
+        {
+          "target": "test_lggr_carrier_recovery",
+          "test": "source_carrier_family_recovers_with_actual_lean"
+        },
+        {
+          "target": "checks_g09",
+          "test": "lean_mutation::tests::captured_run_reports_code_and_output"
+        },
+        {
+          "target": "checks_g09",
+          "test": "lean_mutation::tests::declaration_lookup"
+        },
+        {
+          "target": "checks_g09",
+          "test": "lean_mutation::tests::temporary_directory_is_removed"
+        },
+        {
+          "target": "cw_divergence",
+          "test": "perception_divergence_axioms_and_node_ids"
+        },
+        {
+          "target": "port_standalone_calculi",
+          "test": "evidence_ill_typed_proof_is_integrity_only_and_refused_by_lean"
+        },
+        {
+          "target": "port_standalone_calculi",
+          "test": "evidence_lean_checked_and_toolchain"
+        },
+        {
+          "target": "port_standalone_calculi",
+          "test": "lean_m5_module_axioms_parity"
+        },
+        {
+          "target": "port_standalone_calculi",
+          "test": "lean_text_scans"
+        },
+        {
+          "target": "port_quantum_supplements",
+          "test": "pythagorean_rotation_maps_5_0_to_3_4_and_lean_correspondence"
+        },
+        {
+          "target": "port_quantum_supplements",
+          "test": "trotter_lean_receipt_lists_checked_theorems"
+        },
+        {
+          "target": "cw_deficiency_lp",
+          "test": "deficiency_lp_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_guarded_query",
+          "test": "guarded_query_axioms_and_node_ids"
+        },
+        {
+          "target": "presentation_observers",
+          "test": "der_600::der_600_instrumented_counts_match_lean_expressions"
+        },
+        {
+          "target": "cw_papers009",
+          "test": "papers009_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_code_arena",
+          "test": "code_arena_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_papers004",
+          "test": "papers004_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_paper001",
+          "test": "paper001_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_cochain_boundary",
+          "test": "cochain_boundary_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_atlas_spine",
+          "test": "atlas_spine_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_report_fibers",
+          "test": "report_fiber_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_paper003",
+          "test": "paper003_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_paper000",
+          "test": "paper000_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_research_dossiers",
+          "test": "research_dossiers_axioms_and_node_ids"
+        },
+        {
+          "target": "m1_starting_point_audit",
+          "test": "group_c_der384_lean_and_rust_receipt_custody_audit"
+        },
+        {
+          "target": "m1_starting_point_audit",
+          "test": "group_d_live_lean_axiom_and_type_audit_matches_receipt"
+        },
+        {
+          "target": "m1_starting_point_audit",
+          "test": "group_d_upstream_chain_lean_receipts_and_curvature_controls"
+        },
+        {
+          "target": "cw_probabilistic_gluing",
+          "test": "probabilistic_gluing_axioms_and_node_ids"
+        },
+        {
+          "target": "cw_paper002",
+          "test": "paper002_axioms_and_node_ids"
+        },
+        {
+          "target": "presentation_completions",
+          "test": "tfq_0666_raw_pair_and_quotient_row_on_the_lean_example"
+        },
+        {
+          "target": "port_po",
+          "test": "unit::po_receipts_verify_lean_receipt_file"
+        },
+        {
+          "target": "cw_synthetic_trials",
+          "test": "synthetic_trial_axioms_and_node_ids"
+        },
+        {
+          "target": "spine_information",
+          "test": "information::lggr_five_trace::tests::b2_exact_lean_rust_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_bool_key::tests::e16_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_cancellation::tests::d4_actual_lean_rust_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_carrier_kernel::tests::e17_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_count_gap::tests::e2_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_decomposition::tests::e7_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_defect_kind::tests::e15_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_defect_moments::tests::e10_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_diagnostic_quotient::tests::e12_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_evaluator_residual::tests::d2_actual_lean_rust_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_full_residual::tests::d3_actual_lean_rust_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_full_residual::tests::d3_actual_signed_lean_rust_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_global_failure::tests::e18_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_kernel_composition::tests::c1_actual_lean_rust_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_local_dashboard::tests::e3_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_local_quotient::tests::e4_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_metric_definitions::tests::e1_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_ngd_exposure::tests::e11_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_normal_forms::tests::e5_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_one_bit_reconstruction::tests::e14_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_packet_insufficiency::tests::e13_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_signed_balance::tests::e8_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_two_rate_dashboard::tests::e9_actual_lean_comparison"
+        },
+        {
+          "target": "spine_information",
+          "test": "lggr_zero_gate::tests::e6_actual_lean_comparison"
+        },
+        {
+          "target": "checks_g08",
+          "test": "lean_mutation::tests::declaration_at_takes_the_last_header_at_or_before_the_line"
+        },
+        {
+          "target": "checks_g08",
+          "test": "lean_mutation::tests::located_reads_line_column_and_message"
+        },
+        {
+          "target": "checks_g08",
+          "test": "lean_mutation::tests::mutate_requires_one_site_and_parallel_map_keeps_order"
+        },
+        {
+          "target": "checks_g08",
+          "test": "lean_mutation::tests::overlay_merges_and_respects_the_clash_rule"
+        },
+        {
+          "target": "checks_g08",
+          "test": "lean_mutation::tests::word_helpers"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::check_search_cost::tests::lean_fixtures"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_bool_key::tests::e16_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_cancellation::tests::d4_actual_lean_rust_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_carrier_kernel::tests::e17_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_count_gap::tests::e2_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_decomposition::tests::e7_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_defect_kind::tests::e15_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_defect_moments::tests::e10_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_diagnostic_quotient::tests::e12_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_evaluator_residual::tests::d2_actual_lean_rust_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_five_trace::tests::b2_exact_lean_rust_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_full_residual::tests::d3_actual_lean_rust_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_full_residual::tests::d3_actual_signed_lean_rust_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_global_failure::tests::e18_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_kernel_composition::tests::c1_actual_lean_rust_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_local_dashboard::tests::e3_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_local_quotient::tests::e4_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_metric_definitions::tests::e1_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_ngd_exposure::tests::e11_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_normal_forms::tests::e5_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_one_bit_reconstruction::tests::e14_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_packet_insufficiency::tests::e13_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_signed_balance::tests::e8_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_two_rate_dashboard::tests::e9_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::information::lggr_zero_gate::tests::e6_actual_lean_comparison"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::own_language::tests::refusals_match_lean_fixtures"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::own_language::tests::swap_input_word_matches_lean"
+        },
+        {
+          "target": "omega_codex_kernels",
+          "test": "spine::sign_cancellation::tests::lean_fixtures"
+        }
+      ],
+      "blocked_attempts": [
+        {
+          "target": "test_receipt_partner_incidence",
+          "exit_code": 101,
+          "qualification": "Blocked attempt retained; see subsequent deferred-filter run and raw log."
+        },
+        {
+          "target": "cw_divergence",
+          "exit_code": 101,
+          "qualification": "Blocked attempt retained; see subsequent deferred-filter run and raw log."
+        },
+        {
+          "target": "cw_deficiency_lp",
+          "exit_code": 101,
+          "qualification": "Blocked attempt retained; see subsequent deferred-filter run and raw log."
+        }
+      ],
+      "interrupted_workspace": {
+        "command": "cargo test --offline --locked --workspace --no-fail-fast --manifest-path code/rust/Cargo.toml -j 1 -- --test-threads=4",
+        "exit_code": null,
+        "status": "INTERRUPTED_AT_USER_REQUEST",
+        "sha256": "5f4dbb168c6d83851b4ea3e13221cdfff290e47f6a4d0463c3c4b56a3f833ef1"
+      },
+      "documentation_tests": {
+        "command": "cargo test --offline --locked --workspace --doc --manifest-path code/rust/Cargo.toml -j 1 -- --test-threads=1",
+        "exit_code": 0,
+        "sha256": "05b0ac7a21b30b647fc447d151d3bebde3362b26e678ea250dc08ba39e97ccd4"
+      },
+      "resumption": {
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/rust_only_resumption.json.gz",
+        "sha256": "8dd2de5997f34dbefd4c35b9b995943cc39e3459d36b5b1796ac26892305cd0b",
+        "gzip_sha256": "47cdaba0f03e5cae1c91b5f277aef7d4675bfca0ed2b7f8feed758657bf655ce",
+        "contents": "Complete per-target commands, executable digests, test names, deferred filters and outcomes."
+      }
+    },
+    "test_log": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_rust_only_resume.log.gz",
+      "sha256": "a8eb1977b3f8a76ff6f65f23c137925da8b2ffe83d58e569881d4923b5901329",
+      "gzip_sha256": "c820e34ca8b8552caef62c01cbda41a21f18136c62be21e650d57d4399304526",
+      "passed": 3819,
+      "failed": 3,
+      "ignored": 5,
+      "test_result_summaries": 543
+    },
+    "documentation_tests": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_rust_only_doc.log.gz",
+      "sha256": "05b0ac7a21b30b647fc447d151d3bebde3362b26e678ea250dc08ba39e97ccd4",
+      "gzip_sha256": "d142c1264a14bb12c9525ddacb96b4004cf00cf053104c2c6060c9f2491c549e",
+      "passed": 4,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 17
+    },
+    "compilation": {
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/logs/h_rust_only_compile.log.gz",
+      "sha256": "f2599c6ddbf843a51eec0579f0d8a0b3e6d7da72c27a65e7e6dc9a99818d4d3e",
+      "gzip_sha256": "30e67590674da55441496e7433a3b676bf4ac38bc92b8e3eab3c86ce35a8a4de",
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0,
+      "test_result_summaries": 0
+    }
+  }
+}

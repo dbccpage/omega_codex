@@ -1,5 +1,21 @@
 # Genesis reconstruction and local setup
 
+## Hypothesis H review and certificate repair
+
+The [campaign review](dag/derivations/08_spine/hypothesis_h_review/README.md)
+maps all 18 original H nodes and records DER-15051, the independent certificate
+capacity repair. Build `lake build WitnessedDifference.EngineCertificateBoundary`
+and verify its registered receipt with `check_primitive_difference --module
+WitnessedDifference.EngineCertificateBoundary --verify-receipt`. Run
+`cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 --test test_engine_obstruction_gate`
+and, with `OMEGA_TEST_LEAN_MUTATIONS=1`,
+`cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_engine_certificate_boundary -- --nocapture --test-threads=1`.
+The latter executes 341 table comparisons, three malformed-certificate controls
+and three semantic mutations in Lean and Rust.
+The review distinguishes foreign recorded counters from performed replay and
+does not close the H campaign's open obligations.
+
+
 Omega Codex develops one reviewed piece at a time. Existing files remain in place. The immediate setup step adds no legacy source imports and changes no mathematical claims.
 
 ## Product exploration status — 2026-11-14
