@@ -8,7 +8,7 @@ use std::path::{Path, PathBuf};
 
 /// (original LGGR prefix, Omega Codex prefix); the first match wins.
 ///
-/// Paper directories are not in this table. [`PAPER_DIRS`] owns that rename.
+/// Paper directories are resolved through [`PAPER_COLLECTIONS`].
 /// `map` and `unmap` apply it before this table, so a paper path cannot fall
 /// through to `atlas/archive/papers`.
 const MAP: [(&str, &str); 15] = [
@@ -29,12 +29,12 @@ const MAP: [(&str, &str); 15] = [
     (".github", "dag/derivations/lggr/.github"),
 ];
 
-/// (folder under `atlas/archive/papers/`, folder under `atlas/archive/100_lggr/`).
+/// (folder under `atlas/archive/papers/`, folder in the destination archive).
 /// The left name is the folder from the pinned LGGR commit, so a blob URL built
 /// from it still names the file at that commit. A paper that already carried a
 /// number keeps its title and takes the new number: `003_representation_…`
 /// is `090_representation_…` on disk, not `090_003_representation_…`.
-const PAPER_DIRS: &[(&str, &str)] = &[
+const LGGR_PAPERS: &[(&str, &str)] = &[
     ("lggr_i_evaluated_path_kernels", "010_lggr_i_evaluated_path_kernels"),
     ("lggr_ii_organizational_gluing", "020_lggr_ii_organizational_gluing"),
     ("lggr_iii_epk_gtla_overlay", "030_lggr_iii_epk_gtla_overlay"),
@@ -43,6 +43,9 @@ const PAPER_DIRS: &[(&str, &str)] = &[
     ("lggr_vi_nonlinear_aggregation_and_adjoint_probing", "060_lggr_vi_nonlinear_aggregation_and_adjoint_probing"),
     ("lggr_vii_projection_residuals_and_witness_composition", "070_lggr_vii_projection_residuals_and_witness_composition"),
     ("lggr_viii_online_streaming_discovery_and_runtime_gluing", "080_lggr_viii_online_streaming_discovery_and_runtime_gluing"),
+];
+
+const PEA_PAPERS: &[(&str, &str)] = &[
     ("003_representation_abundance_is_not_physical_authority", "090_representation_abundance_is_not_physical_authority"),
     ("004_role_non_impersonation_and_authority_preservation", "100_role_non_impersonation_and_authority_preservation"),
     ("009_conditional_density_lift_and_dual_witness_xi_functional", "110_conditional_density_lift_and_dual_witness_xi_functional"),
@@ -56,6 +59,13 @@ const PAPER_DIRS: &[(&str, &str)] = &[
     ("030_authority_firewall_and_verification_limits", "190_authority_firewall_and_verification_limits"),
 ];
 
+pub const PEA_ARCHIVE: &str = "atlas/archive/070_pea";
+
+const PAPER_COLLECTIONS: [(&str, &[(&str, &str)]); 2] = [
+    ("atlas/archive/100_lggr", LGGR_PAPERS),
+    (PEA_ARCHIVE, PEA_PAPERS),
+];
+
 fn swap(p: &str, from: &str, to: &str) -> Option<String> {
     if p == from {
         Some(to.to_string())
@@ -67,9 +77,9 @@ fn swap(p: &str, from: &str, to: &str) -> Option<String> {
 }
 
 /// Longest matching paper rename. `rest` is the path under `papers/`.
-fn rename_paper(rest: &str, from_slot: bool) -> Option<String> {
+fn rename_paper(rest: &str, papers: &[(&str, &str)], from_slot: bool) -> Option<String> {
     let mut hit: Option<(usize, String)> = None;
-    for (logical, omega) in PAPER_DIRS {
+    for (logical, omega) in papers {
         let (from, to) = if from_slot { (*omega, *logical) } else { (*logical, *omega) };
         let Some(tail) = swap(rest, from, to) else { continue };
         let len = from.len();
@@ -83,12 +93,16 @@ fn rename_paper(rest: &str, from_slot: bool) -> Option<String> {
 
 fn map_paper(p: &str) -> Option<String> {
     let rest = p.strip_prefix("atlas/archive/papers/")?;
-    rename_paper(rest, false).map(|tail| format!("atlas/archive/100_lggr/{tail}"))
+    PAPER_COLLECTIONS.into_iter().find_map(|(archive, papers)| {
+        rename_paper(rest, papers, false).map(|tail| format!("{archive}/{tail}"))
+    })
 }
 
 fn unmap_paper(p: &str) -> Option<String> {
-    let rest = p.strip_prefix("atlas/archive/100_lggr/")?;
-    rename_paper(rest, true).map(|tail| format!("atlas/archive/papers/{tail}"))
+    PAPER_COLLECTIONS.into_iter().find_map(|(archive, papers)| {
+        let rest = p.strip_prefix(archive)?.strip_prefix('/')?;
+        rename_paper(rest, papers, true).map(|tail| format!("atlas/archive/papers/{tail}"))
+    })
 }
 
 /// Original LGGR path -> Omega Codex path.
@@ -145,17 +159,6 @@ mod tests {
         assert_eq!(map("atlas/archive/papers"), "atlas/archive/100_lggr");
         assert_eq!(map("dag/derivations_other"), "dag/derivations_other");
 
-        let mut expected = BTreeSet::new();
-        for (stem, folder) in PAPER_DIRS {
-            let logical = format!("atlas/archive/papers/{stem}");
-            let omega = format!("atlas/archive/100_lggr/{folder}");
-            assert_eq!(map(&logical), omega, "{stem}");
-            assert_eq!(unmap(&omega), logical, "{stem}");
-            let file = format!("{logical}/claim.md");
-            assert_eq!(map(&file), format!("{omega}/claim.md"), "{stem}");
-            assert_eq!(unmap(&map(&file)), file, "{stem}");
-            assert!(expected.insert((*folder).to_string()), "duplicate paper {stem}");
-        }
         let papers = omega_root().join("atlas/archive/100_lggr");
         assert!(!papers.join("papers").exists(), "legacy papers/ wrapper must stay removed");
         assert!(!papers.join("source").exists(), "retired source/ wrapper must stay removed");
@@ -167,13 +170,27 @@ mod tests {
             !omega_root().join("atlas/lggr").exists(),
             "atlas/lggr must stay integrated into atlas/ and dag/derivations/lggr/"
         );
-        let actual: BTreeSet<_> = std::fs::read_dir(&papers)
-            .unwrap_or_else(|err| panic!("read {}: {err}", papers.display()))
-            .map(|entry| entry.unwrap())
-            .filter(|entry| entry.file_type().unwrap().is_dir())
-            .map(|entry| entry.file_name().to_string_lossy().into_owned())
-            .filter(|name| name != "_support")
-            .collect();
-        assert_eq!(actual, expected, "paper directories drifted from PAPER_DIRS");
+        for (archive, paper_dirs) in PAPER_COLLECTIONS {
+            let mut expected = BTreeSet::new();
+            for (stem, folder) in paper_dirs {
+                let logical = format!("atlas/archive/papers/{stem}");
+                let omega = format!("{archive}/{folder}");
+                assert_eq!(map(&logical), omega, "{stem}");
+                assert_eq!(unmap(&omega), logical, "{stem}");
+                let file = format!("{logical}/claim.md");
+                assert_eq!(map(&file), format!("{omega}/claim.md"), "{stem}");
+                assert_eq!(unmap(&map(&file)), file, "{stem}");
+                assert!(expected.insert((*folder).to_string()), "duplicate paper {stem}");
+            }
+            let directory = omega_root().join(archive);
+            let actual: BTreeSet<_> = std::fs::read_dir(&directory)
+                .unwrap_or_else(|err| panic!("read {}: {err}", directory.display()))
+                .map(|entry| entry.unwrap())
+                .filter(|entry| entry.file_type().unwrap().is_dir())
+                .map(|entry| entry.file_name().to_string_lossy().into_owned())
+                .filter(|name| name != "_support")
+                .collect();
+            assert_eq!(actual, expected, "paper directories drifted from the archive path map");
+        }
     }
 }

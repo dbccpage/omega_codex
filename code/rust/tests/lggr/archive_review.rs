@@ -1,5 +1,6 @@
 //! Source preservation and coverage, not a replay of the archived mathematical claims.
 
+use lggr_derivations::repo::{omega_root, PEA_ARCHIVE};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet};
@@ -9,6 +10,10 @@ const REVIEW: &str = "dag/derivations/11_archive_papers";
 
 fn root() -> lggr_derivations::repo::Root {
     lggr_derivations::repo::Root
+}
+
+fn paper_roots() -> [std::path::PathBuf; 2] {
+    [root().join("atlas/archive/papers"), omega_root().join(PEA_ARCHIVE)]
 }
 
 fn json(relative: &str) -> Value {
@@ -81,7 +86,9 @@ const COMBINED_MONOGRAPH_FILES: &[(&str, u64, &str)] = &[
 fn every_archived_file_retains_its_bytes_and_path() {
     let manifest = review_json("archive_manifest");
     let mut actual = BTreeSet::new();
-    collect_files(&root().join("atlas/archive/papers"), &mut actual);
+    for directory in paper_roots() {
+        collect_files(&directory, &mut actual);
+    }
     let mut recorded = BTreeSet::new();
     let mut retired_seen = false;
     for entry in manifest["files"].as_array().unwrap() {
@@ -129,8 +136,9 @@ fn each_paper_and_source_assertion_is_indexed_once() {
         .filter(|n| n["layer"] == "archive_papers")
         .map(|n| (n["id"].as_str().unwrap(), n))
         .collect();
-    let actual_dirs: BTreeSet<String> = std::fs::read_dir(root().join("atlas/archive/papers"))
-        .unwrap()
+    let actual_dirs: BTreeSet<String> = paper_roots()
+        .into_iter()
+        .flat_map(|directory| std::fs::read_dir(directory).unwrap())
         .map(Result::unwrap)
         .filter(|e| e.file_type().unwrap().is_dir())
         .map(|e| e.file_name().into_string().unwrap())
