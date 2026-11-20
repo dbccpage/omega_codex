@@ -1,0 +1,419 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/tests/qm_atlas_loc.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/tests/qm_atlas_loc.rs",
+      "sha256": "8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Checks that cited files, line ranges and symbols exist; it does not check that a cited theorem proves the row's claim.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-qm-atlas-loc-v1",
+    "evidence": [
+      {
+        "path": "code/rust/tests/qm_atlas_loc.rs",
+        "sha256": "8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8"
+      },
+      {
+        "path": "dag/derivations/qm_problem_and_proof_atlas.md",
+        "sha256": "db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc"
+      },
+      {
+        "path": "code/rust/src/qm/textbook_problems.rs",
+        "sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.",
+    "role": "test suite",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8",
+    "subject": "code/rust/tests/qm_atlas_loc.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1876,
+      "original_paths": [
+        "code/rust/tests/qm_atlas_loc.contract.score.yaml#qm-atlas-loc-2026-11-13-qm_atlas_loc.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n    \"sha256\": \"5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Checks that cited files, line ranges and symbols exist; it does not check that a cited theorem proves the row's claim.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-qm-atlas-loc-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n      \"sha256\": \"5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda\"\n    },\n    {\n      \"path\": \"docs/QM_PROBLEM_AND_PROOF_ATLAS.md\",\n      \"sha256\": \"3fb1d77955b1eeaeeade452dc3e05a909919723811823ed3643d90e7d58bde5d\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/textbook_problems.rs\",\n      \"sha256\": \"87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.\",\n  \"role\": \"test suite\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda\",\n  \"subject\": \"code/rust/tests/qm_atlas_loc.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/qm_atlas_loc.rs",
+          "sha256": "5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Checks that cited files, line ranges and symbols exist; it does not check that a cited theorem proves the row's claim.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-qm-atlas-loc-v1",
+        "evidence": [
+          {
+            "path": "code/rust/tests/qm_atlas_loc.rs",
+            "sha256": "5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda"
+          },
+          {
+            "path": "docs/QM_PROBLEM_AND_PROOF_ATLAS.md",
+            "sha256": "3fb1d77955b1eeaeeade452dc3e05a909919723811823ed3643d90e7d58bde5d"
+          },
+          {
+            "path": "code/rust/src/qm/textbook_problems.rs",
+            "sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.",
+        "role": "test suite",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda",
+        "subject": "code/rust/tests/qm_atlas_loc.rs"
+      },
+      "sha256": "c168a0601bf4e42eb3ad56858d2f71ef53ae718515c0933e7cd139d7d1f5486f"
+    },
+    {
+      "bytes": 1887,
+      "original_paths": [
+        "code/rust/tests/qm_atlas_loc.contract.score.yaml#qm-atlas-loc-2026-11-13-qm_atlas_loc.rs-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n    \"sha256\": \"3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Checks that cited files, line ranges and symbols exist; it does not check that a cited theorem proves the row's claim.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-qm-atlas-loc-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n      \"sha256\": \"3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f\"\n    },\n    {\n      \"path\": \"dag/derivations/qm_problem_and_proof_atlas.md\",\n      \"sha256\": \"db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/textbook_problems.rs\",\n      \"sha256\": \"87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.\",\n  \"role\": \"test suite\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f\",\n  \"subject\": \"code/rust/tests/qm_atlas_loc.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/qm_atlas_loc.rs",
+          "sha256": "3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Checks that cited files, line ranges and symbols exist; it does not check that a cited theorem proves the row's claim.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-qm-atlas-loc-v1",
+        "evidence": [
+          {
+            "path": "code/rust/tests/qm_atlas_loc.rs",
+            "sha256": "3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f"
+          },
+          {
+            "path": "dag/derivations/qm_problem_and_proof_atlas.md",
+            "sha256": "db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc"
+          },
+          {
+            "path": "code/rust/src/qm/textbook_problems.rs",
+            "sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.",
+        "role": "test suite",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f",
+        "subject": "code/rust/tests/qm_atlas_loc.rs"
+      },
+      "sha256": "6861565671392b0bc9d9576fdb119acea8106ece86efc0b8727c8027ed46e151"
+    },
+    {
+      "bytes": 1887,
+      "original_paths": [
+        "code/rust/tests/qm_atlas_loc.contract.score.yaml#qm-atlas-loc-2026-11-13-qm_atlas_loc.rs-path-rebind-2026-11-16c"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n    \"sha256\": \"8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Checks that cited files, line ranges and symbols exist; it does not check that a cited theorem proves the row's claim.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-qm-atlas-loc-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n      \"sha256\": \"8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8\"\n    },\n    {\n      \"path\": \"dag/derivations/qm_problem_and_proof_atlas.md\",\n      \"sha256\": \"db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/textbook_problems.rs\",\n      \"sha256\": \"87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.\",\n  \"role\": \"test suite\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8\",\n  \"subject\": \"code/rust/tests/qm_atlas_loc.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/qm_atlas_loc.rs",
+          "sha256": "8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Checks that cited files, line ranges and symbols exist; it does not check that a cited theorem proves the row's claim.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-qm-atlas-loc-v1",
+        "evidence": [
+          {
+            "path": "code/rust/tests/qm_atlas_loc.rs",
+            "sha256": "8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8"
+          },
+          {
+            "path": "dag/derivations/qm_problem_and_proof_atlas.md",
+            "sha256": "db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc"
+          },
+          {
+            "path": "code/rust/src/qm/textbook_problems.rs",
+            "sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Line-range, symbol-window, atlas-binding and claim-hygiene checks for docs/QM_PROBLEM_AND_PROOF_ATLAS.md and the 65-row Rust atlas.",
+        "role": "test suite",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8",
+        "subject": "code/rust/tests/qm_atlas_loc.rs"
+      },
+      "sha256": "f0f5d69af01c2c222c8af2d1780ed60bfb91a4b75bf043280db9fe2e0cc59b95"
+    }
+  ],
+  "current_contract": "f0f5d69af01c2c222c8af2d1780ed60bfb91a4b75bf043280db9fe2e0cc59b95",
+  "current_scoring": "33ba69de9adb8d67ae3f3cc86bf986a33299a99f223dbd4ce72a10877bc93d1d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2027,
+      "original_paths": [
+        "code/rust/tests/qm_atlas_loc.contract.score.yaml#qm-atlas-loc-2026-11-13-qm_atlas_loc.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n    \"sha256\": \"5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda\"\n  },\n  \"assessment_id\": \"qm-atlas-loc-2026-11-13-qm_atlas_loc.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Header lists the five checks and AuthorityEffect None.\",\n    \"G2\": \"Text comparison only.\",\n    \"G3\": \"Every failure lists its link and reason.\",\n    \"G4\": \"Four tests, including a temporary-tree negative control.\",\n    \"G5\": \"Short functions.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T11:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n      \"sha256\": \"5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda\"\n    },\n    {\n      \"path\": \"docs/QM_PROBLEM_AND_PROOF_ATLAS.md\",\n      \"sha256\": \"3fb1d77955b1eeaeeade452dc3e05a909919723811823ed3643d90e7d58bde5d\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/textbook_problems.rs\",\n      \"sha256\": \"87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Port of scripts/verify_qm_atlas_loc.py with floors on the number of checked links and windows, a parser unit test and a negative test that a shifted range, a missing symbol and a hygiene word are each caught.\",\n  \"open_higher_grade_findings\": [\n    \"No mutation campaign was run on the verifier itself.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/qm_atlas_loc.rs",
+          "sha256": "5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda"
+        },
+        "assessment_id": "qm-atlas-loc-2026-11-13-qm_atlas_loc.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Header lists the five checks and AuthorityEffect None.",
+          "G2": "Text comparison only.",
+          "G3": "Every failure lists its link and reason.",
+          "G4": "Four tests, including a temporary-tree negative control.",
+          "G5": "Short functions."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T11:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/qm_atlas_loc.rs",
+            "sha256": "5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda"
+          },
+          {
+            "path": "docs/QM_PROBLEM_AND_PROOF_ATLAS.md",
+            "sha256": "3fb1d77955b1eeaeeade452dc3e05a909919723811823ed3643d90e7d58bde5d"
+          },
+          {
+            "path": "code/rust/src/qm/textbook_problems.rs",
+            "sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Port of scripts/verify_qm_atlas_loc.py with floors on the number of checked links and windows, a parser unit test and a negative test that a shifted range, a missing symbol and a hygiene word are each caught.",
+        "open_higher_grade_findings": [
+          "No mutation campaign was run on the verifier itself."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "ecaad7303365889c45012c7869e7ef223705c0128d68fed6046f210b792b42cb"
+    },
+    {
+      "bytes": 2302,
+      "original_paths": [
+        "code/rust/tests/qm_atlas_loc.contract.score.yaml#qm-atlas-loc-2026-11-13-qm_atlas_loc.rs-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n    \"sha256\": \"3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f\"\n  },\n  \"assessment_id\": \"qm-atlas-loc-2026-11-13-qm_atlas_loc.rs-path-rebind-2026-11-16b\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Header lists the five checks and AuthorityEffect None.\",\n    \"G2\": \"Text comparison only.\",\n    \"G3\": \"Every failure lists its link and reason.\",\n    \"G4\": \"Four tests, including a temporary-tree negative control.\",\n    \"G5\": \"Short functions.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T11:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n      \"sha256\": \"3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f\"\n    },\n    {\n      \"path\": \"dag/derivations/qm_problem_and_proof_atlas.md\",\n      \"sha256\": \"db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/textbook_problems.rs\",\n      \"sha256\": \"87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Port of scripts/verify_qm_atlas_loc.py with floors on the number of checked links and windows, a parser unit test and a negative test that a shifted range, a missing symbol and a hygiene word are each caught.\",\n  \"open_higher_grade_findings\": [\n    \"No mutation campaign was run on the verifier itself.\"\n  ],\n  \"previous_assessment_sha256\": \"ecaad7303365889c45012c7869e7ef223705c0128d68fed6046f210b792b42cb\",\n  \"profile\": \"Exact\",\n  \"rebind_note\": \"Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/qm_atlas_loc.rs",
+          "sha256": "3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f"
+        },
+        "assessment_id": "qm-atlas-loc-2026-11-13-qm_atlas_loc.rs-path-rebind-2026-11-16b",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Header lists the five checks and AuthorityEffect None.",
+          "G2": "Text comparison only.",
+          "G3": "Every failure lists its link and reason.",
+          "G4": "Four tests, including a temporary-tree negative control.",
+          "G5": "Short functions."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T11:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/qm_atlas_loc.rs",
+            "sha256": "3281c747168a8fc7bce59ae5723adedcbee0c17ad3dfea945db7a1bf3f83d86f"
+          },
+          {
+            "path": "dag/derivations/qm_problem_and_proof_atlas.md",
+            "sha256": "db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc"
+          },
+          {
+            "path": "code/rust/src/qm/textbook_problems.rs",
+            "sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Port of scripts/verify_qm_atlas_loc.py with floors on the number of checked links and windows, a parser unit test and a negative test that a shifted range, a missing symbol and a hygiene word are each caught.",
+        "open_higher_grade_findings": [
+          "No mutation campaign was run on the verifier itself."
+        ],
+        "previous_assessment_sha256": "ecaad7303365889c45012c7869e7ef223705c0128d68fed6046f210b792b42cb",
+        "profile": "Exact",
+        "rebind_note": "Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "1583f100b9de1cbf9f16c90847244caf2aa51a3978fa521f77518ec519c4331a"
+    },
+    {
+      "bytes": 2285,
+      "original_paths": [
+        "code/rust/tests/qm_atlas_loc.contract.score.yaml#qm-atlas-loc-2026-11-13-qm_atlas_loc.rs-path-rebind-2026-11-16c"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n    \"sha256\": \"8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8\"\n  },\n  \"assessment_id\": \"qm-atlas-loc-2026-11-13-qm_atlas_loc.rs-path-rebind-2026-11-16c\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Header lists the five checks and AuthorityEffect None.\",\n    \"G2\": \"Text comparison only.\",\n    \"G3\": \"Every failure lists its link and reason.\",\n    \"G4\": \"Four tests, including a temporary-tree negative control.\",\n    \"G5\": \"Short functions.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T11:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/qm_atlas_loc.rs\",\n      \"sha256\": \"8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8\"\n    },\n    {\n      \"path\": \"dag/derivations/qm_problem_and_proof_atlas.md\",\n      \"sha256\": \"db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc\"\n    },\n    {\n      \"path\": \"code/rust/src/qm/textbook_problems.rs\",\n      \"sha256\": \"87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Port of scripts/verify_qm_atlas_loc.py with floors on the number of checked links and windows, a parser unit test and a negative test that a shifted range, a missing symbol and a hygiene word are each caught.\",\n  \"open_higher_grade_findings\": [\n    \"No mutation campaign was run on the verifier itself.\"\n  ],\n  \"previous_assessment_sha256\": \"1583f100b9de1cbf9f16c90847244caf2aa51a3978fa521f77518ec519c4331a\",\n  \"profile\": \"Exact\",\n  \"rebind_note\": \"Path-only rebind 2026-11-16: test fixture links follow the atlas to dag/derivations/; no logic change.\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/qm_atlas_loc.rs",
+          "sha256": "8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8"
+        },
+        "assessment_id": "qm-atlas-loc-2026-11-13-qm_atlas_loc.rs-path-rebind-2026-11-16c",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Header lists the five checks and AuthorityEffect None.",
+          "G2": "Text comparison only.",
+          "G3": "Every failure lists its link and reason.",
+          "G4": "Four tests, including a temporary-tree negative control.",
+          "G5": "Short functions."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T11:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/qm_atlas_loc.rs",
+            "sha256": "8f7b8203343896a394feb918f88d2e0e3dbb1da4175417932ab9cbdcfeabf6c8"
+          },
+          {
+            "path": "dag/derivations/qm_problem_and_proof_atlas.md",
+            "sha256": "db27af8ff1e472be0ef6881648fe9fe6f53f090f35777917f0433adaf133e2fc"
+          },
+          {
+            "path": "code/rust/src/qm/textbook_problems.rs",
+            "sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Port of scripts/verify_qm_atlas_loc.py with floors on the number of checked links and windows, a parser unit test and a negative test that a shifted range, a missing symbol and a hygiene word are each caught.",
+        "open_higher_grade_findings": [
+          "No mutation campaign was run on the verifier itself."
+        ],
+        "previous_assessment_sha256": "1583f100b9de1cbf9f16c90847244caf2aa51a3978fa521f77518ec519c4331a",
+        "profile": "Exact",
+        "rebind_note": "Path-only rebind 2026-11-16: test fixture links follow the atlas to dag/derivations/; no logic change.",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "33ba69de9adb8d67ae3f3cc86bf986a33299a99f223dbd4ce72a10877bc93d1d"
+    }
+  ]
+}

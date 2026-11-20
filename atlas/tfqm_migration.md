@@ -25,6 +25,7 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
   DER-15100. The Lean port checks that TFQM and DER-332 use equivalent
   marked-neighbourhood isomorphism predicates.
 - [MUB fixture custody and Rust quality tools](../dag/derivations/integration/tfqm/mub_fixture_register.md) verifies 20 historical receipts and runs the original Rust source-metrics package.
+- [TFQM Rust library and command-line programs](../dag/derivations/integration/tfqm/rust_entrypoints.md) restores the aggregate package and its original root test suites.
 - [Q01–Q65 question and proof atlas](../dag/derivations/integration/tfqm/question_atlas.md) connects the original questions to their exact Rust, Lean and manuscript sources.
 - [Exact Lie-theory crate](../dag/derivations/integration/tfqm/engine_lie_theory.md) runs the native unit tests and all 17 Anomalon integration suites.
 - [Stage 07 L1 emergence](../dag/derivations/integration/tfqm/l1_emergence.md) maps the two-coordinate gauge and replica results to their proofs, historical receipts and Rust checks.
