@@ -280,6 +280,8 @@ So the first thing the Floor says is negative. One place is not enough, and no r
 
 ### What a supplied pair gives
 
+The [Mark I and Mark II witness record](../dag/derivations/integration/mark_i_mark_ii_witness/README.md) traces the distinction between witness before identification and relations on supplied carriers. Its [claim table](../dag/derivations/integration/mark_i_mark_ii_witness/docs/claims.md) records 13 finite results, 32 owed items and six refuted formulations. The record supplies conceptual provenance for [DER-01], [DER-02], [DER-250], [OWE-03] and [OWE-07]. The question of witness before identification remains open.
+
 Suppose the pair has been supplied. The first derivation node of the graph works out what follows, under the host and the off-diagonal witness as admissions. Call a relation $R$ pairwise sound when every related pair is non-identical. Global pairwise soundness is equivalent to irreflexivity:
 
 $$\bigl(\forall x\,y,\ R\,x\,y \to x \neq y\bigr) \iff \bigl(\forall x,\ \neg R\,x\,x\bigr).$$

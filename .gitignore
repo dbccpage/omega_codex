@@ -244,3 +244,8 @@ experiments/**/cache/
 
 # Vector store build artifacts
 code/python/generated_md/
+
+# Vector store operational build artifacts and transient cache
+operations/vector_store/generated_md/
+code/python/
+
