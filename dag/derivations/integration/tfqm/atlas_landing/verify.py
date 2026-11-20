@@ -14,6 +14,8 @@ ROOT = HERE.parents[4]
 ATLAS = ROOT / "atlas"
 DAG = ROOT / "dag/derivations/tfqm"
 PIN = "be848a5c3858ec1babe9201464bfc3cb66a2413a"
+# Git blob of atlas/tfqm/source_map.json from the reviewed migration.
+REVIEWED_MAP_BLOB = "3c134f410327cc1eed675e154a95513b7cce5c13"
 SOURCE = "dbccpage/theory_of_finite_quantum_mechanics"
 TREE_IDS = {"atlas": "b2202c5d16c48752ef61abed2a719f0251581c08",
             "dag": "ef0d1ebdc89e7e82b899b518edfa77a00e067cfe"}
@@ -106,6 +108,10 @@ def destination(name, original, adapted):
             return ("" if dest == name else dest) + "#" + anchor
         if path.startswith("dag/"):
             candidate = DAG / path[4:]
+        elif path == "atlas/archive/finite_carriers_to_born/references.md":
+            # The Omega companion links to local records. EDITIONS locates the original bytes.
+            candidate = ROOT / path
+            require(candidate.is_file(), f"missing Born-readout companion: {path}")
         else:
             candidate = ROOT / EDITIONS.get(path, path)
         if (path.startswith(("atlas/archive/", "dag/")) or path in ("atlas/archive", "atlas/PROVENANCE.json")) and candidate.exists():
@@ -160,7 +166,9 @@ def verify_graph():
 
 
 def verify_atlas():
-    source_map = json.loads((ATLAS / "tfqm/source_map.json").read_bytes())
+    map_bytes = (ATLAS / "tfqm/source_map.json").read_bytes()
+    require(blob(map_bytes) == REVIEWED_MAP_BLOB, "reviewed Atlas source map differs from its pinned blob")
+    source_map = json.loads(map_bytes)
     require(source_map["source_repository"] == SOURCE and source_map["source_revision"] == PIN,
             "wrong source revision in reviewed Atlas map")
     digests = {doc["destination"]: doc["destination_sha256"] for doc in source_map["documents"]}
