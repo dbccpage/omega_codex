@@ -1,0 +1,52 @@
+{
+  "verified": true,
+  "authority_effect": "None",
+  "crate_name": "omega_codex_kernels",
+  "debug_tests_passed": true,
+  "release_tests_passed": true,
+  "file_sha256": {
+    "code/rust/Cargo.toml": "2ce051924f6c537d002b5a978b5a263fe1c5d04ccd5b083405de805283ca9fac",
+    "code/rust/src/lib.rs": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
+    "code/rust/tests/unit/test_kernels_unit.rs": "a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9",
+    "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
+    "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e",
+    "code/rust/tests/mutation/test_adversarial_mutations.rs": "e04aa65b929ef3fa9931b73a9839ad13bff040163d6848c129e276748c9e83fb"
+  },
+  "kernels": [
+    "ExactRat",
+    "FiniteComplex2D",
+    "DualCirculationWitness",
+    "FourStateTable",
+    "PrimeTriadResidue",
+    "replay_admission_ledger"
+  ],
+  "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
+  "recorded": {
+    "date": "2026-11-17",
+    "on_top_of_commit": "2683e49e9fa23db08fd4535ec16efadab7b78887",
+    "toolchain": "rustc 1.97.0 (2d8144b78 2026-07-07)",
+    "commands": [
+      "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
+      "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
+    ],
+    "environment": "Linux, external review fixes branch on top of the commit above; offline locked dependencies.",
+    "exit_status": {
+      "debug": 0,
+      "release": 0
+    },
+    "tests_passed": {
+      "debug": 11,
+      "release": 11
+    },
+    "execution": {
+      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_2026-11-17/kernels_debug.txt",
+      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_2026-11-17/kernels_release.txt"
+    },
+    "note": "Re-recorded 2026-11-17 for the external review fix that makes ExactRat fields private (finding 6): lib.rs gained the num(), den() and new_reduced accessors, and unit_kernels gained two tests (equality agrees with order; new_reduced refuses an unreduced literal), so each command now runs 11 tests where it ran 9. Both commands above were run on these bytes and passed. This receipt retains its original kernel scope."
+  },
+  "supersedes": {
+    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_2026-11-17/previous_receipt.json",
+    "sha256": "32d346bfd0d4dfa72fb41ef87d7a9fa301c7f80414d7bb813097855bea40263a",
+    "why": "Preserve the prior active receipt byte for byte and bind the replay to the library root with private ExactRat fields."
+  }
+}

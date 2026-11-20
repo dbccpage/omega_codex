@@ -59,3 +59,11 @@ before deciding whether two records can share evidence.
   checking ownership before importing overlapping Lean files.
   [Engine quantum crate](https://github.com/dbccpage/anomalon/tree/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine/crates_rs/omega_quantum_physics/src)
   · [Lean retirement map](https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/lean4/retired_to_home_repos.json)
+
+## Workspace verification
+
+Registering the three workspace crates changes the Cargo manifest used by the
+kernel and firmware checks. The four kernel suites passed all 11 tests in both
+debug and release. The S3 and S4 replays retained the same theorem and axiom
+records. The Arm firmware was rebuilt and its UF2 fingerprint checked offline.
+[Kernel receipt](../dag/derivations/integration/verification/rust_kernels_verification.json) · [S3, S4 and firmware receipts](../dag/derivations/integration/omega_products_2026-11-13/s4/review/tfqm_migration/)
