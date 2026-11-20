@@ -64,7 +64,7 @@ fn schema_and_summary_totals() {
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
     assert_eq!(summary["rust_verified"], true);
     // Source inventory at regeneration, including the imported Rust modules and standalone tests.
-    assert_eq!(summary["rust_files_present"], 4118);
+    assert_eq!(summary["rust_files_present"], 4119);
     assert_eq!(summary["rust_mechanized_nodes_count"], 427);
 }
 
