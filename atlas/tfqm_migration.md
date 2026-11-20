@@ -5,6 +5,7 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
 
 - [The fermion sign on finite graphs](../dag/derivations/integration/tfqm/fermion_sign_archive.md) archives the seven-file TFQM paper and its 26-check Rust replay.
 
+- [Finite Hilbert records](../dag/derivations/integration/tfqm/finite_hilbert.md) preserves 15 registry records and replays the finite operator and density examples in Rust.
 - [Stage 03 finite obstruction](../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)
   carries the two-complex signature, the two-mark receipt witness, and the
   projection-fiber proofs. The crosswalk accounts for the source and destination
