@@ -33,7 +33,7 @@ The claim-specific table below is a source comparison. A candidate is not an imp
 
 ## Archive preservation
 
-A same-named manuscript exists at [`atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels`](https://github.com/dbccpage/omega_codex/tree/53b5e882f67eac35121c11d5d64a1ed52d9f3694/atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels). The manuscript is byte-identical. Comparing the 87 LGGR package files at the same relative paths gives **80 identical, 7 different, 0 missing**. Full differing/missing paths are in [the inventory](../paper_inventory.json). This is not a license to overwrite the Omega edition.
+A same-named manuscript exists at [`atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels`](https://github.com/dbccpage/omega_codex/tree/53b5e882f67eac35121c11d5d64a1ed52d9f3694/atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels). The manuscript is byte-identical. Comparing the 87 LGGR package files at the same relative paths gives **80 identical, 7 different, 0 missing**. Full differing/missing paths are in [the inventory](../paper_inventory.json). This is not a license to overwrite the Omega edition.
 
 All source files remain in LGGR. The [archive manifest](../archive_manifest.json) pins every file under `atlas/archive`, including PDFs, ZIPs, Lean, Python, receipts, licenses and source material. Publication/deposit metadata is preserved as source data; this review does not assert a newly verified Zenodo publication state.
 

@@ -3,7 +3,7 @@
   "source_claim": "LGGR-PI-P2",
   "cells": [
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb00.sample",
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "code_cell": 4,
       "outputs": [
         "nb00.left",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "code_cell": 6,
       "outputs": [
         "nb00.headless_defect"
@@ -248,14 +248,14 @@
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "code_cell": 3,
       "outputs": [
         "nb06.valid",
@@ -263,7 +263,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "code_cell": 5,
       "outputs": [
         "nb06.report",
@@ -274,28 +274,28 @@
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "code_cell": 7,
       "outputs": [
         "nb06.headless_g1"
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb07.boolean_output"
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 5,
       "outputs": [
         "nb07.phone",
@@ -303,7 +303,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 7,
       "outputs": [
         "nb07.e1",
@@ -314,7 +314,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 9,
       "outputs": [
         "nb07.clean",
@@ -324,7 +324,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 11,
       "outputs": [
         "nb07.vacuous",

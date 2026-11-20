@@ -51,15 +51,52 @@ fn collect_files(dir: &Path, paths: &mut BTreeSet<String>) {
     }
 }
 
+const RETIRED_SOURCE_FILE: &str = "atlas/archive/source/research_response.txt";
+
+const COMBINED_MONOGRAPH_FILES: &[(&str, u64, &str)] = &[
+    ("atlas/archive/papers/_support/monograph_2026_10_15/010_lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml", 28765, "c7d452407935cb4214b116f0b9a104cf3ea2b0fe3557b8b4ad11f960f357b3d7"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb", 19922, "c2339432c14d82cea49ad161325143c6917319a8df6246fa6eb0f64ad87ff78f"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb", 19461, "f0c00888b6c4ba841bcc08b001b33363a1e379e287d605345ae10322eca7333f"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb", 21078, "8abbca22c45159c213d0554cbe5885a1e0e6e019c27f808a294aee6fd8fdabd3"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb", 20212, "456495a7b97f491646767a65c814a79c909a982e50125ccf2840906a93119023"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb", 18785, "5c778627850c29fce7e7052c19b59eb696c85d45d7f887088829ac38d476a3ed"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean", 24769, "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/020_lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb", 71284, "6af012b5ae20ab70a61764d5d9c176df189400c0aa6d9a8b96dd4749783b88af"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md", 2979, "0156ef35f12da336ff0817f5e0c47c7c9432842b45e79c61431674c5cc174f5c"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/040_lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json", 2259, "971b5c4d5301ace670e9218ae4062544dd8ff2b2780da577a0b674369c1221e3"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/050_lggr_v_local_green_global_red/lean4/PROVENANCE.md", 24420, "cfdabae6ff15aef2c3c1be9b4df4bad2816716806db476d052f61cd373efee20"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md", 39607, "08f6c950c4382de428fefabd7dd316943986752470bde2c74cbc3b954480e049"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md", 21966, "81d7eef2e751a8b80cf2c961e11875816fdea38515a3ba0c7023d3d4b18bb1e7"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md", 37126, "0c3058f65686c2077b8cabda3c80cb7a0bd43bb205c9413f2096bbc6a6edac7d"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/050_lggr_v_local_green_global_red/manifest.json", 13032, "cfb691db67c03e695bb848cd5d94947bb614fac0782619c86e4ac5a96235e91d"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md", 3019, "9852b832f6e9f9cc2d42022a1b77e07105688cfda0374e39b1b27e49c4f2ebb1"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/local_green_global_red_monograph_index.md", 13341, "20deb2f5752aae1807bca6933809c1c870344fe8cdc6f036640576d8224b8617"),
+    ("atlas/archive/papers/_support/monograph_2026_10_15/README.md", 5535, "6e30a451402cf345e9b6873e537a320cb1a24d5f7bd6c04af489e33d88fc2985"),
+    ("atlas/archive/papers/editable_chord_square.md", 2990, "d43bd1ad4ab3e0cdc8a0c50f03c26ca12baeaff2565eef1f68819955cac165f8"),
+    ("atlas/archive/papers/hidden_chord_square.md", 2888, "412389aaf15887597c29911cad931ec18579aba64818ffb4cd3787ecfb1e8ec0"),
+    ("atlas/archive/papers/priced_hidden_chord_square.md", 2275, "21121442dc6be905ca0e3d006a73835967e30bd49d58d6d9358ce34804896699"),
+];
+
 #[test]
 fn every_archived_file_retains_its_bytes_and_path() {
     let manifest = review_json("archive_manifest");
     let mut actual = BTreeSet::new();
-    collect_files(&root().join("atlas/archive"), &mut actual);
+    collect_files(&root().join("atlas/archive/papers"), &mut actual);
     let mut recorded = BTreeSet::new();
+    let mut retired_seen = false;
     for entry in manifest["files"].as_array().unwrap() {
         let p = safe_relative(&entry["path"]);
         assert!(p.starts_with("atlas/archive/"), "{p}");
+        if p == RETIRED_SOURCE_FILE {
+            assert!(!retired_seen, "duplicate retired source entry");
+            retired_seen = true;
+            assert!(
+                !lggr_derivations::repo::omega_root()
+                    .join("atlas/archive/040_lggr/source")
+                    .exists()
+            );
+            continue;
+        }
         assert!(
             recorded.insert(p.to_string()),
             "duplicate manifest path: {p}"
@@ -67,6 +104,16 @@ fn every_archived_file_retains_its_bytes_and_path() {
         let bytes = std::fs::read(root().join(p)).unwrap();
         assert_eq!(bytes.len() as u64, entry["bytes"].as_u64().unwrap(), "{p}");
         assert_eq!(hash(&bytes), entry["sha256"].as_str().unwrap(), "{p}");
+    }
+    assert!(retired_seen, "expected historical source entry in manifest");
+    for &(p, expected_bytes, expected_sha256) in COMBINED_MONOGRAPH_FILES {
+        assert!(
+            recorded.insert(p.to_string()),
+            "duplicate combined monograph path: {p}"
+        );
+        let bytes = std::fs::read(root().join(p)).unwrap();
+        assert_eq!(bytes.len() as u64, expected_bytes, "{p}");
+        assert_eq!(hash(&bytes), expected_sha256, "{p}");
     }
     assert_eq!(actual, recorded, "archive paths added, removed or renamed");
 }
@@ -87,6 +134,7 @@ fn each_paper_and_source_assertion_is_indexed_once() {
         .map(Result::unwrap)
         .filter(|e| e.file_type().unwrap().is_dir())
         .map(|e| e.file_name().into_string().unwrap())
+        .filter(|name| name != "_support")
         .collect();
     let mut recorded_dirs = BTreeSet::new();
     let mut recorded_ids = BTreeSet::new();

@@ -961,23 +961,23 @@ fn tier1_f09_transport_norm_contraction_bound() {
 #[test]
 fn tier1_f10_canonical_dag_is_acyclic() {
     let order = dag_order();
-    assert_eq!(order.len(), 3566);
-    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3566);
+    assert_eq!(order.len(), 3636);
+    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3636);
 }
 
 #[test]
 fn tier1_f10_bucket_counts_exact_partition() {
-    assert_eq!(bucket_counts(), (885, 2671, 10));
+    assert_eq!(bucket_counts(), (923, 2703, 10));
 }
 
 #[test]
 fn tier1_f10_admission_edges_exact_count() {
-    assert_eq!(admission_edges(), 3718);
+    assert_eq!(admission_edges(), 3788);
 }
 
 #[test]
 fn tier1_f10_total_edges_exact_count() {
-    assert_eq!(dag().g("edges").items().len(), 8063);
+    assert_eq!(dag().g("edges").items().len(), 8205);
 }
 
 // F11: Lean sources and receipts
@@ -1020,12 +1020,12 @@ fn tier1_f11_every_inventory_receipt_is_marked_verified() {
 #[test]
 fn tier1_f12_dag_and_audit_hold_the_same_nodes() {
     assert_eq!(id_set(dag().g("nodes")), id_set(audit().g("nodes")));
-    assert_eq!(id_set(dag().g("nodes")).len(), 3566);
+    assert_eq!(id_set(dag().g("nodes")).len(), 3636);
 }
 
 #[test]
 fn tier1_f12_perfected_nodes_exact_count() {
-    assert_eq!(summary("perfected_count"), Some(758));
+    assert_eq!(summary("perfected_count"), Some(755));
 }
 
 #[test]
@@ -1036,7 +1036,7 @@ fn tier1_f12_conditional_nodes_exact_enumeration() {
 
 #[test]
 fn tier1_f12_non_perfected_nodes_exact_count() {
-    assert_eq!(summary("non_perfected_count"), Some(2785));
+    assert_eq!(summary("non_perfected_count"), Some(2858));
 }
 
 #[test]
@@ -1074,10 +1074,11 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
         .chain(7600..=7608)
         .chain([7999])
         .chain(11000..=11004)
+        .chain(8101..=8132)
         .map(|k| format!("OWE-{k:02}"))
         .chain((10568..=10574).chain(10581..=10586).map(|k| format!("DER-{k}")))
         .collect();
-    assert_eq!(expected.len(), 2671);
+    assert_eq!(expected.len(), 2703);
     assert_eq!(owed, expected);
 }
 
@@ -1485,7 +1486,7 @@ fn tier2_f12_boundary_terms_catalog_providers_are_owe_or_img() {
 
 #[test]
 fn tier2_f12_boundary_audit_summary_total() {
-    assert_eq!(summary("total_nodes"), Some(3566));
+    assert_eq!(summary("total_nodes"), Some(3636));
 }
 
 #[test]
@@ -1619,13 +1620,13 @@ fn tier3_cross10_scope_says_constructive_and_refuses_the_continuum() {
 
 #[test]
 fn tier4_scenario01_dag_and_tripartite_audit_census() {
-    assert_eq!(dag_order().len(), 3566);
-    assert_eq!(bucket_counts(), (885, 2671, 10));
-    assert_eq!(admission_edges(), 3718);
-    assert_eq!(dag().g("edges").items().len(), 8063);
-    assert_eq!(summary("perfected_count"), Some(758));
+    assert_eq!(dag_order().len(), 3636);
+    assert_eq!(bucket_counts(), (923, 2703, 10));
+    assert_eq!(admission_edges(), 3788);
+    assert_eq!(dag().g("edges").items().len(), 8205);
+    assert_eq!(summary("perfected_count"), Some(755));
     assert_eq!(summary("conditionally_perfected_count"), Some(23));
-    assert_eq!(summary("non_perfected_count"), Some(2785));
+    assert_eq!(summary("non_perfected_count"), Some(2858));
 }
 
 #[test]

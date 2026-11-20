@@ -127,7 +127,7 @@ fn source_custody_and_anchors() {
     let m: serde_json::Value = serde_json::from_str(&read("sources.json")).unwrap();
     let mut expected: std::collections::BTreeSet<String> = [
         "lean-toolchain",
-        "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "code/rust/checks/checks_g09/src/lean_mutation.rs",
         "code/rust/checks/common/src/lib.rs",
         "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
