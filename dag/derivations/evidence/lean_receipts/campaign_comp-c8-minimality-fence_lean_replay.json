@@ -1,0 +1,55 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to one closed tape: mark A = 1, mark B = 2, blank = 0, the word followed by one blank cell equals the list 1, 2, 0, and the blank differs from each mark. The 2026-10-25 lake build of ComputationC8MinimalityFence exited 0 in 16137 ms, with the module job at 747 ms. Both printed axiom lists are empty. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/ComputationC8MinimalityFence.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is mark A = 1, mark B = 2, blank = 0, the one word followed by one blank cell equal to the list 1, 2, 0, and the two differences. No machine is constructed. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "c39455e10b57a3db2ef1c3e20236f461a741fff7530495991f3dc51dba52ee69",
+    "library": "ComputationC8MinimalityFence (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build ComputationC8MinimalityFence",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "ComputationC8MinimalityFence",
+        "dag_node": "COMP-C8-MINIMALITY-FENCE",
+        "source": "lean4/ComputationC8MinimalityFence.lean",
+        "sha256": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb",
+        "sha256_after_build": "25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_ms": 747,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ComputationC8MinimalityFence.oneWordThenBlank",
+          "ComputationC8MinimalityFence.blankDiffersFromMarks"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ComputationC8MinimalityFence.oneWordThenBlank": [],
+          "ComputationC8MinimalityFence.blankDiffersFromMarks": []
+        },
+        "output": "Built ComputationC8MinimalityFence (747ms). oneWordThenBlank does not depend on any axioms. blankDiffersFromMarks does not depend on any axioms. Build completed successfully (3 jobs)."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

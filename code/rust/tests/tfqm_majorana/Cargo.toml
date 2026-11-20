@@ -1,0 +1,24 @@
+[package]
+name = "tfqm_majorana_tests"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[test]]
+name = "majorana_syndrome_readout"
+path = "majorana_syndrome_readout.rs"
+
+[[test]]
+name = "majorana_parity_algebra"
+path = "majorana_parity_algebra.rs"
+
+[dev-dependencies]
+engine_majorana = { path = "../../src/tfqm_import/engine/engine_majorana" }
+engine_fusion_categories = { path = "../../src/tfqm_import/engine/engine_fusion_categories" }
+engine_homology = { path = "../../src/tfqm_import/engine/engine_homology" }
+engine_lie_theory = { path = "../../src/tfqm_import/engine/engine_lie_theory" }
+engine_number_theory = { path = "../../src/tfqm_import/engine/engine_number_theory" }
+linear_algebra = { path = "../../src/tfqm_import/engine/linear_algebra" }
+
+[workspace]
+resolver = "2"

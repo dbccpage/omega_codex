@@ -1,0 +1,68 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "checked_at": "2026-10-26",
+  "proof_boundary": "One 2 by 4 parity-check matrix over the two-element field, rows (1, 1, 0, 0) and (0, 1, 1, 1), labels 0 through 15. Syndrome (1, 0) is labels 1, 6, 10, 13 with weights 1, 2, 2, 3 and minimum 1 at coordinates (1, 0, 0, 0). Syndrome (0, 0) is labels 0, 7, 11, 12. The 1978 hardness claim stays an imported literature obligation. AuthorityEffect is None.",
+  "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "a2ceb320dca800f8b2d61ffbd11156799721765706a48bf23a8ebe542bc4fb2d",
+    "command": "lake build MajoranaCosetWeightImport",
+    "cwd": "lean4",
+    "library": "MajoranaCosetWeightImport (non-default lean_lib)",
+    "exit_code": 0,
+    "seconds": 3.233,
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "results": [
+      {
+        "module": "MajoranaCosetWeightImport",
+        "dag_node": "MAJ-IMPORT-COSET-WEIGHT-NP-HARD",
+        "source": "lean4/MajoranaCosetWeightImport.lean",
+        "sha256": "4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8",
+        "exit_code": 0,
+        "hash_basis": "LF blob bytes, equal to compiled source",
+        "anchors": [
+          "MajoranaCosetWeightImport.length_sixteen",
+          "MajoranaCosetWeightImport.row1_matches",
+          "MajoranaCosetWeightImport.row2_matches",
+          "MajoranaCosetWeightImport.coset_is",
+          "MajoranaCosetWeightImport.coset_weights",
+          "MajoranaCosetWeightImport.min_weight_one",
+          "MajoranaCosetWeightImport.weight_one_labels",
+          "MajoranaCosetWeightImport.label_one_coordinates",
+          "MajoranaCosetWeightImport.kernel_is"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "MajoranaCosetWeightImport.length_sixteen": [],
+          "MajoranaCosetWeightImport.row1_matches": [],
+          "MajoranaCosetWeightImport.row2_matches": [],
+          "MajoranaCosetWeightImport.coset_is": [],
+          "MajoranaCosetWeightImport.coset_weights": [],
+          "MajoranaCosetWeightImport.min_weight_one": [],
+          "MajoranaCosetWeightImport.weight_one_labels": [],
+          "MajoranaCosetWeightImport.label_one_coordinates": [],
+          "MajoranaCosetWeightImport.kernel_is": []
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 9,
+    "unexpected_axioms": []
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values. The module declares its theorems in the root namespace, so each anchor MajoranaCosetWeightImport.<name> was audited as <name>, as in the original run.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

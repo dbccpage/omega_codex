@@ -1,0 +1,3 @@
+# Preserve the original TFQM document bytes and Markdown hard breaks.
+tfq_*_qcv_*.md -text whitespace=-blank-at-eol,cr-at-eol
+quantum_computation_self_obstruction.md -text whitespace=-blank-at-eol,cr-at-eol

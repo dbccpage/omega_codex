@@ -1,0 +1,2481 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "source_graph": "dag/derivation_dag.json",
+  "source_graph_blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+  "omega_comparison_revision": "a69ef5b335b321d9b97da6b15d4e906f7deea80a",
+  "stage": "COMPUTATION",
+  "node_prefix": "QCV-",
+  "nodes": [
+    {
+      "id": "QCV-QUESTION-SELF-LIMITING-REPAIR",
+      "stage": "COMPUTATION",
+      "status": "OPEN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q0 claims OPEN; audited status OPEN",
+      "statement": "Every step of a noisy quantum computation, syndrome extraction and repair included, adds residual, and repair consumes capacity while adding residual of its own; the question is whether this makes reliable completion a self-referential no-go or a threshold condition that holds only under named resource assumptions (fresh supply, net-efficient repair, bounded overhead growth, physical error below threshold).",
+      "source": [
+        "dag/derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "The finite model answers the question as a threshold condition (QCV-Q1 to QCV-Q6); whether any physical system meets the named assumptions is not derived and no verdict on physical viability is given.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1314",
+        "QCV-Q0"
+      ],
+      "see_also": [
+        "MAJ-OPEN-LIEB-ROBINSON-LOCALITY",
+        "MAJ-SURFACE-SHADOW-FENCE",
+        "DS-QM102-SYNDROME-CAPACITY-BOUND",
+        "DS-QM103-SHOW-THE-PACKET-PROTOCOL"
+      ]
+    },
+    {
+      "id": "QCV-SELF-OBSTRUCTION-MODEL",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q1 claims DEFINITION; audited status DEFINITION",
+      "statement": "Backlog q(t+1) = max(0, q(t) + lam + g*mu - mu) in units of the Phi_1 repair cost, where lam is the residual generated per round by the computation, mu = kappa*r the repair rate from r fresh ancillas per round at kappa units each, and g the residual generated per unit of repair; with g = 0 this is the DS-QM101 queue; a distance-three level with a fault locations has constant c = a(a-1)/2.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivation_dag.json",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcRepairQueue.lean::backlog",
+        "lean4/QcRepairQueue.lean::drift",
+        "lean4/QcConcatenation.lean::pairCount"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pair_count"
+      ],
+      "imported_structure": [
+        "declared generation rate lam",
+        "declared self-generated fraction g of repair",
+        "declared capacity kappa per fresh ancilla",
+        "declared fresh supply r per round"
+      ],
+      "bottleneck": "lam, g, kappa and r are declared inputs; no value is derived or measured for any code, and Phi_1 of a residual is not computed here.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1315",
+        "QCV-Q1"
+      ],
+      "see_also": [
+        "PG-WDP-GROWTH-NO-REPAIR",
+        "MAJ-PHI1-SYNDROME-DECODING"
+      ]
+    },
+    {
+      "id": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q1B claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "In the QCV-Q1 model with q0 >= 0, the backlog is bounded iff lam <= (1-g)*mu; for g >= 1 and lam > 0 no mu >= 0 bounds it; for g < 1 and mu = kappa*r, with kappa > 0, it is bounded iff r >= lam/((1-g)*kappa); with r = 0 and lam > 0 it equals q0 + t*lam.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcRepairQueue.lean::backlog_bounded_iff",
+        "lean4/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain",
+        "lean4/QcRepairQueue.lean::fresh_supply_threshold",
+        "lean4/QcRepairQueue.lean::no_supply_linear_growth",
+        "lean4/QcRepairQueue.lean::backlog_linear",
+        "lean4/QcRepairQueue.lean::backlog_le_initial"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog_bounded_decision",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::supply_threshold"
+      ],
+      "imported_structure": [],
+      "bottleneck": "A statement inside the declared model; it does not say any code has g < 1 or that any supply r is available.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1316",
+        "QCV-Q1B"
+      ],
+      "see_also": [
+        "DS-QM061-BUILDABILITY-SET-S"
+      ]
+    },
+    {
+      "id": "QCV-REPAIR-NEEDED-BUT-COSTLY",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q1C claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "The union-bound recurrence p(k+1) = a*p(k) with a >= 1 and p(0) > 0 does not tend to zero; for 2 <= a <= b fault locations the certified threshold 1/pairCount(b) is at most 1/pairCount(a).",
+      "source": [
+        "dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcConcatenation.lean::lin_not_goesToZero",
+        "lean4/QcConcatenation.lean::lin_closed",
+        "lean4/QcConcatenation.lean::pairCount_mono",
+        "lean4/QcConcatenation.lean::threshold_decreases_with_repair"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::linear_level",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pair_count"
+      ],
+      "imported_structure": [],
+      "bottleneck": "The location counts are declared; nothing here says how many repair locations a physical code needs.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1317",
+        "QCV-Q1C"
+      ]
+    },
+    {
+      "id": "QCV-IMPORT-THRESHOLD-THEOREM",
+      "stage": "COMPUTATION",
+      "status": "IMPORTED_ASSUMPTION",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-IMP-THRESHOLD claims IMPORTED_ASSUMPTION; audited status IMPORTED_ASSUMPTION",
+      "statement": "The fault-tolerance threshold theorems (Shor 1996; Aharonov and Ben-Or 1997; Kitaev 1997; Knill, Laflamme and Zurek 1998; Aliferis, Gottesman and Preskill 2006) are cited under each theorem's own noise, locality and overhead hypotheses; they are not re-proved.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ],
+      "lean": [
+        "lean4/ThresholdTheoremImport.lean::t_spec",
+        "lean4/ThresholdTheoremImport.lean::step_zero",
+        "lean4/ThresholdTheoremImport.lean::step_one",
+        "lean4/ThresholdTheoremImport.lean::step_two",
+        "lean4/ThresholdTheoremImport.lean::step_eight",
+        "lean4/ThresholdTheoremImport.lean::orbit_three",
+        "lean4/ThresholdTheoremImport.lean::mul_eight",
+        "lean4/ThresholdTheoremImport.lean::scale_zero",
+        "lean4/ThresholdTheoremImport.lean::scale_one"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "threshold theorems for concatenated codes under their stated noise models"
+      ],
+      "bottleneck": "The fault-tolerance threshold theorems of Shor, Aharonov and Ben-Or, Kitaev, Knill, Laflamme and Zurek, and Aliferis, Gottesman and Preskill stay cited under each theorem's own noise, locality and overhead hypotheses. This integer orbit does not state those theorems, supplies no noise model, and identifies no code constant. The rational concatenation recurrence and its dichotomy stay on the concatenation-threshold record.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1318",
+        "QCV-IMP-THRESHOLD"
+      ],
+      "see_also": [
+        "TFQ-0152",
+        "TFQ-0048"
+      ]
+    },
+    {
+      "id": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q2 claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For the recurrence p(k+1) = c*p(k)^2 over Q, c*p(k) = (c*p(0))^(2^k); for c > 0 and p(0) >= 0: if c*p(0) < 1 then p(k) tends to zero with c*p(k) <= (c*p(0))^(k+1) and, for c*p(0) <= 1/2, p(k) <= (1/2)^(2^k)/c; if c*p(0) = 1 then p(k) = 1/c for all k; if c*p(0) > 1 then p(k) diverges; so p(k) tends to zero iff p(0) < 1/c.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcConcatenation.lean::conc_closed",
+        "lean4/QcConcatenation.lean::conc_eq_div",
+        "lean4/QcConcatenation.lean::threshold_trichotomy",
+        "lean4/QcConcatenation.lean::goesToZero_iff_below_threshold",
+        "lean4/QcConcatenation.lean::sub_bound",
+        "lean4/QcConcatenation.lean::sub_half_bound",
+        "lean4/QcConcatenation.lean::super_bound",
+        "lean4/QcConcatenation.lean::super_diverges",
+        "lean4/QcConcatenation.lean::fixed_point"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc_closed_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::classify",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::first_level_below",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::first_level_above",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::half_bound_holds"
+      ],
+      "imported_structure": [],
+      "bottleneck": "The recurrence is the hypothesis; no noise model is shown to obey it and no constant c is computed for any code.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1319",
+        "QCV-Q2"
+      ]
+    },
+    {
+      "id": "QCV-OVERHEAD-GROWTH-CRITERION",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q3 claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For p(k+1) = c(k)*p(k)^2 with c(k) >= 0, p(k) = p(0)^(2^k)*amp(k) with amp(0) = 1, amp(k+1) = c(k)*amp(k)^2, and some p(0) > 0 has p(k) tending to zero iff some M > 0 has amp(k) <= M^(2^k) for all k; the criterion holds for c(k) <= C, for c(k) <= A*B^(k+1) with A, B >= 1, for c(k) = (k+1)^2, and for c(k) <= a*b^N(k) with block size N(k+1) <= s*N(k), s < 2; it fails for c(k) >= a*b^(2^k) with a > 0, b > 1, and for c(k) >= a*b^N(k) with 2^k <= N(k), b > 1, where no positive p(0) has p(k) tending to zero.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcConcatenation.lean::concv_eq_amp",
+        "lean4/QcConcatenation.lean::threshold_region_iff",
+        "lean4/QcConcatenation.lean::region_empty_iff",
+        "lean4/QcConcatenation.lean::ampBounded_of_bounded",
+        "lean4/QcConcatenation.lean::bounded_overhead_goesToZero",
+        "lean4/QcConcatenation.lean::ampBounded_of_geom",
+        "lean4/QcConcatenation.lean::ampBounded_poly",
+        "lean4/QcConcatenation.lean::ampBounded_of_sizes",
+        "lean4/QcConcatenation.lean::blockExp_le",
+        "lean4/QcConcatenation.lean::dexp_not_ampBounded",
+        "lean4/QcConcatenation.lean::dexp_region_empty",
+        "lean4/QcConcatenation.lean::sizes_not_ampBounded",
+        "lean4/QcConcatenation.lean::amp_dexp_sq"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::concv",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp_bound_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp_escape_level",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::geom_invariant_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::size_family",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::block_exp_bound_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::dexp_square_identity_holds"
+      ],
+      "imported_structure": [],
+      "bottleneck": "The families are exact illustrations of the criterion, not claims that any physical overhead has such a form; correlated-noise strength as an exponential of block size is a declared toy.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1320",
+        "QCV-Q3"
+      ],
+      "see_also": [
+        "MAJ-OPEN-LIEB-ROBINSON-LOCALITY"
+      ]
+    },
+    {
+      "id": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+      "stage": "COMPUTATION",
+      "status": "IMPORTED_ASSUMPTION",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-IMP-ABIN claims IMPORTED_ASSUMPTION; audited status IMPORTED_ASSUMPTION",
+      "statement": "Aharonov, Ben-Or, Impagliazzo and Nisan (1996) show that noisy reversible or quantum computation with no supply of fresh low-entropy bits cannot preserve its input beyond a short depth; the result is cited, not re-proved or imported as a proof here.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ],
+      "lean": [
+        "lean4/NoisyReversibleLimitsImport.lean::u_zero",
+        "lean4/NoisyReversibleLimitsImport.lean::v_zero",
+        "lean4/NoisyReversibleLimitsImport.lean::w_zero",
+        "lean4/NoisyReversibleLimitsImport.lean::u_step",
+        "lean4/NoisyReversibleLimitsImport.lean::v_step",
+        "lean4/NoisyReversibleLimitsImport.lean::w_step",
+        "lean4/NoisyReversibleLimitsImport.lean::u1",
+        "lean4/NoisyReversibleLimitsImport.lean::v1",
+        "lean4/NoisyReversibleLimitsImport.lean::u2",
+        "lean4/NoisyReversibleLimitsImport.lean::v2",
+        "lean4/NoisyReversibleLimitsImport.lean::u3",
+        "lean4/NoisyReversibleLimitsImport.lean::v3",
+        "lean4/NoisyReversibleLimitsImport.lean::below1",
+        "lean4/NoisyReversibleLimitsImport.lean::below2",
+        "lean4/NoisyReversibleLimitsImport.lean::below3",
+        "lean4/NoisyReversibleLimitsImport.lean::w0_u",
+        "lean4/NoisyReversibleLimitsImport.lean::w1",
+        "lean4/NoisyReversibleLimitsImport.lean::w2",
+        "lean4/NoisyReversibleLimitsImport.lean::w3"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "ABIN limitation theorem for noisy reversible computation without a fresh supply"
+      ],
+      "bottleneck": "The Aharonov, Ben-Or, Impagliazzo and Nisan limitation for noisy reversible or quantum computation with no fresh low-entropy supply stays a citation under that paper's own noise and depth hypotheses. These four integer pairs are not that theorem. They are not a trace norm, not a depolarizing channel, and not an independent per-qubit noise model. The history-distance product for global depolarizing noise stays on the noisy-history record.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1321",
+        "QCV-IMP-ABIN"
+      ]
+    },
+    {
+      "id": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q4 claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For complex matrices of any size d and the variational trace norm tn(X) = sup over unitaries U of |tr(UX)|, the global depolarizing channel satisfies tn(Delta_p(rho) - Delta_p(sigma)) = (1-p)*tn(rho - sigma) for equal-trace rho, sigma and p <= 1; along any history of unitaries V(i) with depolarizing rates p(i) in [0,1], tn(run rho - run sigma) = (product of (1-p(i)))*tn(rho - sigma), which is at most (1-p)^t*tn(rho - sigma) when every p(i) >= p, and (1-p)^t <= 1/(1+p*t).",
+      "source": [
+        "dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcEntropySink.lean::tn",
+        "lean4/QcEntropySink.lean::tn_smul",
+        "lean4/QcEntropySink.lean::tn_conj",
+        "lean4/QcEntropySink.lean::pairingSet_bddAbove",
+        "lean4/QcEntropySink.lean::depol_dist",
+        "lean4/QcEntropySink.lean::noisyStep_dist",
+        "lean4/QcEntropySink.lean::run_dist",
+        "lean4/QcEntropySink.lean::run_dist_le",
+        "lean4/QcEntropySink.lean::decay_le_inv",
+        "lean4/QcEntropySink.lean::decay_below"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_le_inv_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::depth_until_below",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::matrix_step",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::depolarize_matrix"
+      ],
+      "imported_structure": [
+        "variational trace norm equals the Schatten-1 norm (Ky Fan, cited)",
+        "global depolarizing noise at a declared rate after every step"
+      ],
+      "bottleneck": "The trace norm is the variational form, whose equality with the sum of singular values is cited; the noise is global depolarizing with a declared rate per step, not independent per-qubit noise, and the statement is about histories without fresh resets.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1322",
+        "QCV-Q4"
+      ],
+      "see_also": [
+        "QCV-FRESH-MARK-SUPPLY-BRIDGE"
+      ]
+    },
+    {
+      "id": "QCV-QUBIT-BLOCH-DECAY-EXACT",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q4B claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For rational Bloch vectors, noisy steps r -> (1-p)*R*r with rational rotations R (R^T R = 1) give sqDist(run r, run s) = (product of (1-p(i))^2)*sqDist(r, s), at most ((1-p)^2)^t*sqDist(r, s) when every p(i) in [p,1]; and (v.sigma)^2 = (v.v)*1 over the complex numbers, so the difference of two qubit states has both singular values |r-s|/2.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcEntropySink.lean::sqDist_runB",
+        "lean4/QcEntropySink.lean::sqDist_runB_le",
+        "lean4/QcEntropySink.lean::sqDist_stepB",
+        "lean4/QcEntropySink.lean::rot_dot",
+        "lean4/QcEntropySink.lean::blochMat_sq"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_step",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_run",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_identity_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pauli_part_squares_to_norm",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_of_matrix"
+      ],
+      "imported_structure": [
+        "trace norm of a Hermitian matrix is the sum of absolute eigenvalues (cited)"
+      ],
+      "bottleneck": "The identification of the qubit trace norm with the Bloch distance uses the cited eigenvalue fact; Python and Rust replays are exact on declared instances only.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1323",
+        "QCV-Q4B"
+      ]
+    },
+    {
+      "id": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+      "stage": "COMPUTATION",
+      "status": "CONDITIONAL",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q5 claims CONDITIONAL; audited status CONDITIONAL",
+      "statement": "If the initial backlog q0 is nonnegative, g < 1, kappa > 0, r is at least lam/((1-g)*kappa), c(k) <= C for every natural number k, p(k) >= 0, max(C,1)*p(0) < 1, and p(k+1) <= c(k)*p(k)^2 whenever BacklogBounded lam g (kappa*r) q0 holds, then that backlog predicate holds and for every rational L >= 0 and every epsilon > 0 some level k has L*p(k) <= epsilon. If also max(C,1)*p(0) <= 1/2, then every natural number k with L <= epsilon*max(C,1)*2^(2^k) has L*p(k) <= epsilon.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+        "lean4/NoisyComputationViabilityCertificate.lean"
+      ],
+      "lean": [
+        "lean4/QcSelfObstruction.lean::conditional_viability",
+        "lean4/QcSelfObstruction.lean::conditional_viability_explicit",
+        "lean4/QcSelfObstruction.lean::conditional_viability_instance",
+        "lean4/QcSelfObstruction.lean::level_error_le",
+        "lean4/QcSelfObstruction.lean::explicit_level",
+        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
+        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::level_for_failure"
+      ],
+      "imported_structure": [
+        "noise obeys p(k+1) <= c(k)*p(k)^2 when repair keeps up (independent or local noise)",
+        "fresh ancillas at rate r",
+        "classical control and decoding fast enough for the syndrome",
+        "level-bounded overhead c(k) <= C"
+      ],
+      "bottleneck": "The initial backlog q0 is nonnegative. The recurrence, the supply bound, and the overhead bound are hypotheses of the implication. A device, a noise process, and a classical decoder are outside this implication. A negative initial backlog is outside the checked slice.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1324",
+        "QCV-Q5"
+      ],
+      "see_also": [
+        "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE"
+      ]
+    },
+    {
+      "id": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+      "stage": "COMPUTATION",
+      "status": "PROVED_LEAN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q5B claims PROVED_LEAN; audited status PROVED_LEAN",
+      "statement": "For g < 1, kappa > 0 and c(k) >= 0, the backlog is bounded and some positive physical rate has p(k) tending to zero iff r >= lam/((1-g)*kappa) and some M > 0 has amp(k) <= M^(2^k); with no supply the backlog is unbounded, with g >= 1 it is unbounded for every supply, and a tight profile p(k+1) >= c(k)*p(k)^2 with c(k) >= a*b^(2^k), b > 1, p(0) > 0 does not tend to zero.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcSelfObstruction.lean::model_viable_iff",
+        "lean4/QcSelfObstruction.lean::not_viable_without_supply",
+        "lean4/QcSelfObstruction.lean::not_viable_unit_gain",
+        "lean4/QcSelfObstruction.lean::not_viable_dexp_profile",
+        "lean4/QcSelfObstruction.lean::level_error_ge"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report"
+      ],
+      "imported_structure": [],
+      "bottleneck": "A statement about the declared model: a failed requirement shows the certificate is empty, not that a physical machine fails.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1325",
+        "QCV-Q5B"
+      ]
+    },
+    {
+      "id": "QCV-PHYSICAL-SATISFIABILITY-OPEN",
+      "stage": "COMPUTATION",
+      "status": "OPEN",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q5C claims OPEN; audited status OPEN",
+      "statement": "Whether any physical system has noise obeying the recurrence with level-bounded overhead, a fresh ancilla supply at rate r >= lam/((1-g)*kappa) and fast classical control is not established here, in either direction; the rate comparison mu_repair >= lambda_proj at scale stays open.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "A named packet (code family, noise hypothesis, repair capacity, residual quotient) and a locality bound would be needed before any verdict; no claim about physical viability is made.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1326",
+        "QCV-Q5C"
+      ],
+      "see_also": [
+        "DS-QM103-SHOW-THE-PACKET-PROTOCOL",
+        "MAJ-SURFACE-SHADOW-FENCE"
+      ]
+    },
+    {
+      "id": "QCV-FRESH-MARK-SUPPLY-BRIDGE",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION",
+      "source_status": "dag/derivations/29_computation/quantum_computation_self_obstruction.md record QCV-Q6 claims DEFINITION; audited status DEFINITION",
+      "statement": "A fresh-mark supply is a stream of distinguished marks each usable once; a process consuming at least rmin > 0 marks per round completes at most B/rmin rounds from a total supply B, and a positive per-round consumption exhausts every finite supply; reliable quantum computation of unbounded length (QCV-Q1B, QCV-Q4) and Turing-complete computation in the parallel UTM branch each need such an unbounded supply.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ],
+      "lean": [
+        "lean4/QcRepairQueue.lean::rounds_le_budget",
+        "lean4/QcRepairQueue.lean::budget_exhausted"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::rounds_upper_bound"
+      ],
+      "imported_structure": [],
+      "bottleneck": "A bridge definition only: no common theorem is proved, no map between the entropy-sink supply and the blank-tape supply of the UTM branch is defined, and that branch is not part of this checkout.",
+      "tags": [
+        "application-branch",
+        "source-corpus",
+        "TFQ-1327",
+        "QCV-Q6"
+      ],
+      "see_also": [
+        "COMP-C4-UNBOUNDED-SUPPLY-IMPORT",
+        "COMP-C4-SUPPLY-GROWTH"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-QUESTION-SELF-LIMITING-REPAIR"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:1-28",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:47-50"
+      ],
+      "id": "TFQ-1314",
+      "lean4": [],
+      "local_id": "QCV-QUESTION-SELF-LIMITING-REPAIR",
+      "name": "Does the obstruction a quantum computation generates limit its own ability to finish reliably",
+      "obligation": "The finite model answers the question as a threshold condition (QCV-Q1 to QCV-Q6); whether any physical system meets the named assumptions is not derived and no verdict on physical viability is given.",
+      "parent_id": "TFQ-0269",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "Every step of a noisy quantum computation, syndrome extraction and repair included, adds residual, and repair consumes capacity while adding residual of its own; the question is whether this makes reliable completion a self-referential no-go or a threshold condition that holds only under named resource assumptions (fresh supply, net-efficient repair, bounded overhead growth, physical error below threshold).",
+      "uuid": "767b14de-dcf2-52fb-b7f1-f66a18a1d2a0"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-SELF-OBSTRUCTION-MODEL"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:51-70",
+        "dag/derivation_dag.json:5016-5044",
+        "dag/derivation_dag.json:1002-1030",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:1-3"
+      ],
+      "id": "TFQ-1315",
+      "lean4": [
+        "lean4/QcRepairQueue.lean::backlog",
+        "lean4/QcRepairQueue.lean::drift",
+        "lean4/QcConcatenation.lean::pairCount"
+      ],
+      "local_id": "QCV-SELF-OBSTRUCTION-MODEL",
+      "name": "Finite model of per-step residual with repair that generates residual of its own",
+      "obligation": "lam, g, kappa and r are declared inputs; no value is derived or measured for any code, and Phi_1 of a residual is not computed here.",
+      "parent_id": "TFQ-1314",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pair_count"
+      ],
+      "record_status": "DEFINITION",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pair_count"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "Backlog q(t+1) = max(0, q(t) + lam + g*mu - mu) in units of the Phi_1 repair cost, where lam is the residual generated per round by the computation, mu = kappa*r the repair rate from r fresh ancillas per round at kappa units each, and g the residual generated per unit of repair; with g = 0 this is the DS-QM101 queue; a distance-three level with a fault locations has constant c = a(a-1)/2.",
+      "uuid": "75e3c479-b0bd-5eea-9732-fa03a347db3b"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-NET-RATE-BACKLOG-DICHOTOMY"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:51-70",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:4-9"
+      ],
+      "id": "TFQ-1316",
+      "lean4": [
+        "lean4/QcRepairQueue.lean::backlog_bounded_iff",
+        "lean4/QcRepairQueue.lean::no_bounded_backlog_if_unit_gain",
+        "lean4/QcRepairQueue.lean::fresh_supply_threshold",
+        "lean4/QcRepairQueue.lean::no_supply_linear_growth",
+        "lean4/QcRepairQueue.lean::backlog_linear",
+        "lean4/QcRepairQueue.lean::backlog_le_initial"
+      ],
+      "local_id": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+      "name": "Backlog is bounded exactly when the net repair rate covers generation; unit-gain repair never bounds it",
+      "obligation": "A statement inside the declared model; it does not say any code has g < 1 or that any supply r is available.",
+      "parent_id": "TFQ-1315",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog_bounded_decision",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::supply_threshold"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::backlog_bounded_decision",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::supply_threshold"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "In the QCV-Q1 model with q0 >= 0, the backlog is bounded iff lam <= (1-g)*mu; for g >= 1 and lam > 0 no mu >= 0 bounds it; for g < 1 and mu = kappa*r, with kappa > 0, it is bounded iff r >= lam/((1-g)*kappa); with r = 0 and lam > 0 it equals q0 + t*lam.",
+      "uuid": "1244dc35-c5b3-5ddb-a6c4-e0d6a1ce81d7"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-REPAIR-NEEDED-BUT-COSTLY"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:51-70",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:10-13"
+      ],
+      "id": "TFQ-1317",
+      "lean4": [
+        "lean4/QcConcatenation.lean::lin_not_goesToZero",
+        "lean4/QcConcatenation.lean::lin_closed",
+        "lean4/QcConcatenation.lean::pairCount_mono",
+        "lean4/QcConcatenation.lean::threshold_decreases_with_repair"
+      ],
+      "local_id": "QCV-REPAIR-NEEDED-BUT-COSTLY",
+      "name": "Without a squaring repair step the error never contracts, and added repair locations lower the certified threshold",
+      "obligation": "The location counts are declared; nothing here says how many repair locations a physical code needs.",
+      "parent_id": "TFQ-1315",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::linear_level",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pair_count"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::linear_level",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pair_count"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "The union-bound recurrence p(k+1) = a*p(k) with a >= 1 and p(0) > 0 does not tend to zero; for 2 <= a <= b fault locations the certified threshold 1/pairCount(b) is at most 1/pairCount(a).",
+      "uuid": "bbc3ebed-eac5-545c-a669-52dd0cdce17f"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-IMPORT-THRESHOLD-THEOREM"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:158-165"
+      ],
+      "id": "TFQ-1318",
+      "lean4": [
+        "lean4/ThresholdTheoremImport.lean::t_spec",
+        "lean4/ThresholdTheoremImport.lean::step_zero",
+        "lean4/ThresholdTheoremImport.lean::step_one",
+        "lean4/ThresholdTheoremImport.lean::step_two",
+        "lean4/ThresholdTheoremImport.lean::step_eight",
+        "lean4/ThresholdTheoremImport.lean::orbit_three",
+        "lean4/ThresholdTheoremImport.lean::mul_eight",
+        "lean4/ThresholdTheoremImport.lean::scale_zero",
+        "lean4/ThresholdTheoremImport.lean::scale_one"
+      ],
+      "local_id": "QCV-IMPORT-THRESHOLD-THEOREM",
+      "name": "Threshold theorem for concatenated codes (literature)",
+      "obligation": "The fault-tolerance threshold theorems of Shor, Aharonov and Ben-Or, Kitaev, Knill, Laflamme and Zurek, and Aliferis, Gottesman and Preskill stay cited under each theorem's own noise, locality and overhead hypotheses. This integer orbit does not state those theorems, supplies no noise model, and identifies no code constant. The rational concatenation recurrence and its dichotomy stay on the concatenation-threshold record.",
+      "parent_id": "TFQ-0269",
+      "python": [
+        "dag/derivations/29_computation/checks/qcv-import-threshold-theorem.py::check"
+      ],
+      "record_status": "IMPORTED_ASSUMPTION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "The fault-tolerance threshold theorems (Shor 1996; Aharonov and Ben-Or 1997; Kitaev 1997; Knill, Laflamme and Zurek 1998; Aliferis, Gottesman and Preskill 2006) are cited under each theorem's own noise, locality and overhead hypotheses; they are not re-proved.",
+      "uuid": "14fbd636-1e25-549f-900a-4f6c283a08c4"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-CONCATENATION-THRESHOLD-DICHOTOMY"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:71-83",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:14-22"
+      ],
+      "id": "TFQ-1319",
+      "lean4": [
+        "lean4/QcConcatenation.lean::conc_closed",
+        "lean4/QcConcatenation.lean::conc_eq_div",
+        "lean4/QcConcatenation.lean::threshold_trichotomy",
+        "lean4/QcConcatenation.lean::goesToZero_iff_below_threshold",
+        "lean4/QcConcatenation.lean::sub_bound",
+        "lean4/QcConcatenation.lean::sub_half_bound",
+        "lean4/QcConcatenation.lean::super_bound",
+        "lean4/QcConcatenation.lean::super_diverges",
+        "lean4/QcConcatenation.lean::fixed_point"
+      ],
+      "local_id": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+      "name": "Concatenation recurrence p(k+1) = c*p(k)^2: exact closed form and threshold dichotomy over the rationals",
+      "obligation": "The recurrence is the hypothesis; no noise model is shown to obey it and no constant c is computed for any code.",
+      "parent_id": "TFQ-1315",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc_closed_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::classify",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::first_level_below",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::first_level_above",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::half_bound_holds"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::conc_closed_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::classify",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::first_level_below",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::first_level_above",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::half_bound_holds"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For the recurrence p(k+1) = c*p(k)^2 over Q, c*p(k) = (c*p(0))^(2^k); for c > 0 and p(0) >= 0: if c*p(0) < 1 then p(k) tends to zero with c*p(k) <= (c*p(0))^(k+1) and, for c*p(0) <= 1/2, p(k) <= (1/2)^(2^k)/c; if c*p(0) = 1 then p(k) = 1/c for all k; if c*p(0) > 1 then p(k) diverges; so p(k) tends to zero iff p(0) < 1/c.",
+      "uuid": "1964e1e7-41e0-5d9a-966f-1abee336edef"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-OVERHEAD-GROWTH-CRITERION"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:84-104",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:23-35"
+      ],
+      "id": "TFQ-1320",
+      "lean4": [
+        "lean4/QcConcatenation.lean::concv_eq_amp",
+        "lean4/QcConcatenation.lean::threshold_region_iff",
+        "lean4/QcConcatenation.lean::region_empty_iff",
+        "lean4/QcConcatenation.lean::ampBounded_of_bounded",
+        "lean4/QcConcatenation.lean::bounded_overhead_goesToZero",
+        "lean4/QcConcatenation.lean::ampBounded_of_geom",
+        "lean4/QcConcatenation.lean::ampBounded_poly",
+        "lean4/QcConcatenation.lean::ampBounded_of_sizes",
+        "lean4/QcConcatenation.lean::blockExp_le",
+        "lean4/QcConcatenation.lean::dexp_not_ampBounded",
+        "lean4/QcConcatenation.lean::dexp_region_empty",
+        "lean4/QcConcatenation.lean::sizes_not_ampBounded",
+        "lean4/QcConcatenation.lean::amp_dexp_sq"
+      ],
+      "local_id": "QCV-OVERHEAD-GROWTH-CRITERION",
+      "name": "Exact criterion on a level-dependent overhead for the existence of a threshold region",
+      "obligation": "The families are exact illustrations of the criterion, not claims that any physical overhead has such a form; correlated-noise strength as an exponential of block size is a declared toy.",
+      "parent_id": "TFQ-1319",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::concv",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp_bound_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp_escape_level",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::geom_invariant_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::size_family",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::block_exp_bound_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::dexp_square_identity_holds"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::concv",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp_bound_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::amp_escape_level",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::geom_invariant_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::size_family",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::block_exp_bound_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::dexp_square_identity_holds"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For p(k+1) = c(k)*p(k)^2 with c(k) >= 0, p(k) = p(0)^(2^k)*amp(k) with amp(0) = 1, amp(k+1) = c(k)*amp(k)^2, and some p(0) > 0 has p(k) tending to zero iff some M > 0 has amp(k) <= M^(2^k) for all k; the criterion holds for c(k) <= C, for c(k) <= A*B^(k+1) with A, B >= 1, for c(k) = (k+1)^2, and for c(k) <= a*b^N(k) with block size N(k+1) <= s*N(k), s < 2; it fails for c(k) >= a*b^(2^k) with a > 0, b > 1, and for c(k) >= a*b^N(k) with 2^k <= N(k), b > 1, where no positive p(0) has p(k) tending to zero.",
+      "uuid": "826218d1-0c2a-5c1e-839b-da96f3cf437f"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:158-165"
+      ],
+      "id": "TFQ-1321",
+      "lean4": [
+        "lean4/NoisyReversibleLimitsImport.lean::u_zero",
+        "lean4/NoisyReversibleLimitsImport.lean::v_zero",
+        "lean4/NoisyReversibleLimitsImport.lean::w_zero",
+        "lean4/NoisyReversibleLimitsImport.lean::u_step",
+        "lean4/NoisyReversibleLimitsImport.lean::v_step",
+        "lean4/NoisyReversibleLimitsImport.lean::w_step",
+        "lean4/NoisyReversibleLimitsImport.lean::u1",
+        "lean4/NoisyReversibleLimitsImport.lean::v1",
+        "lean4/NoisyReversibleLimitsImport.lean::u2",
+        "lean4/NoisyReversibleLimitsImport.lean::v2",
+        "lean4/NoisyReversibleLimitsImport.lean::u3",
+        "lean4/NoisyReversibleLimitsImport.lean::v3",
+        "lean4/NoisyReversibleLimitsImport.lean::below1",
+        "lean4/NoisyReversibleLimitsImport.lean::below2",
+        "lean4/NoisyReversibleLimitsImport.lean::below3",
+        "lean4/NoisyReversibleLimitsImport.lean::w0_u",
+        "lean4/NoisyReversibleLimitsImport.lean::w1",
+        "lean4/NoisyReversibleLimitsImport.lean::w2",
+        "lean4/NoisyReversibleLimitsImport.lean::w3"
+      ],
+      "local_id": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+      "name": "Limitations of noisy reversible computation without fresh bits (literature)",
+      "obligation": "The Aharonov, Ben-Or, Impagliazzo and Nisan limitation for noisy reversible or quantum computation with no fresh low-entropy supply stays a citation under that paper's own noise and depth hypotheses. These four integer pairs are not that theorem. They are not a trace norm, not a depolarizing channel, and not an independent per-qubit noise model. The history-distance product for global depolarizing noise stays on the noisy-history record.",
+      "parent_id": "TFQ-0269",
+      "python": [
+        "dag/derivations/29_computation/checks/qcv-import-noisy-reversible-limits.py::check"
+      ],
+      "record_status": "IMPORTED_ASSUMPTION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "Aharonov, Ben-Or, Impagliazzo and Nisan (1996) show that noisy reversible or quantum computation with no supply of fresh low-entropy bits cannot preserve its input beyond a short depth; the result is cited, not re-proved or imported as a proof here.",
+      "uuid": "d592ebe4-3879-5c3c-93bf-0cb7274801cb"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:105-122",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:36-45"
+      ],
+      "id": "TFQ-1322",
+      "lean4": [
+        "lean4/QcEntropySink.lean::tn",
+        "lean4/QcEntropySink.lean::tn_smul",
+        "lean4/QcEntropySink.lean::tn_conj",
+        "lean4/QcEntropySink.lean::pairingSet_bddAbove",
+        "lean4/QcEntropySink.lean::depol_dist",
+        "lean4/QcEntropySink.lean::noisyStep_dist",
+        "lean4/QcEntropySink.lean::run_dist",
+        "lean4/QcEntropySink.lean::run_dist_le",
+        "lean4/QcEntropySink.lean::decay_le_inv",
+        "lean4/QcEntropySink.lean::decay_below"
+      ],
+      "local_id": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+      "name": "Trace distance of two noisy unitary histories without fresh resources decays by the product of one minus the noise rates",
+      "obligation": "The trace norm is the variational form, whose equality with the sum of singular values is cited; the noise is global depolarizing with a declared rate per step, not independent per-qubit noise, and the statement is about histories without fresh resets.",
+      "parent_id": "TFQ-1315",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_le_inv_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::depth_until_below",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::matrix_step",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::depolarize_matrix"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_le_inv_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::depth_until_below",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::matrix_step",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::depolarize_matrix"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For complex matrices of any size d and the variational trace norm tn(X) = sup over unitaries U of |tr(UX)|, the global depolarizing channel satisfies tn(Delta_p(rho) - Delta_p(sigma)) = (1-p)*tn(rho - sigma) for equal-trace rho, sigma and p <= 1; along any history of unitaries V(i) with depolarizing rates p(i) in [0,1], tn(run rho - run sigma) = (product of (1-p(i)))*tn(rho - sigma), which is at most (1-p)^t*tn(rho - sigma) when every p(i) >= p, and (1-p)^t <= 1/(1+p*t).",
+      "uuid": "6126d905-89bb-547c-a6c4-d7d15993835e"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-QUBIT-BLOCH-DECAY-EXACT"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:105-122",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:46-50"
+      ],
+      "id": "TFQ-1323",
+      "lean4": [
+        "lean4/QcEntropySink.lean::sqDist_runB",
+        "lean4/QcEntropySink.lean::sqDist_runB_le",
+        "lean4/QcEntropySink.lean::sqDist_stepB",
+        "lean4/QcEntropySink.lean::rot_dot",
+        "lean4/QcEntropySink.lean::blochMat_sq"
+      ],
+      "local_id": "QCV-QUBIT-BLOCH-DECAY-EXACT",
+      "name": "Exact qubit form: squared Bloch distance of two noisy histories contracts by the product of squared factors",
+      "obligation": "The identification of the qubit trace norm with the Bloch distance uses the cited eigenvalue fact; Python and Rust replays are exact on declared instances only.",
+      "parent_id": "TFQ-1322",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_step",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_run",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_identity_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pauli_part_squares_to_norm",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_of_matrix"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_step",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_run",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::decay_identity_holds",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::pauli_part_squares_to_norm",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::bloch_of_matrix"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For rational Bloch vectors, noisy steps r -> (1-p)*R*r with rational rotations R (R^T R = 1) give sqDist(run r, run s) = (product of (1-p(i))^2)*sqDist(r, s), at most ((1-p)^2)^t*sqDist(r, s) when every p(i) in [p,1]; and (v.sigma)^2 = (v.v)*1 over the complex numbers, so the difference of two qubit states has both singular values |r-s|/2.",
+      "uuid": "e7f3a924-8fde-5f14-8e29-4a76a5f1b58e"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-CONDITIONAL-VIABILITY-CERTIFICATE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:123-136",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:51-55",
+        "lean4/NoisyComputationViabilityCertificate.lean:9-35"
+      ],
+      "id": "TFQ-1324",
+      "lean4": [
+        "lean4/QcSelfObstruction.lean::conditional_viability",
+        "lean4/QcSelfObstruction.lean::conditional_viability_explicit",
+        "lean4/QcSelfObstruction.lean::conditional_viability_instance",
+        "lean4/QcSelfObstruction.lean::level_error_le",
+        "lean4/QcSelfObstruction.lean::explicit_level",
+        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
+        "lean4/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
+      ],
+      "local_id": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+      "name": "Conditional viability: explicit logical failure bound under fresh supply, net-efficient repair and bounded overhead",
+      "obligation": "The initial backlog q0 is nonnegative. The recurrence, the supply bound, and the overhead bound are hypotheses of the implication. A device, a noise process, and a classical decoder are outside this implication. A negative initial backlog is outside the checked slice.",
+      "parent_id": "TFQ-1320",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::level_for_failure"
+      ],
+      "record_status": "CONDITIONAL",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report",
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::level_for_failure"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "If the initial backlog q0 is nonnegative, g < 1, kappa > 0, r is at least lam/((1-g)*kappa), c(k) <= C for every natural number k, p(k) >= 0, max(C,1)*p(0) < 1, and p(k+1) <= c(k)*p(k)^2 whenever BacklogBounded lam g (kappa*r) q0 holds, then that backlog predicate holds and for every rational L >= 0 and every epsilon > 0 some level k has L*p(k) <= epsilon. If also max(C,1)*p(0) <= 1/2, then every natural number k with L <= epsilon*max(C,1)*2^(2^k) has L*p(k) <= epsilon.",
+      "uuid": "5b13fbaa-54ee-588f-8832-a005ef88341a"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:123-136",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:147-157",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:56-60"
+      ],
+      "id": "TFQ-1325",
+      "lean4": [
+        "lean4/QcSelfObstruction.lean::model_viable_iff",
+        "lean4/QcSelfObstruction.lean::not_viable_without_supply",
+        "lean4/QcSelfObstruction.lean::not_viable_unit_gain",
+        "lean4/QcSelfObstruction.lean::not_viable_dexp_profile",
+        "lean4/QcSelfObstruction.lean::level_error_ge"
+      ],
+      "local_id": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+      "name": "Inside the model, viability holds exactly when the fresh supply reaches threshold and the overhead means are bounded",
+      "obligation": "A statement about the declared model: a failed requirement shows the certificate is empty, not that a physical machine fails.",
+      "parent_id": "TFQ-1324",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "For g < 1, kappa > 0 and c(k) >= 0, the backlog is bounded and some positive physical rate has p(k) tending to zero iff r >= lam/((1-g)*kappa) and some M > 0 has amp(k) <= M^(2^k); with no supply the backlog is unbounded, with g >= 1 it is unbounded for every supply, and a tight profile p(k+1) >= c(k)*p(k)^2 with c(k) >= a*b^(2^k), b > 1, p(0) > 0 does not tend to zero.",
+      "uuid": "254fc1b0-0a06-5914-a87c-fcefbb9517f9"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-PHYSICAL-SATISFIABILITY-OPEN"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:137-140",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:166-174"
+      ],
+      "id": "TFQ-1326",
+      "lean4": [],
+      "local_id": "QCV-PHYSICAL-SATISFIABILITY-OPEN",
+      "name": "Whether a physical system meets the conditional viability hypotheses is not derived",
+      "obligation": "A named packet (code family, noise hypothesis, repair capacity, residual quotient) and a locality bound would be needed before any verdict; no claim about physical viability is made.",
+      "parent_id": "TFQ-1324",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "Whether any physical system has noise obeying the recurrence with level-bounded overhead, a fresh ancilla supply at rate r >= lam/((1-g)*kappa) and fast classical control is not established here, in either direction; the rate comparison mu_repair >= lambda_proj at scale stays open.",
+      "uuid": "fe2d735e-8ee9-531c-a690-4403f631d86f"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "QCV-FRESH-MARK-SUPPLY-BRIDGE"
+      ],
+      "f004_refs": [
+        "dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md:141-146",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt:61-62"
+      ],
+      "id": "TFQ-1327",
+      "lean4": [
+        "lean4/QcRepairQueue.lean::rounds_le_budget",
+        "lean4/QcRepairQueue.lean::budget_exhausted"
+      ],
+      "local_id": "QCV-FRESH-MARK-SUPPLY-BRIDGE",
+      "name": "Shared structure with the Turing-completeness branch: unbounded computation needs an unbounded supply of fresh distinguished marks",
+      "obligation": "A bridge definition only: no common theorem is proved, no map between the entropy-sink supply and the blank-tape supply of the UTM branch is defined, and that branch is not part of this checkout.",
+      "parent_id": "TFQ-1322",
+      "python": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::rounds_upper_bound"
+      ],
+      "record_status": "DEFINITION",
+      "rust": [
+        "code/rust/src/qm/campaigns/qc_self_obstruction.rs::rounds_upper_bound"
+      ],
+      "source_slice": "application_branches",
+      "stage": "COMPUTATION",
+      "summary": "A fresh-mark supply is a stream of distinguished marks each usable once; a process consuming at least rmin > 0 marks per round completes at most B/rmin rounds from a total supply B, and a positive per-round consumption exhausts every finite supply; reliable quantum computation of unbounded length (QCV-Q1B, QCV-Q4) and Turing-complete computation in the parallel UTM branch each need such an unbounded supply.",
+      "uuid": "06deb526-530e-563e-a121-da0f12f67a8f"
+    }
+  ],
+  "routes": [
+    {
+      "id": "APP-R-QCV-QUESTION-SELF-LIMITING-REPAIR",
+      "inputs": [
+        "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE",
+        "DS-QM102-SYNDROME-CAPACITY-BOUND",
+        "DS-QM061-BUILDABILITY-SET-S"
+      ],
+      "output": "QCV-QUESTION-SELF-LIMITING-REPAIR",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "The finite model answers the question as a threshold condition (QCV-Q1 to QCV-Q6); whether any physical system meets the named assumptions is not derived and no verdict on physical viability is given.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-SELF-OBSTRUCTION-MODEL",
+      "inputs": [
+        "QCV-QUESTION-SELF-LIMITING-REPAIR",
+        "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE",
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "DS-QM061-BUILDABILITY-SET-S"
+      ],
+      "output": "QCV-SELF-OBSTRUCTION-MODEL",
+      "status": "DERIVED_PROSE",
+      "mechanism": "lam, g, kappa and r are declared inputs; no value is derived or measured for any code, and Phi_1 of a residual is not computed here.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivation_dag.json"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-NET-RATE-BACKLOG-DICHOTOMY",
+      "inputs": [
+        "QCV-SELF-OBSTRUCTION-MODEL"
+      ],
+      "output": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "A statement inside the declared model; it does not say any code has g < 1 or that any supply r is available.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-REPAIR-NEEDED-BUT-COSTLY",
+      "inputs": [
+        "QCV-SELF-OBSTRUCTION-MODEL"
+      ],
+      "output": "QCV-REPAIR-NEEDED-BUT-COSTLY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The location counts are declared; nothing here says how many repair locations a physical code needs.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-IMPORT-THRESHOLD-THEOREM",
+      "inputs": [
+        "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE"
+      ],
+      "output": "QCV-IMPORT-THRESHOLD-THEOREM",
+      "status": "CONDITIONAL_ON_IMPORT",
+      "mechanism": "The fault-tolerance threshold theorems of Shor, Aharonov and Ben-Or, Kitaev, Knill, Laflamme and Zurek, and Aliferis, Gottesman and Preskill stay cited under each theorem's own noise, locality and overhead hypotheses. This integer orbit does not state those theorems, supplies no noise model, and identifies no code constant. The rational concatenation recurrence and its dichotomy stay on the concatenation-threshold record.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+      "inputs": [
+        "QCV-SELF-OBSTRUCTION-MODEL",
+        "QCV-IMPORT-THRESHOLD-THEOREM"
+      ],
+      "output": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The recurrence is the hypothesis; no noise model is shown to obey it and no constant c is computed for any code.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-OVERHEAD-GROWTH-CRITERION",
+      "inputs": [
+        "QCV-CONCATENATION-THRESHOLD-DICHOTOMY"
+      ],
+      "output": "QCV-OVERHEAD-GROWTH-CRITERION",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The families are exact illustrations of the criterion, not claims that any physical overhead has such a form; correlated-noise strength as an exponential of block size is a declared toy.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+      "inputs": [
+        "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE"
+      ],
+      "output": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+      "status": "CONDITIONAL_ON_IMPORT",
+      "mechanism": "The Aharonov, Ben-Or, Impagliazzo and Nisan limitation for noisy reversible or quantum computation with no fresh low-entropy supply stays a citation under that paper's own noise and depth hypotheses. These four integer pairs are not that theorem. They are not a trace norm, not a depolarizing channel, and not an independent per-qubit noise model. The history-distance product for global depolarizing noise stays on the noisy-history record.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+      "inputs": [
+        "QCV-SELF-OBSTRUCTION-MODEL",
+        "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS"
+      ],
+      "output": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The trace norm is the variational form, whose equality with the sum of singular values is cited; the noise is global depolarizing with a declared rate per step, not independent per-qubit noise, and the statement is about histories without fresh resets.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-QUBIT-BLOCH-DECAY-EXACT",
+      "inputs": [
+        "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY"
+      ],
+      "output": "QCV-QUBIT-BLOCH-DECAY-EXACT",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The identification of the qubit trace norm with the Bloch distance uses the cited eigenvalue fact; Python and Rust replays are exact on declared instances only.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+      "inputs": [
+        "QCV-OVERHEAD-GROWTH-CRITERION",
+        "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+        "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY"
+      ],
+      "output": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+      "status": "CONDITIONAL_ON_IMPORT",
+      "mechanism": "The initial backlog q0 is nonnegative. The recurrence, the supply bound, and the overhead bound are hypotheses of the implication. A device, a noise process, and a classical decoder are outside this implication. A negative initial backlog is outside the checked slice.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+      "inputs": [
+        "QCV-CONDITIONAL-VIABILITY-CERTIFICATE"
+      ],
+      "output": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+      "status": "DERIVED_LEAN",
+      "mechanism": "A statement about the declared model: a failed requirement shows the certificate is empty, not that a physical machine fails.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-PHYSICAL-SATISFIABILITY-OPEN",
+      "inputs": [
+        "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+        "MAJ-OPEN-LIEB-ROBINSON-LOCALITY",
+        "DS-QM103-SHOW-THE-PACKET-PROTOCOL"
+      ],
+      "output": "QCV-PHYSICAL-SATISFIABILITY-OPEN",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "A named packet (code family, noise hypothesis, repair capacity, residual quotient) and a locality bound would be needed before any verdict; no claim about physical viability is made.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-FRESH-MARK-SUPPLY-BRIDGE",
+      "inputs": [
+        "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+        "QCV-NET-RATE-BACKLOG-DICHOTOMY"
+      ],
+      "output": "QCV-FRESH-MARK-SUPPLY-BRIDGE",
+      "status": "DERIVED_PROSE",
+      "mechanism": "A bridge definition only: no common theorem is proved, no map between the entropy-sink supply and the blank-tape supply of the UTM branch is defined, and that branch is not part of this checkout.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
+      ]
+    }
+  ],
+  "edge_semantics": [
+    "A route requires all of its inputs and yields its output.",
+    "Routes with the same output are alternatives.",
+    "GAP_NO_DERIVATION marks a join that the sources assert but do not derive; it carries no source.",
+    "CONDITIONAL_ON_IMPORT marks a join that holds once the named imported structure is supplied.",
+    "see_also on a node lists nodes from other segments that cover the same question under a different source.",
+    "RECORD_PARENT marks the TFQ tree link from a record to its parent record; it asserts reading order, not a derivation."
+  ],
+  "status_legend": {
+    "ADMITTED_PRIMITIVE": "posited as an input of the programme, not derived",
+    "DEFINITION": "a definition in the cited source",
+    "PROVED_PROSE": "a prose proof in the cited source; no Lean artifact",
+    "PROVED_LEAN": "a named Lean declaration exists in the checkout and the source cites it; elaboration was not re-run here",
+    "COMPUTATIONALLY_CHECKED": "an exact finite computation or Rust/Python control; not a proof for the general statement",
+    "CONDITIONAL": "holds under a stated hypothesis that the source does not discharge",
+    "IMPORTED_ASSUMPTION": "structure supplied from outside the derivation and named as such",
+    "OPEN": "unproved, unwritten, or a proposal whose pull request is not merged",
+    "REFUTED": "refuted in the cited source",
+    "SOURCE_RECORD": "a step the cited source records, or a fence label from a TFQ source slice; the DAG assigns it no derivation status"
+  },
+  "external_route_nodes": [
+    "DS-QM061-BUILDABILITY-SET-S",
+    "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE",
+    "DS-QM102-SYNDROME-CAPACITY-BOUND",
+    "DS-QM103-SHOW-THE-PACKET-PROTOCOL",
+    "L1-WDP-WINDOW-PHI1-GAMMA2",
+    "MAJ-OPEN-LIEB-ROBINSON-LOCALITY"
+  ],
+  "source_documents": {
+    "dag/derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md": "42eab1a1735378e88baa92dd027d5d07acd69086",
+    "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md": "3cf76a90c689be845dd1c5987508fea3c73fb7db",
+    "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md": "c4e2b279f308e038554b68af280d41b4bb538e93",
+    "dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md": "106b1018642b365dc64d55a764c7756540274918",
+    "dag/derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md": "8e7ec6b6e592d4c7dd26fae8fab5a5a71097fea7",
+    "dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md": "3d2b9bf5d963e9a7fa84c908a24890b9f58f5313",
+    "dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md": "019a03dc07f497738bdb23c0fd5e19bb59f0317d",
+    "dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md": "b64f7257daed2c299fb44d9700c405b7927f5d64",
+    "dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md": "81ad62c9ae16d9a3abb9c405a2fdedc69d722f82",
+    "dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md": "12af0b15fd1a64f82a1aed1a0fd5a660d94edd3b",
+    "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md": "6fbb735fc6bc9abd4483f5065e4283721fd3b3fc",
+    "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md": "d7306c4d1d50ef20edbb153575e46f63c329b335",
+    "dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md": "df5812aca278623a61392d8176735ed2191fda1d",
+    "dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md": "ef872056acf69b3f713eea6b66850900b9dce163",
+    "dag/derivations/29_computation/quantum_computation_self_obstruction.md": "d5be830a71b92d74db1c5062f6eeff1dd9f29460"
+  },
+  "lean": [
+    {
+      "file": "lean4/QcRepairQueue.lean",
+      "blob": "b8cd952f17fe57fed8cd7315bcc683062436f388",
+      "sha256": "8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267",
+      "companion": "lean4/QcRepairQueue.contract.score.yaml",
+      "citations": [
+        {
+          "node": "QCV-SELF-OBSTRUCTION-MODEL",
+          "symbol": "backlog",
+          "qualified": "QcSelfObstruction.backlog",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-SELF-OBSTRUCTION-MODEL",
+          "symbol": "drift",
+          "qualified": "QcSelfObstruction.drift",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+          "symbol": "backlog_bounded_iff",
+          "qualified": "QcSelfObstruction.backlog_bounded_iff",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+          "symbol": "no_bounded_backlog_if_unit_gain",
+          "qualified": "QcSelfObstruction.no_bounded_backlog_if_unit_gain",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+          "symbol": "fresh_supply_threshold",
+          "qualified": "QcSelfObstruction.fresh_supply_threshold",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+          "symbol": "no_supply_linear_growth",
+          "qualified": "QcSelfObstruction.no_supply_linear_growth",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+          "symbol": "backlog_linear",
+          "qualified": "QcSelfObstruction.backlog_linear",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NET-RATE-BACKLOG-DICHOTOMY",
+          "symbol": "backlog_le_initial",
+          "qualified": "QcSelfObstruction.backlog_le_initial",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-FRESH-MARK-SUPPLY-BRIDGE",
+          "symbol": "rounds_le_budget",
+          "qualified": "QcSelfObstruction.rounds_le_budget",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-FRESH-MARK-SUPPLY-BRIDGE",
+          "symbol": "budget_exhausted",
+          "qualified": "QcSelfObstruction.budget_exhausted",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        }
+      ],
+      "local_imports": []
+    },
+    {
+      "file": "lean4/QcConcatenation.lean",
+      "blob": "103a54a3b991688d276f3aa4be697173f109bda1",
+      "sha256": "5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63",
+      "companion": "lean4/QcConcatenation.contract.score.yaml",
+      "citations": [
+        {
+          "node": "QCV-SELF-OBSTRUCTION-MODEL",
+          "symbol": "pairCount",
+          "qualified": "QcSelfObstruction.pairCount",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-REPAIR-NEEDED-BUT-COSTLY",
+          "symbol": "lin_not_goesToZero",
+          "qualified": "QcSelfObstruction.lin_not_goesToZero",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-REPAIR-NEEDED-BUT-COSTLY",
+          "symbol": "lin_closed",
+          "qualified": "QcSelfObstruction.lin_closed",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-REPAIR-NEEDED-BUT-COSTLY",
+          "symbol": "pairCount_mono",
+          "qualified": "QcSelfObstruction.pairCount_mono",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-REPAIR-NEEDED-BUT-COSTLY",
+          "symbol": "threshold_decreases_with_repair",
+          "qualified": "QcSelfObstruction.threshold_decreases_with_repair",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "conc_closed",
+          "qualified": "QcSelfObstruction.conc_closed",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "conc_eq_div",
+          "qualified": "QcSelfObstruction.conc_eq_div",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "threshold_trichotomy",
+          "qualified": "QcSelfObstruction.threshold_trichotomy",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "goesToZero_iff_below_threshold",
+          "qualified": "QcSelfObstruction.goesToZero_iff_below_threshold",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "sub_bound",
+          "qualified": "QcSelfObstruction.sub_bound",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "sub_half_bound",
+          "qualified": "QcSelfObstruction.sub_half_bound",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "super_bound",
+          "qualified": "QcSelfObstruction.super_bound",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "super_diverges",
+          "qualified": "QcSelfObstruction.super_diverges",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONCATENATION-THRESHOLD-DICHOTOMY",
+          "symbol": "fixed_point",
+          "qualified": "QcSelfObstruction.fixed_point",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "concv_eq_amp",
+          "qualified": "QcSelfObstruction.concv_eq_amp",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "threshold_region_iff",
+          "qualified": "QcSelfObstruction.threshold_region_iff",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "region_empty_iff",
+          "qualified": "QcSelfObstruction.region_empty_iff",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "ampBounded_of_bounded",
+          "qualified": "QcSelfObstruction.ampBounded_of_bounded",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "bounded_overhead_goesToZero",
+          "qualified": "QcSelfObstruction.bounded_overhead_goesToZero",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "ampBounded_of_geom",
+          "qualified": "QcSelfObstruction.ampBounded_of_geom",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "ampBounded_poly",
+          "qualified": "QcSelfObstruction.ampBounded_poly",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "ampBounded_of_sizes",
+          "qualified": "QcSelfObstruction.ampBounded_of_sizes",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "blockExp_le",
+          "qualified": "QcSelfObstruction.blockExp_le",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "dexp_not_ampBounded",
+          "qualified": "QcSelfObstruction.dexp_not_ampBounded",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "dexp_region_empty",
+          "qualified": "QcSelfObstruction.dexp_region_empty",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "sizes_not_ampBounded",
+          "qualified": "QcSelfObstruction.sizes_not_ampBounded",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-OVERHEAD-GROWTH-CRITERION",
+          "symbol": "amp_dexp_sq",
+          "qualified": "QcSelfObstruction.amp_dexp_sq",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        }
+      ],
+      "local_imports": []
+    },
+    {
+      "file": "lean4/ThresholdTheoremImport.lean",
+      "blob": "623bb88746e9fd461d00a4534cf2b6366c3df80a",
+      "sha256": "b16952fa7f055afcb4f8ec5be0274cae786415c914beb9191640686be1567f0c",
+      "companion": "lean4/ThresholdTheoremImport.contract.score.yaml",
+      "citations": [
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "t_spec",
+          "qualified": "ThresholdTheoremImport.t_spec",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "step_zero",
+          "qualified": "ThresholdTheoremImport.step_zero",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "step_one",
+          "qualified": "ThresholdTheoremImport.step_one",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "step_two",
+          "qualified": "ThresholdTheoremImport.step_two",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "step_eight",
+          "qualified": "ThresholdTheoremImport.step_eight",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "orbit_three",
+          "qualified": "ThresholdTheoremImport.orbit_three",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "mul_eight",
+          "qualified": "ThresholdTheoremImport.mul_eight",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "scale_zero",
+          "qualified": "ThresholdTheoremImport.scale_zero",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-THRESHOLD-THEOREM",
+          "symbol": "scale_one",
+          "qualified": "ThresholdTheoremImport.scale_one",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json",
+            "axioms": []
+          }
+        }
+      ],
+      "local_imports": [],
+      "source_bound_replay": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-threshold-theorem_lean_replay.json"
+    },
+    {
+      "file": "lean4/NoisyReversibleLimitsImport.lean",
+      "blob": "28979950a407ea59c12fc38dd142e4df2d0725bb",
+      "sha256": "69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e",
+      "companion": "lean4/NoisyReversibleLimitsImport.contract.score.yaml",
+      "citations": [
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "u_zero",
+          "qualified": "NoisyReversibleLimitsImport.u_zero",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "v_zero",
+          "qualified": "NoisyReversibleLimitsImport.v_zero",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "w_zero",
+          "qualified": "NoisyReversibleLimitsImport.w_zero",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "u_step",
+          "qualified": "NoisyReversibleLimitsImport.u_step",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "v_step",
+          "qualified": "NoisyReversibleLimitsImport.v_step",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "w_step",
+          "qualified": "NoisyReversibleLimitsImport.w_step",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "u1",
+          "qualified": "NoisyReversibleLimitsImport.u1",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "v1",
+          "qualified": "NoisyReversibleLimitsImport.v1",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "u2",
+          "qualified": "NoisyReversibleLimitsImport.u2",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "v2",
+          "qualified": "NoisyReversibleLimitsImport.v2",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "u3",
+          "qualified": "NoisyReversibleLimitsImport.u3",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "v3",
+          "qualified": "NoisyReversibleLimitsImport.v3",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "below1",
+          "qualified": "NoisyReversibleLimitsImport.below1",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "below2",
+          "qualified": "NoisyReversibleLimitsImport.below2",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "below3",
+          "qualified": "NoisyReversibleLimitsImport.below3",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "w0_u",
+          "qualified": "NoisyReversibleLimitsImport.w0_u",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "w1",
+          "qualified": "NoisyReversibleLimitsImport.w1",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "w2",
+          "qualified": "NoisyReversibleLimitsImport.w2",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        },
+        {
+          "node": "QCV-IMPORT-NOISY-REVERSIBLE-LIMITS",
+          "symbol": "w3",
+          "qualified": "NoisyReversibleLimitsImport.w3",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json",
+            "axioms": []
+          }
+        }
+      ],
+      "local_imports": [],
+      "source_bound_replay": "dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json"
+    },
+    {
+      "file": "lean4/QcEntropySink.lean",
+      "blob": "5f24939b399dc8eb962e0ae06b810a9e4a788caa",
+      "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
+      "companion": "lean4/QcEntropySink.contract.score.yaml",
+      "citations": [
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "tn",
+          "qualified": "QcSelfObstruction.tn",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "tn_smul",
+          "qualified": "QcSelfObstruction.tn_smul",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "tn_conj",
+          "qualified": "QcSelfObstruction.tn_conj",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "pairingSet_bddAbove",
+          "qualified": "QcSelfObstruction.pairingSet_bddAbove",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "depol_dist",
+          "qualified": "QcSelfObstruction.depol_dist",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "noisyStep_dist",
+          "qualified": "QcSelfObstruction.noisyStep_dist",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "run_dist",
+          "qualified": "QcSelfObstruction.run_dist",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "run_dist_le",
+          "qualified": "QcSelfObstruction.run_dist_le",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "decay_le_inv",
+          "qualified": "QcSelfObstruction.decay_le_inv",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-NOISY-HISTORY-TRACE-DISTANCE-DECAY",
+          "symbol": "decay_below",
+          "qualified": "QcSelfObstruction.decay_below",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-QUBIT-BLOCH-DECAY-EXACT",
+          "symbol": "sqDist_runB",
+          "qualified": "QcSelfObstruction.sqDist_runB",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-QUBIT-BLOCH-DECAY-EXACT",
+          "symbol": "sqDist_runB_le",
+          "qualified": "QcSelfObstruction.sqDist_runB_le",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-QUBIT-BLOCH-DECAY-EXACT",
+          "symbol": "sqDist_stepB",
+          "qualified": "QcSelfObstruction.sqDist_stepB",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-QUBIT-BLOCH-DECAY-EXACT",
+          "symbol": "rot_dot",
+          "qualified": "QcSelfObstruction.rot_dot",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-QUBIT-BLOCH-DECAY-EXACT",
+          "symbol": "blochMat_sq",
+          "qualified": "QcSelfObstruction.blochMat_sq",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        }
+      ],
+      "local_imports": []
+    },
+    {
+      "file": "lean4/QcSelfObstruction.lean",
+      "blob": "b423011dc200477ef0dd8c3954db8e42f4eee799",
+      "sha256": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83",
+      "companion": "lean4/QcSelfObstruction.contract.score.yaml",
+      "citations": [
+        {
+          "node": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+          "symbol": "conditional_viability",
+          "qualified": "QcSelfObstruction.conditional_viability",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+          "symbol": "conditional_viability_explicit",
+          "qualified": "QcSelfObstruction.conditional_viability_explicit",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+          "symbol": "conditional_viability_instance",
+          "qualified": "QcSelfObstruction.conditional_viability_instance",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+          "symbol": "level_error_le",
+          "qualified": "QcSelfObstruction.level_error_le",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+          "symbol": "explicit_level",
+          "qualified": "QcSelfObstruction.explicit_level",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+          "symbol": "model_viable_iff",
+          "qualified": "QcSelfObstruction.model_viable_iff",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+          "symbol": "not_viable_without_supply",
+          "qualified": "QcSelfObstruction.not_viable_without_supply",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+          "symbol": "not_viable_unit_gain",
+          "qualified": "QcSelfObstruction.not_viable_unit_gain",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+          "symbol": "not_viable_dexp_profile",
+          "qualified": "QcSelfObstruction.not_viable_dexp_profile",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        },
+        {
+          "node": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
+          "symbol": "level_error_ge",
+          "qualified": "QcSelfObstruction.level_error_ge",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        }
+      ],
+      "local_imports": [
+        "lean4/QcConcatenation.lean",
+        "lean4/QcRepairQueue.lean",
+        "lean4/QcEntropySink.lean"
+      ]
+    },
+    {
+      "file": "lean4/NoisyComputationViabilityCertificate.lean",
+      "blob": "85e4c7a61882813788ca8f9d18797c90a8d6aec9",
+      "sha256": "c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e",
+      "companion": "lean4/NoisyComputationViabilityCertificate.contract.score.yaml",
+      "citations": [
+        {
+          "node": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+          "symbol": "NoisyComputationViabilityCertificate.viability_nonneg_initial",
+          "qualified": "NoisyComputationViabilityCertificate.viability_nonneg_initial",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json",
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        {
+          "node": "QCV-CONDITIONAL-VIABILITY-CERTIFICATE",
+          "symbol": "NoisyComputationViabilityCertificate.viability_explicit_level",
+          "qualified": "NoisyComputationViabilityCertificate.viability_explicit_level",
+          "recorded_axioms": {
+            "source": "dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json",
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        }
+      ],
+      "local_imports": [
+        "lean4/QcSelfObstruction.lean"
+      ],
+      "source_bound_replay": "dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json"
+    }
+  ],
+  "rust": {
+    "source": "code/rust/src/qm/campaigns/qc_self_obstruction.rs",
+    "omega_path": "code/rust/src/tfqm_import/qm/campaigns/qc_self_obstruction.rs",
+    "blob": "06538e0f3d507ac887f021e54f0ea10683c1cf30",
+    "test_manifest": "code/rust/tests/tfqm_qc_viability/Cargo.toml"
+  }
+}

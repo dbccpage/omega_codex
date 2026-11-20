@@ -219,10 +219,7 @@ mod tests {
 
     fn math_root() -> PathBuf {
         Path::new(env!("CARGO_MANIFEST_DIR"))
-            .ancestors()
-            .nth(5)
-            .expect("engine_contracts lives five levels below the repository root")
-            .join("code/rust/src/engine/engine_contracts/corpus/contract_canonical_definitions")
+            .join("corpus/contract_canonical_definitions")
             .join("math")
     }
 

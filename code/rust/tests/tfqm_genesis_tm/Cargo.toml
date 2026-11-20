@@ -1,0 +1,16 @@
+[package]
+name = "tfqm_genesis_tm_replay"
+version = "0.1.0"
+edition = "2021"
+publish = false
+autotests = false
+
+[workspace]
+
+[lib]
+name = "tfqm_genesis_tm"
+path = "../../src/tfqm_import/wdp/genesis_tm.rs"
+
+[[test]]
+name = "genesis_tm_census"
+path = "census.rs"

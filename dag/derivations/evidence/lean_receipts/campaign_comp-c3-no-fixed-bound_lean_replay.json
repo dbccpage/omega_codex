@@ -1,0 +1,220 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T21:41:07.387153+00:00",
+  "reviewed_pr": 383,
+  "reviewed_head": "a944e3c0e16fe3a68a984f71e8bda8044eed2291",
+  "source_state": "Integrated repairs; source SHA-256 is authoritative.",
+  "proof_boundary": "Scoped claims only. Named hypotheses and broader obligations remain explicit; no original broad target closure is inferred.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit383.lean"
+    ],
+    "cwd": "/workspace/review-round2/core-replay",
+    "results": [
+      {
+        "module": "ComputationC3NoFixedBound",
+        "dag_node": "COMP-C3-NO-FIXED-BOUND",
+        "source": "lean4/ComputationC3NoFixedBound.lean",
+        "sha256": "3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12",
+        "sha256_after_build": "3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ComputationC3NoFixedBound.start",
+          "ComputationC3NoFixedBound.long",
+          "ComputationC3NoFixedBound.reaches_self",
+          "ComputationC3NoFixedBound.start_in",
+          "ComputationC3NoFixedBound.empty_in",
+          "ComputationC3NoFixedBound.long_len",
+          "ComputationC3NoFixedBound.long_out",
+          "ComputationC3NoFixedBound.not_long",
+          "ComputationC3NoFixedBound.not_empty",
+          "ComputationC3NoFixedBound.Word",
+          "ComputationC3NoFixedBound.bound",
+          "ComputationC3NoFixedBound.emptyW",
+          "ComputationC3NoFixedBound.inBound",
+          "ComputationC3NoFixedBound.reach_eq"
+        ],
+        "axioms": {
+          "ComputationC3NoFixedBound.start": [
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.long": [
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.reaches_self": [
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.start_in": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.empty_in": [
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.long_len": [
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.long_out": [
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.not_long": [
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.not_empty": [
+            "propext"
+          ],
+          "ComputationC3NoFixedBound.Word": [],
+          "ComputationC3NoFixedBound.bound": [],
+          "ComputationC3NoFixedBound.emptyW": [],
+          "ComputationC3NoFixedBound.inBound": [],
+          "ComputationC3NoFixedBound.reach_eq": []
+        },
+        "output": "'ComputationC3NoFixedBound.Word' does not depend on any axioms\n'ComputationC3NoFixedBound.bound' does not depend on any axioms\n'ComputationC3NoFixedBound.start' depends on axioms: [propext]\n'ComputationC3NoFixedBound.long' depends on axioms: [propext]\n'ComputationC3NoFixedBound.emptyW' does not depend on any axioms\n'ComputationC3NoFixedBound.inBound' does not depend on any axioms\n'ComputationC3NoFixedBound.reach_eq' does not depend on any axioms\n'ComputationC3NoFixedBound.reaches_self' depends on axioms: [propext]\n'ComputationC3NoFixedBound.start_in' depends on axioms: [propext, Quot.sound]\n'ComputationC3NoFixedBound.empty_in' depends on axioms: [propext]\n'ComputationC3NoFixedBound.long_len' depends on axioms: [propext]\n'ComputationC3NoFixedBound.long_out' depends on axioms: [propext]\n'ComputationC3NoFixedBound.not_long' depends on axioms: [propext]\n'ComputationC3NoFixedBound.not_empty' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "ContinuumHilbertLiftIntegerSlice",
+      "WittenPairing",
+      "PregenesisWdpPhiWellDefinedL1Duality",
+      "KitaevSectorBlock",
+      "LaughlinRootAmbiguity",
+      "ReportFiberDescent",
+      "InformationProductBoundary",
+      "MajoranaLegacyCarrierRetraction",
+      "ComputationC3NoFixedBound",
+      "ObserverDeclarationRefusal"
+    ],
+    "exit_code": 0,
+    "seconds": 2.255,
+    "output": "ℹ [1/15] Built LaughlinRootAmbiguity (597ms)\ninfo: LaughlinRootAmbiguity.lean:24:0: 'LaughlinRootAmbiguity.two_distinct_exchange_roots' depends on axioms: [propext, Quot.sound]\ninfo: LaughlinRootAmbiguity.lean:25:0: 'LaughlinRootAmbiguity.monodromy_not_injective' depends on axioms: [propext, Quot.sound]\ninfo: LaughlinRootAmbiguity.lean:26:0: 'LaughlinRootAmbiguity.roots_at_third_filling' does not depend on any axioms\nℹ [3/19] Built ContinuumHilbertLiftIntegerSlice (707ms)\ninfo: ContinuumHilbertLiftIntegerSlice.lean:76:0: 'ContinuumHilbertLiftIntegerSlice.twoMulNeOne' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertLiftIntegerSlice.lean:77:0: 'ContinuumHilbertLiftIntegerSlice.discIdentity' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertLiftIntegerSlice.lean:78:0: 'ContinuumHilbertLiftIntegerSlice.intSqNeFive' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertLiftIntegerSlice.lean:79:0: 'ContinuumHilbertLiftIntegerSlice.intPolyNeZero' depends on axioms: [propext, Quot.sound]\nℹ [5/19] Built PregenesisWdpPhiWellDefinedL1Duality (664ms)\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:93:0: 'PregenesisWdpPhiWellDefinedL1Duality.d0_linear' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:94:0: 'PregenesisWdpPhiWellDefinedL1Duality.residual_shift' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:95:0: 'PregenesisWdpPhiWellDefinedL1Duality.absSum_shift' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:96:0: 'PregenesisWdpPhiWellDefinedL1Duality.pair_d0_zero' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:97:0: 'PregenesisWdpPhiWellDefinedL1Duality.pair_residual' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:98:0: 'PregenesisWdpPhiWellDefinedL1Duality.natAbs_pair_le_absSum' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:99:0: 'PregenesisWdpPhiWellDefinedL1Duality.absSum_ge_two' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:100:0: 'PregenesisWdpPhiWellDefinedL1Duality.absSum_attained' depends on axioms: [propext]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:101:0: 'PregenesisWdpPhiWellDefinedL1Duality.shifted_ge' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:102:0: 'PregenesisWdpPhiWellDefinedL1Duality.shifted_attained' depends on axioms: [propext, Quot.sound]\nℹ [8/21] Built WittenPairing (1.0s)\ninfo: WittenPairing.lean:40:0: 'WittenPairing.paired_trace' depends on axioms: [propext, Quot.sound]\ninfo: WittenPairing.lean:41:0: 'WittenPairing.weight_independent' depends on axioms: [propext, Quot.sound]\ninfo: WittenPairing.lean:42:0: 'WittenPairing.zero_index_with_ground_modes' depends on axioms: [propext, Quot.sound]\nℹ [10/21] Built KitaevSectorBlock (946ms)\ninfo: KitaevSectorBlock.lean:31:0: 'KitaevSectorBlock.flux_involution' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:32:0: 'KitaevSectorBlock.hopping_involution' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:33:0: 'KitaevSectorBlock.flux_commutes_hopping' does not depend on any axioms\ninfo: KitaevSectorBlock.lean:34:0: 'KitaevSectorBlock.project_commutes_hopping' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:35:0: 'KitaevSectorBlock.sector_decomposition' depends on axioms: [propext]\ninfo: KitaevSectorBlock.lean:36:0: 'KitaevSectorBlock.restricted_hopping' does not depend on any axioms\ninfo: KitaevSectorBlock.lean:37:0: 'KitaevSectorBlock.sectors_distinct' does not depend on any axioms\nℹ [12/21] Built ReportFiberDescent (476ms)\ninfo: ReportFiberDescent.lean:42:0: 'ReportFiberDescent.unique_decoder_iff' depends on axioms: [Classical.choice, Quot.sound]\ninfo: ReportFiberDescent.lean:43:0: 'ReportFiberDescent.postprocess_obstruction' does not depend on any axioms\ninfo: ReportFiberDescent.lean:44:0: 'ReportFiberDescent.joint_report_sufficient' does not depend on any axioms\ninfo: ReportFiberDescent.lean:45:0: 'ReportFiberDescent.lost_bit_obstruction' does not depend on any axioms\nℹ [14/21] Built MajoranaLegacyCarrierRetraction (385ms)\ninfo: MajoranaLegacyCarrierRetraction.lean:44:0: 'MajoranaLegacyCarrierRetraction.d0_id' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:45:0: 'MajoranaLegacyCarrierRetraction.nilpotent' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:46:0: 'MajoranaLegacyCarrierRetraction.all_cocycle' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:47:0: 'MajoranaLegacyCarrierRetraction.all_exact' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:48:0: 'MajoranaLegacyCarrierRetraction.no_closed' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:49:0: 'MajoranaLegacyCarrierRetraction.window_no_closed' does not depend on any axioms\nℹ [16/21] Built InformationProductBoundary (540ms)\ninfo: InformationProductBoundary.lean:31:0: 'InformationProductBoundary.clones_product' depends on axioms: [propext]\ninfo: InformationProductBoundary.lean:32:0: 'InformationProductBoundary.controlledFlip_involution' does not depend on any axioms\ninfo: InformationProductBoundary.lean:33:0: 'InformationProductBoundary.controlledFlip_not_product' depends on axioms: [propext]\nℹ [18/21] Built ComputationC3NoFixedBound (360ms)\ninfo: ComputationC3NoFixedBound.lean:53:0: 'ComputationC3NoFixedBound.reach_eq' does not depend on any axioms\ninfo: ComputationC3NoFixedBound.lean:54:0: 'ComputationC3NoFixedBound.reaches_self' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:55:0: 'ComputationC3NoFixedBound.start_in' depends on axioms: [propext, Quot.sound]\ninfo: ComputationC3NoFixedBound.lean:56:0: 'ComputationC3NoFixedBound.empty_in' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:57:0: 'ComputationC3NoFixedBound.long_len' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:58:0: 'ComputationC3NoFixedBound.long_out' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:59:0: 'ComputationC3NoFixedBound.not_long' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:60:0: 'ComputationC3NoFixedBound.not_empty' depends on axioms: [propext]\nℹ [20/21] Built ObserverDeclarationRefusal (1.2s)\ninfo: ObserverDeclarationRefusal.lean:205:0: 'ObserverDeclarationRefusal.blank_on_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ObserverDeclarationRefusal.lean:206:0: 'ObserverDeclarationRefusal.mismatch_on_accepted' depends on axioms: [propext]\ninfo: ObserverDeclarationRefusal.lean:207:0: 'ObserverDeclarationRefusal.accepted_draft_class' depends on axioms: [propext]\ninfo: ObserverDeclarationRefusal.lean:208:0: 'ObserverDeclarationRefusal.accepted_authority' depends on axioms: [propext]\nBuild completed successfully (21 jobs).\ninfo: review_core: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/comp-c3-no-fixed-bound.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.03,
+    "output": "failures=0\nbound 1\nlengths start empty long are 1 0 2\ninside the bound: empty and (0)\nreached from (0): (0)\none letter and no rewrite step; this is not a normal-form search\n"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit383.lean"
+    ],
+    "cwd": "/workspace/review-round2/core-replay",
+    "input_path": "Audit383.lean",
+    "input_contents": "import ComputationC3NoFixedBound\n#print axioms ComputationC3NoFixedBound.Word\n#print axioms ComputationC3NoFixedBound.bound\n#print axioms ComputationC3NoFixedBound.start\n#print axioms ComputationC3NoFixedBound.long\n#print axioms ComputationC3NoFixedBound.emptyW\n#print axioms ComputationC3NoFixedBound.inBound\n#print axioms ComputationC3NoFixedBound.reach_eq\n#print axioms ComputationC3NoFixedBound.reaches_self\n#print axioms ComputationC3NoFixedBound.start_in\n#print axioms ComputationC3NoFixedBound.empty_in\n#print axioms ComputationC3NoFixedBound.long_len\n#print axioms ComputationC3NoFixedBound.long_out\n#print axioms ComputationC3NoFixedBound.not_long\n#print axioms ComputationC3NoFixedBound.not_empty\n",
+    "input_sha256": "fd8d48bcf40c13b91b597f458fa641ed11d74c191f0c4f54299067cff444a16f",
+    "exit_code": 0,
+    "output": "'ComputationC3NoFixedBound.Word' does not depend on any axioms\n'ComputationC3NoFixedBound.bound' does not depend on any axioms\n'ComputationC3NoFixedBound.start' depends on axioms: [propext]\n'ComputationC3NoFixedBound.long' depends on axioms: [propext]\n'ComputationC3NoFixedBound.emptyW' does not depend on any axioms\n'ComputationC3NoFixedBound.inBound' does not depend on any axioms\n'ComputationC3NoFixedBound.reach_eq' does not depend on any axioms\n'ComputationC3NoFixedBound.reaches_self' depends on axioms: [propext]\n'ComputationC3NoFixedBound.start_in' depends on axioms: [propext, Quot.sound]\n'ComputationC3NoFixedBound.empty_in' depends on axioms: [propext]\n'ComputationC3NoFixedBound.long_len' depends on axioms: [propext]\n'ComputationC3NoFixedBound.long_out' depends on axioms: [propext]\n'ComputationC3NoFixedBound.not_long' depends on axioms: [propext]\n'ComputationC3NoFixedBound.not_empty' depends on axioms: [propext]\n"
+  },
+  "build_scope": "Targeted exact-source Lake package; full repository workspace not built.",
+  "scratch_package": {
+    "lakefile": "name = \"review_core\"\nversion = \"0.1.0\"\n\n[[lean_lib]]\nname = \"ContinuumHilbertLiftIntegerSlice\"\n\n[[lean_lib]]\nname = \"WittenPairing\"\n\n[[lean_lib]]\nname = \"PregenesisWdpPhiWellDefinedL1Duality\"\n\n[[lean_lib]]\nname = \"KitaevSectorBlock\"\n\n[[lean_lib]]\nname = \"LaughlinRootAmbiguity\"\n\n[[lean_lib]]\nname = \"ReportFiberDescent\"\n\n[[lean_lib]]\nname = \"InformationProductBoundary\"\n\n[[lean_lib]]\nname = \"MajoranaLegacyCarrierRetraction\"\n\n[[lean_lib]]\nname = \"ComputationC3NoFixedBound\"\n\n[[lean_lib]]\nname = \"ObserverDeclarationRefusal\"\n",
+    "lean_toolchain": "leanprover/lean4:v4.35.0\n"
+  },
+  "superseded_receipt": {
+    "schema_version": "campaign_lean_replay.v1",
+    "authority_effect": "None",
+    "source_base": "c50dc1b472596d1b5934408b00b9fbb72db91345",
+    "checked_at": "2026-10-25",
+    "result": "Narrowed to one letter, no rewrite step, and length bound 1. Status stays CONDITIONAL.",
+    "proof_boundary": "On lists of the one letter 0, with no rewrite step, reachability is equality. The length bound is 1. The word (0) has length 1 and reaches itself. The empty word has length 0 and is not reached. The word (0, 0) has length 2 and is outside the bound. A computable start-word map, one bound on every halting start word, and normal-form reachability stay outside this module.",
+    "lean_replay": {
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "lakefile_sha256": "09749c9618464eb2e24b50cf90290934e4b590e85c76266806c59d672f5897de",
+      "library": "ComputationC3NoFixedBound (lean_lib in lean4/lakefile.lean; not a default target)",
+      "build_directory": "lean4/b (lakefile buildDir; gitignored)",
+      "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+      "command": "lake --no-cache --dir lean4 build ComputationC3NoFixedBound",
+      "cwd": ".",
+      "wall_clock_ms": 4929,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "results": [
+        {
+          "module": "ComputationC3NoFixedBound",
+          "dag_node": "COMP-C3-NO-FIXED-BOUND",
+          "source": "lean4/ComputationC3NoFixedBound.lean",
+          "sha256": "68a7a1f0716ceccd2fe2c92c75715a9a7536c7d69cb04081b606e9ea4e5df74e",
+          "sha256_after_build": "68a7a1f0716ceccd2fe2c92c75715a9a7536c7d69cb04081b606e9ea4e5df74e",
+          "source_unchanged_during_build": true,
+          "exit_code": 0,
+          "module_job_ms": 810,
+          "wall_clock_ms": 4929,
+          "axiom_audit_passed": true,
+          "anchors": [
+            "reach_eq",
+            "reaches_self",
+            "start_in",
+            "empty_in",
+            "long_len",
+            "long_out",
+            "not_long",
+            "not_empty"
+          ],
+          "anchors_reported": true,
+          "axioms": {
+            "reach_eq": [],
+            "reaches_self": [
+              "propext"
+            ],
+            "start_in": [
+              "propext",
+              "Quot.sound"
+            ],
+            "empty_in": [
+              "propext"
+            ],
+            "long_len": [
+              "propext"
+            ],
+            "long_out": [
+              "propext"
+            ],
+            "not_long": [
+              "propext"
+            ],
+            "not_empty": [
+              "propext"
+            ]
+          },
+          "output": "reach_eq does not depend on any axioms\nreaches_self depends on axioms: [propext]\nstart_in depends on axioms: [propext, Quot.sound]\nempty_in depends on axioms: [propext]\nlong_len depends on axioms: [propext]\nlong_out depends on axioms: [propext]\nnot_long depends on axioms: [propext]\nnot_empty depends on axioms: [propext]\n"
+        }
+      ]
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

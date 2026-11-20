@@ -1,0 +1,58 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to one blank-cell writer and a constant evaluator. The 2026-10-25 lake build of ComputationC6Tm0OutputFormOpen exited 0. Printed axioms are empty, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/ComputationC6Tm0OutputFormOpen.lean type-checks against the sealed kernel. The recorded case is writeHalt of a blank cell and evalConst. No tape of M0 and no membership in Code.eval is in the theorem statements. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1d9974b527c515d0aace84cd7106f6bbba6f4bc51b8a71a5d315652711db0c33",
+    "library": "ComputationC6Tm0OutputFormOpen (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build ComputationC6Tm0OutputFormOpen",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 3421,
+    "module_job_ms": 701,
+    "results": [
+      {
+        "module": "ComputationC6Tm0OutputFormOpen",
+        "dag_node": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
+        "source": "lean4/ComputationC6Tm0OutputFormOpen.lean",
+        "sha256": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
+        "sha256_after_build": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "writeHaltFromBlank",
+          "evalConstReturns",
+          "constAgrees"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "writeHaltFromBlank": [],
+          "evalConstReturns": [],
+          "constAgrees": []
+        },
+        "output": "info: ComputationC6Tm0OutputFormOpen.lean:26:0: 'writeHaltFromBlank' does not depend on any axioms\ninfo: ComputationC6Tm0OutputFormOpen.lean:27:0: 'evalConstReturns' does not depend on any axioms\ninfo: ComputationC6Tm0OutputFormOpen.lean:28:0: 'constAgrees' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

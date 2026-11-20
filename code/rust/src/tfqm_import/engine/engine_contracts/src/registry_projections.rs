@@ -39,7 +39,9 @@ use std::path::{Path, PathBuf};
 pub const MANIFEST: &str =
     "code/rust/src/engine/engine_contracts/corpus/documentation/engine_contracts.v1.json";
 pub const CORPUS: &str = "code/rust/src/engine/engine_contracts/corpus/contract_canonical_definitions/";
-const GOVERNANCE: &str = "code/rust/src/engine/engine_contracts/corpus/";
+pub(crate) const GOVERNANCE: &str = "code/rust/src/engine/engine_contracts/corpus/";
+const IMPORT_ROOT: &str = "code/rust/src/tfqm_import";
+pub(crate) const IMPORTED_CORPUS: &str = "code/rust/src/tfqm_import/engine/engine_contracts/corpus";
 const MAX_BYTES: usize = 4 * 1024 * 1024;
 
 #[derive(Debug, thiserror::Error)]
@@ -315,7 +317,10 @@ fn checked_path(root: &Path, relative: &str) -> Result<PathBuf, ProjectionError>
 }
 
 fn read(root: &Path, relative: &str) -> Result<Vec<u8>, ProjectionError> {
-    let path = checked_path(root, relative)?;
+    let path = checked_path(root, local_name(relative)?).map_err(|mut err| {
+        err.path = relative.to_owned();
+        err
+    })?;
     let file =
         File::open(&path).map_err(|e| error("PROJECTION_INPUT_MISSING_OR_ESCAPED", relative, e))?;
     let mut raw = Vec::new();
@@ -355,17 +360,40 @@ fn population(
         } else if relative.to_ascii_lowercase().ends_with(".yaml")
             || relative.to_ascii_lowercase().ends_with(".yml")
         {
-            relative_yaml(&relative, CORPUS)?;
-            found.insert(relative);
+            let logical = format!("{GOVERNANCE}{relative}");
+            relative_yaml(&logical, CORPUS)?;
+            found.insert(logical);
         }
     }
     Ok(())
 }
 
+fn local_name(logical: &str) -> Result<&str, ProjectionError> {
+    logical
+        .strip_prefix(GOVERNANCE)
+        .ok_or_else(|| error("PROJECTION_PATH_INVALID", logical, "outside the contract corpus"))
+}
+
 pub fn verify_projected_corpus(repository: &Path) -> Result<ProjectionReport, ProjectionError> {
-    let root = repository
+    let repository = repository
         .canonicalize()
         .map_err(|e| error("PROJECTION_ROOT_INVALID", MANIFEST, e))?;
+    // The manifest records paths at the TFQM revision. Select the physical tree
+    // once, before reading any entries, so an incomplete import fails as a unit.
+    let location = match std::fs::symlink_metadata(repository.join(IMPORT_ROOT)) {
+        Ok(_) => IMPORTED_CORPUS,
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => GOVERNANCE.trim_end_matches('/'),
+        Err(e) => return Err(error("PROJECTION_ROOT_INVALID", IMPORT_ROOT, e)),
+    };
+    verify_corpus_at(&repository, location)
+}
+
+pub(crate) fn verify_corpus_at(
+    repository: &Path,
+    location: &str,
+) -> Result<ProjectionReport, ProjectionError> {
+    let root = checked_path(repository, location)?;
+    let manifest_name = local_name(MANIFEST)?;
     let manifest = parse_manifest(&read(&root, MANIFEST)?)?;
     let declared: BTreeSet<_> = manifest
         .entries
@@ -374,7 +402,7 @@ pub fn verify_projected_corpus(repository: &Path) -> Result<ProjectionReport, Pr
         .chain(manifest.unreconciled.iter().map(|e| e.projection.clone()))
         .collect();
     let mut actual = BTreeSet::new();
-    let corpus = checked_path(&root, CORPUS.trim_end_matches('/'))?;
+    let corpus = checked_path(&root, local_name(CORPUS.trim_end_matches('/'))?)?;
     population(&root, &corpus, &mut actual)?;
     if actual.is_empty() || declared != actual {
         return Err(error(
@@ -388,11 +416,13 @@ pub fn verify_projected_corpus(repository: &Path) -> Result<ProjectionReport, Pr
         ));
     }
     let mut report = ProjectionReport {
-        watched_paths: vec![root.join(MANIFEST), root.join(CORPUS)],
+        watched_paths: vec![root.join(manifest_name), corpus],
         reviewed_projections: manifest.entries.len(),
         unreconciled: Vec::new(),
     };
     for entry in &manifest.entries {
+        let source_name = local_name(&entry.source)?;
+        let projection_name = local_name(&entry.projection)?;
         let source = read(&root, &entry.source)?;
         if format!("{:x}", Sha256::digest(&source)) != entry.source_sha256 {
             return Err(error(
@@ -418,9 +448,10 @@ pub fn verify_projected_corpus(repository: &Path) -> Result<ProjectionReport, Pr
         }
         report
             .watched_paths
-            .extend([root.join(&entry.source), root.join(&entry.projection)]);
+            .extend([root.join(source_name), root.join(projection_name)]);
     }
     for entry in &manifest.unreconciled {
+        let projection_name = local_name(&entry.projection)?;
         if format!("{:x}", Sha256::digest(read(&root, &entry.projection)?)) != entry.sha256 {
             return Err(error(
                 "PROJECTION_UNRECONCILED_INPUT_CHANGED",
@@ -428,7 +459,7 @@ pub fn verify_projected_corpus(repository: &Path) -> Result<ProjectionReport, Pr
                 "review disposition must be updated explicitly",
             ));
         }
-        report.watched_paths.push(root.join(&entry.projection));
+        report.watched_paths.push(root.join(projection_name));
         report.unreconciled.push(entry.projection.clone());
     }
     Ok(report)
