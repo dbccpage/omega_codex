@@ -83,3 +83,7 @@ path = "../tests/mub/test_target_3_normalized_triples.rs"
 [[test]]
 name = "c500_archive"
 path = "../tests/tfqm_fqm_archive/c500.rs"
+
+[[test]]
+name = "finite_qm_publication"
+path = "../tests/tfqm_fqm_archive/publication.rs"
